@@ -4,6 +4,18 @@ Updated 2026-11-26 (pictures-first production line; a style and quotation source
 `docs/content-guide.md` and the `youtop-lessons` skill. Rewrite this file whenever the state changes (it replaces the
 `status-<n>.txt` files in the Drive folder "YouTop private", which stop at 7).
 
+## 2026-11-29: SESAT 13 LESSONS 1-100 PUBLISHED COMPLETE
+
+- All 100 pictures downloaded from the Drive folder, converted (`batch.py pictures`), spots and marks placed (spots and
+  marks files in `work/sesat-13/pictures-2026-11-29/` on `content`) and published with `--complete-only`. The pictures all
+  show their anchor; small gaps (a speaking character not drawn, e.g. Usopp or Chopper) are covered by pointing the spot at
+  the object he names. Check later on the phone: 78 (which drumstick is the old lead), 66 (SVC cannula hard to see), 98 (the
+  6.0 tattoo is on Franky's bag, not the pouch).
+- Missing-picture prompts for everything not drawn yet (242, all with direction markers): `drafts/prompts-missing-all-2026-11-29.txt`.
+  Still to correct to rule 8 before handing over: the 13 Redo prompts and JH 344.
+- SESATS 12 second hundred: prompts 101-125 and 249-313 done (90, 92 new symbols); 314-323 and 8 symbols remain. Branch
+  `sesats-12-second-hundred`, not merged yet.
+
 ## THE OWNER'S PLAN OF 2026-11-26: PICTURES FIRST, ALL CARDIAC SURGERY; start here
 
 - **Production line = pictures only, for now.** The owner: «اذا جعلنا خط الانتاج الان فقط الصور ... تجعل كل جهدك في
