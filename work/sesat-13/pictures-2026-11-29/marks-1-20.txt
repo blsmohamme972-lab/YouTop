@@ -1,0 +1,297 @@
+book: sesat-13
+# Per circle:  <number>: x y r | what is in the picture | what it stands for   (English only)
+# The '#' lines under a circle are the sentences spoken over it (S story, E explanation); delete them or leave them.
+
+== 1
+# Q: A 19-year-old patient has been diagnosed with hypertrophic cardiomyopathy. He underwent a septal alcohol ablation at the age of 16. He returns with recurrent symptoms. His electrocardiogram shows a bundle branch block. The echocardiogram shows a gradient in the left ventricular outflow tract of 65 mmHg. The element in his history that is the highest risk factor for postoperative complete heart block is
+# ANSWER: right bundle branch block
+# other options: left bundle branch block / left ventricular outflow tract gradient / patient age
+1: 45 55 22 | Bodybuilder's bulging muscle forming the wall | Hypertrophied septum to be cut at septal myectomy
+2: 23 61 9 | Empty whisky bottle on an old dark scar | Earlier alcohol septal ablation, at the age of 16
+3: 24 51 11 | Tattoo of a golden six and a five-finger hand | Left ventricular outflow tract gradient of 65 mmHg
+4: 66 58 10 | Green zigzag line on the railing | Bundle branch block on the electrocardiogram
+5: 33 37 12 | Franky raising his chisel | Septal myectomy cuts close to the left bundle
+6: 47 28 13 | Live glowing red left branch | Left bundle, often cut by myectomy (new left bundle branch block)
+7: 70 34 13 | Burnt black right branch under a skull flag | Pre-existing right bundle branch block: the strongest risk factor
+8: 55 15 18 | Drawbridge creaking up on its chains | Complete heart block when the left bundle is lost as well
+question: 1, 2, 3, 4, 5
+answer: 7
+
+== 2
+# Q: A 68-year-old who underwent coronary artery bypass grafting for 3-vessel coronary artery disease and chronic stable angina refractory to medical treatment has recovered well and is ready for discharge. The patient had no known previous cardiac history and was on no medications prior to hospital admission. Postoperative echocardiography demonstrated a preserved left ventricular ejection fraction and trivial pericardial effusion. The pre-discharge CXR has small, bilateral pleural effusions. The most appropriate discharge medication regimen is
+# ANSWER: aspirin, beta-blocker, statin, and diuretic
+# other options: aspirin, beta-blocker, ACE inhibitor, and statin / aspirin, clopidogrel, ACE inhibitor, and diuretic / aspirin, statin, ACE inhibitor, and diuretic
+1: 40 60 20 | Old sailor stepping happily off the ship | Patient recovered well after CABG and ready for discharge
+2: 55 38 14 | Green crown, tarred spikes bridged by cabbage | Three-vessel disease treated by coronary bypass grafting
+3: 80 54 17 | Bouncer throwing out a big crowd of guests | Preserved left ventricular ejection fraction
+4: 25 88 22 | Two small puddles in a treasure chest | Small bilateral pleural effusions on the pre-discharge chest X-ray
+5: 18 6 13 | Asp on a white pill | Aspirin keeps the grafts open
+6: 18 18 13 | Goalkeeper's pad | Beta-blocker lowers postoperative atrial fibrillation and protects the heart
+7: 18 29 13 | Folded lilac satin | Statin slows disease in grafts and native vessels
+8: 18 40 13 | Dripping lasso | Diuretic for the small pleural effusions
+question: 1, 2, 3, 4
+answer: 5, 6, 7, 8
+
+== 3
+# Q: You have been asked to perform complete arterial grafting on a 56-year-old man with a 90% left anterior descending (LAD) artery, 60% obtuse marginal (OM) artery, and a totally occluded right coronary artery (RCA) using bilateral internal thoracic artery (ITA) and a radial artery. The optimal configuration of the conduits is
+# ANSWER: in situ right ITA to LAD, in situ left ITA to OM, and free radial to posterior descending
+# other options: composite graft of in situ left ITA to LAD with Y graft of radial to OM and in situ right ITA to posterior descending artery / in situ left ITA to LAD, free radial to OM, and free right ITA to posterior descending artery / in situ left ITA to LAD, free radial to OM, and in situ right ITA to posterior descending artery
+1: 13 22 12 | Acrobat on the rear spike with a six tattoo | Moderate 60% obtuse marginal lesion
+2: 18 12 14 | Two water jets clashing head-on | Competitive flow, which a radial graft tolerates poorly
+3: 14 57 14 | Usopp holding a forearm with a gap | Radial artery conduit
+4: 88 25 12 | Tar-stuffed rainbow | Totally occluded right coronary system
+5: 58 75 20 | Luffy riding down the vine slide | In situ right ITA crossing the front to the LAD
+6: 18 35 9 | Rooted vine curling up to the acrobat | In situ left ITA to the obtuse marginal on its own pedicle
+7: 47 38 15 | Franky stretching a long silver antenna | Free radial graft to the posterior descending artery, where nobody fights it
+question: 1, 3, 4
+answer: 5, 6, 7
+
+== 4
+# Q: The strongest pre-operative echocardiographic predictor of recurrent mitral valve regurgitation after ring annuloplasty repair for severe ischemic mitral valve regurgitation is
+# ANSWER: basal inferior dyskinesis
+# other options: annulus diameter / anterolateral dyskinesis / effective regurgitant orifice area
+1: 40 93 15 | Deer felled long ago by an arrow | Ischaemic mitral regurgitation
+2: 50 25 17 | Mitre with a shiny new brass collar | Mitral valve repaired with ring annuloplasty
+3: 47 9 12 | Water spouting again from the mitre | Recurrent mitral regurgitation after ring annuloplasty
+4: 85 50 14 | Upper dancer keeping perfect step | Anterolateral wall: not what pulls on the posterior leaflet
+5: 33 62 18 | Silver-suited dancer stepping out on the floor | Basal inferior wall dyskinesis: the strongest echo predictor of recurrence
+6: 50 38 13 | Taut golden harp strings under the mitre | Papillary muscle dragged outwards tethers the posterior leaflet; a ring cannot undo it
+7: 13 23 13 | Usopp hauling one leaflet down with a rope | Restricted leaflet motion in systole, Carpentier type IIIb
+8: 68 78 16 | Franky dropping the mitre into a third basket | Marked tethering favours chordal-sparing replacement over repair
+question: 1, 2, 3
+answer: 5
+
+== 5
+# Q: After performing a standard septal myectomy for hypertrophic cardiomyopathy without apical involvement, the cross-clamp is removed, and the patient is weaned from cardiopulmonary bypass (CPB). There is no significant mitral regurgitation. Simultaneous pressure measurement by needle puncture in the left ventricle and ascending aorta reveals a residual gradient of 10 mmHg under provoked conditions. The best next step is to
+# ANSWER: give protamine and complete the operation
+# other options: give volume, chemically reduce the heart rate, and remeasure the gradient / resume CPB and perform additional resection / resume CPB and replace the mitral valve
+1: 86 64 13 | Iron clamp lying open on the floor | Cross-clamp off after a standard septal myectomy
+2: 60 17 11 | Pump truck driving away, hoses coiled | Weaned from cardiopulmonary bypass
+3: 75 30 17 | Needles in the red room and the whale balloon | Simultaneous needle pressures in the left ventricle and the aorta judge the resection
+4: 88 47 10 | Usopp prodding the room with a long stick | Provocation, part of the right way to judge the gradient
+5: 8 40 9 | Unicorn-and-whistle tattoo on Franky's arm | Provoked residual gradient of 10 mmHg
+6: 78 52 10 | Gentle ramp with a few drops at the door | A provoked gradient this low needs no further resection
+7: 52 36 11 | Mitre shut like a firm handshake | No mitral regurgitation or SAM: no reason to touch the mitral valve
+8: 38 58 18 | Lion tamer with whip and chair | Give protamine and finish the operation
+question: 1, 2, 3, 4, 5, 7
+answer: 8
+
+== 6
+# Q: A 25-year-old woman who is an active heroin user presents with a fever and pleuritic chest pain. Her temperature is 101.5°C. Heart rate is 105 bpm, blood pressure is 110/70 mmHg. CT shows segmental pulmonary embolism in the right lung. Echocardiogram shows severe triscupid regurgitation with a 1.7 cm vegetation suggestive of infective endocarditis but no intracardiac masses. The best initial therapy for tricuspid endocarditis is
+# ANSWER: antibiotic therapy
+# other options: transcatheter suction removal of vegetation / tricuspid valve repair or replacement / tricuspid valvectomy
+1: 12 80 12 | Heroine in a cape holding a syringe | Active drug user with right-sided endocarditis
+2: 37 87 9 | Tattoo of a unicorn, a drop and a swimmer | Tricuspid vegetation of 1.7 cm
+3: 50 38 20 | Trident hung with broccoli-sprouting cards | Tricuspid endocarditis with vegetations and regurgitation
+4: 72 27 13 | Black bowling balls rolling into dollar pipes | Septic pulmonary emboli, which do not by themselves call for surgery
+5: 89 62 13 | Zoro with his scalpel kept in its sheath | Surgery is kept for failure of antibiotics
+6: 10 44 9 | Nami firing the starting pistol | The first treatment
+7: 45 62 16 | Chopper raising a giant pencil | Intravenous antibiotics, the first treatment of tricuspid endocarditis
+question: 1, 2, 3, 4, 6
+answer: 7
+
+== 7
+# Q: A 50-year-old man underwent tricuspid valve replacement with a bioprosthetic valve for carcinoid syndrome and tricuspid regurgitation. The preferred postoperative antithrombotic management is
+# ANSWER: vitamin K antagonist for 3 months
+# other options: dual antiplatelet therapy for life / novel oral anticoagulant for 6 months / single antiplatelet therapy for life
+1: 35 72 16 | Old bent trident dripping on the floor | Tricuspid valve, replaced
+2: 17 89 13 | Toy crab blushing in the corner | Carcinoid syndrome that damaged the tricuspid valve
+3: 65 42 15 | Soft tissue box in the doorway, plaster drying | Bioprosthetic valve: ring and leaflets thrombogenic until tissue covers them
+4: 85 55 13 | Beaver chased away from the box | Valve thrombosis, more common on the slow-flow right side
+5: 85 85 13 | Stack of small white plates left untouched | Antiplatelet therapy alone protects a right-sided bioprosthesis less well
+6: 38 52 15 | Rat in a soldier's helmet guarding the box | Vitamin K antagonist (warfarin)
+7: 42 41 5 | Three-tailed fox on the rat's helmet | Warfarin for about three months
+8: 30 36 9 | Hourglass in the sentry box | After three months warfarin is stopped
+question: 1, 2, 3
+answer: 6, 7, 8
+
+== 8
+# Q: A 57-year-old man with diabetes and ST-segment elevation undergoes cardiac catheterization 12 hours after the onset of chest pain and is found to have three-vessel disease. He is pain free now, and echocardiography demonstrates an ejection fraction of 35%. The best next step is
+# ANSWER: CABG > 72 hours after onset of chest pain
+# other options: 6 weeks of medical therapy followed by coronary artery bypass grafting (CABG) / immediate percutaneous coronary intervention of the culprit vessel / urgent CABG with intra-aortic balloon pump support
+1: 78 41 12 | Deer felled by an arrow at the hotel door | Transmural ST-elevation infarction
+2: 22 22 14 | Three spikes clogged with black tar | Three-vessel coronary disease
+3: 28 88 15 | Bouncer throwing out only one guest | Ejection fraction of 35%
+4: 78 73 15 | Man sitting on a mountain of sugar cubes | Diabetes
+5: 17 68 16 | Sailor resting calmly in the stable | Stable patient, pain-free now
+6: 47 73 8 | Swimmer-and-dragon tattoo on the sailor's arm | More than 72 hours after the onset of pain
+7: 35 42 19 | Sanji holding the cabbage crate shut | CABG, done more than 72 hours after the onset of pain
+8: 22 10 16 | Station clock with turning hands | Operating in the first days of the infarction has a higher mortality: wait
+question: 1, 2, 3, 4, 5
+answer: 6, 7, 8
+
+== 9
+# Q: During an operation for 3-vessel coronary artery bypass grafting (CABG), difficulty is encountered when placing a 21F arterial return cannula in the distal ascending aorta. After initiation of cardiopulmonary bypass, the pressure in the arterial return line consistently exceeds 300 mmHg, regardless of the flow rate in the bypass circuit. A purple hematoma measuring 2 cm in diameter is noted surrounding the cannula insertion site in the distal ascending aorta. The best next step is to
+# ANSWER: place a new arterial cannula in the right axillary artery
+# other options: place a new arterial cannula at another site in the ascending aorta / remove the 21F arterial cannula and convert to off-pump CABG / replace the 21F arterial cannula with a 24F arterial cannula at the same site
+1: 30 36 14 | Smoking brass cannon stuck in the whale | Arterial cannula in the distal ascending aorta
+2: 79 72 10 | Gauge needle in the red on the pump truck | Line pressure that stays high after starting bypass
+3: 64 20 8 | Purple bruise spreading on the whale's skin | Spreading purple haematoma: iatrogenic aortic dissection
+4: 54 26 8 | Long zip opening in the whale's skin | Pumping into the false lumen extends the dissection
+5: 45 65 17 | Franky pulling one cannon, pushing another | Move arterial inflow to a vessel that feeds the true lumen
+6: 80 52 10 | New cannon under the right flipper's armpit | Right axillary cannulation: antegrade flow into the true lumen
+7: 91 60 7 | Woodcutter's axe hanging under the flipper | Axillary artery, the new inflow site
+question: 1, 2, 3, 4
+answer: 6, 7
+
+== 10
+# Q: A 64-year-old man with normal ventricular function and no wall motion abnormalities undergoes an aortic valve replacement and three-vessel coronary artery bypass grafting with placement of the left internal mammary artery to the left anterior descending coronary artery and reversed saphenous vein grafts to the right and circumflex coronary arteries. After weaning from cardiopulmonary bypass (CPB), the patient requires increasing doses of norepinephrine to maintain a mean arterial pressure > 60 mmHg. A transesophageal echocardiogram demonstrates air in the proximal ascending aorta and hypokinesis of the anterior wall of the left ventricle (LV). The remaining wall segments of the LV contract normally. An intra-aortic balloon pump is placed and started at counterpulsation timing of 1:2 The best next step in the management of this patient is to resume CPB and
+# ANSWER: revise the IMA anastomosis
+# other options: place a left ventricular vent and de-air the heart / place a saphenous vein graft distal to the internal mammary artery (IMA) graft / start an intravenous calcium channel blocker
+1: 18 12 16 | Whale with new teeth and a soap bubble | Air in the proximal ascending aorta after aortic valve replacement
+2: 80 15 14 | Big hands squeezing a tall vase | Rising vasopressor needs
+3: 15 41 11 | Bat sliding down the pink sofa slide | Transoesophageal echocardiogram
+4: 55 61 13 | Painting of the dancers happy before surgery | The wall moved normally before surgery
+5: 53 76 18 | Sleepy dancers in the front room | New hypokinesis confined to the anterior wall
+6: 72 50 10 | Luffy riding the vine slide | LAD territory, fed by the LIMA graft
+7: 42 40 11 | Vine bent like a sharp elbow at the slide | Kinked LIMA-to-LAD anastomosis: a technical problem
+8: 52 30 15 | Franky unpicking and re-sewing the seam | Back on bypass to revise the IMA anastomosis
+question: 1, 2, 3, 4, 5
+answer: 7, 8
+
+== 11
+# Q: A 65-year-old woman has a history of three-vessel coronary artery bypass grafting (CABG) 10 years ago, including placement of a reversed saphenous vein graft to the left anterior descending (LAD) coronary artery. She now presents with Class IV symptoms of unstable angina. Coronary angiography demonstrates occlusion of the proximal native LAD coronary artery and 70% stenosis in the vein graft to the LAD coronary artery. Angiography also demonstrates the left internal mammary artery (LIMA) to be intact and of normal caliber. The best strategy for revascularization of the LAD coronary artery at the time of repeat CABG is to
+# ANSWER: leave the prior vein graft in place and add the LIMA
+# other options: leave the prior vein graft in place and add a new vein graft / remove the prior vein graft and replace with a new vein graft / remove the prior vein graft and replace with the LIMA
+1: 55 27 14 | Heavy stone angel on the old sailor's chest | Unstable angina years after CABG
+2: 72 7 8 | Old scar reopened on the ship's stern | Redo CABG
+3: 18 22 13 | Usopp photographing, swimmer-whistle tattoo | Angiography: 70% stenosis in the old vein graft to the LAD
+4: 47 53 9 | Rock blocking the top of the slide | Occluded proximal native LAD
+5: 17 64 10 | Crumbling sapphire chain hung with cobwebs | Diseased but patent old vein graft to the LAD
+6: 32 87 11 | Luffy on the slide under falling crumbs | Handling the old graft showers debris into the coronary bed: infarction
+7: 10 80 9 | Velvet rope around the old chain | Old graft left in place, still supplying flow
+8: 52 70 12 | Fresh lima vine tied along the slide | LIMA added to the LAD: best long-term patency
+question: 1, 2, 3, 4, 5
+answer: 7, 8
+
+== 12
+# Q: A 76-year-old man presents with unstable angina and several transient episodes of weakness and numbness involving his left arm and leg over the last six weeks. Coronary angiography demonstrates 80% stenosis of the ostium of the left main coronary artery and 90% stenosis of the proximal right coronary artery. An echocardiogram demonstrates normal left and right ventricular function. A duplex scan demonstrates 90% stenosis of the distal right common and proximal right internal carotid arteries. The best management plan for this patient is
+# ANSWER: synchronous right carotid endarterectomy and CABG
+# other options: coronary artery bypass grafting (CABG), then right carotid endarterectomy in 1 week / right carotid endarterectomy, then CABG in 1 week / stenting of the right carotid artery, then CABG in 1 week
+1: 30 82 25 | Old captain with a limp left arm and leg | Weakness and numbness of the left arm and leg over six weeks
+2: 17 25 9 | Flickering lantern shaped like a head | Transient attacks of the right hemisphere of the brain
+3: 8 45 9 | Giant carrot clogged with tar | Symptomatic 90% right carotid stenosis
+4: 47 22 12 | Iron pipe with a red wheel, squeezed | Critical left main coronary disease
+5: 85 33 13 | Rainbow clogged with tar | Critical right coronary disease
+6: 25 50 13 | Zoro scraping the carrot, monkey tattoo | Carotid endarterectomy
+7: 70 47 14 | Sanji laying cabbage on the tarred crown | CABG
+8: 75 18 14 | Two wall clocks striking together | Synchronous operations under one anaesthetic protect brain and heart
+question: 1, 2, 3, 4, 5
+answer: 6, 7, 8
+
+== 13
+# Q: A 72-year-old man presents with unstable angina and class III symptoms of systolic heart failure. He was found to have three-vessel disease, severe mitral regurgitation, and an ejection fraction (EF) of 30%. At surgery, the left internal mammary artery is placed to the left anterior descending coronary artery, and reversed saphenous vein grafts are placed to the circumflex and right coronary arteries. A 28 mm complete ring is placed to repair the mitral valve (MV). After weaning from cardiopulmonary bypass (CPB), intra-operative transesophageal echocardiography demonstrates moderate-to-severe central MV regurgitation and an EF of 30%. The most appropriate management of this patient is to resume CPB and
+# ANSWER: replace the 28 mm complete ring with a bioprosthetic valve
+# other options: place an edge-to-edge stitch to the anterior and posterior leaflets of the mitral valve / replace the 28 mm complete ring with a 24 mm complete ring / revise the saphenous vein graft to the circumflex artery.
+1: 85 38 15 | Red chambers stretched like an accordion | Dilated ventricle tethering the leaflets, ejection fraction 30%
+2: 57 14 11 | Fountain shooting straight up | Moderate-to-severe central leak after the ring repair
+3: 88 67 14 | Pump truck hoses back into the hotel | Resume cardiopulmonary bypass
+4: 25 76 11 | Usopp holding out a tiny brass ring | A smaller ring tightens the annulus but does not release the tethering
+5: 45 88 15 | Old ring in a bin with a dragon-violin tattoo | The failed 28 mm complete ring
+6: 33 28 13 | Franky lifting out the dripping mitre | A ring that has failed shows the tethering is too strong to repair
+7: 53 40 11 | Soft tissue box set in the doorway | Replacement with a bioprosthetic mitral valve
+8: 55 55 11 | Golden harp strings tied to the box | Chordal sparing preserves ventricular shape and function
+question: 1, 2, 3
+answer: 6, 7, 8
+
+== 14
+# Q: A 65-year-old woman is admitted with a large anterior wall myocardial infarction. In the cardiac catheterization laboratory, a drug eluting stent is successfully deployed in an acutely occluded proximal left anterior descending coronary artery. All of the other coronary arteries are widely patent. Four days later, she develops acute respiratory distress and requires emergency intubation. A loud, holosystolic murmur can be heard on auscultation, and an echocardiogram demonstrates a 2.5 cm diameter defect in the mid-anterior septum with a large left-to-right shunt. The ejection fraction is 25%. She is on both intravenous norepinephrine and epinephrine to maintain a mean arterial pressure of 65 mmHg. Her serum creatinine is 2.3 mg/dL. The best next step in the management of this patient is
+# ANSWER: veno-arterial extracorporeal membrane oxygenation
+# other options: catheter-directed device placement to close the ventricular septal defect (VSD) / immediate surgical repair of her VSD / placement of a temporary left ventricular assist device
+1: 15 10 14 | Hotel lights going out one by one | Cardiogenic shock
+2: 87 52 14 | Torn hole gushing red water into the blue room | Post-infarction ventricular septal defect with a left-to-right shunt
+3: 75 13 13 | Hands squeezing a vase, a red rocket hissing | Two vasopressors, norepinephrine and epinephrine
+4: 76 27 9 | Red beans withering grey | Rising creatinine
+5: 10 37 8 | Sailor gasping at the window | Respiratory distress needing intubation
+6: 12 46 9 | Surgeon's toolbox locked on its shelf | Early repair through friable necrotic muscle carries a very high mortality
+7: 33 77 23 | Trolley of red gills in a glass box, pump below | VA-ECMO restores flow to the organs at once
+8: 78 68 12 | Rope bridge from the trolley to the hole | ECMO lets the septum firm up before the defect is repaired
+question: 1, 2, 3, 4, 5
+answer: 7
+
+== 15
+# Q: A 70-year-old man with a history of a mechanical aortic valve replacement takes warfarin and now requires dental extractions. The patient's past medical history is notable for hypertension, chronic obstructive pulmonary disease, diabetes, and chronic kidney disease (stage II). ? The best recommendation regarding his warfarin therapy prior to the dental procedure is
+# ANSWER: continuation with a therapeutic INR
+# other options: switch to a novel oral anticoagulant 2 weeks prior to the procedure / switch to low-molecular-weight heparin 5 days before / temporary interruption without bridging agents
+1: 57 29 12 | Small steel robot in the whale's mouth | Mechanical aortic valve
+2: 50 62 18 | Old sailor having a tooth pulled | Dental extraction
+3: 88 10 8 | Small dial with its needle in the green | INR kept in the therapeutic range
+4: 32 32 12 | Rat in a helmet chained to the robot | Warfarin continued through the extraction
+5: 25 80 10 | Chopper handing over a roll of gauze | Bleeding controlled locally: pressure, gauze, sutures, tranexamic acid
+6: 88 51 11 | Wild hare locked in its hutch | Bridging with low-molecular-weight heparin is not needed
+7: 88 87 10 | Small step stool beside the chair | A minor procedure
+question: 1, 2, 7
+answer: 3, 4
+
+== 16
+# Q: A 48-year-old man with a known history of a 4.1 cm descending thoracic aortic aneurysm presents to the emergency room with an acute onset of back pain and a blood pressure of 195/120 mmHg. A CT scan shows an acute type B intramural hematoma. He is admitted to the intensive care unit and is started on anti-impulse therapy and serial blood pressure monitoring. Forty-eight hours later, he continues to have severe back pain despite a normal blood pressure and no evidence of organ malperfusion. Repeat CT imaging shows expansion of the hematoma and a new lake of contrast in the proximal-descending thoracic aorta. The best next step is
+# ANSWER: perform thoracic aortic endovascular repair from the left subclavian artery to the celiac axis
+# other options: increase administration of narcotics to optimize pain control / left thoracoabdominal exposure and aortic replacement from the left subclavian artery to the diaphragm / perform sternotomy with arch debranching and frozen elephant trunk procedure
+1: 77 8 15 | Pink gum bubble: a cap, a drop and a unicorn | Known 4.1 cm descending thoracic aortic aneurysm
+2: 12 70 14 | Old sailor with a dagger in his back | Severe back pain that persists despite a normal blood pressure
+3: 85 57 13 | Goalkeeper striking the puck with his pad | Anti-impulse therapy and blood pressure control
+4: 75 78 14 | Cat slicing a long loaf | Repeat CT imaging
+5: 68 30 12 | Growing purple blister with a magenta pool | Expanding intramural haematoma with a new pool of contrast
+6: 27 70 8 | Pain pills bouncing off the sailor | More analgesia ignores the warning
+7: 42 47 18 | Chopper sliding a white sleeve up the whale | TEVAR covers the diseased segment, sealing and stabilising the wall
+8: 50 69 9 | Plate of spaghetti fed by a pipe | Repair from the left subclavian down to the coeliac axis
+question: 1, 2, 3, 4, 5
+answer: 7, 8
+
+== 17
+# Q: A 45-year-old healthy woman received a diagnosis of an incidental systolic heart murmur from her primary care doctor. She is in sinus rhythm. Echocardiography demonstrates severe regurgitation secondary to posterior mitral leaflet prolapse. Her ejection fraction is 45% with a left ventricular end-systolic diameter of 45 mm. The best next step is to
+# ANSWER: proceed with mitral valve surgery
+# other options: optimize medical therapy and then repeat echocardiogram in 6 months / proceed with mitral valve surgery when the patient becomes symptomatic / proceed with transcatheter mitral valve repair
+1: 38 70 16 | Healthy woman dancing happily on deck | Healthy 45-year-old woman without symptoms
+2: 10 60 10 | Brook cupping his ear to a faint whisper | Incidental systolic murmur
+3: 66 22 20 | Back leaf of three shells billowing like a sail | Posterior leaflet prolapse with severe regurgitation
+4: 70 62 14 | Bouncer with a cap-and-five tattoo | Ejection fraction of 45%
+5: 85 53 7 | Tailor's tape wrapped round the red room | Left ventricular end-systolic diameter of 45 mm
+6: 75 82 11 | Waiting chair tipped over | Waiting for symptoms or another echo lets the ventricle decline
+7: 40 30 13 | Chopper climbing with needle and thread | Mitral valve surgery now: the prolapse is almost always repairable
+question: 1, 2, 3, 4, 5
+answer: 7
+
+== 18
+# Q: A 65-year-old man has ischemic cardiomyopathy after previous multivessel percutaneous coronary intervention 5 years ago. All stents are patent except for a 70% in-stent stenosis of the distal right coronary artery. He has severe functional mitral regurgitation secondary to a restricted posterior leaflet. He was recently admitted for heart failure with an ejection fraction of 35%. The best initial treatment option is
+# ANSWER: optimal medical management with consideration for cardiac resynchronization therapy
+# other options: chordal-sparing mitral valve replacement with coronary artery bypass grafting (CABG) / mitral valve repair with an undersized annuloplasty and CABG / percutaneous coronary intervention followed by percutaneous edge-to-edge repair
+1: 85 74 15 | Old sailor in a hospital bed | Ischaemic cardiomyopathy, admitted for heart failure
+2: 58 30 13 | Two healthy leaves pulled apart, water gushing | Severe functional mitral regurgitation
+3: 77 26 9 | Engine room stretched like an accordion | Dilated ventricle tethering the leaflets
+4: 60 7 12 | Rainbow holding a coiled spring under grey tar | 70% in-stent restenosis of the distal right coronary artery
+5: 20 88 11 | Zoro's scalpel kept in its sheath | Surgery only if severe regurgitation persists despite optimal therapy
+6: 38 47 13 | Chopper opening a full medicine cabinet | Optimal guideline-directed medical therapy first
+7: 30 38 10 | Drummers striking in exact time | Cardiac resynchronisation, considered when the ECG qualifies
+question: 1, 2, 3, 4
+answer: 6, 7
+
+== 19
+# Q: A 60-year-old woman with diabetes presents with acute shortness of breath and pulmonary edema. A transthoracic echocardiogram demonstrates severe mitral regurgitation from a ruptured papillary muscle and regional wall motion abnormalities. A left heart catheterization reveals an occluded right coronary artery and severe stenosis in the left anterior descending artery. The best next management is
+# ANSWER: chordal-sparing mitral valve replacement and coronary artery bypass grafting
+# other options: mitral valve repair with construction of neochords and undersized mitral annuloplasty / percutaneous coronary intervention with a drug-eluting stent to right coronary artery / percutaneous mitral valve repair and placement of intra-aortic balloon pump
+1: 75 88 15 | Woman gasping on a mountain of sugar cubes | Diabetic woman with acute shortness of breath
+2: 58 74 15 | Thick red pillar snapped in two | Papillary muscle rupture: acute severe mitral regurgitation
+3: 15 82 12 | Usopp holding new nylon cords | Repair with neochords and a ring is unreliable in infarcted tissue
+4: 55 50 10 | Soft tissue box set as the new door | Mitral valve replacement, the standard
+5: 55 62 10 | Golden harp strings kept tied to the box | Chordal sparing preserves ventricular shape and function
+6: 80 12 12 | Tar-stuffed rainbow tied shut | Occluded right coronary artery
+7: 62 22 10 | Luffy on his half-blocked slide | Severe LAD stenosis
+8: 45 8 10 | Sanji laying cabbage leaves on the crown | CABG to the LAD and right coronary at the same operation
+question: 1, 2, 6, 7
+answer: 4, 5, 8
+
+== 20
+# Q: A 39-year-old man presents to the emergency room with severe anterior chest pain and sudden onset of shortness of breath. On physical exam, he has crackles in his lung fields and a loud IV/VI diastolic murmur is heard throughout his precordium with an otherwise unremarkable exam. Shortly after arrival, he becomes hypotensive, severely dyspneic, and requires intubation with initiation of vasoactive drugs to maintain an arterial blood pressure of 120/40 mmHg. An acute type A dissection is suspected. The best next step in managing this patient is to obtain a stat
+# ANSWER: CT scan of the chest and abdomen followed by operative repair
+# other options: aortogram followed by operative repair / MR angiography followed by operative repair / transthoracic echocardiogram followed by operative repair
+1: 70 68 13 | Luffy intubated on the bed | Unstable, intubated patient with a suspected type A dissection
+2: 45 11 15 | Whale's sagging mouth spilling water back | Aortic regurgitation
+3: 68 22 10 | Big gauge needle sunk in the blue | Hypotension
+4: 88 58 11 | Photographer holding a bottle of pink dye | Aortography takes too long
+5: 85 90 11 | Red magnet humming in the corner | MR angiography takes too long and is unsafe for an intubated patient
+6: 45 50 18 | Ginger cat slicing with one sharp claw | Stat CT of the chest and abdomen
+7: 35 82 18 | Whale-shaped loaf slices showing a torn zip | CT shows the entry tear, the extent, the branches and any malperfusion
+8: 37 30 15 | Lit operating lamp | Then operative repair
+question: 1, 2, 3
+answer: 6, 7, 8

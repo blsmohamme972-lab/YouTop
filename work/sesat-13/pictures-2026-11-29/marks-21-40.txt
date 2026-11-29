@@ -1,0 +1,303 @@
+book: sesat-13
+# Per circle:  <number>: x y r | what is in the picture | what it stands for   (English only)
+# The '#' lines under a circle are the sentences spoken over it (S story, E explanation); delete them or leave them.
+
+== 21
+# Q: A 51-year-old man with a history of hypertension presents to the emergency room with an acute onset of severe back pain. A CT scan shows an acute type B aortic dissection extending from the left subclavian artery down to the infrarenal abdominal aorta in the setting a 3.8 cm descending thoracic aorta. On physical exam, his blood pressure is 160/90 mmHg, and he is neurologically intact without abdominal pain and has equal distal pulses bilaterally. His laboratory tests show a white blood cell count of 10.9 x 105/µL and are otherwise normal. The best next step is
+# ANSWER: initiate beta-blockade in the intensive care unit (ICU) with serial blood pressure monitoring and pain control
+# other options: initiate vasodilators in the ICU with serial blood pressure monitoring and pain control / prepare the patient for endovascular therapy of the descending thoracic aorta / prepare the patient for open descending thoracic replacement
+1: 45 66 16 | Man resting in an ICU bed, cool cloth on brow | Patient with controllable pain, neurologically intact
+2: 50 18 22 | Whale with a long torn zip down its back | Acute type B dissection from the left subclavian to the infrarenal aorta
+3: 62 25 8 | Two red beans, both intact | No malperfusion
+4: 33 74 13 | Warm pink feet with a light on each | Equal distal pulses
+5: 30 38 10 | Gauge needle swinging toward the red | Blood pressure of 160/90 mmHg
+6: 78 48 18 | Goalkeeper batting the pucks away | IV beta-blockers lower the heart rate and force of ejection, easing wall stress
+7: 10 40 10 | Usopp as night watchman with a lantern | Serial blood pressure monitoring
+8: 82 88 13 | White sleeve folded on the shelf | Endovascular or open repair is kept for complications
+question: 1, 2, 3, 4, 5
+answer: 6, 7
+
+== 22
+# Q: A 35-year-old woman with a history of Marfan syndrome presents for an annual CT scan follow- up now showing increasing aortic root dilation compared to the prior year. Her most current CT scan shows an isolated aortic root aneurysm with cross-sectional area/patient height ratio equal to 12. The most appropriate management is
+# ANSWER: aortic root replacement
+# other options: angiotensin receptor blocker / CT scan in six months / start a beta-blocker
+1: 12 40 15 | Tall wooden marionette with a crimson fan | Marfan syndrome
+2: 60 49 15 | Swollen pink bowls around the whale's base | Isolated aortic root aneurysm
+3: 88 44 11 | Calendar showing a bigger bubble each page | Root growing from one yearly scan to the next
+4: 30 15 17 | Scale: a round slice outweighs a height chart | Ratio of root cross-sectional area (cm²) to height (m)
+5: 19 46 6 | Unicorn-and-dragon tattoo on the wrist | A ratio of 12
+6: 10 84 12 | Goalkeeper shoved aside | Beta-blockers and ARBs slow growth but do not replace surgery past the threshold
+7: 80 92 11 | Hourglass tipped over, sand spilled | Waiting six months for another CT risks a dissection
+8: 42 63 15 | Franky sewing a new white root | Prophylactic aortic root replacement: a ratio above 10 is the indication
+question: 1, 2, 3, 4, 5
+answer: 8
+
+== 23
+# Q: A 61-year-old man presents to the emergency room with an acute onset of severe chest pain and a cool right arm. A CT scan shows an acute type A dissection extending to the iliac bifurcation with a large pericardial effusion with extravasation of contrast. The innominate artery arises from the false lumen. The patient is taken to the operating room for immediate operative repair. Upon exploration, the axillary artery appears dissected. The best management option is
+# ANSWER: femoral artery cannulation with DHCA and retrograde cerebral perfusion
+# other options: central aortic cannulation with deep hypothermic circulatory arrest (DHCA) and retrograde cerebral perfusion / left axillary artery cannulation with moderate hypothermic circulatory arrest and selective antegrade cerebral perfusion / right axillary artery cannulation with DHCA and retrograde cerebral perfusion
+1: 12 60 11 | Luffy lying with an icy right arm | Cool right arm
+2: 42 50 18 | Glass tank round the hotel filling with red | Large pericardial effusion with contrast leaking: tamponade
+3: 40 22 13 | Torn zip down the whale's front | Acute type A dissection
+4: 53 10 11 | Long-necked dinosaur leaving the false lumen | Innominate artery arising from the false lumen
+5: 12 32 9 | Axe under the flipper beside another torn zip | Dissected right axillary artery
+6: 62 75 17 | Chopper pushing a cannon in by the thigh bone | Femoral artery cannulation: quick to reach, gives arterial inflow
+7: 10 15 10 | Giant block of ice enclosing everything | Deep hypothermic circulatory arrest
+8: 70 20 13 | Cold water flowing back down a chimney to a head | Retrograde cerebral perfusion through the superior vena cava
+question: 1, 2, 3, 4, 5
+answer: 6, 7, 8
+
+== 24
+# Q: A 21-year-old woman is evaluated for a new heart murmur. On examination, she is tall and thin and has long fingers and a pectus excavatum. Echocardiography confirms moderate aortic regurgitation. Genetic testing is obtained, and the patient is positive for a mutation at 15q21. The best next step is
+# ANSWER: CT scan
+# other options: carotid duplex / CXR / pulmonary function testing
+1: 22 25 14 | Tall thin marionette with spidery fingers | Tall, thin young woman with long fingers
+2: 24 36 10 | Torn jeans with a unicorn-and-hand tattoo | Mutation at 15q21, the fibrillin-1 gene: Marfan syndrome
+3: 62 40 15 | Excavator digging a hollow in a treasure chest | Pectus excavatum
+4: 62 10 14 | Whale's sagging mouth dripping water back | Moderate aortic regurgitation
+5: 42 6 8 | Bat sending sound rings to the mouth | Echocardiography sees the root and the valve but not the whole aorta
+6: 82 55 13 | Carrot left lying aside | A carotid duplex does not answer the aortic question
+7: 38 72 18 | Cat slicing the orca-shaped loaf | CT scan of the whole aorta, chest and abdomen
+8: 66 82 12 | Chopper putting slices in the first album page | Baseline imaging finds any silent dilation or dissection
+question: 1, 2, 3, 4
+answer: 7, 8
+
+== 25
+# Q: A 21-year-old man with a history of asthma and eczema presents for evaluation and treatment of a 6 cm aortic root aneurysm. On physical examination, he is thin and 6'6" tall with long fingers, translucent skin, and a pectus excavatum. His facial features include wide-spaced eyes, and oral exam reveals a bifid uvula. In addition to the aortic root aneurysm, CT scan shows aneurysms of the infrarenal aorta, splenic artery, and left popliteal artery, with generalized arterial tortuosity throughout. This most likely describes a patient with
+# ANSWER: Loeys-Dietz syndrome
+# other options: Ehlers-Danlos syndrome / Marfan syndrome / Turner syndrome
+1: 11 66 10 | Plain marionette with straight strings | Marfan syndrome: tall build, long fingers and pectus
+2: 30 15 18 | Swollen bowls of salsa around the whale's base | 6 cm aortic root aneurysm
+3: 64 17 15 | Hammerhead eyes set wide apart | Hypertelorism (widely spaced eyes), a hallmark of Loeys-Dietz
+4: 78 26 6 | Forked snake tongue | Bifid uvula, a hallmark of Loeys-Dietz
+5: 45 45 12 | Glass-clear skin over pipes with pink bubbles | Translucent skin and aneurysms of many arteries
+6: 13 30 11 | Tortoise crawling on twisted pipes | Generalised arterial tortuosity, a hallmark of Loeys-Dietz
+7: 65 55 14 | Excavator digging a hollow in the chest | Pectus excavatum, shared with Marfan syndrome
+8: 85 88 13 | Sailor sneezing and scratching a red rash | Asthma and eczema, common in Loeys-Dietz
+question: 1, 2, 5, 7
+answer: 3, 4, 6
+
+== 26
+# Q: A 26-year-old man with a history of Marfan syndrome presents to the emergency room with an acute onset of stabbing chest pain. On physical exam, he has a stable blood pressure, is neurologically intact with no abdominal pain, and has equal, strong distal pulses. Cardiac auscultation reveals a grade II/VI diastolic murmur heard along the right sternal border. A CT scan demonstrates an acute type A aortic dissection with a 5.8 cm aortic root aneurysm and dilated ascending of 4.8 cm. The transverse arch measures 3.8 cm, and the dissection extends to the level of the iliac bifurcation.Echocardiology shows a trileaflet valve with eccentric mild- moderate aortic insufficiency. The most appropriate management for this patient is
+# ANSWER: ascending aortic replacement and hemi-arch replacement with valve-sparing aortic root replacement using the re-implantation technique
+# other options: ascending aortic replacement and hemi-arch replacement with valve-sparing aortic root replacement using the remodeling technique / supracoronary ascending aortic and hemi-arch replacement with aortic valve resuspension / supracoronary ascending aortic replacement and hemi-arch replacement with mechanical aortic valve replacement
+1: 12 35 13 | Tall marionette with a fan and a dagger | Young Marfan patient with stabbing chest pain
+2: 18 47 7 | Tattoo of a hand, a drop and a violin | 5.8 cm aortic root aneurysm
+3: 62 25 22 | Whale torn by a zip from front to tail | Acute type A dissection
+4: 40 18 8 | A few drops falling back from the mouth | Mild-to-moderate aortic regurgitation
+5: 58 77 11 | Three healthy clover leaves for the mouth | Trileaflet aortic valve
+6: 50 89 13 | Swollen salsa bowls trimmed round the base | In Marfan the whole root, sinuses and annulus, is abnormal and must be replaced
+7: 50 58 14 | David stitching the mouth inside a white tube | Reimplantation (David): the valve sits inside the graft, annulus fixed
+8: 11 68 10 | Scalloped tube set aside on the shelf | Remodelling leaves the annulus unsupported in Marfan patients
+question: 1, 2, 3, 4, 5
+answer: 6, 7
+
+== 27
+# Q: A 35-year-old man with a history of Marfan syndrome presents to the emergency department with a one-hour history of sudden onset back pain and left leg numbness. CT scan images are shown. The appropriate therapy is
+# ANSWER: endovascular stent graft
+# other options: anti-impulse therapy / descending aortic replacement / open fenestration
+1: 25 58 16 | Tall marionette with a fan, dagger in its back | Marfan patient with sudden back pain
+2: 34 66 9 | Grey leg pricked with pins and needles | Left leg numbness: malperfusion
+3: 15 90 13 | Cat slicing a long loaf | CT scan
+4: 17 34 10 | Lilac spray in the tail turning grey | Left leg losing its blood supply
+5: 85 15 10 | Flattened tunnel inside the whale | Collapsed true lumen
+6: 72 72 15 | Goalkeeper's pad falling short of the leg | Anti-impulse therapy alone does not reverse established malperfusion
+7: 63 87 14 | Franky holding up a window with a hole | Open fenestration does not close the entry tear
+8: 45 18 15 | Chopper pushing a sleeved coil into the rip | Stent graft over the entry tear restores flow in the true lumen
+question: 1, 2, 3, 4, 5
+answer: 8
+
+== 28
+# Q: A 67-year-old man undergoes coronary artery bypass grafting x3, with placement of the left internal mammary artery to the left anterior descending artery, the right internal mammary artery to a high obtuse marginal branch, and the right radial artery to the posterior descending artery. He is extubated 4 hours later, his CXR on the postoperative day 1 is shown (see image). His oxygen saturation on 2 L nasal prongs is 94%, and he complains of mild-to-moderate dyspnea when he ambulates. The best next step is
+# ANSWER: enhanced pulmonary care and toilet
+# other options: fiberoptic bronchoscopy / left hemi-diaphragm plication / ultrasound-guided drainage of left pleural effusion
+1: 58 37 12 | Old sailor walking slowly, a little breathless | Mild-to-moderate dyspnoea on walking after CABG
+2: 65 50 10 | Crown with cabbage leaves and lima vines | CABG using the internal thoracic arteries
+3: 52 62 9 | Left half of the deck floor raised and slack | Raised left hemidiaphragm
+4: 80 18 15 | Bull in a clear oxygen mask, monkey-cap tattoo | Oxygen saturation of 94% on nasal prongs
+5: 22 15 14 | Franky raising his big needle and thread | Diaphragm plication: kept for persistent paralysis after months
+6: 17 87 14 | Telescope with a lantern left in its box | Bronchoscopy: for a lobar collapse that does not clear
+7: 30 52 14 | Chopper clapping the sailor's back | Enhanced pulmonary care: physiotherapy, coughing, walking
+8: 85 36 9 | Paper party horn | Incentive spirometry
+question: 1, 2, 3, 4
+answer: 7, 8
+
+== 29
+# Q: A 73-year-old man with severe 3-vessel coronary artery disease with prior myocardial infarction and an ejection fraction of 45% with inferior dyskinesis is undergoing coronary artery bypass grafting (CABG). Transesophageal echocardiogram (TEE) shows severe functional mitral regurgitation. The best next step after revascularization is
+# ANSWER: chordal-sparing mitral valve replacement using a bioprosthesis
+# other options: mitral valve repair utilizing a partial semirigid annuloplasty ring / mitral valve replacement utilizing a mechanical prosthesis / repeat intra-operative TEE to re-access mitral regurgitation
+1: 52 88 13 | Old grey-bearded sailor on the table | 73-year-old man undergoing CABG
+2: 10 67 9 | Deer felled by an arrow at the door | Prior myocardial infarction
+3: 55 8 16 | Cabbage spread over three tarred spikes | Bypass grafts for three-vessel disease
+4: 55 27 15 | Mitre leaves parted, water gushing back | Severe functional mitral regurgitation
+5: 88 68 13 | Silver dancer stepping outward | Inferior dyskinesis
+6: 28 78 12 | Usopp offering a robot and a half ring | Mechanical valve: no advantage at 73; a partial ring misses the tethering
+7: 72 45 11 | Bouncer throwing out fewer than half the guests | Ejection fraction of 45%
+8: 52 52 15 | Franky placing a tissue box, strings kept | Chordal-sparing mitral valve replacement with a bioprosthesis
+question: 1, 2, 3, 4, 5, 7
+answer: 8
+
+== 30
+# Q: A 68-year-old man with 3-vessel coronary artery disease who is otherwise healthy is evaluated for coronary artery bypass grafting (CABG). He has normal left ventricular function and no significant valve disease. He is concerned about the morbidity associated with cardiopulmonary bypass and inquires about the potential for having an "off-pump" CABG (OPCAB). The principle advantage of OPCAB over on-pump CABG is that it has lower
+# ANSWER: incidence of blood transfusions
+# other options: overall hospital cost / peri-operative myocardial infarction rate / peri-operative stroke rate
+1: 10 64 10 | Old man biting his nails in worry | Patient worried about the morbidity of bypass
+2: 25 45 17 | Huge octopus gripping the beating hotel | Off-pump CABG
+3: 80 18 14 | Pump truck chained and padlocked | No bypass circuit: no haemodilution or platelet damage
+4: 15 15 12 | Bouncer throwing out a healthy share | Normal left ventricular function
+5: 16 83 6 | Lightning bolt by a lamp on the scale | Stroke: no clear difference in the trials
+6: 24 82 6 | Stag with an arrow on the scale | Perioperative infarction: no clear difference
+7: 33 84 6 | Full coin purse on the scale | Overall hospital costs are similar
+8: 88 54 12 | Sealed bag of red doughnuts on the drip stand | Fewer blood transfusions: the main proven advantage
+question: 1, 2, 3, 4
+answer: 8
+
+== 31
+# Q: A 55-year-old man with diabetes and a known history of a heart murmur and bicuspid aortic valve presents with angina on exertion. Evaluation includes an echocardiogram, which confirms a bicuspid valve with mild aortic regurgitation, no aortic stenosis, an aortic root diameter of 3.6 cm, and an ascending aorta diameter of 4.2 cm. Coronary angiography demonstrates three- vessel coronary artery disease. A CT angiogram of the chest confirms the diameters of the aortic root and ascending aorta, without evidence of other aortic pathology. The best next treatment strategy is
+# ANSWER: CABG with arterial grafts
+# other options: coronary artery bypass grafting (CABG) and replacement of the ascending aorta / multivessel coronary artery stenting / valve-sparing aortic root replacement and CABG
+1: 20 22 14 | Usopp climbing steep stairs with a stone angel | Angina on exertion
+2: 58 15 15 | Bicycle wedged in the whale's mouth | Bicuspid aortic valve
+3: 41 26 5 | A few drops falling back from the mouth | Mild aortic regurgitation, no stenosis
+4: 68 31 11 | Tailor's tape with a cap-drop-dragon tattoo | Ascending aorta of 4.2 cm
+5: 50 75 15 | Green crown with three tar-clogged spikes | Three-vessel coronary disease in a diabetic
+6: 72 47 14 | Dust cover draped over the whale | Ascending aorta replaced only from 4.5 cm: at 4.2 cm it is watched
+7: 50 58 13 | Sanji laying living vines and a silver antenna | CABG with arterial grafts alone, for the best long-term patency
+8: 12 62 10 | Basket of cabbage left aside | No vein grafts today
+question: 1, 2, 3, 4, 5
+answer: 6, 7
+
+== 32
+# Q: A 65-year-old man who presented with a cold left leg and abdominal pain undergoes a frozen elephant trunk with antegrade thoracic endovascular aortic repair (TEVAR) deployment for a Type A dissection with mid-arch intimal defect. After completion, he continues to be acidotic despite satisfactory hemodynamics on low-dose inotropes, adequate filling pressures, good left and right ventricular function by echocardiogram, and pulses in both femoral arteries. The best next step is
+# ANSWER: obtain visceral vessel imaging by angiogram or intravascular ultrasound
+# other options: initiate hemofiltration to clear the acidosis / perform fasciotomy on the left leg / volume resuscitation and bicarbonate until acidosis is corrected
+1: 12 20 11 | Grey elephant trunk with a metal spring | Frozen elephant trunk with TEVAR for a type A dissection
+2: 50 28 7 | Strong pulse light blinking on the red pipe | Pulses in both femoral arteries
+3: 88 70 13 | Marionette holding its belly, icicles on a leg | Abdominal pain and a cold left leg before surgery
+4: 57 66 8 | Zoro squeezing a sour lemon | Persistent acidosis after the repair
+5: 85 92 9 | Sieve set aside on the floor | Haemofiltration treats the number, not the cause
+6: 22 48 14 | Luffy spraying purple dye, camera flashing | Angiography of the visceral vessels
+7: 52 48 9 | Tiny bat swimming inside the pipe | Intravascular ultrasound
+8: 48 85 18 | Grey spaghetti that the water never reaches | Mesenteric malperfusion: the gut dies silently
+question: 1, 2, 3, 4
+answer: 6, 7, 8
+
+== 33
+# Q: In maintaining aerobic arrest for myocardial protection, the delivery of oxygen for blood cardioplegia is most determined by
+# ANSWER: the dissolved oxygen content in blood cardioplegia
+# other options: a rightward shift in the oxygen dissociation curve / the hematocrit of the blood cardioplegia / the pressure of blood cardioplegia delivery
+1: 38 77 15 | Red doughnuts clutching bubbles in iced water | Cold blood: haemoglobin holds its oxygen tightly (curve shifts left)
+2: 72 35 15 | Stopped fans in shining handcuffs | Arrested heart
+3: 27 30 10 | Aerobics trainer frozen in mid-move | Aerobic arrest for myocardial protection
+4: 92 25 8 | Frosted thermometer, red column low | Hypothermia
+5: 18 55 13 | Bull in an oxygen mask breathing into the bucket | High oxygen tension raises the dissolved oxygen
+6: 47 32 10 | Delivery boy carrying a fizzing bottle | Oxygen dissolved in the cardioplegia, more soluble in cold fluid
+7: 52 52 10 | Free silver bubbles drifting onto the fans | Dissolved oxygen diffuses freely into the arrested muscle
+8: 74 57 9 | Pressure pump left aside | Delivery pressure matters less than the dissolved fraction
+question: 2, 3, 4
+answer: 6, 7
+
+== 34
+# Q: An 87-year-old man with diabetes and obstructive pulmonary disease underwent 3-vessel coronary artery bypass grafting (CABG) 15 years ago and now presents with congestive heart failure without angina. An echocardiogram demonstrates an ejection fraction of 25% with moderate-to-severe mitral regurgitation. The right ventricle is also enlarged and hypocontractile. Coronary angiography shows a patent internal mammary artery graft to the left anterior descending artery (LAD), with occluded vein grafts to the right coronary artery and obtuse marginal. There is an extensive network of collateral vessels from the LAD to the posterior descending artery and a tiny obtuse marginal branch. The best next step in the management of this patient is
+# ANSWER: optimal medical therapy with beta-blockers and angiotensin-converting enzyme inhibitors
+# other options: cardiac MRI / re-operative CABG and placement of mitral annuloplasty ring / re-operative CABG and placement of permanent left ventricular lead
+1: 25 53 14 | Yellow taxis jammed around the hotel | Congestive heart failure
+2: 78 66 15 | Ancient sailor, stone crumbling off his chest | 87-year-old with heart failure but no angina
+3: 18 33 11 | Swollen, limp blue room | Enlarged, failing right ventricle
+4: 31 32 7 | Mitre pouring water backwards | Moderate-to-severe mitral regurgitation
+5: 45 35 9 | Bouncer with a dragon-and-five tattoo | Ejection fraction of 25%
+6: 30 13 14 | Living lima vine on Luffy's slide | Patent LIMA to the LAD, its collaterals filling the rest of the heart
+7: 87 31 12 | Old stern padlocked, paint peeling | A redo sternotomy carries a very high risk at 87
+8: 47 72 17 | Chopper handing over a goalie pad and a racket | Optimal medical therapy with a beta-blocker and an ACE inhibitor
+question: 1, 2, 3, 4, 5, 6
+answer: 8
+
+== 35
+# Q: A 43-year-old man who is otherwise healthy presents with complaints of chest tightness and feeling faint with exercise, which have been progressive over a 2 month period. An ECG shows right bundle branch block and Q-waves in the inferior leads. Echocardiography demonstrates posterior wall hypokinesis with an ejection fraction of 45%. A nuclear exercise study was stopped when he developed similar symptoms, and imaging was consistent with reversible posterior wall ischemia. A coronary angiogram showed the left coronary circulation to be normal. Attempts at engaging the right coronary orifice are unsuccessful. An image from the CT angiogram demonstrating the origin of the right coronary artery (RCA) is shown (see image). The best treatment option for this patient is
+# ANSWER: surgical unroofing of the proximal RCA and orifice
+# other options: percutaneous stenting of the proximal RCA / right internal thoracic artery graft to the mid RCA / saphenous vein graft to the mid RCA and ligation of the proximal RCA
+1: 75 87 14 | Luffy fainted on a red velvet sofa | Chest tightness and faintness with exercise
+2: 87 56 9 | Treadmill on the lawn | Exercise study stopped by symptoms: reversible ischaemia
+3: 25 86 16 | Cat slicing a rainbow loaf | CT angiogram of the right coronary origin
+4: 47 54 15 | Rainbow rising from the left bowl | Right coronary artery arising from the left sinus
+5: 78 42 8 | Green dollar pipe beside the whale | Pulmonary artery: the right coronary runs between it and the aorta
+6: 35 46 13 | Narrow slit mouth into a tunnel in the wall | Slit-like orifice and intramural segment, squeezed shut during exercise
+7: 72 71 15 | Spring and chain swept off the table | A stent does not open the segment; a graft competes with native flow
+8: 30 27 17 | Franky lifting the roof off the tunnel | Surgical unroofing of the intramural course and orifice
+question: 1, 2, 3, 4, 5, 6
+answer: 8
+
+== 36
+# Q: The del Nido cardioplegia has been used extensively in congenital heart surgery, but more recently it has gained widespread use for adult cardiac surgery. In addition to a longer period of time between doses, evidence indicates that the principle advantage of del Nido cardioplegia compared to standard blood cardioplegia is a lower
+# ANSWER: requirement for defibrillation
+# other options: incidence of peri-operative myocardial infarction / requirement for inotropic support / requirement for peri-operative blood transfusion
+1: 55 12 13 | Bird's nest tipping a bucket of iced bananas | Del Nido cardioplegia, given as one big dose
+2: 85 27 10 | Baby's cradle hanging beside the nest | Designed for children's hearts, now widely used in adults
+3: 75 7 9 | Bright white magnesium flame | Magnesium limits calcium entry
+4: 24 65 6 | Dentist's syringe stuck in the wall | Lidocaine stabilises the cell membrane
+5: 15 12 10 | Tree clock silent long between ticks | A single dose protects for about an hour or more
+6: 60 62 18 | Big fans starting to turn by themselves | The heart more often returns to an organised rhythm by itself
+7: 78 88 13 | Jumper cables left coiled | Lower need for defibrillation after the cross-clamp is removed
+8: 20 27 14 | Balanced scale: a stag and red doughnuts | Similar rates of infarction and transfusion
+question: 1, 2, 5
+answer: 6, 7
+
+== 37
+# Q: A 45-year-old man with insulin-dependent diabetes mellitus and a creatinine of 3 mg/dL is referred for coronary artery bypass grafting. Coronary angiography demonstrates a 90% stenosis of the proximal left anterior descending (LAD) coronary artery and a 65% stenosis of the proximal right coronary artery (RCA). His left ventricular ejection fraction is 40%. During his clinic visit, he tells you that he is concerned about both the possibility of complications with a sternal incision and his long-term survival following surgery because he has diabetes. The best conduit options for revascularization in this patient are
+# ANSWER: bilateral skeletonized internal mammary arteries to the LAD and RCA
+# other options: left internal mammary artery to the LAD and a gastroepiploic artery to the RCA / left internal mammary artery to the LAD and reversed saphenous vein graft to the RCA / left internal mammary artery to the LAD and a radial artery to the RCA
+1: 12 68 14 | Worried man with an insulin pen on sugar | Insulin-dependent diabetic who fears sternal complications
+2: 27 92 10 | Two withered red beans | Kidney failure, creatinine of 3 mg/dL
+3: 60 53 11 | Luffy on his slide, monkey-whistle tattoo | 90% LAD stenosis
+4: 82 18 10 | Rainbow half clogged with tar | 65% right coronary stenosis
+5: 68 86 10 | Silver antenna left lying aside | Radial artery spared for a possible dialysis fistula
+6: 42 22 20 | Brook stripping both lima vines bare | Bilateral skeletonised internal mammary arteries to the LAD and RCA
+7: 82 58 12 | Healthy green stern of the ship | Skeletonising keeps the sternal blood supply: less deep sternal infection
+8: 92 66 6 | Candle burning long and steady | Two mammary arteries give better long-term survival
+question: 1, 2, 3, 4
+answer: 6
+
+== 38
+# Q: A 50-year-old man presents with progressive symptoms of shortness of breath, dyspnea on exertion, fatigue, and malaise. He has a previous history of a transmural myocardial infarction and stent placements to the left anterior descending and circumflex coronary arteries. His transthoracic echocardiogram demonstrates an ejection fraction of 25%, a velocity across the aortic valve of 2.6 m/s and a mean transvalvular gradient of 24 mmHg. The aortic valve is calcified, but an aortic valve area cannot be calculated. The best next diagnostic study in the evaluation of this patient is
+# ANSWER: dobutamine stress echocardiography
+# other options: dipyridamole-thallium stress testing / exercise stress ECG testing / transesophageal echocardiography
+1: 15 52 11 | Deer felled by an arrow at the door | Previous transmural myocardial infarction
+2: 50 22 16 | Whale's mouth turned to grey stone, a slit | Calcified aortic valve
+3: 70 23 6 | Measuring tape slipping off the mouth | Valve area that cannot be calculated
+4: 85 82 11 | Thin trickle down a low, gentle slope | Mean gradient 24 mmHg, velocity 2.6 m/s: low-flow, low-gradient
+5: 70 42 10 | Bouncer ejecting only a quarter of the guests | Ejection fraction of 25%
+6: 30 66 16 | Doberman straining to drive the weak fan | Low-dose dobutamine raises the flow and shows contractile reserve
+7: 15 20 11 | Bat aiming sound rings at the stone mouth | Echo watches whether the valve area opens up
+8: 56 90 20 | Two stones: one crumbling, one solid | Pseudo-severe stenosis opens up; truly severe stays small
+question: 1, 2, 3, 4, 5
+answer: 6, 7
+
+== 39
+# Q: A 60-year-old woman undergoes evaluation for stable angina and dyspnea with exertion. Work- up reveals an ejection fraction of 45% with severe, ischemic mitral regurgitation and multi- vessel coronary artery disease. Compared to coronary artery bypass alone, coronary artery bypass and mitral valve replacement are associated with
+# ANSWER: superior freedom from heart failure at 2 years
+# other options: superior left ventricular remodeling at 1 year / superior peri-operative mortality rate / superior survival rate at 2 years
+1: 30 10 8 | Left hotel's mitre still gushing water | Severe ischaemic mitral regurgitation, CABG alone
+2: 66 17 8 | Tissue box set on the right hotel's crown | CABG with mitral valve replacement
+3: 50 35 7 | Calendar with a green dragon | At two years
+4: 73 44 7 | Candles burning equally in both hotels | Survival at two years is not better
+5: 69 66 6 | One small coffin at each hotel | Early mortality is not lower
+6: 30 76 8 | Engine rooms the same size in both | Left ventricular remodelling at one year is not better
+7: 8 62 10 | Taxis jammed around the left hotel | Regurgitation left alone keeps driving congestion and readmissions
+8: 82 7 10 | White bird flying free from an open cage | Better freedom from heart failure at two years
+question: 1, 2, 3
+answer: 7, 8
+
+== 40
+# Q: 70-year-old man with a history of previous aortic valve replacement for bicuspid aortic stenosis 10 years ago now presents to you for a rapidly enlarging ascending and arch aneurysm and moderate aortic regurgitation from a paravalvular leak. You take him to the operating room to perform a redo sternotomy, ascending aorta, and arch replacement. You place percutaneous femoral artery and venous lines and start the redo sternotomy. As you enter the posterior table of the sternum, there is a sudden gush of bright, red bleeding, and the patient becomes acutely hypotensive. The best next step is
+# ANSWER: initiate cardiopulmonary bypass (CPB) to deep hypothermia, then complete the sternotomy
+# other options: complete the sternotomy to repair the source of bleeding / initiate CPB, repair the bleeding source, then complete the sternotomy / suture repair the bleeding source, then complete the sternotomy
+1: 42 38 16 | Pink gum bubble swelling up against the stern | Large ascending and arch aneurysm under the sternum
+2: 50 78 12 | Brass cannons in red pipes by the thigh bone | Femoral lines placed before a redo sternotomy over an aneurysm
+3: 75 15 15 | Zoro sawing through the old stern | Redo sternotomy
+4: 55 25 9 | Bright red fountain from under the wood | Sudden bright bleeding: the aneurysm has been entered
+5: 85 89 10 | Gauge needle sinking into the blue | Acute hypotension
+6: 22 15 12 | Chopper signalling Zoro to wait | Opening further or repairing the hole first lets the tear widen
+7: 18 74 16 | Pump truck roaring, feeding the cannons | Bypass through the femoral lines; suckers return the shed blood
+8: 90 50 9 | Frosted thermometer sinking | Deep hypothermia, then complete the sternotomy
+question: 1, 2, 3, 4, 5
+answer: 7, 8

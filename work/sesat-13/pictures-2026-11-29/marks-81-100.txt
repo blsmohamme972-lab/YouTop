@@ -1,0 +1,293 @@
+book: sesat-13
+# Per circle:  <number>: x y r | what is in the picture | what it stands for   (English only)
+# The '#' lines under a circle are the sentences spoken over it (S story, E explanation); delete them or leave them.
+
+== 81
+# Q: A 35-year-old man presents with increased fatigue and shortness of breath. A holosystolic murmur is appreciated on examination with a follow-up transthoracic echocardiogram demonstrating P2 prolapse with an anteriorly directed jet and severe mitral regurgitation. He undergoes a mitral valve repair with neochords to the posterior leaflet and a complete annuloplasty ring. While weaning off cardiopulmonary bypass, there is significant left ventricular distension. The most likely cause is
+# ANSWER: entrapment of the non-coronary cusp of aortic valve
+# other options: air in the right coronary artery / atrioventricular rupture / injury to the circumflex coronary artery
+1: 10 70 12 | Tired young man yawning by the door | Young man with fatigue and dyspnea from severe mitral regurgitation
+2: 20 42 13 | Bulging mitre with a scallop shell | P2 prolapse of the posterior mitral leaflet
+3: 25 66 12 | New harp strings and brass collar on the mitre | Repair with neochords to the posterior leaflet and a complete annuloplasty ring
+4: 52 76 16 | Green pump truck with its hose | Weaning off cardiopulmonary bypass
+5: 85 32 20 | Red room swelling around its big fan | Left ventricular distension on weaning
+6: 52 44 17 | Orca's open mouth, water pouring back | Acute aortic regurgitation: the aortic valve lies beside the anterior mitral annulus
+7: 60 53 7 | Brass ring stitch caught in the orca's back lip | A mitral ring stitch has caught the non-coronary cusp of the aortic valve
+8: 88 88 10 | Rainbow soap bubble set aside | Air in the right coronary artery affects the right ventricle
+question: 2, 3, 4, 5
+answer: 7
+
+== 82
+# Q: A 40-year-old woman with a mechanical mitral valve secondary to rheumatic heart disease presents with nausea and vomiting. Serology demonstrates elevated hCG levels. Her baseline warfarin dose is 5 mg/day. She is currently in her second trimester. The best next approach in managing her anticoagulation for the rest of her pregnancy is
+# ANSWER: warfarin to achieve a therapeutic INR
+# other options: aspirin and clopidogrel / novel oral anticoagulant / unfractionated heparin
+1: 50 9 10 | Glowing middle moon of three | Second trimester of pregnancy
+2: 17 45 14 | Pregnant woman with a basin and two-line test | Pregnant woman with nausea, vomiting and raised hCG
+3: 58 38 14 | Steel robot with crimson beads in the mitre door | Mechanical mitral valve: highest risk of thrombosis in pregnancy
+4: 38 58 11 | Small grey rat with a hamsa tattoo, nibbling | Warfarin at 5 mg a day or less: low embryopathy risk, protects the mother best
+5: 92 37 9 | Dart in the bullseye | Warfarin kept to a therapeutic INR through the second and third trimesters
+6: 28 80 10 | White rabbit sent away | Heparin alone protects the valve less well
+7: 63 82 13 | Snake, clogs and pill box set aside | Antiplatelets are not enough; novel oral anticoagulants are contraindicated
+question: 1, 2, 3
+answer: 4, 5
+
+== 83
+# Q: A 23-year-old man with hypertension and lower extremity claudication is discovered to have a post-ductal aortic coarctation. On imaging, he is noted to have a discrete stenosis at the aortic isthmus with a mean gradient of 40 mmHg. There is rib notching and extensive arterial collaterals around the coarctation segment. The best treatment option is
+# ANSWER: transcatheter intravascular stent placement of the coarctation segment
+# other options: optimal antihypertensive medical management / surgical resection of the coarctation segment with end-to-end reconstruction / transcatheter intravascular balloon angioplasty of the coarctation segment
+1: 22 88 11 | Old Emperor Claudius limping by a young man | Young adult with hypertension and leg claudication
+2: 14 37 12 | Ribs on the wall with bite marks | Rib notching
+3: 60 6 9 | Gauge with its needle in the red | Mean gradient of 40 mmHg across the coarctation
+4: 30 47 9 | Rope choking the orca's waist past a bridge | Discrete post-ductal coarctation at the aortic isthmus
+5: 27 22 8 | Green vines winding round the waist | Extensive arterial collaterals around the coarctation
+6: 52 40 13 | Franky pushing a silver Slinky through the rope | Transcatheter stent: holds the segment open, the best treatment in this adult
+7: 92 70 7 | Pink balloon sent away | Balloon angioplasty alone: more recoil, restenosis and aortic wall injury in adults
+8: 87 90 9 | Saw set aside | Resection with end-to-end repair is the classic operation in children
+question: 1, 2, 3, 4, 5
+answer: 6
+
+== 84
+# Q: A 72-year-old man with an ejection fraction of 25% has had an implantable cardiac defibrillator (ICD) for 15 years and recently underwent a second generator exchange for end-of-life battery. He was not pacer-dependent and had an underlying sinus rhythm. One month after the exchange, redness along the incision line developed with serous drainage. This was treated with cephalexin 500 mg twice per day, but now the generator itself is exposed. Given the duration of the lead in this patient, the best treatment strategy is
+# ANSWER: remove both the ICD and existing lead and later place a new ICD and lead system on the contralateral side
+# other options: irrigate the pocket with antibiotics and place a new generator / reclose the wound and continue long-term antibiotics / remove the ICD generator and place a new automated ICD and lead system on the contralateral side
+1: 17 18 14 | Old bodyguard in navy suit, 15 years on duty | ICD in place for 15 years, leads in the veins all that time
+2: 12 47 12 | Bouncer with dragon and hamsa tattoo | Ejection fraction of 25%
+3: 22 20 6 | Torn pocket with the box poking out | Pocket infection with an exposed, eroded generator
+4: 52 93 6 | Broken pencil on the floor | Oral antibiotics have failed
+5: 60 30 18 | Franky pulling the box and all its grape wires | Erosion infects the whole system: remove the generator and all the leads
+6: 30 87 9 | Needle and thread set aside | Reclosing the wound with long-term antibiotics fails
+7: 75 87 8 | Lone gold box set aside | Changing only the generator gives a high rate of relapse and lead endocarditis
+8: 88 27 11 | New bodyguard waiting by an hourglass | A new device later, on the opposite side, after the infection is treated
+question: 1, 3, 4
+answer: 5, 8
+
+== 85
+# Q: A 35-year-old man presents with progressive dyspnea on exertion with exercise. He is a triathlete and has been active for years. He relates the unexplained deaths of his father and a cousin at early age, presumably due to coronary artery disease. A transthoracic echocardiogram reveals hypertrophic cardiomyopathy with a septal dimension of 2.1 cm and mild systolic motion of the anterior leaflet of the mitral valve with moderate mitral regurgitation. His resting left ventricle outflow tract gradient is measured at 40 mmHg, but with provocation it rises to 80 mmHg. Cardiac catheterization reveals no coronary artery disease. In addition to septal myectomy, the best management of this patient is
+# ANSWER: implantable cardiac defibrillator placement
+# other options: mitral valve replacement with a bioprosthetic valve / mitral valve replacement with a mechanical valve / mitral valve ring annuloplasty
+1: 9 58 11 | Panting triathlete by a buzzing wasp nest | Athlete with exertional dyspnea; gradient 40 mmHg rising to 80 on provocation
+2: 28 8 16 | Two coffins with an old family photo | Sudden death in his father and a cousin: a major risk factor in HCM
+3: 45 30 22 | Bodybuilder bulging out of the wall | Hypertrophic cardiomyopathy with a 2.1 cm septum
+4: 65 82 15 | Uncle Sam pulling the mitre's front leaf | Systolic anterior motion of the mitral leaflet with moderate regurgitation
+5: 80 45 14 | Usopp chiselling the thick wall | Septal myectomy relieves the obstruction and usually abolishes SAM and its MR
+6: 12 93 9 | Robot lying aside | No mitral valve replacement is needed after myectomy
+7: 71 95 7 | Brass ring lying aside | No mitral ring annuloplasty is needed after myectomy
+8: 38 60 15 | Broad bodyguard in navy suit, palm out | ICD as well: relieving the obstruction does not remove the arrhythmia risk
+question: 1, 2, 3, 4
+answer: 8
+
+== 86
+# Q: A 65-year-old man with extensive history of coronary artery disease who underwent coronary artery revascularization 3 months ago complains of mild exertional dyspnea with mild leg swelling. Prior to discharge his ECG showed normal sinus rhythem, Q waves in the inferior leads, and a QRS of 115 msec. By echocardiography, his ejection fraction is 30% with moderate mitral and tricuspid valve regurgitation. The best next step in management is
+# ANSWER: implantable cardiac defibrillator implantation
+# other options: biventricular pacing / transcatheter mitral valve clip repair / ventricular assist device implantation
+1: 70 28 13 | Swollen-ankled man slowly climbing stairs | Mild symptoms three months after revascularisation
+2: 90 23 6 | Empty hourglass | The 90-day wait after CABG has passed
+3: 50 10 15 | Cabbage leaves on the green crown | Coronary artery bypass grafting three months ago
+4: 30 94 15 | Long queue on the lower floor | Old inferior infarction
+5: 10 57 10 | Bouncer with a fox and whistle tattoo | Ejection fraction of 30%: risk of sudden death stays high
+6: 37 32 9 | Drummers sent away | QRS only 115 ms without LBBB: biventricular pacing is not indicated
+7: 84 60 12 | Trembling Pinocchio carrying ammunition | Risk of sudden death stays high
+8: 46 55 16 | Broad bodyguard catching the ammunition | Implantable cardioverter-defibrillator for primary prevention
+question: 1, 2, 3, 4, 5
+answer: 8
+
+== 87
+# Q: A 17-year-old woman is evaluated for Marfan syndrome (MFS). This diagnosis is best confirmed with a
+# ANSWER: family history of MFS and an aortic root diameter of 4.5 cm (Z-score = 3.5)
+# other options: bifid uvula and blue/gray appearance of the whites of the eyes / pectus excavatum and an aortic root aneurysm of 5.5 cm / positive genetic test for FBN-1 gene
+1: 50 45 10 | Young marionette with a school bag | 17-year-old woman evaluated for Marfan syndrome
+2: 29 47 10 | Her mother marionette on the same tree | Family history: an affected parent
+3: 57 64 12 | Swelling red sauce jar, cap-dot-five tattoo | Dilated aortic root of 4.5 cm
+4: 80 64 12 | Zebra measuring the jar with a tape | Z-score of 3.5: 3 or more under 20 meets the revised Ghent criteria
+5: 22 84 10 | Twisted bead ladder set aside | A positive FBN1 test alone is not enough
+6: 36 87 7 | Split bell set aside | A bifid uvula points to Loeys-Dietz syndrome
+7: 67 84 12 | Little digger set aside | Pectus excavatum adds only one or two points to the systemic score
+question: 1
+answer: 2, 3, 4
+
+== 88
+# Q: A 68-year-old man with hypercholesterolemia and hypertension presents for evaluation after he was found to have a systolic murmur. A transthoracic echocardiogram demonstrates aortic stenosis with trileaflet aortic valve with reduced mobility and the following: Vmax. 3.6 m/s Aortic valve area. 1.2 cm² Mean gradient. 34 mmHg Left ventricular ejection fraction. 55% The patient is asymptomatic with good exercise tolerance. He has no other major morbidities.Based on the information provided, the best next step for management of this patient's aortic valve disease is
+# ANSWER: repeat transthoracic echocardiogram in 12-18 months
+# other options: exercise stress echocardiogram / percutaneous valve replacement / pre-operative coronary angiography
+1: 52 68 18 | Happy jogger running | Asymptomatic man with good exercise tolerance
+2: 65 13 10 | Grey stone half narrowing the orca's mouth | Moderate aortic stenosis: 3.6 m/s, 1.2 cm², mean gradient 34 mmHg
+3: 88 42 11 | Bouncer throwing many guests out | Normal ejection fraction
+4: 26 48 7 | Treadmill set aside | An exercise test is for apparently asymptomatic severe stenosis, not moderate
+5: 33 47 5 | Folded dentures set aside | Valve replacement is for severe symptomatic stenosis or a falling EF
+6: 30 65 8 | Photographer set aside | Coronary angiography only before a planned valve operation
+7: 40 32 12 | Bat sleeping upside down | No intervention now: repeat the echo
+8: 42 10 13 | Calendar pages: unicorn-dragon, unicorn-violin | Repeat the echo in 12 to 18 months
+question: 1, 2, 3
+answer: 7, 8
+
+== 89
+# Q: A 68-year-old man is undergoing routine coronary artery bypass grafting (CABG) for typical angina. He denied any symptoms of congestive heart failure pre-operatively. A transesophageal echocardiogram at the time of surgery demonstrates moderate aortic regurgitation, trileaflet aortic valve, and ejection fraction of 45%. The best management of his aortic insufficiency is CABG with
+# ANSWER: aortic valve replacement
+# other options: antegrade and retrograde cardioplegia / delayed percutaneous valve replacement / serial echocardiograms intervening when aortic regurgitation is severe
+1: 22 77 15 | Old man with a stone angel on his chest | Patient undergoing CABG for typical angina
+2: 78 45 14 | Sanji laying cabbage on the green crown | Coronary artery bypass grafting
+3: 32 58 9 | Water from the half-open mouth, half-full bucket | Moderate aortic regurgitation found during CABG
+4: 47 40 13 | Franky fitting new dentures in the orca's mouth | Aortic valve replacement at the same operation
+5: 86 71 8 | Folded dentures set aside | Delayed transcatheter replacement works poorly for a non-calcified valve
+6: 55 89 13 | Bat sleeping under the calendar | Serial echoes only postpone a harder redo operation
+question: 1, 2, 3
+answer: 4
+
+== 90
+# Q: An 80-year-old woman presents for evaluation of severe symptomatic aortic stenosis. She is at intermediate risk due to the presence of mild lung disease from smoking in the past and frailty based on the 5-meter walk test. She and her family have questions regarding which approach would be best for her in regards to postoperative outcomes and potential complications. In comparison to surgical valve replacement, transcatheter aortic valve replacement has a higher rate of
+# ANSWER: significant perivalvular leak
+# other options: acute kidney injury / major life-threatening bleeding / postoperative atrial fibrillation
+1: 12 58 12 | Frail old woman leaning on a thin cane | 80-year-old intermediate-risk patient with severe symptomatic aortic stenosis
+2: 40 45 8 | Grey stone narrowing the orca's mouth | Severe aortic stenosis with a calcified annulus
+3: 42 32 17 | Folded dentures leaking round their edges | Transcatheter valve, pressed not sewn: higher rate of significant paravalvular leak
+4: 85 47 10 | Hand-sewn dentures, tight | Surgical valve: sewn in, so no gap around its edge
+5: 73 58 7 | Bowl of red kidney beans | Surgery has a higher rate of acute kidney injury
+6: 90 36 7 | Dripping red tap | Surgery has a higher rate of major bleeding
+7: 88 65 8 | Trembling Pinocchio | Surgery has a higher rate of new atrial fibrillation
+question: 1, 2
+answer: 3
+
+== 91
+# Q: A 72-year-old man with stable angina is found to have triple-vessel coronary artery disease and is referred to you for coronary artery bypass grafting (CABG). In addition to his atherosclerotic disease, his cardiac catheterization shows a 1.0 cm proximal circumflex artery aneurysm. The best next step in the management of this patient is
+# ANSWER: CABG with no intervention on the aneurysm
+# other options: CABG followed by stenting of the aneurysm using a covered stent / CABG with ligation of the circumflex artery proximal and distal to the aneurysm / percutaneous transluminal coronary angioplasty of all three vessels with covered stenting of the coronary aneurysm
+1: 47 25 9 | Old man resting with a stone angel on his chest | Stable angina, referred for CABG
+2: 50 82 22 | Black tar on the green crown's spikes | Three-vessel coronary artery disease
+3: 20 25 12 | Acrobat wrapped round a spike | The circumflex artery
+4: 44 63 5 | Small pink gum bubble at a spike's base | Small 1.0 cm proximal circumflex aneurysm: rarely ruptures
+5: 22 70 12 | Sanji laying cabbage on the spikes | CABG: grafts beyond the aneurysm restore flow to the territory
+6: 80 58 12 | Franky's saw | Ligating the aneurysm adds risk without proven benefit
+7: 88 26 9 | Slinky and two ribbons tossed aside | A covered stent or ligation adds risk without proven benefit
+8: 58 50 10 | Usopp's open palm stopping the saw | CABG with no intervention on the aneurysm
+question: 1, 2, 3, 4
+answer: 5, 8
+
+== 92
+# Q: A 50-year-old man with an acute complicated type B (IIIa) aortic dissection is treated with thoracic endovascular aortic repair (TEVAR). Two days after successful deployment of the TEVAR stent graft, he develops sudden, severe chest pain radiating to his neck. Computed tomography angiogram confirms the diagnosis of a retrograde type A dissection in the ascending aorta with flow into both the true and false lumens. The best next step is
+# ANSWER: ascending aorta and total arch replacement to the TEVAR stent graft
+# other options: anti-impulse infusion therapy with repeat imaging in 24 hours / ascending aorta and hemiarch replacement / proximal TEVAR coverage over new entry tear to zone II
+1: 92 22 7 | Calendar with a green dragon on the mast | Two days after TEVAR
+2: 18 22 12 | Long silver sleeve in the orca's back | TEVAR stent graft for a complicated type B dissection
+3: 87 62 14 | Man clutching his neck, a dagger at it | Sudden severe chest pain radiating to the neck
+4: 67 25 13 | Torn rising neck with two purple channels | Retrograde type A dissection: the tear climbs back from the stent graft's top
+5: 44 26 18 | Franky sewing a new white arch and neck | Replace the ascending aorta and the whole arch
+6: 30 30 7 | White cloth joined straight to the silver sleeve | Total arch graft joined to the stent graft removes the entry tear
+7: 40 85 10 | Crescent patch sent away | A hemi-arch leaves torn arch between new graft and stent graft
+8: 63 85 7 | Goalkeeper sent away | Medical therapy alone: high risk of rupture and tamponade
+question: 1, 2, 3, 4
+answer: 5, 6
+
+== 93
+# Q: A 28-year-old man with repaired Tetralogy of Fallot at age 5 had regular follow up for 5 years and was then lost to follow-up when his family moved. He is admitted to a community hospital with adult cardiac surgery capability following an episode of non-sustained ventricular tachycardia. His operative report from age 5 is not available. Examination reveals elevated jugular pulse-wave, crescendo-decrescendo murmur heard best at the left sternal border, and a right ventricular heave. A transthoracic echocardiogram reveals a mean gradient of 54 mmHg, dilated pulmonic annulus, and severe pulmonary regurgitation. The next best step is
+# ANSWER: refer to a center with congenital cardiac expertise
+# other options: consult electrophysiology / obtain a cardiac MRI / perform a pulmonary valve replacement with a mechanical valve
+1: 25 55 11 | Blue-lipped young man squatting in a boat | Adult with repaired tetralogy of Fallot, lost to follow-up
+2: 30 87 15 | Old four-log raft, patched long ago | Tetralogy of Fallot repaired in childhood
+3: 35 64 9 | Torn sea chart and an empty folder | His operative notes are missing
+4: 34 22 8 | Clamp half squeezing the blue door | Residual pulmonary stenosis
+5: 43 30 8 | Stretched brass collar, water gurgling back | Severe pulmonary regurgitation
+6: 61 21 7 | Racing tachometer needle | Ventricular arrhythmia
+7: 9 32 8 | Magnet and robot thrown aside | MRI or EP consult alone does not provide this care; a mechanical valve is a poor choice
+8: 88 15 10 | Lighthouse full of expert surgeons | Refer to a centre with adult congenital heart expertise
+question: 1, 2, 3, 4, 5, 6
+answer: 8
+
+== 94
+# Q: A 22-year-old woman underwent complete Tetralogy of Fallot repair as a neonate with preservation of the pulmonic valve (PV). Other medical history includes asthma and she was a tobacco smoker for 15 pack-years. Since age 14, she has had a transthoracic echocardiogram (TTE) every 3 years with the finding of mild-to-moderate pulmonary stenosis. She presents now complaining of shortness of breath walking short distances. Examination reveals elevated jugular pulse-wave, crescendo-decrescendo murmur heard best at the left sternal border, and a right ventricular heave. On TTE, her PV gradient is estimated as 52 mmHg. The best next step is
+# ANSWER: cardiac MRI
+# other options: pulmonic balloon valvuloplasty / right heart catheterization / transesophageal echocardiogram
+1: 18 80 10 | Breathless young woman with an asthma inhaler | Young woman with tetralogy, now with symptoms
+2: 48 63 14 | Old four-log raft under the hotel | Tetralogy repaired as a neonate
+3: 72 45 9 | Clamp half squeezing the original blue door | Pulmonary valve kept; gradient of 52 mmHg
+4: 85 70 10 | Fishing line, bat and balloon tossed aside | Catheterisation and TEE add less; no balloon before the anatomy is known
+5: 48 20 16 | Robin's giant horseshoe magnet over the hotel | Cardiac MRI next
+6: 35 42 15 | Blue room glowing in outline | MRI measures RV volumes and function, regurgitation and outflow anatomy
+question: 1, 2, 3
+answer: 5, 6
+
+== 95
+# Q: A 56-year-old man who is an athlete with a known bicuspid aortic valve reports worsening exercise intolerance. He is 6 feet tall and weighs 180 pounds. The exam is notable for a heart rate of 60 bpm, blood pressure of 105/40 mmHg, and Grade 3/6 diastolic murmur. Transthoracic echocardiogram (TTE) reveals aortic regurgitation with vena contracta 0.65 cm and effective regurgitant orifice 0.3 cm². The left ventricular end systolic dimension is 45 mm and diastolic dimension is 65 mm. The portion of the ascending aorta viewed on TTE measures 3.5 cm in maximal diameter. The mitral valve is centrally regurgitant with a regurgitant volume of 35 mL and flow reversal in the pulmonary veins. CT angiogram of the thoracic aorta confirms dilation of the ascending aorta with a maximal dimension of 3.5 cm x 3.7 cm. The best treatment option is
+# ANSWER: aortic valve replacement and mitral valve repair
+# other options: aortic valve and ascending aortic replacement / aortic valve, ascending aortic replacement, and mitral valve repair / isolated aortic valve replacement
+1: 26 60 9 | Runner in racing shoes slowing down | Athlete with symptomatic severe aortic regurgitation
+2: 21 11 13 | Long, stretched red room | Dilated left ventricle
+3: 89 55 8 | Bicycle leaning by the orca's door | Bicuspid aortic valve
+4: 12 38 9 | Money pipe running backwards | Flow reversal in the pulmonary veins: significant mitral regurgitation
+5: 64 50 9 | Fox-dot-swimmer tattoo on the rising neck | Ascending aorta of 3.7 cm
+6: 85 90 10 | White fabric tube set aside | Ascending aorta replaced only from 4.5 cm; at 3.7 cm it is left alone
+7: 55 28 18 | Franky fitting new dentures in the mouth | Aortic valve replacement: severe, symptomatic regurgitation
+8: 45 80 15 | Usopp sewing a brass ring on the mitre | Mitral valve repair at the same operation
+question: 1, 2, 3, 4, 5
+answer: 7, 8
+
+== 96
+# Q: During an aortic valve replacement for a patient with severe aortic insufficiency, the aortic cross -clamp is applied and retrograde cardioplegia is administered. The perfusionist reports low cardioplegia line pressures, and the heart does not arrest. The most likely rationale for this is the
+# ANSWER: presence of a persistent left superior vena cava
+# other options: aortic cross-clamp is not fully occlusive / presence of unrecognized coronary artery disease / retrograde cardioplegia cannula is too far into the coronary sinus
+1: 77 30 10 | Steel clamp gripping the orca's neck | Aortic cross-clamp applied for aortic valve replacement
+2: 33 72 12 | Icy banana water poured backwards into a sink | Retrograde cardioplegia given into the coronary sinus
+3: 50 47 15 | Engine-room fans still spinning | The heart does not arrest
+4: 82 60 10 | Apothecary shouting by the pump truck | Low retrograde cardioplegia line pressure
+5: 78 88 10 | Tongs and long stick set aside | Leaky clamp or deep cannula: no low pressure (a deep cannula gives a high one)
+6: 24 28 13 | Banana water fountaining from a second chimney | Persistent left SVC drains into the coronary sinus; the solution runs out
+question: 1, 2, 3, 4
+answer: 6
+
+== 97
+# Q: The principle benefit to use of retrograde cerebral perfusion during aortic arch surgery requiring deep hypothermic circulatory arrest as opposed to selective antegrade perfusion is
+# ANSWER: removal of debris and air from the cerebral circulation
+# other options: improved nutrient delivery to the brain / improved safety of warmer core temperatures / reduced surgical complexity
+1: 48 11 13 | Head-shaped lantern | The brain and its circulation
+2: 50 62 22 | Hotel frozen in a giant ice cube | Deep hypothermic circulatory arrest
+3: 8 64 7 | Small hoses feeding the head from the front | Selective antegrade perfusion feeds the brain better and allows warmer temperatures
+4: 50 38 7 | Cold water pushed backwards up the chimney | Retrograde cerebral perfusion: cold blood pushed backwards through the SVC
+5: 48 27 10 | Grit and soap bubbles washed into the open arch | Flushes debris and air out of the cerebral circulation
+6: 56 82 7 | Lunchbox sent away | Retrograde perfusion gives the brain little nutrient flow
+7: 84 78 7 | Sun sent away | Retrograde perfusion needs deep hypothermia and short arrest times
+question: 1, 2, 3, 4
+answer: 5
+
+== 98
+# Q: An 80-year-old man with an aortic arch aneurysm presents with chest pain. He has multiple comorbidities, including chronic obstructive pulmonary disease and chronic kidney disease (stage III). On CT angiogram, his ascending aorta measures 3.4 cm and his aortic arch has a 6.0 cm saccular aneurysm limited to the transverse arch. He has no significant coronary artery disease. The best treatment for his condition is
+# ANSWER: type I hybrid aortic arch replacement (debranching plus arch endograft)
+# other options: medical management with blood pressure control and activity restrictions / total aortic arch replacement using deep hypothermia and circulatory arrest / type II hybrid aortic arch replacement (ascending aortic replacement, debranching, and arch endograft)
+1: 12 60 10 | Old man leaning on his crutch | 80-year-old with lung and kidney disease
+2: 13 87 13 | Money bags full of holes like Swiss cheese | Lung disease
+3: 62 91 13 | Tray of shrivelled red kidney beans | Chronic kidney disease
+4: 20 25 10 | Straight, healthy rising neck of the orca | Normal ascending aorta of 3.4 cm
+5: 40 29 8 | Pink gum pouch bulging from the arch | 6.0 cm saccular aneurysm confined to the transverse arch
+6: 68 38 16 | Branching tube from the neck to brachiosaurus | Head vessels debranched with a graft on the healthy ascending aorta, no arrest
+7: 48 40 9 | Silver sleeve slid over the pouch | Endograft across the arch: type I hybrid repair
+8: 81 77 9 | Ice cube set aside | Open total arch with deep hypothermia and arrest carries a high risk for him
+question: 1, 2, 3, 4, 5
+answer: 6, 7
+
+== 99
+# Q: A 58-year-old woman underwent uneventful coronary artery bypass grafting x 3 with placement of the left internal mammary to the left anterior descending and reversed saphenous vein grafts to two obtuse marginal branches earlier in the day. Just prior to extubation, she was noted to have increased ventricular ectopy, which degenerated into ventricular fibrillation requiring immediate cardioversion. She then had three additional episodes over the next hour. In between these episodes, she is in normal sinus rhythm but her ECG displays significant ST elevation in leads V2-V6, which were not present on arrival to the intensive care unit. The best next step in the management of this patient is
+# ANSWER: placement of an intra-aortic balloon pump and coronary angiography
+# other options: initiation of nitroglycerin and amiodarone drips and continued observation / placement of an internal cardioverter defibrillator / repeat sternotomy and evaluation of the grafts with a flow meter
+1: 30 30 9 | Woman with a breathing tube about to come out | Hours after CABG with a LIMA to the LAD, just before extubation
+2: 62 30 13 | Pinocchio trembling wildly, sparking cables | Recurrent ventricular fibrillation needing cardioversion
+3: 10 44 7 | Lift rising at the hotel's front | New ST elevation in V2 to V6
+4: 72 92 10 | Boy on a slide at the crown's front | The left anterior descending artery
+5: 50 40 13 | Long sausage pumping in the orca's back | Intra-aortic balloon pump supports the heart and coronary perfusion
+6: 32 52 9 | Photographer spraying purple dye | Urgent coronary angiography
+7: 45 70 12 | Magnifying glass on a pinch in the lima vine | Acute LIMA graft failure: kinked, twisted, in spasm or occluded
+8: 95 49 6 | Ammunition belt pushed away | Nitroglycerin and amiodarone with observation lose time
+question: 1, 2, 3, 4
+answer: 5, 6
+
+== 100
+# Q: A 42-year-old woman underwent mitral valve replacement with a 27 mm mechanical valve and tricuspid valve repair with 30 mm annuloplasty band 5 weeks ago. She was discharged home on postoperative day 6 with an INR of 2.5. She presents to the emergency department complaining of shortness of breath that started one day ago and is getting worse. Transesophageal echocardiogram shows 5 x 6 mm mobile mass on one leaflet of the mitral prosthesis and immobility of that leaflet and moderate tricuspid regurgitation. Her INR is 1.2. Vital signs are heart rate 110 bpm, blood pressure 98/64 mmHg, and O2 saturation 88% on 2 L nasal cannula oxygen. The best initial treatment is
+# ANSWER: continuous infusion of tissue plasminogen activator
+# other options: bolus then continuous infusion of heparin / catheter-directed thrombolysis with trans-septal access / re-operation to replace the mitral valve with a porcine prosthesis
+1: 22 8 8 | Gauge needle low in the blue | Low oxygen
+2: 12 25 10 | Woman panting beside a panting bull | Breathlessness five weeks after mechanical mitral valve replacement
+3: 17 43 9 | Thin sleepy rat, unicorn-dot-dragon tattoo | INR of 1.2
+4: 85 28 12 | Steel robot in the mitre door, arm stuck | Mechanical mitral valve with a stuck leaflet
+5: 65 38 10 | Beaver building a mud dam on the stuck arm | Mobile thrombus: obstructive prosthetic valve thrombosis
+6: 48 64 12 | Chopper pouring a slow, steady stream of tea | Slow, continuous infusion of tissue plasminogen activator
+7: 30 92 10 | Hare running away | Heparin alone does not open an obstructed valve
+8: 57 92 8 | Tissue box tossed aside | Reoperation would use a mechanical valve in a 42-year-old, not porcine
+question: 1, 2, 3, 4, 5
+answer: 6
