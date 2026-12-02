@@ -1,0 +1,182 @@
+{
+ "id": "jh-q0186",
+ "topic": "Infective endocarditis",
+ "source": "Johns Hopkins · Q38.1",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which of these is not a major Duke criterion for the diagnosis of endocarditis?",
+   "text": "Which of the following is **not** a **major Duke criterion** for the diagnosis of endocarditis?"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}B: persistently positive blood cultures drawn 6 hours apart. {state}Six hours is too short: the cultures must be at least 12 hours apart.",
+   "options": [
+    "Two separate blood cultures positive for Streptococcus bovis",
+    "Persistently positive blood cultures drawn 6 h apart",
+    "Oscillating intracardiac mass on valve",
+    "New valvular regurgitation",
+    "Single positive blood culture for Coxiella burnetii"
+   ],
+   "correct": 1,
+   "statement": "Persistently positive cultures count as major only when drawn **at least 12 hours apart**."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Persistent means 12 hours",
+   "say": "{b1}A first positive culture. {b2}A second, 6 hours later: {no}too close to prove a persistent bacteraemia. {slide}Draw them at least 12 hours apart, {yes}and it becomes a major criterion.",
+   "svg": "<svg viewBox=\"0 90 900 600\" xmlns=\"http://www.w3.org/2000/svg\">\n  <path class=\"axis\" d=\"M90 450 L830 450\"/>\n  <g class=\"thin\"><path d=\"M140 450 L140 466\"/><path d=\"M450 450 L450 466\"/><path d=\"M760 450 L760 466\"/></g>\n  <g id=\"b1\">\n    <rect x=\"117.0\" y=\"185.39999999999998\" width=\"45.9\" height=\"24.3\" rx=\"5\" fill=\"#C9D1DA\"/>\n    <rect x=\"122.4\" y=\"207.0\" width=\"35.1\" height=\"40.5\" fill=\"#1E242E\" stroke=\"rgba(255,255,255,.55)\" stroke-width=\"3\"/>\n    <rect x=\"91.4\" y=\"244.8\" width=\"97.2\" height=\"205.2\" rx=\"16\" fill=\"#1E242E\" stroke=\"rgba(255,255,255,.55)\" stroke-width=\"3\"/>\n    <rect x=\"100.8\" y=\"325.8\" width=\"78.3\" height=\"113.4\" rx=\"10\" fill=\"#B91C1C\"/>\n    <rect x=\"100.8\" y=\"271.8\" width=\"78.3\" height=\"40.5\" rx=\"6\" fill=\"rgba(255,255,255,.14)\"/>\n    <circle cx=\"140\" cy=\"136.8\" r=\"28\" fill=\"#F87171\"/><path d=\"M127 136.8 L153 136.8 M140 123.80000000000001 L140 149.8\" stroke=\"#0C0B0A\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n  </g>\n  <g id=\"b2\">\n    <rect x=\"427.0\" y=\"185.39999999999998\" width=\"45.9\" height=\"24.3\" rx=\"5\" fill=\"#C9D1DA\"/>\n    <rect x=\"432.4\" y=\"207.0\" width=\"35.1\" height=\"40.5\" fill=\"#1E242E\" stroke=\"rgba(255,255,255,.55)\" stroke-width=\"3\"/>\n    <rect x=\"401.4\" y=\"244.8\" width=\"97.2\" height=\"205.2\" rx=\"16\" fill=\"#1E242E\" stroke=\"rgba(255,255,255,.55)\" stroke-width=\"3\"/>\n    <rect x=\"410.8\" y=\"325.8\" width=\"78.3\" height=\"113.4\" rx=\"10\" fill=\"#B91C1C\"/>\n    <rect x=\"410.8\" y=\"271.8\" width=\"78.3\" height=\"40.5\" rx=\"6\" fill=\"rgba(255,255,255,.14)\"/>\n    <circle cx=\"450\" cy=\"136.8\" r=\"28\" fill=\"#F87171\"/><path d=\"M437 136.8 L463 136.8 M450 123.80000000000001 L450 149.8\" stroke=\"#0C0B0A\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n  </g>\n  <path id=\"br\" d=\"M140 500 L140 522 L450 522 L450 500\" fill=\"none\" stroke=\"#F87171\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>\n  <text id=\"t0\" class=\"s\" x=\"140\" y=\"570\" text-anchor=\"middle\">0 h</text>\n  <text id=\"t6\" class=\"bad\" x=\"450\" y=\"570\" text-anchor=\"middle\">6 h</text>\n  <text id=\"t12\" class=\"good\" x=\"760\" y=\"570\" text-anchor=\"middle\">12 h</text>\n  <g id=\"no\"><circle cx=\"330\" cy=\"640\" r=\"24\" fill=\"#F87171\"/><path d=\"M320 630 L340 650 M340 630 L320 650\" stroke=\"#0C0B0A\" stroke-width=\"5\" stroke-linecap=\"round\"/><text class=\"bad\" x=\"368\" y=\"652\">Too close: not major</text></g>\n  <g id=\"yes\"><circle cx=\"330\" cy=\"640\" r=\"24\" fill=\"#4ADE80\"/><path d=\"M319 641 L327 649 L342 632\" fill=\"none\" stroke=\"#0C0B0A\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text class=\"good\" x=\"368\" y=\"652\">Major criterion</text></g>\n</svg>\n",
+   "hidden": [],
+   "steps": [
+    {
+     "cue": "b1",
+     "do": "show",
+     "target": "#b1",
+     "pop": true,
+     "note": "A first culture grows the organism."
+    },
+    {
+     "do": "show",
+     "target": "#t0"
+    },
+    {
+     "cue": "b2",
+     "do": "show",
+     "target": "#b2",
+     "pop": true
+    },
+    {
+     "do": "show",
+     "target": "#t6"
+    },
+    {
+     "cue": "no",
+     "do": "draw",
+     "target": "#br",
+     "dur": 0.6,
+     "note": "Six hours apart: not enough to call the bacteraemia persistent."
+    },
+    {
+     "do": "show",
+     "target": "#no",
+     "at": 0.4,
+     "pop": true
+    },
+    {
+     "cue": "slide",
+     "do": "hide",
+     "target": "#no, #t6",
+     "dur": 0.3
+    },
+    {
+     "do": "to",
+     "target": "#b2",
+     "dur": 1.4,
+     "ease": "power2.inOut",
+     "note": "At least 12 hours between the cultures.",
+     "to": {
+      "x": 310
+     }
+    },
+    {
+     "do": "to",
+     "target": "#br",
+     "dur": 1.4,
+     "to": {
+      "attr": {
+       "d": "M140 500 L140 522 L760 522 L760 500"
+      },
+      "stroke": "#4ADE80"
+     }
+    },
+    {
+     "do": "show",
+     "target": "#t12",
+     "at": 1.0
+    },
+    {
+     "cue": "yes",
+     "do": "show",
+     "target": "#yes",
+     "pop": true,
+     "note": "Persistently positive cultures, 12 hours apart: a major criterion."
+    }
+   ]
+  },
+  {
+   "type": "figure",
+   "say": "The other major criterion is found in the heart: {veg}an oscillating mass on a valve, {jet}or new regurgitation.",
+   "title": "The heart's side of the criteria",
+   "image": "lib:images/braunwald/fig-14.73.jpg",
+   "cite": "Braunwald's Heart Disease, Fig. 14.73",
+   "marks": [
+    {
+     "cue": "veg",
+     "kind": "ring",
+     "x": 0.132,
+     "y": 0.232,
+     "r": 0.05,
+     "label": "Oscillating mass",
+     "tone": "hl",
+     "side": "bottom"
+    },
+    {
+     "cue": "jet",
+     "kind": "pointer",
+     "x": 0.47,
+     "y": 0.2,
+     "label": "New regurgitation",
+     "side": "bottom"
+    }
+   ],
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 0.61,
+    "h": 0.375
+   }
+  },
+  {
+   "type": "points",
+   "say": "So the major criteria are these. {a}A typical organism in two separate cultures. {b}Persistently positive cultures. {c}A single culture positive for Coxiella. {d}And endocardial involvement on echo.",
+   "title": "The major criteria",
+   "items": [
+    {
+     "cue": "a",
+     "text": "Typical organism in 2 separate cultures",
+     "sub": "Viridans streptococci, Strep. bovis, HACEK, Staph. aureus, enterococci"
+    },
+    {
+     "cue": "b",
+     "text": "Persistently positive cultures",
+     "sub": "At least 12 h apart; or all of 3, or most of 4 or more, over at least 1 h"
+    },
+    {
+     "cue": "c",
+     "text": "One culture positive for Coxiella burnetii",
+     "sub": "Or a phase I IgG titre above 1:800"
+    },
+    {
+     "cue": "d",
+     "text": "Endocardial involvement",
+     "sub": "Vegetation, abscess, new prosthetic dehiscence, or new regurgitation"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Two kinds of major criteria: positive blood cultures, and an infected endocardium. {answer}Cultures only 6 hours apart are not persistent.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Major criteria: **blood cultures** and **endocardial involvement**"
+    }
+   ],
+   "answer": "B · Cultures drawn **6 h apart** are not a major criterion"
+  }
+ ]
+}

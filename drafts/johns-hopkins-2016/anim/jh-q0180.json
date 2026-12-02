@@ -1,0 +1,365 @@
+{
+ "id": "jh-q0180",
+ "topic": "Mitral repair: timing",
+ "source": "Johns Hopkins · Q36.5",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. The best clinical outcomes after mitral repair are achieved with what?",
+   "text": "The **best clinical outcomes** after mitral repair are achieved with:"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}A: early operation, before symptoms or structural change. {state}Repair the valve early, while the heart is still normal.",
+   "options": [
+    "Early operation, before symptoms or significant change in cardiac structure or function",
+    "Minimally invasive approaches",
+    "Use of reduction annuloplasty alone",
+    "Full sternotomy approach",
+    "Using the largest annuloplasty band permissible"
+   ],
+   "correct": 0,
+   "statement": "Mitral repair gives its best results **early**: before symptoms and before the heart changes."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "What waiting does",
+   "say": "{leak}Severe regurgitation sends blood back into the atrium with every beat. {big}Over the years, that volume stretches the atrium and the ventricle. {af}Atrial fibrillation appears, {ef}and the ejection fraction falls. {late}Repair the valve late: the leak stops, but the stretched heart may not recover. {early}Repair it early, and the heart stays normal.",
+   "svg": "<svg viewBox=\"0 0 1000 860\" xmlns=\"http://www.w3.org/2000/svg\">\n  <path id=\"la\" d=\"M320 334 C320 190 410 120 500 120 C590 120 680 190 680 334 Z\" fill=\"#3A1820\" stroke=\"#B8707A\" stroke-width=\"8\" stroke-linejoin=\"round\"/>\n  <path id=\"cav\" class=\"cavity\" d=\"M370 326 C370 520 430 690 500 690 C570 690 630 520 630 326 Z\"/>\n  <path id=\"mus\" class=\"muscle\" d=\"M370 330 L320 330 C320 560 410 750 500 750 C590 750 680 560 680 330 L630 330 C630 520 570 690 500 690 C430 690 370 520 370 330 Z\"/>\n  <text class=\"mono\" x=\"500\" y=\"196\" text-anchor=\"middle\">LEFT ATRIUM</text>\n  <text class=\"mono\" x=\"500\" y=\"640\" text-anchor=\"middle\">LV</text>\n  <g id=\"papL\" stroke-linecap=\"round\"><path d=\"M425 640 L455 560\" stroke=\"#D98272\" stroke-width=\"44\"/><path d=\"M425 640 L455 560\" stroke=\"#9B3D3A\" stroke-width=\"36\"/></g>\n  <g id=\"papR\" stroke-linecap=\"round\"><path d=\"M575 640 L545 560\" stroke=\"#D98272\" stroke-width=\"44\"/><path d=\"M575 640 L545 560\" stroke=\"#9B3D3A\" stroke-width=\"36\"/></g>\n  <line id=\"cL1\" class=\"chord\" x1=\"457\" y1=\"548\" x2=\"494\" y2=\"420\"/>\n  <line id=\"cL2\" class=\"chord\" x1=\"457\" y1=\"548\" x2=\"435\" y2=\"352\"/>\n  <line id=\"cR2\" class=\"chord\" x1=\"543\" y1=\"548\" x2=\"585\" y2=\"312\"/>\n  <line id=\"neo\" class=\"suture\" x1=\"588\" y1=\"593\" x2=\"506\" y2=\"420\"/>\n  <path id=\"ant\" class=\"leaflet\" d=\"M370 330 C410 334 460 360 494 420\"/>\n  <path id=\"post\" class=\"leaflet\" d=\"M630 330 C600 310 560 290 528 296\"/>\n  <circle class=\"hinge\" cx=\"370\" cy=\"330\" r=\"11\" fill=\"#F3E3C3\"/><circle class=\"hinge\" cx=\"630\" cy=\"330\" r=\"11\" fill=\"#F3E3C3\"/>\n  <path id=\"jet\" d=\"M502 620 C504 540 512 460 508 400 C502 340 460 260 420 200\" fill=\"none\"/>\n  <circle id=\"ok\" cx=\"500\" cy=\"420\" r=\"42\" fill=\"none\" stroke=\"#4ADE80\" stroke-width=\"6\"/>\n  <g id=\"l-mr\"><text class=\"bad\" x=\"262\" y=\"196\" text-anchor=\"end\">Severe MR</text><path class=\"lead bad\" d=\"M270 190 L410 214\"/></g>\n  <g id=\"l-la\"><text class=\"hl\" x=\"742\" y=\"150\">Atrium</text><text class=\"hl\" x=\"742\" y=\"186\">enlarges</text></g>\n  <g id=\"l-af\"><text class=\"bad\" x=\"742\" y=\"236\">Atrial</text><text class=\"bad\" x=\"742\" y=\"272\">fibrillation</text></g>\n  <g id=\"l-lv\"><text class=\"hl\" x=\"770\" y=\"640\">Ventricle</text><text class=\"hl\" x=\"770\" y=\"676\">dilates</text></g>\n  <g id=\"l-ef\"><text class=\"bad\" x=\"770\" y=\"726\">EF falls</text></g>\n  <g id=\"l-late\"><text class=\"hl\" x=\"232\" y=\"640\" text-anchor=\"end\">Late repair</text><text class=\"bad\" x=\"232\" y=\"676\" text-anchor=\"end\" font-size=\"28\">leak gone,</text><text class=\"bad\" x=\"232\" y=\"710\" text-anchor=\"end\" font-size=\"28\">heart stretched</text></g>\n  <g id=\"l-early\"><text class=\"good\" x=\"290\" y=\"640\" text-anchor=\"end\">Early repair</text><text class=\"good\" x=\"290\" y=\"676\" text-anchor=\"end\" font-size=\"28\">heart stays normal</text></g>\n</svg>\n",
+   "hidden": [
+    "#neo"
+   ],
+   "steps": [
+    {
+     "cue": "leak",
+     "do": "flow",
+     "path": "#jet",
+     "until": "late",
+     "count": 7,
+     "dur": 1.3,
+     "note": "Severe regurgitation: blood returns to the atrium with every beat."
+    },
+    {
+     "do": "show",
+     "target": "#l-mr"
+    },
+    {
+     "cue": "big",
+     "do": "to",
+     "target": "#la",
+     "dur": 2.4,
+     "note": "Years of volume overload stretch the atrium and the ventricle.",
+     "to": {
+      "attr": {
+       "d": "M320 334 C250 170 390 60 500 60 C610 60 750 170 680 334 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#cav",
+     "dur": 2.4,
+     "to": {
+      "attr": {
+       "d": "M370 326 C240 500 400 760 500 760 C600 760 760 500 630 326 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#mus",
+     "dur": 2.4,
+     "to": {
+      "attr": {
+       "d": "M370 330 L320 330 C200 520 370 810 500 810 C630 810 800 520 680 330 L630 330 C760 500 600 760 500 760 C400 760 240 500 370 330 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#papL",
+     "dur": 2.4,
+     "to": {
+      "x": -45,
+      "y": 45
+     }
+    },
+    {
+     "do": "to",
+     "target": "#papR",
+     "dur": 2.4,
+     "to": {
+      "x": 45,
+      "y": 45
+     }
+    },
+    {
+     "do": "to",
+     "target": "#cL1, #cL2",
+     "dur": 2.4,
+     "to": {
+      "attr": {
+       "x1": 412,
+       "y1": 593
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#cR2",
+     "dur": 2.4,
+     "to": {
+      "attr": {
+       "x1": 588,
+       "y1": 593
+      }
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-la",
+     "at": 0.9
+    },
+    {
+     "do": "show",
+     "target": "#l-lv",
+     "at": 1.5
+    },
+    {
+     "cue": "af",
+     "do": "show",
+     "target": "#l-af",
+     "pop": true
+    },
+    {
+     "cue": "ef",
+     "do": "show",
+     "target": "#l-ef",
+     "pop": true
+    },
+    {
+     "cue": "late",
+     "do": "hide",
+     "target": "#l-mr",
+     "dur": 0.3
+    },
+    {
+     "do": "to",
+     "target": "#post",
+     "dur": 0.9,
+     "note": "Late repair: the leak is gone, but the stretched heart may not recover.",
+     "to": {
+      "attr": {
+       "d": "M630 330 C590 334 540 360 506 420"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#cR2",
+     "dur": 0.9,
+     "to": {
+      "attr": {
+       "x2": 565,
+       "y2": 352
+      }
+     }
+    },
+    {
+     "do": "draw",
+     "target": "#neo",
+     "dur": 0.7,
+     "at": 0.3
+    },
+    {
+     "do": "to",
+     "target": ".hinge",
+     "dur": 0.5,
+     "to": {
+      "fill": "#4ADE80"
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-late",
+     "at": 0.8
+    },
+    {
+     "cue": "early",
+     "do": "hide",
+     "target": "#l-la, #l-af, #l-lv, #l-ef, #l-late",
+     "dur": 0.3
+    },
+    {
+     "do": "to",
+     "target": "#la",
+     "dur": 1.3,
+     "note": "Early repair, before these changes: the heart stays normal.",
+     "to": {
+      "attr": {
+       "d": "M320 334 C320 190 410 120 500 120 C590 120 680 190 680 334 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#cav",
+     "dur": 1.3,
+     "to": {
+      "attr": {
+       "d": "M370 326 C370 520 430 690 500 690 C570 690 630 520 630 326 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#mus",
+     "dur": 1.3,
+     "to": {
+      "attr": {
+       "d": "M370 330 L320 330 C320 560 410 750 500 750 C590 750 680 560 680 330 L630 330 C630 520 570 690 500 690 C430 690 370 520 370 330 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#papL, #papR",
+     "dur": 1.3,
+     "to": {
+      "x": 0,
+      "y": 0
+     }
+    },
+    {
+     "do": "to",
+     "target": "#cL1, #cL2",
+     "dur": 1.3,
+     "to": {
+      "attr": {
+       "x1": 457,
+       "y1": 548
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#cR2",
+     "dur": 1.3,
+     "to": {
+      "attr": {
+       "x1": 543,
+       "y1": 548
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#neo",
+     "dur": 1.3,
+     "to": {
+      "attr": {
+       "x1": 543,
+       "y1": 548
+      }
+     }
+    },
+    {
+     "do": "show",
+     "target": "#ok",
+     "at": 1.3,
+     "pop": true
+    },
+    {
+     "do": "show",
+     "target": "#l-early",
+     "at": 1.3
+    }
+   ]
+  },
+  {
+   "type": "draw",
+   "title": "Survival after repair",
+   "say": "{exp}After an early repair, {early}survival follows that of the general population. {late}After a late repair, it falls below.",
+   "svg": "<svg viewBox=\"0 0 900 560\" xmlns=\"http://www.w3.org/2000/svg\">\n  <path class=\"axis\" d=\"M110 60 L110 470 L850 470\"/>\n  <text class=\"s\" x=\"110\" y=\"42\" text-anchor=\"middle\">Survival</text>\n  <text class=\"s\" x=\"850\" y=\"514\" text-anchor=\"end\">Years after repair</text>\n  <path id=\"exp\" class=\"guide\" d=\"M110 90 C350 120 600 170 830 240\" stroke-width=\"4\"/>\n  <path id=\"early\" d=\"M110 90 C350 124 600 176 830 250\" fill=\"none\" stroke=\"#4ADE80\" stroke-width=\"7\" stroke-linecap=\"round\"/>\n  <path id=\"late\" d=\"M110 90 C300 190 560 300 830 400\" fill=\"none\" stroke=\"#F87171\" stroke-width=\"7\" stroke-linecap=\"round\"/>\n  <g id=\"t-exp\"><text class=\"s\" x=\"520\" y=\"118\">General population</text></g>\n  <g id=\"t-early\"><text class=\"good\" x=\"600\" y=\"232\" text-anchor=\"end\">Early repair</text></g>\n  <g id=\"t-late\"><text class=\"bad\" x=\"500\" y=\"400\" text-anchor=\"end\">Late repair</text></g>\n</svg>\n",
+   "hidden": [],
+   "steps": [
+    {
+     "cue": "exp",
+     "do": "draw",
+     "target": "#exp",
+     "dur": 0.9
+    },
+    {
+     "do": "show",
+     "target": "#t-exp",
+     "at": 0.5
+    },
+    {
+     "cue": "early",
+     "do": "draw",
+     "target": "#early",
+     "dur": 1.4,
+     "note": "Early repair: survival matches the general population."
+    },
+    {
+     "do": "show",
+     "target": "#t-early",
+     "at": 0.9
+    },
+    {
+     "cue": "late",
+     "do": "draw",
+     "target": "#late",
+     "dur": 1.4,
+     "note": "Late repair, after the ventricle has changed: survival is lower."
+    },
+    {
+     "do": "show",
+     "target": "#t-late",
+     "at": 0.9
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "say": "So do not wait for the classic triggers: {a}symptoms, {b}an ejection fraction of 60% or less, {c}or an end-systolic diameter of 40 millimetres.",
+   "title": "Do not wait for these",
+   "items": [
+    {
+     "cue": "a",
+     "text": "Symptoms",
+     "sub": "Dyspnoea means the heart has already begun to fail"
+    },
+    {
+     "cue": "b",
+     "text": "EF 60% or less",
+     "sub": "With a leaking valve, a normal EF is above 60%",
+     "tone": "bad",
+     "icon": "alert"
+    },
+    {
+     "cue": "c",
+     "text": "End-systolic diameter 40 mm or more",
+     "sub": "The ventricle has started to dilate",
+     "tone": "bad",
+     "icon": "alert"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Timing matters more than the approach or the ring. {answer}Repair early, before symptoms and before the heart changes.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "**Timing** matters more than the approach or the ring size"
+    }
+   ],
+   "answer": "A · **Early** operation, before symptoms or structural change"
+  }
+ ]
+}
