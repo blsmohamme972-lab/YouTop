@@ -1,0 +1,205 @@
+{
+ "id": "jh-q0224",
+ "topic": "Pulmonary endarterectomy",
+ "source": "Johns Hopkins · Q45.4",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. A man has severe thromboembolic pulmonary hypertension, with suprasystemic pressures. The angiogram shows both lower lobes occluded, and webs in the upper lobes. What is the best course?",
+   "text": "Severe pulmonary hypertension from **chronic thromboembolic disease.**",
+   "facts": [
+    "48-year-old man",
+    "Suprasystemic PA pressures",
+    "PVR over 1000",
+    "Both lower lobes occluded",
+    "Webs in the upper lobes"
+   ],
+   "ask": "Which is the best course of action?"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}D: proceed with surgical therapy. {state}Reachable disease is removed by pulmonary endarterectomy.",
+   "options": [
+    "Continue anticoagulation and diuretic therapy",
+    "Continue anticoagulation and diuretics; add medical therapy for pulmonary hypertension",
+    "Anticoagulation, diuretics, pulmonary hypertension drugs; reassess pressures in 6 months",
+    "Proceed with surgical therapy",
+    "Decline further therapy due to irreversible pulmonary hypertension"
+   ],
+   "correct": 3,
+   "statement": "Surgically accessible CTEPH goes to **pulmonary endarterectomy,** however high the pressure."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Pulmonary endarterectomy",
+   "say": "{clot}Organised clot lines the arteries, and no drug dissolves it. {open}Under circulatory arrest the artery is opened, {plane}a plane is found within its wall, {pull}and the cast is peeled out, tails and all. {flow}Blood flows again, and the pressure falls.",
+   "svg": "<svg viewBox=\"40 70 820 740\" xmlns=\"http://www.w3.org/2000/svg\">\n  <path d=\"M100 300 L500 300 L800 180 L800 280 L540 370 L800 460 L800 560 L500 440 L100 440 Z\" fill=\"#5E1418\" stroke=\"#C98A8A\" stroke-width=\"14\" stroke-linejoin=\"round\"/>\n  <text id=\"t-pa\" class=\"mono\" x=\"110\" y=\"270\">PULMONARY ARTERY</text>\n  <path id=\"fb\" d=\"M90 370 L190 370\" fill=\"none\"/>\n  <path id=\"fu\" d=\"M90 350 L500 350 L800 232\" fill=\"none\"/><path id=\"fl\" d=\"M90 392 L500 392 L800 508\" fill=\"none\"/>\n  <g id=\"cast\"><path d=\"M200 318 L494 318 L770 210 L778 246 L562 366 L778 478 L770 522 L494 422 L200 422 C178 400 178 340 200 318 Z\" fill=\"#E8DCC0\" stroke=\"#F7EFDC\" stroke-width=\"3\" stroke-linejoin=\"round\"/>\n    <path id=\"plane\" d=\"M200 318 L494 318 L770 210 L778 246 L562 366 L778 478 L770 522 L494 422 L200 422 C178 400 178 340 200 318 Z\" fill=\"none\" stroke=\"#FFD166\" stroke-width=\"6\" stroke-dasharray=\"12 9\" stroke-linejoin=\"round\"/></g>\n  <path id=\"cut\" d=\"M230 300 L430 300\" fill=\"none\" stroke=\"#4ADE80\" stroke-width=\"8\" stroke-linecap=\"round\"/>\n  <g id=\"l-clot\"><text class=\"bad\" x=\"350\" y=\"382\" text-anchor=\"middle\" style=\"fill:#7F1D1D\">Organised clot</text></g>\n  <g id=\"l-spec\"><text class=\"s\" x=\"440\" y=\"150\" style=\"font-size:26px\">the cast, tails and all</text></g>\n  <!-- pressure -->\n  <path d=\"M140.0 700.0 A110 110 0 0 1 360.0 700.0\" fill=\"none\" stroke=\"#3B4350\" stroke-width=\"20\" stroke-linecap=\"round\"/>\n  <path d=\"M284.0 595.4 A110 110 0 0 1 360.0 700.0\" fill=\"none\" stroke=\"#F87171\" stroke-width=\"20\" stroke-linecap=\"round\"/>\n  <path id=\"needle\" d=\"M250 700 L250 608\" stroke=\"#FFD166\" stroke-width=\"8\" stroke-linecap=\"round\" transform=\"rotate(68.4 250 700)\"/>\n  <circle cx=\"250\" cy=\"700\" r=\"12\" fill=\"#FFD166\"/>\n  <text class=\"mono\" x=\"250\" y=\"760\" text-anchor=\"middle\">PA PRESSURE</text>\n  <g id=\"l-hi\"><text class=\"bad\" x=\"420\" y=\"690\">Suprasystemic</text></g>\n  <g id=\"l-lo\"><text class=\"good\" x=\"420\" y=\"690\">Pressure falls</text></g>\n</svg>\n",
+   "hidden": [
+    "#plane"
+   ],
+   "steps": [
+    {
+     "cue": "clot",
+     "do": "flow",
+     "path": "#fb",
+     "until": "pull",
+     "count": 2,
+     "dur": 1.0,
+     "note": "Organised, fibrous clot blocks the arteries. No drug dissolves it."
+    },
+    {
+     "do": "show",
+     "target": "#l-clot"
+    },
+    {
+     "do": "show",
+     "target": "#l-hi"
+    },
+    {
+     "cue": "open",
+     "do": "draw",
+     "target": "#cut",
+     "dur": 0.8,
+     "note": "Under circulatory arrest, the pulmonary artery is opened."
+    },
+    {
+     "cue": "plane",
+     "do": "show",
+     "target": "#plane",
+     "dur": 0.6,
+     "note": "A plane is developed within the arterial wall, around the cast."
+    },
+    {
+     "do": "hide",
+     "target": "#l-clot",
+     "dur": 0.3
+    },
+    {
+     "cue": "pull",
+     "do": "to",
+     "target": "#cast",
+     "dur": 1.8,
+     "ease": "power2.inOut",
+     "note": "The cast is peeled out whole, with its tails.",
+     "to": {
+      "x": -110,
+      "y": -172,
+      "rotation": -6,
+      "scale": 0.55,
+      "transformOrigin": "0% 50%"
+     }
+    },
+    {
+     "do": "hide",
+     "target": "#cut, #plane",
+     "dur": 0.4,
+     "at": 1.2
+    },
+    {
+     "do": "hide",
+     "target": "#t-pa",
+     "dur": 0.3
+    },
+    {
+     "do": "show",
+     "target": "#l-spec",
+     "at": 1.6
+    },
+    {
+     "cue": "flow",
+     "do": "flow",
+     "path": "#fu",
+     "count": 5,
+     "dur": 1.6,
+     "note": "The arteries are open again: the pressure falls at once."
+    },
+    {
+     "do": "flow",
+     "path": "#fl",
+     "count": 5,
+     "dur": 1.6,
+     "at": 0.3
+    },
+    {
+     "do": "to",
+     "target": "#needle",
+     "dur": 1.8,
+     "at": 0.3,
+     "to": {
+      "rotation": -36.0,
+      "svgOrigin": "250 700"
+     }
+    },
+    {
+     "do": "hide",
+     "target": "#l-hi",
+     "dur": 0.3,
+     "at": 0.3
+    },
+    {
+     "do": "show",
+     "target": "#l-lo",
+     "at": 1.0
+    }
+   ]
+  },
+  {
+   "type": "figure",
+   "say": "{sp}These are the casts removed from one patient, {tail}each with tails from the segmental arteries.",
+   "title": "What comes out",
+   "image": "lib:images/shields-thoracic/fig-79.5.jpg",
+   "cite": "Shields' General Thoracic Surgery, Fig. 79.5",
+   "marks": [
+    {
+     "cue": "sp",
+     "kind": "ring",
+     "x": 0.24,
+     "y": 0.33,
+     "r": 0.19,
+     "label": "Cast of a lobar artery",
+     "tone": "hl",
+     "side": "bottom"
+    },
+    {
+     "cue": "tail",
+     "kind": "pointer",
+     "x": 0.42,
+     "y": 0.86,
+     "label": "Tails from segmental branches",
+     "side": "top"
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{c}Drugs and waiting do not remove the obstruction: they let the right ventricle fail. {e}And this hypertension is not irreversible: its cause can be taken out.",
+   "items": [
+    {
+     "cue": "c",
+     "option": 2,
+     "why": "Waiting lets the right ventricle fail"
+    },
+    {
+     "cue": "e",
+     "option": 4,
+     "why": "Not irreversible: the obstruction can be removed"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}A high resistance raises the risk, but it is the reason to operate. {answer}If the disease can be reached: pulmonary endarterectomy.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "High resistance raises the risk, but it is **the reason to operate**"
+    }
+   ],
+   "answer": "D · Proceed with **surgical therapy**"
+  }
+ ]
+}

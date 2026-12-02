@@ -1,0 +1,202 @@
+{
+ "id": "jh-q0221",
+ "topic": "Chronic thromboembolic disease",
+ "source": "Johns Hopkins · Q45.1",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. What percentage of patients with acute pulmonary embolism go on to develop chronic thromboembolic pulmonary hypertension?",
+   "text": "What percentage of patients with **acute PE** will go on to develop **CTEPH?**"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}D: 3 to 5 percent. {state}About 3 to 5 percent of acute emboli end in CTEPH.",
+   "options": [
+    "15 to 20 percent",
+    "10 to 15 percent",
+    "5 to 10 percent",
+    "3 to 5 percent",
+    "Less than 2 percent"
+   ],
+   "correct": 3,
+   "statement": "About **3 to 5%** of patients with an acute pulmonary embolism develop CTEPH."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Two fates of a clot",
+   "say": "{pe}After an acute pulmonary embolism, {lyse}the clot dissolves within weeks in most patients. {org}But in a few it does not: it organises into fibrous tissue, fixed to the arterial wall. {pct}That happens in 3 to 5 of every 100 patients, and their pulmonary pressure rises.",
+   "svg": "<svg viewBox=\"40 70 820 750\" xmlns=\"http://www.w3.org/2000/svg\">\n  <text class=\"mono\" x=\"120\" y=\"124\">PULMONARY ARTERY</text>\n  <rect x=\"120\" y=\"150\" width=\"660\" height=\"100\" fill=\"#5E1418\"/><path d=\"M120 150 L780 150 M120 250 L780 250\" fill=\"none\" stroke=\"#C98A8A\" stroke-width=\"12\" stroke-linecap=\"round\"/><path id=\"f-a\" d=\"M110 200 L790 200\" fill=\"none\"/><path id=\"b-a\" d=\"M110 200 L350 200\" fill=\"none\"/><rect id=\"c-a\" x=\"356\" y=\"160\" width=\"188\" height=\"80\" rx=\"34\" fill=\"#7F1D1D\" stroke=\"#450A0A\" stroke-width=\"4\"/>\n  <rect x=\"120\" y=\"420\" width=\"660\" height=\"100\" fill=\"#5E1418\"/><path d=\"M120 420 L780 420 M120 520 L780 520\" fill=\"none\" stroke=\"#C98A8A\" stroke-width=\"12\" stroke-linecap=\"round\"/><path id=\"f-o\" d=\"M110 470 L790 470\" fill=\"none\"/><path id=\"b-o\" d=\"M110 470 L350 470\" fill=\"none\"/><rect id=\"c-o\" x=\"356\" y=\"430\" width=\"188\" height=\"80\" rx=\"34\" fill=\"#7F1D1D\" stroke=\"#450A0A\" stroke-width=\"4\"/>\n  <g id=\"web\"><path d=\"M340 426 C400 458 500 458 560 426 Z\" fill=\"#E8DCC0\"/><path d=\"M340 514 C400 482 500 482 560 514 Z\" fill=\"#E8DCC0\"/>\n    <path d=\"M410 450 L430 492 M470 450 L490 492\" fill=\"none\" stroke=\"#E8DCC0\" stroke-width=\"8\" stroke-linecap=\"round\"/></g>\n  <g id=\"l-a\"><text class=\"good\" x=\"450\" y=\"298\" text-anchor=\"middle\">Dissolves within weeks</text><text class=\"s\" x=\"450\" y=\"332\" text-anchor=\"middle\">most patients</text></g>\n  <g id=\"l-o\"><text class=\"bad\" x=\"450\" y=\"568\" text-anchor=\"middle\">Organises into fibrous scar</text></g>\n  <g id=\"grid\"><circle class=\"dot\" cx=\"138\" cy=\"652\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"164\" cy=\"652\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"190\" cy=\"652\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"216\" cy=\"652\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"242\" cy=\"652\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"268\" cy=\"652\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"294\" cy=\"652\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot hit\" cx=\"320\" cy=\"652\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"346\" cy=\"652\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"372\" cy=\"652\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"398\" cy=\"652\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"424\" cy=\"652\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"450\" cy=\"652\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"476\" cy=\"652\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"502\" cy=\"652\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"528\" cy=\"652\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"554\" cy=\"652\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"580\" cy=\"652\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"606\" cy=\"652\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"632\" cy=\"652\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"658\" cy=\"652\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"684\" cy=\"652\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"710\" cy=\"652\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"736\" cy=\"652\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"762\" cy=\"652\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"138\" cy=\"678\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"164\" cy=\"678\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"190\" cy=\"678\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"216\" cy=\"678\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"242\" cy=\"678\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"268\" cy=\"678\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"294\" cy=\"678\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"320\" cy=\"678\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"346\" cy=\"678\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"372\" cy=\"678\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"398\" cy=\"678\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"424\" cy=\"678\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"450\" cy=\"678\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot hit\" cx=\"476\" cy=\"678\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"502\" cy=\"678\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"528\" cy=\"678\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"554\" cy=\"678\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"580\" cy=\"678\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"606\" cy=\"678\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"632\" cy=\"678\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"658\" cy=\"678\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"684\" cy=\"678\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"710\" cy=\"678\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"736\" cy=\"678\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"762\" cy=\"678\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"138\" cy=\"704\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"164\" cy=\"704\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"190\" cy=\"704\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"216\" cy=\"704\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"242\" cy=\"704\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"268\" cy=\"704\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"294\" cy=\"704\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"320\" cy=\"704\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"346\" cy=\"704\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"372\" cy=\"704\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"398\" cy=\"704\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot hit\" cx=\"424\" cy=\"704\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"450\" cy=\"704\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"476\" cy=\"704\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"502\" cy=\"704\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"528\" cy=\"704\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"554\" cy=\"704\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"580\" cy=\"704\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"606\" cy=\"704\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"632\" cy=\"704\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"658\" cy=\"704\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"684\" cy=\"704\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"710\" cy=\"704\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"736\" cy=\"704\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"762\" cy=\"704\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"138\" cy=\"730\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"164\" cy=\"730\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"190\" cy=\"730\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"216\" cy=\"730\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"242\" cy=\"730\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"268\" cy=\"730\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"294\" cy=\"730\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"320\" cy=\"730\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"346\" cy=\"730\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"372\" cy=\"730\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"398\" cy=\"730\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"424\" cy=\"730\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"450\" cy=\"730\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"476\" cy=\"730\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"502\" cy=\"730\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot hit\" cx=\"528\" cy=\"730\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"554\" cy=\"730\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"580\" cy=\"730\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"606\" cy=\"730\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"632\" cy=\"730\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"658\" cy=\"730\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"684\" cy=\"730\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"710\" cy=\"730\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"736\" cy=\"730\" r=\"8.5\" fill=\"#3B4350\"/><circle class=\"dot\" cx=\"762\" cy=\"730\" r=\"8.5\" fill=\"#3B4350\"/></g>\n  <g id=\"l-p\"><text class=\"hl\" x=\"450\" y=\"798\" text-anchor=\"middle\">3 to 5 of every 100</text></g>\n</svg>\n",
+   "hidden": [],
+   "steps": [
+    {
+     "cue": "pe",
+     "do": "show",
+     "target": "#c-a, #c-o",
+     "pop": true,
+     "note": "An acute embolus lodges in a pulmonary artery."
+    },
+    {
+     "do": "flow",
+     "path": "#b-a",
+     "until": "lyse",
+     "count": 3,
+     "dur": 1.2
+    },
+    {
+     "do": "flow",
+     "path": "#b-o",
+     "until": "org",
+     "count": 3,
+     "dur": 1.2
+    },
+    {
+     "cue": "lyse",
+     "do": "to",
+     "target": "#c-a",
+     "dur": 1.8,
+     "note": "In most patients the clot dissolves within weeks.",
+     "to": {
+      "scale": 0,
+      "opacity": 0,
+      "transformOrigin": "50% 50%"
+     }
+    },
+    {
+     "do": "flow",
+     "path": "#f-a",
+     "count": 5,
+     "dur": 1.8,
+     "at": 1.2
+    },
+    {
+     "do": "show",
+     "target": "#l-a",
+     "at": 1.0
+    },
+    {
+     "cue": "org",
+     "do": "to",
+     "target": "#c-o",
+     "dur": 1.6,
+     "note": "In a few it organises into fibrous tissue, fixed to the wall.",
+     "to": {
+      "attr": {
+       "height": 30,
+       "y": 455
+      },
+      "fill": "#E8DCC0",
+      "opacity": 0
+     }
+    },
+    {
+     "do": "show",
+     "target": "#web",
+     "dur": 1.2,
+     "at": 0.5
+    },
+    {
+     "do": "flow",
+     "path": "#f-o",
+     "count": 2,
+     "dur": 3.2,
+     "r": 6,
+     "at": 1.4
+    },
+    {
+     "do": "show",
+     "target": "#l-o",
+     "at": 1.0
+    },
+    {
+     "cue": "pct",
+     "do": "show",
+     "target": "#grid",
+     "dur": 0.5,
+     "note": "3 to 5 in every 100: chronic thromboembolic pulmonary hypertension."
+    },
+    {
+     "do": "to",
+     "target": ".hit",
+     "dur": 0.4,
+     "stagger": 0.2,
+     "at": 0.7,
+     "to": {
+      "fill": "#FFD166",
+      "attr": {
+       "r": 11
+      }
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-p",
+     "at": 0.9
+    }
+   ]
+  },
+  {
+   "type": "figure",
+   "say": "{sp}This is what it becomes: a fibrous cast of the arteries, {tail}with tails from the smaller branches, removed at endarterectomy.",
+   "title": "What the clot becomes",
+   "image": "lib:images/kirklin-5e/fig-25.5.jpg",
+   "cite": "Kirklin/Barratt-Boyes Cardiac Surgery, 5th ed., Fig. 25.5",
+   "marks": [
+    {
+     "cue": "sp",
+     "kind": "ring",
+     "x": 0.22,
+     "y": 0.45,
+     "r": 0.13,
+     "label": "Fibrous cast of the artery",
+     "tone": "hl",
+     "side": "top"
+    },
+    {
+     "cue": "tail",
+     "kind": "pointer",
+     "x": 0.73,
+     "y": 0.84,
+     "label": "Tails from segmental branches",
+     "side": "top"
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "say": "{a}Many patients recall no embolism at all, {b}so the disease is found late. {c}The screening test is a ventilation-perfusion scan.",
+   "title": "Found late",
+   "items": [
+    {
+     "cue": "a",
+     "text": "Often no history of embolism"
+    },
+    {
+     "cue": "b",
+     "text": "Breathlessness on exertion, diagnosed late"
+    },
+    {
+     "cue": "c",
+     "text": "Screen with a V/Q scan",
+     "sub": "A normal scan practically rules CTEPH out",
+     "tone": "good",
+     "icon": "check"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Most emboli dissolve; a few organise. {answer}3 to 5 percent of patients with acute embolism develop CTEPH.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Most emboli **dissolve;** a few **organise** into scar"
+    }
+   ],
+   "answer": "D · **3 to 5%** of acute PE go on to CTEPH"
+  }
+ ]
+}

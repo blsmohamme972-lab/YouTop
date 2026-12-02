@@ -1,0 +1,142 @@
+{
+ "id": "jh-q0216",
+ "topic": "Conduction system",
+ "source": "Johns Hopkins · Q44.1",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which of these principles applies to the sinoatrial and atrioventricular nodes?",
+   "text": "Which of the following principles apply to the **SA node** and **AV node?**"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}D: depolarization of the nodes depends largely on L-type calcium currents. {state}The nodes fire with calcium, not sodium.",
+   "options": [
+    "They are fast-response tissues with a baseline membrane potential of -90 mV",
+    "The SA node is a discrete endocardial structure that is easily damaged",
+    "In most individuals most of the blood supply to both nodes comes from the left circumflex",
+    "Depolarization of the SA and AV nodes depends largely on L-type calcium currents",
+    "Conduction velocity of the nodes is much faster than the infranodal conduction system"
+   ],
+   "correct": 3,
+   "statement": "The SA and AV nodes depolarise mainly through **L-type calcium currents.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Two kinds of action potential",
+   "say": "{fast}A ventricular cell rests at minus 90 millivolts, and fires with a fast sodium current: a steep upstroke. {nodal}A nodal cell rests higher, near minus 60, {drift}and drifts upward by itself: that is the pacemaker. {ca}Its upstroke is slow, carried by L-type calcium channels. So the nodes conduct slowly.",
+   "svg": "<svg viewBox=\"0 70 900 580\" xmlns=\"http://www.w3.org/2000/svg\">\n  <path class=\"axis\" d=\"M88 130 L88 530\"/>\n  <g class=\"guide\"><path id=\"g90\" d=\"M88 490 L860 490\"/><path id=\"g60\" d=\"M88 400 L860 400\"/><path d=\"M88 220 L860 220\"/></g>\n  <text class=\"s\" x=\"78\" y=\"230\" text-anchor=\"end\" style=\"font-size:24px\">0</text>\n  <text id=\"n60\" class=\"s\" x=\"78\" y=\"410\" text-anchor=\"end\" style=\"font-size:24px\">−60</text>\n  <text id=\"n90\" class=\"s\" x=\"78\" y=\"500\" text-anchor=\"end\" style=\"font-size:24px\">−90</text>\n  <text class=\"mono\" x=\"88\" y=\"112\" text-anchor=\"middle\" style=\"font-size:22px\">mV</text>\n  <path id=\"fast\" d=\"M96 490 L150 490 L155 160 L167 206 C210 200 270 220 300 252 C330 300 345 470 372 490 L430 490\" fill=\"none\" stroke=\"#7DD3FC\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  <path id=\"nodal\" d=\"M490 400 L566 340 C586 320 600 222 616 206 C644 200 672 340 700 400 L776 340 C796 320 810 222 826 206 C836 202 846 220 852 240\" fill=\"none\" stroke=\"#FFD166\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  <path id=\"up\" d=\"M566 340 C586 320 600 222 616 206\" fill=\"none\" stroke=\"#F87171\" stroke-width=\"10\" stroke-linecap=\"round\"/>\n  <path id=\"dr\" d=\"M490 400 L566 340\" fill=\"none\" stroke=\"#4ADE80\" stroke-width=\"10\" stroke-linecap=\"round\"/>\n  <g id=\"t-f\"><text class=\"sky\" x=\"262\" y=\"572\" text-anchor=\"middle\">Ventricle, Purkinje</text><text class=\"s\" x=\"262\" y=\"606\" text-anchor=\"middle\">fast response</text></g>\n  <g id=\"t-n\"><text class=\"hl\" x=\"670\" y=\"572\" text-anchor=\"middle\">SA and AV nodes</text><text class=\"s\" x=\"670\" y=\"606\" text-anchor=\"middle\">slow response</text></g>\n  <g id=\"l-na\"><text class=\"sky\" x=\"178\" y=\"150\">Sodium: steep</text></g>\n  <g id=\"l-dr\"><text class=\"good\" x=\"500\" y=\"466\" style=\"font-size:28px\">drifts up: pacemaker</text></g>\n  <g id=\"l-ca\"><text class=\"bad\" x=\"670\" y=\"150\" text-anchor=\"middle\">L-type calcium: slow</text></g>\n</svg>\n",
+   "hidden": [],
+   "steps": [
+    {
+     "cue": "fast",
+     "do": "draw",
+     "target": "#fast",
+     "dur": 1.8,
+     "note": "Fast response: rest at −90 mV, a steep upstroke on sodium."
+    },
+    {
+     "do": "show",
+     "target": "#t-f"
+    },
+    {
+     "do": "show",
+     "target": "#l-na",
+     "at": 0.9
+    },
+    {
+     "do": "to",
+     "target": "#g90",
+     "dur": 0.4,
+     "to": {
+      "stroke": "#7DD3FC"
+     }
+    },
+    {
+     "cue": "nodal",
+     "do": "draw",
+     "target": "#nodal",
+     "dur": 2.4,
+     "note": "Nodal cells rest higher, near −60 mV."
+    },
+    {
+     "do": "show",
+     "target": "#t-n"
+    },
+    {
+     "do": "to",
+     "target": "#g60",
+     "dur": 0.4,
+     "to": {
+      "stroke": "#FFD166"
+     }
+    },
+    {
+     "cue": "drift",
+     "do": "draw",
+     "target": "#dr",
+     "dur": 0.7,
+     "note": "Phase 4 drifts upward by itself: automaticity."
+    },
+    {
+     "do": "show",
+     "target": "#l-dr",
+     "at": 0.3
+    },
+    {
+     "cue": "ca",
+     "do": "draw",
+     "target": "#up",
+     "dur": 0.8,
+     "note": "A slow upstroke on L-type calcium channels: slow conduction."
+    },
+    {
+     "do": "show",
+     "target": "#l-ca",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{a}So the nodes are slow-response tissue, resting near minus 60. {b}The sinus node lies under the epicardium, where the superior vena cava meets the atrium. {c}Both nodes are usually fed by the right coronary artery, {e}and they conduct far more slowly than the His-Purkinje system.",
+   "items": [
+    {
+     "cue": "a",
+     "option": 0,
+     "why": "Slow-response tissue, resting near −60 mV"
+    },
+    {
+     "cue": "b",
+     "option": 1,
+     "why": "The SA node is subepicardial, at the SVC-atrial junction"
+    },
+    {
+     "cue": "c",
+     "option": 2,
+     "why": "Usually the right coronary artery"
+    },
+    {
+     "cue": "e",
+     "option": 4,
+     "why": "The nodes conduct far more slowly"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Sodium fires the working muscle; calcium fires the nodes. {answer}Nodal depolarization depends on L-type calcium currents.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "**Sodium** fires the working muscle; **calcium** fires the nodes"
+    }
+   ],
+   "answer": "D · Nodal depolarization: **L-type calcium** currents"
+  }
+ ]
+}

@@ -1,0 +1,286 @@
+{
+ "id": "jh-q0213",
+ "topic": "Atrial fibrillation",
+ "source": "Johns Hopkins · Q43.3",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which of these is not associated with atrial fibrillation?",
+   "text": "Which is **not** associated with **atrial fibrillation?**"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}B: aortic aneurysm. {state}An aortic aneurysm is not a companion of atrial fibrillation.",
+   "options": [
+    "Hypertension",
+    "Aortic aneurysm",
+    "Congestive heart failure",
+    "Valvular heart disease",
+    "Ischemic heart disease"
+   ],
+   "correct": 1,
+   "statement": "**Aortic aneurysm** is not one of the conditions associated with atrial fibrillation."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "What loads the atria",
+   "say": "Atrial fibrillation follows whatever stretches or scars the atria. {htn}Hypertension, the commonest: a thick, stiff ventricle raises atrial pressure. {hf}Heart failure, {valve}valve disease, above all mitral, {isch}and coronary disease do the same. {af}Stretch and fibrosis make the substrate. {aneu}An aortic aneurysm puts no load on the atria.",
+   "svg": "<svg viewBox=\"60 40 930 810\" xmlns=\"http://www.w3.org/2000/svg\">\n  <path id=\"la\" d=\"M150 334 C150 190 240 120 330 120 C420 120 510 190 510 334 Z\" fill=\"#3A1820\" stroke=\"#B8707A\" stroke-width=\"8\" stroke-linejoin=\"round\"/>\n  <path id=\"cav\" class=\"cavity\" d=\"M200 326 C200 520 260 690 330 690 C400 690 460 520 460 326 Z\"/>\n  <path id=\"mus\" class=\"muscle\" d=\"M200 330 L150 330 C150 560 240 750 330 750 C420 750 510 560 510 330 L460 330 C460 520 400 690 330 690 C260 690 200 520 200 330 Z\"/>\n  <text class=\"mono\" x=\"330\" y=\"330\" text-anchor=\"middle\" style=\"fill:rgba(255,255,255,.8);font-size:22px\"></text>\n  <text class=\"mono\" x=\"330\" y=\"560\" text-anchor=\"middle\">LV</text>\n  <path class=\"leaflet\" d=\"M200 330 C240 334 290 360 324 420\"/><path class=\"leaflet\" d=\"M460 330 C420 334 370 360 336 420\"/>\n  <g id=\"scar\"><circle cx=\"137\" cy=\"202\" r=\"10\" fill=\"#EADFC6\"/><circle cx=\"523\" cy=\"202\" r=\"10\" fill=\"#EADFC6\"/><circle cx=\"185\" cy=\"122\" r=\"10\" fill=\"#EADFC6\"/><circle cx=\"475\" cy=\"122\" r=\"10\" fill=\"#EADFC6\"/><circle cx=\"262\" cy=\"73\" r=\"10\" fill=\"#EADFC6\"/><circle cx=\"398\" cy=\"73\" r=\"10\" fill=\"#EADFC6\"/></g>\n  <g id=\"w1\" class=\"wv\"><path d=\"M298 210 A36 36 0 1 1 262 174\" fill=\"none\" stroke=\"#7DD3FC\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M262 174 l-4 -13 l17 11 Z\" fill=\"#7DD3FC\"/></g><g id=\"w2\" class=\"wv\"><path d=\"M428 196 A32 32 0 1 1 396 164\" fill=\"none\" stroke=\"#7DD3FC\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M396 164 l-4 -13 l17 11 Z\" fill=\"#7DD3FC\"/></g><g id=\"w3\" class=\"wv\"><path d=\"M358 270 A28 28 0 1 1 330 242\" fill=\"none\" stroke=\"#7DD3FC\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M330 242 l-4 -13 l17 11 Z\" fill=\"#7DD3FC\"/></g>\n  <text id=\"t-la\" class=\"mono\" x=\"330\" y=\"160\" text-anchor=\"middle\">LEFT ATRIUM</text>\n  <g id=\"r-htn\"><rect id=\"b-htn\" class=\"panel\" x=\"610\" y=\"150\" width=\"360\" height=\"66\" rx=\"16\"/><text x=\"634\" y=\"194\">Hypertension</text></g><path id=\"p-htn\" d=\"M606 183 C560 183 540 240 470 230\" fill=\"none\"/><g id=\"r-hf\"><rect id=\"b-hf\" class=\"panel\" x=\"610\" y=\"236\" width=\"360\" height=\"66\" rx=\"16\"/><text x=\"634\" y=\"280\">Heart failure</text></g><path id=\"p-hf\" d=\"M606 269 C560 269 540 240 470 230\" fill=\"none\"/><g id=\"r-val\"><rect id=\"b-val\" class=\"panel\" x=\"610\" y=\"322\" width=\"360\" height=\"66\" rx=\"16\"/><text x=\"634\" y=\"366\">Valve disease</text></g><path id=\"p-val\" d=\"M606 355 C560 355 540 240 470 230\" fill=\"none\"/><g id=\"r-isc\"><rect id=\"b-isc\" class=\"panel\" x=\"610\" y=\"408\" width=\"360\" height=\"66\" rx=\"16\"/><text x=\"634\" y=\"452\">Coronary disease</text></g><path id=\"p-isc\" d=\"M606 441 C560 441 540 240 470 230\" fill=\"none\"/>\n  <g id=\"r-an\"><rect class=\"panel\" x=\"610\" y=\"560\" width=\"360\" height=\"66\" rx=\"16\"/><text x=\"634\" y=\"604\" style=\"fill:rgba(255,255,255,.55)\">Aortic aneurysm</text>\n    <path d=\"M622 593 L950 593\" stroke=\"#F87171\" stroke-width=\"5\" stroke-linecap=\"round\"/></g>\n  <g id=\"l-an\"><text class=\"s\" x=\"790\" y=\"664\" text-anchor=\"middle\">no load on the atria</text></g>\n  <g id=\"l-af\"><text class=\"sky\" x=\"330\" y=\"832\" text-anchor=\"middle\">Stretch and scar: fibrillation</text></g>\n</svg>\n",
+   "hidden": [],
+   "steps": [
+    {
+     "cue": "htn",
+     "do": "to",
+     "target": "#b-htn",
+     "dur": 0.4,
+     "note": "Hypertension, the commonest: a thick, stiff ventricle raises atrial pressure.",
+     "to": {
+      "fill": "rgba(255,209,102,.2)",
+      "stroke": "#FFD166"
+     }
+    },
+    {
+     "do": "to",
+     "target": "#mus",
+     "dur": 1.3,
+     "to": {
+      "attr": {
+       "d": "M200 330 L150 330 C132 570 232 778 330 778 C428 778 528 570 510 330 L460 330 C438 500 386 656 330 656 C274 656 222 500 200 330 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#cav",
+     "dur": 1.3,
+     "to": {
+      "attr": {
+       "d": "M200 326 C222 500 274 656 330 656 C386 656 438 500 460 326 Z"
+      }
+     }
+    },
+    {
+     "do": "flow",
+     "path": "#p-htn",
+     "count": 3,
+     "dur": 1.0,
+     "color": "#FFD166",
+     "r": 7,
+     "until": "hf"
+    },
+    {
+     "do": "to",
+     "target": "#la",
+     "dur": 1.2,
+     "at": 0.8,
+     "to": {
+      "attr": {
+       "d": "M 150.0 334.0 C 129.0 184.0 234.0 102.0 330.0 102.0 C 426.0 102.0 531.0 184.0 510.0 334.0 Z"
+      }
+     }
+    },
+    {
+     "do": "hide",
+     "target": "#t-la",
+     "dur": 0.3,
+     "at": 0.8
+    },
+    {
+     "cue": "hf",
+     "do": "to",
+     "target": "#b-hf",
+     "dur": 0.4,
+     "note": "Heart failure, valve disease and coronary disease load the atria too.",
+     "to": {
+      "fill": "rgba(255,209,102,.2)",
+      "stroke": "#FFD166"
+     }
+    },
+    {
+     "do": "flow",
+     "path": "#p-hf",
+     "count": 2,
+     "dur": 0.8,
+     "color": "#FFD166",
+     "r": 7,
+     "until": "valve"
+    },
+    {
+     "do": "to",
+     "target": "#la",
+     "dur": 0.8,
+     "at": 0.3,
+     "to": {
+      "attr": {
+       "d": "M 150.0 334.0 C 111.5 179.0 229.0 87.0 330.0 87.0 C 431.0 87.0 548.5 179.0 510.0 334.0 Z"
+      }
+     }
+    },
+    {
+     "cue": "valve",
+     "do": "to",
+     "target": "#b-val",
+     "dur": 0.4,
+     "to": {
+      "fill": "rgba(255,209,102,.2)",
+      "stroke": "#FFD166"
+     }
+    },
+    {
+     "do": "flow",
+     "path": "#p-val",
+     "count": 2,
+     "dur": 0.8,
+     "color": "#FFD166",
+     "r": 7,
+     "until": "isch"
+    },
+    {
+     "do": "to",
+     "target": "#la",
+     "dur": 0.8,
+     "at": 0.3,
+     "to": {
+      "attr": {
+       "d": "M 150.0 334.0 C 94.0 174.0 224.0 72.0 330.0 72.0 C 436.0 72.0 566.0 174.0 510.0 334.0 Z"
+      }
+     }
+    },
+    {
+     "cue": "isch",
+     "do": "to",
+     "target": "#b-isc",
+     "dur": 0.4,
+     "to": {
+      "fill": "rgba(255,209,102,.2)",
+      "stroke": "#FFD166"
+     }
+    },
+    {
+     "do": "flow",
+     "path": "#p-isc",
+     "count": 2,
+     "dur": 0.8,
+     "color": "#FFD166",
+     "r": 7,
+     "until": "af"
+    },
+    {
+     "do": "to",
+     "target": "#la",
+     "dur": 0.8,
+     "at": 0.3,
+     "to": {
+      "attr": {
+       "d": "M150 334 C80 170 220 60 330 60 C440 60 580 170 510 334 Z"
+      }
+     }
+    },
+    {
+     "cue": "af",
+     "do": "show",
+     "target": "#scar",
+     "note": "Stretch and fibrosis make the substrate of atrial fibrillation."
+    },
+    {
+     "do": "show",
+     "target": ".wv",
+     "stagger": 0.15,
+     "at": 0.3
+    },
+    {
+     "do": "show",
+     "target": "#l-af",
+     "at": 0.5
+    },
+    {
+     "do": "to",
+     "target": "#w1",
+     "dur": 1.2,
+     "repeat": 12,
+     "ease": "none",
+     "at": 0.3,
+     "to": {
+      "rotation": 360,
+      "svgOrigin": "262 210"
+     }
+    },
+    {
+     "do": "to",
+     "target": "#w2",
+     "dur": 1.4,
+     "repeat": 12,
+     "ease": "none",
+     "at": 0.3,
+     "to": {
+      "rotation": -360,
+      "svgOrigin": "396 196"
+     }
+    },
+    {
+     "do": "to",
+     "target": "#w3",
+     "dur": 1.6,
+     "repeat": 12,
+     "ease": "none",
+     "at": 0.3,
+     "to": {
+      "rotation": 360,
+      "svgOrigin": "330 270"
+     }
+    },
+    {
+     "cue": "aneu",
+     "do": "show",
+     "target": "#r-an",
+     "note": "An aortic aneurysm puts no load on the atria: no link."
+    },
+    {
+     "do": "show",
+     "target": "#l-an",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "say": "Add to them {a}age, {b}obesity and sleep apnoea, {c}thyrotoxicosis and alcohol, {d}and cardiac surgery itself: about a third of patients fibrillate afterwards.",
+   "title": "Other companions",
+   "items": [
+    {
+     "cue": "a",
+     "text": "Age"
+    },
+    {
+     "cue": "b",
+     "text": "Obesity and sleep apnoea"
+    },
+    {
+     "cue": "c",
+     "text": "Thyrotoxicosis, alcohol"
+    },
+    {
+     "cue": "d",
+     "text": "Cardiac surgery",
+     "sub": "Postoperative AF in about a third of patients",
+     "tone": "hl"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Anything that stretches or scars the atria invites fibrillation. {answer}An aortic aneurysm does not.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Whatever **stretches or scars** the atria invites AF"
+    }
+   ],
+   "answer": "B · **Aortic aneurysm** is not associated with AF"
+  }
+ ]
+}

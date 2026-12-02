@@ -1,0 +1,218 @@
+{
+ "id": "jh-q0214",
+ "topic": "Surgery for atrial fibrillation",
+ "source": "Johns Hopkins · Q43.4",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which of these is not an indication for surgical ablation?",
+   "text": "Which of the following is **not** an indication for **surgical ablation?**"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}D: a patient with atrial fibrillation and a left atrial appendage thrombus. {state}A clot is not a reason to ablate.",
+   "options": [
+    "A symptomatic patient with AF undergoing another cardiac surgical procedure",
+    "An asymptomatic patient with AF undergoing another cardiac surgical procedure",
+    "Stand-alone surgery after two failed catheter ablations",
+    "A patient with atrial fibrillation and a left atrial appendage thrombus",
+    "A contraindication to long-term anticoagulation and a CHADS score of 3"
+   ],
+   "correct": 3,
+   "statement": "AF with a **left atrial appendage thrombus** is not, by itself, an indication for surgical ablation."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Why a clot forms",
+   "say": "{sr}In sinus rhythm the left atrial appendage contracts and empties briskly. {af}In atrial fibrillation it stops contracting, and blood stagnates. {clot}A thrombus forms. {no}It is a consequence of fibrillation, treated with anticoagulation: not a reason to ablate.",
+   "svg": "<svg viewBox=\"40 70 820 680\" xmlns=\"http://www.w3.org/2000/svg\">\n  <!-- the appendage, then the atrium over its neck -->\n  <path d=\"M468 286 C520 220 600 190 660 150 C700 124 760 110 790 150 C814 184 790 230 750 250 C690 280 600 300 536 356 Z\" fill=\"#3A1820\" stroke=\"#B8707A\" stroke-width=\"7\" stroke-linejoin=\"round\"/>\n  <g fill=\"none\" stroke=\"#6E3A44\" stroke-width=\"5\" stroke-linecap=\"round\"><path d=\"M610 200 L630 262\"/><path d=\"M660 172 L684 244\"/><path d=\"M712 150 L736 226\"/></g>\n  <path d=\"M80 430 C80 290 220 230 360 248 C480 264 540 344 540 464 C540 604 420 700 280 700 C160 700 80 604 80 430 Z\" fill=\"#3A1820\" stroke=\"#B8707A\" stroke-width=\"7\"/>\n  <path d=\"M474 300 L530 350\" stroke=\"#3A1820\" stroke-width=\"16\" stroke-linecap=\"round\"/>\n  <text class=\"mono\" x=\"290\" y=\"500\" text-anchor=\"middle\">LEFT ATRIUM</text>\n  <path id=\"fin\" d=\"M360 430 C460 330 600 250 742 176\" fill=\"none\"/><path id=\"fout\" d=\"M744 204 C640 268 520 340 400 450\" fill=\"none\"/>\n  <path id=\"clot\" d=\"M700 152 C730 122 780 132 786 166 C790 202 750 238 716 230 C690 222 680 178 700 152 Z\" fill=\"#7F1D1D\" stroke=\"#DC2626\" stroke-width=\"4\"/>\n  <g id=\"l-app\"><text x=\"540\" y=\"150\" text-anchor=\"end\">Appendage</text><path class=\"lead\" d=\"M548 144 L640 168\"/></g>\n  <g id=\"l-brisk\"><text class=\"good\" x=\"600\" y=\"372\">Brisk flow</text></g>\n  <g id=\"l-stasis\"><text class=\"bad\" x=\"600\" y=\"372\">Stasis</text></g>\n  <g id=\"l-clot\"><text class=\"bad\" x=\"764\" y=\"334\" text-anchor=\"middle\">Thrombus</text></g>\n  <!-- the rhythm -->\n  <rect class=\"panel\" x=\"524\" y=\"592\" width=\"330\" height=\"140\" rx=\"18\"/>\n  <text id=\"t-sr\" class=\"mono\" x=\"689\" y=\"580\" text-anchor=\"middle\" style=\"fill:#4ADE80\">SINUS RHYTHM</text>\n  <text id=\"t-af\" class=\"mono\" x=\"689\" y=\"580\" text-anchor=\"middle\" style=\"fill:#F87171\">ATRIAL FIBRILLATION</text>\n  <path id=\"e-sr\" d=\"M540 678 l14 0 q9 -16 18 0 l10 0 l5 8 l8 -62 l8 74 l6 -20 l12 0 q12 -22 24 0 l-5 0 l14 0 q9 -16 18 0 l10 0 l5 8 l8 -62 l8 74 l6 -20 l12 0 q12 -22 24 0 l-5 0 l14 0 q9 -16 18 0 l10 0 l5 8 l8 -62 l8 74 l6 -20 l12 0 q12 -22 24 0 l-5 0\" fill=\"none\" stroke=\"#4ADE80\" stroke-width=\"4.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>\n  <path id=\"e-af\" d=\"M540 678 q5 6 10 0 q5 -8 10 0 q5 -8 10 0 l4 8 l8 -62 l8 74 l6 -20 q5 6 10 0 q5 -5 10 0 q5 -8 10 0 l4 8 l8 -62 l8 74 l6 -20 q5 8 10 0 q5 5 10 0 q5 -8 10 0 q5 -7 10 0 q5 -8 10 0 q5 -7 10 0 q5 8 10 0 q5 -5 10 0 l4 8 l8 -62 l8 74 l6 -20 q5 -8 10 0 q5 6 10 0 l4 8 l8 -62 l8 74 l6 -20 q5 6 10 0 q5 5 10 0 q5 8 10 0 q5 -8 10 0\" fill=\"none\" stroke=\"#F87171\" stroke-width=\"4.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>\n</svg>\n",
+   "hidden": [],
+   "steps": [
+    {
+     "cue": "sr",
+     "do": "draw",
+     "target": "#e-sr",
+     "dur": 1.4,
+     "note": "Sinus rhythm: the appendage contracts and empties briskly."
+    },
+    {
+     "do": "show",
+     "target": "#t-sr"
+    },
+    {
+     "do": "show",
+     "target": "#l-app"
+    },
+    {
+     "do": "flow",
+     "path": "#fin",
+     "until": "af",
+     "count": 4,
+     "dur": 1.0
+    },
+    {
+     "do": "flow",
+     "path": "#fout",
+     "until": "af",
+     "count": 4,
+     "dur": 1.0,
+     "at": 0.5
+    },
+    {
+     "do": "show",
+     "target": "#l-brisk",
+     "at": 0.4
+    },
+    {
+     "cue": "af",
+     "do": "hide",
+     "target": "#e-sr, #t-sr, #l-brisk",
+     "dur": 0.3
+    },
+    {
+     "do": "draw",
+     "target": "#e-af",
+     "dur": 1.6,
+     "note": "Atrial fibrillation: the appendage no longer contracts. Blood stagnates."
+    },
+    {
+     "do": "show",
+     "target": "#t-af",
+     "at": 0.2
+    },
+    {
+     "do": "flow",
+     "path": "#fin",
+     "count": 2,
+     "dur": 3.6,
+     "r": 8
+    },
+    {
+     "do": "show",
+     "target": "#l-stasis",
+     "at": 0.5
+    },
+    {
+     "cue": "clot",
+     "do": "show",
+     "target": "#clot",
+     "pop": true,
+     "dur": 1.0,
+     "note": "A thrombus forms in the appendage."
+    },
+    {
+     "do": "show",
+     "target": "#l-clot",
+     "at": 0.5
+    },
+    {
+     "do": "hide",
+     "target": "#l-stasis",
+     "dur": 0.3
+    },
+    {
+     "cue": "no",
+     "do": "pulse",
+     "target": "#clot",
+     "times": 2,
+     "scale": 1.08,
+     "note": "It is treated with anticoagulation: not, in itself, a reason to ablate."
+    }
+   ]
+  },
+  {
+   "type": "figure",
+   "say": "Surgical ablation, the Cox-Maze, {pv}isolates the pulmonary veins, {line}adds lines that block re-entry {ra}in both atria, {laa}and removes the appendage.",
+   "title": "The Cox-Maze lesions",
+   "image": "lib:images/sabiston-chest/fig-90.4.jpg",
+   "cite": "Sabiston & Spencer Surgery of the Chest, Fig. 90.4",
+   "marks": [
+    {
+     "cue": "pv",
+     "kind": "ring",
+     "x": 0.468,
+     "y": 0.565,
+     "r": 0.062,
+     "label": "Pulmonary veins isolated",
+     "tone": "good",
+     "side": "bottom"
+    },
+    {
+     "cue": "line",
+     "kind": "pointer",
+     "x": 0.455,
+     "y": 0.69,
+     "label": "Line to the mitral annulus",
+     "side": "bottom"
+    },
+    {
+     "cue": "ra",
+     "kind": "pointer",
+     "x": 0.63,
+     "y": 0.5,
+     "label": "Right atrial lines",
+     "side": "bottom"
+    },
+    {
+     "cue": "laa",
+     "kind": "ring",
+     "x": 0.386,
+     "y": 0.37,
+     "r": 0.035,
+     "label": "Left appendage removed",
+     "tone": "hl",
+     "side": "top"
+    }
+   ],
+   "crop": {
+    "x": 0.28,
+    "y": 0.19,
+    "w": 0.52,
+    "h": 0.81
+   }
+  },
+  {
+   "type": "points",
+   "say": "It is indicated {a}when a patient with fibrillation has another cardiac operation, {b}alone, after failed catheter ablation, {c}or when anticoagulation is impossible and the stroke risk is high.",
+   "title": "When it is indicated",
+   "items": [
+    {
+     "cue": "a",
+     "text": "With another cardiac operation",
+     "sub": "Symptomatic AF, and selected patients without symptoms",
+     "tone": "good",
+     "icon": "check"
+    },
+    {
+     "cue": "b",
+     "text": "Stand-alone",
+     "sub": "After failed catheter ablation",
+     "tone": "good",
+     "icon": "check"
+    },
+    {
+     "cue": "c",
+     "text": "No anticoagulation possible",
+     "sub": "With a high stroke risk, such as a CHADS score of 3",
+     "tone": "good",
+     "icon": "check"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Ablate during another heart operation, or after catheter ablation has failed. {answer}An appendage thrombus is not an indication.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Ablate **during another operation,** or after failed catheter ablation"
+    }
+   ],
+   "answer": "D · An **appendage thrombus** is not an indication"
+  }
+ ]
+}
