@@ -50,6 +50,16 @@ State on 2026-12-02:
 - Published with their Animation: `jh-q0178` (made by hand, the model) and the four pilot lessons `jh-q0182`,
   `jh-q0207`, `jh-q0218`, `jh-q0231` (each written by one agent and checked by a second; all four judged good, answers
   match the lessons). The lesson `jh-q0182` had a scanning slip in option A ("0.7 em"), corrected to "0.7 cm".
+- **2.9 showed the Animation tab all black on the owner's phone** (voice and progress bar worked). Cause found in
+  code: the WebView had no layout params, so the page saw a height of 0 and scaled the film to nothing. Fixed in
+  **2.9.1 (versionCode 21), sent to the owner; not yet confirmed on their phone.** If still black, ask for a screenshot;
+  the Robolectric screen test cannot draw WebView content, so only the phone can confirm it.
+- **Next, asked by the owner ("اكمل ١٠ دروس اخرى"):** animations for `jh-q0179`, `0180`, `0183`, `0184`, `0186`,
+  `0187`, `0189`, `0190`, `0191`, `0192`. Started (one agent per lesson, no second reviewer, per the economy rule) and
+  then stopped by the owner's "Stop and handoff" before any file was written: nothing of them exists yet. Check the
+  medicine and every preview sheet yourself before publishing them.
+- Branch `ccr-4d386cf7-4se1m2` holds all of this and is pushed; **no pull request to `main` yet** (the owner has not
+  said "ميرج" for it). `main` therefore does not yet hold the code of 2.9/2.9.1 that the owner's phone runs.
 - **Waiting for the owner's opinion of the look on their phone before the other 45** (`jh-q0179` to `jh-q0238`, in book
   order, less the five done). Do not start them unasked.
 - After 2.9 was sent, one small player fix was made (a ring on a book picture showed as a dot before it was drawn);
