@@ -1,6 +1,6 @@
 # Where the work stands
 
-Updated 2026-12-02, evening (Animations: 37 of the first fifty published, 5 more written, 8 to write; GitHub refused pushes at the end, see the Animations section; before that, 2026-11-26: pictures-first production line; a style and quotation source per hundred lessons; SESAT 13 pictures checked; SESATS 12 prompts 1-100 with 100 new symbols). Whoever works on YouTop next: read `CLAUDE.md`, then this, then
+Updated 2026-12-02, evening (Animations: 42 of the first fifty published, 8 to write, see the Animations section; before that, 2026-11-26: pictures-first production line; a style and quotation source per hundred lessons; SESAT 13 pictures checked; SESATS 12 prompts 1-100 with 100 new symbols). Whoever works on YouTop next: read `CLAUDE.md`, then this, then
 `docs/content-guide.md` and the `youtop-lessons` skill. Rewrite this file whenever the state changes (it replaces the
 `status-<n>.txt` files in the Drive folder "YouTop private", which stop at 7).
 
@@ -46,16 +46,13 @@ are checked before anything is published.
 
 State on 2026-12-02, evening (the owner: «اكمل ٥٠ درس بشكل احترافي جدا بنفسك دون فتح عدة عملاء», then «احفظ التقدم … نكمل العمل غدا»):
 
-- **The fifty** are Johns Hopkins `jh-q0178` to `jh-q0238` in book order. **Written, checked and published: 37**
-  (`0178` to `0224`: every lesson of the fifty up to `jh-q0224`). **Written and checked, NOT yet published: 5**
-  (`jh-q0225` to `0229`). **Still to write: 8** (`jh-q0230`, `0232`, `0233`, `0234`, `0235`, `0236`, `0237`, `0238`).
-- **GitHub refused every push from about 23:00** (403, "push_denied": the owner's GitHub connection lost write access,
-  as on 2026-11-26). What is on GitHub: branch `ccr-49bd2aee-k7fvgo` up to the storyboards of `jh-q0224`, and `content`
-  up to the Animations of `jh-q0224`. What existed only in that session's container: one commit with the storyboards
-  `jh-q0225` to `0229`, the sources in `anim/src` and this note. The owner was sent it as a file
-  (`youtop-unpushed-2026-12-02.bundle`; restore with `git pull <file> ccr-49bd2aee-k7fvgo`). **If
-  `drafts/johns-hopkins-2016/anim/jh-q0225.json` is missing when you read this, ask the owner for that file or write
-  those five again.** Then publish `0225` to `0229` (attach + publish, below) and write the last eight.
+- **The fifty** are Johns Hopkins `jh-q0178` to `jh-q0238` in book order. **Written, checked and published: 42**
+  (`0178` to `0229`: every lesson of the fifty up to `jh-q0229`). **Still to write: 8** (`jh-q0230`, `0232`, `0233`,
+  `0234`, `0235`, `0236`, `0237`, `0238`).
+- GitHub refused every push for about an hour at the end of the session (403, "push_denied": the owner's GitHub
+  connection had lost write access, as on 2026-11-26). The owner reconnected it and everything was pushed: this
+  branch (`ccr-49bd2aee-k7fvgo`) and `content` both hold the work up to `jh-q0229`. If pushes are refused again, the
+  owner reconnects GitHub at claude.ai/connect-github; nothing else helps.
 - One agent wrote all of them, one lesson at a time, no helpers (the owner's order). Each film: question, answer,
   "Additional info", one or two drawings that move (a heart that dilates, a clot that organises, a cast peeled out,
   an action potential drawn), a book picture with a pointer where the library has a clear one, a short list or
