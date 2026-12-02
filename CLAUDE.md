@@ -127,6 +127,7 @@ something looks wrong on theirs.
   studies only it), saved lessons,
   `SettingsTab.kt` (pace, lesson behaviour, sync, backup, advanced timing). `Parts.kt` holds the
   shared pieces (cards, switches, buttons); use them for anything new so pages keep one look.
+- `data/Feedback.kt`, `ui/RedoSheet.kt` — "Good" / "Redo" notes and the GitHub issue they are sent as.
 - `data/Backup.kt` — the learning history as a file the owner saves and restores from Settings.
 
 Keep new fields in `Models.kt` optional with defaults, so older content keeps loading, and keep
@@ -135,6 +136,38 @@ keep loading. Content is never trusted: a book that cannot be read is skipped (t
 stays), repeated ids are dropped, and a question without a valid answer is not asked
 (`Lesson.clean()`); keep it that way when the format grows. Every text the owner sees is in
 `res/values/strings.xml` and `res/values-ar/strings.xml`; add both.
+
+## Lesson feedback from the app (read it at the start of every session)
+
+Since 2.6 every lesson has two buttons on the left: **Good** ("good job": the owner likes this lesson, make
+more like it) and **Redo** (a window where the owner ticks what is wrong and writes what should change).
+The app keeps these notes on the phone and sends them as a **GitHub issue** on this repository titled
+`Lesson feedback: …` (the browser opens with it written in; the owner presses "Create"). "Good" alone
+waits until the next Redo, or Settings → Notes for the agent → Send.
+
+Each note in the issue body:
+
+    ### REDO <book id>/<chapter id>/<lesson id>
+    Title: …
+    Wrong: picture, story          (codes: picture spotlight circles story voice explanation question answer tags symbols english other)
+    Where: story, sentence 7 of 12: «first words of that sentence»
+    Note:
+    > the owner's words
+
+    ### GOOD <book id>/<chapter id>/<lesson id>
+
+**A lesson sent for a redo is held back on the phone at once** (since 2.8): it leaves the feed, is not rated and
+never comes back for review, until a newer version of the same lesson arrives. The version is the lesson's `rev`
+(`Lesson.rev`), and only `publish.py --redone <book>/<chapter>/<lesson> …` raises it (it refuses a lesson that is
+unchanged or not published). The phone then shows the new lesson in place of the old one, as a new lesson (its
+old progress is forgotten). So: **every REDO must end with a publish that names it in `--redone`**, or the owner
+never sees that lesson again (Settings → Notes for the agent can show held lessons again by hand). Never change the
+lesson's id. `rev` is carried over by publish.py, so rebuilding a chapter never lowers it.
+
+What to do: list open issues whose title starts with `Lesson feedback` (GitHub MCP `list_issues`).
+`symbols` = the recurring symbols (`content/symbols.json`); `english` = the English wording (explanation, question,
+options, title). Redo each REDO with the `youtop-lessons` skill (keep the ids); learn from each GOOD what the owner likes
+(note it in `docs/status.md`). When an issue is fully handled, comment what was done, with the footer, and close it.
 
 ## Updating content (no APK needed)
 
@@ -188,8 +221,24 @@ under `book/chapter/lesson` on their phone.
   make the pictures while the agent writes; the story told by a woman narrator with a voice for
   each character and exact timings (`voice.py`); then spots and numbered marks from the picture.
 - The picture is never zoomed or cropped; only a spotlight moves over it, in step with the voice.
+- Since 2026-11-22 a number in a picture is drawn, never written, with one recurring symbol per digit and a golden
+  drop for the decimal point (`content/symbols.md`, "Numbers"): each sounds like its digit in Arabic, holds it and
+  looks like it. They are small, as a tattoo, a painting on a wall or a design on an object in the scene, the digits
+  side by side, left to right. The owner asked for exactly this ("visual numbers that sound like them, never lost
+  from mind"; "a drawing on a wall that has meaning, or a tattoo on a hand ... not taking a big space").
+- Since 2026-11-22 every lesson focuses on its question stem and the text of the correct option (the owner's rule 7):
+  one **anchor**, the central image that joins what is asked to the correct answer, built on a recurring symbol
+  (`anchor:`), and **twelve symbols** in its picture: at least 4 recurring symbols from `content/symbols.json` (the
+  hotel and its rooms do not count; a number counts once), 5 one-off sound-alikes and up to 3 others, all named in its
+  `keywords:` and drawn. The tools refuse a new prompt that falls short. Recurring symbols may be improved or edited
+  (the owner allowed it), always through the audit.
+- Since 2026-11-26 (the owner): the production line is pictures first (prompts and checking the owner's pictures; stories,
+  voice, spots and marks afterwards); every hundred lessons gets its own picture style and quotation source, chosen by the
+  agent (`style:`/`theme:` in the batch file or the book's json); all cardiac surgery, adult and congenital; and **every
+  new hundred lessons adds 100 new audited recurring symbols** (see the skill, rule 7).
 - The Arabic story is a real story with no medical explanation in it; the science is in the
-  English explanation (see `docs/content-guide.md`, "The story is a story").
+  English explanation (see `docs/content-guide.md`, "The story is a story"). The owner asked on 2026-11-22 for
+  stories in the linguistic style of the Quran, then cancelled that idea entirely the same evening: do not bring it back.
 - Each lesson plays story → explanation → question automatically, and waits there for the answer. "Question first"
   in Library → Study skips straight to the question.
 - The app is for the owner's personal use and is meant to be as engaging as possible.

@@ -143,6 +143,39 @@ facts sit on a route (a memory palace); (5) recurring concepts use the same symb
 from `content/symbols.json`, where new symbols are added only after `tools/content/symbols.py audit` approves them (the owner's decision: the audit decides). The prompt
 is the most important step of the work, the story the second.
 
+**Since 2026-11-22 two more rules** (the owner): (6) numbers are drawn with the number symbols, small, never written
+(below); (7) every lesson has an **anchor**, one central image that joins what the question asks to its correct
+answer, built on a recurring symbol (`anchor:` in `batch.txt`), and **twelve symbols** in its picture, all on the
+question stem and the text of the correct option: at least 4 recurring symbols (the hotel frame does not count; a
+number counts once), 5 one-off sound-alikes and up to 3 others. Recurring symbols may be improved or edited when that
+helps (the owner allowed it), always through the audit. `symbols.py check` and `batch.py prompts` refuse a lesson that
+falls short; `batch.py build` only warns, for lessons drawn before.
+
+**Numbers (since 2026-11-22, the owner).** Pictures carry no written numbers, so a number that matters (a size, a
+dose, a percentage, a time) is drawn with the number symbols: one recurring symbol for each digit and the golden drop
+for the decimal point (`content/symbols.md`, "Numbers"): 0 a golden whistle (صفّارة), 1 a white unicorn (وحيد القرن),
+2 a green dragon (تنّين), 3 a red fox with three tails (ثعلب), 4 a square graduation cap (قبّعة مربّعة), 5 a blue
+Hamsa hand (خمسة), 6 the Sitt in her golden gown (الستّ), 7 a swimmer diving (سبّاح), 8 a violin (كمان), 9 a monkey
+hanging by its tail (سعدان), and the golden drop (نقطة). Each one sounds like its digit in Arabic, holds it (one
+horn, two wings, three tails, four corners, five fingers) and looks like it, so any one of the three brings back the
+others. How a number appears (the owner's words: "a drawing on a wall that has meaning, or a tattoo on a hand, or a
+drawing on one of the picture's elements; very clear, harmonious, and not taking a big space"):
+- **small**, as a drawing that belongs in the scene: a tattoo on a hand or arm, a painting on a wall (a mural, a shop
+  sign, graffiti), or a design painted, carved, printed or embroidered on an object, best on the thing whose value it
+  gives (painted on the orca's side for an aortic size). In the picture's own style and colours, crisp and easy to
+  read, never competing with the focal point;
+- the digits side by side, the same size, left to right as a number is written; a repeated digit drawn twice (55 =
+  two Hamsa hands); the golden drop set low between the whole and the fraction (5.5 = Hamsa, drop, Hamsa);
+- the story names the digits in order, by those Arabic names, and where they are drawn (the sound is the hook, and
+  the order never depends on the picture alone); units are never drawn, the explanation gives them;
+- one number per picture, two at most: the one the answer turns on.
+
+In `keywords:` write `number 5.5 (aortic size for surgery, cm) -> a small tattoo on the sailor's wrist: a blue hamsa
+hand, a golden drop and a blue hamsa hand`. `symbols.py check` (and so `batch.py prompts`) refuses a number whose
+digits are missing or out of order, or that does not say where it is drawn (tattoo, painting, carved, printed...); a
+repeated digit may be named once with its count ("two hamsa hands"). The prompt asks for numbers as small, neat
+drawings, never written digits. A number counts as one of the lesson's four recurring symbols, however many digits it has.
+
 ### Step 4 — quotations
 
 The Arabic story ends with a **real** quotation from the book's author, chosen to fit that

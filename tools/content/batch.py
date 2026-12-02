@@ -27,6 +27,9 @@ The batch file (UTF-8 text). A line "== 41" starts question 41; then "key: value
 "story:" and "explanation:" are followed by one sentence per line.
 
     book: shahzad-2015
+    style: ...                            (optional: this batch's picture style, in place of the book's;
+                                           the owner wants a new style every hundred lessons, 2026-11-26)
+    theme: ...                            (optional: this batch's setting and quotation source)
     == 41
     title: The cardiac cycle: isovolumetric contraction
     titleAr: الدورة القلبية: الانقباض متساوي الحجم
@@ -38,7 +41,12 @@ The batch file (UTF-8 text). A line "== 41" starts question 41; then "key: value
                                            repeats them at its end as things that must be exactly so)
     keywords: atropine -> a gold TROPHY ("a-TRO-pine"); asystole -> a nun, "a SISTER", lying still
                                           (the owner's rule 2: every abstract term of the answer as a
-                                           concrete sound-alike object; recurring ones from content/symbols.md)
+                                           concrete sound-alike object; recurring ones from content/symbols.md;
+                                           rule 7: twelve, on the stem and the correct answer: at least 4
+                                           recurring, 5 one-off, up to 3 others; numbers per rule 6)
+    anchor: what stops the heart -> the nun lying still on her flat white line, the gold trophy beside her
+                                          (rule 7: what the question asks -> the one central image that shows
+                                           its correct answer, built on at least one recurring symbol)
     scene: dawn at the only gate of a small hill fortress. ...
     story:
     كان لقلعة التلّ بابٌ واحد ...
@@ -79,7 +87,7 @@ import argparse, json, pathlib, re, shutil, subprocess, sys, unicodedata
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 DEFAULT_FOLDER = ROOT / ".content-work"
 LATIN = re.compile(r"[A-Za-z]")
-KEYS = {"title", "titleAr", "tags", "palette", "words", "must", "keywords", "scene", "story", "quote", "source", "explanation", "note", "key", "option", "asks"}
+KEYS = {"title", "titleAr", "tags", "palette", "words", "must", "keywords", "anchor", "scene", "story", "quote", "source", "explanation", "note", "key", "option", "asks"}
 MULTI = {"story", "explanation", "asks"}
 
 
@@ -92,6 +100,13 @@ def book_config(book):
     if not path.is_file():
         die(f"no {path.relative_to(ROOT)}: describe the book there first (copy shahzad-2015.json)")
     return json.loads(path.read_text(encoding="utf-8"))
+
+
+def batch_config(head):
+    """The book's config, with the batch file's own 'style:' (and 'theme:') lines in place of the book's: the owner
+    (2026-11-26) wants a new picture style and quotation source for every hundred lessons, chosen by the agent."""
+    cfg = book_config(head["book"])
+    return dict(cfg, **{k: head[k] for k in ("style", "theme") if head.get(k)})
 
 
 def from_extraction(record):
@@ -111,6 +126,9 @@ def from_extraction(record):
         q["answers"] = picks
     if record.get("note"):
         q["explanation"] = record["note"]
+    if record.get("images"):
+        # The stem shows a figure: build then wants media/figure-qNNNN.png (several images joined into one).
+        q["figure"] = ", ".join(record["images"])
     return q
 
 
@@ -120,6 +138,11 @@ def load_master(paths):
         text = pathlib.Path(p).read_text(encoding="utf-8")
         if str(p).endswith(".jsonl"):
             records = [from_extraction(json.loads(line)) for line in text.splitlines() if line.strip()]
+            for i, q in enumerate(records, 1):
+                # A book numbered by chapter ("47.3") is numbered 1, 2, 3... in the order of the file;
+                # its own number is kept as "ref" and shown with the question.
+                if not isinstance(q["n"], int):
+                    q["ref"], q["n"] = str(q["n"]), i
         else:
             records = json.loads(text)["questions"]
         for q in records:
@@ -142,13 +165,16 @@ def chapter_of(cfg, n):
 def ensure_folder(folder, cfg):
     """The scratch folder holds the book as published; export it the first time."""
     book_dir = folder / "books" / cfg["id"]
-    if not (book_dir / "book.json").is_file():
+    started = (folder / "books").is_dir() and any((folder / "books").iterdir())
+    if not (book_dir / "book.json").is_file() and not started:
+        # Only an empty folder is filled from what is published: exporting into a folder that already holds
+        # work would overwrite other books' unpublished lessons with their published copies.
         catalog = subprocess.run(["git", "ls-remote", "--exit-code", "--heads", "origin", "content"], cwd=ROOT, capture_output=True)
         if catalog.returncode == 0:
             subprocess.run([sys.executable, str(ROOT / "tools/content/publish.py"), "--export", str(folder)], check=True)
-        if not (book_dir / "book.json").is_file():
-            (book_dir / "chapters").mkdir(parents=True, exist_ok=True)
-            (book_dir / "book.json").write_text(json.dumps({"id": cfg["id"], "title": cfg["sourceLabel"], "chapters": []}, ensure_ascii=False, indent=1), encoding="utf-8")
+    if not (book_dir / "book.json").is_file():
+        (book_dir / "chapters").mkdir(parents=True, exist_ok=True)
+        (book_dir / "book.json").write_text(json.dumps({"id": cfg["id"], "title": cfg["sourceLabel"], "chapters": []}, ensure_ascii=False, indent=1), encoding="utf-8")
     return book_dir
 
 
@@ -186,7 +212,7 @@ def used_quotes(book_dir, skip_ids=()):
         for track in lesson.get("tracks", []):
             for seg in track.get("segments", []):
                 if seg.get("quote"):
-                    out[normal(seg["text"])] = (lesson["id"], seg["text"], seg["quote"])
+                    out.setdefault(normal(seg["text"]), []).append((lesson["id"], seg["text"], seg["quote"]))
     return out
 
 
@@ -236,33 +262,50 @@ def image_prompt(cfg, b):
               if words else "No written text, letters or numbers anywhere in the image. ")
     # Only the objects go into the prompt ("term -> object (why)" keeps the right-hand side, without the why):
     # medical words in a prompt tempt the generator to draw anatomy or write text.
-    objects = []
-    for part in b.get("keywords", "").split(";"):
-        part = re.split(r"->|→", part)[-1]
+    import symbols
+
+    def object_text(part):
         part = re.sub(r"\([^)]*\)|\"[^\"]*\"|“[^”]*”", "", part)
         part = re.sub(r"\s+", " ", re.sub(r"\s*,\s*,", ",", part)).strip().strip(",").strip().rstrip(".")
         # Capitals mark the sound-alike for the writer; in a prompt they tempt the generator to letter the word.
-        part = re.sub(r"\b\w*[A-Z]{2,}\w*\b", lambda m: m.group(0).lower(), part)
+        return re.sub(r"\b\w*[A-Z]{2,}\w*\b", lambda m: m.group(0).lower(), part)
+
+    objects, numbers = [], []
+    for part in b.get("keywords", "").split(";"):
+        pieces = re.split(r"->|→", part)
+        is_number = len(pieces) > 1 and symbols.number_term(pieces[0].strip()) is not None
+        part = object_text(pieces[-1])
         if part:
-            objects.append(part)
+            (numbers if is_number else objects).append(part)
     keywords = "; ".join(objects)
+    anchor = object_text(re.split(r"->|→", b["anchor"])[-1]) if b.get("anchor") else ""
+    # Numbers are small drawings, never big objects and never written digits (the owner, 2026-11-22).
+    number_text = ("Numbers appear only as small drawings of little characters, never as written digits: " + "; ".join(numbers) +
+                   ". Each is a small, neat drawing in the picture's own style and colours, its little characters crisp, simple and "
+                   "easy to tell apart, the same size, side by side from left to right in the order given; it takes only a small "
+                   "part of the picture and never competes with the focal point. ") if numbers else ""
     folder = cfg.get("imagesFolder")
     where = (f"Save the image with the file name {b['n']} and upload it to: https://drive.google.com/drive/folders/{folder}"
              if folder else f"Save the image with the file name {b['n']}.")
     return (f"{b['n']}. Generate one highly memorable image. Vertical 9:16 aspect ratio. "
             f"Style: {cfg['style']}. "
-            f"Colour scheme: {b['palette']}. "
-            "Composition: ONE dominant focal point that the eye finds at once, drawn boldly and larger than life, in the "
-            "centre and in the strongest light: it carries the main message. Only the few elements described below, each of "
-            "them big, clearly separated from the others and placed in its own area of the frame, with calm empty space between "
-            "them. Nothing decorative: no crowd, no extra people, no props or background details that are not described. "
+            f"Colour scheme: {b['palette']}. " +
+            (("Composition: ONE dominant focal point that the eye finds at once, drawn boldly and larger than life, in the "
+              f"centre and in the strongest light: {anchor}. It carries the main message. Around it only the elements described "
+              "below, each clearly recognisable for what it is, in its own place in the frame and linked to the focal point, "
+              "smaller than it but never tiny or muddled. ") if anchor else
+             ("Composition: ONE dominant focal point that the eye finds at once, drawn boldly and larger than life, in the "
+              "centre and in the strongest light: it carries the main message. Only the few elements described below, each of "
+              "them big, clearly separated from the others and placed in its own area of the frame, with calm empty space between "
+              "them. ")) +
+            "Nothing decorative: no crowd, no extra people, no props or background details that are not described. "
             "Faces full of feeling. "
             "Scene: " + b["scene"].rstrip() + " " +
-            (f"These objects carry the meaning, so each must be big, unmistakable and clearly recognisable for what it is: "
-             f"{keywords}. " if keywords else "") +
+            (f"These objects carry the meaning, so each must be {'' if anchor else 'big, '}unmistakable and clearly recognisable "
+             f"for what it is: {keywords}. " if keywords else "") +
             "Every object must be visually meaningful, distinctive and easy to recall, and all of them must be linked by "
             "physical interaction and cause-and-effect inside this one scene. No literal anatomy, no organs, no medical "
-            "equipment, no unrelated objects. " + labels +
+            "equipment, no unrelated objects. " + number_text + labels +
             (f"These details matter most and must be painted exactly as stated: {b['must'].strip().rstrip('.')}. " if b.get("must") else "") +
             where)
 
@@ -322,10 +365,19 @@ def lint(cfg, b, q, used, problems, warnings):
     if quote:
         if LATIN.search(quote):
             problems.append(f"{w}: the quotation must be in Arabic")
-        hit = used.get(normal(quote))
-        if hit:
-            problems.append(f"{w}: this quotation is already used in {hit[0]}")
-        used[normal(quote)] = (lesson_id(cfg, b["n"]), quote, "")
+        # A quotation is used once per book, unless the book allows a few repeats far apart
+        # ("quoteRepeats": {"max": 2, "gap": 20}: the owner chose this for Johns Hopkins 2016, 2026-11-21; raised to
+        # "max": 3 on 2026-11-22, when the owner left the choice to the agent: "make anything strong and consistent").
+        rule = cfg.get("quoteRepeats") or {}
+        most, gap = rule.get("max", 1), rule.get("gap", 0)
+        hits = used.get(normal(quote), [])
+        if len(hits) >= most:
+            problems.append(f"{w}: this quotation is already used in {', '.join(h[0] for h in hits)}")
+        else:
+            near = [h[0] for h in hits if abs(int(h[0][-4:]) - b["n"]) < gap]
+            if near:
+                problems.append(f"{w}: this quotation is used in {', '.join(near)}, fewer than {gap} lessons away")
+        used.setdefault(normal(quote), []).append((lesson_id(cfg, b["n"]), quote, ""))
     if b.get("must") and len(b["must"]) > 260:
         warnings.append(f"{w}: 'must' is long; name only the two or three details the story cannot do without")
     if b.get("words") and len(b["words"]) > 40:
@@ -378,7 +430,7 @@ def build_lesson(cfg, b, q, book_dir, old, force, problems, warnings):
     explain = " ".join(b["explanation"]) + (" " + b["note"] if b.get("note") else "")
     right = key_override(b, q) or sorted(set(q.get("answers") or [q["answer"]]))
     quiz = {"q": fix(q["stem"]), "options": [fix(o) for o in (option_override(b, q) or q["options"])], "answer": right[0],
-            "explain": explain, "lang": "en", "source": f"{cfg['sourceLabel']}, Q{n}"}
+            "explain": explain, "lang": "en", "source": f"{cfg['sourceLabel']}, Q{q.get('ref', n)}"}
     if len(right) > 1:
         quiz["answers"] = right  # "choose all that apply": the app ticks and checks them together (since 2.5)
     quizzes = [quiz]
@@ -387,7 +439,7 @@ def build_lesson(cfg, b, q, book_dir, old, force, problems, warnings):
         quizzes = []
         for a in filter(None, map(parse_ask, b["asks"])):
             one = {"q": fix(a["q"]), "options": [fix(o) for o in a["options"]], "answer": a["right"][0],
-                   "explain": explain, "lang": "en", "source": f"{cfg['sourceLabel']}, Q{n}"}
+                   "explain": explain, "lang": "en", "source": f"{cfg['sourceLabel']}, Q{q.get('ref', n)}"}
             if len(a["right"]) > 1:
                 one["answers"] = a["right"]
             quizzes.append(one)
@@ -439,9 +491,9 @@ def build_lesson(cfg, b, q, book_dir, old, force, problems, warnings):
 
 def cmd_build(args):
     head, items = parse(args.batch)
-    cfg = book_config(head["book"])
+    cfg = batch_config(head)
     if cfg.get("soundAlikes"):
-        symbol_check(items)
+        symbol_check(items, few_is_problem=False)
     master = load_master(args.master)
     folder = pathlib.Path(args.folder).resolve()
     book_dir = ensure_folder(folder, cfg)
@@ -488,14 +540,30 @@ def cmd_build(args):
     print(f"Publish:  python3 tools/content/publish.py {folder} -m \"{cfg['sourceLabel']}: lessons {min(numbers)}-{max(numbers)}\"")
 
 
-def symbol_check(items):
-    """The owner's rule 5: a recurring concept is drawn with its audited symbol (tools/content/symbols.py)."""
+def symbol_check(items, few_is_problem=True):
+    """The owner's rule 5: a recurring concept is drawn with its audited symbol (tools/content/symbols.py), and every
+    lesson carries at least four recurring symbols; rule 7: an anchor and twelve symbols, five of them one-offs (the
+    owner, 2026-11-22). The prompts step refuses a lesson that falls short; the build only warns, so that lessons
+    drawn before these rules can still be rebuilt."""
     import symbols
     problems, local = symbols.check_items(items)
+    seven, crowded = symbols.rule7(items)
+    few = symbols.too_few(items) + seven
+    for line in crowded:
+        print("warning:", line)
     if local:
         print(f"{len(local)} keyword(s) are not recurring symbols (fine for one-offs; add one to content/symbols.json if it will come back):")
         for line in local:
             print("   ", line)
+    if few_is_problem:
+        problems += few
+    else:
+        # The build only warns when a concept is drawn otherwise: its picture may have been drawn before the concept had
+        # a symbol (since 2026-11-26 a hundred new symbols are made with every hundred lessons). The prompts step refuses.
+        older = [p for p in problems if "is a recurring concept; draw it as" in p]
+        problems = [p for p in problems if p not in older]
+        for line in few + older:
+            print("warning:", line)
     if problems:
         die("recurring symbols:\n  " + "\n  ".join(problems))
 
@@ -503,7 +571,7 @@ def symbol_check(items):
 def cmd_prompts(args):
     """The image prompts from 'palette', 'scene' and 'words' alone, so the owner can start on the pictures at once."""
     head, items = parse(args.batch)
-    cfg = book_config(head["book"])
+    cfg = batch_config(head)
     missing = [str(b["n"]) for b in items if not (b.get("scene") and b.get("palette"))]
     if missing or not items:
         die("these questions have no 'scene' and 'palette' yet: " + (", ".join(missing) or "none in the file"))
@@ -523,7 +591,7 @@ def cmd_questions(args):
         if not q:
             print(f"== {n}: NOT IN THE FILES GIVEN\n")
             continue
-        print(f"== {n}" + ("   [needs its figure: " + q["figure"] + "]" if q.get("figure") else ""))
+        print(f"== {n}" + (f"   (book number {q['ref']})" if q.get("ref") else "") + ("   [needs its figure: " + q["figure"] + "]" if q.get("figure") else ""))
         print(q["stem"])
         right = set(q.get("answers") or [q["answer"]])
         for i, o in enumerate(q["options"]):
@@ -544,10 +612,10 @@ def cmd_new(args):
         q = master.get(n)
         if not q:
             die(f"question {n} is not in the master file(s) given")
-        lines += [f"== {n}", "# " + q["stem"].replace("\n", " "), "# answer: " + q["options"][q["answer"]]]
+        lines += [f"== {n}"] + ([f"# book number {q['ref']}"] if q.get("ref") else []) + ["# " + q["stem"].replace("\n", " "), "# answer: " + q["options"][q["answer"]]]
         if q.get("figure"):
             lines.append("# this question has a figure (it is shown above the options)")
-        lines += ["title: ", "titleAr: ", "tags: ", "palette: ", "words: ", "keywords: ", "scene: ", "story:", "quote: ", "source: ", "explanation:", ""]
+        lines += ["title: ", "titleAr: ", "tags: ", "palette: ", "words: ", "keywords: ", "anchor: ", "scene: ", "story:", "quote: ", "source: ", "explanation:", ""]
     pathlib.Path(args.output).write_text("\n".join(lines), encoding="utf-8")
     print(f"wrote {args.output}: fill it in, then  python3 tools/content/batch.py build {args.output} --master ...")
 
@@ -555,7 +623,7 @@ def cmd_new(args):
 def cmd_quotes(args):
     cfg = book_config(args.book)
     book_dir = ensure_folder(pathlib.Path(args.folder).resolve(), cfg)
-    for lid, text, source in sorted(used_quotes(book_dir).values()):
+    for lid, text, source in sorted(e for entries in used_quotes(book_dir).values() for e in entries):
         print(f"{lid[-4:]}  {source.replace(cfg['author'] + '، ', '')}: {text}")
 
 
@@ -661,7 +729,7 @@ def grid(im):
 
 def cmd_spots(args):
     head, items = parse(args.spots, multi=set(), keys={"story", "explanation"})
-    cfg = book_config(head["book"])
+    cfg = batch_config(head)
     folder = pathlib.Path(args.folder).resolve()
     book_dir = ensure_folder(folder, cfg)
     wanted = {lesson_id(cfg, b["n"]): b for b in items}

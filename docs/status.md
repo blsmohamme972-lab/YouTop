@@ -1,8 +1,565 @@
 # Where the work stands
 
-Updated 2026-11-19 (evening). Whoever works on YouTop next: read `CLAUDE.md`, then this, then
-`docs/content-guide.md`. Rewrite this file whenever the state changes (it replaces the
+Updated 2026-11-26 (pictures-first production line; a style and quotation source per hundred lessons; SESAT 13 pictures checked; SESATS 12 prompts 1-100 with 100 new symbols). Whoever works on YouTop next: read `CLAUDE.md`, then this, then
+`docs/content-guide.md` and the `youtop-lessons` skill. Rewrite this file whenever the state changes (it replaces the
 `status-<n>.txt` files in the Drive folder "YouTop private", which stop at 7).
+
+## THE OWNER'S PLAN OF 2026-11-26: PICTURES FIRST, ALL CARDIAC SURGERY; start here
+
+- **Production line = pictures only, for now.** The owner: «اذا جعلنا خط الانتاج الان فقط الصور ... تجعل كل جهدك في
+  كتابة الصور ومراقبة الصور التي تم انتجها بعد الانتهاء من الصور نكمل باقي النقوصات». So: write image prompts (table of
+  elements, anchor, twelve symbols, rules 1-7) and check every picture the owner uploads; stories, quotations,
+  explanations, voice, spots and marks come later, written to the real picture. Quality conditions agreed: check the
+  book's key (and any misprint) **before** the prompt, because the picture carries the answer; keep each lesson's table
+  of elements, `anchor:` and `keywords:` in its batch file so the story can be written from them later; vary palettes.
+- **Every hundred lessons gets its own picture style and quotation source, chosen by the agent** («كل ١٠٠ سوال ستايل و
+  اقتباسات من اختيارك»). Write them as `style:` and `theme:` lines at the top of the batch file (before the first `==`):
+  `batch.py` uses them in place of the book's `style`/`theme` (`batch_config`). The recurring-symbol rules matter most
+  («اهم شي قواعد الريكرنت سمبل»): the same audited symbols in every style.
+- **All cardiac surgery, adult and congenital** («جميع جراحات القلب صغار وكبار»); thoracic and vascular are left out.
+  Next: SESAT 13 adult cardiac 101-125 and congenital 251-328 (the book's second hundred, style below), then SESATS 12,
+  then the other extracted cardiac books (section "CARDIAC QUESTIONS EXTRACTED" below).
+- Styles so far: SESAT 13 1-100 = One Piece (the book's `style`); SESAT 13 second hundred = the Arabian Nights as a
+  modern 3D animated feature film; quotations from Kalila wa Dimna, Arabic proverbs and classical poetry (genuine only).
+- **Pictures checked 2026-11-26:** 64 of SESAT 13 1-100 are in the Drive folder (1-8, 10, 12-14, 16-38, 40-46, 49-68, 78,
+  97); all show their anchor and symbols, no written digits, none a copy of another (21 and 78 were uploaded twice, same
+  bytes). 8 came out as several comic panels (usable). Missing: 9, 11, 15, 39, 47, 48, 69-77, 79-96, 98-100; also the 13
+  Redo pictures and JH 344. All missing prompts: `drafts/prompts-missing-all-2026-11-26.txt`.
+- GitHub was disconnected on 2026-11-26 (push refused); commits waited locally on branch `missing-prompts-2026-11-26`.
+- **SESAT 13 second hundred: all 103 picture prompts written (2026-11-26)**, questions 101-125 (adult cardiac) and 251-328
+  (congenital), in the Arabian Nights style (`style:`/`theme:` at the top of each batch file). Batch files with the table of
+  elements, anchor and keywords: `drafts/sesat-13/batch-0101-0110/` ... `batch-0321-0328/` (no story, quote or explanation
+  yet; `# Q:` lines are our own short summaries, not book text). All pass `symbols.py check`. One file for the owner:
+  `drafts/sesat-13/prompts-sesat-101-328.txt` and `image-prompts-101-328.json`. New recurring symbols, audited:
+  `aaoca` (a nutcracker soldier), `qp-qs` (the water-carrier's yoke), `warden` (a prison warden).
+  Keys checked before each prompt; debatable, kept, to be noted in the explanation later: 107 (antibiotics vs early surgery
+  for a 1.6 cm mobile vegetation), 121 (CPET vs MRI first), 122 (echo vs MRI), 283 (stent in pregnancy), 317 (5.6 cm
+  neo-aortic root watched). The owner said «الان جهز ١٠٠ وانتضرني»: prompts are ready; wait for the owner.
+- Next after the pictures: stories (Kalila wa Dimna, Arabic proverbs and classical poetry as quotations), explanations,
+  `batch.py build` (needs the master `sesat-13-2020-325-q.jsonl`), `voice.py`, then spots and marks.
+- **SESATS 12 first hundred: all 100 picture prompts written (2026-11-26)**, adult cardiac questions 1-100, new book
+  `sesats-12` (`content/books/sesats-12.json`; master `sesats-12-2017-325-q.jsonl` in Drive; the owner's pictures go in the
+  Drive folder "17 SESATS 12 (2017) 325 Q" as `<n>.png`). Style: a ligne claire comic book; setting: al-Mutanabbi's world,
+  Sayf al-Dawla's Aleppo, the physician al-Razi as healer; quotations later: genuine lines of al-Mutanabbi (the book's
+  `author`). Batch files: `drafts/sesats-12/batch-0001-0010/` ... `batch-0091-0100/` (table of elements, anchor, keywords;
+  no story yet; `# Q:` lines are our own summaries). One file for the owner: `drafts/sesats-12/prompts-sesats12-1-100.txt`
+  and `image-prompts-1-100.json`. Book figures (from images-1/2/3.zip in the book's folder) needed later for 14, 18, 31,
+  33, 36, 52, 56, 69, 70, 71.
+- **100 new recurring symbols for this hundred** (the owner: «في كل ١٠٠ جديدة اصنع ١٠٠ ريكرنت سمبل جديد حسب القواعد»),
+  all audited and used in these prompts; `firstUsed` = "SESATS 12 …" in `content/symbols.json` lists them. The last 30:
+  coronary-button, cabrol, temporary-pacing, iatrogenic-dissection, coronary-obstruction, periaortic-hematoma,
+  self-expanding, balloon-valvuloplasty, clamp-and-go, aneurysmal-degeneration (71-80); rbbb, balloon-expandable,
+  fossa-ovalis, pheochromocytoma, pulsus-paradoxus, dip-and-plateau, ultrafiltration, vad-speed, rv-failure,
+  retrograde-perfusion, cerebral-oximetry (81-90); reentry-injury, atheroma, wedge-pressure, svo2, gi-bleeding, hypoxemia,
+  right-to-left-shunt, in-stent-restenosis, thrombolysis (91-100). Watch out: `re-entry` matches the arrhythmia symbol
+  (toy train), so sternal re-entry is written `redo sternotomy` / `reentry injury`; `act` alone is not a term of the ACT
+  symbol (write `activated clotting time`).
+- Keys checked before each prompt; debatable, kept, to be noted in the explanation later: 11 (IABP as the "best" step),
+  83 (MRI before alpha blockade), 97 (needle drainage of a purulent effusion; many would drain it surgically), 98 (ACT
+  drift put down to endothelial cells). The owner said «Next 100» and then wait: prompts are ready; wait for the owner.
+
+## SESAT 13: 100 NEW HEART-SURGERY LESSONS WRITTEN, WAITING FOR PICTURES (2026-11-24); start here
+
+The owner (2026-11-24): «من الان فصاعدا نكتب فقط جراحة القلب / حسب القواعد / اكتب صور و قصص ١٠٠ سوال جديد» — from
+now on only cardiac surgery; by the rules, write the pictures and stories of 100 new questions. Chosen: **SESAT 13
+(2020), adult cardiac questions 1-100** (recent, keyed, few figures). New book `sesat-13` (`content/books/sesat-13.json`:
+master `sesat-13-2020-325-q.jsonl` in Drive, pictures folder "18 SESAT 13 (2020) 325 Q" = `imagesFolder`). Lessons keep
+the book's numbers (`sesat-q0001`...); still to do in this book: adult cardiac 101-125 and congenital 251-328
+(thoracic 126-250 left out). The theme is One Piece, like Johns Hopkins.
+
+- **Picture prompts: all 100 sent to the owner** (ten text files `drafts/sesat-13/prompts-sesat-<a>-<b>.txt`, the json
+  beside them), every one passing rules 1-7 (`symbols.py check`: anchor, 4+ recurring, 5 one-off, numbers as digit
+  symbols). The owner saves each picture in the Drive folder as `<n>.png`.
+- **Stories, quotations, explanations, titles and tags: all 100 written and built** in `.content-work`, and the voice
+  recorded (`voice.py make`; recordings kept in `work/sesat-13/recorded/`, on `content` too). Sources:
+  `drafts/sesat-13/batch-*/batch.txt`, `voice.txt` (the vowelled story) and `texts.txt` (explanations). Quotations: One
+  Piece lines and classical Arabic lines, each at most 3 times, 20 lessons apart.
+- **Not published yet**: by the owner's rule only lessons with a picture go out, so the book appears on the phone with the
+  first pictures. When they arrive: `batch.py pictures sesat-13 <folder>`, spots, marks, then `publish.py F --complete-only`
+  from a folder holding only `books/sesat-13` and `work/`. If `.content-work` is gone: rebuild each batch with
+  `batch.py build` (master from Drive), put back the figures, then `voice.py make` (it reuses the saved recordings).
+- **Figures**: questions 27, 28, 35, 70 and 78 show the book's figure above the options (`media/figure-qNNNN.png`; 27 and
+  78 are two images stacked), made from `images-1.zip`/`images-2.zip` in the book's Drive folder; copies in
+  `work/sesat-13/figures/`. `batch.py` now takes a figure from the extraction's `images` field.
+- Key notes: Q3 option C was misprinted ("inTA to LAD"), shown corrected (x:key-corrected); notes added to Q20 (CT vs
+  TEE in an unstable patient), Q39 (CTSN results) and Q100 (lysis or surgery); every key kept.
+- Lesson recordings of 1-10 were once lost when a recording run rewrote the chapter file it had loaded before other
+  batches were built: **never run `batch.py build` while `voice.py make` works on the same folder**. Recording now runs in
+  private copies (`--folder`, shared `--store`), then one `voice.py make` in `.content-work` reuses everything.
+- Still open: Redo issues #135-#154 from the app; the 13 redo lessons of 2026-11-22 wait for pictures; Johns Hopkins 344
+  (duplicate picture).
+
+## CARDIAC QUESTIONS EXTRACTED FROM THE BOOKS FOLDER (2026-11-24)
+
+The owner (2026-11-24): «من هذا الملف ناخذ فقط اسئلة جراحة القلب ... الان فقط استخرج» — from the books folder
+`1ZgnGkm9Q2sEIwLsJjXpJry6TOf0hqRnc` take only the heart-surgery questions; for now only extract them (no lessons yet).
+Done from each book's master `.jsonl` (same folder, next to `report.md`):
+
+| Book | Questions | Cardiac kept | How |
+|---|---|---|---|
+| 14 CARDIOTHORACIC (2015) | 2000 | 914 | no sections; a general perioperative bank (anaesthesia, ICU, medicines). Kept only questions about the heart: cardiac disease, surgery, bypass, cardiac drugs, ECG, congenital, thoracic aorta, cardiac transplant. Read one by one where unsure. |
+| 12 OSLER (2008) | 553 | 500 | its own Cardiac section C-1..C-500 |
+| 18 SESAT 13 (2020) | 328 | 203 | Adult Cardiac 1-125 + Congenital 251-328 |
+| 17 SESATS 12 (2017) | 394 | 240 | adult cardiac 1-125, congenital 249-333 (not 324), cardiac items of the critical-care part 334-394 |
+| 10 SHAHZAD (2014) | 303 | 134 | chapter 2 (adult cardiac) whole, cardiac items of chapter 1 (basic sciences) and 4 (paediatric) |
+| 09 SHAHZAD (2017) | 249 | 133 | mixed; read one by one |
+| 20 TSRA MCQ | 836 | 440 | 1-405 cardiac (not the carotid trials 53, 57, 60, 61, 64), cardiac items of critical care 406-466 |
+| **Total** | | **2564** | |
+
+Left out: 11 SHAHZAD (2015) (3) = the published `shahzad-2015`; 13 JOHN HOPKIN'S and 03 MedCosmos Cardiac (already
+books); thoracic, oesophagus and vascular books. Pulmonary embolism, ARDS, ventilation and general hypertension or
+lipid drugs were not counted as cardiac; HIT, protamine, CPB, ECMO and pulmonary endarterectomy were. Overlap with the
+published books is tiny (Osler C-8, 17, 36, 65, 77; Shahzad 2017 185, 192; Cardiothoracic 76); one exact duplicate
+inside Cardiothoracic 2015 (1914 = 1923), and that bank repeats some questions in other words.
+The cardiac-only files (`<book>-cardiac.jsonl`, the master records unchanged) were made in the session scratchpad only
+(book text never goes on GitHub). The script that picks them, with every question number kept or dropped by hand, is not
+committed either; ask before re-running. **Next: the owner chooses which to turn into lessons and where the files go.**
+
+## JOHNS HOPKINS PICTURES OF 2026-11-22 (second set): 177 lessons published (2026-11-22/24)
+
+The owner uploaded 178 pictures (folder `11gZ6LUEbDqbeyBc45sVLsKRQ6gpwLtdx`, 17:43-19:06 UTC): 123, 125-150, 152-160,
+162-164, 166-173, 175-180, 182-184, 186, 187, 189-195, 203-205, 207-263, 265-274, 276-283, 286, 287, 323-326,
+328-331, 333, 334, 337-340, 342-344, 347, 351, 352, 354, 360, 361, 363, 364, 369, 373, 375, 377, 383, 385-387.
+All 177 except 344 are published complete (picture, spots, circles, recorded voice), in six publishes, each read back.
+**344.png is a byte-for-byte copy of 328.png**: lesson 344 is held back; ask the owner for its real picture.
+Johns Hopkins now has **275 lessons with a picture**; still without one: 11, 98-99, 101, 103-122, 124, 151, 161, 165,
+174, 181, 185, 188, 196-202, 206, 264, 275, 284-285, 288-322, 327, 332, 335-336, 341, 344-346, 348-350, 353,
+355-359, 362, 365-368, 370-372, 374, 376, 378-382, 384, 388-422. Spots, circles and notes:
+`drafts/johns-hopkins-2016/pictures-2026-11-22b/` (also on `content` under `work/`). Not run on a phone.
+
+## APP 2.8 (2026-11-22): a Redo holds the lesson back until it is redone
+
+The owner: after Redo the lesson must disappear and come back only when fixed, the new one in place of the old,
+with no mistake. Done: the phone keeps the lesson out of the feed (no review, no rating) until a newer `rev` of it is
+synced; then it comes back as a new lesson. **Publish every redone lesson with `publish.py --redone <key>`**
+(CLAUDE.md, "Lesson feedback from the app"). 2.7 added "Recurring symbols" and "English" to the Redo choices.
+Note: in this container `.content/` was out of step with GitHub (`merge --ff-only` refused: unrelated histories);
+the publish change was tested on its own (`set_revisions`), not by a real publish.
+
+## APP 2.6 (2026-11-22): "Good" and "Redo" buttons on every lesson
+
+The owner asked for two buttons on the left of the lesson screen: Good (they like the lesson) and Redo (tick what is
+wrong, write what should change). They reach the agent as GitHub issues titled `Lesson feedback: …`; **check them at
+the start of every session** (CLAUDE.md, "Lesson feedback from the app"). Not tested on a real phone; the owner must be
+signed in to GitHub in the phone's browser for "Create" to work.
+
+## REDO NOTES FROM THE APP (2026-11-22, evening): 13 lessons, new prompts handed over; start here
+
+Open issues #111, #113, #115, #117-#125, #127, #128, #130 (15 notes, 13 lessons; #117 = #119 and #113 = #118):
+MedCosmos 22, 67; Shahzad 37, 39, 44, 49, 54, 67, 70, 72, 74, 75; Johns Hopkins 84. The owner marked almost
+everything wrong ("scene is bad", "all", "TOF bad symbols, make a strong new one", "new idea for the picture's
+characters", MC 67 "the mixers are better on top of the building", JH 84 "picture"). All are held back on the phone.
+- **Done: new picture prompts under rules 1-7**, handed to the owner on 2026-11-22: `drafts/redo-2026-11-22/`
+  (`image-prompts-redo-2026-11-22.json` and the three batch files with the table of elements in `#` lines). Every
+  lesson: an anchor, 12-14 symbols, 4-8 recurring, 5-7 one-off (`symbols.py check`: 0 problems). The batch files
+  also live in `.content-work/work/redo-2026-11-22/` (not on GitHub; copy from drafts).
+- **Recurring symbols, under the owner's permission to edit:** tetralogy of Fallot is now a RAFT of four LOGS
+  tipping over a WATERFALL, a blue-lipped boy squatting on it (طوف = TOF; tetra-LOG-y; FALL-ot), replacing the
+  Tetris piece the owner called weak ("tetris" kept as an anchor); new **Klinefelter**: a very tall climber in a
+  FELT hat with two crossed ice axes and a Y-shaped staff (KLINE-FELT-er; XXY).
+- **Next, while the owner draws:** for each lesson write the story (`voice.txt`, to the new scene, numbers said by
+  their symbols' names), the quotation, and the explanation (keep the published one unless the note says
+  otherwise); `voice.py fill`, `batch.py build` (needs the masters; Shahzad's are listed in its json), `voice.py
+  make`. **When the pictures arrive:** `batch.py pictures <book> <folder> --replace c` for MedCosmos 22, 67 and JH 84
+  (they already have `-b` pictures) and `--replace b` for the Shahzad ones, spots, marks, then publish **with
+  `--redone <book>/<chapter>/<lesson>` for each one** (or the phone never shows them again), comment on each issue
+  with the footer and close it.
+
+## STORY STYLE OF THE QURAN: CANCELLED (2026-11-22, evening)
+
+The owner asked for the Arabic stories to be written in the linguistic styles of the Quran's parables (PR #132), then
+wrote «الغي فكرة اسلوب القران الكريم نهائيا» (cancel the idea entirely). Everything of it was removed (the style file,
+the check in `batch.py`, the lines in the skill, the guide and CLAUDE.md). Stories are written as before. Do not bring
+it back.
+
+## RULES 6 AND 7 (2026-11-22, evening): numbers drawn small; an anchor and twelve symbols per lesson
+
+The owner: "new rules, add them to the rules, and add the number rules. Some lessons have no anchor and not enough
+recurring symbols. The important things and the MCQ stem must have recurring symbols and an anchor. Focus on the
+question and the text of the correct option. Total symbols 12: recurring symbols 4/12, symbols 5, others. You can
+modify or edit recurring symbols."
+- **Rule 6 (numbers)** is now its own rule in the skill (it was a paragraph of rule 5), plus: no written digits in
+  what is drawn (`keywords:` objects, `anchor:`); `words` with digits only warns.
+- **Rule 7**: focus on the stem and the correct option; one **anchor** per lesson (`anchor: what is asked -> the image`,
+  the dominant focal point, naming at least one recurring symbol; the word "anchor" here is the lesson's central
+  image, not a symbol's anchor words); **twelve symbols** in `keywords:`, at least **4 recurring** (rule 5 raised from
+  3), **5 one-off**, up to 3 others; recurring symbols may be improved or edited (through the audit, keeping old anchor
+  words). Before this rule, recent Johns Hopkins lessons had a median of 6 symbols (3 recurring, 1-2 one-off).
+- Tools: `symbols.py` (`rule7`, `lesson_counts`, `anchor_problem`, `written_numbers`, `MIN_PER_LESSON = 4`);
+  `batch.py` (`anchor` field and template line; with an anchor the prompt makes it the focal point and the other
+  symbols "smaller but never tiny or muddled"; prompts without an anchor keep the old text). `prompts` refuses,
+  `build` warns. Tested by hand.
+- Symbol edited under the owner's permission: Down syndrome's football shirts no longer show a written 21; each shirt
+  is printed with a little dragon and a little unicorn (21).
+- **The owner's decision (2026-11-22): the 329 lessons whose prompts the owner already has keep the previous style**
+  («نبقى على الأسلوب السابق»): Johns Hopkins 11, 98, 99, 101, 103-422, MedCosmos 111, 123, 125, 128, 149, and the 5
+  redraws 1, 34, 94, 96, 97 keep their prompts, stories and recorded voices as they are. When their pictures arrive,
+  build them as usual (`batch.py build` only warns about rules 5 and 7). Rules 6 and 7 apply to new prompts only
+  (new lessons, and lessons redone from the app's Redo notes).
+
+## NUMBER SYMBOLS (2026-11-22, late): one recurring symbol for each digit
+
+The owner: "make recurring symbols as visual representations of the numbers 0 to 9 ... very, very smart, so we can
+use or mix them and never lose them from mind; sexy numbers, sound-alike, the best methods to make them stick".
+Done, as eleven approved symbols in `content/symbols.json` (family `digits`, field `digit`; readable table at the top
+of `content/symbols.md`): 0 golden whistle (صفّارة), 1 white unicorn (وحيد القرن), 2 green dragon (تنّين), 3 red fox
+with three tails (ثعلب), 4 square graduation cap (قبّعة مربّعة), 5 blue Hamsa hand (خمسة), 6 the Sitt in a golden gown
+(الستّ; six = sexy), 7 swimmer diving (سبّاح), 8 violin (كمان), 9 monkey hanging by its tail (سعدان), and the golden
+drop (نقطة) for the decimal point. Each joins three hooks: its Arabic name sounds like the digit, it holds the number
+(one horn, two wings, three tails, four corners, five fingers) and it looks like the digit. Each was checked against
+the 409 objects already used (the egg, lion, swan, octopus, trident, tennis, balloon, ring and coin were taken).
+- **How they appear (the owner, same evening): "in the picture the numbers are a drawing on a wall that has meaning,
+  or a tattoo on a hand, or a drawing on one of the picture's elements, very clear and harmonious, and not taking a
+  big space".** So: small drawings that belong in the scene (tattoo, wall painting or sign, a design painted, carved
+  or printed on an object, best on the thing whose value it gives), the digits side by side, the same size, left to
+  right; a repeated digit twice; the golden drop low between whole and fraction; the story names the digits in order
+  by their Arabic names; units are not drawn. (The first version, "first digit biggest", is gone.)
+- Tools: `keywords:` `number 5.5 (what) -> a small tattoo on ...: objects in digit order`; `symbols.py check` (and
+  `batch.py prompts`) refuses missing or out-of-order digits and a number that does not say where it is drawn (a
+  repeat may be named once with its count: "two hamsa hands"); `batch.py`'s prompt puts numbers in their own sentence
+  (small, neat, crisp, the same size, left to right, never written digits) instead of among the big objects; a
+  number counts as one of the three recurring symbols. Tested by hand.
+- For the owner: a learning page with the eleven characters, their hooks, the rules with real thresholds (5.5, 10,
+  0.8, 480, 2.5), the 0-9 parade story in Arabic and a practice game: https://claude.ai/artifact/LpfpkXnsbQUFQxmEQmjR3i
+  Optional prompts for one small emblem of each character (tattoo-design style): `drafts/number-symbols-prompts-2026-11-22.txt`
+  (not needed for lessons).
+- Not yet used in any lesson. Lessons already published are unchanged.
+- **Open from the app (not done yet):** three Redo notes, issues #111 (JH 84 picture), #113 (Shahzad 72: a new idea
+  for the whole picture), #115 (MedCosmos 67: "the mixers are better on top of the building").
+
+## HANDOFF (2026-11-22, late): EVERY MISSING VOICE RECORDED (340 Johns Hopkins + 5 MedCosmos) AND KEPT ON GITHUB; 51 PICTURES PUBLISHED; start here
+
+**Recorded voices are no longer lost with the container.** `voice.py make` now writes every track it records, with its
+timings, to `.content-work/work/<book>/recorded/` (`<lesson id>-story.json` + the `.m4a`, same for `-explanation`), and
+publish.py copies `work/` onto `content` as it is. A folder holding only `work` (a symlink to `.content-work/work`)
+publishes the recordings and touches no lesson, so held-back lessons (no picture) keep their voice. Before recording,
+`make` takes a kept recording of exactly the same words, voices and pauses from there or from
+`.content/work/<book>/recorded/` (refreshed by `publish.py --export`), in seconds. **So when pictures arrive: export,
+copy the drafts batches, build in order, `voice.py make --only <the lessons>` (it reuses), pictures, spots, marks,
+publish `--complete-only`.** Nothing needs recording again unless a story or explanation changes.
+- Also in voice.py: the speech service is reached through the session's proxy (it failed with "Name or service not
+  known" before), temporary files are per process, so several `make` runs can work at once (each in its own `--folder`
+  copy, one shared `--store`), and `check --threads N`. Recording now takes about 15 seconds a lesson.
+- **Recorded this session (2026-11-22), saved under `work/johns-hopkins-2016/recorded/` and
+  `work/medcosmos-cardiac/recorded/` on `content`:** Johns Hopkins **340 of the 340 lessons that were unpublished** (11, 14, 23, 26, 31, 36, 38, 54, 59, 64-65, 76, 80-81, 90, 92, 98-99, 101-422); none left. MedCosmos 5 of 5 (111, 123, 125, 128, 149).
+- `voice.py check` (speech recogniser) of every recorded batch: all 44 batches checked, 25 sentences flagged (batches 0071-0080 (1), 0111-0120 (2), 0141-0150 (2), 0151-0160 (2), 0161-0170 (2), 0171-0180 (2), 0231-0240 (1), 0251-0260 (1), 0271-0280 (2), 0321-0330 (2), 0341-0350 (1), 0361-0370 (3), 0371-0380 (1), 0391-0400 (1), 0411-0420 (1), 0121-0130 (1)).
+  - All 25 flagged sentences were cut out of their recording and transcribed alone (ffmpeg at the kept timings, then faster-whisper; the four with a phrase said twice also in two halves): every one is spoken whole and right; none needs recording again. Why they were flagged: numbers written as digits by the recogniser (JH 154, 164, 276, MedCosmos 128 "مئة وثمانية وأربعون" = "108 و40" = 148), a phrase said twice heard once (JH 155, 180, 274 "القراصنة قادمون!" x2, JH 233 "يطنّ ويطنّ"), names and invented words (JH 80, 113, 148, 149, 168, 174, 369, 374 Nicks/Manouguian/Konno), short proverbs and cries in a character's voice heard roughly but with every syllable there (JH 120, 256, 327, 328, 346, 361, 364, 400, 418).
+
+**Pictures (the owner uploaded 51 Johns Hopkins pictures on 2026-11-22, 10:32-11:06 UTC, after the new prompts):**
+- **16 new lessons published complete** (picture, spots, circles, recorded voice): 14, 23, 26, 31, 36, 38, 54, 59, 64,
+  65, 76, 80, 81, 90, 92, 102.
+- **35 of the 40 redrawn pictures published** (`batch.py pictures ... --replace b`, so `jh-qNNNN-b.webp`; new spots
+  and circles; recorded text unchanged): 3-10, 17, 18, 20, 21, 28, 35, 39, 40, 42, 45, 47, 55, 57, 61, 72, 73, 82-84,
+  86-89, 91, 93, 95, 100. **Still to come from the owner: redraws 1, 34, 94, 96, 97, and new pictures for 11, 98, 99,
+  101, 103-150, 151-422 and MedCosmos 111, 123, 125, 128, 149** (prompts: `drafts/image-prompts-all-2026-11-22.json`).
+- Johns Hopkins now has **98 published lessons**. Every grid, spot drawing and circle drawing was looked at by this
+  agent alone (the owner's standing rule: no subagents). Two circles were moved after looking (31 the mop, 82 the
+  hotel). Spots, circles and picture-against-story notes: `drafts/johns-hopkins-2016/pictures-2026-11-22/`
+  (also `work/johns-hopkins-2016/pictures-2026-11-22/` on `content`). The notes list where a picture differs from its
+  recorded story (a speaker not drawn, 10's pot on the boy's right, 38's fist not drawn); stories were left as
+  recorded (this session's instruction: stories are final).
+
+## HANDOFF (2026-11-22, evening): THREE SYMBOLS and QUOTATIONS done for every Johns Hopkins lesson; waiting for pictures; start here
+
+The owner (2026-11-22): "every lesson contains 3 recurring symbols". Counted as at least three approved symbols from
+`content/symbols.json`, each named in the lesson's `keywords:` (a term of the symbol -> an object containing its anchor)
+and drawn; the HART Hotel and its lobbies and engine rooms (the frame) do not count. Written into the skill (rule 5),
+`CLAUDE.md` and the tools: `symbols.py` (`lesson_symbols`, `too_few`); `symbols.py check` and `batch.py prompts` refuse
+a lesson with fewer; `batch.py build` only warns, so lessons already drawn can still be rebuilt.
+
+**DONE (all lessons that have no picture yet):**
+- Johns Hopkins 151-422 (morning session; new audited symbols: antigen-presenting cells = a TV presenter, mTOR
+  inhibitors = a pruning hook, protein-losing enteropathy = spaghetti leaking egg-white; 353 symbols, 350 approved).
+  33 of them got a new or changed object: 169, 195, 198, 199, 200, 202, 209, 215, 218, 219, 227, 230, 242, 247, 248,
+  249, 251, 254, 257, 261, 262, 264, 271, 276, 277, 284, 285, 289, 345, 372, 392, 411, 417.
+- **Johns Hopkins 1-150 without a picture (54 lessons) and MedCosmos 128 (afternoon session, no new symbol needed).**
+  Same method: name what the scene already draws, rename a keyword term to the symbol's own term, and only then add an
+  object chosen for its meaning in that question (mostly a wrong option shown wrong, or the mechanism of the answer).
+  - **28 pictures got a new or changed object:** 23 (ribbed-hose yoke into the sacks = hila; a cheese-oozing tuba pushed
+    away = caseation is TB), 31 (the sack holed like Swiss cheese = emphysema), 36 (leaking seam), 64 (other cake slices
+    topped with ribbed hoses and glass aquariums = bronchogenic and pericardial cysts), 65 (the needle is on a lantern
+    periscope = no endoscopic aspiration), 90 (potion + violet rays = treatment), 92 (orca balloon with swollen salsa
+    bowls = Marfan aortic root), 98 (beach ball = recurrent pneumothorax), 101 (asbestos -> crab spinning a rind round a
+    money sack = mesothelioma), 104 (potion = with chemotherapy), 107 (cut telephone cable = phrenic injury; idle
+    drummer = no pacing; the deck "like a loose trampoline", no longer "drum skin"), 109 (baby crabs from a money sack =
+    most diaphragmatic tumours are secondary), 112 (**the black clot is now a beaver's dam of white plates**), 113
+    (starling bird, tachometer, water meter: all three tricks raise force and stroke volume, not speed), 115 (coal chute
+    from the crown, a steam pump sucking glue = calcium reuptake, two lace balloons = Laplace), 116 (money sacks on the
+    father's chest = his lungs too; a man with a huge elbow and a frosted thermometer = BIG-elow, hypothermia), 117 (city
+    gates = afterload), 118 (compliments where air touches the water, soap bubbles out of the vent, roller-pump truck),
+    119 (bowling balls in the suction, white plates thrown out), 120 (frosted thermometer, roller-pump truck; **the black
+    pebbles are now bowling balls**), 122 and 123 (red doughnuts in the bucket; 123 also a closed glue can = low
+    calcium), 127 (Uncle Sam = SAM obstruction when underfilled), 130 (switched-off bellows, sternotomy line, pencil put
+    away), 133 (lima bean vines, a small coffin), 135 (mist from a roller-pump truck, one far lightning bolt), 139 (fans
+    keep turning = off-pump, a cabbage leaf sewn on), 146 (bowling ball from the arch to the head, lightning).
+  - **20 keep their picture; only the prompt text names its symbols:** 54, 59, 76, 80, 81, 99, 103, 105, 110, 114, 121,
+    124, 131, 136, 137, 138, 142, 144, 149, 150 (and MedCosmos 128). 14, 108, 111, 125, 134, 140 only had a keyword term
+    renamed (prompt unchanged).
+  - Stories: 112 and 120 were changed to match (`voice.txt` + `voice.py fill`; 112 no longer says "clot"). **Since the
+    evening of 2026-11-22 every other new object is named in its story too** (see the top). Explanations got a matching sentence where a new fact came in: 64, 65, 92, 112
+    (memory hook), 113, 115, 118. Tables (`#` lines) updated for every change.
+  - Checks: `symbols.py check` passes on every unpictured lesson; prompts regenerated with `batch.py prompts` (consecutive
+    groups; validate.py OK); the 20 untouched prompts came out byte-for-byte as before; a dry `batch.py build` of every
+    changed batch into `.content-work` passed (nothing published).
+  - **Sent to the owner (2026-11-22, afternoon): `drafts/prompts-missing-2026-11-22.txt`**, 73 prompts = every picture
+    still to make except JH 151-422: JH 11, 14, 23, 26, 31, 36, 38, 54, 59, 64, 65, 76, 80, 81, 90, 92, 98, 99, JH 101-150,
+    MedCosmos 111, 123, 125, 128, 149. It replaces `prompts-missing-2026-11-21.txt` (deleted). `prompts-jh-1-50.txt`,
+    `-51-100.txt`, `-101-150.txt` and `drafts/medcosmos-cardiac/prompts-missing.txt` / `image-prompts-missing.json` updated.
+- No new JH pictures had arrived (Drive folder checked 2026-11-22: still the 82 of 2026-11-21).
+
+**The owner's answers (2026-11-22, afternoon):** (a) "Redo Johns Hopkins 69" (MedCosmos and Shahzad stay as they are);
+(b) quotations for JH 242+: "اصنع اي شي قوي متناسق" (make anything strong and consistent), so: genuine lines only, a
+third use of each One Piece line at least 20 lessons apart first, then other genuine sources that fit the book.
+
+**DONE: the 69 published JH lessons (1-100) now carry three symbols too. Every JH lesson 1-422 passes `symbols.py check`.**
+- Recorded text untouched (story and explanation are recorded and published): only `keywords:`, `scene:`, `must:` and the
+  `#` table changed; a dry build of 1-100 passed with no complaint about recorded text. New objects were chosen from
+  facts the (recorded) explanation already teaches, so their marks can quote it.
+- **29 need no new picture**: the published picture already shows the symbols (each checked by eye): 13, 15, 16, 19, 22,
+  24, 27, 29, 30, 32, 33, 41, 43, 44, 46, 48, 52, 53, 60, 63, 66, 67, 70, 71, 74, 75, 77, 78, 79.
+- **40 need a new picture** (one to three objects added to the old scene): 1, 3-10, 17, 18, 20, 21, 28, 34, 35, 39, 40,
+  42, 45, 47, 55, 57, 61, 72, 73, 82-84, 86-89, 91, 93-97, 100. Prompts sent to the owner as
+  `drafts/prompts-redo-jh-2026-11-22.txt`; `prompts-jh-1-50.txt` and `-51-100.txt` updated. The owner saves each with its
+  usual number in the usual folder, so Drive will hold two files of that name: **take the newest** for each number,
+  then `batch.py pictures johns-hopkins-2016 <folder> --replace b` (publishes `jh-qNNNN-b.webp`, the old file stays), new
+  spots and marks (positions change; the story timing does not), look at every drawing, publish.
+- Still short and left as they are (the owner's choice): MedCosmos 54 published lessons (1, 2, 4, 6, 9, 14, 15, 16, 19,
+  23, 29, 46, 47, 48, 52, 53, 54, 57, 59, 60, 62, 68, 69, 71, 75, 80, 81, 83-95, 101, 102, 104, 106, 107, 108, 113, 115,
+  117, 129, 132, 133, 143, 152) and Shahzad (its batch files on `content` have no `keywords:` lines at all; 198 of 200
+  have pictures, **133 and 154 have none**: if the owner still means to draw them, give them keywords and three symbols
+  first).
+
+**DONE: quotations. Every Johns Hopkins lesson, 1-422, now ends with a lead-in and a quotation.** 242-422 (181 lessons,
+all of them pending before): 106 got a One Piece line used again (`quoteRepeats` is now max 3, gap 20) and 75 a famous
+classical Arabic line or proverb, read out by Robin, with the lead-in naming the poet when there is one. 177 distinct
+lines in the book; none used more than three times, uses always at least 20 lessons apart. Written in `voice.txt`
+(lead-in N line ending with ":" + Q line), then `voice.py fill` (story, quote and `source:` in `batch.txt`). The old
+"QUOTATION PENDING" notes are replaced by a short note on the policy. The classical lines used: end of
+`drafts/johns-hopkins-2016/quote-bank.md`. A dry `batch.py build` of all 43 batches, in order, into `.content-work`
+passed with no problem (repeat rule included). Nothing recorded or published: audio cannot be kept in the repository,
+so record each lesson only when its picture arrives, just before publishing.
+
+**Picture prompts as ONE JSON file (2026-11-22, evening; the owner asked "جيسون الصور", then "ملف واحد جيسون"), sent
+to the owner: `drafts/image-prompts-all-2026-11-22.json`**, 385 prompts = every picture still to make: Johns Hopkins 380
+in number order (68 never made: 11, 14, 23, 26, 31, 36, 38, 54, 59, 64, 65, 76, 80, 81, 90, 92, 98, 99, 101-150; the 40
+redos; 151-422), then MedCosmos 111, 123, 125, 128, 149, whose `info` starts "MedCosmos 111." etc. because the numbers
+collide with Johns Hopkins. Same format as `batch.py prompts` writes (`{"items": [{"info": "N. ..."}]}`), made from the
+current `batch.txt` files; every prompt is identical to the text files sent before (checked). (`validate.py` would only
+note the numbering gaps and the MedCosmos prefix; both on purpose.)
+
+**Next, in order:** pictures as they arrive (skill steps 4-5): build every batch **in order** from `drafts/` (the repeat
+check counts the lessons already built in the folder), `voice.py make` + `voice.py check` for the lessons being
+published (audio made in earlier containers is gone; every unpublished lesson is recorded again), spots, marks, look at
+every drawing, publish `--complete-only`; the 40 redone ones with `--replace b`. Rebuilding also mends the NUL signs
+still in published 11, 127, 163, 237, 238.
+
+**DONE (evening): the stories now name the objects added to unrecorded pictures.** A phrase or one sentence each (no
+medical explanation, only what is seen), in `voice.txt` + `voice.py fill`, for 23, 31, 36, 64, 65, 90, 92, 98, 101,
+104, 107 (the floor is now "like a slack trampoline", as in the picture), 109, 113, 115-119, 122, 123, 127, 130, 133,
+135, 139, 146, 169, 195, 198, 200, 202, 209, 215, 218, 219, 227, 230, 242, 247, 249, 251, 257, 261, 262, 264, 271, 276,
+277, 284, 285, 289, 345, 372, 392, 411, 417 (199, 248 and 254 already named theirs). Twelve lead-ins that repeated the
+line before them were reworded: 251, 295, 314, 320 (now names Tarafa), 339, 345, 362, 368, 410, 416, 418, 421. Only
+these lessons changed (no published lesson); a dry build of all 43 batches, in order, passed. The JH master: Drive id `1JmU8REE6sMtOSk6Ty664l8Q9__jtRogW`, save outside the repo.
+The `content` branch's work copies of the JH batches are older than `drafts/`: always rebuild from `drafts/`.
+
+## HANDOFF (2026-11-21, ~13:15 UTC): the owner closed this conversation; start here
+
+**Two books are in progress. Nothing is waiting on the agent except what the owner asks; work only when asked.**
+
+**DONE (2026-11-22, morning, session_012MyNmqmmG9ub2J54gmSHZY): Johns Hopkins 151-422 are all written**
+(tables, scenes, prompts, stories, explanations, and quotations as far as the pool allowed) in batches of ten, each saved
+to `drafts/johns-hopkins-2016/` and merged to main. The hourly wake-up scheduled task (trig_01PU9vpvigNUp6wUdpdP37Yc) is
+disabled. **Waiting on the owner:** (1) ~~the quotation policy~~ (decided and done 2026-11-22, see the top);
+(2) the pictures for 151-422 (all prompts sent, 2026-11-22: 151-300 in one file, 301-422 in another).
+**Next agent**, once the owner decides on quotations: add the lead-in (an N line ending with ":") and the Q line to each
+pending lesson in its `voice.txt` (and quote/source in `batch.txt`), run `voice.py fill`, build (`batch.py build`, which
+also checks the repeats), record (`voice.py make`), then publish complete lessons as pictures arrive. A dry build of
+381-422 with stand-in quotations passed with no problems (2026-11-22).
+- Progress (update as it goes): **151-422 written** (tables, scenes, prompts, vowelled stories, quotations, explanations;
+  `drafts/johns-hopkins-2016/batch-0151-0160` ... `batch-0421-0422`; prompts for the owner: `prompts-jh-151-180.txt`,
+  `prompts-jh-181-190.txt` ... `prompts-jh-421-422.txt`; sent to the owner on 2026-11-22 as two files, 151-300 and 301-422). **Quotation pending** (DONE 2026-11-22: all have their quotation now; they still
+  need recording): 242, 243, 246, 247, 248, 250, 251, 252, 254-259,
+  261-263, 265-267, 269-422. Voices: 151-241, 244, 245, 249, 253, 260, 264, 268 recorded (built one by one from `.content-work/work/johns-hopkins-2016/single-<n>/`,
+  because the validator refuses gaps). Audio only in this container; rebuild + `voice.py make` reproduces it; a worker
+  restart at ~01:00 UTC interrupted 211-220, which were recorded again.
+  `voice.py check` of 151-180: 5 sentences flagged, all false alarms when each clip was transcribed alone (155 and 180:
+  "Pirates are coming!" said twice, heard once; 164 S8: numbers heard as digits; 168 S10: "Gomu Gomu no... Pistol"
+  heard whole alone; 174 S9: "Binks" heard as a different word, the rest right). Since 151 each quotation has a lead-in
+  saying who speaks it and why (the owner, 2026-11-21: "not cut, not incomprehensible").
+  Corrections shown in the quiz, keys checked: 191 and 192 misprinted options ("MS" -> MFS, "medial crest" -> neural
+  crest), 205 and 217 options ("-Blocker" -> Beta-blocker; "LBBB and LBBB" -> RBBB and LBBB), and **201's key: the book says C (Stanford A and DeBakey III), which
+  is impossible (DeBakey III never involves the ascending aorta); corrected to A (Stanford A and DeBakey II)**, with
+  `x:key-corrected` and a `note:` each. Keys kept but debatable (said in `note:`): 212 (triggers in the pulmonary veins
+  "about half the time"), 214 (an appendage thrombus "not an indication" for surgical ablation), 229 (the book makes
+  "an incision below the left-right coronary commissure" the exception in HCM surgery, while classic Morrow descriptions
+  carry the trough toward that commissure).
+- (RESOLVED 2026-11-22: the owner chose "make anything strong and consistent"; every lesson now has a quotation, see the
+  top.) **Quotation pool: exhausted after 241.** Every One Piece line used in 1-240 has been used
+  twice (the book's limit, `quoteRepeats` max 2). The last second uses went to 241 (Oden), 245 (Bon Clay), 249,
+  253 and 260 (Zoro), 264 (Kureha's "Hee-hee-hee! Are you happy?") and 268 (Zoro's "minimal injuries"); one line can
+  still serve once more where it fits a story: Koshiro's "the sword is yours" (from 256). `drafts/johns-hopkins-2016/quote-bank.md` lists the
+  checked lines. Searching for more (Wikiquote, quote lists) found almost nothing usable. Options for the owner:
+  (1) allow a third use of each line, still 20 lessons apart (simplest; enough for about 115 more lessons);
+  (2) allow other genuine sources (another anime, or Arabic poetry and proverbs as in MedCosmos);
+  (3) end stories without a quotation. Never invent or adapt a line.
+  Meanwhile lessons 242+ are written in full (tables, scenes, prompts, stories, explanations) except the last line
+  (the lead-in) and the quotation; they cannot be built or recorded until the quotation is added.
+- `content/symbols.json`: new symbol **antibiotics = a giant pencil** (PENCIL-lin = penicillin; Johns Hopkins 27
+  already drew it); "vegetation" now also names the endocarditis cards.
+- `content/symbols.json`: the VSD symbol also covers ventricular septal rupture after infarction (same hole, same drawing).
+- `content/symbols.json`: new symbol **stem cells = seedlings on long stems planted into the scar** (STEM cells; JH 262-265);
+  the kind of cell is told by where the seedlings come from (a cracked bone = marrow, a messy heap = MESS-enchymal,
+  tiny skeletons = skeletal myoblasts).
+- `content/books/johns-hopkins-2016.json` has a `typos` map (used by `batch.py build` on the quiz text): it mends the OCR
+  misprints of 261, 263, 268 and 269 ("1 00,000", "L VEF", "MID CAB", "cross-damp"...). **Many earlier questions
+  carry the same kind of misprint** ("An 1 8-year-old", "1 00 mm Hg", "r egarding", "a fter"; about 90 places, found by
+  scanning the master for a digit, a space and a digit, or a split word); adding them to the map and rebuilding would
+  mend the published lessons too (ids do not change). Not done yet.
+  The book's file also LOST some signs (NUL characters where beta, >, < stood): 11 (PaCO2), 127, 163, 205, 237, 238,
+  274, 276, 323, 383. The map now mends all of them at build time, but lessons already built or published (11, 127,
+  163, 237, 238) still carry the NUL in their quiz text until they are rebuilt or patched and published again.
+  384 E prints "1 5 mm/year" (1.5 or 15? not known): the map keeps it as printed, and lesson 384 (key D) never states that number.
+  387 C prints "late reintervention in aortic regurgitation"; the map reads it as "is" (key A kept; the explanation does not call C true).
+  392: option D printed corrected ("right-to-left" -> "left-to-left": a coronary fistula never shunts right-to-left), key D kept,
+  `x:key-corrected` + note. 397: key C ("mortality for PA sling repair is zero") kept with a note. **399: the book prints
+  80.2 (lesson 381) again as 85.2** (the real 85.2, on Ebstein's anomaly, is lost); so the owner is not asked the same
+  question twice, 399 asks the same five statements the other way round (`asks:`, "which are NOT true" = A, C, D, E), with a note.
+  Keys kept with a note on what is debated: 403 (single ventricle "not a risk factor" on VA-ECMO), 404 (B, lower survival
+  after ECMO bridging, is debated), 407 (Amicar and intracranial haemorrhage, from early reports). 402 states only the keyed
+  figure (80 percent at 20 years after the Carpentier repair). 414 is a true/false item in the book (no options): asked
+  with the options True / False in `asks:` (note). 415: key B (ACE inhibitors not used against allograft vasculopathy) kept
+  with a note.
+- 275 (PFO closure): the book's key "none of the above" was right when it was written; since October 2016 PFO
+  closure IS FDA-approved for cryptogenic stroke thought to be paradoxical embolism. Key kept (not a book error);
+  the story and the explanation teach both. The owner may prefer key A.
+- 315 (AVSD results): the book's option D reads "Closing the zone of apposition is associated with early reoperation",
+  the opposite of what its key means; shown corrected ("Leaving ... open"), with x:key-corrected and a note.
+- **Keys corrected: 321** (tetralogy's essential feature: the book says D, aortic override; corrected to A, anterior
+  deviation of the infundibular septum, from which override, VSD, outflow obstruction and RVH follow) and **322**
+  (not a treatment for a cyanotic tetralogy neonate: the book says E, ductal stenting, which the book itself accepts in
+  chapter 62 / lesson 291; corrected to D, balloon atrial septostomy, which does nothing for tetralogy). Both with
+  x:key-corrected and a note; the owner may reverse them.
+
+**Update (2026-11-21, ~15:45 UTC, a new session): JOHNS HOPKINS 2016: 82 LESSONS PUBLISHED.**
+- The owner had uploaded 82 JH pictures (11:06-11:52 UTC; the handoff below missed them). All 82 are published
+  (`publish.py --complete-only`): 1-100 except the 18 still without a picture: **11, 14, 23, 26, 31, 36, 38, 54, 59,
+  64, 65, 76, 80, 81, 90, 92, 98, 99**. 101-150: no picture yet. Prompts for all 73 missing pictures (those 18,
+  JH 101-150, MedCosmos 111/123/125/128/149) were re-sent: `drafts/prompts-missing-2026-11-21.txt` (since replaced by
+  the corrected `drafts/prompts-missing-2026-11-22.txt`).
+- Every grid, spots drawing and circle drawing was looked at (by this agent alone; the owner asked for no subagents,
+  so the skill's second-agent check was not done). Spots, marks, notes: `drafts/johns-hopkins-2016/pictures-2026-11-21/`
+  (also `work/johns-hopkins-2016/pictures-2026-11-21/` on `content`). Picture-against-story differences are in
+  `notes.txt` and were left as they are (the owner decides). The one worth a redraw: **63** (the green acid seems to
+  pour down into the pot instead of splashing up out of it).
+- Voices: JH 1-150 and MedCosmos 111, 123, 125, 128, 149 were recorded again in this container (14:06-14:48 UTC).
+  `voice.py check` of JH 1-100: 1,459 sentences, 3 flagged, all three false alarms (each clip transcribed alone:
+  49 S11 and 80 S11 are short quotations, 66 E2 says "mm Hg" as "millimetres of mercury"). Checks of 101-150 (764
+  sentences, 5 flagged) and of the five MedCosmos lessons (80 sentences, 1 flagged): every flagged clip was heard whole
+  when transcribed alone, so all recordings passed (details in `pictures-2026-11-21/notes.txt`).
+  **The audio of every unpublished lesson exists only in this container**: if it is lost, rebuild and `voice.py make`
+  again as below (same voice files, same result).
+- Lesson 38's `keywords:` line was refused by the symbol check (the oesophagus symbol came after its prompt was sent).
+  Its term now reads `trachea (... the prompt was sent before the oesophagus symbol existed)`; the scene is unchanged.
+- The keyword terms reworded by the symbol sessions (#71, #72) are now also in the `content` branch's work copies
+  (published 2026-11-21 evening), so `content` and `drafts/` agree again.
+- Restart note: `voice.py make` rewrites a whole chapter, and checks are slow (about 5 minutes per 10 lessons), so
+  record every batch first and check afterwards; `batch.py pictures/spots/marks` only rewrite the chapters they change.
+
+**100 more symbols, for heart surgery (2026-11-21, night, same session):** the owner asked for "100 you think missing
+and important for heart surgery". `content/symbols.json` now holds 345 approved. Chosen from the heart chapters still
+to come (Johns Hopkins 151-422, MedCosmos) and the cardiac surgery syllabus: physiology (Starling, afterload, Laplace,
+output), bypass (cannons, X-tongs, rolling pin, spinning cone, air embolism, octopus off-pump), clotting (ACT magician,
+protamine tamer, ant jockey, clogs, leech), valve repair (Uncle Sam = SAM, bow tie, carpenter, scallops), aorta
+(blood blister, pothole, elephant trunk, porcelain), rhythm (ballerina = torsades, two drummers = CRT, island = PVI),
+congenital (Saint George, key ring, treasure map, porthole, mirror, jester = lusoria, the Count = LeCompte) and more.
+- Kept the earlier drawings where they existed (Johns Hopkins: spinning cone, fans turning off-pump, bellows, white
+  tiles, side lid; MedCosmos: city gates, compliments, drum skin, submarine, third lobby, two orcas closing a ring,
+  scimitar, blue wand, lion's den, numbing needle, gold-medal crab).
+- Families added (drawing unchanged): echo + TEE share the bat; rheumatic + viridans are the strep family (scarlet vs
+  green beads); nitroglycerin + inhaled nitric oxide are the nitro family.
+- 2 more old MedCosmos keyword terms marked "drawn before the symbol existed" (104 afterload, 145 low cardiac output);
+  prompts unchanged; `symbols.py check` passes on all 31 draft batches.
+- `tools/content/symbols.py`: term and anchor patterns are now compiled once (with 3,000+ terms the check had become
+  minutes long; now about a second). Same results (checked on a sample of real keywords).
+
+**100 new recurring symbols (2026-11-21, evening, a new session, alone):** the owner asked for 100 new reusable
+symbols, "better than the earlier ones, because they cannot be fixed later", built on sound-alikes joined logically
+with the meaning, for fast memory with understanding. `content/symbols.json` now holds 245 approved (was 145).
+- Chosen by evidence: every stem and option of the three masters (778 questions: Johns Hopkins, MedCosmos, Shahzad)
+  was searched for concepts that recur and had no symbol, plus core vascular concepts for the planned vascular books.
+- Where earlier pictures had already drawn a concept, the symbol keeps that drawing so old and new pictures join one
+  memory: the knot (AV node), bananas (potassium), the bodyguard (ICD), nitro dynamite, the woodcutter (Norwood),
+  the right spike of the crown (RCA), the post/pillar (papillary muscle), the orca's collar (annulus), valves pinched
+  narrow (stenosis, now also turned to STONE), the horseshoe magnet, stereo, scales, podium, potion, violet rays,
+  periscope, keyhole, fishnet, brass horn, ox in a treadmill wheel, bull balloon, milk pipe, jail cell, cracked egg,
+  bees, the photographer, the hoarse horse, the lights going out (shock).
+- Bare words that mean two things were kept out of the terms (dissection, leak, flutter, effusion of the pericardium,
+  segmental resection, rib fractures, induction therapy, Chamberlain, extrapleural pneumonectomy, scimitar, cooling).
+- Two existing symbols got a `family` only (drawing unchanged): atrial fibrillation (shares Pinocchio with the new
+  ventricular fibrillation, moved into the engine room) and cardioplegia (shares bananas with potassium).
+- 17 keyword terms in older drafts named a concept that now has a symbol but was drawn otherwise (prompts already
+  sent). As with lesson 38, only the term on the left of `->` was reworded, with "(X, drawn before the X symbol
+  existed)"; the prompt side is byte-for-byte the same. `symbols.py check` passes on all 31 draft batches.
+  The `content` branch's own work copies of MedCosmos 0001-0020, 0101-0110 and 0121-0130 still carry the 4 old
+  terms: rebuild those batches from `drafts/medcosmos-cardiac/`, not from the `content` copies.
+- Readable list: `content/symbols.md` (all of them; 346 approved after the antibiotics pencil, 2026-11-21 night). New symbols are used from the next batch on (Johns Hopkins 151+).
+
+1. **MedCosmos Cardiac (`medcosmos-cardiac`, 156 lessons): 151 published.** Lessons 111, 123, 125, 128, 149 are written
+   (batches in `drafts/medcosmos-cardiac/`) but held back until their pictures arrive (prompts:
+   `drafts/medcosmos-cardiac/prompts-missing.txt`). When they arrive: rebuild those batches, re-record them
+   (`voice.py make --only ...`), set pictures, spots, marks, look at every drawing, publish `--complete-only`.
+2. **Johns Hopkins 2016 (`johns-hopkins-2016`, 422 questions, One Piece style): 150 written, 82 published (see the update above).**
+   - Lessons 1-150: scenes, stories (vowelled `voice.txt`), quotations, explanations all written, built and checked;
+     everything is in `drafts/johns-hopkins-2016/batch-0001-0010` ... `batch-0141-0150` (batch.txt + voice.txt).
+   - Picture prompts SENT to the owner: `prompts-jh-1-50.txt`, `prompts-jh-51-100.txt`, `prompts-jh-101-150.txt`.
+     82 pictures arrived 2026-11-21 (see the update above). The owner saves them as `N.png` in their Drive folder
+     `11gZ6LUEbDqbeyBc45sVLsKRQ6gpwLtdx` (the book's `imagesFolder`; private, so download with the Drive connector).
+   - Recording: 1-120 recorded and voice-checked in the old container (51-100: only lesson 66 needed a fix, done); 121-150
+     were recording when the conversation closed. **The recordings lived only in that container**: a new session must
+     rebuild and re-record (below). Do not commit audio to main.
+   - Next questions: lesson 151 = book question 31.1 (`python3 tools/content/batch.py questions johns-hopkins-2016 151 160
+     --master <jsonl>`). The owner works in steps of 50 ("Next 50"), with the standard order: scenes + prompts first
+     (send the combined prompts file at once), then stories, explanations, quotations, build, record, voice check.
+   - The owner's wishes for this book: One Piece (Oda) style pictures; One Piece quotations, from memory but genuine,
+     source named; "highest creativity, understanding and memory". Since 101: each story = a hook, a wrong try that
+     fails, the answer acting, a payoff line naming the symbol; each explanation ends with a "Memory hook:" sentence.
+   - Quotations: each line at most twice per book, at least 20 lessons apart (`quoteRepeats` in
+     `content/books/johns-hopkins-2016.json`; `batch.py build` enforces it; `batch.py quotes johns-hopkins-2016` lists
+     them). After 150, 70 lines are used twice (finished) and only the 10 new lines of lessons 101-150 are left once
+     (Sogeking, Usopp's island disease, Whitebeard to Teach, Binks' Sake, Oni Giri, Franky SUPER and "not crying",
+     Gomu Gomu no Pistol, Luffy to Coby, Thunderbolt Tempo; usable again from lesson ~165): lessons 151+ need many
+     NEW genuine lines.
+   - Keys corrected: 61 (book D -> E). Keys kept with a note: 24, 28, 38, 78, 80, 88, 138, 139, 149.
+
+**How to restart in a new container (JH):**
+
+    tools/setup-env.sh   # only if an APK is needed; content work needs only python3 and ffmpeg
+    python3 tools/content/publish.py --export .content-work        # published books + their work files
+    # download the JH master with the Drive connector: file id 1JmU8REE6sMtOSk6Ty664l8Q9__jtRogW
+    #   (john-hopkin-s-2016-450-q.jsonl), save it outside the repo, pass it as --master
+    mkdir -p .content-work/work/johns-hopkins-2016 && cp -r drafts/johns-hopkins-2016/batch-* .content-work/work/johns-hopkins-2016/
+    for b in .content-work/work/johns-hopkins-2016/batch-*/; do python3 tools/content/batch.py build $b/batch.txt --master <jsonl>; done
+    python3 -m venv <venv> && <venv>/bin/pip install edge-tts faster-whisper
+    <venv>/bin/python tools/content/voice.py make .content-work/work/johns-hopkins-2016/batch-0001-0010/voice.txt   # each batch
+    <venv>/bin/python tools/content/voice.py check  ...same file...   # "LISTEN TO THIS ONE" = look; a short quote or
+    #   "mmHg" read as "millimeters of mercury" often scores low while correct: cut the clip with ffmpeg and transcribe it
+    #   alone (padded) before rewriting anything.
+
+  Recording 150 lessons takes about 2.5 hours; run it detached (`setsid nohup script &`), because a background job
+  is killed after 2 hours. `voice.py make` rewrites the whole chapter (`q0001-0100`, `q0101-0200`): never build or
+  publish into a chapter while make runs on it. MedCosmos: same, with `drafts/medcosmos-cardiac/` and its master id in
+  `content/books/medcosmos-cardiac.json`.
+
+**When JH pictures arrive:** download them from the folder above into a scratch folder, `batch.py pictures <batch>`,
+then `spots`, `marks`, look at every grid and every circle drawing yourself, write `notes.txt`, then publish with
+`publish.py --complete-only` from a folder that links only `books/johns-hopkins-2016` and `work`. Save spots/marks/notes
+to `drafts/johns-hopkins-2016/pictures-<date>/`, update this file, PR + merge to main.
+
+**Standing rules from the owner (all still in force):** work alone (no subagents, no other sessions); no scheduled
+tasks or automatic rounds unless the owner asks; correct an answer key only for a clear, undisputed error (`key:` +
+`x:key-corrected` + `note:`); never commit book text outside `drafts/` work files; never upload to Drive; save to
+GitHub as you go (PR + squash merge to main); explain plainly and send files directly. The old hourly task
+trig_01CgSmtZZ33N4gFXAr9mtxZy no longer exists.
 
 ## START HERE (2026-11-19, night): automatic rounds every hour until the whole MedCosmos book (156) is done
 
@@ -30,6 +587,102 @@ Updated 2026-11-19 (evening). Whoever works on YouTop next: read `CLAUDE.md`, th
   edge-tts and faster-whisper for `voice.py`. Pictures still wanted: 1, 10, 16, 21, 25, 31, 38, 45, 60, 65, 76,
   81-110 (86-96, 99, 102, 103 never had one). The hourly scheduled task trig_01CgSmtZZ33N4gFXAr9mtxZy fires into
   THIS session; a new session should disable it (update_trigger enabled=false) and create its own if wanted.
+- **NEW BOOK (2026-11-21): Johns Hopkins 2016 (Cardiothoracic Surgery Board Review), 422 questions** — the owner's
+  folder "13 JOHN HOPKIN'S (2016) 450 Q" (`11gZ6LUEbDqbeyBc45sVLsKRQ6gpwLtdx`; master `.jsonl` id in
+  `content/books/johns-hopkins-2016.json`). The book numbers questions by chapter ("47.3"); `batch.py` now numbers such a
+  file 1-422 in file order and shows the book's own number in the quiz source (`ref`). The owner asked: first 50 lessons,
+  "great creativity", **One Piece style pictures and One Piece quotations** (stories in the Straw Hats' world, Chopper the
+  healer). The pictures go into that same Drive folder (`imagesFolder`), named 1.png ... 50.png.
+  - Lessons 1-50 (book 1.1-10.5, thoracic): tables, scenes and prompts written and SENT (`drafts/johns-hopkins-2016/`,
+    `prompts-jh-1-50.txt`). New audited symbols: metastasis (baby crabs; lung cancer = the existing crab), CT (a cat
+    slicing a loaf), PET (a glowing puppy), lymph node stations (numbered railway stations), trachea (a ribbed hose that
+    forks), tuberculosis (a holed tuba oozing cheese). Keys kept with a note: 28 (sulfur granules are classically
+    actinomycosis), 38 (repair usually waits until the patient is off the ventilator), 24 (the book's 30 percent).
+  - Stories (vowelled `voice.txt`), One Piece quotations (from memory; sources named per lesson) and explanations
+    for 1-50 written and built; 1-10 recorded; 11-50 recording (2026-11-21). NEXT: voice check, then the pictures.
+  - Lessons 51-100 (book 11.1-20.5: transplant, oesophagus, mediastinum, chest wall, pleura): scenes and prompts written and
+    SENT (`prompts-jh-51-100.txt`). New audited symbols: oesophagus (a pink sofa slide), stomach (a copper cooking pot),
+    LES (a drawstring), reflux (acid soup splashing up), Barrett (barrel staves), achalasia (a chalice in the drawstring),
+    fundoplication (the pot's rim as a scarf), thymus (thyme), pectus excavatum (an excavator). Key CORRECTED: 61 (book D,
+    now E: about half have other anomalies, and CHARGE includes heart defects). Keys kept with a note: 78, 80, 88.
+  - Lessons 51-100: stories, explanations and quotations written and built; recording (2026-11-21). The owner chose
+    (2026-11-21) that One Piece quotations may repeat: each line at most twice in a book, at least 20 lessons apart
+    (`quoteRepeats` in the book's json; `batch.py build` enforces it). Lessons 71-100 reuse lines from 1-80.
+    Lesson 5's line S7 was misheard by the voice check; it was rewritten and re-recorded.
+  - Lessons 101-150 (book 21.1-30.5: pleura, diaphragm, heart physiology, bypass machine, cardioplegia, care after heart
+    surgery, CABG, off-pump CABG, redo CABG, carotid disease): scenes and prompts written and SENT
+    (`prompts-jh-101-150.txt`, `drafts/johns-hopkins-2016/batch-0101-0110` ... `0141-0150`). The owner asked for more work
+    on memory and stories. New audited symbols: carotid (a carrot pipe up to the head lantern), amiodarone (ammo),
+    diaphragm (a deck / trampoline), hiatal hernia (a widened hole in the deck), hibernating myocardium (a sleeping bear),
+    mesothelioma (a rind). Keys kept with a note: 138 (full-dose heparin; many centres use less off-pump), 139 (routine
+    shunts; many use them selectively), 149 (NASCET's absolute reduction was about 17 percent).
+  - Lessons 101-150: stories (each: a hook, a wrong try that fails, the answer acting, a payoff line naming the symbol),
+    explanations (each now ends with a "Memory hook:" sentence) and quotations written and built (chapter q0101-0200).
+    41 lines reused once (each line now used at most twice in the book) plus new genuine lines: Franky "I'm not crying!"
+    and "SUPER this week!", Usopp's "can't-go-on-this-island disease" and Sogeking, Zoro's Oni Giri, Luffy to Coby,
+    Whitebeard to Teach, Gomu Gomu no Pistol, Nami's Thunderbolt Tempo, Brook's Binks' Sake. Recording 101-150 queued
+    after 51-100 (2026-11-21). No JH picture has arrived yet.
+  - **Restart warning (fixed 2026-11-21):** `batch.py build` for a NEW book used to run `publish.py --export` into
+    `.content-work`, which overwrote the other books' unpublished lessons with their published copies (it wiped
+    MedCosmos 111, 123, 125, 128, 149; they were rebuilt from their batches and their voices re-timed from the cache).
+    It now exports only into an empty folder.
+- **2026-11-21, morning: 151 of 156 lessons PUBLISHED.** 45 of the 50 wanted pictures arrived (05:26-05:29 UTC):
+  1 and 104 (`--replace b`), 91, 93, and 112-156 except the five below. Every grid, every spots drawing and every
+  circle drawing was looked at (by this agent alone; the owner asked for no subagents, so the skill's second-agent
+  check was not done). Work files: `work/medcosmos-cardiac/pictures-2026-11-21/` (spots, marks, notes), also in
+  `drafts/medcosmos-cardiac/pictures-2026-11-21/`. **Pictures still wanted: 111, 123, 125, 128, 149**
+  (`drafts/medcosmos-cardiac/prompts-missing.txt`); those five lessons are written and recorded, held back until their
+  picture comes. Found when looking (left; the owner decides), in `notes.txt`: 93 drummers seem to blow the trumpets;
+  104 water seems to fall from the crown; 114 egg upright, not on its side; 118 the baby smiles; 122 the narrow trunk door
+  is not visible; 127 the rosette hides the narrow mouth; 130 the surgeon carrying the trident is not painted; 142 the
+  pill man has no crown; 155 the wolf holds the blowtorch and the knot sits inside the tunnel; 156 the goalkeeper is
+  not painted.
+- **2026-11-20, evening (a new session, alone): 108 lessons PUBLISHED.** 37 of the 41 wanted pictures arrived
+  (14:08-14:11 UTC) and are published with new spots and marks, every grid and every circle drawing looked at:
+  redrawn 10, 16, 21, 25, 31, 38, 45, 60, 65, 76, 81-85, 97, 98, 100, 101, 105-110 (`--replace b`), and the first
+  pictures of 86-90, 92, 94-96, 99, 102, 103. Those 14 lessons were never published, so their audio was not on
+  `content`: they were rebuilt from their batches and their voices made again (`voice.py make --only ...`;
+  `voice.py check`: every sentence heard). Work files: `work/medcosmos-cardiac/pictures-2026-11-20/`
+  (spots, marks, notes). **Pictures still wanted: 1, 91, 93, 104** (`drafts/medcosmos-cardiac/prompts-missing.txt`);
+  91 and 93 are written and recorded but held back until their picture comes.
+  - Found when looking (left as published; the owner decides): 25 lacks the "brick wall with a hole" block (VSD), the
+    big 4 fills that block; 105 lacks the snapped harp post (papillary muscle rupture, one of the four answers);
+    106 shows a woman (the story says a man) and the frozen leg is not the one the tube enters; 31's third hole is not
+    visible; 84's thermometer looks like a cigarette.
+  - Restart notes: the old `.content` worktree from an earlier session refused to update ("unrelated histories");
+    delete `.content` and `git worktree prune`, then export. `publish.py --export` writes books only: copy
+    `.content/work/medcosmos-cardiac` into `.content-work/work/` by hand.
+  - Questions 111-120: tables, scenes and prompts written (no key corrected; 120 C "restrictive" at half-systemic RV
+    pressure is the book's key, keep it with a note); prompts sent to the owner with those of 1, 91, 93, 104.
+    Drafts in `drafts/medcosmos-cardiac/batch-0111-0120/`. Stories, Rumi lines (from memory: Book V guest house, Book I mirror hadith,
+    lion that breaks itself, ten lamps, wine drunk on us, patience is the key, Book II names quarrel and hearing vs
+    seeing, Book III 'not a single you', Book I mother of idols), explanations: written and built; recording.
+  - Questions 121-130: tables, scenes and prompts written and sent (drafts `batch-0121-0130/`). Key of 130 kept
+    on purpose: the book says gram-negative and fungal organisms; Staphylococcus aureus is in truth the commonest
+    (a golden grape cluster in the picture, and a note); correcting it would leave no right option.
+    Stories, Rumi lines (Book I opening: raw and ripe, burst your chains, lip of my confidant, days gone,
+    every night You free the spirits, reed companion, the pen split, tongue like stone and iron, reason like an ass
+    in mud, parted from one who speaks your tongue) and explanations written (`batch-0121-0130/`), not yet built.
+  - Questions 131-140: tables, scenes and prompts written and sent (`batch-0131-0140/`). 136's key is kept with a
+    note (the book says tPA is no better than streptokinase; GUSTO found it slightly better).
+    Stories of 131-140 written (Rumi: endure the lancet, lion of God, lion without tail, bird without wings,
+    the Beloved is all, listen to this tale, the Greeks polished their breasts, imitation, the fool's love is the
+    bear's, love makes the sea boil).
+  - Questions 141-156: tables, scenes and prompts written and sent (`batch-0141-0150/`, `batch-0151-0156/`). 156's
+    option D corrected (`option: D = ...`, x:key-corrected): the book says class 3 drugs "inhibit potassium influx";
+    they block the outward potassium current. ALL 156 PROMPTS ARE NOW WITH THE OWNER.
+  - ALL 156 QUESTIONS ARE WRITTEN (2026-11-20, night). Stories of 141-156 with Rumi lines (Book I: "they did
+    not say 'if God wills'", love's green garden, only the senseless is confidant, effort and medicine are real, before
+    and behind, I am a mountain, I strike the sword for God, since they cut me from the reed-bed, love is the soul of
+    Sinai, love wills this speech shown forth, ask God for courtesy; Book II: the Masnavi delayed till blood became
+    milk, until your fortune bears a new child, love's religion is apart, the ruby without a seal; Book IV: the gardens
+    are in the heart).
+  - **ALL 156 ARE BUILT AND RECORDED (2026-11-20, night);** `voice.py check` heard every sentence of 111-156 (and the
+    re-recorded stories of 112 and 120: 112's quotation is now the hadith "the believer is the mirror of the believer",
+    120's S10 lead-in was lengthened). The audio of 111-156 exists only in the session's `.content-work` until it is
+    published; if it is lost, rebuild the batches and run `voice.py make` again (same voice files, same result).
+  - (Done 2026-11-21, see above.) Was: pictures 1, 91, 93, 104 and 111-156 from the owner. When they come: `batch.py pictures` (`--replace b`
+    for published 1 and 104), spots, marks, look at every drawing, publish with `--complete-only`.
 - **Where things stand (2026-11-20, 10:30 UTC):** texts and voices for 1-110 done. **96 lessons PUBLISHED** (complete
   only), published with `publish.py <scratchpad>/pub-mc --complete-only` (pub-mc links only `books/medcosmos-cardiac`
   and `work`).
