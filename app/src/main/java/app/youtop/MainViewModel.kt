@@ -79,6 +79,9 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
     /** Which narration (story / explanation) is playing for each feed entry. */
     val trackChoice = mutableStateMapOf<Long, Int>()
 
+    /** Feed entries showing their Animation (the third tab) instead of a narration. */
+    val animating = mutableStateMapOf<Long, Boolean>()
+
     /** True while the library covers the feed: nothing should start playing or move on underneath it. */
     var covered by mutableStateOf(true)
 
@@ -246,7 +249,7 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
     private fun preload(item: FeedItem) {
         viewModelScope.launch(Dispatchers.IO) {
             repo.lesson(item)
-            (listOfNotNull(item.lesson.image) + item.lesson.audio + item.lesson.figures).forEach { runCatching { media.fetch(it) } }
+            (listOfNotNull(item.lesson.image) + item.lesson.audio + item.lesson.figures + listOfNotNull(item.lesson.animation)).forEach { runCatching { media.fetch(it) } }
         }
     }
 
@@ -303,6 +306,7 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
         if (covered || choosing || quizOpen) return
         val entry = queue.getOrNull(currentIndex) ?: return
         if (study().questionFirst && entry.item.lesson.questions > 0) return
+        if (animating[entry.id] == true) return
         playJob?.cancel()
         playJob = viewModelScope.launch {
             val tracks = repo.lesson(entry.item)?.tracks.orEmpty()
@@ -338,6 +342,8 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
 
     private fun play(entry: FeedEntry, autoPlay: Boolean = true) {
         playJob?.cancel()
+        // The Animation plays itself, with its own voice: the narrator stays silent under it.
+        if (animating[entry.id] == true) return narrator.unload()
         if (narrator.state.value.key?.startsWith("${entry.id}#") != true) narrator.unload()
         playJob = viewModelScope.launch {
             val tracks = repo.lesson(entry.item)?.tracks.orEmpty()
@@ -348,8 +354,16 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
     }
 
     fun selectTrack(entry: FeedEntry, index: Int) {
+        animating.remove(entry.id)
         trackChoice[entry.id] = index
         if (queue.getOrNull(currentIndex)?.id == entry.id) play(entry)
+    }
+
+    /** The lesson's third tab: the narration stops and the Animation takes the screen. */
+    fun selectAnimation(entry: FeedEntry) {
+        animating[entry.id] = true
+        playJob?.cancel()
+        narrator.unload()
     }
 
     /**

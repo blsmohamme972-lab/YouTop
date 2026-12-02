@@ -30,6 +30,7 @@ plainly, send them the APK file itself, and never ask them to run commands.
 | Tag system | `content/taxonomy.txt` in this repository. |
 | Topic cover pictures | `app/src/main/assets/topics/<tag, with "-" for "/">.webp`, one per topic tag. Public domain or CC0 only (mostly Gray's Anatomy 1918 plates); sources in `assets/licenses/topic-covers.txt`. Made by `tools/covers/` (`fetch.py` finds candidates, `choice.json` says which, `process.py` crops and tints). A new topic without a file shows its colour and sign instead. |
 | How to make lessons | The `youtop-lessons` skill, `tools/content/batch.py` and, for the recorded voice, `tools/content/voice.py` with `content/voices.json`; reference: `docs/content-guide.md`. Each book's facts: `content/books/<book id>.json`. |
+| Animations (a lesson's third tab) | `tools/anim/` (`anim.py`, the player in `player/`, `figs.py` to search pictures); reference: `docs/animation-guide.md`. Storyboards: `drafts/<book id>/anim/<lesson id>.json`. The owner's picture library is the public repository `blsmohamme972-lab/b-ooksImages` (clone it; set `YOUTOP_IMAGES`). The app plays them with a copy of the player in `app/src/main/assets/anim` (made by `tools/anim/sync-app.sh`). |
 
 If the Google Drive connector is missing in your session, or is signed in to a different account,
 that is the one thing only the owner can fix: ask them to connect Google Drive as
@@ -119,6 +120,10 @@ something looks wrong on theirs.
   says when it is empty), `Spotlight.kt` (spotlight on the whole picture, never zoomed, and the
   numbered circles), `QuizOverlay.kt` (question over the picture), `Marks.kt` (circle colours and
   the "All circles" table).
+- `ui/AnimationPlayer.kt` — the Animation tab: a web view that shows the page in `assets/anim` (code, not a
+  film) with the lesson's storyboard file (`Lesson.animation`, a `.anim` file holding the storyboard, its voice
+  and its pictures). The page may load nothing else. `FeedScreen.kt` shows it as a third tab with its own row of
+  buttons; `MainViewModel.animating` says which feed entries show it (the narrator is silent meanwhile).
 - `ui/LibraryScreen.kt` — the library: five pages behind a bar at the bottom.
   `HomeTab.kt` (the page the app opens on: today, then each book as a card with its colour bar of
   "times studied" and "Study this book"; its numbers come from `study/Dashboard.kt`), `BooksTab.kt` (shelf,
@@ -239,6 +244,11 @@ under `book/chapter/lesson` on their phone.
 - The Arabic story is a real story with no medical explanation in it; the science is in the
   English explanation (see `docs/content-guide.md`, "The story is a story"). The owner asked on 2026-11-22 for
   stories in the linguistic style of the Quran, then cancelled that idea entirely the same evening: do not bring it back.
+- Since 2.9 a lesson can have an **Animation** (the owner, 2026-12-02): a third tab beside the story and
+  the explanation, about a minute, English. It is **code and a voice, never a rendered video**; it opens with
+  the question and the right answer said plainly, then says "Additional info", then explains with
+  **drawings that really move** and with pictures from the owner's library under a pointer. After the
+  explanation ends it plays by itself, once, and the question follows it.
 - Each lesson plays story → explanation → question automatically, and waits there for the answer. "Question first"
   in Library → Study skips straight to the question.
 - The app is for the owner's personal use and is meant to be as engaging as possible.

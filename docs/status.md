@@ -1,8 +1,47 @@
 # Where the work stands
 
-Updated 2026-11-26 (pictures-first production line; a style and quotation source per hundred lessons; SESAT 13 pictures checked; SESATS 12 prompts 1-100 with 100 new symbols). Whoever works on YouTop next: read `CLAUDE.md`, then this, then
+Updated 2026-12-02 (Animations: a third tab, tool, app 2.9, first storyboards; before that, 2026-11-26: pictures-first production line; a style and quotation source per hundred lessons; SESAT 13 pictures checked; SESATS 12 prompts 1-100 with 100 new symbols). Whoever works on YouTop next: read `CLAUDE.md`, then this, then
 `docs/content-guide.md` and the `youtop-lessons` skill. Rewrite this file whenever the state changes (it replaces the
 `status-<n>.txt` files in the Drive folder "YouTop private", which stop at 7).
+
+## ANIMATIONS (the owner, 2026-12-02): a third tab; start here for that work
+
+The owner asked for a third tab beside «القصة» and «Explain»: **Animation**, about a minute of English that explains
+the question and its right answer. Their rules, in their words and order:
+
+- «Code and voice, not a rendered videos»: it is a storyboard played by code with a voice file, never a film file.
+- «في بداية الشرح تركز على السوال وعبارة الجواب الصح بعدها تقول Additional info ثم تكمل»: question, the right
+  answer said plainly, then the words "Additional info", then the rest.
+- «I need real animation explanations … انميشن و رسومات دقيقة توصل الفكرة بسهولة»: drawings that move and explain,
+  not text cards; «اسفل الصور اي في اي مكان مناسب»: a drawing may sit under a book picture or wherever it fits.
+- Pictures may come from their library, the public repository `blsmohamme972-lab/b-ooksImages` (about 24,000 textbook
+  figures with a catalogue), shown with a pointer and labels.
+- «اصنع مبدئيا ٥٠ شرح من اي كتاب»: fifty to begin with.
+
+What exists:
+
+- **The tool**: `tools/anim/` (`anim.py check | preview | bundle | attach | page`, the player in `player/`,
+  `figs.py` to search the picture library). Reference for whoever writes storyboards: `docs/animation-guide.md`.
+  `anim.py` enforces the owner's order and that every film has an animated drawing.
+- **The app, 2.9 (versionCode 20)**: `Lesson.animation` (a `.anim` file: storyboard, voice and pictures in one),
+  `ui/AnimationPlayer.kt` (a web view showing `assets/anim`, which `tools/anim/sync-app.sh` copies from the tool),
+  a third tab on the lesson page with its own row of buttons. After the explanation ends the Animation plays once
+  by itself, then the question opens. The starter book's first lesson has one, for the screen test.
+- **Storyboards**: `drafts/johns-hopkins-2016/anim/<lesson id>.json`. The first, `jh-q0178` (artificial chords), was
+  made by hand as the model; the fifty are Johns Hopkins `jh-q0178` to `jh-q0238` in book order (where the owner was
+  studying). See the list of finished ones below.
+- **A live sample for the owner**: https://claude.ai/artifact/S4bHJ3dvGvC6ezV6SAXdPx (made with `anim.py page`).
+
+How to publish animations (needs `git push` to `content`):
+
+    python3 tools/content/publish.py --export <folder>
+    python3 tools/anim/anim.py attach <folder> drafts/<book>/anim/*.json     # adds <id>.anim files and "animation" to the lessons
+    python3 tools/content/publish.py <folder> -m "animations"
+
+**Not done yet on 2026-12-02: nothing is pushed.** GitHub was disconnected in this session (fetch and push refused;
+the owner must reconnect it in Claude's settings). The work sits in local commits on branch `ccr-4d386cf7-4se1m2`,
+which begins with a copy of `main` taken from the public address. Once GitHub answers: fetch, merge `origin/main`,
+push, open the pull request, publish the animations as above.
 
 ## THE OWNER'S PLAN OF 2026-11-26: PICTURES FIRST, ALL CARDIAC SURGERY; start here
 

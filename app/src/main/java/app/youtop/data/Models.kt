@@ -76,6 +76,11 @@ data class Lesson(
      * the owner asked for a redo. A phone holding the lesson back for a redo shows it again once this rises.
      */
     val rev: Int = 0,
+    /**
+     * The lesson's "Animation", its third tab: one file holding a storyboard, its voice and its
+     * pictures (made by tools/anim, played by the page in assets/anim). Null when it has none.
+     */
+    val animation: String? = null,
 )
 
 /**
@@ -156,6 +161,8 @@ data class LessonInfo(
     val figures: List<String> = emptyList(),
     /** See [Lesson.rev]. */
     val rev: Int = 0,
+    /** See [Lesson.animation]; here so the file is downloaded and kept with the lesson. */
+    val animation: String? = null,
 )
 
 /** [source] says where the full lessons are: `asset:<path>`, `book:<fileId>` or `chapter:<fileId>`. */
@@ -207,7 +214,7 @@ fun BookInfo.withoutDuplicates(): BookInfo {
 
 fun Lesson.info() = clean().run { infoOf() }
 
-private fun Lesson.infoOf() = LessonInfo(id, title, titleAr, image, tags, quiz.size, tracks.mapNotNull { it.audio }, quiz.mapNotNull { it.image }, rev)
+private fun Lesson.infoOf() = LessonInfo(id, title, titleAr, image, tags, quiz.size, tracks.mapNotNull { it.audio }, quiz.mapNotNull { it.image }, rev, animation)
 
 data class FeedItem(val book: BookInfo, val chapter: ChapterInfo, val lesson: LessonInfo) {
     val key: String = "${book.id}/${chapter.id}/${lesson.id}"
@@ -217,7 +224,7 @@ fun List<BookInfo>.flatten(): List<FeedItem> =
     flatMap { b -> b.chapters.flatMap { c -> c.lessons.map { FeedItem(b, c, it) } } }
 
 fun BookInfo.mediaRefs(): List<String> =
-    listOfNotNull(cover) + chapters.flatMap { c -> c.lessons.flatMap { listOfNotNull(it.image) + it.audio + it.figures } }
+    listOfNotNull(cover) + chapters.flatMap { c -> c.lessons.flatMap { listOfNotNull(it.image) + it.audio + it.figures + listOfNotNull(it.animation) } }
 
 // ---- Tag system --------------------------------------------------------------
 

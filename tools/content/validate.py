@@ -30,6 +30,9 @@ def check_lesson(lesson, where, strict_tags=True):
     image = lesson.get("image")
     if image and not MEDIA.fullmatch(image):
         bad(where, f"image '{image}' is not gh:<path>, drive:<id>, asset:<path> or https://")
+    animation = lesson.get("animation")
+    if animation is not None and not (isinstance(animation, str) and MEDIA.fullmatch(animation)):
+        bad(where, f"animation '{animation}' is not a media reference (made by tools/anim/anim.py attach)")
     tags = lesson.get("tags", [])
     for t in tags:
         if t not in TAGS:

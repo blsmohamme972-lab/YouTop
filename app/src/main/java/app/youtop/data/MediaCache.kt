@@ -83,6 +83,15 @@ class MediaCache(context: Context, private val drive: DriveClient) {
         } ?: Uri.parse(ref)
     }
 
+    /**
+     * Opens a stored file for reading (an `asset:` one from the app itself), downloading it first
+     * if needed; null when it cannot be had. Blocking; call from a background thread.
+     */
+    fun open(context: Context, ref: String): java.io.InputStream? = runCatching {
+        if (ref.startsWith("asset:")) context.assets.open(ref.removePrefix("asset:"))
+        else key(ref)?.let { k -> fetch(ref); file(k).takeIf { it.exists() }?.inputStream() }
+    }.getOrNull()
+
     /** Blocking; call from a background dispatcher. Two callers asking for the same file wait for one download. */
     fun fetch(ref: String) {
         val k = key(ref) ?: return
