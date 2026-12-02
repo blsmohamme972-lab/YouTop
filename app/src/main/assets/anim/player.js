@@ -8,7 +8,9 @@
   const ISSUES = [], KEYS = [];
   // The stage is 1080 wide. A film is checked at 1920 high; played on a taller phone it grows to fill the screen.
   let STAGE_H = 1920;
-  if (D.audio) { const box = document.getElementById("stage").parentNode; STAGE_H = Math.round(Math.min(2400, Math.max(1920, 1080 * box.clientHeight / Math.max(1, box.clientWidth)))); document.documentElement.style.setProperty("--H", STAGE_H + "px"); }
+  // The room the film has. Some web views report no height at first: the window's is used then.
+  const room = () => { const box = document.getElementById("stage").parentNode; return [box.clientWidth || window.innerWidth || 0, box.clientHeight || window.innerHeight || 0]; };
+  if (D.audio) { const [w, h] = room(); if (w && h) STAGE_H = Math.round(Math.min(2400, Math.max(1920, 1080 * h / w))); document.documentElement.style.setProperty("--H", STAGE_H + "px"); }
   if (D.app) document.body.classList.add("app");
   const SCENE_H = STAGE_H - (D.app ? 260 : 480), SCENE_W = 936;
   const AMBER = "#FFD166", GOOD = "#4ADE80", BAD = "#F87171", SKY = "#7DD3FC", INK = "#0C0B0A";
@@ -711,8 +713,16 @@
     audio.addEventListener("playing", sync); audio.addEventListener("seeked", sync); audio.addEventListener("ratechange", sync);
     audio.addEventListener("ended", () => { done = true; window.seek(T.duration); veil.className = ""; tell(); if (host && host.ended) host.ended(); });
     if (!D.app) document.addEventListener("click", () => api.toggle());
-    const size = () => { const box = $("#stage").parentNode, k = Math.min(box.clientWidth / 1080, box.clientHeight / STAGE_H); $("#stage").style.transform = `translate(-50%, -50%) scale(${k})`; };
+    // Never scaled to nothing: with no height known the film fits the width, from the top.
+    const size = () => {
+      const [w, h] = room(), stage = $("#stage");
+      if (!w) return;
+      if (h) { stage.style.top = "50%"; stage.style.transform = `translate(-50%, -50%) scale(${Math.min(w / 1080, h / STAGE_H)})`; }
+      else { stage.style.top = "0"; stage.style.transformOrigin = "center top"; stage.style.transform = `translate(-50%, 0) scale(${w / 1080})`; }
+    };
     document.body.classList.add("live"); size(); addEventListener("resize", size);
+    if (window.ResizeObserver) new ResizeObserver(size).observe(document.documentElement);
+    setTimeout(size, 300); setTimeout(size, 1500);
     requestAnimationFrame(frame);
     if (D.autoplay) api.play();
     if (host && host.ready) host.ready(T.duration);

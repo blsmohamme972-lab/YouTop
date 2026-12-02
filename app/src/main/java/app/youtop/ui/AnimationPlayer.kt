@@ -6,6 +6,7 @@ import android.graphics.Color as AndroidColor
 import android.os.Handler
 import android.os.Looper
 import android.view.View
+import android.view.ViewGroup
 import android.webkit.JavascriptInterface
 import android.webkit.WebResourceRequest
 import android.webkit.WebResourceResponse
@@ -150,6 +151,9 @@ fun AnimationPlayer(
                 state.reset()
                 runCatching {
                     WebView(context).apply {
+                        // Without this a web view tells its page that the screen is 0 high, and a page
+                        // that fits itself to the screen (as the film does) shrinks to nothing: all black.
+                        layoutParams = ViewGroup.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT)
                         setBackgroundColor(AndroidColor.rgb(0x0C, 0x0B, 0x0A))
                         overScrollMode = View.OVER_SCROLL_NEVER
                         isVerticalScrollBarEnabled = false
