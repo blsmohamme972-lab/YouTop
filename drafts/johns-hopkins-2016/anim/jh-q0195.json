@@ -1,0 +1,214 @@
+{
+ "id": "jh-q0195",
+ "topic": "Aortic aneurysm surgery",
+ "source": "Johns Hopkins · Q39.5",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which statement is true of outcomes after surgery for aortic aneurysm?",
+   "text": "Which is **true** for **outcomes after surgery** for aortic aneurysm?"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}A: operative mortality for ascending aortic replacement is less than 5 percent. {state}Elective replacement of the ascending aorta is a low-risk operation.",
+   "options": [
+    "Operative mortality for ascending aortic replacement is less than 5 percent",
+    "Long-term survival is not affected by dissection in Marfan patients",
+    "The ideal patient for a valve-sparing operation has an aortic annulus exceeding 29 mm",
+    "There is less aortic insufficiency after the Yacoub operation than after the David",
+    "Chronic dissection is associated with higher mortality after arch replacement"
+   ],
+   "correct": 0,
+   "statement": "Elective replacement of the ascending aorta carries an operative mortality **below 5%.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "figure",
+   "say": "{an}An aneurysm of the ascending aorta {gr}is replaced with a Dacron tube, {frm}from the commissures {upto}to just below the innominate artery.",
+   "title": "The operation",
+   "image": "lib:images/kirklin-5e/fig-23.13.jpg",
+   "cite": "Kirklin/Barratt-Boyes Cardiac Surgery, 5th ed., Fig. 23.13",
+   "marks": [
+    {
+     "cue": "an",
+     "kind": "ring",
+     "x": 0.2,
+     "y": 0.62,
+     "r": 0.16,
+     "label": "Ascending aortic aneurysm",
+     "tone": "bad",
+     "side": "bottom"
+    },
+    {
+     "cue": "gr",
+     "kind": "ring",
+     "x": 0.69,
+     "y": 0.68,
+     "r": 0.14,
+     "label": "Dacron tube graft",
+     "tone": "good",
+     "side": "bottom"
+    },
+    {
+     "cue": "frm",
+     "kind": "pointer",
+     "x": 0.7,
+     "y": 0.845,
+     "label": "From the commissures",
+     "side": "bottom"
+    },
+    {
+     "cue": "upto",
+     "kind": "pointer",
+     "x": 0.68,
+     "y": 0.53,
+     "label": "To the innominate artery",
+     "side": "top"
+    }
+   ]
+  },
+  {
+   "type": "draw",
+   "title": "When the valve is spared",
+   "say": "There are two valve-sparing operations. {david}In David's reimplantation, the valve is sewn inside the graft, which also holds the annulus. {yacoub}In Yacoub's remodelling, the graft is sewn to the sinuses, and the annulus is left free. {years}With time it can dilate, so regurgitation is commoner after Yacoub.",
+   "svg": "<svg viewBox=\"40 90 820 700\" xmlns=\"http://www.w3.org/2000/svg\">\n  <!-- David: reimplantation -->\n  <text x=\"230\" y=\"130\" text-anchor=\"middle\" class=\"hl\">David</text><text x=\"230\" y=\"164\" text-anchor=\"middle\" class=\"s\">reimplantation</text>\n  <path d=\"M150 190 L310 190 L310 600 L150 600 Z\" fill=\"#5E1418\"/>\n  <g id=\"dg\"><path d=\"M150 190 L150 606\" fill=\"none\" stroke=\"#F1E7CF\" stroke-width=\"18\" stroke-linecap=\"butt\"/><path d=\"M310 190 L310 606\" fill=\"none\" stroke=\"#F1E7CF\" stroke-width=\"18\" stroke-linecap=\"butt\"/><path d=\"M141 204 L159 204\" stroke=\"#CDBE9A\" stroke-width=\"3\"/><path d=\"M141 230 L159 230\" stroke=\"#CDBE9A\" stroke-width=\"3\"/><path d=\"M141 256 L159 256\" stroke=\"#CDBE9A\" stroke-width=\"3\"/><path d=\"M141 282 L159 282\" stroke=\"#CDBE9A\" stroke-width=\"3\"/><path d=\"M141 308 L159 308\" stroke=\"#CDBE9A\" stroke-width=\"3\"/><path d=\"M141 334 L159 334\" stroke=\"#CDBE9A\" stroke-width=\"3\"/><path d=\"M141 360 L159 360\" stroke=\"#CDBE9A\" stroke-width=\"3\"/><path d=\"M141 386 L159 386\" stroke=\"#CDBE9A\" stroke-width=\"3\"/><path d=\"M141 412 L159 412\" stroke=\"#CDBE9A\" stroke-width=\"3\"/><path d=\"M141 438 L159 438\" stroke=\"#CDBE9A\" stroke-width=\"3\"/><path d=\"M141 464 L159 464\" stroke=\"#CDBE9A\" stroke-width=\"3\"/><path d=\"M141 490 L159 490\" stroke=\"#CDBE9A\" stroke-width=\"3\"/><path d=\"M141 516 L159 516\" stroke=\"#CDBE9A\" stroke-width=\"3\"/><path d=\"M141 542 L159 542\" stroke=\"#CDBE9A\" stroke-width=\"3\"/><path d=\"M141 568 L159 568\" stroke=\"#CDBE9A\" stroke-width=\"3\"/><path d=\"M141 594 L159 594\" stroke=\"#CDBE9A\" stroke-width=\"3\"/><path d=\"M301 204 L319 204\" stroke=\"#CDBE9A\" stroke-width=\"3\"/><path d=\"M301 230 L319 230\" stroke=\"#CDBE9A\" stroke-width=\"3\"/><path d=\"M301 256 L319 256\" stroke=\"#CDBE9A\" stroke-width=\"3\"/><path d=\"M301 282 L319 282\" stroke=\"#CDBE9A\" stroke-width=\"3\"/><path d=\"M301 308 L319 308\" stroke=\"#CDBE9A\" stroke-width=\"3\"/><path d=\"M301 334 L319 334\" stroke=\"#CDBE9A\" stroke-width=\"3\"/><path d=\"M301 360 L319 360\" stroke=\"#CDBE9A\" stroke-width=\"3\"/><path d=\"M301 386 L319 386\" stroke=\"#CDBE9A\" stroke-width=\"3\"/><path d=\"M301 412 L319 412\" stroke=\"#CDBE9A\" stroke-width=\"3\"/><path d=\"M301 438 L319 438\" stroke=\"#CDBE9A\" stroke-width=\"3\"/><path d=\"M301 464 L319 464\" stroke=\"#CDBE9A\" stroke-width=\"3\"/><path d=\"M301 490 L319 490\" stroke=\"#CDBE9A\" stroke-width=\"3\"/><path d=\"M301 516 L319 516\" stroke=\"#CDBE9A\" stroke-width=\"3\"/><path d=\"M301 542 L319 542\" stroke=\"#CDBE9A\" stroke-width=\"3\"/><path d=\"M301 568 L319 568\" stroke=\"#CDBE9A\" stroke-width=\"3\"/><path d=\"M301 594 L319 594\" stroke=\"#CDBE9A\" stroke-width=\"3\"/></g>\n  <path d=\"M160 588 L230 518\" fill=\"none\" stroke=\"#F3E3C3\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M300 588 L230 518\" fill=\"none\" stroke=\"#F3E3C3\" stroke-width=\"10\" stroke-linecap=\"round\"/>\n  <path id=\"dsut\" d=\"M141 606 L319 606\" fill=\"none\" stroke=\"#4ADE80\" stroke-width=\"8\" stroke-dasharray=\"12 9\" stroke-linecap=\"round\"/>\n  <path class=\"muscle\" d=\"M130 612 L330 612 L312 690 L148 690 Z\"/><text class=\"mono\" x=\"230\" y=\"664\" text-anchor=\"middle\" style=\"fill:rgba(255,255,255,.85)\">LV</text>\n  <g id=\"l-d\"><text class=\"good\" x=\"230\" y=\"736\" text-anchor=\"middle\">Annulus held</text><text class=\"good\" x=\"230\" y=\"772\" text-anchor=\"middle\">by the graft</text></g>\n  <!-- Yacoub: remodelling -->\n  <text x=\"670\" y=\"130\" text-anchor=\"middle\" class=\"hl\">Yacoub</text><text x=\"670\" y=\"164\" text-anchor=\"middle\" class=\"s\">remodelling</text>\n  <path id=\"ylum\" d=\"M590 190 L750 190 L750 500 L750 600 L590 600 L590 500 Z\" fill=\"#5E1418\"/>\n  <path id=\"yl\" d=\"M590 500 L590 600\" fill=\"none\" stroke=\"#C98A8A\" stroke-width=\"16\" stroke-linecap=\"round\"/><path id=\"yr\" d=\"M750 500 L750 600\" fill=\"none\" stroke=\"#C98A8A\" stroke-width=\"16\" stroke-linecap=\"round\"/>\n  <g id=\"yg\"><path d=\"M590 190 L590 512\" fill=\"none\" stroke=\"#F1E7CF\" stroke-width=\"18\" stroke-linecap=\"butt\"/><path d=\"M750 190 L750 512\" fill=\"none\" stroke=\"#F1E7CF\" stroke-width=\"18\" stroke-linecap=\"butt\"/><path d=\"M581 204 L599 204\" stroke=\"#CDBE9A\" stroke-width=\"3\"/><path d=\"M581 230 L599 230\" stroke=\"#CDBE9A\" stroke-width=\"3\"/><path d=\"M581 256 L599 256\" stroke=\"#CDBE9A\" stroke-width=\"3\"/><path d=\"M581 282 L599 282\" stroke=\"#CDBE9A\" stroke-width=\"3\"/><path d=\"M581 308 L599 308\" stroke=\"#CDBE9A\" stroke-width=\"3\"/><path d=\"M581 334 L599 334\" stroke=\"#CDBE9A\" stroke-width=\"3\"/><path d=\"M581 360 L599 360\" stroke=\"#CDBE9A\" stroke-width=\"3\"/><path d=\"M581 386 L599 386\" stroke=\"#CDBE9A\" stroke-width=\"3\"/><path d=\"M581 412 L599 412\" stroke=\"#CDBE9A\" stroke-width=\"3\"/><path d=\"M581 438 L599 438\" stroke=\"#CDBE9A\" stroke-width=\"3\"/><path d=\"M581 464 L599 464\" stroke=\"#CDBE9A\" stroke-width=\"3\"/><path d=\"M581 490 L599 490\" stroke=\"#CDBE9A\" stroke-width=\"3\"/><path d=\"M741 204 L759 204\" stroke=\"#CDBE9A\" stroke-width=\"3\"/><path d=\"M741 230 L759 230\" stroke=\"#CDBE9A\" stroke-width=\"3\"/><path d=\"M741 256 L759 256\" stroke=\"#CDBE9A\" stroke-width=\"3\"/><path d=\"M741 282 L759 282\" stroke=\"#CDBE9A\" stroke-width=\"3\"/><path d=\"M741 308 L759 308\" stroke=\"#CDBE9A\" stroke-width=\"3\"/><path d=\"M741 334 L759 334\" stroke=\"#CDBE9A\" stroke-width=\"3\"/><path d=\"M741 360 L759 360\" stroke=\"#CDBE9A\" stroke-width=\"3\"/><path d=\"M741 386 L759 386\" stroke=\"#CDBE9A\" stroke-width=\"3\"/><path d=\"M741 412 L759 412\" stroke=\"#CDBE9A\" stroke-width=\"3\"/><path d=\"M741 438 L759 438\" stroke=\"#CDBE9A\" stroke-width=\"3\"/><path d=\"M741 464 L759 464\" stroke=\"#CDBE9A\" stroke-width=\"3\"/><path d=\"M741 490 L759 490\" stroke=\"#CDBE9A\" stroke-width=\"3\"/>\n    <path d=\"M581 512 L599 512 M741 512 L759 512\" fill=\"none\" stroke=\"#4ADE80\" stroke-width=\"8\" stroke-linecap=\"round\"/></g>\n  <path id=\"yc1\" d=\"M600 588 L670 518\" fill=\"none\" stroke=\"#F3E3C3\" stroke-width=\"10\" stroke-linecap=\"round\"/><path id=\"yc2\" d=\"M740 588 L670 518\" fill=\"none\" stroke=\"#F3E3C3\" stroke-width=\"10\" stroke-linecap=\"round\"/>\n  <path class=\"muscle\" d=\"M540 612 L800 612 L782 690 L558 690 Z\"/><text class=\"mono\" x=\"670\" y=\"664\" text-anchor=\"middle\" style=\"fill:rgba(255,255,255,.85)\">LV</text>\n  <path id=\"leak\" d=\"M670 300 L670 560 L670 660\" fill=\"none\"/>\n  <g id=\"l-y0\"><text x=\"670\" y=\"736\" text-anchor=\"middle\">Annulus</text><text x=\"670\" y=\"772\" text-anchor=\"middle\">left free</text></g>\n  <g id=\"l-y1\"><text class=\"bad\" x=\"670\" y=\"736\" text-anchor=\"middle\">It dilates:</text><text class=\"bad\" x=\"670\" y=\"772\" text-anchor=\"middle\">late regurgitation</text></g>\n</svg>\n",
+   "hidden": [],
+   "steps": [
+    {
+     "cue": "david",
+     "do": "show",
+     "target": "#dg",
+     "note": "Reimplantation (David): the valve sits inside the graft."
+    },
+    {
+     "do": "draw",
+     "target": "#dsut",
+     "dur": 0.8,
+     "at": 0.6
+    },
+    {
+     "do": "show",
+     "target": "#l-d",
+     "at": 0.9
+    },
+    {
+     "cue": "yacoub",
+     "do": "show",
+     "target": "#yg",
+     "note": "Remodelling (Yacoub): the graft is sewn to the sinuses, above the annulus."
+    },
+    {
+     "do": "show",
+     "target": "#l-y0",
+     "at": 0.8
+    },
+    {
+     "cue": "years",
+     "do": "hide",
+     "target": "#l-y0",
+     "dur": 0.3
+    },
+    {
+     "do": "to",
+     "target": "#yl",
+     "dur": 1.6,
+     "note": "Years later, the free annulus can dilate: the cusps part.",
+     "to": {
+      "attr": {
+       "d": "M590 500 L552 600"
+      },
+      "stroke": "#F87171"
+     }
+    },
+    {
+     "do": "to",
+     "target": "#yr",
+     "dur": 1.6,
+     "to": {
+      "attr": {
+       "d": "M750 500 L788 600"
+      },
+      "stroke": "#F87171"
+     }
+    },
+    {
+     "do": "to",
+     "target": "#ylum",
+     "dur": 1.6,
+     "to": {
+      "attr": {
+       "d": "M590 190 L750 190 L750 500 L788 600 L552 600 L590 500 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#yc1",
+     "dur": 1.6,
+     "to": {
+      "attr": {
+       "d": "M564 588 L648 530"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#yc2",
+     "dur": 1.6,
+     "to": {
+      "attr": {
+       "d": "M776 588 L692 530"
+      }
+     }
+    },
+    {
+     "do": "flow",
+     "path": "#leak",
+     "count": 5,
+     "dur": 1.2,
+     "at": 1.4
+    },
+    {
+     "do": "show",
+     "target": "#l-y1",
+     "at": 1.2
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{b}In Marfan syndrome, dissection does shorten survival. {c}Valve-sparing surgery works best when the annulus is not dilated. {d}And regurgitation is commoner after Yacoub, not David.",
+   "items": [
+    {
+     "cue": "b",
+     "option": 1,
+     "why": "Dissection does shorten survival in Marfan syndrome"
+    },
+    {
+     "cue": "c",
+     "option": 2,
+     "why": "Valve-sparing works best with a normal-sized annulus"
+    },
+    {
+     "cue": "d",
+     "option": 3,
+     "why": "More late regurgitation after Yacoub than David"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}A graft that holds the annulus protects the spared valve. {answer}Ascending aortic replacement: operative mortality below 5 percent.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "A graft that **holds the annulus** protects the spared valve"
+    }
+   ],
+   "answer": "A · Ascending aortic replacement: operative mortality **below 5%**"
+  }
+ ]
+}

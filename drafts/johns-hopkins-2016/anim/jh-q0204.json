@@ -1,0 +1,236 @@
+{
+ "id": "jh-q0204",
+ "topic": "Acute aortic syndromes",
+ "source": "Johns Hopkins · Q41.4",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. For which of the following is surgical intervention indicated?",
+   "text": "**Surgical intervention** is indicated for which of the following?"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}D: an acute type A penetrating ulcer. {state}An acute penetrating ulcer of the ascending aorta is treated with surgery.",
+   "options": [
+    "Acute type B IMH",
+    "Acute type B dissection with diameter greater than 5 cm",
+    "Chronic type B dissection with diameter less than 5 cm",
+    "Acute type A penetrating ulcer",
+    "Infrarenal dissection with extension into right iliac artery"
+   ],
+   "correct": 3,
+   "statement": "An acute **penetrating ulcer of the ascending aorta** (type A) needs surgery."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "What a penetrating ulcer does",
+   "say": "{plaque}A penetrating ulcer starts in an atherosclerotic plaque. {ulcer}It burrows through the intima into the media. {imh}Blood can spread within the wall as a haematoma, {rupt}or break outwards: a pseudoaneurysm, or rupture.",
+   "svg": "<svg viewBox=\"40 130 820 540\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect x=\"60\" y=\"150\" width=\"780\" height=\"150\" fill=\"#5E1418\"/>\n  <text class=\"mono\" x=\"84\" y=\"192\">LUMEN</text>\n  <path id=\"stream\" d=\"M60 222 L840 222\" fill=\"none\"/>\n  <rect x=\"60\" y=\"316\" width=\"780\" height=\"154\" fill=\"#9B3D3A\"/><path d=\"M60 350 L840 350\" stroke=\"#B5655A\" stroke-width=\"2\" opacity=\".6\"/><path d=\"M60 384 L840 384\" stroke=\"#B5655A\" stroke-width=\"2\" opacity=\".6\"/><path d=\"M60 418 L840 418\" stroke=\"#B5655A\" stroke-width=\"2\" opacity=\".6\"/><path d=\"M60 452 L840 452\" stroke=\"#B5655A\" stroke-width=\"2\" opacity=\".6\"/>\n  <ellipse id=\"imh\" cx=\"450\" cy=\"408\" rx=\"30\" ry=\"38\" fill=\"#6B1016\"/>\n  <path id=\"pouch\" d=\"M330 470 C400 470 500 470 570 470 Z\" fill=\"#B91C1C\"/>\n  <path id=\"adv\" d=\"M60 470 L330 470 C400 470 500 470 570 470 L840 470 L840 494 L570 494 C500 494 400 494 330 494 L60 494 Z\" fill=\"#B79B62\"/>\n  <rect x=\"60\" y=\"300\" width=\"780\" height=\"16\" fill=\"#F1DFC0\"/>\n  <path id=\"plq\" d=\"M330 301 C370 248 530 248 570 301 Z\" fill=\"#E8C36A\" stroke=\"#F5DE9C\" stroke-width=\"3\"/>\n  <path id=\"crater\" d=\"M424 262 L476 262 L470 300 L430 300 Z\" fill=\"#B91C1C\"/>\n  <text class=\"mono\" x=\"826\" y=\"290\" text-anchor=\"end\" style=\"fill:rgba(255,255,255,.8)\">INTIMA</text>\n  <text class=\"mono\" x=\"826\" y=\"346\" text-anchor=\"end\" style=\"fill:rgba(255,255,255,.8)\">MEDIA</text>\n  <text class=\"mono\" x=\"826\" y=\"530\" text-anchor=\"end\">ADVENTITIA</text>\n  <g id=\"l-pl\"><text class=\"hl\" x=\"300\" y=\"268\" text-anchor=\"end\">Plaque</text></g>\n  <g id=\"l-ul\"><text class=\"bad\" x=\"600\" y=\"268\">Ulcer</text></g>\n  <g id=\"l-imh\"><text class=\"bad\" x=\"84\" y=\"560\">Intramural haematoma</text></g>\n  <g id=\"l-ps\"><text class=\"bad\" x=\"84\" y=\"612\">Pseudoaneurysm,</text><text class=\"bad\" x=\"84\" y=\"648\">rupture</text></g>\n</svg>\n",
+   "hidden": [
+    "#pouch"
+   ],
+   "steps": [
+    {
+     "do": "flow",
+     "path": "#stream",
+     "count": 5,
+     "dur": 3.0
+    },
+    {
+     "cue": "plaque",
+     "do": "pulse",
+     "target": "#plq",
+     "times": 1,
+     "scale": 1.08,
+     "note": "It starts in an atherosclerotic plaque."
+    },
+    {
+     "do": "show",
+     "target": "#l-pl"
+    },
+    {
+     "cue": "ulcer",
+     "do": "show",
+     "target": "#crater",
+     "dur": 0.3,
+     "note": "The ulcer burrows through the intima into the media."
+    },
+    {
+     "do": "to",
+     "target": "#crater",
+     "dur": 1.3,
+     "at": 0.2,
+     "to": {
+      "attr": {
+       "d": "M412 262 L488 262 L476 424 L424 424 Z"
+      }
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-ul",
+     "at": 0.5
+    },
+    {
+     "cue": "imh",
+     "do": "show",
+     "target": "#imh",
+     "dur": 0.3,
+     "note": "Blood can spread inside the wall: an intramural haematoma."
+    },
+    {
+     "do": "to",
+     "target": "#imh",
+     "dur": 1.5,
+     "at": 0.1,
+     "to": {
+      "attr": {
+       "rx": 250
+      }
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-imh",
+     "at": 0.6
+    },
+    {
+     "cue": "rupt",
+     "do": "hide",
+     "target": "#l-imh",
+     "dur": 0.3
+    },
+    {
+     "do": "to",
+     "target": "#crater",
+     "dur": 0.7,
+     "note": "Or it breaks outwards: a pseudoaneurysm, or rupture.",
+     "to": {
+      "attr": {
+       "d": "M412 262 L488 262 L480 474 L420 474 Z"
+      }
+     }
+    },
+    {
+     "do": "show",
+     "target": "#pouch",
+     "dur": 0.2,
+     "at": 0.5
+    },
+    {
+     "do": "to",
+     "target": "#pouch",
+     "dur": 1.2,
+     "at": 0.6,
+     "to": {
+      "attr": {
+       "d": "M330 470 C400 566 500 566 570 470 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#adv",
+     "dur": 1.2,
+     "at": 0.6,
+     "to": {
+      "attr": {
+       "d": "M60 470 L330 470 C400 566 500 566 570 470 L840 470 L840 494 L570 494 C500 596 400 596 330 494 L60 494 Z"
+      }
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-ps",
+     "at": 1.0
+    }
+   ]
+  },
+  {
+   "type": "draw",
+   "title": "The site decides",
+   "say": "What decides is the site. {a}In the ascending aorta, type A, any acute lesion, dissection, haematoma or ulcer, means surgery. {b}In the descending aorta, type B, treatment is medical unless complications appear.",
+   "svg": "<svg viewBox=\"40 80 820 680\" xmlns=\"http://www.w3.org/2000/svg\">\n  <g fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\">\n    <path d=\"M455 214 L448 140 M510 222 L514 146 M562 250 L580 180\" stroke=\"#C93A3A\" stroke-width=\"20\" stroke-linecap=\"round\"/>\n    <path id=\"asc\" d=\"M330 640 L330 380 C330 300 360 250 422 236\" stroke=\"#C93A3A\" stroke-width=\"72\"/>\n    <path d=\"M420 236 C480 222.8 532.8 241.3 566 280.5\" stroke=\"#C93A3A\" stroke-width=\"72\"/>\n    <path id=\"desc\" d=\"M565.4 279.8 C587.2 305.4 600 340 600 380 L600 740\" stroke=\"#C93A3A\" stroke-width=\"72\"/>\n  </g>\n  <path d=\"M270 640 L390 640 L404 730 L256 730 Z\" fill=\"#9B3D3A\" stroke=\"#D98272\" stroke-width=\"4\"/><text class=\"mono\" x=\"330\" y=\"700\" text-anchor=\"middle\" style=\"fill:rgba(255,255,255,.85)\">HEART</text>\n  <path id=\"pau\" d=\"M296 500 L318 484 L318 516 Z\" fill=\"#FFD166\"/>\n  <g id=\"l-a\"><text class=\"big bad\" x=\"262\" y=\"420\" text-anchor=\"end\">Type A</text><text class=\"s\" x=\"262\" y=\"456\" text-anchor=\"end\">ascending aorta</text><text class=\"bad\" x=\"262\" y=\"540\" text-anchor=\"end\">Surgery</text></g>\n  <g id=\"l-b\"><text class=\"big sky\" x=\"660\" y=\"420\">Type B</text><text class=\"s\" x=\"660\" y=\"456\">descending</text><text class=\"sky\" x=\"660\" y=\"540\">Medicine</text><text class=\"sky\" x=\"660\" y=\"576\">first</text></g>\n</svg>\n",
+   "hidden": [],
+   "steps": [
+    {
+     "cue": "a",
+     "do": "to",
+     "target": "#asc",
+     "dur": 0.6,
+     "note": "Type A: dissection, haematoma or ulcer of the ascending aorta. Operate.",
+     "to": {
+      "stroke": "#F87171"
+     }
+    },
+    {
+     "do": "show",
+     "target": "#pau",
+     "pop": true,
+     "at": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#l-a",
+     "at": 0.3
+    },
+    {
+     "cue": "b",
+     "do": "to",
+     "target": "#desc",
+     "dur": 0.6,
+     "note": "Type B: medicine first. Intervene for rupture, malperfusion or rapid growth.",
+     "to": {
+      "stroke": "#7DD3FC"
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-b",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{a}A type B haematoma {b}and an uncomplicated type B dissection are treated medically. {c}A small chronic dissection is watched. {e}An infrarenal dissection is no indication by itself.",
+   "items": [
+    {
+     "cue": "a",
+     "option": 0,
+     "why": "Type B haematoma: medical treatment"
+    },
+    {
+     "cue": "b",
+     "option": 1,
+     "why": "Type B dissection: medical unless complicated"
+    },
+    {
+     "cue": "c",
+     "option": 2,
+     "why": "Chronic and under 5 cm: watched"
+    },
+    {
+     "cue": "e",
+     "option": 4,
+     "why": "Infrarenal dissection: no indication by itself"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Type A means surgery; type B, medicine first. {answer}An acute penetrating ulcer of the ascending aorta needs an operation.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "**Type A:** surgery. **Type B:** medicine first"
+    }
+   ],
+   "answer": "D · Acute **type A** penetrating ulcer: surgery"
+  }
+ ]
+}
