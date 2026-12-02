@@ -58,8 +58,7 @@ State on 2026-12-02:
   `0187`, `0189`, `0190`, `0191`, `0192`. Started (one agent per lesson, no second reviewer, per the economy rule) and
   then stopped by the owner's "Stop and handoff" before any file was written: nothing of them exists yet. Check the
   medicine and every preview sheet yourself before publishing them.
-- Branch `ccr-4d386cf7-4se1m2` holds all of this and is pushed; **no pull request to `main` yet** (the owner has not
-  said "ميرج" for it). `main` therefore does not yet hold the code of 2.9/2.9.1 that the owner's phone runs.
+- Merged into `main` on 2026-12-02 (pull request #194): `main` holds the code of 2.9.1 that the owner's phone runs.
 - **Waiting for the owner's opinion of the look on their phone before the other 45** (`jh-q0179` to `jh-q0238`, in book
   order, less the five done). Do not start them unasked.
 - After 2.9 was sent, one small player fix was made (a ring on a book picture showed as a dot before it was drawn);
