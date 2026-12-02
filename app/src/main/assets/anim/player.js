@@ -753,7 +753,11 @@
     window.ISSUES = ISSUES; window.KEYS = KEYS.sort((a, b) => a.t - b.t);
     window.seek(0);
     if (D.audio) live();
+    else if (D.app) throw new Error("the storyboard has no voice");
     window.READY = true;
   }
-  main().catch(e => { window.ISSUES = ISSUES.concat(["player error: " + (e && e.stack || e)]); window.KEYS = []; window.READY = true; });
+  main().catch(e => {
+    window.ISSUES = ISSUES.concat(["player error: " + (e && e.stack || e)]); window.KEYS = []; window.READY = true;
+    if (window.YouTopHost && window.YouTopHost.failed) window.YouTopHost.failed(String(e));   // the app then moves on
+  });
 })();

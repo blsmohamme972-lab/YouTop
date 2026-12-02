@@ -430,13 +430,18 @@ private fun LessonPage(entry: FeedEntry, active: Boolean, vm: MainViewModel, onN
             onNext()
         }
     }
-    LaunchedEffect(showAnim) { if (showAnim) animSeen = true }
+    LaunchedEffect(showAnim) { if (showAnim) { animSeen = true; showTranscript = false } }
     val scope = rememberCoroutineScope()
-    val afterAnimation = {
+    // The Animation has played to its end (or cannot be shown): the question follows, as it follows a
+    // narration. Playing it again or leaving the tab calls the move to the next lesson off.
+    LaunchedEffect(showAnim, anim.ended, anim.failed) {
+        if (!showAnim || !(anim.ended || anim.failed)) return@LaunchedEffect
+        if (anim.ended) log.finishedNarration = true else delay(1500)
         if (lesson.quiz.isNotEmpty() && !quiz.done) {
             if (study.autoContinue) showQuiz = true
         } else if (study.autoAdvance) {
-            scope.launch { delay(1200); onNext() }
+            delay(1200)
+            onNext()
         }
     }
     // The Animation waits while the app is not on the screen.
@@ -515,7 +520,8 @@ private fun LessonPage(entry: FeedEntry, active: Boolean, vm: MainViewModel, onN
                     play = !hidden && !vm.covered && onScreen,
                     speed = speed,
                     muted = muted,
-                    onEnded = afterAnimation,
+                    onEnded = {},
+                    interactive = !hidden,
                     modifier = Modifier.fillMaxSize().statusBarsPadding().padding(top = 112.dp).navigationBarsPadding().padding(bottom = 56.dp),
                 )
                 if (anim.failed) {

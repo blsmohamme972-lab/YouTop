@@ -49,6 +49,11 @@ class AnimationState {
         internal set
     internal var ready by mutableStateOf(false)
     internal var view: WebView? = null
+    /** The owner paused it by hand: it then waits for them, whatever opens and closes over it. */
+    internal var held by mutableStateOf(false)
+
+    /** A new page is about to load: nothing the last one said holds any more. */
+    internal fun reset() { ready = false; failed = false; ended = false; playing = false; position = 0f; held = false }
 
     val progress: Float get() = if (duration > 0f) (position / duration).coerceIn(0f, 1f) else 0f
 
@@ -58,8 +63,8 @@ class AnimationState {
 
     fun play() = run("play()")
     fun pause() = run("pause()")
-    fun toggle() = run("toggle()")
-    fun replay() = run("replay()")
+    fun toggle() { if (playing) { held = true; pause() } else { held = false; play() } }
+    fun replay() { held = false; run("replay()") }
     fun seekTo(fraction: Float) = run("seek(${fraction.coerceIn(0f, 1f) * duration})")
     internal fun speed(rate: Float) = run("rate($rate)")
     internal fun mute(muted: Boolean) = run("mute($muted)")
@@ -70,7 +75,7 @@ private class Bridge(private val state: AnimationState, private val onEnded: () 
     private val main = Handler(Looper.getMainLooper())
 
     @JavascriptInterface
-    fun ready(duration: Double) { main.post { state.duration = duration.toFloat(); state.ready = true } }
+    fun ready(duration: Double) { main.post { state.failed = false; state.duration = duration.toFloat(); state.ready = true } }
 
     @JavascriptInterface
     fun state(playing: Boolean, ended: Boolean, position: Double) {
@@ -134,12 +139,15 @@ fun AnimationPlayer(
     muted: Boolean,
     onEnded: () -> Unit,
     modifier: Modifier = Modifier,
+    /** False while something lies over the film (a question, the circles): taps are not for it then. */
+    interactive: Boolean = true,
 ) {
     val ended = rememberUpdatedState(onEnded)
     val open = rememberUpdatedState(storyboard)
     Box(modifier) {
         AndroidView(
             factory = { context ->
+                state.reset()
                 runCatching {
                     WebView(context).apply {
                         setBackgroundColor(AndroidColor.rgb(0x0C, 0x0B, 0x0A))
@@ -148,6 +156,8 @@ fun AnimationPlayer(
                         isHorizontalScrollBarEnabled = false
                         settings.javaScriptEnabled = true
                         settings.mediaPlaybackRequiresUserGesture = false
+                        // The film is laid out in its own fixed units: the phone's text size must not stretch it.
+                        settings.textZoom = 100
                         settings.allowFileAccess = false
                         settings.allowContentAccess = false
                         addJavascriptInterface(Bridge(state) { ended.value() }, "YouTopHost")
@@ -169,10 +179,16 @@ fun AnimationPlayer(
             modifier = Modifier.fillMaxSize(),
         )
         // Over the page: a tap pauses or plays, and a swipe passes on to the feed.
-        Box(Modifier.fillMaxSize().pointerInput(Unit) { detectTapGestures { state.toggle() } })
+        if (interactive) Box(Modifier.fillMaxSize().pointerInput(Unit) { detectTapGestures { state.toggle() } })
     }
-    // The voice follows what the lesson page wants, from the moment the film is laid out.
-    LaunchedEffect(state.ready, play) { if (state.ready) { if (play) state.play() else state.pause() } }
+    // The voice follows what the lesson page wants, from the moment the film is laid out. A film
+    // that has ended, or that the owner paused, does not start again by itself.
+    LaunchedEffect(state.ready, play) {
+        if (!state.ready) return@LaunchedEffect
+        if (!play) state.pause() else if (!state.ended && !state.held) state.play()
+    }
+    // The screen stays on while the film plays (the narrator, which keeps it on otherwise, is silent).
+    LaunchedEffect(state.playing, state.ready) { state.view?.keepScreenOn = state.playing }
     LaunchedEffect(state.ready, speed) { state.speed(speed) }
     LaunchedEffect(state.ready, muted) { state.mute(muted) }
     DisposableEffect(Unit) { onDispose { state.pause() } }
