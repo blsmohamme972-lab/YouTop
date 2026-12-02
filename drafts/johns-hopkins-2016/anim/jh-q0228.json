@@ -1,0 +1,169 @@
+{
+ "id": "jh-q0228",
+ "topic": "Hypertrophic cardiomyopathy",
+ "source": "Johns Hopkins · Q46.3",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Hypertrophic cardiomyopathy results in what?",
+   "text": "**HCM** results in:"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}B: left ventricular outflow tract obstruction. {state}The thick septum and the mitral valve together obstruct the outflow.",
+   "options": [
+    "Systolic dysfunction",
+    "LVOTO",
+    "Functional mitral stenosis",
+    "Asymmetric left ventricular free wall thickening",
+    "Central mitral insufficiency due to SAM"
+   ],
+   "correct": 1,
+   "statement": "HCM causes **left ventricular outflow tract obstruction.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "How the outflow is obstructed",
+   "say": "{sept}The thick septum bulges into the outflow tract. {jet}Blood must rush through the narrowed channel, {sam}and that fast jet drags the anterior mitral leaflet against the septum: systolic anterior motion. The outflow is obstructed. {mr}And as the leaflet is pulled away from its partner, the mitral valve leaks, with a jet directed posteriorly.",
+   "svg": "<svg viewBox=\"60 200 800 650\" xmlns=\"http://www.w3.org/2000/svg\">\n  <!-- aorta -->\n  <g fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n    <path d=\"M420 506 L420 350 C420 270 490 240 570 248 C610 252 642 264 662 284\" stroke=\"#C93A3A\" stroke-width=\"64\"/>\n    <path d=\"M420 506 L420 350 C420 270 490 240 570 248 C610 252 642 264 662 284\" stroke=\"#5E1418\" stroke-width=\"50\"/>\n  </g>\n  <text class=\"mono\" x=\"372\" y=\"330\" text-anchor=\"end\">AORTA</text>\n  <!-- left atrium -->\n  <path d=\"M468 506 C430 420 480 360 560 360 C650 360 690 430 600 506 Z\" fill=\"#3A1820\" stroke=\"#B8707A\" stroke-width=\"6\"/>\n  <text class=\"mono\" x=\"556\" y=\"420\" text-anchor=\"middle\">LA</text>\n  <!-- left ventricle: thick walls, small cavity -->\n  <path class=\"muscle\" d=\"M296 500 L624 500 C636 650 562 786 455 826 C366 786 280 660 296 500 Z\"/>\n  <path class=\"cavity\" d=\"M392 512 L566 512 C572 620 530 706 462 746 C420 716 388 640 392 512 Z\"/>\n  <rect x=\"396\" y=\"492\" width=\"48\" height=\"26\" fill=\"#5E1418\"/>\n  <rect x=\"478\" y=\"492\" width=\"106\" height=\"26\" fill=\"#2B0E11\"/>\n  <path id=\"bulge\" d=\"M390 512 C436 524 446 596 414 650 C398 608 390 560 390 512 Z\" fill=\"#B24A44\" stroke=\"#D98272\" stroke-width=\"3\"/>\n  <text class=\"mono\" x=\"476\" y=\"690\" text-anchor=\"middle\">LV</text>\n  <!-- mitral leaflets -->\n  <path id=\"aml\" class=\"leaflet\" d=\"M474 510 C492 524 512 538 528 548\" stroke-width=\"11\"/>\n  <path class=\"leaflet\" d=\"M588 510 C568 524 548 538 532 548\" stroke-width=\"11\"/>\n  <path id=\"eject\" d=\"M474 716 C458 650 450 596 444 548 C436 500 420 450 420 290\" fill=\"none\"/>\n  <path id=\"mr\" d=\"M476 680 C492 624 500 590 506 566 C522 500 588 440 622 404\" fill=\"none\"/>\n  <g id=\"l-sept\"><text class=\"hl\" x=\"282\" y=\"580\" text-anchor=\"end\">Thick</text><text class=\"hl\" x=\"282\" y=\"616\" text-anchor=\"end\">septum</text><path class=\"lead hl\" d=\"M290 590 L404 580\"/></g>\n  <g id=\"l-sam\"><text class=\"big bad\" x=\"664\" y=\"600\">SAM</text><text class=\"s\" x=\"664\" y=\"636\">leaflet pulled</text><text class=\"s\" x=\"664\" y=\"668\">to the septum</text><path class=\"lead bad\" d=\"M656 590 L470 566\"/></g>\n  <g id=\"l-obs\"><text class=\"bad\" x=\"282\" y=\"700\" text-anchor=\"end\">Outflow</text><text class=\"bad\" x=\"282\" y=\"736\" text-anchor=\"end\">obstructed</text></g>\n  <g id=\"l-mr\"><text class=\"bad\" x=\"700\" y=\"420\">Posterior</text><text class=\"bad\" x=\"700\" y=\"456\">MR jet</text></g>\n</svg>\n",
+   "hidden": [],
+   "steps": [
+    {
+     "cue": "sept",
+     "do": "pulse",
+     "target": "#bulge",
+     "times": 2,
+     "scale": 1.12,
+     "note": "The thick septum bulges into the outflow tract."
+    },
+    {
+     "do": "show",
+     "target": "#l-sept"
+    },
+    {
+     "cue": "jet",
+     "do": "flow",
+     "path": "#eject",
+     "until": "sam",
+     "count": 6,
+     "dur": 1.0,
+     "note": "Blood rushes through the narrowed channel."
+    },
+    {
+     "cue": "sam",
+     "do": "to",
+     "target": "#aml",
+     "dur": 0.9,
+     "ease": "power2.in",
+     "note": "SAM: the fast jet drags the anterior mitral leaflet onto the septum.",
+     "to": {
+      "attr": {
+       "d": "M474 510 C470 540 458 566 446 586"
+      }
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-sam",
+     "at": 0.5
+    },
+    {
+     "do": "flow",
+     "path": "#eject",
+     "count": 2,
+     "dur": 2.6,
+     "r": 6,
+     "at": 0.6
+    },
+    {
+     "do": "show",
+     "target": "#l-obs",
+     "at": 2.4
+    },
+    {
+     "do": "hide",
+     "target": "#l-sept",
+     "dur": 0.3,
+     "at": 2.2
+    },
+    {
+     "cue": "mr",
+     "do": "flow",
+     "path": "#mr",
+     "count": 5,
+     "dur": 1.2,
+     "note": "The leaflets part: mitral regurgitation, directed posteriorly."
+    },
+    {
+     "do": "show",
+     "target": "#l-mr",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "say": "The obstruction is dynamic. It worsens with {a}dehydration, {b}inotropes and vasodilators, {c}and the Valsalva manoeuvre.",
+   "title": "A dynamic obstruction",
+   "items": [
+    {
+     "cue": "a",
+     "text": "Dehydration",
+     "sub": "A smaller ventricle brings septum and leaflet together",
+     "tone": "bad",
+     "icon": "alert"
+    },
+    {
+     "cue": "b",
+     "text": "Inotropes, vasodilators",
+     "sub": "A harder, faster ejection",
+     "tone": "bad",
+     "icon": "alert"
+    },
+    {
+     "cue": "c",
+     "text": "Valsalva manoeuvre",
+     "sub": "Less filling: the murmur grows louder",
+     "tone": "bad",
+     "icon": "alert"
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{a}Systolic function is preserved: the problem is diastolic. {d}The hypertrophy is in the septum, not the free wall. {e}And the jet of SAM is posterior, not central.",
+   "items": [
+    {
+     "cue": "a",
+     "option": 0,
+     "why": "Systolic function is preserved or vigorous"
+    },
+    {
+     "cue": "d",
+     "option": 3,
+     "why": "Asymmetric in the septum, not the free wall"
+    },
+    {
+     "cue": "e",
+     "option": 4,
+     "why": "The MR jet of SAM is posterior, not central"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Septum, fast jet, systolic anterior motion: {answer}hypertrophic cardiomyopathy obstructs the left ventricular outflow tract.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Thick septum, fast jet, **SAM**"
+    }
+   ],
+   "answer": "B · **LVOT obstruction**"
+  }
+ ]
+}
