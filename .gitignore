@@ -9,3 +9,6 @@ keystore/
 .content/
 .content-work/
 __pycache__/
+
+# animation player dependencies (tools/anim/setup.sh installs them)
+tools/anim/node_modules/

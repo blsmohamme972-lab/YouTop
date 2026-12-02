@@ -1,0 +1,278 @@
+{
+ "id": "jh-q0231",
+ "topic": "Cardiac tamponade",
+ "source": "Johns Hopkins · Q47.1",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Beck's triad consists of muffled heart sounds, elevated venous pressure, and what?",
+   "text": "**Beck's triad** consists of muffled heart sounds, elevated venous pressure, and:"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}A: decreased systemic arterial pressure. {state}The third sign of cardiac tamponade is a low arterial pressure.",
+   "options": [
+    "Decreased systemic arterial pressure",
+    "Friction rub",
+    "Peripheral edema",
+    "Fever",
+    "Leukocytosis"
+   ],
+   "correct": 0,
+   "statement": "Beck's triad: muffled heart sounds, high venous pressure and **low arterial pressure**."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "One cause, three signs",
+   "say": "Watch why. {n}Normally the veins fill the heart, and the heart pumps into the aorta. {f}In tamponade, fluid, often blood, collects in the pericardial sac and squeezes the heart. The heart cannot fill, {v}so blood backs up and the neck veins distend. {a}Less blood is pumped out, so arterial pressure falls. {m}And the fluid around the heart muffles its sounds.",
+   "svg": "<svg viewBox=\"0 0 900 960\" xmlns=\"http://www.w3.org/2000/svg\">\n  <!-- the pericardial sac (behind), the great vessels, then the heart -->\n  <path id=\"sac\" d=\"M322.6 458.9 C261.5 509.6 256.3 642.2 297.9 730.6 C343.4 821.6 466.9 891.8 551.4 880.1 C625.5 868.4 648.9 759.2 646.3 663 C643.7 564.2 617.7 494 565.7 458.9 C500.7 418.6 383.7 416 322.6 458.9 Z\" fill=\"#2A1215\" stroke=\"#E8CFA6\" stroke-width=\"6\" stroke-linejoin=\"round\"/>\n  <path id=\"vein\" class=\"vein\" d=\"M300 64 C300 220 318 380 368 513\"/>\n  <path id=\"aorta\" class=\"artery\" d=\"M508 513 C508 400 508 250 600 250 L664 250\"/>\n  <g id=\"heart\"><g id=\"beat\">\n    <path d=\"M333 474.5 C281 520 277.1 637 316.1 721.5 C359 806 469.5 871 547.5 860.6 C606 850.2 628.1 754 625.5 663 C622.9 572 599.5 507 554 474.5 C495.5 439.4 391.5 436.8 333 474.5 Z\" fill=\"#C4635B\" stroke=\"#F4B6A8\" stroke-width=\"5\" stroke-linejoin=\"round\"/>\n    <path d=\"M359 500.5 C316.1 539.5 313.5 630.5 344.7 702 C378.5 769.6 450 819 515 829.4 C482.5 728 450 585 443.5 487.5 C411 478.4 378.5 483.6 359 500.5 Z\" fill=\"#1E2A55\"/>\n    <path d=\"M479.9 483.6 C489 585 515 728 550.1 824.2 C586.5 806 594.3 741 591.7 663 C589.1 585 570.9 526.5 534.5 499.2 C518.9 487.5 498.1 483.6 479.9 483.6 Z\" fill=\"#5E131A\"/>\n  </g></g>\n  <!-- the pressure of the blood on the heart -->\n  <g id=\"press\" fill=\"none\" stroke=\"#FFD9D0\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><g><path d=\"M256 575 L305 575\"/><path d=\"M285.9 586.0 L305 575 L285.9 564.0\"/></g><g><path d=\"M336 801 L371 724\"/><path d=\"M373.1 745.9 L371 724 L353.1 736.8\"/></g><g><path d=\"M518 888 L521 801\"/><path d=\"M531.3 820.4 L521 801 L509.3 819.7\"/></g><g><path d=\"M656 621 L607 617.5\"/><path d=\"M626.8 607.9 L607 617.5 L625.2 629.8\"/></g></g>\n  <!-- the pressure gauge on the aorta -->\n  <g id=\"gauge\">\n    <circle cx=\"745\" cy=\"250\" r=\"83\" fill=\"#191313\" stroke=\"rgba(255,255,255,.75)\" stroke-width=\"4\"/>\n    <path d=\"M691.3 281 A62 62 0 1 1 798.7 281\" fill=\"none\" stroke=\"rgba(255,255,255,.45)\" stroke-width=\"8\" stroke-linecap=\"round\"/>\n    <path d=\"M691.3 281 A62 62 0 0 1 697.5 210.1\" fill=\"none\" stroke=\"#F87171\" stroke-width=\"10\" stroke-linecap=\"round\"/>\n    <text class=\"s\" x=\"745\" y=\"312\" text-anchor=\"middle\" font-size=\"24\">mmHg</text>\n    <g id=\"needle\"><line x1=\"745\" y1=\"250\" x2=\"777.1\" y2=\"204.1\" stroke=\"#FFD166\" stroke-width=\"8\" stroke-linecap=\"round\"/></g>\n    <circle cx=\"745\" cy=\"250\" r=\"10\" fill=\"#FFD166\"/>\n  </g>\n  <!-- heart sounds spreading out to the chest wall -->\n  <g id=\"snd\">\n    <path id=\"snd-1\" class=\"line\" d=\"M214 596 C194 626 194 664 214 694\"/>\n    <path id=\"snd-2\" class=\"line\" d=\"M184 576 C154 620 154 670 184 714\"/>\n    <path id=\"snd-3\" class=\"line\" d=\"M154 556 C112 614 112 676 154 734\"/>\n  </g>\n  <!-- where blood runs -->\n  <path id=\"fin\" d=\"M300 64 C300 220 318 380 368 513 C381.1 572 394.1 637 420.1 695.5\" fill=\"none\"/>\n  <path id=\"fout\" d=\"M537.1 702 C518.9 624 508.5 565.5 508.5 513.5 C508 400 508 250 600 250 L660 250\" fill=\"none\"/>\n  <path id=\"fin2\" d=\"M300 64 C300 220 318 380 368 513 C375.9 533 383.7 552.5 394.1 572\" fill=\"none\"/>\n  <path id=\"fout2\" d=\"M511.1 585 C508.5 559 508.5 533 508.5 513.5 C508 400 508 250 600 250 L660 250\" fill=\"none\"/>\n  <!-- names -->\n  <text x=\"548\" y=\"212\">Aorta</text>\n  <g id=\"l-vein0\"><text x=\"264\" y=\"130\" text-anchor=\"end\">Neck vein</text></g>\n  <g id=\"l-vein1\"><text class=\"bad\" x=\"250\" y=\"130\" text-anchor=\"end\">High venous</text><text class=\"bad\" x=\"250\" y=\"170\" text-anchor=\"end\">pressure</text></g>\n  <g id=\"l-art0\"><text x=\"745\" y=\"378\" text-anchor=\"middle\">Arterial</text><text x=\"745\" y=\"418\" text-anchor=\"middle\">pressure</text></g>\n  <g id=\"l-art1\"><text class=\"hl\" x=\"745\" y=\"378\" text-anchor=\"middle\">Low arterial</text><text class=\"hl\" x=\"745\" y=\"418\" text-anchor=\"middle\">pressure</text></g>\n  <g id=\"l-snd0\"><text x=\"160\" y=\"836\" text-anchor=\"middle\">Heart sounds</text></g>\n  <g id=\"l-snd1\"><text class=\"bad\" x=\"160\" y=\"836\" text-anchor=\"middle\">Muffled</text><text class=\"bad\" x=\"160\" y=\"876\" text-anchor=\"middle\">heart sounds</text></g>\n  <g id=\"l-peri\"><text x=\"690\" y=\"850\">Pericardium</text><path class=\"lead\" d=\"M700 814 L636 770\"/></g>\n  <g id=\"l-fluid\"><text class=\"bad\" x=\"716\" y=\"850\">Blood in</text><text class=\"bad\" x=\"716\" y=\"890\">the sac</text><path class=\"lead bad\" d=\"M708 846 L640 800\"/></g>\n</svg>\n",
+   "hidden": [
+    "#l-vein1",
+    "#l-art1",
+    "#l-snd1",
+    "#l-fluid"
+   ],
+   "steps": [
+    {
+     "do": "to",
+     "target": "#beat",
+     "to": {
+      "scale": 0.955,
+      "svgOrigin": "450 460"
+     },
+     "dur": 0.42,
+     "ease": "sine.inOut",
+     "repeat": 53,
+     "yoyo": true
+    },
+    {
+     "cue": "n",
+     "do": "flow",
+     "path": "#fin",
+     "until": "f",
+     "count": 5,
+     "dur": 1.7,
+     "r": 7,
+     "color": "#D6E4FF",
+     "note": "Normal: the heart fills from the veins and pumps into the aorta."
+    },
+    {
+     "do": "flow",
+     "path": "#fout",
+     "until": "f",
+     "count": 5,
+     "dur": 1.7,
+     "r": 7,
+     "color": "#FFE1DC",
+     "at": 0.5
+    },
+    {
+     "do": "show",
+     "target": "#snd-1, #snd-2, #snd-3",
+     "stagger": 0.18,
+     "at": 0.3
+    },
+    {
+     "cue": "f",
+     "do": "to",
+     "target": "#sac",
+     "dur": 1.5,
+     "to": {
+      "attr": {
+       "d": "M313.5 455 C235.5 513.5 225.1 656.5 271.9 754 C321.3 858 466.9 933.4 560.5 920.4 C648.9 904.8 680.1 780 677.5 669.5 C674.9 561.6 638.5 487.5 576.1 452.4 C505.9 413.4 383.7 410.8 313.5 455 Z"
+      },
+      "fill": "#8E1220"
+     },
+     "note": "Tamponade: blood in the pericardial sac squeezes the heart, so it cannot fill."
+    },
+    {
+     "do": "to",
+     "target": "#heart",
+     "to": {
+      "scale": 0.76,
+      "svgOrigin": "450 455"
+     },
+     "dur": 1.5
+    },
+    {
+     "do": "hide",
+     "target": "#l-peri",
+     "dur": 0.3
+    },
+    {
+     "do": "show",
+     "target": "#l-fluid",
+     "at": 1.0
+    },
+    {
+     "do": "show",
+     "target": "#press > g",
+     "pop": true,
+     "stagger": 0.12,
+     "at": 1.4
+    },
+    {
+     "do": "flow",
+     "path": "#fin2",
+     "count": 2,
+     "dur": 3.0,
+     "r": 7,
+     "color": "#D6E4FF",
+     "at": 1.2
+    },
+    {
+     "do": "flow",
+     "path": "#fout2",
+     "count": 2,
+     "dur": 3.0,
+     "r": 7,
+     "color": "#FFE1DC",
+     "at": 1.6
+    },
+    {
+     "cue": "v",
+     "do": "to",
+     "target": "#vein",
+     "to": {
+      "strokeWidth": 48
+     },
+     "dur": 1.2,
+     "note": "Blood backs up: the neck veins distend."
+    },
+    {
+     "do": "hide",
+     "target": "#l-vein0",
+     "dur": 0.3
+    },
+    {
+     "do": "show",
+     "target": "#l-vein1",
+     "pop": true,
+     "at": 0.8
+    },
+    {
+     "cue": "a",
+     "do": "to",
+     "target": "#needle",
+     "to": {
+      "rotation": -112,
+      "svgOrigin": "745 250"
+     },
+     "dur": 1.4,
+     "note": "Less blood is pumped out: arterial pressure falls."
+    },
+    {
+     "do": "hide",
+     "target": "#l-art0",
+     "dur": 0.3
+    },
+    {
+     "do": "show",
+     "target": "#l-art1",
+     "pop": true,
+     "at": 0.9
+    },
+    {
+     "cue": "m",
+     "do": "to",
+     "target": "#snd-2, #snd-3",
+     "to": {
+      "opacity": 0.14
+     },
+     "dur": 0.9,
+     "note": "The fluid around the heart muffles its sounds."
+    },
+    {
+     "do": "to",
+     "target": "#snd-1",
+     "to": {
+      "opacity": 0.45
+     },
+     "dur": 0.9
+    },
+    {
+     "do": "hide",
+     "target": "#l-snd0",
+     "dur": 0.3
+    },
+    {
+     "do": "show",
+     "target": "#l-snd1",
+     "pop": true,
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "type": "figure",
+   "title": "Tamponade on echo",
+   "say": "On echo, {eff}dark fluid surrounds the heart {rv}and compresses the right ventricle in diastole.",
+   "image": "lib:images/cohn-adult-cardiac-5e/fig-12.27.jpg",
+   "cite": "Cohn, Cardiac Surgery in the Adult, 5th ed., Fig. 12-27",
+   "marks": [
+    {
+     "cue": "eff",
+     "kind": "pointer",
+     "x": 0.29,
+     "y": 0.675,
+     "label": "Pericardial effusion",
+     "keep": true
+    },
+    {
+     "cue": "rv",
+     "kind": "ring",
+     "x": 0.447,
+     "y": 0.262,
+     "r": 0.036,
+     "label": "Right ventricle compressed",
+     "tone": "bad"
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "Why not the others? {b}A friction rub means pericarditis. {c}Edema means chronic congestion. {d}Fever {e}and leukocytosis suggest infection.",
+   "items": [
+    {
+     "cue": "b",
+     "option": 1,
+     "why": "A sign of pericarditis"
+    },
+    {
+     "cue": "c",
+     "option": 2,
+     "why": "Chronic venous congestion"
+    },
+    {
+     "cue": "d",
+     "option": 3,
+     "why": "Infection or inflammation"
+    },
+    {
+     "cue": "e",
+     "option": 4,
+     "why": "Infection or inflammation"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}In tamponade, the squeezed heart cannot fill. {b}Drain the pericardium urgently. {answer}The third sign: decreased arterial pressure.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "In tamponade the heart **cannot fill**"
+    },
+    {
+     "cue": "b",
+     "text": "**Drain** the pericardium urgently"
+    }
+   ],
+   "answer": "A · Decreased systemic **arterial pressure**"
+  }
+ ]
+}

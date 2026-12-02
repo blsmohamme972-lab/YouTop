@@ -1,0 +1,349 @@
+{
+ "id": "jh-q0218",
+ "topic": "Pacemaker modes",
+ "source": "Johns Hopkins · Q44.3",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. All of these statements about device programming are true, except one.",
+   "text": "All of the following statements about **device programming** are true **except**:"
+  },
+  {
+   "type": "answer",
+   "say": "The false statement is {reveal}A. {state}DDI never triggers the ventricle from the atrium: it only inhibits.",
+   "options": [
+    "DDI mode will trigger a ventricular depolarization on the basis of atrial activity.",
+    "Pacemaker-dependent patients should be programmed asynchronously before surgery.",
+    "EMI: failure to pace or shock, lead-tissue damage, reset, or inappropriate ICD therapy.",
+    "Electromagnetic interference has been reported with TENS units.",
+    "Mode switching occurs with atrial tachyarrhythmias and avoids tracking rapid atrial beats."
+   ],
+   "correct": 0,
+   "statement": "A is the false one: **DDI** never triggers the ventricle from the atrium; it **only inhibits**."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "figure",
+   "title": "A dual-chamber pacemaker",
+   "say": "{gen}The generator sits under the left collarbone, {a}one lead in the right atrium, {v}one at the right ventricular apex.",
+   "image": "lib:images/pediatric-cardiology-2024/fig-5-p1005.jpg",
+   "cite": "Pediatric Cardiology (2024), chapter 36, Fig. 5",
+   "marks": [
+    {
+     "cue": "gen",
+     "kind": "ring",
+     "x": 0.795,
+     "y": 0.335,
+     "r": 0.125,
+     "label": "Pulse generator"
+    },
+    {
+     "cue": "a",
+     "kind": "pointer",
+     "x": 0.436,
+     "y": 0.553,
+     "label": "Atrial lead: RA appendage",
+     "tone": "sky",
+     "keep": true
+    },
+    {
+     "cue": "v",
+     "kind": "pointer",
+     "x": 0.645,
+     "y": 0.782,
+     "label": "Ventricular lead: RV apex",
+     "tone": "hl"
+    }
+   ]
+  },
+  {
+   "type": "draw",
+   "title": "Tracking, or not",
+   "say": "{n}DDD senses each atrial beat, {t}then triggers a ventricular pace: the ventricle tracks the atrium. {f}If the atrium races, the ventricle is dragged along, up to the upper rate limit. {i}DDI still senses the atrium, {b}but sensing can only inhibit, never trigger. {s}The ventricle is paced at its own rate, whatever the atrium does.",
+   "svg": "<svg viewBox=\"20 20 900 830\" xmlns=\"http://www.w3.org/2000/svg\">\n  <!-- the right heart from the front: right atrium on the left, right ventricle on the right; the generator under the left clavicle -->\n  <g fill=\"none\">\n    <path d=\"M560 96 C480 70 300 55 214 65 C173 70 148 96 148 135 L148 185\" stroke=\"#5B8DEF\" stroke-width=\"40\" stroke-linecap=\"round\"/>\n    <path d=\"M147 362 L147 419\" stroke=\"#5B8DEF\" stroke-width=\"34\"/>\n    <path d=\"M340 112 L340 159\" stroke=\"#5B8DEF\" stroke-width=\"53\"/>\n    <path d=\"M238 211 C254 185 285 172 316 167\" stroke=\"#D98272\" stroke-width=\"36\"/>\n    <path d=\"M363 167 C394 167 441 232 436 325 C433 367 410 395 379 395 C327 395 264 367 238 315\" stroke=\"#D98272\" stroke-width=\"36\"/>\n    <path d=\"M238 211 C254 185 285 172 316 167\" stroke=\"#9B3D3A\" stroke-width=\"31\"/>\n    <path d=\"M363 167 C394 167 441 232 436 325 C433 367 410 395 379 395 C327 395 264 367 238 315\" stroke=\"#9B3D3A\" stroke-width=\"31\"/>\n  </g>\n  <path class=\"cavity\" d=\"M238 211 C254 185 285 172 316 167 L363 167 C394 167 441 232 436 325 C433 367 410 395 379 395 C327 395 264 367 238 315 Z\"/>\n  <g fill=\"none\" stroke=\"#D98272\" stroke-width=\"2.5\">\n    <path d=\"M238 211 C254 185 285 172 316 167\"/><path d=\"M363 167 C394 167 441 232 436 325 C433 367 410 395 379 395 C327 395 264 367 238 315\"/>\n  </g>\n  <path d=\"M238 211 C233 177 192 167 150 169 C103 172 77 216 77 268 C77 320 108 364 155 364 C197 364 233 343 238 315 Z\" fill=\"#3A1820\"/>\n  <path d=\"M238 211 C233 177 192 167 150 169 C103 172 77 216 77 268 C77 320 108 364 155 364 C197 364 233 343 238 315\" fill=\"none\" stroke=\"#B8707A\" stroke-width=\"5\" stroke-linecap=\"round\"/>\n  <g fill=\"none\">\n    <path d=\"M340 112 L340 185\" stroke=\"#2B0E11\" stroke-width=\"45\"/>\n    <path d=\"M560 96 C480 70 300 55 214 65 C173 70 148 96 148 135 L148 185 L148 205\" stroke=\"#3A1820\" stroke-width=\"31\" stroke-linecap=\"round\"/>\n    <path d=\"M147 349 L147 419\" stroke=\"#3A1820\" stroke-width=\"26\"/>\n  </g>\n  <!-- tricuspid valve, open -->\n  <path class=\"leaflet\" stroke-width=\"8\" d=\"M238 211 C257 214 280 227 289 242\"/>\n  <path class=\"leaflet\" stroke-width=\"8\" d=\"M238 315 C257 312 280 298 289 284\"/>\n  <circle cx=\"238\" cy=\"211\" r=\"6\" fill=\"#F3E3C3\"/><circle cx=\"238\" cy=\"315\" r=\"6\" fill=\"#F3E3C3\"/>\n  <text class=\"mono\" x=\"106\" y=\"276\" text-anchor=\"middle\">RA</text>\n  <text class=\"mono\" x=\"362\" y=\"228\" text-anchor=\"middle\">RV</text>\n  <!-- the two leads -->\n  <path id=\"lead-v\" d=\"M604 98 C500 64 300 48 213 58 C168 64 141 92 141 135 L141 255 C141 325 205 290 259 264 C315 240 372 300 414 369\" fill=\"none\" stroke=\"#EEF2F6\" stroke-width=\"4\" stroke-linecap=\"round\"/>\n  <path id=\"lead-a\" d=\"M604 112 C500 78 300 62 215 72 C178 77 155 100 155 135 L155 225 C155 262 205 262 205 225 L205 200\" fill=\"none\" stroke=\"#EEF2F6\" stroke-width=\"4\" stroke-linecap=\"round\"/>\n  <path id=\"f-pace\" d=\"M604 98 C500 64 300 48 213 58 C168 64 141 92 141 135 L141 255 C141 325 205 290 259 264 C315 240 372 300 414 369\" fill=\"none\"/>\n  <path id=\"f-sense\" d=\"M205 200 L205 225 C205 262 155 262 155 225 L155 135 C155 100 178 77 215 72 C300 62 500 78 604 112\" fill=\"none\"/>\n  <circle id=\"tip-a\" cx=\"205\" cy=\"198\" r=\"8\" fill=\"#7DD3FC\"/>\n  <circle id=\"tip-v\" cx=\"415\" cy=\"370\" r=\"8\" fill=\"#FFD166\"/>\n  <circle id=\"ring-a\" cx=\"205\" cy=\"198\" r=\"20\" fill=\"none\" stroke=\"#7DD3FC\" stroke-width=\"4\"/>\n  <circle id=\"ring-v\" cx=\"415\" cy=\"370\" r=\"20\" fill=\"none\" stroke=\"#FFD166\" stroke-width=\"4\"/>\n  <!-- the generator shows its mode -->\n  <rect class=\"metal\" x=\"588\" y=\"84\" width=\"40\" height=\"42\" rx=\"8\"/>\n  <rect x=\"612\" y=\"58\" width=\"244\" height=\"132\" rx=\"48\" fill=\"#22303E\" stroke=\"#EEF2F6\" stroke-width=\"3\"/>\n  <g text-anchor=\"middle\">\n    <text x=\"676\" y=\"152\" style=\"font-size:80px;font-weight:700\">D</text>\n    <text x=\"734\" y=\"152\" style=\"font-size:80px;font-weight:700\">D</text>\n    <text id=\"m-d\" class=\"hl\" x=\"792\" y=\"152\" style=\"font-size:80px;font-weight:700\">D</text>\n    <text id=\"m-i\" class=\"good\" x=\"792\" y=\"152\" style=\"font-size:80px;font-weight:700\">I</text>\n  </g>\n  <line id=\"m-bar-d\" x1=\"768\" y1=\"168\" x2=\"816\" y2=\"168\" stroke=\"#FFD166\" stroke-width=\"5\" stroke-linecap=\"round\"/>\n  <line id=\"m-bar-i\" x1=\"768\" y1=\"168\" x2=\"816\" y2=\"168\" stroke=\"#4ADE80\" stroke-width=\"5\" stroke-linecap=\"round\"/>\n  <path class=\"lead\" d=\"M792 196 L792 222\"/>\n  <text class=\"mono\" x=\"716\" y=\"254\" text-anchor=\"middle\">RESPONSE TO SENSING</text>\n  <text id=\"r-d\" class=\"hl\" x=\"716\" y=\"300\" text-anchor=\"middle\">D = trigger + inhibit</text>\n  <text id=\"r-i\" class=\"good\" x=\"716\" y=\"300\" text-anchor=\"middle\">I = inhibit only</text>\n  <g id=\"legend\">\n    <circle cx=\"590\" cy=\"368\" r=\"8\" fill=\"#7DD3FC\"/><text class=\"s\" x=\"608\" y=\"378\">sensing</text>\n    <circle cx=\"744\" cy=\"368\" r=\"8\" fill=\"#FFD166\"/><text class=\"s\" x=\"762\" y=\"378\">pacing</text>\n  </g>\n  <!-- the two channels -->\n  <text class=\"mono\" x=\"44\" y=\"472\">ATRIUM</text>\n  <text class=\"mono\" x=\"44\" y=\"700\">VENTRICLE</text>\n  <line id=\"g-a\" class=\"guide\" x1=\"44\" y1=\"548\" x2=\"894\" y2=\"548\"/>\n  <line id=\"g-v\" class=\"guide\" x1=\"44\" y1=\"770\" x2=\"894\" y2=\"770\"/>\n  <path id=\"a-slow\" d=\"M44 548 L230 548 Q250 490 270 548 L470 548 Q490 490 510 548 L710 548 Q730 490 750 548 L894 548\" fill=\"none\" stroke=\"#7DD3FC\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  <path id=\"a-fast\" d=\"M44 548 L192 548 Q212 490 232 548 L288 548 Q308 490 328 548 L384 548 Q404 490 424 548 L480 548 Q500 490 520 548 L576 548 Q596 490 616 548 L672 548 Q692 490 712 548 L768 548 Q788 490 808 548 L894 548\" fill=\"none\" stroke=\"#7DD3FC\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  <g id=\"tr-slow\"><path d=\"M256 564 L302 694 L288 680 L302 694 L304 674\" fill=\"none\" stroke=\"#FFD166\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M496 564 L542 694 L528 680 L542 694 L544 674\" fill=\"none\" stroke=\"#FFD166\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M736 564 L782 694 L768 680 L782 694 L784 674\" fill=\"none\" stroke=\"#FFD166\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g>\n  <g id=\"tr-fast\"><path d=\"M218 564 L252 694 L239 679 L252 694 L256 674\" fill=\"none\" stroke=\"#F87171\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M314 564 L348 694 L335 679 L348 694 L352 674\" fill=\"none\" stroke=\"#F87171\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M410 564 L444 694 L431 679 L444 694 L448 674\" fill=\"none\" stroke=\"#F87171\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M506 564 L540 694 L527 679 L540 694 L544 674\" fill=\"none\" stroke=\"#F87171\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M602 564 L636 694 L623 679 L636 694 L640 674\" fill=\"none\" stroke=\"#F87171\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M698 564 L732 694 L719 679 L732 694 L736 674\" fill=\"none\" stroke=\"#F87171\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M794 564 L828 694 L815 679 L828 694 L832 674\" fill=\"none\" stroke=\"#F87171\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g>\n  <g id=\"tbars\"><path d=\"M212 564 L212 598 M198 598 L226 598\" fill=\"none\" stroke=\"#7DD3FC\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M308 564 L308 598 M294 598 L322 598\" fill=\"none\" stroke=\"#7DD3FC\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M404 564 L404 598 M390 598 L418 598\" fill=\"none\" stroke=\"#7DD3FC\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M500 564 L500 598 M486 598 L514 598\" fill=\"none\" stroke=\"#7DD3FC\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M596 564 L596 598 M582 598 L610 598\" fill=\"none\" stroke=\"#7DD3FC\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M692 564 L692 598 M678 598 L706 598\" fill=\"none\" stroke=\"#7DD3FC\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M788 564 L788 598 M774 598 L802 598\" fill=\"none\" stroke=\"#7DD3FC\" stroke-width=\"5\" stroke-linecap=\"round\"/></g>\n  <path id=\"v-slow\" d=\"M44 770 L310 770 L322 812 L334 770 Q348 734 362 770 L550 770 L562 812 L574 770 Q588 734 602 770 L790 770 L802 812 L814 770 Q828 734 842 770 L894 770\" fill=\"none\" stroke=\"#F3EFE6\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  <path id=\"v-fast\" d=\"M44 770 L260 770 L272 812 L284 770 Q298 734 312 770 L356 770 L368 812 L380 770 Q394 734 408 770 L452 770 L464 812 L476 770 Q490 734 504 770 L548 770 L560 812 L572 770 Q586 734 600 770 L644 770 L656 812 L668 770 Q682 734 696 770 L740 770 L752 812 L764 770 Q778 734 792 770 L836 770 L848 812 L860 770 Q874 734 888 770 L894 770\" fill=\"none\" stroke=\"#F87171\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  <path id=\"v-ddi\" d=\"M44 770 L286 770 L298 812 L310 770 Q324 734 338 770 L526 770 L538 812 L550 770 Q564 734 578 770 L766 770 L778 812 L790 770 Q804 734 818 770 L894 770\" fill=\"none\" stroke=\"#4ADE80\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  <g id=\"sp-slow\"><line x1=\"310\" y1=\"770\" x2=\"310\" y2=\"708\" stroke=\"#FFD166\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"550\" y1=\"770\" x2=\"550\" y2=\"708\" stroke=\"#FFD166\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"790\" y1=\"770\" x2=\"790\" y2=\"708\" stroke=\"#FFD166\" stroke-width=\"5\" stroke-linecap=\"round\"/></g>\n  <g id=\"sp-fast\"><line x1=\"260\" y1=\"770\" x2=\"260\" y2=\"708\" stroke=\"#FFD166\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"356\" y1=\"770\" x2=\"356\" y2=\"708\" stroke=\"#FFD166\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"452\" y1=\"770\" x2=\"452\" y2=\"708\" stroke=\"#FFD166\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"548\" y1=\"770\" x2=\"548\" y2=\"708\" stroke=\"#FFD166\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"644\" y1=\"770\" x2=\"644\" y2=\"708\" stroke=\"#FFD166\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"740\" y1=\"770\" x2=\"740\" y2=\"708\" stroke=\"#FFD166\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"836\" y1=\"770\" x2=\"836\" y2=\"708\" stroke=\"#FFD166\" stroke-width=\"5\" stroke-linecap=\"round\"/></g>\n  <g id=\"sp-ddi\"><line x1=\"286\" y1=\"770\" x2=\"286\" y2=\"708\" stroke=\"#FFD166\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"526\" y1=\"770\" x2=\"526\" y2=\"708\" stroke=\"#FFD166\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"766\" y1=\"770\" x2=\"766\" y2=\"708\" stroke=\"#FFD166\" stroke-width=\"5\" stroke-linecap=\"round\"/></g>\n  <g id=\"l-p\"><text class=\"s sky\" x=\"282\" y=\"506\">P wave sensed</text></g>\n  <g id=\"l-n\"><text class=\"s\" x=\"330\" y=\"640\">AV delay</text></g>\n  <g id=\"l-vp\"><text class=\"s hl\" x=\"402\" y=\"742\">V pace</text></g>\n  <g id=\"l-i\"><text class=\"good\" x=\"470\" y=\"664\" text-anchor=\"middle\">Sensed, but not tracked</text></g>\n</svg>\n",
+   "hidden": [
+    "#m-i",
+    "#m-bar-i",
+    "#r-i",
+    "#l-i",
+    "#l-n",
+    "#l-p",
+    "#l-vp",
+    "#ring-a",
+    "#ring-v"
+   ],
+   "steps": [
+    {
+     "cue": "n",
+     "do": "draw",
+     "target": "#a-slow",
+     "dur": 1.3,
+     "note": "DDD: the atrial lead **senses** every P wave."
+    },
+    {
+     "do": "hide",
+     "target": "#g-a",
+     "dur": 0.3,
+     "at": 1.0
+    },
+    {
+     "do": "show",
+     "target": "#ring-a",
+     "pop": true
+    },
+    {
+     "do": "flow",
+     "path": "#f-sense",
+     "until": "f",
+     "count": 2,
+     "dur": 1.6,
+     "r": 7,
+     "color": "#7DD3FC"
+    },
+    {
+     "do": "show",
+     "target": "#l-p",
+     "at": 0.5
+    },
+    {
+     "cue": "t",
+     "do": "draw",
+     "target": "#tr-slow path",
+     "dur": 0.5,
+     "stagger": 0.25,
+     "note": "Each sensed P wave **triggers** a ventricular pace."
+    },
+    {
+     "do": "hide",
+     "target": "#ring-a",
+     "dur": 0.3
+    },
+    {
+     "do": "show",
+     "target": "#sp-slow line",
+     "dur": 0.2,
+     "stagger": 0.25,
+     "at": 0.4
+    },
+    {
+     "do": "draw",
+     "target": "#v-slow",
+     "dur": 1.2,
+     "at": 0.4
+    },
+    {
+     "do": "hide",
+     "target": "#g-v",
+     "dur": 0.3,
+     "at": 1.4
+    },
+    {
+     "do": "flow",
+     "path": "#f-pace",
+     "until": "f",
+     "count": 2,
+     "dur": 1.6,
+     "r": 7,
+     "color": "#FFD166",
+     "at": 0.3
+    },
+    {
+     "do": "show",
+     "target": "#ring-v",
+     "pop": true,
+     "at": 0.6
+    },
+    {
+     "do": "show",
+     "target": "#l-n, #l-vp",
+     "at": 0.9
+    },
+    {
+     "cue": "f",
+     "do": "hide",
+     "target": "#a-slow, #tr-slow, #v-slow, #sp-slow, #l-n, #l-p, #l-vp, #ring-v",
+     "dur": 0.25
+    },
+    {
+     "do": "draw",
+     "target": "#a-fast",
+     "dur": 1.0,
+     "at": 0.2,
+     "note": "The atrium races: the ventricle is {-dragged along-}, up to the upper rate limit."
+    },
+    {
+     "do": "flow",
+     "path": "#f-sense",
+     "count": 5,
+     "dur": 1.5,
+     "r": 7,
+     "color": "#7DD3FC",
+     "at": 0.2
+    },
+    {
+     "do": "draw",
+     "target": "#tr-fast path",
+     "dur": 0.3,
+     "stagger": 0.09,
+     "at": 0.7
+    },
+    {
+     "do": "show",
+     "target": "#sp-fast line",
+     "dur": 0.15,
+     "stagger": 0.09,
+     "at": 0.9
+    },
+    {
+     "do": "draw",
+     "target": "#v-fast",
+     "dur": 1.0,
+     "at": 0.9
+    },
+    {
+     "do": "flow",
+     "path": "#f-pace",
+     "until": "i",
+     "count": 5,
+     "dur": 1.5,
+     "r": 7,
+     "color": "#FFD166",
+     "at": 0.9
+    },
+    {
+     "cue": "i",
+     "do": "hide",
+     "target": "#m-d, #m-bar-d, #r-d",
+     "dur": 0.2,
+     "note": "**DDI**: the atrium is still sensed."
+    },
+    {
+     "do": "show",
+     "target": "#m-i, #m-bar-i",
+     "pop": true,
+     "at": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#r-i",
+     "at": 0.3
+    },
+    {
+     "do": "pulse",
+     "target": "#m-i",
+     "times": 2,
+     "scale": 1.25,
+     "at": 0.8
+    },
+    {
+     "do": "to",
+     "target": "#tr-fast, #v-fast, #sp-fast",
+     "to": {
+      "opacity": 0.22
+     },
+     "dur": 0.5,
+     "at": 0.1
+    },
+    {
+     "cue": "b",
+     "do": "hide",
+     "target": "#tr-fast, #v-fast, #sp-fast",
+     "dur": 0.35,
+     "note": "Sensing can only **inhibit**, never trigger."
+    },
+    {
+     "do": "to",
+     "target": "#g-v",
+     "to": {
+      "autoAlpha": 1
+     },
+     "dur": 0.3,
+     "at": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#tbars path",
+     "dur": 0.25,
+     "stagger": 0.07,
+     "at": 0.25
+    },
+    {
+     "do": "show",
+     "target": "#l-i",
+     "at": 0.7
+    },
+    {
+     "cue": "s",
+     "do": "show",
+     "target": "#sp-ddi line",
+     "dur": 0.2,
+     "stagger": 0.3,
+     "note": "Ventricle paced at the {+programmed rate+}."
+    },
+    {
+     "do": "draw",
+     "target": "#v-ddi",
+     "dur": 1.3
+    },
+    {
+     "do": "hide",
+     "target": "#g-v",
+     "dur": 0.3,
+     "at": 1.1
+    },
+    {
+     "do": "flow",
+     "path": "#f-pace",
+     "count": 2,
+     "dur": 1.6,
+     "r": 7,
+     "color": "#FFD166"
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "title": "The other four are true",
+   "say": "The other four are true. {a}A pacemaker-dependent patient is programmed asynchronously before surgery. {b}Interference, even from a TENS unit, can stop pacing. {c}And mode switching does what you just saw, automatically.",
+   "items": [
+    {
+     "cue": "a",
+     "text": "Asynchronous mode before surgery",
+     "sub": "In a pacemaker-dependent patient, cautery can inhibit pacing"
+    },
+    {
+     "cue": "b",
+     "text": "Electromagnetic interference",
+     "sub": "Even a TENS unit: pacing stops, the device resets, or the ICD shocks",
+     "tone": "bad",
+     "icon": "alert"
+    },
+    {
+     "cue": "c",
+     "text": "Mode switching",
+     "sub": "In an atrial tachyarrhythmia the device itself stops tracking the atrium",
+     "tone": "good",
+     "icon": "check"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}The third letter is the response to sensing: {b}D triggers and inhibits, I only inhibits. {answer}DDI never tracks the atrium.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "The third letter = **response to sensing**"
+    },
+    {
+     "cue": "b",
+     "text": "**D** triggers and inhibits · **I** only inhibits"
+    }
+   ],
+   "answer": "A is false · **DDI** never tracks the atrium"
+  }
+ ]
+}

@@ -1,0 +1,165 @@
+{
+ "id": "how-light-travels",
+ "topic": "Light",
+ "source": "YouTop Starter",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "How does light travel through a uniform material, such as air?",
+   "text": "How does light travel through a **uniform material** such as air?"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}A: in straight lines. {state}In a uniform material, light always travels in straight lines.",
+   "options": [
+    "In straight lines",
+    "In circles",
+    "In zigzags",
+    "Only downward"
+   ],
+   "correct": 0,
+   "statement": "In a uniform material, light travels in **straight lines**."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Straight lines make sharp shadows",
+   "say": "Watch a lamp. {rays}Its light leaves in straight lines, in every direction, and lights the wall. {ball}Now put a ball in the way. {block}The rays that meet it are stopped, and the others pass. {shadow}Behind the ball, a shadow with a clear edge appears, because light does not bend around it.",
+   "svg": "<svg viewBox=\"0 0 900 700\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect id=\"wall\" x=\"806\" y=\"80\" width=\"22\" height=\"540\" rx=\"6\" fill=\"#FFD166\" opacity=\"0.85\"/>\n  <text class=\"mono\" x=\"817\" y=\"60\" text-anchor=\"middle\">WALL</text>\n  <g id=\"rays\">\n    <line class=\"line hl ray\" x1=\"120\" y1=\"350\" x2=\"806\" y2=\"110\"/>\n    <line class=\"line hl ray\" x1=\"120\" y1=\"350\" x2=\"806\" y2=\"190\"/>\n    <line id=\"r3\" class=\"line hl ray\" x1=\"120\" y1=\"350\" x2=\"806\" y2=\"270\"/>\n    <line id=\"r4\" class=\"line hl ray\" x1=\"120\" y1=\"350\" x2=\"806\" y2=\"350\"/>\n    <line id=\"r5\" class=\"line hl ray\" x1=\"120\" y1=\"350\" x2=\"806\" y2=\"430\"/>\n    <line class=\"line hl ray\" x1=\"120\" y1=\"350\" x2=\"806\" y2=\"510\"/>\n    <line class=\"line hl ray\" x1=\"120\" y1=\"350\" x2=\"806\" y2=\"590\"/>\n  </g>\n  <circle cx=\"120\" cy=\"350\" r=\"62\" fill=\"#FFD166\" opacity=\"0.18\"/>\n  <circle cx=\"120\" cy=\"350\" r=\"36\" fill=\"#FFD166\" stroke=\"#FFF6E3\" stroke-width=\"4\"/>\n  <text x=\"120\" y=\"455\" text-anchor=\"middle\">Lamp</text>\n  <circle id=\"ball\" cx=\"450\" cy=\"350\" r=\"70\" fill=\"#5B8DEF\" stroke=\"#BFD4FF\" stroke-width=\"4\"/>\n  <path id=\"cone\" d=\"M462 281 L806 201 L806 499 L462 419 Z\" fill=\"#000\" opacity=\"0.55\"/>\n  <rect id=\"shadow\" x=\"806\" y=\"201\" width=\"22\" height=\"298\" fill=\"#1B1714\"/>\n  <g id=\"l-shadow\"><text x=\"700\" y=\"358\" text-anchor=\"middle\">Shadow</text></g>\n  <g id=\"l-ball\"><text x=\"450\" y=\"258\" text-anchor=\"middle\">Ball</text></g>\n</svg>",
+   "hidden": [
+    "#cone"
+   ],
+   "steps": [
+    {
+     "cue": "rays",
+     "do": "draw",
+     "target": ".ray",
+     "dur": 0.7,
+     "stagger": 0.07,
+     "note": "Light leaves the lamp in straight lines."
+    },
+    {
+     "do": "show",
+     "target": "#wall",
+     "dur": 0.6,
+     "at": 0.5
+    },
+    {
+     "cue": "ball",
+     "do": "show",
+     "target": "#ball, #l-ball",
+     "pop": true
+    },
+    {
+     "cue": "block",
+     "do": "to",
+     "target": "#r3",
+     "to": {
+      "attr": {
+       "x2": 386,
+       "y2": 320
+      }
+     },
+     "dur": 0.5,
+     "note": "The ball stops the rays that meet it."
+    },
+    {
+     "do": "to",
+     "target": "#r4",
+     "to": {
+      "attr": {
+       "x2": 380,
+       "y2": 350
+      }
+     },
+     "dur": 0.5
+    },
+    {
+     "do": "to",
+     "target": "#r5",
+     "to": {
+      "attr": {
+       "x2": 386,
+       "y2": 380
+      }
+     },
+     "dur": 0.5
+    },
+    {
+     "cue": "shadow",
+     "do": "show",
+     "target": "#shadow, #l-shadow",
+     "note": "A sharp shadow: light does not bend around the ball."
+    },
+    {
+     "do": "show",
+     "target": "#cone",
+     "opacity": 0.55
+    }
+   ]
+  },
+  {
+   "type": "draw",
+   "title": "At a mirror",
+   "say": "And at a mirror? {inn}A ray arrives, {out}and it leaves at the same angle. {eq}The angle of incidence equals the angle of reflection.",
+   "svg": "<svg viewBox=\"0 0 900 600\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect class=\"metal\" x=\"150\" y=\"470\" width=\"600\" height=\"20\" rx=\"4\"/>\n  <text class=\"mono\" x=\"450\" y=\"540\" text-anchor=\"middle\">MIRROR</text>\n  <line class=\"guide\" x1=\"450\" y1=\"470\" x2=\"450\" y2=\"120\"/>\n  <text class=\"s\" x=\"450\" y=\"100\" text-anchor=\"middle\">normal</text>\n  <path id=\"ray-in\" class=\"line hl\" d=\"M190 180 L450 470\"/>\n  <path id=\"head-in\" class=\"line hl\" d=\"M398 432 L450 470 L424 412\"/>\n  <path id=\"ray-out\" class=\"line good\" d=\"M450 470 L710 180\"/>\n  <path id=\"head-out\" class=\"line good\" d=\"M658 218 L710 180 L684 238\"/>\n  <path id=\"arc-i\" class=\"thin hl\" d=\"M450 360 A110 110 0 0 0 376.5 388.1\"/>\n  <path id=\"arc-r\" class=\"thin good\" d=\"M450 360 A110 110 0 0 1 523.5 388.1\"/>\n  <g id=\"l-in\"><text class=\"hl\" x=\"170\" y=\"150\">Incoming ray</text></g>\n  <g id=\"l-out\"><text class=\"good\" x=\"730\" y=\"150\" text-anchor=\"end\">Reflected ray</text></g>\n  <g id=\"eq\"><text class=\"big\" x=\"405\" y=\"335\" text-anchor=\"middle\">i</text><text class=\"big\" x=\"497\" y=\"335\" text-anchor=\"middle\">r</text></g>\n</svg>",
+   "steps": [
+    {
+     "cue": "inn",
+     "do": "draw",
+     "target": "#ray-in",
+     "dur": 0.7,
+     "note": "A ray of light meets the mirror."
+    },
+    {
+     "do": "show",
+     "target": "#head-in, #l-in",
+     "at": 0.6
+    },
+    {
+     "cue": "out",
+     "do": "draw",
+     "target": "#ray-out",
+     "dur": 0.7,
+     "note": "It bounces off: this is reflection."
+    },
+    {
+     "do": "show",
+     "target": "#head-out, #l-out",
+     "at": 0.6
+    },
+    {
+     "cue": "eq",
+     "do": "draw",
+     "target": "#arc-i, #arc-r",
+     "dur": 0.6,
+     "note": "Angle of incidence = angle of reflection."
+    },
+    {
+     "do": "show",
+     "target": "#eq",
+     "pop": true,
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Light travels in straight lines. {b}That is why shadows have sharp edges, {answer}and why a mirror sends light back at the same angle.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Light travels in **straight lines**"
+    },
+    {
+     "cue": "b",
+     "text": "That is why shadows have sharp edges"
+    }
+   ],
+   "answer": "A · In straight lines"
+  }
+ ]
+}

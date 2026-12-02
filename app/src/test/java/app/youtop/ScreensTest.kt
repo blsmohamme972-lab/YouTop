@@ -125,6 +125,22 @@ class ScreensTest {
         shot("3-explanation")
     }
 
+    /** The third tab: the Animation takes the page with its own row of buttons, and the narration stops. */
+    @Test
+    fun animationTab() {
+        openFirstLesson()
+        val vm = rule.activity.viewModel()
+        text("Animation").performClick()
+        settle { vm.animating.isNotEmpty() && !vm.narrator.state.value.playing }
+        shot("3b-animation")
+        button("Quiz").performClick() // the question is one tap away, and the film waits under it
+        shot("3c-animation-question")
+        button("Close").performClick()
+        text("Explain").performClick() // back to a narration: the film is gone and the voice plays
+        settle { vm.animating.isEmpty() }
+        rule.waitUntil(10_000) { vm.narrator.state.value.playing }
+    }
+
     /** "Good job" and "Redo" on the left: kept on the phone, then sent as a GitHub issue the agent reads. */
     @Test
     fun goodJobAndRedo() {

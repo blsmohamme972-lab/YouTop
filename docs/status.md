@@ -1,8 +1,69 @@
 # Where the work stands
 
-Updated 2026-11-26 (pictures-first production line; a style and quotation source per hundred lessons; SESAT 13 pictures checked; SESATS 12 prompts 1-100 with 100 new symbols). Whoever works on YouTop next: read `CLAUDE.md`, then this, then
+Updated 2026-12-02 (Animations: a third tab, tool, app 2.9, first storyboards; before that, 2026-11-26: pictures-first production line; a style and quotation source per hundred lessons; SESAT 13 pictures checked; SESATS 12 prompts 1-100 with 100 new symbols). Whoever works on YouTop next: read `CLAUDE.md`, then this, then
 `docs/content-guide.md` and the `youtop-lessons` skill. Rewrite this file whenever the state changes (it replaces the
 `status-<n>.txt` files in the Drive folder "YouTop private", which stop at 7).
+
+## ANIMATIONS (the owner, 2026-12-02): a third tab; start here for that work
+
+The owner asked for a third tab beside «القصة» and «Explain»: **Animation**, about a minute of English that explains
+the question and its right answer. Their rules, in their words and order:
+
+- «Code and voice, not a rendered videos»: it is a storyboard played by code with a voice file, never a film file.
+- «في بداية الشرح تركز على السوال وعبارة الجواب الصح بعدها تقول Additional info ثم تكمل»: question, the right
+  answer said plainly, then the words "Additional info", then the rest.
+- «I need real animation explanations … انميشن و رسومات دقيقة توصل الفكرة بسهولة»: drawings that move and explain,
+  not text cards; «اسفل الصور اي في اي مكان مناسب»: a drawing may sit under a book picture or wherever it fits.
+- Pictures may come from their library, the public repository `blsmohamme972-lab/b-ooksImages` (about 24,000 textbook
+  figures with a catalogue), shown with a pointer and labels.
+- «اصنع مبدئيا ٥٠ شرح من اي كتاب»: fifty to begin with.
+
+What exists:
+
+- **The tool**: `tools/anim/` (`anim.py check | preview | bundle | attach | page`, the player in `player/`,
+  `figs.py` to search the picture library). Reference for whoever writes storyboards: `docs/animation-guide.md`.
+  `anim.py` enforces the owner's order and that every film has an animated drawing.
+- **The app, 2.9 (versionCode 20)**: `Lesson.animation` (a `.anim` file: storyboard, voice and pictures in one),
+  `ui/AnimationPlayer.kt` (a web view showing `assets/anim`, which `tools/anim/sync-app.sh` copies from the tool),
+  a third tab on the lesson page with its own row of buttons. After the explanation ends the Animation plays once
+  by itself, then the question opens. The starter book's first lesson has one, for the screen test.
+- **Storyboards**: `drafts/johns-hopkins-2016/anim/<lesson id>.json`. The first, `jh-q0178` (artificial chords), was
+  made by hand as the model; the fifty are Johns Hopkins `jh-q0178` to `jh-q0238` in book order (where the owner was
+  studying). See the list of finished ones below.
+- **A live sample for the owner**: https://claude.ai/artifact/S4bHJ3dvGvC6ezV6SAXdPx (made with `anim.py page`).
+
+How to publish animations (needs `git push` to `content`):
+
+    python3 tools/content/publish.py --export <folder>
+    python3 tools/anim/anim.py attach <folder> drafts/<book>/anim/*.json     # adds <id>.anim files and "animation" to the lessons
+    python3 tools/content/publish.py <folder> -m "animations"
+
+**The owner's economy rule (2026-12-02), standing:** «شغل نظام الاقتصاد مع المحافظة على الجودة، الجودة يجب ان لا تتاثر».
+The first day of this work cost them many tokens (groups of agents). From now on: one agent per lesson at most, no
+groups of agents or workflows unless the owner asks, no production before the owner has approved the look, few and
+batched steps, short messages. Quality stays: `anim.py` checks every film, and the medicine and every preview sheet
+are checked before anything is published.
+
+State on 2026-12-02:
+
+- App 2.9 (versionCode 20) built, signed and sent to the owner; the work is on branch `ccr-4d386cf7-4se1m2`.
+- Published with their Animation: `jh-q0178` (made by hand, the model) and the four pilot lessons `jh-q0182`,
+  `jh-q0207`, `jh-q0218`, `jh-q0231` (each written by one agent and checked by a second; all four judged good, answers
+  match the lessons). The lesson `jh-q0182` had a scanning slip in option A ("0.7 em"), corrected to "0.7 cm".
+- **2.9 showed the Animation tab all black on the owner's phone** (voice and progress bar worked). Cause found in
+  code: the WebView had no layout params, so the page saw a height of 0 and scaled the film to nothing. Fixed in
+  **2.9.1 (versionCode 21), sent to the owner; not yet confirmed on their phone.** If still black, ask for a screenshot;
+  the Robolectric screen test cannot draw WebView content, so only the phone can confirm it.
+- **Next, asked by the owner ("اكمل ١٠ دروس اخرى"):** animations for `jh-q0179`, `0180`, `0183`, `0184`, `0186`,
+  `0187`, `0189`, `0190`, `0191`, `0192`. Started (one agent per lesson, no second reviewer, per the economy rule) and
+  then stopped by the owner's "Stop and handoff" before any file was written: nothing of them exists yet. Check the
+  medicine and every preview sheet yourself before publishing them.
+- Branch `ccr-4d386cf7-4se1m2` holds all of this and is pushed; **no pull request to `main` yet** (the owner has not
+  said "ميرج" for it). `main` therefore does not yet hold the code of 2.9/2.9.1 that the owner's phone runs.
+- **Waiting for the owner's opinion of the look on their phone before the other 45** (`jh-q0179` to `jh-q0238`, in book
+  order, less the five done). Do not start them unasked.
+- After 2.9 was sent, one small player fix was made (a ring on a book picture showed as a dot before it was drawn);
+  it reaches the phone with the next APK (`tools/anim/sync-app.sh` was run).
 
 ## THE OWNER'S PLAN OF 2026-11-26: PICTURES FIRST, ALL CARDIAC SURGERY; start here
 

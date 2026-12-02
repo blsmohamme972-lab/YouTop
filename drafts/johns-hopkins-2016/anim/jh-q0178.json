@@ -1,0 +1,309 @@
+{
+ "id": "jh-q0178",
+ "topic": "Mitral valve repair",
+ "source": "Johns Hopkins · Q36.3",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. When we use artificial chordae for mitral valve repair, what is one of the most important things to avoid?",
+   "text": "One of the most important things to **avoid** in using **artificial chordae** for mitral repair is:"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}C: excessive tension when tying the chordae. {state}Never tie an artificial chord too tight.",
+   "options": [
+    "Placing too many artificial chordae",
+    "Spacing the artificial chordae too far apart",
+    "Avoiding excessive tension at tying the artificial chordae",
+    "Attaching the chordae too close to the free edge of the prolapsing leaflet",
+    "Not using pledgets to affix the chordae to the papillary muscle tips"
+   ],
+   "correct": 2,
+   "statement": "Never tie artificial chordae under **excessive tension**."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "figure",
+   "say": "This is what the surgeon builds. {zoom}A new chord of {neo}PTFE suture, anchored in the {anchor}papillary muscle, and tied to the {edge}free edge of the leaflet.",
+   "title": "The artificial chord",
+   "image": "lib:images/kirklin-5e/fig-11.12.jpg",
+   "cite": "Kirklin/Barratt-Boyes Cardiac Surgery, 5th ed., Fig. 11.12",
+   "marks": [
+    {
+     "cue": "zoom",
+     "kind": "zoom",
+     "x": 0.495,
+     "y": 0.285,
+     "scale": 2.25
+    },
+    {
+     "cue": "neo",
+     "kind": "ring",
+     "x": 0.478,
+     "y": 0.29,
+     "r": 0.03,
+     "label": "PTFE neochord",
+     "tone": "good"
+    },
+    {
+     "cue": "anchor",
+     "kind": "pointer",
+     "x": 0.452,
+     "y": 0.385,
+     "label": "Anchored in papillary muscle"
+    },
+    {
+     "cue": "edge",
+     "kind": "pointer",
+     "x": 0.5,
+     "y": 0.225,
+     "label": "Tied at the free edge",
+     "side": "top"
+    }
+   ]
+  },
+  {
+   "type": "draw",
+   "title": "Why tension matters",
+   "say": "Watch the valve from the side. {n}Normally the chordae hold both leaflets at the same height, so they meet. {r}When a chord tears, the leaflet flails into the atrium {j}and blood leaks back. {fix}A new chord at the right length brings it back to its partner. {tight}Tie it too tight, and it drags the leaflet down: {leak}the leaflets no longer meet, and the valve leaks again.",
+   "svg": "<svg viewBox=\"60 40 880 810\" xmlns=\"http://www.w3.org/2000/svg\">\n  <!-- left atrium above, left ventricle below, seen from the side -->\n  <path d=\"M250 334 C250 140 380 70 500 70 C620 70 750 140 750 334 Z\" fill=\"#3A1820\"/>\n  <path d=\"M250 330 C250 140 380 70 500 70 C620 70 750 140 750 330\" fill=\"none\" stroke=\"#B8707A\" stroke-width=\"8\" stroke-linecap=\"round\"/>\n  <path class=\"cavity\" d=\"M310 326 C310 560 400 760 500 760 C600 760 690 560 690 326 Z\"/>\n  <path class=\"muscle\" d=\"M310 330 L250 330 C250 600 380 830 500 830 C620 830 750 600 750 330 L690 330 C690 560 600 760 500 760 C400 760 310 560 310 330 Z\"/>\n  <text class=\"mono\" x=\"500\" y=\"128\" text-anchor=\"middle\">LEFT ATRIUM</text>\n  <text class=\"mono\" x=\"500\" y=\"668\" text-anchor=\"middle\">LV</text>\n  <!-- papillary muscles -->\n  <g stroke-linecap=\"round\">\n    <path d=\"M372 705 L428 590\" stroke=\"#D98272\" stroke-width=\"54\"/><path d=\"M372 705 L428 590\" stroke=\"#9B3D3A\" stroke-width=\"46\"/>\n    <path d=\"M628 705 L572 590\" stroke=\"#D98272\" stroke-width=\"54\"/><path d=\"M628 705 L572 590\" stroke=\"#9B3D3A\" stroke-width=\"46\"/>\n  </g>\n  <line id=\"guide\" class=\"guide\" x1=\"330\" y1=\"440\" x2=\"670\" y2=\"440\"/>\n  <!-- natural chordae -->\n  <line class=\"chord\" x1=\"432\" y1=\"574\" x2=\"412\" y2=\"361\"/>\n  <line class=\"chord\" x1=\"432\" y1=\"574\" x2=\"494\" y2=\"440\"/>\n  <line id=\"c-body\" class=\"chord\" x1=\"568\" y1=\"574\" x2=\"600\" y2=\"361\"/>\n  <line id=\"c-edge\" class=\"chord\" x1=\"568\" y1=\"574\" x2=\"506\" y2=\"440\"/>\n  <path id=\"torn-a\" class=\"chord\" d=\"M568 574 q-16 -26 -4 -50 q9 -18 -8 -34\"/>\n  <path id=\"torn-b\" class=\"chord\" d=\"M545 258 q20 20 8 42 q-10 18 6 36\"/>\n  <!-- the new chord -->\n  <line id=\"neo\" class=\"suture\" x1=\"568\" y1=\"574\" x2=\"545\" y2=\"258\"/>\n  <!-- leaflets -->\n  <path id=\"ant\" class=\"leaflet\" d=\"M310 330 C380 335 450 372 494 440\"/>\n  <path id=\"post\" class=\"leaflet\" d=\"M690 330 C640 335 560 372 506 440\"/>\n  <circle cx=\"310\" cy=\"330\" r=\"11\" fill=\"#F3E3C3\"/><circle cx=\"690\" cy=\"330\" r=\"11\" fill=\"#F3E3C3\"/>\n  <!-- where the leak runs -->\n  <path id=\"jet1\" d=\"M505 660 C508 560 520 480 512 420 C500 350 440 280 380 220\" fill=\"none\"/>\n  <path id=\"jet2\" d=\"M505 670 C508 590 518 520 524 470 C532 410 570 320 610 220\" fill=\"none\"/>\n  <circle id=\"meet\" cx=\"500\" cy=\"440\" r=\"46\" fill=\"none\" stroke=\"#4ADE80\" stroke-width=\"6\"/>\n  <circle id=\"gap\" cx=\"524\" cy=\"472\" r=\"50\" fill=\"none\" stroke=\"#F87171\" stroke-width=\"6\"/>\n  <!-- names -->\n  <g id=\"names\" font-size=\"30\">\n    <text x=\"238\" y=\"372\" text-anchor=\"end\">Anterior<tspan x=\"238\" dy=\"36\">leaflet</tspan></text>\n    <path class=\"lead\" d=\"M246 372 L352 345\"/>\n    <text x=\"762\" y=\"372\">Posterior<tspan x=\"762\" dy=\"36\">leaflet</tspan></text>\n    <path class=\"lead\" d=\"M754 372 L650 345\"/>\n    <text x=\"238\" y=\"520\" text-anchor=\"end\">Chordae</text>\n    <path class=\"lead\" d=\"M246 510 L436 500\"/>\n    <text x=\"762\" y=\"650\">Papillary<tspan x=\"762\" dy=\"36\">muscle</tspan></text>\n    <path class=\"lead\" d=\"M754 650 L640 664\"/>\n  </g>\n  <g id=\"l-torn\"><text class=\"bad\" x=\"762\" y=\"250\">Torn</text><text class=\"bad\" x=\"762\" y=\"286\">chord</text><path class=\"lead bad\" d=\"M754 262 L566 300\"/></g>\n  <g id=\"l-leak1\"><text class=\"bad\" x=\"238\" y=\"205\" text-anchor=\"end\">Leak</text><text class=\"s\" x=\"238\" y=\"238\" text-anchor=\"end\" font-size=\"24\">into the atrium</text></g>\n  <g id=\"l-neo\"><text class=\"good\" x=\"762\" y=\"500\">PTFE</text><text class=\"good\" x=\"762\" y=\"536\">neochord</text><path class=\"lead good\" d=\"M754 506 L548 506\"/></g>\n  <g id=\"l-tight\"><text class=\"bad\" x=\"762\" y=\"500\">Tied</text><text class=\"bad\" x=\"762\" y=\"536\">too tight</text><path class=\"lead bad\" d=\"M754 514 L574 540\"/></g>\n  <g id=\"l-leak2\"><text class=\"bad\" x=\"238\" y=\"205\" text-anchor=\"end\">Leaks again</text><text class=\"s\" x=\"238\" y=\"238\" text-anchor=\"end\" font-size=\"24\">no coaptation</text></g>\n</svg>\n",
+   "hidden": [
+    "#torn-a",
+    "#torn-b",
+    "#neo",
+    "#gap",
+    "#l-torn",
+    "#l-leak1",
+    "#l-neo",
+    "#l-tight",
+    "#l-leak2",
+    "#meet",
+    "#guide"
+   ],
+   "steps": [
+    {
+     "cue": "n",
+     "do": "show",
+     "target": "#meet",
+     "pop": true,
+     "note": "Normal: both leaflets meet at the same height."
+    },
+    {
+     "do": "show",
+     "target": "#guide"
+    },
+    {
+     "cue": "r",
+     "do": "hide",
+     "target": "#c-edge, #meet",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#torn-a, #torn-b",
+     "dur": 0.3
+    },
+    {
+     "do": "to",
+     "target": "#post",
+     "to": {
+      "attr": {
+       "d": "M690 330 C650 300 590 268 545 258"
+      }
+     },
+     "dur": 0.9,
+     "ease": "back.out(1.6)",
+     "note": "A chord tears: the leaflet flails into the atrium."
+    },
+    {
+     "do": "to",
+     "target": "#c-body",
+     "to": {
+      "attr": {
+       "x2": 619,
+       "y2": 287
+      }
+     },
+     "dur": 0.9,
+     "ease": "back.out(1.6)"
+    },
+    {
+     "do": "show",
+     "target": "#l-torn",
+     "at": 0.5
+    },
+    {
+     "cue": "j",
+     "do": "flow",
+     "path": "#jet1",
+     "until": "fix",
+     "count": 7,
+     "dur": 1.3
+    },
+    {
+     "do": "show",
+     "target": "#l-leak1"
+    },
+    {
+     "cue": "fix",
+     "do": "hide",
+     "target": "#torn-a, #torn-b, #l-torn, #l-leak1",
+     "dur": 0.3
+    },
+    {
+     "do": "draw",
+     "target": "#neo",
+     "dur": 0.7,
+     "note": "Right length: the leaflet is back at its natural height."
+    },
+    {
+     "do": "to",
+     "target": "#post",
+     "to": {
+      "attr": {
+       "d": "M690 330 C640 335 560 372 506 440"
+      }
+     },
+     "dur": 1.0,
+     "at": 0.8
+    },
+    {
+     "do": "to",
+     "target": "#neo",
+     "to": {
+      "attr": {
+       "x2": 506,
+       "y2": 440
+      }
+     },
+     "dur": 1.0,
+     "at": 0.8
+    },
+    {
+     "do": "to",
+     "target": "#c-body",
+     "to": {
+      "attr": {
+       "x2": 600,
+       "y2": 361
+      }
+     },
+     "dur": 1.0,
+     "at": 0.8
+    },
+    {
+     "do": "show",
+     "target": "#meet, #l-neo",
+     "pop": true,
+     "at": 1.7
+    },
+    {
+     "cue": "tight",
+     "do": "hide",
+     "target": "#meet, #l-neo",
+     "dur": 0.25
+    },
+    {
+     "do": "to",
+     "target": "#post",
+     "to": {
+      "attr": {
+       "d": "M690 330 C665 372 610 450 552 505"
+      }
+     },
+     "dur": 1.1,
+     "note": "Too tight: the chord drags the leaflet into the ventricle."
+    },
+    {
+     "do": "to",
+     "target": "#neo",
+     "to": {
+      "attr": {
+       "x2": 552,
+       "y2": 505
+      },
+      "stroke": "#F87171"
+     },
+     "dur": 1.1
+    },
+    {
+     "do": "to",
+     "target": "#c-body",
+     "to": {
+      "attr": {
+       "x2": 633,
+       "y2": 413
+      }
+     },
+     "dur": 1.1
+    },
+    {
+     "do": "show",
+     "target": "#l-tight",
+     "at": 0.8
+    },
+    {
+     "cue": "leak",
+     "do": "show",
+     "target": "#gap",
+     "pop": true
+    },
+    {
+     "do": "flow",
+     "path": "#jet2",
+     "count": 7,
+     "dur": 1.3
+    },
+    {
+     "do": "show",
+     "target": "#l-leak2",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "say": "To set the length: {a}match a healthy neighbouring chord. {b}Remember, PTFE is slippery, and the knot can slide. {c}Then test the valve with saline.",
+   "title": "Getting the length right",
+   "items": [
+    {
+     "cue": "a",
+     "text": "Match a healthy neighbour",
+     "sub": "A normal adjacent chord or the opposite leaflet sets the length"
+    },
+    {
+     "cue": "b",
+     "text": "PTFE is slippery",
+     "sub": "The knot can slide and shorten the chord as it is tied",
+     "tone": "bad",
+     "icon": "alert"
+    },
+    {
+     "cue": "c",
+     "text": "Test with saline",
+     "sub": "Fill the ventricle and look for good coaptation",
+     "tone": "good",
+     "icon": "check"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}A new chord must restore the leaflet's natural height. {b}Tie it gently: {answer}never too tight.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "A new chord restores the leaflet's **natural height**"
+    },
+    {
+     "cue": "b",
+     "text": "Tie it gently, at the right length"
+    }
+   ],
+   "answer": "C · Avoid **excessive tension** when tying artificial chordae"
+  }
+ ]
+}

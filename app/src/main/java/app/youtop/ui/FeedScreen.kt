@@ -77,6 +77,7 @@ import androidx.compose.material.icons.rounded.ThumbUp
 import androidx.compose.material.icons.rounded.Autorenew
 import androidx.compose.material.icons.outlined.ThumbUp
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.drawBehind
 import androidx.compose.ui.geometry.Offset
@@ -95,6 +96,7 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import androidx.lifecycle.compose.currentStateAsState
 import app.youtop.FeedEntry
 import app.youtop.MainViewModel
 import app.youtop.R
@@ -331,7 +333,12 @@ private fun LessonPage(entry: FeedEntry, active: Boolean, vm: MainViewModel, onN
     val read = loaded.first
     val lesson = full ?: Lesson(id = info.id, title = info.title, titleAr = info.titleAr, image = info.image, tags = info.tags)
     val trackIndex = (vm.trackChoice[entry.id] ?: 0).coerceIn(0, (lesson.tracks.size - 1).coerceAtLeast(0))
-    val track = lesson.tracks.getOrNull(trackIndex)
+    // The third tab: an animated explanation that plays itself, in place of a narration.
+    val animation = lesson.animation
+    val showAnim = animation != null && vm.animating[entry.id] == true
+    val anim = remember(entry.id) { AnimationState() }
+    var animSeen by remember(entry.id) { mutableStateOf(false) }
+    val track = if (showAnim) null else lesson.tracks.getOrNull(trackIndex)
     val myKey = "${entry.id}#$trackIndex"
 
     // Read the narration through derived states so the page only recomposes when
@@ -400,6 +407,7 @@ private fun LessonPage(entry: FeedEntry, active: Boolean, vm: MainViewModel, onN
             showQuiz = false
             showAll = false
             watching = false
+            vm.animating.remove(entry.id)
         }
     }
     DisposableEffect(Unit) { onDispose { report() } }
@@ -412,6 +420,23 @@ private fun LessonPage(entry: FeedEntry, active: Boolean, vm: MainViewModel, onN
             return@LaunchedEffect
         }
         log.finishedNarration = true
+        // After the story and its explanation comes the Animation, once; the question follows it.
+        if (animation != null && !animSeen && study.autoContinue) {
+            vm.selectAnimation(entry)
+        } else if (lesson.quiz.isNotEmpty() && !quiz.done) {
+            if (study.autoContinue) showQuiz = true
+        } else if (study.autoAdvance) {
+            delay(1200)
+            onNext()
+        }
+    }
+    LaunchedEffect(showAnim) { if (showAnim) { animSeen = true; showTranscript = false } }
+    val scope = rememberCoroutineScope()
+    // The Animation has played to its end (or cannot be shown): the question follows, as it follows a
+    // narration. Playing it again or leaving the tab calls the move to the next lesson off.
+    LaunchedEffect(showAnim, anim.ended, anim.failed) {
+        if (!showAnim || !(anim.ended || anim.failed)) return@LaunchedEffect
+        if (anim.ended) log.finishedNarration = true else delay(1500)
         if (lesson.quiz.isNotEmpty() && !quiz.done) {
             if (study.autoContinue) showQuiz = true
         } else if (study.autoAdvance) {
@@ -419,6 +444,9 @@ private fun LessonPage(entry: FeedEntry, active: Boolean, vm: MainViewModel, onN
             onNext()
         }
     }
+    // The Animation waits while the app is not on the screen.
+    val lifeState by androidx.lifecycle.compose.LocalLifecycleOwner.current.lifecycle.currentStateAsState()
+    val onScreen = lifeState.isAtLeast(androidx.lifecycle.Lifecycle.State.RESUMED)
 
     val segment = track?.segments?.getOrNull(segmentIndex)
     val spot = if (mine && !ended && !showQuiz && !showAll) segment?.spot else null
@@ -437,7 +465,6 @@ private fun LessonPage(entry: FeedEntry, active: Boolean, vm: MainViewModel, onN
     }
     val rtl = track?.let { isRtl(it.lang) } ?: false
     val context = LocalContext.current
-    val scope = rememberCoroutineScope()
 
     // After the question is answered: when the scheduler will bring this lesson back.
     val progress by vm.progress.collectAsStateWithLifecycle()
@@ -483,7 +510,30 @@ private fun LessonPage(entry: FeedEntry, active: Boolean, vm: MainViewModel, onN
             )
         }
 
-        // Title and story / explanation switch.
+        // The Animation takes the whole page between the title and its own row of buttons.
+        if (showAnim && active && animation != null) {
+            val hidden = showQuiz || showAll
+            Box(Modifier.fillMaxSize().then(if (hidden) Modifier.alpha(0f) else Modifier.background(Ink))) {
+                AnimationPlayer(
+                    storyboard = { vm.media.open(context, animation) },
+                    state = anim,
+                    play = !hidden && !vm.covered && onScreen,
+                    speed = speed,
+                    muted = muted,
+                    onEnded = {},
+                    interactive = !hidden,
+                    modifier = Modifier.fillMaxSize().statusBarsPadding().padding(top = 112.dp).navigationBarsPadding().padding(bottom = 56.dp),
+                )
+                if (anim.failed) {
+                    Text(
+                        stringResource(R.string.animation_failed), color = Faint, fontSize = 14.sp, textAlign = TextAlign.Center,
+                        modifier = Modifier.align(Alignment.Center).padding(32.dp),
+                    )
+                }
+            }
+        }
+
+        // Title and story / explanation / animation switch.
         // Hidden while a question is open: the question has its own buttons up there.
         AnimatedVisibility(
             visible = !showQuiz && !showAll, enter = fadeIn(tween(200)), exit = fadeOut(tween(150)),
@@ -509,10 +559,10 @@ private fun LessonPage(entry: FeedEntry, active: Boolean, vm: MainViewModel, onN
                     maxLines = 1, overflow = TextOverflow.Ellipsis,
                 )
             }
-            if (lesson.tracks.size > 1) {
+            if (lesson.tracks.size > 1 || animation != null) {
                 Row(Modifier.clip(CircleShape).background(Glass).padding(3.dp)) {
                     lesson.tracks.forEachIndexed { i, t ->
-                        val selected = i == trackIndex
+                        val selected = !showAnim && i == trackIndex
                         Text(
                             trackLabel(t),
                             color = if (selected) OnAccent else Color.White,
@@ -522,6 +572,19 @@ private fun LessonPage(entry: FeedEntry, active: Boolean, vm: MainViewModel, onN
                                 .clip(CircleShape)
                                 .background(if (selected) Accent else Color.Transparent)
                                 .clickable { vm.selectTrack(entry, i) }
+                                .padding(horizontal = 14.dp, vertical = 6.dp),
+                        )
+                    }
+                    if (animation != null) {
+                        Text(
+                            stringResource(R.string.animation),
+                            color = if (showAnim) OnAccent else Color.White,
+                            fontSize = 13.sp,
+                            fontWeight = FontWeight.SemiBold,
+                            modifier = Modifier
+                                .clip(CircleShape)
+                                .background(if (showAnim) Accent else Color.Transparent)
+                                .clickable { if (!showAnim) vm.selectAnimation(entry) }
                                 .padding(horizontal = 14.dp, vertical = 6.dp),
                         )
                     }
@@ -547,14 +610,14 @@ private fun LessonPage(entry: FeedEntry, active: Boolean, vm: MainViewModel, onN
 
         // Paused indicator.
         AnimatedVisibility(
-            visible = active && !playing && track != null && !showQuiz && !showAll,
+            visible = active && !showQuiz && !showAll && (if (showAnim) anim.ready && !anim.playing else !playing && track != null),
             enter = fadeIn(tween(150)) + scaleIn(tween(150), initialScale = 0.8f),
             exit = fadeOut(tween(150)) + scaleOut(tween(150), targetScale = 1.2f),
             modifier = Modifier.align(Alignment.Center),
         ) {
             Box(Modifier.size(72.dp).clip(CircleShape).background(Glass), contentAlignment = Alignment.Center) {
                 Icon(
-                    if (ended) Icons.Rounded.Replay else Icons.Rounded.PlayArrow,
+                    if (if (showAnim) anim.ended else ended) Icons.Rounded.Replay else Icons.Rounded.PlayArrow,
                     contentDescription = null, tint = Color.White, modifier = Modifier.size(40.dp),
                 )
             }
@@ -562,8 +625,36 @@ private fun LessonPage(entry: FeedEntry, active: Boolean, vm: MainViewModel, onN
 
         AnimatedVisibility(visible = !showQuiz && !showAll, enter = fadeIn(tween(200)), exit = fadeOut(tween(200))) {
             Box(Modifier.fillMaxSize()) {
+                // Under an Animation: one row of its own buttons, so nothing lies over the drawing.
+                if (showAnim) {
+                    Row(
+                        Modifier.align(Alignment.BottomStart).fillMaxWidth().navigationBarsPadding().padding(horizontal = 8.dp).padding(bottom = 6.dp),
+                        verticalAlignment = Alignment.CenterVertically,
+                    ) {
+                        TransportIcon(
+                            if (anim.playing) Icons.Rounded.Pause else Icons.Rounded.PlayArrow,
+                            stringResource(if (anim.playing) R.string.pause else R.string.play),
+                        ) { anim.toggle() }
+                        SeekBar(progress = { anim.progress }, onSeek = { anim.seekTo(it) }, modifier = Modifier.weight(1f).padding(horizontal = 6.dp))
+                        TransportIcon(Icons.Rounded.Replay, stringResource(R.string.replay)) { anim.replay() }
+                        Box(
+                            Modifier.size(40.dp).clip(CircleShape).clickable(onClickLabel = stringResource(R.string.speed)) {
+                                vm.setSpeed(Speeds[(Speeds.indexOf(speed) + 1).mod(Speeds.size)])
+                            },
+                            contentAlignment = Alignment.Center,
+                        ) { Text(speedLabel(speed), color = Color.White, fontSize = 12.sp, fontWeight = FontWeight.SemiBold) }
+                        TransportIcon(
+                            if (muted) Icons.AutoMirrored.Rounded.VolumeOff else Icons.AutoMirrored.Rounded.VolumeUp,
+                            stringResource(R.string.mute),
+                        ) { vm.setMuted(!muted) }
+                        if (lesson.quiz.isNotEmpty()) {
+                            TransportIcon(Icons.Rounded.Quiz, stringResource(R.string.quiz)) { showQuiz = true }
+                        }
+                    }
+                }
+
                 // Action rail.
-                Column(
+                if (!showAnim) Column(
                     Modifier.align(Alignment.BottomEnd).navigationBarsPadding().padding(end = 10.dp, bottom = 76.dp),
                     horizontalAlignment = Alignment.CenterHorizontally,
                     verticalArrangement = Arrangement.spacedBy(9.dp),
@@ -610,7 +701,7 @@ private fun LessonPage(entry: FeedEntry, active: Boolean, vm: MainViewModel, onN
                 }
 
                 // Word for the agent who makes the lessons, on the left: "good job" and "redo".
-                Column(
+                if (!showAnim) Column(
                     Modifier.align(AbsoluteAlignment.CenterLeft).padding(start = 10.dp, bottom = 60.dp),
                     horizontalAlignment = Alignment.CenterHorizontally,
                     verticalArrangement = Arrangement.spacedBy(9.dp),
