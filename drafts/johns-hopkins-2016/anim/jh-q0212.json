@@ -1,0 +1,179 @@
+{
+ "id": "jh-q0212",
+ "topic": "Atrial fibrillation",
+ "source": "Johns Hopkins · Q43.2",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which statement about the mechanisms of atrial fibrillation is correct?",
+   "text": "Which is **correct** regarding **mechanisms** of atrial fibrillation?"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}A: the triggers lie in the pulmonary veins only about 50 percent of the time. {state}Only about half of the triggers are in the veins.",
+   "options": [
+    "Premature beats that trigger AF are only in the pulmonary veins about 50% of the time",
+    "Conduction velocity within the pulmonary veins is faster than in surrounding atrial tissue",
+    "The complex fiber orientation travels parallel within the pulmonary veins",
+    "Circus movement reentry travels through the orifice of the pulmonary veins",
+    "Leading circle reentry requires an anatomic obstacle for the circuit"
+   ],
+   "correct": 0,
+   "statement": "Triggers of AF lie in the **pulmonary veins** only about **half** the time."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Where the triggers are",
+   "say": "{pv}According to the book, only about half of the triggers come from the pulmonary veins. {els}The rest arise elsewhere: the superior vena cava, the left atrial appendage, the posterior wall, the coronary sinus. {pvi}So isolating the veins does not silence every trigger.",
+   "svg": "<svg viewBox=\"30 60 840 700\" xmlns=\"http://www.w3.org/2000/svg\">\n  <path d=\"M800 130 L800 420\" fill=\"none\" stroke=\"#5B8DEF\" stroke-width=\"46\" stroke-linecap=\"round\"/>\n  <text class=\"mono\" x=\"800\" y=\"470\" text-anchor=\"middle\">SVC</text>\n  <path d=\"M280 280 L150 222\" fill=\"none\" stroke=\"#8A4A55\" stroke-width=\"58\" stroke-linecap=\"round\"/><path d=\"M280 480 L150 538\" fill=\"none\" stroke=\"#8A4A55\" stroke-width=\"58\" stroke-linecap=\"round\"/><path d=\"M620 280 L750 222\" fill=\"none\" stroke=\"#8A4A55\" stroke-width=\"58\" stroke-linecap=\"round\"/><path d=\"M620 480 L750 538\" fill=\"none\" stroke=\"#8A4A55\" stroke-width=\"58\" stroke-linecap=\"round\"/>\n  <path d=\"M300 230 C270 170 330 140 372 176 C392 196 380 226 356 236 Z\" fill=\"#5A2A33\" stroke=\"#B8707A\" stroke-width=\"5\"/>\n  <rect x=\"250\" y=\"220\" width=\"400\" height=\"340\" rx=\"96\" fill=\"#3A1820\" stroke=\"#B8707A\" stroke-width=\"6\"/>\n  <text class=\"mono\" x=\"450\" y=\"290\" text-anchor=\"middle\">LEFT ATRIUM</text>\n  <text class=\"s\" x=\"450\" y=\"322\" text-anchor=\"middle\" style=\"font-size:23px\">seen from behind</text>\n  <path d=\"M300 596 C400 628 520 628 620 596\" fill=\"none\" stroke=\"#5B8DEF\" stroke-width=\"22\" stroke-linecap=\"round\"/>\n  <text class=\"mono\" x=\"140\" y=\"188\" text-anchor=\"middle\" style=\"font-size:22px\">LEFT VEINS</text>\n  <text class=\"mono\" x=\"720\" y=\"596\" text-anchor=\"middle\" style=\"font-size:22px\">RIGHT VEINS</text>\n  <g id=\"pvs\"><polygon class=\"sp pv\" points=\"232.0,238.0 238.3,253.3 254.8,254.6 242.3,265.3 246.1,281.4 232.0,272.8 217.9,281.4 221.7,265.3 209.2,254.6 225.7,253.3\" fill=\"#FFD166\" stroke=\"#0C0B0A\" stroke-width=\"2\"/><polygon class=\"sp pv\" points=\"206.0,276.0 212.3,291.3 228.8,292.6 216.3,303.3 220.1,319.4 206.0,310.8 191.9,319.4 195.7,303.3 183.2,292.6 199.7,291.3\" fill=\"#FFD166\" stroke=\"#0C0B0A\" stroke-width=\"2\"/><polygon class=\"sp pv\" points=\"228.0,474.0 234.3,489.3 250.8,490.6 238.3,501.3 242.1,517.4 228.0,508.8 213.9,517.4 217.7,501.3 205.2,490.6 221.7,489.3\" fill=\"#FFD166\" stroke=\"#0C0B0A\" stroke-width=\"2\"/><polygon class=\"sp pv\" points=\"668.0,238.0 674.3,253.3 690.8,254.6 678.3,265.3 682.1,281.4 668.0,272.8 653.9,281.4 657.7,265.3 645.2,254.6 661.7,253.3\" fill=\"#FFD166\" stroke=\"#0C0B0A\" stroke-width=\"2\"/><polygon class=\"sp pv\" points=\"672.0,474.0 678.3,489.3 694.8,490.6 682.3,501.3 686.1,517.4 672.0,508.8 657.9,517.4 661.7,501.3 649.2,490.6 665.7,489.3\" fill=\"#FFD166\" stroke=\"#0C0B0A\" stroke-width=\"2\"/></g>\n  <g id=\"oth\"><polygon class=\"sp ot\" points=\"800.0,276.0 806.3,291.3 822.8,292.6 810.3,303.3 814.1,319.4 800.0,310.8 785.9,319.4 789.7,303.3 777.2,292.6 793.7,291.3\" fill=\"#FFD166\" stroke=\"#0C0B0A\" stroke-width=\"2\"/><polygon class=\"sp ot\" points=\"330.0,172.0 336.3,187.3 352.8,188.6 340.3,199.3 344.1,215.4 330.0,206.8 315.9,215.4 319.7,199.3 307.2,188.6 323.7,187.3\" fill=\"#FFD166\" stroke=\"#0C0B0A\" stroke-width=\"2\"/><polygon class=\"sp ot\" points=\"420.0,346.0 426.3,361.3 442.8,362.6 430.3,373.3 434.1,389.4 420.0,380.8 405.9,389.4 409.7,373.3 397.2,362.6 413.7,361.3\" fill=\"#FFD166\" stroke=\"#0C0B0A\" stroke-width=\"2\"/><polygon class=\"sp ot\" points=\"520.0,416.0 526.3,431.3 542.8,432.6 530.3,443.3 534.1,459.4 520.0,450.8 505.9,459.4 509.7,443.3 497.2,432.6 513.7,431.3\" fill=\"#FFD166\" stroke=\"#0C0B0A\" stroke-width=\"2\"/><polygon class=\"sp ot\" points=\"470.0,576.0 476.3,591.3 492.8,592.6 480.3,603.3 484.1,619.4 470.0,610.8 455.9,619.4 459.7,603.3 447.2,592.6 463.7,591.3\" fill=\"#FFD166\" stroke=\"#0C0B0A\" stroke-width=\"2\"/></g>\n  <ellipse class=\"abl\" cx=\"246\" cy=\"380\" rx=\"62\" ry=\"176\" fill=\"none\" stroke=\"#4ADE80\" stroke-width=\"7\" stroke-dasharray=\"16 10\"/>\n  <ellipse class=\"abl\" cx=\"654\" cy=\"380\" rx=\"62\" ry=\"176\" fill=\"none\" stroke=\"#4ADE80\" stroke-width=\"7\" stroke-dasharray=\"16 10\"/>\n  <g id=\"t-pv\"><text class=\"hl\" x=\"450\" y=\"112\" text-anchor=\"middle\">In the pulmonary veins: about half</text></g>\n  <g id=\"t-ot\"><text class=\"bad\" x=\"450\" y=\"700\" text-anchor=\"middle\">Elsewhere: the other half</text></g>\n  <g id=\"l-o\"><text class=\"s\" x=\"396\" y=\"176\" style=\"font-size:24px\">appendage</text><text class=\"s\" x=\"470\" y=\"650\" text-anchor=\"middle\" style=\"font-size:24px\">coronary sinus</text><text class=\"s\" x=\"470\" y=\"408\" text-anchor=\"middle\" style=\"font-size:24px\">posterior wall</text></g>\n  <g id=\"t-ab\"><text class=\"good\" x=\"450\" y=\"112\" text-anchor=\"middle\">Vein isolation: half remain</text></g>\n</svg>\n",
+   "hidden": [],
+   "steps": [
+    {
+     "cue": "pv",
+     "do": "show",
+     "target": ".pv",
+     "pop": true,
+     "stagger": 0.12,
+     "dur": 0.3,
+     "note": "Triggers in the pulmonary veins: about half."
+    },
+    {
+     "do": "show",
+     "target": "#t-pv",
+     "at": 0.4
+    },
+    {
+     "do": "to",
+     "target": "#pvs",
+     "dur": 0.25,
+     "repeat": 5,
+     "yoyo": true,
+     "at": 0.9,
+     "to": {
+      "opacity": 0.45
+     }
+    },
+    {
+     "cue": "els",
+     "do": "show",
+     "target": ".ot",
+     "pop": true,
+     "stagger": 0.35,
+     "dur": 0.3,
+     "note": "The rest: SVC, appendage, posterior wall, coronary sinus."
+    },
+    {
+     "do": "show",
+     "target": "#l-o",
+     "at": 0.6
+    },
+    {
+     "do": "show",
+     "target": "#t-ot",
+     "at": 0.8
+    },
+    {
+     "cue": "pvi",
+     "do": "hide",
+     "target": "#t-pv",
+     "dur": 0.3
+    },
+    {
+     "do": "draw",
+     "target": ".abl",
+     "dur": 1.1,
+     "note": "Isolating the veins silences only the first half."
+    },
+    {
+     "do": "hide",
+     "target": "#pvs",
+     "dur": 0.6,
+     "at": 0.9
+    },
+    {
+     "do": "show",
+     "target": "#t-ab",
+     "at": 0.6
+    },
+    {
+     "do": "to",
+     "target": "#oth",
+     "dur": 0.3,
+     "repeat": 9,
+     "yoyo": true,
+     "at": 1.2,
+     "to": {
+      "opacity": 0.4
+     }
+    }
+   ]
+  },
+  {
+   "type": "figure",
+   "say": "{sl}Atrial muscle runs into the veins as sleeves. {slow}There, conduction is slower, and the fibres change direction abruptly: ground for re-entry.",
+   "title": "Why the veins fire",
+   "image": "lib:images/sabiston-chest/fig-89.13.jpg",
+   "cite": "Sabiston & Spencer Surgery of the Chest, Fig. 89.13",
+   "marks": [
+    {
+     "cue": "sl",
+     "kind": "ring",
+     "x": 0.2,
+     "y": 0.36,
+     "r": 0.14,
+     "label": "Muscle sleeve on a vein",
+     "tone": "hl",
+     "side": "bottom"
+    },
+    {
+     "cue": "slow",
+     "kind": "pointer",
+     "x": 0.47,
+     "y": 0.52,
+     "label": "Fibres change direction",
+     "side": "bottom"
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "say": "{a}Circus movement runs around an anatomical obstacle, such as a vein's orifice. {b}A leading circle needs no obstacle: it turns around a core of refractory tissue.",
+   "title": "Two kinds of re-entry",
+   "sides": [
+    {
+     "cue": "a",
+     "title": "Circus movement",
+     "tone": "hl",
+     "lines": [
+      "Around an anatomical obstacle",
+      "For example the orifice of a vein"
+     ]
+    },
+    {
+     "cue": "b",
+     "title": "Leading circle",
+     "tone": "sky",
+     "lines": [
+      "No obstacle needed",
+      "Turns around a refractory core"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}In paroxysmal fibrillation the veins dominate; later, other sites matter more. {answer}Overall, only about half of the triggers lie in the pulmonary veins.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Paroxysmal AF: mostly the veins. Long-standing AF: **other sites** too"
+    }
+   ],
+   "answer": "A · Triggers are in the pulmonary veins only **about 50%** of the time"
+  }
+ ]
+}

@@ -1,0 +1,258 @@
+{
+ "id": "jh-q0208",
+ "topic": "Thoracic endografting",
+ "source": "Johns Hopkins · Q42.3",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which of these is not associated with an increased risk of spinal cord ischaemia during endovascular thoracic interventions?",
+   "text": "Which is **not** associated with increased risk of **spinal cord ischemia** during endovascular thoracic interventions?"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}D: cerebrospinal fluid drainage. {state}Draining spinal fluid protects the cord; it does not endanger it.",
+   "options": [
+    "Prior aortic surgery",
+    "Hemodynamic instability",
+    "Length of aortic coverage",
+    "Cerebrospinal fluid drainage",
+    "Left subclavian coverage"
+   ],
+   "correct": 3,
+   "statement": "**CSF drainage** protects the spinal cord: it lowers the risk of ischemia."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "How the cord loses its blood",
+   "say": "{feed}The spinal cord is fed by segmental arteries from the aorta. {cover}A stent-graft covers them, and the cord becomes ischaemic. {coll}It now depends on collaterals: the left subclavian above, lumbar and pelvic arteries below. {drain}Draining spinal fluid lowers the pressure around the cord, so more blood gets in.",
+   "svg": "<svg viewBox=\"20 30 860 810\" xmlns=\"http://www.w3.org/2000/svg\">\n  <!-- arch, left subclavian and vertebral route -->\n  <path id=\"top\" d=\"M190 104 C262 40 540 36 640 122\" fill=\"none\" stroke=\"#EF4444\" stroke-width=\"9\" stroke-linecap=\"round\"/>\n  <path d=\"M92 250 L92 200 C92 92 220 92 220 200 L220 770\" fill=\"none\" stroke=\"#C93A3A\" stroke-width=\"80\" stroke-linecap=\"butt\"/>\n  <text class=\"mono\" x=\"220\" y=\"806\" text-anchor=\"middle\">AORTA</text>\n  <text class=\"s\" x=\"430\" y=\"100\" text-anchor=\"middle\" style=\"font-size:25px\">left subclavian, vertebral</text>\n  <!-- the cord in its sleeve of spinal fluid -->\n  <rect id=\"csf\" x=\"588\" y=\"112\" width=\"104\" height=\"660\" rx=\"22\" fill=\"rgba(125,211,252,.2)\" stroke=\"#7DD3FC\" stroke-width=\"3\"/>\n  <rect x=\"612\" y=\"124\" width=\"56\" height=\"636\" rx=\"18\" fill=\"#F1DFC0\"/>\n  <rect id=\"isch\" x=\"612\" y=\"226\" width=\"56\" height=\"372\" fill=\"#7F93BD\"/>\n  <text class=\"mono\" x=\"640\" y=\"806\" text-anchor=\"middle\">CORD</text>\n  <path id=\"s1\" class=\"seg cov\" d=\"M262 250 L608 250\" fill=\"none\" stroke=\"#EF4444\" stroke-width=\"7\" stroke-linecap=\"round\"/><path id=\"s2\" class=\"seg cov\" d=\"M262 330 L608 330\" fill=\"none\" stroke=\"#EF4444\" stroke-width=\"7\" stroke-linecap=\"round\"/><path id=\"s3\" class=\"seg cov\" d=\"M262 410 L608 410\" fill=\"none\" stroke=\"#EF4444\" stroke-width=\"7\" stroke-linecap=\"round\"/><path id=\"s4\" class=\"seg cov\" d=\"M262 490 L608 490\" fill=\"none\" stroke=\"#EF4444\" stroke-width=\"7\" stroke-linecap=\"round\"/><path id=\"s5\" class=\"seg cov\" d=\"M262 570 L608 570\" fill=\"none\" stroke=\"#EF4444\" stroke-width=\"7\" stroke-linecap=\"round\"/><path id=\"s6\" class=\"seg\" d=\"M262 650 L608 650\" fill=\"none\" stroke=\"#EF4444\" stroke-width=\"7\" stroke-linecap=\"round\"/>\n  <text class=\"s\" x=\"435\" y=\"232\" text-anchor=\"middle\" style=\"font-size:25px\">intercostal arteries</text>\n  <path id=\"bot\" d=\"M262 728 L608 728\" fill=\"none\" stroke=\"#EF4444\" stroke-width=\"9\" stroke-linecap=\"round\"/>\n  <text class=\"s\" x=\"435\" y=\"766\" text-anchor=\"middle\" style=\"font-size:25px\">lumbar and pelvic</text>\n  <!-- the stent-graft -->\n  <g id=\"stent\"><rect x=\"184\" y=\"198\" width=\"72\" height=\"404\" rx=\"10\" fill=\"rgba(220,228,238,.28)\" stroke=\"#E5EAF0\" stroke-width=\"4\"/><polyline points=\"188,206 199,236 210,206 221,236 232,206 243,236 254,206\" fill=\"none\" stroke=\"#E5EAF0\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><polyline points=\"188,250 199,280 210,250 221,280 232,250 243,280 254,250\" fill=\"none\" stroke=\"#E5EAF0\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><polyline points=\"188,294 199,324 210,294 221,324 232,294 243,324 254,294\" fill=\"none\" stroke=\"#E5EAF0\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><polyline points=\"188,338 199,368 210,338 221,368 232,338 243,368 254,338\" fill=\"none\" stroke=\"#E5EAF0\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><polyline points=\"188,382 199,412 210,382 221,412 232,382 243,412 254,382\" fill=\"none\" stroke=\"#E5EAF0\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><polyline points=\"188,426 199,456 210,426 221,456 232,426 243,456 254,426\" fill=\"none\" stroke=\"#E5EAF0\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><polyline points=\"188,470 199,500 210,470 221,500 232,470 243,500 254,470\" fill=\"none\" stroke=\"#E5EAF0\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><polyline points=\"188,514 199,544 210,514 221,544 232,514 243,544 254,514\" fill=\"none\" stroke=\"#E5EAF0\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><polyline points=\"188,558 199,588 210,558 221,588 232,558 243,588 254,558\" fill=\"none\" stroke=\"#E5EAF0\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/></g>\n  <!-- the drain -->\n  <g id=\"drain\"><path id=\"tube\" d=\"M690 690 C740 690 760 640 800 640\" fill=\"none\" stroke=\"#7DD3FC\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"792\" y=\"640\" width=\"56\" height=\"74\" rx=\"10\" fill=\"rgba(125,211,252,.25)\" stroke=\"#7DD3FC\" stroke-width=\"3\"/></g>\n  <g id=\"l-st\"><text x=\"156\" y=\"392\" text-anchor=\"end\">Stent</text><text x=\"156\" y=\"428\" text-anchor=\"end\">graft</text></g>\n  <g id=\"l-is\"><text class=\"bad\" x=\"712\" y=\"420\">Ischaemia</text></g>\n  <g id=\"l-dr\"><text class=\"sky\" x=\"712\" y=\"586\">CSF drain</text></g>\n  <g id=\"l-ok\"><text class=\"good\" x=\"712\" y=\"420\">Perfused</text></g>\n</svg>\n",
+   "hidden": [
+    "#stent"
+   ],
+   "steps": [
+    {
+     "cue": "feed",
+     "do": "flow",
+     "path": "#top",
+     "count": 3,
+     "dur": 2.2,
+     "r": 7,
+     "note": "The cord is fed by segmental arteries from the aorta."
+    },
+    {
+     "do": "flow",
+     "path": "#s1",
+     "until": "cover",
+     "count": 2,
+     "dur": 1.4,
+     "r": 6
+    },
+    {
+     "do": "flow",
+     "path": "#s2",
+     "until": "cover",
+     "count": 2,
+     "dur": 1.4,
+     "r": 6
+    },
+    {
+     "do": "flow",
+     "path": "#s3",
+     "until": "cover",
+     "count": 2,
+     "dur": 1.4,
+     "r": 6
+    },
+    {
+     "do": "flow",
+     "path": "#s4",
+     "until": "cover",
+     "count": 2,
+     "dur": 1.4,
+     "r": 6
+    },
+    {
+     "do": "flow",
+     "path": "#s5",
+     "until": "cover",
+     "count": 2,
+     "dur": 1.4,
+     "r": 6
+    },
+    {
+     "do": "flow",
+     "path": "#s6",
+     "count": 2,
+     "dur": 1.4,
+     "r": 6
+    },
+    {
+     "do": "flow",
+     "path": "#bot",
+     "count": 2,
+     "dur": 1.4,
+     "r": 7
+    },
+    {
+     "cue": "cover",
+     "do": "show",
+     "target": "#stent",
+     "note": "A stent-graft covers them: the longer the coverage, the greater the risk."
+    },
+    {
+     "do": "to",
+     "target": "#stent",
+     "dur": 0.01,
+     "to": {
+      "y": -420
+     }
+    },
+    {
+     "do": "to",
+     "target": "#stent",
+     "dur": 1.3,
+     "ease": "power2.out",
+     "at": 0.05,
+     "to": {
+      "y": 0
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-st",
+     "at": 1.0
+    },
+    {
+     "do": "to",
+     "target": ".cov",
+     "dur": 0.6,
+     "at": 1.1,
+     "to": {
+      "stroke": "#4B5563"
+     }
+    },
+    {
+     "do": "show",
+     "target": "#isch",
+     "dur": 1.0,
+     "at": 1.3
+    },
+    {
+     "do": "show",
+     "target": "#l-is",
+     "at": 1.6
+    },
+    {
+     "cue": "coll",
+     "do": "pulse",
+     "target": "#top",
+     "times": 2,
+     "scale": 1.03,
+     "note": "The cord now depends on collaterals, from above and from below."
+    },
+    {
+     "do": "pulse",
+     "target": "#bot",
+     "times": 2,
+     "scale": 1.03
+    },
+    {
+     "cue": "drain",
+     "do": "show",
+     "target": "#drain",
+     "note": "Draining spinal fluid lowers the pressure around the cord: more blood gets in."
+    },
+    {
+     "do": "flow",
+     "path": "#tube",
+     "count": 3,
+     "dur": 1.2,
+     "color": "#7DD3FC",
+     "r": 6
+    },
+    {
+     "do": "show",
+     "target": "#l-dr",
+     "at": 0.3
+    },
+    {
+     "do": "to",
+     "target": "#csf",
+     "dur": 1.4,
+     "at": 0.4,
+     "to": {
+      "attr": {
+       "x": 600,
+       "width": 80
+      }
+     }
+    },
+    {
+     "do": "hide",
+     "target": "#isch, #l-is",
+     "dur": 1.2,
+     "at": 1.0
+    },
+    {
+     "do": "show",
+     "target": "#l-ok",
+     "at": 2.0
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "say": "So the risk rises with {a}a long coverage, {b}a covered left subclavian, {c}previous aortic surgery, which has already removed collaterals, {d}and hypotension.",
+   "title": "What raises the risk",
+   "items": [
+    {
+     "cue": "a",
+     "text": "Long aortic coverage",
+     "sub": "More intercostal arteries lost",
+     "tone": "bad",
+     "icon": "alert"
+    },
+    {
+     "cue": "b",
+     "text": "Left subclavian covered",
+     "sub": "The vertebral route from above is lost",
+     "tone": "bad",
+     "icon": "alert"
+    },
+    {
+     "cue": "c",
+     "text": "Prior aortic surgery",
+     "sub": "Lumbar and pelvic collaterals already gone",
+     "tone": "bad",
+     "icon": "alert"
+    },
+    {
+     "cue": "d",
+     "text": "Hypotension",
+     "sub": "Cord perfusion = arterial pressure minus CSF pressure",
+     "tone": "bad",
+     "icon": "alert"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Cord perfusion is arterial pressure minus spinal fluid pressure: {b}keep the pressure up, and drain the fluid. {answer}Cerebrospinal fluid drainage protects the cord.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Cord perfusion = **arterial pressure − CSF pressure**"
+    },
+    {
+     "cue": "b",
+     "text": "Keep the blood pressure up, drain the CSF"
+    }
+   ],
+   "answer": "D · **CSF drainage** is protective, not a risk"
+  }
+ ]
+}
