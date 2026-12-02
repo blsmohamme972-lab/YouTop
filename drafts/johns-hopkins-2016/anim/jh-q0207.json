@@ -10,7 +10,7 @@
   },
   {
    "type": "answer",
-   "say": "The correct answer is {reveal}A: type 1 is a poor seal between the graft and the proximal aorta. {state}A type 1 endoleak is a failed seal at an end of the stent-graft.",
+   "say": "The correct answer is {reveal}A: type 1 is a poor seal between the graft and the proximal aorta. {state}Type 1 is a failed seal at the graft's attachment site: here, the proximal aorta.",
    "options": [
     "Type I = poor seal between the graft and the proximal aorta",
     "Type II = poor seal between the graft and the distal aorta",
@@ -19,7 +19,7 @@
     "Endoleak occurs in less than 10 percent of patients."
    ],
    "correct": 0,
-   "statement": "A **type I** endoleak is a failed seal at an end of the stent-graft."
+   "statement": "A **type I** endoleak is a failed seal at the graft's attachment site: here, the **proximal** aorta."
   },
   {
    "type": "divider",
@@ -28,7 +28,7 @@
   {
    "type": "draw",
    "title": "Type I: the seal fails",
-   "say": "An aneurysm, with a stent-graft inside. {n}Sealed at both ends, blood runs only through the graft. {one}In type 1, the proximal end loses its grip on the aorta. {leak}Blood slips round the graft into the sac, {grow}which stays under arterial pressure and can rupture. {fix}So repair it promptly: a balloon or a proximal extension restores the seal.",
+   "say": "An aneurysm, with a stent-graft inside. {n}Sealed at both ends, blood runs only through the graft. {one}In type 1, the proximal end loses its grip on the aorta. {leak}Blood slips round the graft into the sac, {grow}which stays under arterial pressure and can rupture. {fix}Repair it promptly: a balloon or {ext}a proximal extension restores the seal.",
    "svg": "<svg viewBox=\"60 40 880 900\" xmlns=\"http://www.w3.org/2000/svg\">\n  <!-- aorta with a fusiform aneurysm; blood runs from the top (proximal) to the bottom (distal) -->\n  <path id=\"sac\" d=\"M345 60 L345 290 C345 345 190 385 190 505 C190 625 345 665 345 720 L345 920 L535 920 L535 720 C535 665 690 625 690 505 C690 385 535 345 535 290 L535 60 Z\" fill=\"#33151B\"/>\n  <rect x=\"351\" y=\"60\" width=\"178\" height=\"860\" fill=\"#8B1D24\"/>\n  <path id=\"rg0\" d=\"M361 192 L381 220 L400 192 L420 220 L440 192 L460 220 L480 192 L499 220 L519 192\" fill=\"none\" stroke=\"#EEF2F6\" stroke-opacity=\".5\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>\n  <path id=\"rg1\" d=\"M361 250 L381 278 L400 250 L420 278 L440 250 L460 278 L480 250 L499 278 L519 250\" fill=\"none\" stroke=\"#EEF2F6\" stroke-opacity=\".5\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>\n  <path id=\"rg2\" d=\"M361 322 L381 350 L400 322 L420 350 L440 322 L460 350 L480 322 L499 350 L519 322\" fill=\"none\" stroke=\"#EEF2F6\" stroke-opacity=\".5\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>\n  <path id=\"rg3\" d=\"M361 386 L381 414 L400 386 L420 414 L440 386 L460 414 L480 386 L499 414 L519 386\" fill=\"none\" stroke=\"#EEF2F6\" stroke-opacity=\".5\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>\n  <path id=\"rg4\" d=\"M361 450 L381 478 L400 450 L420 478 L440 450 L460 478 L480 450 L499 478 L519 450\" fill=\"none\" stroke=\"#EEF2F6\" stroke-opacity=\".5\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>\n  <path id=\"rg5\" d=\"M361 514 L381 542 L400 514 L420 542 L440 514 L460 542 L480 514 L499 542 L519 514\" fill=\"none\" stroke=\"#EEF2F6\" stroke-opacity=\".5\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>\n  <path id=\"rg6\" d=\"M361 578 L381 606 L400 578 L420 606 L440 578 L460 606 L480 578 L499 606 L519 578\" fill=\"none\" stroke=\"#EEF2F6\" stroke-opacity=\".5\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>\n  <path id=\"rg7\" d=\"M361 642 L381 670 L400 642 L420 670 L440 642 L460 670 L480 642 L499 670 L519 642\" fill=\"none\" stroke=\"#EEF2F6\" stroke-opacity=\".5\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>\n  <path id=\"rg8\" d=\"M361 732 L381 760 L400 732 L420 760 L440 732 L460 760 L480 732 L499 760 L519 732\" fill=\"none\" stroke=\"#EEF2F6\" stroke-opacity=\".5\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>\n  <path id=\"rg9\" d=\"M361 792 L381 820 L400 792 L420 820 L440 792 L460 820 L480 792 L499 820 L519 792\" fill=\"none\" stroke=\"#EEF2F6\" stroke-opacity=\".5\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>\n  <path id=\"flow-main\" d=\"M440 66 L440 914\" fill=\"none\"/>\n  <path id=\"gl\" d=\"M355 175 L355 835\" fill=\"none\" stroke=\"#F3E3C3\" stroke-width=\"8\" stroke-linecap=\"round\"/>\n  <path id=\"gr\" d=\"M525 175 C525 235 525 285 525 340 L525 835\" fill=\"none\" stroke=\"#F3E3C3\" stroke-width=\"8\" stroke-linecap=\"round\"/>\n  <path id=\"wl\" d=\"M345 60 L345 290 C345 345 190 385 190 505 C190 625 345 665 345 720 L345 920\" fill=\"none\" stroke=\"#C98A8A\" stroke-width=\"10\" stroke-linecap=\"round\"/>\n  <path id=\"wr\" d=\"M535 60 L535 290 C535 345 690 385 690 505 C690 625 535 665 535 720 L535 920\" fill=\"none\" stroke=\"#C98A8A\" stroke-width=\"10\" stroke-linecap=\"round\"/>\n  <!-- the seal zones -->\n  <g id=\"seal-top\" stroke=\"#4ADE80\" stroke-width=\"10\" stroke-linecap=\"round\"><line x1=\"355\" y1=\"182\" x2=\"355\" y2=\"284\"/><line x1=\"525\" y1=\"182\" x2=\"525\" y2=\"284\"/></g>\n  <g id=\"seal-bot\" stroke=\"#4ADE80\" stroke-width=\"10\" stroke-linecap=\"round\"><line x1=\"355\" y1=\"728\" x2=\"355\" y2=\"828\"/><line x1=\"525\" y1=\"728\" x2=\"525\" y2=\"828\"/></g>\n  <!-- the leak: round the top of the graft into the sac -->\n  <path id=\"flow-leak\" d=\"M500 66 C500 140 506 220 522 300 C534 360 628 400 632 480 C634 540 610 560 590 566\" fill=\"none\"/>\n  <circle id=\"gap\" cx=\"500\" cy=\"232\" r=\"52\" fill=\"none\" stroke=\"#F87171\" stroke-width=\"6\"/>\n  <!-- the sac under pressure -->\n  <g id=\"press\" fill=\"none\" stroke=\"#F87171\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n    <path d=\"M306 505 L226 505\"/><path d=\"M248 485 L226 505 L248 525\"/>\n    <path d=\"M574 590 L648 590\"/><path d=\"M626 570 L648 590 L626 610\"/>\n  </g>\n  <!-- the repair: a proximal extension -->\n  <g id=\"cuff\" fill=\"none\" stroke=\"#4ADE80\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n    <path d=\"M355 300 L355 120\"/><path d=\"M525 300 L525 120\"/>\n    <path d=\"M361 130 L381 158 L400 130 L420 158 L440 130 L460 158 L480 130 L499 158 L519 130\" stroke-width=\"4\"/>\n  </g>\n  <text class=\"mono\" x=\"440\" y=\"100\" text-anchor=\"middle\" font-size=\"22\">FLOW</text>\n  <!-- names -->\n  <g id=\"names\" font-size=\"30\">\n    <text x=\"262\" y=\"130\" text-anchor=\"end\">Aorta</text>\n    <path class=\"lead\" d=\"M270 120 L336 112\"/>\n    <text x=\"252\" y=\"850\" text-anchor=\"end\">Stent-graft</text>\n    <path class=\"lead\" d=\"M260 838 L349 658\"/>\n  </g>\n  <g id=\"l-sac\" font-size=\"30\"><text x=\"730\" y=\"500\">Aneurysm</text><text x=\"730\" y=\"536\">sac</text><path class=\"lead\" d=\"M722 500 L650 506\"/></g>\n  <g id=\"l-seal1\" font-size=\"30\"><text class=\"good\" x=\"600\" y=\"242\">Proximal seal</text><path class=\"lead good\" d=\"M592 232 L544 232\"/></g>\n  <g id=\"l-seal2\" font-size=\"30\"><text class=\"good\" x=\"600\" y=\"790\">Distal seal</text><path class=\"lead good\" d=\"M592 780 L544 780\"/></g>\n  <g id=\"l-one\"><text class=\"big bad\" x=\"600\" y=\"226\">Type I</text><text class=\"s\" x=\"600\" y=\"264\" font-size=\"27\">proximal seal lost</text></g>\n  <g id=\"l-leak\" font-size=\"30\"><text class=\"bad\" x=\"730\" y=\"500\">Blood in</text><text class=\"bad\" x=\"730\" y=\"536\">the sac</text></g>\n  <g id=\"l-grow\" font-size=\"29\"><text class=\"bad\" x=\"730\" y=\"500\">Sac grows,</text><text class=\"bad\" x=\"730\" y=\"536\">can rupture</text></g>\n  <g id=\"l-fix\" font-size=\"30\"><text class=\"good\" x=\"600\" y=\"226\">Seal restored</text><text class=\"s\" x=\"600\" y=\"264\" font-size=\"27\">proximal extension</text><path class=\"lead good\" d=\"M592 216 L544 216\"/></g>\n  <g id=\"l-ok\" font-size=\"30\"><text class=\"good\" x=\"730\" y=\"500\">Sac</text><text class=\"good\" x=\"730\" y=\"536\">excluded</text></g>\n</svg>\n",
    "hidden": [
     "#gap",
@@ -122,7 +122,7 @@
     {
      "do": "flow",
      "path": "#flow-leak",
-     "until": "fix",
+     "until": "ext",
      "count": 7,
      "dur": 1.5,
      "r": 10,
@@ -202,7 +202,26 @@
     {
      "cue": "fix",
      "do": "hide",
-     "target": "#l-one, #l-grow, #press",
+     "target": "#press",
+     "dur": 0.25,
+     "note": "Type I is repaired promptly: restore the seal."
+    },
+    {
+     "do": "show",
+     "target": "#gap",
+     "pop": true
+    },
+    {
+     "do": "pulse",
+     "target": "#gap",
+     "times": 2,
+     "scale": 1.12,
+     "at": 0.5
+    },
+    {
+     "cue": "ext",
+     "do": "hide",
+     "target": "#gap, #l-one, #l-grow",
      "dur": 0.25
     },
     {
@@ -215,7 +234,7 @@
      },
      "dur": 0.8,
      "ease": "power2.out",
-     "note": "Repair promptly: a balloon or a proximal extension restores the seal."
+     "note": "A balloon or a proximal extension restores the seal."
     },
     {
      "do": "to",
@@ -264,42 +283,73 @@
   {
    "type": "figure",
    "title": "The four types",
-   "say": "The four types. {a}Type 1: a seal fails, proximal or distal. {b}Type 2: back-bleeding from branch vessels. {c}Type 3: a defect in the graft, or its parts separate. {d}Type 4: blood seeps through porous fabric.",
+   "say": "The four types. {a}Type 1: a seal fails, {a1}proximal or {a2}distal. {b}Type 2: {b1}back-bleeding from branch vessels. {c}Type 3: {c1}a defect in the graft, or {c2}its parts separate. {d}Type 4: {d1}blood seeps through porous fabric.",
    "image": "lib:images/rutherford-vascular/fig-75.2.jpg",
    "cite": "Rutherford's Vascular Surgery, Fig. 75.2",
    "marks": [
     {
      "cue": "a",
-     "kind": "box",
-     "x": 0.005,
-     "y": 0.02,
-     "w": 0.225,
-     "h": 0.96,
-     "tone": "hl"
+     "kind": "spot",
+     "x": 0.112,
+     "y": 0.45,
+     "r": 0.15
+    },
+    {
+     "cue": "a1",
+     "kind": "pointer",
+     "x": 0.093,
+     "y": 0.15
+    },
+    {
+     "cue": "a2",
+     "kind": "pointer",
+     "x": 0.153,
+     "y": 0.645
     },
     {
      "cue": "b",
-     "kind": "box",
-     "x": 0.262,
-     "y": 0.02,
-     "w": 0.235,
-     "h": 0.96
+     "kind": "spot",
+     "x": 0.38,
+     "y": 0.45,
+     "r": 0.15
+    },
+    {
+     "cue": "b1",
+     "kind": "pointer",
+     "x": 0.472,
+     "y": 0.47
     },
     {
      "cue": "c",
-     "kind": "box",
-     "x": 0.525,
-     "y": 0.02,
-     "w": 0.225,
-     "h": 0.96
+     "kind": "spot",
+     "x": 0.635,
+     "y": 0.45,
+     "r": 0.15
+    },
+    {
+     "cue": "c1",
+     "kind": "pointer",
+     "x": 0.655,
+     "y": 0.385
+    },
+    {
+     "cue": "c2",
+     "kind": "pointer",
+     "x": 0.636,
+     "y": 0.6
     },
     {
      "cue": "d",
-     "kind": "box",
-     "x": 0.775,
-     "y": 0.02,
-     "w": 0.22,
-     "h": 0.96
+     "kind": "spot",
+     "x": 0.89,
+     "y": 0.45,
+     "r": 0.15
+    },
+    {
+     "cue": "d1",
+     "kind": "pointer",
+     "x": 0.89,
+     "y": 0.42
     }
    ],
    "draw": {
@@ -330,7 +380,7 @@
   },
   {
    "type": "recap",
-   "say": "Take home. {a}Type 1 is a failed seal: repair it promptly. {b}Endoleaks are common, in more than 10% of patients. {answer}Type 1: a poor proximal seal.",
+   "say": "Take home. {a}Type 1 is a failed seal: repair it promptly. {b}Endoleaks are common: more than 10% of patients. {answer}Type 1: a poor proximal seal.",
    "lines": [
     {
      "cue": "a",

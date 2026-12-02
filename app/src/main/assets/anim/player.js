@@ -78,7 +78,9 @@
   }
   function draw(path, t, dur) {
     const L = path.getTotalLength();
-    gsap.set(path, { strokeDasharray: L, strokeDashoffset: L });
+    // hidden until its moment: a round line end would otherwise show as a dot before the line is drawn
+    gsap.set(path, { strokeDasharray: L, strokeDashoffset: L, opacity: 0 });
+    tl.set(path, { opacity: 1 }, t);
     tl.to(path, { strokeDashoffset: 0, duration: dur || 0.6, ease: "power2.inOut" }, t);
   }
   function kicker(text, extra) {

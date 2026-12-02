@@ -38,10 +38,22 @@ How to publish animations (needs `git push` to `content`):
     python3 tools/anim/anim.py attach <folder> drafts/<book>/anim/*.json     # adds <id>.anim files and "animation" to the lessons
     python3 tools/content/publish.py <folder> -m "animations"
 
-**Not done yet on 2026-12-02: nothing is pushed.** GitHub was disconnected in this session (fetch and push refused;
-the owner must reconnect it in Claude's settings). The work sits in local commits on branch `ccr-4d386cf7-4se1m2`,
-which begins with a copy of `main` taken from the public address. Once GitHub answers: fetch, merge `origin/main`,
-push, open the pull request, publish the animations as above.
+**The owner's economy rule (2026-12-02), standing:** «شغل نظام الاقتصاد مع المحافظة على الجودة، الجودة يجب ان لا تتاثر».
+The first day of this work cost them many tokens (groups of agents). From now on: one agent per lesson at most, no
+groups of agents or workflows unless the owner asks, no production before the owner has approved the look, few and
+batched steps, short messages. Quality stays: `anim.py` checks every film, and the medicine and every preview sheet
+are checked before anything is published.
+
+State on 2026-12-02:
+
+- App 2.9 (versionCode 20) built, signed and sent to the owner; the work is on branch `ccr-4d386cf7-4se1m2`.
+- Published with their Animation: `jh-q0178` (made by hand, the model) and the four pilot lessons `jh-q0182`,
+  `jh-q0207`, `jh-q0218`, `jh-q0231` (each written by one agent and checked by a second; all four judged good, answers
+  match the lessons). The lesson `jh-q0182` had a scanning slip in option A ("0.7 em"), corrected to "0.7 cm".
+- **Waiting for the owner's opinion of the look on their phone before the other 45** (`jh-q0179` to `jh-q0238`, in book
+  order, less the five done). Do not start them unasked.
+- After 2.9 was sent, one small player fix was made (a ring on a book picture showed as a dot before it was drawn);
+  it reaches the phone with the next APK (`tools/anim/sync-app.sh` was run).
 
 ## THE OWNER'S PLAN OF 2026-11-26: PICTURES FIRST, ALL CARDIAC SURGERY; start here
 
