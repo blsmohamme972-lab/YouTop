@@ -19,7 +19,7 @@
     "Organisms multiply at the infected site"
    ],
    "correct": 0,
-   "statement": "Endocarditis begins with damage to the **endocardium**, the inner surface, not the epicardium."
+   "statement": "Endocarditis begins with damage to the **endocardium,** the inner surface, not the epicardium."
   },
   {
    "type": "divider",
@@ -202,7 +202,7 @@
      "x": 0.31,
      "y": 0.895,
      "r": 0.05,
-     "label": "Mitral vegetation, atrial side",
+     "label": "Mitral valve vegetation",
      "tone": "hl",
      "side": "top"
     }
@@ -220,10 +220,10 @@
    "lines": [
     {
      "cue": "a",
-     "text": "Damaged endothelium, **sterile thrombus**, bacteraemia, vegetation"
+     "text": "Damaged endothelium, **sterile thrombus,** bacteraemia, vegetation"
     }
    ],
-   "answer": "A · The damage is **endocardial**, not epicardial"
+   "answer": "A · The damage is **endocardial,** not epicardial"
   }
  ]
 }

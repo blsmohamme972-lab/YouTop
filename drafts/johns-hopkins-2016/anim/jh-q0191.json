@@ -1,0 +1,206 @@
+{
+ "id": "jh-q0191",
+ "topic": "Heritable aortic disease",
+ "source": "Johns Hopkins · Q39.1",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which statement is true of the heritable disorders of the aorta?",
+   "text": "Which of the following is **true** regarding **heritable disorders of the aorta?**"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}B: enhanced expression of metalloproteinases in Marfan syndrome. {state}The Marfan aortic wall makes more of the enzymes that digest it.",
+   "options": [
+    "MFS is caused by a single mutation on chromosome 15",
+    "There is enhanced expression of metalloproteinases in MFS",
+    "Type II EDS is associated with vascular complications",
+    "Mutations in COL3A1 cause LDS",
+    "Turner and Noonan syndromes are both autosomal recessive disorders"
+   ],
+   "correct": 1,
+   "statement": "In Marfan syndrome the aortic wall expresses more **metalloproteinases,** which digest its elastin."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Inside the Marfan aortic wall",
+   "say": "{norm}The aortic media is built of elastic sheets on a scaffold of fibrillin. {fbn}In Marfan syndrome, fibrillin-1 is defective and TGF-beta signalling runs high. {mmp}The wall makes more metalloproteinases, which digest elastin. {weak}The sheets fragment, and the wall weakens.",
+   "svg": "<svg viewBox=\"30 60 840 660\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect x=\"50\" y=\"110\" width=\"800\" height=\"76\" fill=\"#5E1418\"/>\n  <text class=\"mono\" x=\"450\" y=\"158\" text-anchor=\"middle\" style=\"fill:rgba(255,255,255,.8)\">LUMEN</text>\n  <rect x=\"50\" y=\"186\" width=\"800\" height=\"384\" fill=\"#3A1820\"/>\n  <rect x=\"50\" y=\"570\" width=\"800\" height=\"34\" fill=\"#6B5A3C\"/>\n  <ellipse class=\"smc\" cx=\"120\" cy=\"262\" rx=\"30\" ry=\"8\" fill=\"#9B3D3A\" stroke=\"#D98272\" stroke-width=\"2\"/><ellipse class=\"smc die\" cx=\"330\" cy=\"260\" rx=\"30\" ry=\"8\" fill=\"#9B3D3A\" stroke=\"#D98272\" stroke-width=\"2\"/><ellipse class=\"smc\" cx=\"560\" cy=\"262\" rx=\"30\" ry=\"8\" fill=\"#9B3D3A\" stroke=\"#D98272\" stroke-width=\"2\"/><ellipse class=\"smc die\" cx=\"760\" cy=\"260\" rx=\"30\" ry=\"8\" fill=\"#9B3D3A\" stroke=\"#D98272\" stroke-width=\"2\"/><ellipse class=\"smc\" cx=\"220\" cy=\"320\" rx=\"30\" ry=\"8\" fill=\"#9B3D3A\" stroke=\"#D98272\" stroke-width=\"2\"/><ellipse class=\"smc die\" cx=\"450\" cy=\"318\" rx=\"30\" ry=\"8\" fill=\"#9B3D3A\" stroke=\"#D98272\" stroke-width=\"2\"/><ellipse class=\"smc\" cx=\"680\" cy=\"320\" rx=\"30\" ry=\"8\" fill=\"#9B3D3A\" stroke=\"#D98272\" stroke-width=\"2\"/><ellipse class=\"smc die\" cx=\"130\" cy=\"378\" rx=\"30\" ry=\"8\" fill=\"#9B3D3A\" stroke=\"#D98272\" stroke-width=\"2\"/><ellipse class=\"smc\" cx=\"360\" cy=\"376\" rx=\"30\" ry=\"8\" fill=\"#9B3D3A\" stroke=\"#D98272\" stroke-width=\"2\"/><ellipse class=\"smc die\" cx=\"600\" cy=\"378\" rx=\"30\" ry=\"8\" fill=\"#9B3D3A\" stroke=\"#D98272\" stroke-width=\"2\"/><ellipse class=\"smc\" cx=\"790\" cy=\"376\" rx=\"30\" ry=\"8\" fill=\"#9B3D3A\" stroke=\"#D98272\" stroke-width=\"2\"/><ellipse class=\"smc die\" cx=\"250\" cy=\"436\" rx=\"30\" ry=\"8\" fill=\"#9B3D3A\" stroke=\"#D98272\" stroke-width=\"2\"/><ellipse class=\"smc\" cx=\"480\" cy=\"434\" rx=\"30\" ry=\"8\" fill=\"#9B3D3A\" stroke=\"#D98272\" stroke-width=\"2\"/><ellipse class=\"smc die\" cx=\"700\" cy=\"436\" rx=\"30\" ry=\"8\" fill=\"#9B3D3A\" stroke=\"#D98272\" stroke-width=\"2\"/><ellipse class=\"smc\" cx=\"140\" cy=\"494\" rx=\"30\" ry=\"8\" fill=\"#9B3D3A\" stroke=\"#D98272\" stroke-width=\"2\"/><ellipse class=\"smc die\" cx=\"390\" cy=\"492\" rx=\"30\" ry=\"8\" fill=\"#9B3D3A\" stroke=\"#D98272\" stroke-width=\"2\"/><ellipse class=\"smc\" cx=\"620\" cy=\"494\" rx=\"30\" ry=\"8\" fill=\"#9B3D3A\" stroke=\"#D98272\" stroke-width=\"2\"/><ellipse class=\"smc die\" cx=\"800\" cy=\"492\" rx=\"30\" ry=\"8\" fill=\"#9B3D3A\" stroke=\"#D98272\" stroke-width=\"2\"/>\n  <ellipse class=\"pool\" cx=\"290\" cy=\"232\" rx=\"62\" ry=\"17\" fill=\"#55688F\" opacity=\".9\"/><ellipse class=\"pool\" cx=\"450\" cy=\"290\" rx=\"62\" ry=\"17\" fill=\"#55688F\" opacity=\".9\"/><ellipse class=\"pool\" cx=\"610\" cy=\"348\" rx=\"62\" ry=\"17\" fill=\"#55688F\" opacity=\".9\"/><ellipse class=\"pool\" cx=\"450\" cy=\"406\" rx=\"62\" ry=\"17\" fill=\"#55688F\" opacity=\".9\"/><ellipse class=\"pool\" cx=\"130\" cy=\"464\" rx=\"62\" ry=\"17\" fill=\"#55688F\" opacity=\".9\"/><ellipse class=\"pool\" cx=\"290\" cy=\"522\" rx=\"62\" ry=\"17\" fill=\"#55688F\" opacity=\".9\"/><ellipse class=\"pool\" cx=\"610\" cy=\"464\" rx=\"62\" ry=\"17\" fill=\"#55688F\" opacity=\".9\"/>\n  <path class=\"el\" d=\"M50 232 q20 -15 40 0 t40 0 t40 0 t40 0\" fill=\"none\" stroke=\"#E9D9B4\" stroke-width=\"7\" stroke-linecap=\"round\"/>\n<path class=\"el cut\" d=\"M210 232 q20 -15 40 0 t40 0 t40 0 t40 0\" fill=\"none\" stroke=\"#E9D9B4\" stroke-width=\"7\" stroke-linecap=\"round\"/>\n<path class=\"el\" d=\"M370 232 q20 -15 40 0 t40 0 t40 0 t40 0\" fill=\"none\" stroke=\"#E9D9B4\" stroke-width=\"7\" stroke-linecap=\"round\"/>\n<path class=\"el cut\" d=\"M530 232 q20 -15 40 0 t40 0 t40 0 t40 0\" fill=\"none\" stroke=\"#E9D9B4\" stroke-width=\"7\" stroke-linecap=\"round\"/>\n<path class=\"el\" d=\"M690 232 q20 -15 40 0 t40 0 t40 0 t40 0\" fill=\"none\" stroke=\"#E9D9B4\" stroke-width=\"7\" stroke-linecap=\"round\"/>\n<path class=\"el cut\" d=\"M50 290 q20 -15 40 0 t40 0 t40 0 t40 0\" fill=\"none\" stroke=\"#E9D9B4\" stroke-width=\"7\" stroke-linecap=\"round\"/>\n<path class=\"el\" d=\"M210 290 q20 -15 40 0 t40 0 t40 0 t40 0\" fill=\"none\" stroke=\"#E9D9B4\" stroke-width=\"7\" stroke-linecap=\"round\"/>\n<path class=\"el cut\" d=\"M370 290 q20 -15 40 0 t40 0 t40 0 t40 0\" fill=\"none\" stroke=\"#E9D9B4\" stroke-width=\"7\" stroke-linecap=\"round\"/>\n<path class=\"el\" d=\"M530 290 q20 -15 40 0 t40 0 t40 0 t40 0\" fill=\"none\" stroke=\"#E9D9B4\" stroke-width=\"7\" stroke-linecap=\"round\"/>\n<path class=\"el\" d=\"M690 290 q20 -15 40 0 t40 0 t40 0 t40 0\" fill=\"none\" stroke=\"#E9D9B4\" stroke-width=\"7\" stroke-linecap=\"round\"/>\n<path class=\"el\" d=\"M50 348 q20 -15 40 0 t40 0 t40 0 t40 0\" fill=\"none\" stroke=\"#E9D9B4\" stroke-width=\"7\" stroke-linecap=\"round\"/>\n<path class=\"el cut\" d=\"M210 348 q20 -15 40 0 t40 0 t40 0 t40 0\" fill=\"none\" stroke=\"#E9D9B4\" stroke-width=\"7\" stroke-linecap=\"round\"/>\n<path class=\"el\" d=\"M370 348 q20 -15 40 0 t40 0 t40 0 t40 0\" fill=\"none\" stroke=\"#E9D9B4\" stroke-width=\"7\" stroke-linecap=\"round\"/>\n<path class=\"el cut\" d=\"M530 348 q20 -15 40 0 t40 0 t40 0 t40 0\" fill=\"none\" stroke=\"#E9D9B4\" stroke-width=\"7\" stroke-linecap=\"round\"/>\n<path class=\"el\" d=\"M690 348 q20 -15 40 0 t40 0 t40 0 t40 0\" fill=\"none\" stroke=\"#E9D9B4\" stroke-width=\"7\" stroke-linecap=\"round\"/>\n<path class=\"el\" d=\"M50 406 q20 -15 40 0 t40 0 t40 0 t40 0\" fill=\"none\" stroke=\"#E9D9B4\" stroke-width=\"7\" stroke-linecap=\"round\"/>\n<path class=\"el\" d=\"M210 406 q20 -15 40 0 t40 0 t40 0 t40 0\" fill=\"none\" stroke=\"#E9D9B4\" stroke-width=\"7\" stroke-linecap=\"round\"/>\n<path class=\"el cut\" d=\"M370 406 q20 -15 40 0 t40 0 t40 0 t40 0\" fill=\"none\" stroke=\"#E9D9B4\" stroke-width=\"7\" stroke-linecap=\"round\"/>\n<path class=\"el\" d=\"M530 406 q20 -15 40 0 t40 0 t40 0 t40 0\" fill=\"none\" stroke=\"#E9D9B4\" stroke-width=\"7\" stroke-linecap=\"round\"/>\n<path class=\"el cut\" d=\"M690 406 q20 -15 40 0 t40 0 t40 0 t40 0\" fill=\"none\" stroke=\"#E9D9B4\" stroke-width=\"7\" stroke-linecap=\"round\"/>\n<path class=\"el cut\" d=\"M50 464 q20 -15 40 0 t40 0 t40 0 t40 0\" fill=\"none\" stroke=\"#E9D9B4\" stroke-width=\"7\" stroke-linecap=\"round\"/>\n<path class=\"el\" d=\"M210 464 q20 -15 40 0 t40 0 t40 0 t40 0\" fill=\"none\" stroke=\"#E9D9B4\" stroke-width=\"7\" stroke-linecap=\"round\"/>\n<path class=\"el\" d=\"M370 464 q20 -15 40 0 t40 0 t40 0 t40 0\" fill=\"none\" stroke=\"#E9D9B4\" stroke-width=\"7\" stroke-linecap=\"round\"/>\n<path class=\"el cut\" d=\"M530 464 q20 -15 40 0 t40 0 t40 0 t40 0\" fill=\"none\" stroke=\"#E9D9B4\" stroke-width=\"7\" stroke-linecap=\"round\"/>\n<path class=\"el\" d=\"M690 464 q20 -15 40 0 t40 0 t40 0 t40 0\" fill=\"none\" stroke=\"#E9D9B4\" stroke-width=\"7\" stroke-linecap=\"round\"/>\n<path class=\"el\" d=\"M50 522 q20 -15 40 0 t40 0 t40 0 t40 0\" fill=\"none\" stroke=\"#E9D9B4\" stroke-width=\"7\" stroke-linecap=\"round\"/>\n<path class=\"el cut\" d=\"M210 522 q20 -15 40 0 t40 0 t40 0 t40 0\" fill=\"none\" stroke=\"#E9D9B4\" stroke-width=\"7\" stroke-linecap=\"round\"/>\n<path class=\"el cut\" d=\"M370 522 q20 -15 40 0 t40 0 t40 0 t40 0\" fill=\"none\" stroke=\"#E9D9B4\" stroke-width=\"7\" stroke-linecap=\"round\"/>\n<path class=\"el\" d=\"M530 522 q20 -15 40 0 t40 0 t40 0 t40 0\" fill=\"none\" stroke=\"#E9D9B4\" stroke-width=\"7\" stroke-linecap=\"round\"/>\n<path class=\"el\" d=\"M690 522 q20 -15 40 0 t40 0 t40 0 t40 0\" fill=\"none\" stroke=\"#E9D9B4\" stroke-width=\"7\" stroke-linecap=\"round\"/>\n\n  <circle class=\"tgf\" cx=\"200\" cy=\"262\" r=\"7\" fill=\"#F59E0B\"/><circle class=\"tgf\" cx=\"420\" cy=\"262\" r=\"7\" fill=\"#F59E0B\"/><circle class=\"tgf\" cx=\"660\" cy=\"262\" r=\"7\" fill=\"#F59E0B\"/><circle class=\"tgf\" cx=\"300\" cy=\"378\" r=\"7\" fill=\"#F59E0B\"/><circle class=\"tgf\" cx=\"520\" cy=\"320\" r=\"7\" fill=\"#F59E0B\"/><circle class=\"tgf\" cx=\"720\" cy=\"436\" r=\"7\" fill=\"#F59E0B\"/><circle class=\"tgf\" cx=\"160\" cy=\"436\" r=\"7\" fill=\"#F59E0B\"/><circle class=\"tgf\" cx=\"560\" cy=\"494\" r=\"7\" fill=\"#F59E0B\"/>\n  <path class=\"mmp\" d=\"M214 232 L233 222 A21 21 0 1 0 233 242 Z\" fill=\"#FFD166\" stroke=\"#0C0B0A\" stroke-width=\"2\"/>\n<path class=\"mmp\" d=\"M374 290 L393 280 A21 21 0 1 0 393 300 Z\" fill=\"#FFD166\" stroke=\"#0C0B0A\" stroke-width=\"2\"/>\n<path class=\"mmp\" d=\"M534 348 L553 338 A21 21 0 1 0 553 358 Z\" fill=\"#FFD166\" stroke=\"#0C0B0A\" stroke-width=\"2\"/>\n<path class=\"mmp\" d=\"M374 406 L393 396 A21 21 0 1 0 393 416 Z\" fill=\"#FFD166\" stroke=\"#0C0B0A\" stroke-width=\"2\"/>\n<path class=\"mmp\" d=\"M54 464 L73 454 A21 21 0 1 0 73 474 Z\" fill=\"#FFD166\" stroke=\"#0C0B0A\" stroke-width=\"2\"/>\n<path class=\"mmp\" d=\"M214 522 L233 512 A21 21 0 1 0 233 532 Z\" fill=\"#FFD166\" stroke=\"#0C0B0A\" stroke-width=\"2\"/>\n\n  <text id=\"l-media\" class=\"mono\" x=\"840\" y=\"212\" text-anchor=\"end\" style=\"fill:rgba(255,255,255,.75)\">MEDIA</text>\n  <g id=\"k1\"><path d=\"M60 664 q12 -12 24 0 t24 0 t24 0\" fill=\"none\" stroke=\"#E9D9B4\" stroke-width=\"7\" stroke-linecap=\"round\"/><text x=\"146\" y=\"676\">Elastin</text></g>\n  <g id=\"k2\"><circle cx=\"312\" cy=\"664\" r=\"8\" fill=\"#F59E0B\"/><text x=\"330\" y=\"676\">TGF-β</text></g>\n  <g id=\"k3\"><path d=\"M492 664 L511 654 A21 21 0 1 0 511 674 Z\" fill=\"#FFD166\"/><text x=\"528\" y=\"676\">MMP</text></g>\n  <g id=\"k4\"><ellipse cx=\"690\" cy=\"664\" rx=\"34\" ry=\"12\" fill=\"#55688F\"/><text x=\"736\" y=\"676\">Pools</text></g>\n</svg>\n",
+   "hidden": [],
+   "steps": [
+    {
+     "cue": "norm",
+     "do": "draw",
+     "target": ".el",
+     "dur": 0.7,
+     "stagger": 0.015,
+     "note": "Normal media: sheets of elastin on a scaffold of fibrillin."
+    },
+    {
+     "do": "show",
+     "target": "#k1",
+     "at": 0.5
+    },
+    {
+     "cue": "fbn",
+     "do": "show",
+     "target": ".tgf",
+     "pop": true,
+     "stagger": 0.08,
+     "dur": 0.35,
+     "note": "Defective fibrillin-1 sets TGF-β free: its signalling runs high."
+    },
+    {
+     "do": "show",
+     "target": "#k2",
+     "at": 0.3
+    },
+    {
+     "cue": "mmp",
+     "do": "show",
+     "target": ".mmp",
+     "pop": true,
+     "stagger": 0.1,
+     "dur": 0.35,
+     "note": "More metalloproteinases (MMP): enzymes that digest elastin."
+    },
+    {
+     "do": "show",
+     "target": "#k3",
+     "at": 0.2
+    },
+    {
+     "do": "to",
+     "target": ".mmp",
+     "dur": 1.6,
+     "ease": "none",
+     "at": 0.7,
+     "to": {
+      "x": 118
+     }
+    },
+    {
+     "do": "hide",
+     "target": ".cut",
+     "dur": 0.5,
+     "stagger": 0.08,
+     "at": 0.9
+    },
+    {
+     "cue": "weak",
+     "do": "hide",
+     "target": ".mmp, .tgf",
+     "dur": 0.4
+    },
+    {
+     "do": "show",
+     "target": ".pool",
+     "stagger": 0.1,
+     "dur": 0.5,
+     "note": "Fragmented elastin and pooled matrix: cystic medial degeneration."
+    },
+    {
+     "do": "show",
+     "target": "#k4",
+     "at": 0.3
+    },
+    {
+     "do": "hide",
+     "target": ".die",
+     "dur": 0.6,
+     "stagger": 0.1,
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "type": "figure",
+   "say": "The result is {root}an aneurysm of the aortic root, {arch}with a normal aorta beyond it.",
+   "title": "What it leads to",
+   "image": "lib:images/cohn-adult-cardiac-5e/fig-48.11.jpg",
+   "cite": "Cohn, Cardiac Surgery in the Adult, 5th ed., Fig. 48-11",
+   "marks": [
+    {
+     "cue": "root",
+     "kind": "ring",
+     "x": 0.29,
+     "y": 0.47,
+     "r": 0.2,
+     "label": "Root aneurysm",
+     "tone": "bad",
+     "side": "bottom"
+    },
+    {
+     "cue": "arch",
+     "kind": "pointer",
+     "x": 0.62,
+     "y": 0.2,
+     "label": "Normal calibre beyond",
+     "side": "bottom"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "say": "{m}Marfan: fibrillin-1, chromosome 15, over a thousand mutations. {l}Loeys-Dietz: TGF-beta receptors. {e}Vascular Ehlers-Danlos: collagen 3. {t}Turner is chromosomal; {n}Noonan, autosomal dominant.",
+   "title": "The syndromes, sorted out",
+   "head": [
+    "Syndrome",
+    "Cause"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "Marfan",
+      "FBN1 (fibrillin-1), chr 15: over 1,000 mutations"
+     ],
+     "cue": "m",
+     "hi": true
+    },
+    {
+     "cells": [
+      "Loeys-Dietz",
+      "TGFBR1, TGFBR2"
+     ],
+     "cue": "l"
+    },
+    {
+     "cells": [
+      "Vascular EDS (type IV)",
+      "COL3A1 (collagen III)"
+     ],
+     "cue": "e"
+    },
+    {
+     "cells": [
+      "Turner",
+      "45,X: chromosomal"
+     ],
+     "cue": "t"
+    },
+    {
+     "cells": [
+      "Noonan",
+      "Autosomal dominant"
+     ],
+     "cue": "n"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Defective fibrillin, more TGF-beta, more metalloproteinases, a weaker wall. {answer}Metalloproteinases are enhanced in Marfan syndrome.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Defective fibrillin-1, more TGF-β, more **MMP,** weaker wall"
+    }
+   ],
+   "answer": "B · **Metalloproteinase** expression is enhanced in Marfan syndrome"
+  }
+ ]
+}
