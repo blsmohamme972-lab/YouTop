@@ -286,6 +286,21 @@ from an anatomy atlas. `drafts/johns-hopkins-2016/anim/src/atlas.py` holds the k
   right ventricle), `conduction()` (sinus node, AV node, His bundle and branches, laid over `heart()`), `arteriole()` (a small
   artery cut across; morph `#lumen` and `#endo` with `ring`), `mapcas()` (lungs, descending aorta, collaterals, small true
   pulmonary arteries) and `embryo()` (foregut, lung buds, splanchnic plexus, sixth arch).
+- **Since `jh-q0329` the kit draws with volume** (the owner asked again for better drawing). Prefer these to `cel`:
+  `tube(d, width, kind, ident, cap=)` is a lit cylinder (parts `.dk`, `.body`, `.hi`; dye all three); `cut(x, y, width, angle, kind)`
+  is the cut end of a vessel with its lumen; `vol(d, kind, ident)` is a closed shape shaded from the upper left (morph
+  `"#id path"`); `artery(d, width, kind, ident)` is a small surface vessel; `gloss(d)` a highlight. Kinds (the palette `PAL`):
+  `art ven neu mus gold atr lung tis fat mix liver bone graft steel`.
+- More ready anatomy: `ext(kind, cor=, pa=, veins=, front=, back=, glenn=)`, the whole heart from the front with its great
+  vessels and coronaries (`"normal"`, `"tga"`, `"pavsd"`, `"truncus"`, `"bare"`; `front`/`back` take your own vessels, `glenn=True`
+  sews the superior vena cava to the pulmonary artery); `heart("paivs")`, `heart("dorv")`, `heart("hlhs")`; `ps_outflow()`
+  (pulmonary valve and trunk cut lengthwise, shapes in `PSV`); `root()` (aortic root cut lengthwise: `root_d`, `cusp_d` with
+  `closed`, `open`, `leak`, `prolapse`), `root_top()` (the same from above), `wall3()` (a hollow organ in section), `coarct()`
+  (the arch with a narrowing `#co` and the duct), `person()` (a figure to move).
+  To show what lies behind the heart, fade its front parts (`to("#vent, #raa, #laa, #ra, #pa, #gl", opacity=0.16)`), as in `l/347.py`.
+- The drawing's viewBox should be about 1030 by 900 (a little wider than tall). A wider one makes everything small. Labels go
+  in a column left of the drawing; a big status line at the top left or the bottom left, never over a vessel.
+- One svg may serve two scenes: `save()` renames mask and gradient ids for each scene.
 - `inset(drawing, box, at, scale)` shows one part of a drawing enlarged and returns a function that takes a point of the
   drawing to the page; `tr(path, T)` takes a whole path through it (for flows and labels).
 - A shaded shape is several paths: morph all of them (`to("#lad path", attr={"d": ...})`), dye the body only

@@ -1,0 +1,286 @@
+{
+ "id": "jh-q0331",
+ "topic": "Pulmonary stenosis",
+ "source": "Johns Hopkins · Q70.1",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which is correct regarding pulmonary stenosis?",
+   "text": "Which is correct regarding **pulmonary stenosis?**"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}C. {state}The pulmonary annulus is either normal, or smaller than expected.",
+   "options": [
+    "The valve is typically flat with central leaflet fusion",
+    "The RV is usually smaller than normal",
+    "The pulmonary annulus is either normal or smaller than expected",
+    "If the RV is enlarged, this portends a better prognosis",
+    "Intervention is indicated with a mean gradient above 30 mm Hg"
+   ],
+   "correct": 2,
+   "statement": "The **annulus** is normal or smaller than expected."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "A dome with a hole",
+   "say": "{n}A normal pulmonary valve opens wide. {d}In pulmonary stenosis the commissures are fused, and the valve becomes a dome with a small opening at its top. {j}Blood squeezes through as a jet, and the trunk beyond it widens. {a}The annulus itself stays normal, or small. {h}The ventricle keeps its size, and thickens.",
+   "svg": "<svg viewBox=\"-180 40 1140 880\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><g id=\"rvw\"><path class=\"muscle\" d=\"M120 900 L120 660 C120 560 230 540 322 508 L578 508 C670 540 780 560 780 660 L780 900 Z\"/><path d=\"M120 900 L120 660 C120 560 230 540 322 508 L578 508 C670 540 780 560 780 660 L780 900 Z\" fill=\"url(#hatch)\" stroke=\"none\" opacity=\".55\"/><mask id=\"s3k1\"><path d=\"M120 900 L120 660 C120 560 230 540 322 508 L578 508 C670 540 780 560 780 660 L780 900 Z\" fill=\"#fff\"/><path d=\"M120 900 L120 660 C120 560 230 540 322 508 L578 508 C670 540 780 560 780 660 L780 900 Z\" fill=\"#000\" transform=\"translate(-9 -11)\"/></mask><path class=\"shade\" d=\"M120 900 L120 660 C120 560 230 540 322 508 L578 508 C670 540 780 560 780 660 L780 900 Z\" mask=\"url(#s3k1)\"/></g><path id=\"rvc\" d=\"M318 516 C300 600 276 720 270 900 L630 900 C624 720 600 600 582 516 Z\" fill=\"#DDE2F4\" stroke=\"#A9574A\" stroke-width=\"2.5\"/><g id=\"pal\"><path d=\"M330 520 C320 420 322 200 322 70 L578 70 C578 200 580 420 570 520 Z\" fill=\"#DDE2F4\" stroke=\"#3F4D94\" stroke-width=\"24\" stroke-linejoin=\"round\"/><path d=\"M330 520 C320 420 322 200 322 70 L578 70 C578 200 580 420 570 520 Z\" fill=\"#DDE2F4\" stroke=\"#7F92D6\" stroke-width=\"17\" stroke-linejoin=\"round\"/><path d=\"M330 520 C320 420 322 200 322 70 L578 70 C578 200 580 420 570 520 Z\" fill=\"#DDE2F4\" stroke=\"#AEBBEC\" stroke-width=\"5\" stroke-linejoin=\"round\" transform=\"translate(-3 -1)\"/></g><rect x=\"300\" y=\"40\" width=\"300\" height=\"42\" fill=\"#F3F0EA\"/><path d=\"M332 512 L568 512\" stroke=\"#DDE2F4\" stroke-width=\"26\"/><circle cx=\"324\" cy=\"518\" r=\"13\" fill=\"#F2D97E\" stroke=\"#A88C2E\" stroke-width=\"3\"/><circle cx=\"576\" cy=\"518\" r=\"13\" fill=\"#F2D97E\" stroke=\"#A88C2E\" stroke-width=\"3\"/><g id=\"lfL\"><path d=\"M330 520 C326 470 322 430 326 392\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"15\" stroke-linecap=\"round\"/><path d=\"M330 520 C326 470 322 430 326 392\" fill=\"none\" stroke=\"#F1E6CB\" stroke-width=\"9\" stroke-linecap=\"round\"/></g><g id=\"lfR\"><path d=\"M570 520 C574 470 578 430 574 392\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"15\" stroke-linecap=\"round\"/><path d=\"M570 520 C574 470 578 430 574 392\" fill=\"none\" stroke=\"#F1E6CB\" stroke-width=\"9\" stroke-linecap=\"round\"/></g>\n  <path id=\"f1\" fill=\"none\" stroke=\"none\" d=\"M390 880 C392 700 396 400 396 90\"/><path id=\"f2\" fill=\"none\" stroke=\"none\" d=\"M450 880 L450 90\"/><path id=\"f3\" fill=\"none\" stroke=\"none\" d=\"M510 880 C508 700 504 400 504 90\"/>\n  <path id=\"jet\" fill=\"none\" stroke=\"none\" d=\"M450 880 L450 90\"/>\n  <g id=\"l-d\"><path class=\"lead\" d=\"M356 440 L110 300\"/><circle class=\"dot\" cx=\"110\" cy=\"300\" r=\"5\"/><text class=\"s\" x=\"98\" y=\"276\" text-anchor=\"end\">a dome,</text><text class=\"s\" x=\"98\" y=\"308\" text-anchor=\"end\">fused commissures</text></g>\n  <g id=\"l-a\"><path d=\"M324 560 L576 560 M324 546 L324 574 M576 546 L576 574\" fill=\"none\" stroke=\"#25282D\" stroke-width=\"3.5\"/><path class=\"lead\" d=\"M310 520 L110 470\"/><circle class=\"dot\" cx=\"110\" cy=\"470\" r=\"5\"/><text class=\"good\" x=\"98\" y=\"446\" text-anchor=\"end\">annulus:</text><text class=\"good\" x=\"98\" y=\"480\" text-anchor=\"end\">normal or small</text></g>\n  <g id=\"l-p\"><path class=\"lead\" d=\"M644 290 L740 200\"/><circle class=\"dot\" cx=\"740\" cy=\"200\" r=\"5\"/><text class=\"s\" x=\"720\" y=\"150\">trunk widens</text><text class=\"s\" x=\"720\" y=\"182\">beyond the jet</text></g>\n  <g id=\"l-h\"><path class=\"lead\" d=\"M200 760 L110 760\"/><circle class=\"dot\" cx=\"110\" cy=\"760\" r=\"5\"/><text class=\"s\" x=\"98\" y=\"736\" text-anchor=\"end\">right ventricle:</text><text class=\"s\" x=\"98\" y=\"768\" text-anchor=\"end\">normal size,</text><text class=\"s\" x=\"98\" y=\"800\" text-anchor=\"end\">thick wall</text></g>\n</svg>\n",
+   "hidden": [
+    "#l-d",
+    "#l-a",
+    "#l-p",
+    "#l-h"
+   ],
+   "steps": [
+    {
+     "cue": "n",
+     "do": "flow",
+     "path": "#f1",
+     "until": "d",
+     "count": 4,
+     "dur": 1.8,
+     "color": "#FBF9F4",
+     "r": 9,
+     "note": "Normal valve: the leaflets open fully."
+    },
+    {
+     "do": "flow",
+     "path": "#f2",
+     "at": 0.2,
+     "until": "d",
+     "count": 4,
+     "dur": 1.8,
+     "color": "#FBF9F4",
+     "r": 9
+    },
+    {
+     "do": "flow",
+     "path": "#f3",
+     "at": 0.4,
+     "until": "d",
+     "count": 4,
+     "dur": 1.8,
+     "color": "#FBF9F4",
+     "r": 9
+    },
+    {
+     "cue": "d",
+     "do": "to",
+     "target": "#lfL path",
+     "dur": 1.4,
+     "note": "Stenosis: a dome with fused commissures and a small central opening.",
+     "to": {
+      "attr": {
+       "d": "M330 520 C350 450 400 400 434 372"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#lfR path",
+     "dur": 1.4,
+     "to": {
+      "attr": {
+       "d": "M570 520 C550 450 500 400 466 372"
+      }
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-d",
+     "at": 1.0
+    },
+    {
+     "cue": "j",
+     "do": "flow",
+     "path": "#jet",
+     "until": "h",
+     "count": 7,
+     "dur": 1.0,
+     "color": "#FBF9F4",
+     "r": 7,
+     "note": "A jet, and post-stenotic dilation of the trunk."
+    },
+    {
+     "do": "to",
+     "target": "#pal path",
+     "at": 0.6,
+     "dur": 1.8,
+     "to": {
+      "attr": {
+       "d": "M330 520 C246 420 250 220 318 70 L582 70 C650 220 654 420 570 520 Z"
+      }
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-p",
+     "at": 1.4
+    },
+    {
+     "cue": "a",
+     "do": "pulse",
+     "target": "#l-a",
+     "note": "The annulus is normal or smaller than expected."
+    },
+    {
+     "do": "show",
+     "target": "#l-a"
+    },
+    {
+     "cue": "h",
+     "do": "to",
+     "target": "#rvc",
+     "dur": 1.6,
+     "note": "The right ventricle: normal in size, hypertrophied.",
+     "to": {
+      "attr": {
+       "d": "M318 516 C336 600 330 720 326 900 L574 900 C570 720 564 600 582 516 Z"
+      }
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-h",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "type": "draw",
+   "title": "Opening the dome",
+   "say": "{g}Treatment is due at a peak gradient of about forty to fifty millimetres of mercury, or for any critical stenosis in a newborn. {b}A balloon is inflated across the valve, and splits the fused commissures.",
+   "svg": "<svg viewBox=\"-180 40 1140 880\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><g id=\"rvw\"><path class=\"muscle\" d=\"M120 900 L120 660 C120 560 230 540 322 508 L578 508 C670 540 780 560 780 660 L780 900 Z\"/><path d=\"M120 900 L120 660 C120 560 230 540 322 508 L578 508 C670 540 780 560 780 660 L780 900 Z\" fill=\"url(#hatch)\" stroke=\"none\" opacity=\".55\"/><mask id=\"s4k2\"><path d=\"M120 900 L120 660 C120 560 230 540 322 508 L578 508 C670 540 780 560 780 660 L780 900 Z\" fill=\"#fff\"/><path d=\"M120 900 L120 660 C120 560 230 540 322 508 L578 508 C670 540 780 560 780 660 L780 900 Z\" fill=\"#000\" transform=\"translate(-9 -11)\"/></mask><path class=\"shade\" d=\"M120 900 L120 660 C120 560 230 540 322 508 L578 508 C670 540 780 560 780 660 L780 900 Z\" mask=\"url(#s4k2)\"/></g><path id=\"rvc\" d=\"M318 516 C336 600 330 720 326 900 L574 900 C570 720 564 600 582 516 Z\" fill=\"#DDE2F4\" stroke=\"#A9574A\" stroke-width=\"2.5\"/><g id=\"pal\"><path d=\"M330 520 C246 420 250 220 318 70 L582 70 C650 220 654 420 570 520 Z\" fill=\"#DDE2F4\" stroke=\"#3F4D94\" stroke-width=\"24\" stroke-linejoin=\"round\"/><path d=\"M330 520 C246 420 250 220 318 70 L582 70 C650 220 654 420 570 520 Z\" fill=\"#DDE2F4\" stroke=\"#7F92D6\" stroke-width=\"17\" stroke-linejoin=\"round\"/><path d=\"M330 520 C246 420 250 220 318 70 L582 70 C650 220 654 420 570 520 Z\" fill=\"#DDE2F4\" stroke=\"#AEBBEC\" stroke-width=\"5\" stroke-linejoin=\"round\" transform=\"translate(-3 -1)\"/></g><rect x=\"300\" y=\"40\" width=\"300\" height=\"42\" fill=\"#F3F0EA\"/><path d=\"M332 512 L568 512\" stroke=\"#DDE2F4\" stroke-width=\"26\"/><circle cx=\"324\" cy=\"518\" r=\"13\" fill=\"#F2D97E\" stroke=\"#A88C2E\" stroke-width=\"3\"/><circle cx=\"576\" cy=\"518\" r=\"13\" fill=\"#F2D97E\" stroke=\"#A88C2E\" stroke-width=\"3\"/><g id=\"lfL\"><path d=\"M330 520 C350 450 400 400 434 372\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"15\" stroke-linecap=\"round\"/><path d=\"M330 520 C350 450 400 400 434 372\" fill=\"none\" stroke=\"#F1E6CB\" stroke-width=\"9\" stroke-linecap=\"round\"/></g><g id=\"lfR\"><path d=\"M570 520 C550 450 500 400 466 372\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"15\" stroke-linecap=\"round\"/><path d=\"M570 520 C550 450 500 400 466 372\" fill=\"none\" stroke=\"#F1E6CB\" stroke-width=\"9\" stroke-linecap=\"round\"/></g>\n  <path id=\"cath\" d=\"M450 900 L450 150\" fill=\"none\" stroke=\"#25282D\" stroke-width=\"5\" stroke-linecap=\"round\"/>\n  <ellipse id=\"bal\" cx=\"450\" cy=\"440\" rx=\"16\" ry=\"150\" fill=\"#FBF9F4\" fill-opacity=\".8\" stroke=\"#6F6A60\" stroke-width=\"3.5\"/>\n  <g id=\"l-g\"><text class=\"bad big\" x=\"-170\" y=\"170\">Peak gradient</text><text class=\"bad big\" x=\"-170\" y=\"218\">40 to 50 mm Hg</text><text class=\"s\" x=\"-170\" y=\"258\">or a critical newborn</text></g>\n  <g id=\"l-b\"><text class=\"good big\" x=\"-170\" y=\"170\">Balloon</text><text class=\"good big\" x=\"-170\" y=\"218\">valvuloplasty</text><text class=\"s\" x=\"-170\" y=\"258\">splits the commissures</text></g>\n</svg>\n",
+   "hidden": [
+    "#cath",
+    "#bal",
+    "#l-g",
+    "#l-b"
+   ],
+   "steps": [
+    {
+     "cue": "g",
+     "do": "show",
+     "target": "#l-g",
+     "note": "Indication: peak gradient about 40 to 50 mm Hg, or critical neonatal stenosis."
+    },
+    {
+     "cue": "b",
+     "do": "hide",
+     "target": "#l-g",
+     "dur": 0.3
+    },
+    {
+     "do": "show",
+     "target": "#cath",
+     "note": "Balloon valvuloplasty."
+    },
+    {
+     "do": "show",
+     "target": "#bal",
+     "at": 0.5
+    },
+    {
+     "do": "to",
+     "target": "#bal",
+     "at": 1.0,
+     "dur": 1.2,
+     "ease": "power2.out",
+     "to": {
+      "attr": {
+       "rx": 104
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#lfL path",
+     "at": 1.0,
+     "dur": 1.2,
+     "to": {
+      "attr": {
+       "d": "M330 520 C332 470 340 430 356 396"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#lfR path",
+     "at": 1.0,
+     "dur": 1.2,
+     "to": {
+      "attr": {
+       "d": "M570 520 C568 470 560 430 544 396"
+      }
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-b",
+     "at": 0.6
+    },
+    {
+     "do": "to",
+     "target": "#bal",
+     "at": 3.0,
+     "dur": 0.8,
+     "to": {
+      "attr": {
+       "rx": 16
+      },
+      "opacity": 0
+     }
+    },
+    {
+     "do": "hide",
+     "target": "#cath",
+     "at": 3.4,
+     "dur": 0.5
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{a}The typical valve is a dome, not a flat plate. {b}The ventricle is usually normal in size. {d}An enlarged, failing ventricle means a worse outlook. {e}And the threshold is a peak gradient, of forty to fifty.",
+   "items": [
+    {
+     "cue": "a",
+     "option": 0,
+     "why": "**Dome-shaped,** commissures fused"
+    },
+    {
+     "cue": "b",
+     "option": 1,
+     "why": "RV: **normal size,** hypertrophied"
+    },
+    {
+     "cue": "d",
+     "option": 3,
+     "why": "Enlarged RV: **worse** prognosis"
+    },
+    {
+     "cue": "e",
+     "option": 4,
+     "why": "**Peak** gradient 40 to 50 mm Hg"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}A fused dome on a ring that is not enlarged. {answer}The pulmonary annulus is normal or smaller than expected.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Dome valve, jet, wide trunk, **thick ventricle**"
+    }
+   ],
+   "answer": "C · **Annulus normal or small**"
+  }
+ ],
+ "look": "plate"
+}

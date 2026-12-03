@@ -1,0 +1,160 @@
+{
+ "id": "jh-q0343",
+ "topic": "Truncus arteriosus",
+ "source": "Johns Hopkins · Q72.3",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which is correct regarding coronary artery anatomy in truncus arteriosus?",
+   "text": "Which is correct regarding **coronary anatomy in truncus arteriosus?**"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}B. {state}The left coronary artery typically originates from the left portion of the truncus.",
+   "options": [
+    "In up to 50 percent of cases, a single coronary artery is present",
+    "The left coronary artery typically originates from the left portion of the truncus",
+    "The right coronary artery typically arises from the right posterior portion of the truncus",
+    "The anterior descending artery can arise from the right coronary artery",
+    "Three coronary ostia are usually present"
+   ],
+   "correct": 1,
+   "statement": "The **left coronary** arises from the **left** of the truncus."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Looking down on the truncal root",
+   "say": "{t}This is the truncal root seen from above, the front at the top. {l}The left coronary artery usually arises from its left side. {r}The right coronary artery arises from the right anterior part. {o}Two openings are the rule. A single coronary artery is found only in a minority.",
+   "svg": "<svg viewBox=\"40 130 920 740\" xmlns=\"http://www.w3.org/2000/svg\">\n  <defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><ellipse cx=\"470\" cy=\"800\" rx=\"260\" ry=\"26\" fill=\"#25282D\" opacity=\".16\" filter=\"url(#soft)\"/>\n  <g id=\"pas\"><g><path d=\"M588 676 C660 730 780 730 950 706\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#3F4D94\" stroke-width=\"52\"/><mask id=\"s3k1\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M588 676 C660 730 780 730 950 706\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"46\"/></mask><g mask=\"url(#s3k1)\"><path class=\"dk\" d=\"M588 676 C660 730 780 730 950 706\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#5B6EBA\" stroke-width=\"46\"/><path class=\"body\" d=\"M588 676 C660 730 780 730 950 706\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#7F92D6\" stroke-width=\"36.8\" transform=\"translate(-3.2 -3.7)\"/><path class=\"hi\" d=\"M588 676 C660 730 780 730 950 706\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#AEBBEC\" stroke-width=\"13.8\" transform=\"translate(-6.9 -7.8)\" opacity=\".85\"/></g></g></g>\n  <g id=\"rtrc\"><path d=\"M430 253 C370 203 280 213 220 283\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#6B4160\" stroke-width=\"24\"/><path class=\"body\" d=\"M430 253 C370 203 280 213 220 283\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#B07A9E\" stroke-width=\"20\"/><path d=\"M430 253 C370 203 280 213 220 283\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#C9A0C4\" stroke-width=\"6.0\" transform=\"translate(-2.8 -3.2)\"/></g><g id=\"rtlc\"><path d=\"M686 559 C756 549 816 569 866 629\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#6B4160\" stroke-width=\"24\"/><path class=\"body\" d=\"M686 559 C756 549 816 569 866 629\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#B07A9E\" stroke-width=\"20\"/><path d=\"M686 559 C756 549 816 569 866 629\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#C9A0C4\" stroke-width=\"6.0\" transform=\"translate(-2.8 -3.2)\"/></g><g id=\"rt\"><path d=\"M303 383 A170 170 0 0 1 637 383 A170 170 0 0 1 470 673 A170 170 0 0 1 303 383 Z\" fill=\"#F1E6CB\" stroke=\"#6B4160\" stroke-width=\"31\" stroke-linejoin=\"round\"/><path d=\"M303 383 A170 170 0 0 1 637 383 A170 170 0 0 1 470 673 A170 170 0 0 1 303 383 Z\" fill=\"#F1E6CB\" stroke=\"#B07A9E\" stroke-width=\"24\" stroke-linejoin=\"round\"/><path d=\"M303 383 A170 170 0 0 1 637 383 A170 170 0 0 1 470 673 A170 170 0 0 1 303 383 Z\" fill=\"#F1E6CB\" stroke=\"#C9A0C4\" stroke-width=\"6.7\" stroke-linejoin=\"round\" transform=\"translate(-3.8 -2.4)\"/></g><g id=\"rtc\"><path d=\"M470 480 Q379 453 311 388 M470 480 Q539 415 629 388 M470 480 Q492 572 470 664 \" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M470 480 Q379 453 311 388 M470 480 Q539 415 629 388 M470 480 Q492 572 470 664 \" fill=\"none\" stroke=\"#C9B67E\" stroke-width=\"2\"/><circle cx=\"470\" cy=\"480\" r=\"9\" fill=\"#C9B67E\" stroke=\"#8C7A46\" stroke-width=\"3\"/></g><ellipse cx=\"436\" cy=\"285\" rx=\"15\" ry=\"11\" transform=\"rotate(-10 436 285)\" fill=\"#6E1D16\" stroke=\"#8C2B21\" stroke-width=\"3\"/><ellipse cx=\"656\" cy=\"548\" rx=\"15\" ry=\"11\" transform=\"rotate(110 656 548)\" fill=\"#6E1D16\" stroke=\"#8C2B21\" stroke-width=\"3\"/>\n  <ellipse id=\"pao\" cx=\"586\" cy=\"672\" rx=\"24\" ry=\"16\" transform=\"rotate(40 586 672)\" fill=\"#2C3670\" stroke=\"#3F4D94\" stroke-width=\"3\"/>\n  <path id=\"cutl\" d=\"M524 716 C548 636 624 620 668 664\" fill=\"none\" stroke=\"#25282D\" stroke-width=\"5\" stroke-dasharray=\"4 10\" stroke-linecap=\"round\"/>\n  <text class=\"mono\" x=\"470\" y=\"172\" text-anchor=\"middle\">ANTERIOR</text><text class=\"mono\" x=\"110\" y=\"500\" text-anchor=\"middle\">RIGHT</text><text class=\"mono\" x=\"900\" y=\"300\" text-anchor=\"middle\">LEFT</text>\n  <g id=\"l-l\"><path class=\"lead\" d=\"M800 540 L820 440\"/><circle class=\"dot\" cx=\"820\" cy=\"440\" r=\"5\"/><text class=\"good\" x=\"760\" y=\"380\">left coronary:</text><text class=\"good\" x=\"760\" y=\"416\">from the left</text></g>\n  <g id=\"l-r\"><path class=\"lead\" d=\"M290 232 L250 300\"/><circle class=\"dot\" cx=\"250\" cy=\"300\" r=\"5\"/><text class=\"s\" x=\"60\" y=\"336\">right coronary:</text><text class=\"s\" x=\"60\" y=\"368\">right anterior</text></g>\n  <g id=\"l-2\"><text class=\"big\" x=\"60\" y=\"800\">Two openings are the rule</text><text class=\"s\" x=\"60\" y=\"840\">a single coronary: only 5 to 20 percent</text></g>\n  <g id=\"l-p\"><text class=\"bad big\" x=\"60\" y=\"800\">Cut with care</text><text class=\"s\" x=\"60\" y=\"840\">high, slit-like or intramural</text></g>\n</svg>\n",
+   "hidden": [
+    "#pas",
+    "#pao",
+    "#cutl",
+    "#rtrc",
+    "#rtlc",
+    "#l-l",
+    "#l-r",
+    "#l-2",
+    "#l-p"
+   ],
+   "steps": [
+    {
+     "cue": "t",
+     "do": "pulse",
+     "target": "#rtc",
+     "note": "The truncal root from above."
+    },
+    {
+     "cue": "l",
+     "do": "show",
+     "target": "#rtlc",
+     "dur": 0.8,
+     "note": "Left coronary artery: from the left portion of the truncus."
+    },
+    {
+     "do": "show",
+     "target": "#l-l",
+     "at": 0.5
+    },
+    {
+     "cue": "r",
+     "do": "show",
+     "target": "#rtrc",
+     "dur": 0.8,
+     "note": "Right coronary artery: from the right anterior portion."
+    },
+    {
+     "do": "show",
+     "target": "#l-r",
+     "at": 0.5
+    },
+    {
+     "cue": "o",
+     "do": "show",
+     "target": "#l-2",
+     "note": "Two ostia; a single coronary in roughly 5 to 20 percent."
+    }
+   ]
+  },
+  {
+   "type": "draw",
+   "title": "Why the surgeon looks first",
+   "say": "{p}At the repair, the pulmonary arteries are cut away from this same wall. {c}An opening that is high or slit like, or an artery running inside the wall, lies right in the path of the cut.",
+   "svg": "<svg viewBox=\"40 130 920 740\" xmlns=\"http://www.w3.org/2000/svg\">\n  <defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><ellipse cx=\"470\" cy=\"800\" rx=\"260\" ry=\"26\" fill=\"#25282D\" opacity=\".16\" filter=\"url(#soft)\"/>\n  <g id=\"pas\"><g><path d=\"M588 676 C660 730 780 730 950 706\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#3F4D94\" stroke-width=\"52\"/><mask id=\"s4k1\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M588 676 C660 730 780 730 950 706\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"46\"/></mask><g mask=\"url(#s4k1)\"><path class=\"dk\" d=\"M588 676 C660 730 780 730 950 706\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#5B6EBA\" stroke-width=\"46\"/><path class=\"body\" d=\"M588 676 C660 730 780 730 950 706\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#7F92D6\" stroke-width=\"36.8\" transform=\"translate(-3.2 -3.7)\"/><path class=\"hi\" d=\"M588 676 C660 730 780 730 950 706\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#AEBBEC\" stroke-width=\"13.8\" transform=\"translate(-6.9 -7.8)\" opacity=\".85\"/></g></g></g>\n  <g id=\"rtrc\"><path d=\"M430 253 C370 203 280 213 220 283\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#6B4160\" stroke-width=\"24\"/><path class=\"body\" d=\"M430 253 C370 203 280 213 220 283\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#B07A9E\" stroke-width=\"20\"/><path d=\"M430 253 C370 203 280 213 220 283\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#C9A0C4\" stroke-width=\"6.0\" transform=\"translate(-2.8 -3.2)\"/></g><g id=\"rtlc\"><path d=\"M686 559 C756 549 816 569 866 629\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#6B4160\" stroke-width=\"24\"/><path class=\"body\" d=\"M686 559 C756 549 816 569 866 629\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#B07A9E\" stroke-width=\"20\"/><path d=\"M686 559 C756 549 816 569 866 629\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#C9A0C4\" stroke-width=\"6.0\" transform=\"translate(-2.8 -3.2)\"/></g><g id=\"rt\"><path d=\"M303 383 A170 170 0 0 1 637 383 A170 170 0 0 1 470 673 A170 170 0 0 1 303 383 Z\" fill=\"#F1E6CB\" stroke=\"#6B4160\" stroke-width=\"31\" stroke-linejoin=\"round\"/><path d=\"M303 383 A170 170 0 0 1 637 383 A170 170 0 0 1 470 673 A170 170 0 0 1 303 383 Z\" fill=\"#F1E6CB\" stroke=\"#B07A9E\" stroke-width=\"24\" stroke-linejoin=\"round\"/><path d=\"M303 383 A170 170 0 0 1 637 383 A170 170 0 0 1 470 673 A170 170 0 0 1 303 383 Z\" fill=\"#F1E6CB\" stroke=\"#C9A0C4\" stroke-width=\"6.7\" stroke-linejoin=\"round\" transform=\"translate(-3.8 -2.4)\"/></g><g id=\"rtc\"><path d=\"M470 480 Q379 453 311 388 M470 480 Q539 415 629 388 M470 480 Q492 572 470 664 \" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M470 480 Q379 453 311 388 M470 480 Q539 415 629 388 M470 480 Q492 572 470 664 \" fill=\"none\" stroke=\"#C9B67E\" stroke-width=\"2\"/><circle cx=\"470\" cy=\"480\" r=\"9\" fill=\"#C9B67E\" stroke=\"#8C7A46\" stroke-width=\"3\"/></g><ellipse cx=\"436\" cy=\"285\" rx=\"15\" ry=\"11\" transform=\"rotate(-10 436 285)\" fill=\"#6E1D16\" stroke=\"#8C2B21\" stroke-width=\"3\"/><ellipse cx=\"656\" cy=\"548\" rx=\"15\" ry=\"11\" transform=\"rotate(110 656 548)\" fill=\"#6E1D16\" stroke=\"#8C2B21\" stroke-width=\"3\"/>\n  <ellipse id=\"pao\" cx=\"586\" cy=\"672\" rx=\"24\" ry=\"16\" transform=\"rotate(40 586 672)\" fill=\"#2C3670\" stroke=\"#3F4D94\" stroke-width=\"3\"/>\n  <path id=\"cutl\" d=\"M524 716 C548 636 624 620 668 664\" fill=\"none\" stroke=\"#25282D\" stroke-width=\"5\" stroke-dasharray=\"4 10\" stroke-linecap=\"round\"/>\n  <text class=\"mono\" x=\"470\" y=\"172\" text-anchor=\"middle\">ANTERIOR</text><text class=\"mono\" x=\"110\" y=\"500\" text-anchor=\"middle\">RIGHT</text><text class=\"mono\" x=\"900\" y=\"300\" text-anchor=\"middle\">LEFT</text>\n  <g id=\"l-l\"><path class=\"lead\" d=\"M800 540 L820 440\"/><circle class=\"dot\" cx=\"820\" cy=\"440\" r=\"5\"/><text class=\"good\" x=\"760\" y=\"380\">left coronary:</text><text class=\"good\" x=\"760\" y=\"416\">from the left</text></g>\n  <g id=\"l-r\"><path class=\"lead\" d=\"M290 232 L250 300\"/><circle class=\"dot\" cx=\"250\" cy=\"300\" r=\"5\"/><text class=\"s\" x=\"60\" y=\"336\">right coronary:</text><text class=\"s\" x=\"60\" y=\"368\">right anterior</text></g>\n  <g id=\"l-2\"><text class=\"big\" x=\"60\" y=\"800\">Two openings are the rule</text><text class=\"s\" x=\"60\" y=\"840\">a single coronary: only 5 to 20 percent</text></g>\n  <g id=\"l-p\"><text class=\"bad big\" x=\"60\" y=\"800\">Cut with care</text><text class=\"s\" x=\"60\" y=\"840\">high, slit-like or intramural</text></g>\n</svg>\n",
+   "hidden": [
+    "#pas",
+    "#pao",
+    "#cutl",
+    "#l-2",
+    "#l-p"
+   ],
+   "steps": [
+    {
+     "cue": "p",
+     "do": "show",
+     "target": "#pas",
+     "dur": 0.8,
+     "note": "The pulmonary arteries are detached from the truncus."
+    },
+    {
+     "do": "show",
+     "target": "#pao",
+     "at": 0.3
+    },
+    {
+     "do": "show",
+     "target": "#cutl",
+     "at": 1.0
+    },
+    {
+     "cue": "c",
+     "do": "pulse",
+     "target": "#rtlc",
+     "note": "Abnormal ostia and intramural courses are at risk."
+    },
+    {
+     "do": "show",
+     "target": "#l-p",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{a}A single coronary is seen in a minority, not in half. {c}The right coronary is right anterior, not posterior. {e}And two openings, not three, are the rule.",
+   "items": [
+    {
+     "cue": "a",
+     "option": 0,
+     "why": "Single coronary: **5 to 20 percent**"
+    },
+    {
+     "cue": "c",
+     "option": 2,
+     "why": "Right coronary: right **anterior**"
+    },
+    {
+     "cue": "e",
+     "option": 4,
+     "why": "**Two** ostia are the rule"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Left from the left, right from the right front. {answer}The left coronary artery arises from the left portion of the truncus.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Know the ostia **before** detaching the pulmonary arteries"
+    }
+   ],
+   "answer": "B · **Left coronary from the left of the truncus**"
+  }
+ ],
+ "look": "plate"
+}

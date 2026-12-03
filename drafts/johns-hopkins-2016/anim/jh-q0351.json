@@ -1,0 +1,261 @@
+{
+ "id": "jh-q0351",
+ "topic": "Transposition of the great arteries",
+ "source": "Johns Hopkins · Q74.2",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which is correct regarding the pathophysiology of transposition of the great arteries?",
+   "text": "Which is correct regarding the **pathophysiology of TGA?**"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}B. {state}The effective systemic blood flow equals the amount of anatomic left to right shunting.",
+   "options": [
+    "Deoxygenated blood cycles from the LV to the PA",
+    "Effective systemic blood flow equals the amount of anatomic left-to-right shunting",
+    "In D-TGA with IVS, there is no need for PGE1",
+    "If uncorrected, LV deconditioning will occur within 1 to 2 weeks in D-TGA/IVS",
+    "The LV in D-TGA/VSD/PS will become deconditioned within 3 to 6 months"
+   ],
+   "correct": 1,
+   "statement": "**Effective systemic flow** = the anatomic **left-to-right shunt.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Two circuits that never meet",
+   "say": "{l}In transposition, the right ventricle pumps blue blood to the body, and gets it straight back. {r}The left ventricle sends red blood to the lungs, and gets that back too. {b}Only blood that crosses from left to right, through a septal opening or the duct, carries oxygen to the body. {e}That shunt is the effective systemic flow.",
+   "svg": "<svg viewBox=\"0 170 940 760\" xmlns=\"http://www.w3.org/2000/svg\">\n  <defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs>\n  <g id=\"sys\"><path d=\"M230 290 A190 190 0 0 1 230 670 A190 190 0 0 1 230 290\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#3F4D94\" stroke-width=\"50\"/><mask id=\"s3k1\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M230 290 A190 190 0 0 1 230 670 A190 190 0 0 1 230 290\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"44\"/></mask><g mask=\"url(#s3k1)\"><path class=\"dk\" d=\"M230 290 A190 190 0 0 1 230 670 A190 190 0 0 1 230 290\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#5B6EBA\" stroke-width=\"44\"/><path class=\"body\" d=\"M230 290 A190 190 0 0 1 230 670 A190 190 0 0 1 230 290\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#7F92D6\" stroke-width=\"35.2\" transform=\"translate(-3.1 -3.5)\"/><path class=\"hi\" d=\"M230 290 A190 190 0 0 1 230 670 A190 190 0 0 1 230 290\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#AEBBEC\" stroke-width=\"13.2\" transform=\"translate(-6.6 -7.5)\" opacity=\".85\"/></g></g><g id=\"pul\"><path d=\"M710 290 A190 190 0 0 0 710 670 A190 190 0 0 0 710 290\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"50\"/><mask id=\"s3k2\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M710 290 A190 190 0 0 0 710 670 A190 190 0 0 0 710 290\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"44\"/></mask><g mask=\"url(#s3k2)\"><path class=\"dk\" d=\"M710 290 A190 190 0 0 0 710 670 A190 190 0 0 0 710 290\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"44\"/><path class=\"body\" d=\"M710 290 A190 190 0 0 0 710 670 A190 190 0 0 0 710 290\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"35.2\" transform=\"translate(-3.1 -3.5)\"/><path class=\"hi\" d=\"M710 290 A190 190 0 0 0 710 670 A190 190 0 0 0 710 290\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"13.2\" transform=\"translate(-6.6 -7.5)\" opacity=\".85\"/></g></g>\n  <g id=\"br\"><g><path d=\"M440 480 L500 480\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#6B4160\" stroke-width=\"40\"/><mask id=\"s3k3\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M440 480 L500 480\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"34\"/></mask><g mask=\"url(#s3k3)\"><path class=\"dk\" d=\"M440 480 L500 480\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8E5C80\" stroke-width=\"34\"/><path class=\"body\" d=\"M440 480 L500 480\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B07A9E\" stroke-width=\"27.2\" transform=\"translate(-2.4 -2.7)\"/><path class=\"hi\" d=\"M440 480 L500 480\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#C9A0C4\" stroke-width=\"10.2\" transform=\"translate(-5.1 -5.8)\" opacity=\".85\"/></g></g></g>\n  <g id=\"body\"><defs><radialGradient id=\"s3k4\" cx=\"0.3\" cy=\"0.25\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#F8F0DC\"/><stop offset=\".5\" stop-color=\"#EDE1C6\"/><stop offset=\"1\" stop-color=\"#D5C49B\"/></radialGradient></defs><path class=\"body\" d=\"M165 248 L295 248 C308 248 315 255 315 268 L315 312 C315 325 308 332 295 332 L165 332 C152 332 145 325 145 312 L145 268 C145 255 152 248 165 248 Z\" fill=\"url(#s3k4)\" stroke=\"#A8935F\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/></g><text x=\"230\" y=\"302\" text-anchor=\"middle\" style=\"font-weight:700\">body</text>\n  <g><defs><radialGradient id=\"s3k5\" cx=\"0.3\" cy=\"0.25\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#F6DAD3\"/><stop offset=\".5\" stop-color=\"#E9BDB4\"/><stop offset=\"1\" stop-color=\"#D29C92\"/></radialGradient></defs><path class=\"body\" d=\"M700 236 C668 232 636 268 632 322 C630 344 660 348 700 338 Z\" fill=\"url(#s3k5)\" stroke=\"#A8726A\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/></g><g><defs><radialGradient id=\"s3k6\" cx=\"0.3\" cy=\"0.25\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#F6DAD3\"/><stop offset=\".5\" stop-color=\"#E9BDB4\"/><stop offset=\"1\" stop-color=\"#D29C92\"/></radialGradient></defs><path class=\"body\" d=\"M720 236 C752 232 784 268 788 322 C790 344 760 348 720 338 Z\" fill=\"url(#s3k6)\" stroke=\"#A8726A\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/></g>\n  <text x=\"710\" y=\"212\" text-anchor=\"middle\" style=\"font-weight:700\">lungs</text>\n  <g id=\"rvx\"><defs><radialGradient id=\"s3k7\" cx=\"0.3\" cy=\"0.25\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#F4C6BA\"/><stop offset=\".5\" stop-color=\"#E7A193\"/><stop offset=\"1\" stop-color=\"#C97868\"/></radialGradient></defs><path class=\"body\" d=\"M154 640 C154 590 306 590 306 640 C306 706 264 748 230 762 C196 748 154 706 154 640 Z\" fill=\"url(#s3k7)\" stroke=\"#A9574A\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/></g><text x=\"230\" y=\"686\" text-anchor=\"middle\" style=\"font-weight:700\">RV</text>\n  <g id=\"lvx\"><defs><radialGradient id=\"s3k8\" cx=\"0.3\" cy=\"0.25\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#F4C6BA\"/><stop offset=\".5\" stop-color=\"#E7A193\"/><stop offset=\"1\" stop-color=\"#C97868\"/></radialGradient></defs><path class=\"body\" d=\"M634 640 C634 590 786 590 786 640 C786 706 744 748 710 762 C676 748 634 706 634 640 Z\" fill=\"url(#s3k8)\" stroke=\"#A9574A\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/></g><text x=\"710\" y=\"686\" text-anchor=\"middle\" style=\"font-weight:700\">LV</text>\n  <text class=\"mono\" x=\"230\" y=\"490\" text-anchor=\"middle\">AORTA</text><text class=\"mono\" x=\"710\" y=\"474\" text-anchor=\"middle\">PULMONARY</text><text class=\"mono\" x=\"710\" y=\"508\" text-anchor=\"middle\">ARTERY</text>\n  <path id=\"fl\" fill=\"none\" stroke=\"none\" d=\"M230 290 A190 190 0 0 1 230 670 A190 190 0 0 1 230 290\"/><path id=\"fr\" fill=\"none\" stroke=\"none\" d=\"M710 290 A190 190 0 0 0 710 670 A190 190 0 0 0 710 290\"/><path id=\"x1\" fill=\"none\" stroke=\"none\" d=\"M710 290 A190 190 0 0 0 520 480 L420 480 A190 190 0 0 1 230 670 A190 190 0 0 1 40 480 A190 190 0 0 1 230 290\"/><path id=\"x2\" fill=\"none\" stroke=\"none\" d=\"M230 290 A190 190 0 0 1 420 480 L520 480 A190 190 0 0 0 710 670 A190 190 0 0 0 900 480 A190 190 0 0 0 710 290\"/>\n  <g id=\"stop\"><path d=\"M448 446 L492 514 M492 446 L448 514\" fill=\"none\" stroke=\"#E8472A\" stroke-width=\"9\" stroke-linecap=\"round\"/></g>\n  <ellipse id=\"bal\" cx=\"470\" cy=\"480\" rx=\"30\" ry=\"22\" fill=\"#FBF9F4\" fill-opacity=\".9\" stroke=\"#6F6A60\" stroke-width=\"3.5\"/>\n  <g id=\"l-1\"><text class=\"big\" x=\"470\" y=\"850\" text-anchor=\"middle\">Two closed loops, side by side</text></g>\n  <g id=\"l-2\"><text class=\"good big\" x=\"470\" y=\"850\" text-anchor=\"middle\">Only crossing blood counts</text><text class=\"s\" x=\"470\" y=\"892\" text-anchor=\"middle\">left-to-right shunt = effective systemic flow</text></g>\n  <g id=\"l-3\"><text class=\"bad big\" x=\"470\" y=\"850\" text-anchor=\"middle\">No bridge, no oxygen</text></g>\n  <g id=\"l-4\"><text class=\"good big\" x=\"470\" y=\"850\" text-anchor=\"middle\">Keep the bridge open</text><text class=\"s\" x=\"470\" y=\"892\" text-anchor=\"middle\">prostaglandin, and a balloon septostomy</text></g>\n</svg>\n",
+   "hidden": [
+    "#br",
+    "#stop",
+    "#bal",
+    "#l-1",
+    "#l-2",
+    "#l-3",
+    "#l-4"
+   ],
+   "steps": [
+    {
+     "cue": "l",
+     "do": "flow",
+     "path": "#fl",
+     "until": "b",
+     "count": 8,
+     "dur": 3.4,
+     "color": "#2C3670",
+     "r": 9,
+     "note": "Systemic loop: right ventricle, aorta, body, and back."
+    },
+    {
+     "do": "pulse",
+     "target": "#rvx",
+     "at": 0.2
+    },
+    {
+     "cue": "r",
+     "do": "flow",
+     "path": "#fr",
+     "until": "b",
+     "count": 8,
+     "dur": 3.4,
+     "color": "#7A1810",
+     "r": 9,
+     "note": "Pulmonary loop: left ventricle, lungs, and back."
+    },
+    {
+     "do": "pulse",
+     "target": "#lvx",
+     "at": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#l-1",
+     "at": 0.6
+    },
+    {
+     "cue": "b",
+     "do": "hide",
+     "target": "#l-1",
+     "dur": 0.3
+    },
+    {
+     "do": "show",
+     "target": "#br",
+     "pop": true,
+     "note": "Mixing through an ASD, a VSD or the ductus."
+    },
+    {
+     "do": "flow",
+     "path": "#x1",
+     "at": 0.4,
+     "until": "e",
+     "count": 6,
+     "dur": 3.6,
+     "color": "#7A1810",
+     "r": 9
+    },
+    {
+     "cue": "e",
+     "do": "show",
+     "target": "#l-2",
+     "note": "Anatomic left-to-right shunt = effective systemic flow = effective pulmonary flow."
+    },
+    {
+     "do": "flow",
+     "path": "#x1",
+     "count": 4,
+     "dur": 3.6,
+     "color": "#7A1810",
+     "r": 9
+    },
+    {
+     "do": "flow",
+     "path": "#x2",
+     "count": 4,
+     "dur": 3.6,
+     "color": "#2C3670",
+     "r": 9
+    }
+   ]
+  },
+  {
+   "type": "draw",
+   "title": "When the bridge closes",
+   "say": "{c}With an intact septum, the duct closes, and the bridge is gone: no oxygen reaches the body. {p}Prostaglandin reopens the duct, and a balloon septostomy tears an opening between the atria.",
+   "svg": "<svg viewBox=\"0 170 940 760\" xmlns=\"http://www.w3.org/2000/svg\">\n  <defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs>\n  <g id=\"sys\"><path d=\"M230 290 A190 190 0 0 1 230 670 A190 190 0 0 1 230 290\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#3F4D94\" stroke-width=\"50\"/><mask id=\"s4k1\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M230 290 A190 190 0 0 1 230 670 A190 190 0 0 1 230 290\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"44\"/></mask><g mask=\"url(#s4k1)\"><path class=\"dk\" d=\"M230 290 A190 190 0 0 1 230 670 A190 190 0 0 1 230 290\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#5B6EBA\" stroke-width=\"44\"/><path class=\"body\" d=\"M230 290 A190 190 0 0 1 230 670 A190 190 0 0 1 230 290\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#7F92D6\" stroke-width=\"35.2\" transform=\"translate(-3.1 -3.5)\"/><path class=\"hi\" d=\"M230 290 A190 190 0 0 1 230 670 A190 190 0 0 1 230 290\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#AEBBEC\" stroke-width=\"13.2\" transform=\"translate(-6.6 -7.5)\" opacity=\".85\"/></g></g><g id=\"pul\"><path d=\"M710 290 A190 190 0 0 0 710 670 A190 190 0 0 0 710 290\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"50\"/><mask id=\"s4k2\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M710 290 A190 190 0 0 0 710 670 A190 190 0 0 0 710 290\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"44\"/></mask><g mask=\"url(#s4k2)\"><path class=\"dk\" d=\"M710 290 A190 190 0 0 0 710 670 A190 190 0 0 0 710 290\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"44\"/><path class=\"body\" d=\"M710 290 A190 190 0 0 0 710 670 A190 190 0 0 0 710 290\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"35.2\" transform=\"translate(-3.1 -3.5)\"/><path class=\"hi\" d=\"M710 290 A190 190 0 0 0 710 670 A190 190 0 0 0 710 290\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"13.2\" transform=\"translate(-6.6 -7.5)\" opacity=\".85\"/></g></g>\n  <g id=\"br\"><g><path d=\"M440 480 L500 480\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#6B4160\" stroke-width=\"40\"/><mask id=\"s4k3\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M440 480 L500 480\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"34\"/></mask><g mask=\"url(#s4k3)\"><path class=\"dk\" d=\"M440 480 L500 480\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8E5C80\" stroke-width=\"34\"/><path class=\"body\" d=\"M440 480 L500 480\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B07A9E\" stroke-width=\"27.2\" transform=\"translate(-2.4 -2.7)\"/><path class=\"hi\" d=\"M440 480 L500 480\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#C9A0C4\" stroke-width=\"10.2\" transform=\"translate(-5.1 -5.8)\" opacity=\".85\"/></g></g></g>\n  <g id=\"body\"><defs><radialGradient id=\"s4k4\" cx=\"0.3\" cy=\"0.25\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#F8F0DC\"/><stop offset=\".5\" stop-color=\"#EDE1C6\"/><stop offset=\"1\" stop-color=\"#D5C49B\"/></radialGradient></defs><path class=\"body\" d=\"M165 248 L295 248 C308 248 315 255 315 268 L315 312 C315 325 308 332 295 332 L165 332 C152 332 145 325 145 312 L145 268 C145 255 152 248 165 248 Z\" fill=\"url(#s4k4)\" stroke=\"#A8935F\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/></g><text x=\"230\" y=\"302\" text-anchor=\"middle\" style=\"font-weight:700\">body</text>\n  <g><defs><radialGradient id=\"s4k5\" cx=\"0.3\" cy=\"0.25\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#F6DAD3\"/><stop offset=\".5\" stop-color=\"#E9BDB4\"/><stop offset=\"1\" stop-color=\"#D29C92\"/></radialGradient></defs><path class=\"body\" d=\"M700 236 C668 232 636 268 632 322 C630 344 660 348 700 338 Z\" fill=\"url(#s4k5)\" stroke=\"#A8726A\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/></g><g><defs><radialGradient id=\"s4k6\" cx=\"0.3\" cy=\"0.25\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#F6DAD3\"/><stop offset=\".5\" stop-color=\"#E9BDB4\"/><stop offset=\"1\" stop-color=\"#D29C92\"/></radialGradient></defs><path class=\"body\" d=\"M720 236 C752 232 784 268 788 322 C790 344 760 348 720 338 Z\" fill=\"url(#s4k6)\" stroke=\"#A8726A\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/></g>\n  <text x=\"710\" y=\"212\" text-anchor=\"middle\" style=\"font-weight:700\">lungs</text>\n  <g id=\"rvx\"><defs><radialGradient id=\"s4k7\" cx=\"0.3\" cy=\"0.25\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#F4C6BA\"/><stop offset=\".5\" stop-color=\"#E7A193\"/><stop offset=\"1\" stop-color=\"#C97868\"/></radialGradient></defs><path class=\"body\" d=\"M154 640 C154 590 306 590 306 640 C306 706 264 748 230 762 C196 748 154 706 154 640 Z\" fill=\"url(#s4k7)\" stroke=\"#A9574A\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/></g><text x=\"230\" y=\"686\" text-anchor=\"middle\" style=\"font-weight:700\">RV</text>\n  <g id=\"lvx\"><defs><radialGradient id=\"s4k8\" cx=\"0.3\" cy=\"0.25\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#F4C6BA\"/><stop offset=\".5\" stop-color=\"#E7A193\"/><stop offset=\"1\" stop-color=\"#C97868\"/></radialGradient></defs><path class=\"body\" d=\"M634 640 C634 590 786 590 786 640 C786 706 744 748 710 762 C676 748 634 706 634 640 Z\" fill=\"url(#s4k8)\" stroke=\"#A9574A\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/></g><text x=\"710\" y=\"686\" text-anchor=\"middle\" style=\"font-weight:700\">LV</text>\n  <text class=\"mono\" x=\"230\" y=\"490\" text-anchor=\"middle\">AORTA</text><text class=\"mono\" x=\"710\" y=\"474\" text-anchor=\"middle\">PULMONARY</text><text class=\"mono\" x=\"710\" y=\"508\" text-anchor=\"middle\">ARTERY</text>\n  <path id=\"fl\" fill=\"none\" stroke=\"none\" d=\"M230 290 A190 190 0 0 1 230 670 A190 190 0 0 1 230 290\"/><path id=\"fr\" fill=\"none\" stroke=\"none\" d=\"M710 290 A190 190 0 0 0 710 670 A190 190 0 0 0 710 290\"/><path id=\"x1\" fill=\"none\" stroke=\"none\" d=\"M710 290 A190 190 0 0 0 520 480 L420 480 A190 190 0 0 1 230 670 A190 190 0 0 1 40 480 A190 190 0 0 1 230 290\"/><path id=\"x2\" fill=\"none\" stroke=\"none\" d=\"M230 290 A190 190 0 0 1 420 480 L520 480 A190 190 0 0 0 710 670 A190 190 0 0 0 900 480 A190 190 0 0 0 710 290\"/>\n  <g id=\"stop\"><path d=\"M448 446 L492 514 M492 446 L448 514\" fill=\"none\" stroke=\"#E8472A\" stroke-width=\"9\" stroke-linecap=\"round\"/></g>\n  <ellipse id=\"bal\" cx=\"470\" cy=\"480\" rx=\"30\" ry=\"22\" fill=\"#FBF9F4\" fill-opacity=\".9\" stroke=\"#6F6A60\" stroke-width=\"3.5\"/>\n  <g id=\"l-1\"><text class=\"big\" x=\"470\" y=\"850\" text-anchor=\"middle\">Two closed loops, side by side</text></g>\n  <g id=\"l-2\"><text class=\"good big\" x=\"470\" y=\"850\" text-anchor=\"middle\">Only crossing blood counts</text><text class=\"s\" x=\"470\" y=\"892\" text-anchor=\"middle\">left-to-right shunt = effective systemic flow</text></g>\n  <g id=\"l-3\"><text class=\"bad big\" x=\"470\" y=\"850\" text-anchor=\"middle\">No bridge, no oxygen</text></g>\n  <g id=\"l-4\"><text class=\"good big\" x=\"470\" y=\"850\" text-anchor=\"middle\">Keep the bridge open</text><text class=\"s\" x=\"470\" y=\"892\" text-anchor=\"middle\">prostaglandin, and a balloon septostomy</text></g>\n</svg>\n",
+   "hidden": [
+    "#br",
+    "#stop",
+    "#bal",
+    "#l-1",
+    "#l-2",
+    "#l-3",
+    "#l-4"
+   ],
+   "steps": [
+    {
+     "cue": "c",
+     "do": "show",
+     "target": "#br",
+     "dur": 0.2
+    },
+    {
+     "do": "to",
+     "target": "#br",
+     "at": 0.8,
+     "dur": 1.0,
+     "note": "Intact septum and a closing duct: no mixing.",
+     "to": {
+      "opacity": 0.25
+     }
+    },
+    {
+     "do": "show",
+     "target": "#stop",
+     "at": 1.4,
+     "pop": true
+    },
+    {
+     "do": "show",
+     "target": "#l-3",
+     "at": 1.4
+    },
+    {
+     "do": "flow",
+     "path": "#fl",
+     "at": 0.3,
+     "until": "p",
+     "count": 8,
+     "dur": 3.4,
+     "color": "#2C3670",
+     "r": 9
+    },
+    {
+     "cue": "p",
+     "do": "hide",
+     "target": "#stop, #l-3",
+     "dur": 0.3
+    },
+    {
+     "do": "to",
+     "target": "#br",
+     "dur": 0.6,
+     "note": "Prostaglandin E1 and balloon atrial septostomy restore mixing.",
+     "to": {
+      "opacity": 1
+     }
+    },
+    {
+     "do": "show",
+     "target": "#bal",
+     "at": 0.9,
+     "pop": true
+    },
+    {
+     "do": "to",
+     "target": "#bal",
+     "at": 1.5,
+     "repeat": 1,
+     "yoyo": true,
+     "dur": 0.6,
+     "to": {
+      "scale": 1.5,
+      "transformOrigin": "50% 50%"
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-4",
+     "at": 0.8
+    },
+    {
+     "do": "flow",
+     "path": "#x1",
+     "at": 1.2,
+     "count": 5,
+     "dur": 3.6,
+     "color": "#7A1810",
+     "r": 9
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{a}The blood cycling from the left ventricle to the lungs is oxygenated. {d}The left ventricle takes several weeks to decondition, {e}and a septal defect with pulmonary stenosis keeps it trained.",
+   "items": [
+    {
+     "cue": "a",
+     "option": 0,
+     "why": "LV to PA: **oxygenated** blood"
+    },
+    {
+     "cue": "d",
+     "option": 3,
+     "why": "Deconditioning takes **several weeks**"
+    },
+    {
+     "cue": "e",
+     "option": 4,
+     "why": "VSD with PS: the LV **stays trained**"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Two loops in parallel, joined only by mixing. {answer}The effective systemic flow equals the anatomic left to right shunt.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Intact septum: **prostaglandin** and septostomy"
+    }
+   ],
+   "answer": "B · **Systemic flow = left-to-right shunt**"
+  }
+ ],
+ "look": "plate"
+}

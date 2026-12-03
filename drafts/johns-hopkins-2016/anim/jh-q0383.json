@@ -1,0 +1,198 @@
+{
+ "id": "jh-q0383",
+ "topic": "Connective tissue disorders",
+ "source": "Johns Hopkins · Q82.1",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which is correct regarding the pathophysiology of connective tissue disorders?",
+   "text": "Which is correct regarding the **pathophysiology of connective tissue disorders?**"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}E. {state}Molecular events in the adventitia may have a role in aneurysm formation.",
+   "options": [
+    "Marfan syndrome is caused by deficiency of fibrillin-2",
+    "Ehlers-Danlos vascular type is associated with alteration of type I collagen",
+    "Bicuspid aortic valve aneurysms are caused by altered elastin production",
+    "Increased TGF-β signaling leads to decreased collagen synthesis",
+    "Molecular events in the adventitia may have a role in aneurysm formation"
+   ],
+   "correct": 4,
+   "statement": "The **adventitia** may have a role in aneurysm formation."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Three coats of the aortic wall",
+   "say": "{i}The aortic wall has three coats: a thin intima, {m}a thick media of elastic sheets and smooth muscle, {a}and the adventitia outside, with its own small vessels. {b}Aneurysms were long blamed on the media alone.",
+   "svg": "<svg viewBox=\"-60 130 1080 800\" xmlns=\"http://www.w3.org/2000/svg\">\n  <defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><ellipse cx=\"530\" cy=\"800\" rx=\"380\" ry=\"26\" fill=\"#25282D\" opacity=\".16\" filter=\"url(#soft)\"/>\n  <path d=\"M150 190 L910 190 L910 264 L150 264 Z\" fill=\"#F7DAD3\"/><ellipse cx=\"230\" cy=\"222\" rx=\"15\" ry=\"8\" fill=\"#D9584A\" stroke=\"#8C2B21\" stroke-width=\"2.5\"/><ellipse cx=\"360\" cy=\"240\" rx=\"15\" ry=\"8\" fill=\"#D9584A\" stroke=\"#8C2B21\" stroke-width=\"2.5\"/><ellipse cx=\"500\" cy=\"218\" rx=\"15\" ry=\"8\" fill=\"#D9584A\" stroke=\"#8C2B21\" stroke-width=\"2.5\"/><ellipse cx=\"640\" cy=\"242\" rx=\"15\" ry=\"8\" fill=\"#D9584A\" stroke=\"#8C2B21\" stroke-width=\"2.5\"/><ellipse cx=\"770\" cy=\"224\" rx=\"15\" ry=\"8\" fill=\"#D9584A\" stroke=\"#8C2B21\" stroke-width=\"2.5\"/><ellipse cx=\"860\" cy=\"244\" rx=\"15\" ry=\"8\" fill=\"#D9584A\" stroke=\"#8C2B21\" stroke-width=\"2.5\"/>\n  <g id=\"media\"><defs><radialGradient id=\"s3k1\" cx=\"0.3\" cy=\"0.25\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#F4C6BA\"/><stop offset=\".5\" stop-color=\"#E7A193\"/><stop offset=\"1\" stop-color=\"#C97868\"/></radialGradient></defs><path class=\"body\" d=\"M150 286 L910 286 L910 592 L150 592 Z\" fill=\"url(#s3k1)\" stroke=\"#A9574A\" stroke-width=\"0\" stroke-linejoin=\"round\"/></g><ellipse cx=\"210\" cy=\"344\" rx=\"17\" ry=\"6\" fill=\"#A9574A\" opacity=\".55\"/><ellipse cx=\"320\" cy=\"344\" rx=\"17\" ry=\"6\" fill=\"#A9574A\" opacity=\".55\"/><ellipse cx=\"430\" cy=\"344\" rx=\"17\" ry=\"6\" fill=\"#A9574A\" opacity=\".55\"/><ellipse cx=\"540\" cy=\"344\" rx=\"17\" ry=\"6\" fill=\"#A9574A\" opacity=\".55\"/><ellipse cx=\"650\" cy=\"344\" rx=\"17\" ry=\"6\" fill=\"#A9574A\" opacity=\".55\"/><ellipse cx=\"760\" cy=\"344\" rx=\"17\" ry=\"6\" fill=\"#A9574A\" opacity=\".55\"/><ellipse cx=\"870\" cy=\"344\" rx=\"17\" ry=\"6\" fill=\"#A9574A\" opacity=\".55\"/><ellipse cx=\"265\" cy=\"389\" rx=\"17\" ry=\"6\" fill=\"#A9574A\" opacity=\".55\"/><ellipse cx=\"375\" cy=\"389\" rx=\"17\" ry=\"6\" fill=\"#A9574A\" opacity=\".55\"/><ellipse cx=\"485\" cy=\"389\" rx=\"17\" ry=\"6\" fill=\"#A9574A\" opacity=\".55\"/><ellipse cx=\"595\" cy=\"389\" rx=\"17\" ry=\"6\" fill=\"#A9574A\" opacity=\".55\"/><ellipse cx=\"705\" cy=\"389\" rx=\"17\" ry=\"6\" fill=\"#A9574A\" opacity=\".55\"/><ellipse cx=\"815\" cy=\"389\" rx=\"17\" ry=\"6\" fill=\"#A9574A\" opacity=\".55\"/><ellipse cx=\"210\" cy=\"434\" rx=\"17\" ry=\"6\" fill=\"#A9574A\" opacity=\".55\"/><ellipse cx=\"320\" cy=\"434\" rx=\"17\" ry=\"6\" fill=\"#A9574A\" opacity=\".55\"/><ellipse cx=\"430\" cy=\"434\" rx=\"17\" ry=\"6\" fill=\"#A9574A\" opacity=\".55\"/><ellipse cx=\"540\" cy=\"434\" rx=\"17\" ry=\"6\" fill=\"#A9574A\" opacity=\".55\"/><ellipse cx=\"650\" cy=\"434\" rx=\"17\" ry=\"6\" fill=\"#A9574A\" opacity=\".55\"/><ellipse cx=\"760\" cy=\"434\" rx=\"17\" ry=\"6\" fill=\"#A9574A\" opacity=\".55\"/><ellipse cx=\"870\" cy=\"434\" rx=\"17\" ry=\"6\" fill=\"#A9574A\" opacity=\".55\"/><ellipse cx=\"265\" cy=\"479\" rx=\"17\" ry=\"6\" fill=\"#A9574A\" opacity=\".55\"/><ellipse cx=\"375\" cy=\"479\" rx=\"17\" ry=\"6\" fill=\"#A9574A\" opacity=\".55\"/><ellipse cx=\"485\" cy=\"479\" rx=\"17\" ry=\"6\" fill=\"#A9574A\" opacity=\".55\"/><ellipse cx=\"595\" cy=\"479\" rx=\"17\" ry=\"6\" fill=\"#A9574A\" opacity=\".55\"/><ellipse cx=\"705\" cy=\"479\" rx=\"17\" ry=\"6\" fill=\"#A9574A\" opacity=\".55\"/><ellipse cx=\"815\" cy=\"479\" rx=\"17\" ry=\"6\" fill=\"#A9574A\" opacity=\".55\"/><ellipse cx=\"210\" cy=\"524\" rx=\"17\" ry=\"6\" fill=\"#A9574A\" opacity=\".55\"/><ellipse cx=\"320\" cy=\"524\" rx=\"17\" ry=\"6\" fill=\"#A9574A\" opacity=\".55\"/><ellipse cx=\"430\" cy=\"524\" rx=\"17\" ry=\"6\" fill=\"#A9574A\" opacity=\".55\"/><ellipse cx=\"540\" cy=\"524\" rx=\"17\" ry=\"6\" fill=\"#A9574A\" opacity=\".55\"/><ellipse cx=\"650\" cy=\"524\" rx=\"17\" ry=\"6\" fill=\"#A9574A\" opacity=\".55\"/><ellipse cx=\"760\" cy=\"524\" rx=\"17\" ry=\"6\" fill=\"#A9574A\" opacity=\".55\"/><ellipse cx=\"870\" cy=\"524\" rx=\"17\" ry=\"6\" fill=\"#A9574A\" opacity=\".55\"/><ellipse cx=\"265\" cy=\"569\" rx=\"17\" ry=\"6\" fill=\"#A9574A\" opacity=\".55\"/><ellipse cx=\"375\" cy=\"569\" rx=\"17\" ry=\"6\" fill=\"#A9574A\" opacity=\".55\"/><ellipse cx=\"485\" cy=\"569\" rx=\"17\" ry=\"6\" fill=\"#A9574A\" opacity=\".55\"/><ellipse cx=\"595\" cy=\"569\" rx=\"17\" ry=\"6\" fill=\"#A9574A\" opacity=\".55\"/><ellipse cx=\"705\" cy=\"569\" rx=\"17\" ry=\"6\" fill=\"#A9574A\" opacity=\".55\"/><ellipse cx=\"815\" cy=\"569\" rx=\"17\" ry=\"6\" fill=\"#A9574A\" opacity=\".55\"/><g id=\"el\"><path d=\"M156 322 Q175 313 194 322 Q213 331 232 322 Q251 313 270 322 Q289 331 308 322 Q327 313 346 322 Q365 331 384 322 Q403 313 422 322 Q441 331 460 322 Q479 313 498 322 Q517 331 536 322 Q555 313 574 322 Q593 331 612 322 Q631 313 650 322 Q669 331 688 322 Q707 313 726 322 Q745 331 764 322 Q783 313 802 322 Q821 331 840 322 Q859 313 878 322 Q897 331 904 322\" fill=\"none\" stroke=\"#6E5212\" stroke-width=\"5.5\" stroke-linecap=\"round\" /><path d=\"M156 367 Q175 358 194 367 Q213 376 232 367 Q251 358 270 367 Q289 376 308 367 Q327 358 346 367 Q365 376 384 367 Q403 358 422 367 Q441 376 460 367 Q479 358 498 367 Q517 376 536 367 Q555 358 574 367 Q593 376 612 367 Q631 358 650 367 Q669 376 688 367 Q707 358 726 367 Q745 376 764 367 Q783 358 802 367 Q821 376 840 367 Q859 358 878 367 Q897 376 904 367\" fill=\"none\" stroke=\"#6E5212\" stroke-width=\"5.5\" stroke-linecap=\"round\" /><path d=\"M156 412 Q175 403 194 412 Q213 421 232 412 Q251 403 270 412 Q289 421 308 412 Q327 403 346 412 Q365 421 384 412 Q403 403 422 412 Q441 421 460 412 Q479 403 498 412 Q517 421 536 412 Q555 403 574 412 Q593 421 612 412 Q631 403 650 412 Q669 421 688 412 Q707 403 726 412 Q745 421 764 412 Q783 403 802 412 Q821 421 840 412 Q859 403 878 412 Q897 421 904 412\" fill=\"none\" stroke=\"#6E5212\" stroke-width=\"5.5\" stroke-linecap=\"round\" /><path d=\"M156 457 Q175 448 194 457 Q213 466 232 457 Q251 448 270 457 Q289 466 308 457 Q327 448 346 457 Q365 466 384 457 Q403 448 422 457 Q441 466 460 457 Q479 448 498 457 Q517 466 536 457 Q555 448 574 457 Q593 466 612 457 Q631 448 650 457 Q669 466 688 457 Q707 448 726 457 Q745 466 764 457 Q783 448 802 457 Q821 466 840 457 Q859 448 878 457 Q897 466 904 457\" fill=\"none\" stroke=\"#6E5212\" stroke-width=\"5.5\" stroke-linecap=\"round\" /><path d=\"M156 502 Q175 493 194 502 Q213 511 232 502 Q251 493 270 502 Q289 511 308 502 Q327 493 346 502 Q365 511 384 502 Q403 493 422 502 Q441 511 460 502 Q479 493 498 502 Q517 511 536 502 Q555 493 574 502 Q593 511 612 502 Q631 493 650 502 Q669 511 688 502 Q707 493 726 502 Q745 511 764 502 Q783 493 802 502 Q821 511 840 502 Q859 493 878 502 Q897 511 904 502\" fill=\"none\" stroke=\"#6E5212\" stroke-width=\"5.5\" stroke-linecap=\"round\" /><path d=\"M156 547 Q175 538 194 547 Q213 556 232 547 Q251 538 270 547 Q289 556 308 547 Q327 538 346 547 Q365 556 384 547 Q403 538 422 547 Q441 556 460 547 Q479 538 498 547 Q517 556 536 547 Q555 538 574 547 Q593 556 612 547 Q631 538 650 547 Q669 556 688 547 Q707 538 726 547 Q745 556 764 547 Q783 538 802 547 Q821 556 840 547 Q859 538 878 547 Q897 556 904 547\" fill=\"none\" stroke=\"#6E5212\" stroke-width=\"5.5\" stroke-linecap=\"round\" /></g><g id=\"elf\"><path d=\"M156 322 Q175 313 194 322 Q213 331 232 322 Q251 313 270 322 Q289 331 308 322 Q327 313 346 322 Q365 331 384 322 Q403 313 422 322 Q441 331 460 322 Q479 313 498 322 Q517 331 536 322 Q555 313 574 322 Q593 331 612 322 Q631 313 650 322 Q669 331 688 322 Q707 313 726 322 Q745 331 764 322 Q783 313 802 322 Q821 331 840 322 Q859 313 878 322 Q897 331 904 322\" fill=\"none\" stroke=\"#6E5212\" stroke-width=\"5.5\" stroke-linecap=\"round\" stroke-dasharray=\"26 30\"/><path d=\"M156 367 Q175 358 194 367 Q213 376 232 367 Q251 358 270 367 Q289 376 308 367 Q327 358 346 367 Q365 376 384 367 Q403 358 422 367 Q441 376 460 367 Q479 358 498 367 Q517 376 536 367 Q555 358 574 367 Q593 376 612 367 Q631 358 650 367 Q669 376 688 367 Q707 358 726 367 Q745 376 764 367 Q783 358 802 367 Q821 376 840 367 Q859 358 878 367 Q897 376 904 367\" fill=\"none\" stroke=\"#6E5212\" stroke-width=\"5.5\" stroke-linecap=\"round\" stroke-dasharray=\"26 30\"/><path d=\"M156 412 Q175 403 194 412 Q213 421 232 412 Q251 403 270 412 Q289 421 308 412 Q327 403 346 412 Q365 421 384 412 Q403 403 422 412 Q441 421 460 412 Q479 403 498 412 Q517 421 536 412 Q555 403 574 412 Q593 421 612 412 Q631 403 650 412 Q669 421 688 412 Q707 403 726 412 Q745 421 764 412 Q783 403 802 412 Q821 421 840 412 Q859 403 878 412 Q897 421 904 412\" fill=\"none\" stroke=\"#6E5212\" stroke-width=\"5.5\" stroke-linecap=\"round\" stroke-dasharray=\"26 30\"/><path d=\"M156 457 Q175 448 194 457 Q213 466 232 457 Q251 448 270 457 Q289 466 308 457 Q327 448 346 457 Q365 466 384 457 Q403 448 422 457 Q441 466 460 457 Q479 448 498 457 Q517 466 536 457 Q555 448 574 457 Q593 466 612 457 Q631 448 650 457 Q669 466 688 457 Q707 448 726 457 Q745 466 764 457 Q783 448 802 457 Q821 466 840 457 Q859 448 878 457 Q897 466 904 457\" fill=\"none\" stroke=\"#6E5212\" stroke-width=\"5.5\" stroke-linecap=\"round\" stroke-dasharray=\"26 30\"/><path d=\"M156 502 Q175 493 194 502 Q213 511 232 502 Q251 493 270 502 Q289 511 308 502 Q327 493 346 502 Q365 511 384 502 Q403 493 422 502 Q441 511 460 502 Q479 493 498 502 Q517 511 536 502 Q555 493 574 502 Q593 511 612 502 Q631 493 650 502 Q669 511 688 502 Q707 493 726 502 Q745 511 764 502 Q783 493 802 502 Q821 511 840 502 Q859 493 878 502 Q897 511 904 502\" fill=\"none\" stroke=\"#6E5212\" stroke-width=\"5.5\" stroke-linecap=\"round\" stroke-dasharray=\"26 30\"/><path d=\"M156 547 Q175 538 194 547 Q213 556 232 547 Q251 538 270 547 Q289 556 308 547 Q327 538 346 547 Q365 556 384 547 Q403 538 422 547 Q441 556 460 547 Q479 538 498 547 Q517 556 536 547 Q555 538 574 547 Q593 556 612 547 Q631 538 650 547 Q669 556 688 547 Q707 538 726 547 Q745 556 764 547 Q783 538 802 547 Q821 556 840 547 Q859 538 878 547 Q897 556 904 547\" fill=\"none\" stroke=\"#6E5212\" stroke-width=\"5.5\" stroke-linecap=\"round\" stroke-dasharray=\"26 30\"/></g>\n  <g id=\"adv\"><defs><radialGradient id=\"s3k2\" cx=\"0.3\" cy=\"0.25\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#F8F0DC\"/><stop offset=\".5\" stop-color=\"#EDE1C6\"/><stop offset=\"1\" stop-color=\"#D5C49B\"/></radialGradient></defs><path class=\"body\" d=\"M150 592 L910 592 L910 772 L150 772 Z\" fill=\"url(#s3k2)\" stroke=\"#A8935F\" stroke-width=\"0\" stroke-linejoin=\"round\"/></g><path d=\"M156 628 Q194 622 232 628 Q270 634 308 628 Q346 622 384 628 Q422 634 460 628 Q498 622 536 628 Q574 634 612 628 Q650 622 688 628 Q726 634 764 628 Q802 622 840 628 Q878 634 904 628\" fill=\"none\" stroke=\"#C9B67E\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M156 742 Q194 736 232 742 Q270 748 308 742 Q346 736 384 742 Q422 748 460 742 Q498 736 536 742 Q574 748 612 742 Q650 736 688 742 Q726 748 764 742 Q802 736 840 742 Q878 748 904 742\" fill=\"none\" stroke=\"#C9B67E\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"300\" cy=\"684\" r=\"19\" fill=\"#D9584A\" stroke=\"#8C2B21\" stroke-width=\"3.5\"/><circle cx=\"300\" cy=\"684\" r=\"9\" fill=\"#6E1D16\"/><circle cx=\"566\" cy=\"704\" r=\"19\" fill=\"#D9584A\" stroke=\"#8C2B21\" stroke-width=\"3.5\"/><circle cx=\"566\" cy=\"704\" r=\"9\" fill=\"#6E1D16\"/><circle cx=\"792\" cy=\"676\" r=\"19\" fill=\"#D9584A\" stroke=\"#8C2B21\" stroke-width=\"3.5\"/><circle cx=\"792\" cy=\"676\" r=\"9\" fill=\"#6E1D16\"/><g id=\"inf\"><circle cx=\"260\" cy=\"666\" r=\"11\" fill=\"#B07A9E\" stroke=\"#4C2C44\" stroke-width=\"3\"/><circle cx=\"336\" cy=\"658\" r=\"11\" fill=\"#B07A9E\" stroke=\"#4C2C44\" stroke-width=\"3\"/><circle cx=\"344\" cy=\"706\" r=\"11\" fill=\"#B07A9E\" stroke=\"#4C2C44\" stroke-width=\"3\"/><circle cx=\"266\" cy=\"714\" r=\"11\" fill=\"#B07A9E\" stroke=\"#4C2C44\" stroke-width=\"3\"/><circle cx=\"526\" cy=\"686\" r=\"11\" fill=\"#B07A9E\" stroke=\"#4C2C44\" stroke-width=\"3\"/><circle cx=\"602\" cy=\"678\" r=\"11\" fill=\"#B07A9E\" stroke=\"#4C2C44\" stroke-width=\"3\"/><circle cx=\"610\" cy=\"726\" r=\"11\" fill=\"#B07A9E\" stroke=\"#4C2C44\" stroke-width=\"3\"/><circle cx=\"532\" cy=\"734\" r=\"11\" fill=\"#B07A9E\" stroke=\"#4C2C44\" stroke-width=\"3\"/><circle cx=\"752\" cy=\"658\" r=\"11\" fill=\"#B07A9E\" stroke=\"#4C2C44\" stroke-width=\"3\"/><circle cx=\"828\" cy=\"650\" r=\"11\" fill=\"#B07A9E\" stroke=\"#4C2C44\" stroke-width=\"3\"/><circle cx=\"836\" cy=\"698\" r=\"11\" fill=\"#B07A9E\" stroke=\"#4C2C44\" stroke-width=\"3\"/><circle cx=\"758\" cy=\"706\" r=\"11\" fill=\"#B07A9E\" stroke=\"#4C2C44\" stroke-width=\"3\"/></g>\n  <path id=\"intima\" d=\"M150 264 L910 264 L910 286 L150 286 Z\" fill=\"#FBF6EA\" stroke=\"#A8935F\" stroke-width=\"2.5\"/>\n  <path d=\"M150 190 L910 190 L910 772 L150 772 Z\" fill=\"none\" stroke=\"#7C3A30\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M150 592 L910 592\" stroke=\"#7C3A30\" stroke-width=\"3\"/>\n  <path id=\"e1\" fill=\"none\" stroke=\"none\" d=\"M300 664 C280 600 330 520 300 420\"/><path id=\"e2\" fill=\"none\" stroke=\"none\" d=\"M566 684 C590 610 540 520 570 400\"/><path id=\"e3\" fill=\"none\" stroke=\"none\" d=\"M792 656 C770 590 820 510 790 430\"/>\n  <text class=\"mono\" x=\"130\" y=\"236\" text-anchor=\"end\">LUMEN</text>\n  <g id=\"l-i\"><text class=\"s\" x=\"130\" y=\"284\" text-anchor=\"end\">intima</text></g>\n  <g id=\"l-m\"><text class=\"s\" x=\"130\" y=\"430\" text-anchor=\"end\">media:</text><text class=\"s\" x=\"130\" y=\"462\" text-anchor=\"end\">elastic sheets</text></g>\n  <g id=\"l-a\"><text class=\"s\" x=\"130\" y=\"676\" text-anchor=\"end\">adventitia,</text><text class=\"s\" x=\"130\" y=\"708\" text-anchor=\"end\">small vessels</text></g>\n  <g id=\"l-b\"><text class=\"big\" x=\"530\" y=\"850\" text-anchor=\"middle\">Long blamed on the media alone</text></g>\n  <g id=\"l-x\"><text class=\"bad big\" x=\"530\" y=\"850\" text-anchor=\"middle\">The adventitia joins in</text><text class=\"s\" x=\"530\" y=\"892\" text-anchor=\"middle\">inflammation, enzymes and signals from the outer coat</text></g>\n</svg>\n",
+   "hidden": [
+    "#elf",
+    "#inf",
+    "#l-i",
+    "#l-m",
+    "#l-a",
+    "#l-b",
+    "#l-x"
+   ],
+   "steps": [
+    {
+     "cue": "i",
+     "do": "show",
+     "target": "#l-i",
+     "note": "Intima."
+    },
+    {
+     "do": "pulse",
+     "target": "#intima",
+     "at": 0.2
+    },
+    {
+     "cue": "m",
+     "do": "show",
+     "target": "#l-m",
+     "note": "Media: elastic lamellae and smooth muscle."
+    },
+    {
+     "do": "pulse",
+     "target": "#el",
+     "at": 0.2
+    },
+    {
+     "cue": "a",
+     "do": "show",
+     "target": "#l-a",
+     "note": "Adventitia: collagen, fibroblasts and the vasa vasorum."
+    },
+    {
+     "do": "pulse",
+     "target": "#adv",
+     "at": 0.2
+    },
+    {
+     "cue": "b",
+     "do": "show",
+     "target": "#l-b",
+     "note": "Classically: a failure of the media."
+    }
+   ]
+  },
+  {
+   "type": "draw",
+   "title": "The outer coat is not a bystander",
+   "say": "{i}Inflammatory cells gather around the small vessels of the adventitia. {e}They release matrix degrading enzymes and signals, which spread inward. {f}The elastic sheets break up, and the wall weakens.",
+   "svg": "<svg viewBox=\"-60 130 1080 800\" xmlns=\"http://www.w3.org/2000/svg\">\n  <defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><ellipse cx=\"530\" cy=\"800\" rx=\"380\" ry=\"26\" fill=\"#25282D\" opacity=\".16\" filter=\"url(#soft)\"/>\n  <path d=\"M150 190 L910 190 L910 264 L150 264 Z\" fill=\"#F7DAD3\"/><ellipse cx=\"230\" cy=\"222\" rx=\"15\" ry=\"8\" fill=\"#D9584A\" stroke=\"#8C2B21\" stroke-width=\"2.5\"/><ellipse cx=\"360\" cy=\"240\" rx=\"15\" ry=\"8\" fill=\"#D9584A\" stroke=\"#8C2B21\" stroke-width=\"2.5\"/><ellipse cx=\"500\" cy=\"218\" rx=\"15\" ry=\"8\" fill=\"#D9584A\" stroke=\"#8C2B21\" stroke-width=\"2.5\"/><ellipse cx=\"640\" cy=\"242\" rx=\"15\" ry=\"8\" fill=\"#D9584A\" stroke=\"#8C2B21\" stroke-width=\"2.5\"/><ellipse cx=\"770\" cy=\"224\" rx=\"15\" ry=\"8\" fill=\"#D9584A\" stroke=\"#8C2B21\" stroke-width=\"2.5\"/><ellipse cx=\"860\" cy=\"244\" rx=\"15\" ry=\"8\" fill=\"#D9584A\" stroke=\"#8C2B21\" stroke-width=\"2.5\"/>\n  <g id=\"media\"><defs><radialGradient id=\"s4k1\" cx=\"0.3\" cy=\"0.25\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#F4C6BA\"/><stop offset=\".5\" stop-color=\"#E7A193\"/><stop offset=\"1\" stop-color=\"#C97868\"/></radialGradient></defs><path class=\"body\" d=\"M150 286 L910 286 L910 592 L150 592 Z\" fill=\"url(#s4k1)\" stroke=\"#A9574A\" stroke-width=\"0\" stroke-linejoin=\"round\"/></g><ellipse cx=\"210\" cy=\"344\" rx=\"17\" ry=\"6\" fill=\"#A9574A\" opacity=\".55\"/><ellipse cx=\"320\" cy=\"344\" rx=\"17\" ry=\"6\" fill=\"#A9574A\" opacity=\".55\"/><ellipse cx=\"430\" cy=\"344\" rx=\"17\" ry=\"6\" fill=\"#A9574A\" opacity=\".55\"/><ellipse cx=\"540\" cy=\"344\" rx=\"17\" ry=\"6\" fill=\"#A9574A\" opacity=\".55\"/><ellipse cx=\"650\" cy=\"344\" rx=\"17\" ry=\"6\" fill=\"#A9574A\" opacity=\".55\"/><ellipse cx=\"760\" cy=\"344\" rx=\"17\" ry=\"6\" fill=\"#A9574A\" opacity=\".55\"/><ellipse cx=\"870\" cy=\"344\" rx=\"17\" ry=\"6\" fill=\"#A9574A\" opacity=\".55\"/><ellipse cx=\"265\" cy=\"389\" rx=\"17\" ry=\"6\" fill=\"#A9574A\" opacity=\".55\"/><ellipse cx=\"375\" cy=\"389\" rx=\"17\" ry=\"6\" fill=\"#A9574A\" opacity=\".55\"/><ellipse cx=\"485\" cy=\"389\" rx=\"17\" ry=\"6\" fill=\"#A9574A\" opacity=\".55\"/><ellipse cx=\"595\" cy=\"389\" rx=\"17\" ry=\"6\" fill=\"#A9574A\" opacity=\".55\"/><ellipse cx=\"705\" cy=\"389\" rx=\"17\" ry=\"6\" fill=\"#A9574A\" opacity=\".55\"/><ellipse cx=\"815\" cy=\"389\" rx=\"17\" ry=\"6\" fill=\"#A9574A\" opacity=\".55\"/><ellipse cx=\"210\" cy=\"434\" rx=\"17\" ry=\"6\" fill=\"#A9574A\" opacity=\".55\"/><ellipse cx=\"320\" cy=\"434\" rx=\"17\" ry=\"6\" fill=\"#A9574A\" opacity=\".55\"/><ellipse cx=\"430\" cy=\"434\" rx=\"17\" ry=\"6\" fill=\"#A9574A\" opacity=\".55\"/><ellipse cx=\"540\" cy=\"434\" rx=\"17\" ry=\"6\" fill=\"#A9574A\" opacity=\".55\"/><ellipse cx=\"650\" cy=\"434\" rx=\"17\" ry=\"6\" fill=\"#A9574A\" opacity=\".55\"/><ellipse cx=\"760\" cy=\"434\" rx=\"17\" ry=\"6\" fill=\"#A9574A\" opacity=\".55\"/><ellipse cx=\"870\" cy=\"434\" rx=\"17\" ry=\"6\" fill=\"#A9574A\" opacity=\".55\"/><ellipse cx=\"265\" cy=\"479\" rx=\"17\" ry=\"6\" fill=\"#A9574A\" opacity=\".55\"/><ellipse cx=\"375\" cy=\"479\" rx=\"17\" ry=\"6\" fill=\"#A9574A\" opacity=\".55\"/><ellipse cx=\"485\" cy=\"479\" rx=\"17\" ry=\"6\" fill=\"#A9574A\" opacity=\".55\"/><ellipse cx=\"595\" cy=\"479\" rx=\"17\" ry=\"6\" fill=\"#A9574A\" opacity=\".55\"/><ellipse cx=\"705\" cy=\"479\" rx=\"17\" ry=\"6\" fill=\"#A9574A\" opacity=\".55\"/><ellipse cx=\"815\" cy=\"479\" rx=\"17\" ry=\"6\" fill=\"#A9574A\" opacity=\".55\"/><ellipse cx=\"210\" cy=\"524\" rx=\"17\" ry=\"6\" fill=\"#A9574A\" opacity=\".55\"/><ellipse cx=\"320\" cy=\"524\" rx=\"17\" ry=\"6\" fill=\"#A9574A\" opacity=\".55\"/><ellipse cx=\"430\" cy=\"524\" rx=\"17\" ry=\"6\" fill=\"#A9574A\" opacity=\".55\"/><ellipse cx=\"540\" cy=\"524\" rx=\"17\" ry=\"6\" fill=\"#A9574A\" opacity=\".55\"/><ellipse cx=\"650\" cy=\"524\" rx=\"17\" ry=\"6\" fill=\"#A9574A\" opacity=\".55\"/><ellipse cx=\"760\" cy=\"524\" rx=\"17\" ry=\"6\" fill=\"#A9574A\" opacity=\".55\"/><ellipse cx=\"870\" cy=\"524\" rx=\"17\" ry=\"6\" fill=\"#A9574A\" opacity=\".55\"/><ellipse cx=\"265\" cy=\"569\" rx=\"17\" ry=\"6\" fill=\"#A9574A\" opacity=\".55\"/><ellipse cx=\"375\" cy=\"569\" rx=\"17\" ry=\"6\" fill=\"#A9574A\" opacity=\".55\"/><ellipse cx=\"485\" cy=\"569\" rx=\"17\" ry=\"6\" fill=\"#A9574A\" opacity=\".55\"/><ellipse cx=\"595\" cy=\"569\" rx=\"17\" ry=\"6\" fill=\"#A9574A\" opacity=\".55\"/><ellipse cx=\"705\" cy=\"569\" rx=\"17\" ry=\"6\" fill=\"#A9574A\" opacity=\".55\"/><ellipse cx=\"815\" cy=\"569\" rx=\"17\" ry=\"6\" fill=\"#A9574A\" opacity=\".55\"/><g id=\"el\"><path d=\"M156 322 Q175 313 194 322 Q213 331 232 322 Q251 313 270 322 Q289 331 308 322 Q327 313 346 322 Q365 331 384 322 Q403 313 422 322 Q441 331 460 322 Q479 313 498 322 Q517 331 536 322 Q555 313 574 322 Q593 331 612 322 Q631 313 650 322 Q669 331 688 322 Q707 313 726 322 Q745 331 764 322 Q783 313 802 322 Q821 331 840 322 Q859 313 878 322 Q897 331 904 322\" fill=\"none\" stroke=\"#6E5212\" stroke-width=\"5.5\" stroke-linecap=\"round\" /><path d=\"M156 367 Q175 358 194 367 Q213 376 232 367 Q251 358 270 367 Q289 376 308 367 Q327 358 346 367 Q365 376 384 367 Q403 358 422 367 Q441 376 460 367 Q479 358 498 367 Q517 376 536 367 Q555 358 574 367 Q593 376 612 367 Q631 358 650 367 Q669 376 688 367 Q707 358 726 367 Q745 376 764 367 Q783 358 802 367 Q821 376 840 367 Q859 358 878 367 Q897 376 904 367\" fill=\"none\" stroke=\"#6E5212\" stroke-width=\"5.5\" stroke-linecap=\"round\" /><path d=\"M156 412 Q175 403 194 412 Q213 421 232 412 Q251 403 270 412 Q289 421 308 412 Q327 403 346 412 Q365 421 384 412 Q403 403 422 412 Q441 421 460 412 Q479 403 498 412 Q517 421 536 412 Q555 403 574 412 Q593 421 612 412 Q631 403 650 412 Q669 421 688 412 Q707 403 726 412 Q745 421 764 412 Q783 403 802 412 Q821 421 840 412 Q859 403 878 412 Q897 421 904 412\" fill=\"none\" stroke=\"#6E5212\" stroke-width=\"5.5\" stroke-linecap=\"round\" /><path d=\"M156 457 Q175 448 194 457 Q213 466 232 457 Q251 448 270 457 Q289 466 308 457 Q327 448 346 457 Q365 466 384 457 Q403 448 422 457 Q441 466 460 457 Q479 448 498 457 Q517 466 536 457 Q555 448 574 457 Q593 466 612 457 Q631 448 650 457 Q669 466 688 457 Q707 448 726 457 Q745 466 764 457 Q783 448 802 457 Q821 466 840 457 Q859 448 878 457 Q897 466 904 457\" fill=\"none\" stroke=\"#6E5212\" stroke-width=\"5.5\" stroke-linecap=\"round\" /><path d=\"M156 502 Q175 493 194 502 Q213 511 232 502 Q251 493 270 502 Q289 511 308 502 Q327 493 346 502 Q365 511 384 502 Q403 493 422 502 Q441 511 460 502 Q479 493 498 502 Q517 511 536 502 Q555 493 574 502 Q593 511 612 502 Q631 493 650 502 Q669 511 688 502 Q707 493 726 502 Q745 511 764 502 Q783 493 802 502 Q821 511 840 502 Q859 493 878 502 Q897 511 904 502\" fill=\"none\" stroke=\"#6E5212\" stroke-width=\"5.5\" stroke-linecap=\"round\" /><path d=\"M156 547 Q175 538 194 547 Q213 556 232 547 Q251 538 270 547 Q289 556 308 547 Q327 538 346 547 Q365 556 384 547 Q403 538 422 547 Q441 556 460 547 Q479 538 498 547 Q517 556 536 547 Q555 538 574 547 Q593 556 612 547 Q631 538 650 547 Q669 556 688 547 Q707 538 726 547 Q745 556 764 547 Q783 538 802 547 Q821 556 840 547 Q859 538 878 547 Q897 556 904 547\" fill=\"none\" stroke=\"#6E5212\" stroke-width=\"5.5\" stroke-linecap=\"round\" /></g><g id=\"elf\"><path d=\"M156 322 Q175 313 194 322 Q213 331 232 322 Q251 313 270 322 Q289 331 308 322 Q327 313 346 322 Q365 331 384 322 Q403 313 422 322 Q441 331 460 322 Q479 313 498 322 Q517 331 536 322 Q555 313 574 322 Q593 331 612 322 Q631 313 650 322 Q669 331 688 322 Q707 313 726 322 Q745 331 764 322 Q783 313 802 322 Q821 331 840 322 Q859 313 878 322 Q897 331 904 322\" fill=\"none\" stroke=\"#6E5212\" stroke-width=\"5.5\" stroke-linecap=\"round\" stroke-dasharray=\"26 30\"/><path d=\"M156 367 Q175 358 194 367 Q213 376 232 367 Q251 358 270 367 Q289 376 308 367 Q327 358 346 367 Q365 376 384 367 Q403 358 422 367 Q441 376 460 367 Q479 358 498 367 Q517 376 536 367 Q555 358 574 367 Q593 376 612 367 Q631 358 650 367 Q669 376 688 367 Q707 358 726 367 Q745 376 764 367 Q783 358 802 367 Q821 376 840 367 Q859 358 878 367 Q897 376 904 367\" fill=\"none\" stroke=\"#6E5212\" stroke-width=\"5.5\" stroke-linecap=\"round\" stroke-dasharray=\"26 30\"/><path d=\"M156 412 Q175 403 194 412 Q213 421 232 412 Q251 403 270 412 Q289 421 308 412 Q327 403 346 412 Q365 421 384 412 Q403 403 422 412 Q441 421 460 412 Q479 403 498 412 Q517 421 536 412 Q555 403 574 412 Q593 421 612 412 Q631 403 650 412 Q669 421 688 412 Q707 403 726 412 Q745 421 764 412 Q783 403 802 412 Q821 421 840 412 Q859 403 878 412 Q897 421 904 412\" fill=\"none\" stroke=\"#6E5212\" stroke-width=\"5.5\" stroke-linecap=\"round\" stroke-dasharray=\"26 30\"/><path d=\"M156 457 Q175 448 194 457 Q213 466 232 457 Q251 448 270 457 Q289 466 308 457 Q327 448 346 457 Q365 466 384 457 Q403 448 422 457 Q441 466 460 457 Q479 448 498 457 Q517 466 536 457 Q555 448 574 457 Q593 466 612 457 Q631 448 650 457 Q669 466 688 457 Q707 448 726 457 Q745 466 764 457 Q783 448 802 457 Q821 466 840 457 Q859 448 878 457 Q897 466 904 457\" fill=\"none\" stroke=\"#6E5212\" stroke-width=\"5.5\" stroke-linecap=\"round\" stroke-dasharray=\"26 30\"/><path d=\"M156 502 Q175 493 194 502 Q213 511 232 502 Q251 493 270 502 Q289 511 308 502 Q327 493 346 502 Q365 511 384 502 Q403 493 422 502 Q441 511 460 502 Q479 493 498 502 Q517 511 536 502 Q555 493 574 502 Q593 511 612 502 Q631 493 650 502 Q669 511 688 502 Q707 493 726 502 Q745 511 764 502 Q783 493 802 502 Q821 511 840 502 Q859 493 878 502 Q897 511 904 502\" fill=\"none\" stroke=\"#6E5212\" stroke-width=\"5.5\" stroke-linecap=\"round\" stroke-dasharray=\"26 30\"/><path d=\"M156 547 Q175 538 194 547 Q213 556 232 547 Q251 538 270 547 Q289 556 308 547 Q327 538 346 547 Q365 556 384 547 Q403 538 422 547 Q441 556 460 547 Q479 538 498 547 Q517 556 536 547 Q555 538 574 547 Q593 556 612 547 Q631 538 650 547 Q669 556 688 547 Q707 538 726 547 Q745 556 764 547 Q783 538 802 547 Q821 556 840 547 Q859 538 878 547 Q897 556 904 547\" fill=\"none\" stroke=\"#6E5212\" stroke-width=\"5.5\" stroke-linecap=\"round\" stroke-dasharray=\"26 30\"/></g>\n  <g id=\"adv\"><defs><radialGradient id=\"s4k2\" cx=\"0.3\" cy=\"0.25\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#F8F0DC\"/><stop offset=\".5\" stop-color=\"#EDE1C6\"/><stop offset=\"1\" stop-color=\"#D5C49B\"/></radialGradient></defs><path class=\"body\" d=\"M150 592 L910 592 L910 772 L150 772 Z\" fill=\"url(#s4k2)\" stroke=\"#A8935F\" stroke-width=\"0\" stroke-linejoin=\"round\"/></g><path d=\"M156 628 Q194 622 232 628 Q270 634 308 628 Q346 622 384 628 Q422 634 460 628 Q498 622 536 628 Q574 634 612 628 Q650 622 688 628 Q726 634 764 628 Q802 622 840 628 Q878 634 904 628\" fill=\"none\" stroke=\"#C9B67E\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M156 742 Q194 736 232 742 Q270 748 308 742 Q346 736 384 742 Q422 748 460 742 Q498 736 536 742 Q574 748 612 742 Q650 736 688 742 Q726 748 764 742 Q802 736 840 742 Q878 748 904 742\" fill=\"none\" stroke=\"#C9B67E\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"300\" cy=\"684\" r=\"19\" fill=\"#D9584A\" stroke=\"#8C2B21\" stroke-width=\"3.5\"/><circle cx=\"300\" cy=\"684\" r=\"9\" fill=\"#6E1D16\"/><circle cx=\"566\" cy=\"704\" r=\"19\" fill=\"#D9584A\" stroke=\"#8C2B21\" stroke-width=\"3.5\"/><circle cx=\"566\" cy=\"704\" r=\"9\" fill=\"#6E1D16\"/><circle cx=\"792\" cy=\"676\" r=\"19\" fill=\"#D9584A\" stroke=\"#8C2B21\" stroke-width=\"3.5\"/><circle cx=\"792\" cy=\"676\" r=\"9\" fill=\"#6E1D16\"/><g id=\"inf\"><circle cx=\"260\" cy=\"666\" r=\"11\" fill=\"#B07A9E\" stroke=\"#4C2C44\" stroke-width=\"3\"/><circle cx=\"336\" cy=\"658\" r=\"11\" fill=\"#B07A9E\" stroke=\"#4C2C44\" stroke-width=\"3\"/><circle cx=\"344\" cy=\"706\" r=\"11\" fill=\"#B07A9E\" stroke=\"#4C2C44\" stroke-width=\"3\"/><circle cx=\"266\" cy=\"714\" r=\"11\" fill=\"#B07A9E\" stroke=\"#4C2C44\" stroke-width=\"3\"/><circle cx=\"526\" cy=\"686\" r=\"11\" fill=\"#B07A9E\" stroke=\"#4C2C44\" stroke-width=\"3\"/><circle cx=\"602\" cy=\"678\" r=\"11\" fill=\"#B07A9E\" stroke=\"#4C2C44\" stroke-width=\"3\"/><circle cx=\"610\" cy=\"726\" r=\"11\" fill=\"#B07A9E\" stroke=\"#4C2C44\" stroke-width=\"3\"/><circle cx=\"532\" cy=\"734\" r=\"11\" fill=\"#B07A9E\" stroke=\"#4C2C44\" stroke-width=\"3\"/><circle cx=\"752\" cy=\"658\" r=\"11\" fill=\"#B07A9E\" stroke=\"#4C2C44\" stroke-width=\"3\"/><circle cx=\"828\" cy=\"650\" r=\"11\" fill=\"#B07A9E\" stroke=\"#4C2C44\" stroke-width=\"3\"/><circle cx=\"836\" cy=\"698\" r=\"11\" fill=\"#B07A9E\" stroke=\"#4C2C44\" stroke-width=\"3\"/><circle cx=\"758\" cy=\"706\" r=\"11\" fill=\"#B07A9E\" stroke=\"#4C2C44\" stroke-width=\"3\"/></g>\n  <path id=\"intima\" d=\"M150 264 L910 264 L910 286 L150 286 Z\" fill=\"#FBF6EA\" stroke=\"#A8935F\" stroke-width=\"2.5\"/>\n  <path d=\"M150 190 L910 190 L910 772 L150 772 Z\" fill=\"none\" stroke=\"#7C3A30\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M150 592 L910 592\" stroke=\"#7C3A30\" stroke-width=\"3\"/>\n  <path id=\"e1\" fill=\"none\" stroke=\"none\" d=\"M300 664 C280 600 330 520 300 420\"/><path id=\"e2\" fill=\"none\" stroke=\"none\" d=\"M566 684 C590 610 540 520 570 400\"/><path id=\"e3\" fill=\"none\" stroke=\"none\" d=\"M792 656 C770 590 820 510 790 430\"/>\n  <text class=\"mono\" x=\"130\" y=\"236\" text-anchor=\"end\">LUMEN</text>\n  <g id=\"l-i\"><text class=\"s\" x=\"130\" y=\"284\" text-anchor=\"end\">intima</text></g>\n  <g id=\"l-m\"><text class=\"s\" x=\"130\" y=\"430\" text-anchor=\"end\">media:</text><text class=\"s\" x=\"130\" y=\"462\" text-anchor=\"end\">elastic sheets</text></g>\n  <g id=\"l-a\"><text class=\"s\" x=\"130\" y=\"676\" text-anchor=\"end\">adventitia,</text><text class=\"s\" x=\"130\" y=\"708\" text-anchor=\"end\">small vessels</text></g>\n  <g id=\"l-b\"><text class=\"big\" x=\"530\" y=\"850\" text-anchor=\"middle\">Long blamed on the media alone</text></g>\n  <g id=\"l-x\"><text class=\"bad big\" x=\"530\" y=\"850\" text-anchor=\"middle\">The adventitia joins in</text><text class=\"s\" x=\"530\" y=\"892\" text-anchor=\"middle\">inflammation, enzymes and signals from the outer coat</text></g>\n</svg>\n",
+   "hidden": [
+    "#elf",
+    "#inf",
+    "#l-i",
+    "#l-m",
+    "#l-a",
+    "#l-b",
+    "#l-x"
+   ],
+   "steps": [
+    {
+     "cue": "i",
+     "do": "show",
+     "target": "#inf",
+     "stagger": 0.08,
+     "pop": true,
+     "note": "Inflammation around the vasa vasorum of the adventitia."
+    },
+    {
+     "do": "show",
+     "target": "#l-a",
+     "dur": 0.2
+    },
+    {
+     "cue": "e",
+     "do": "flow",
+     "path": "#e1",
+     "until": "f",
+     "count": 5,
+     "dur": 1.8,
+     "color": "#E8782A",
+     "r": 7,
+     "note": "Matrix-degrading enzymes and signalling spread into the media."
+    },
+    {
+     "cue": "e",
+     "do": "flow",
+     "path": "#e2",
+     "at": 0.2,
+     "until": "f",
+     "count": 5,
+     "dur": 1.8,
+     "color": "#E8782A",
+     "r": 7
+    },
+    {
+     "cue": "e",
+     "do": "flow",
+     "path": "#e3",
+     "at": 0.4,
+     "until": "f",
+     "count": 5,
+     "dur": 1.8,
+     "color": "#E8782A",
+     "r": 7
+    },
+    {
+     "cue": "f",
+     "do": "hide",
+     "target": "#el",
+     "dur": 1.0,
+     "note": "The elastic lamellae fragment and the wall weakens."
+    },
+    {
+     "do": "show",
+     "target": "#elf",
+     "dur": 1.0
+    },
+    {
+     "do": "show",
+     "target": "#l-x",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{a}Marfan syndrome is a deficiency of fibrillin one, not two. {b}Vascular Ehlers Danlos is a defect of type three collagen. {d}And excess TGF beta increases collagen synthesis and remodelling.",
+   "items": [
+    {
+     "cue": "a",
+     "option": 0,
+     "why": "Marfan: **fibrillin-1**"
+    },
+    {
+     "cue": "b",
+     "option": 1,
+     "why": "Vascular Ehlers-Danlos: **type III** collagen"
+    },
+    {
+     "cue": "d",
+     "option": 3,
+     "why": "TGF-β **increases** collagen synthesis"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}An aneurysm is not a failure of the media alone. {answer}Molecular events in the adventitia may have a role in aneurysm formation.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Inflammation and enzymes **from the outer coat**"
+    }
+   ],
+   "answer": "E · **The adventitia takes part**"
+  }
+ ],
+ "look": "plate"
+}

@@ -1,8 +1,26 @@
 # Where the work stands
 
-Updated 2026-12-03 (Animations: the second fifty in a new look, 10 published, see the first section; the first fifty written and published; before that, 2026-11-26: pictures-first production line; a style and quotation source per hundred lessons; SESAT 13 pictures checked; SESATS 12 prompts 1-100 with 100 new symbols). Whoever works on YouTop next: read `CLAUDE.md`, then this, then
+Updated 2026-12-03 (Animations: thirty more with a better drawing kit, 130 in all, see the first section; the second fifty in the plate look; the first fifty written and published; before that, 2026-11-26: pictures-first production line; a style and quotation source per hundred lessons; SESAT 13 pictures checked; SESATS 12 prompts 1-100 with 100 new symbols). Whoever works on YouTop next: read `CLAUDE.md`, then this, then
 `docs/content-guide.md` and the `youtop-lessons` skill. Rewrite this file whenever the state changes (it replaces the
 `status-<n>.txt` files in the Drive folder "YouTop private", which stop at 7).
+
+## ANIMATIONS, THIRTY MORE WITH BETTER DRAWINGS (the owner, 2026-12-03): done and published
+
+The owner, after the second fifty: «اكمل واجعل الرسم افضل في القادم. اصنع ٣٠». One agent, alone.
+
+- **The thirty**: every published Johns Hopkins lesson after `jh-q0328` that had no Animation (27: `jh-q0329`, 330, 331, 333,
+  334, 337, 338, 339, 340, 342, 343, 347, 351, 352, 354, 360, 361, 363, 364, 369, 373, 375, 377, 383, 385, 386, 387; the
+  published book ends at 387) and then the first three of the book (`jh-q0001`, 2, 3). **Johns Hopkins now has 130 lessons
+  with an Animation: `jh-q0001` to `0003` and `jh-q0151` to `0387`.** The next ones without: `jh-q0004` to `jh-q0150`.
+- **The drawing was made better, as asked.** `src/atlas.py` now draws with volume instead of flat colour: vessels are lit
+  cylinders (`tube`), cut ends show a lumen (`cut`), organs are shaded with a light from the upper left (`vol`), and there is a
+  whole heart seen from the front with coronaries (`ext`), an aortic root in two views (`root`, `root_top`), an aortic arch
+  with a coarctation (`coarct`), a hypoplastic left heart (`heart("hlhs")`) and a figure (`person`). All are listed in
+  `docs/animation-guide.md`, "Drawings that look professional". Use this kit for every coming Animation; the owner has now
+  twice asked for better drawing, so a scene made of boxes and text is not acceptable where anatomy can be drawn.
+- The same drawing may be used in two scenes of one film: `sb.save()` gives each scene its own mask and gradient ids
+  (before that, hiding a part in the first scene made the same part invisible in the second).
+- Needs app 2.9.2 or newer, like the second fifty (nothing in the app changed for these thirty).
 
 ## ANIMATIONS, THE SECOND FIFTY (the owner, 2026-12-03): done and published
 

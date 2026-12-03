@@ -1,0 +1,139 @@
+{
+ "id": "jh-q0375",
+ "topic": "Coarctation of the aorta",
+ "source": "Johns Hopkins · Q79.1",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which is not associated with coarctation of the aorta?",
+   "text": "Which is **not associated** with **coarctation of the aorta?**"
+  },
+  {
+   "type": "answer",
+   "say": "The answer is {reveal}C. {state}A partial atrioventricular septal defect is not associated with coarctation.",
+   "options": [
+    "VSD",
+    "Bicuspid aortic valve",
+    "Partial atrioventricular septal defect",
+    "Taussig-Bing anomaly",
+    "Shone complex"
+   ],
+   "correct": 2,
+   "statement": "**Partial AV septal defect** is not an associate."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "An arch starved of flow",
+   "say": "{f}Before birth, little blood passes through the left heart and the arch. {d}Most reaches the descending aorta through the duct. {i}Any lesion that cuts the flow through the left heart still further leaves the isthmus narrow: {c}a coarctation, just opposite the duct.",
+   "svg": "<svg viewBox=\"-60 40 1080 880\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><g id=\"neck\"><path d=\"M430 262 L410 110 M540 236 L540 90 M650 262 L676 116\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"46\"/><mask id=\"s3k1\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M430 262 L410 110 M540 236 L540 90 M650 262 L676 116\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"40\"/></mask><g mask=\"url(#s3k1)\"><path class=\"dk\" d=\"M430 262 L410 110 M540 236 L540 90 M650 262 L676 116\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"40\"/><path class=\"body\" d=\"M430 262 L410 110 M540 236 L540 90 M650 262 L676 116\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"32.0\" transform=\"translate(-2.8 -3.2)\"/><path class=\"hi\" d=\"M430 262 L410 110 M540 236 L540 90 M650 262 L676 116\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"12.0\" transform=\"translate(-6.0 -6.8)\" opacity=\".85\"/></g></g><g transform=\"rotate(82 410 110)\"><ellipse cx=\"410\" cy=\"110\" rx=\"8.0\" ry=\"21.5\" fill=\"#F08A7B\" stroke=\"#8C2B21\" stroke-width=\"3\"/><ellipse cx=\"410\" cy=\"110\" rx=\"5.2\" ry=\"14.4\" fill=\"#6E1D16\"/></g><g transform=\"rotate(90 540 90)\"><ellipse cx=\"540\" cy=\"90\" rx=\"8.0\" ry=\"21.5\" fill=\"#F08A7B\" stroke=\"#8C2B21\" stroke-width=\"3\"/><ellipse cx=\"540\" cy=\"90\" rx=\"5.2\" ry=\"14.4\" fill=\"#6E1D16\"/></g><g transform=\"rotate(100 676 116)\"><ellipse cx=\"676\" cy=\"116\" rx=\"8.0\" ry=\"21.5\" fill=\"#F08A7B\" stroke=\"#8C2B21\" stroke-width=\"3\"/><ellipse cx=\"676\" cy=\"116\" rx=\"5.2\" ry=\"14.4\" fill=\"#6E1D16\"/></g><g id=\"ao\"><path d=\"M300 900 C290 640 300 400 420 300 C520 230 660 250 710 340 C750 420 740 600 740 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"98\"/><mask id=\"s3k2\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M300 900 C290 640 300 400 420 300 C520 230 660 250 710 340 C750 420 740 600 740 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"92\"/></mask><g mask=\"url(#s3k2)\"><path class=\"dk\" d=\"M300 900 C290 640 300 400 420 300 C520 230 660 250 710 340 C750 420 740 600 740 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"92\"/><path class=\"body\" d=\"M300 900 C290 640 300 400 420 300 C520 230 660 250 710 340 C750 420 740 600 740 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"73.6\" transform=\"translate(-6.4 -7.4)\"/><path class=\"hi\" d=\"M300 900 C290 640 300 400 420 300 C520 230 660 250 710 340 C750 420 740 600 740 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"27.6\" transform=\"translate(-13.8 -15.6)\" opacity=\".85\"/></g></g><g id=\"co\"><path d=\"M799 392 L777 392 C756 438 750 460 750 480 C750 500 762 522 789 568 L799 568 Z\" fill=\"#F3F0EA\"/><path d=\"M777 392 C756 438 750 460 750 480 C750 500 762 522 789 568\" fill=\"none\" stroke=\"#8C2B21\" stroke-width=\"4\"/><path d=\"M679 416 L682 416 C704 448 714 464 714 480 C714 496 708 512 691 544 L679 544 Z\" fill=\"#F3F0EA\"/><path d=\"M682 416 C704 448 714 464 714 480 C714 496 708 512 691 544\" fill=\"none\" stroke=\"#8C2B21\" stroke-width=\"4\"/></g><g id=\"duct\"><path d=\"M616 606 C650 574 688 534 714 494\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#6B4160\" stroke-width=\"36\"/><mask id=\"s3k3\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M616 606 C650 574 688 534 714 494\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"30\"/></mask><g mask=\"url(#s3k3)\"><path class=\"dk\" d=\"M616 606 C650 574 688 534 714 494\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8E5C80\" stroke-width=\"30\"/><path class=\"body\" d=\"M616 606 C650 574 688 534 714 494\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B07A9E\" stroke-width=\"24.0\" transform=\"translate(-2.1 -2.4)\"/><path class=\"hi\" d=\"M616 606 C650 574 688 534 714 494\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#C9A0C4\" stroke-width=\"9.0\" transform=\"translate(-4.5 -5.1)\" opacity=\".85\"/></g></g><g transform=\"rotate(-44 616 606)\"><ellipse cx=\"616\" cy=\"606\" rx=\"6.0\" ry=\"16.5\" fill=\"#C9A0C4\" stroke=\"#6B4160\" stroke-width=\"3\"/><ellipse cx=\"616\" cy=\"606\" rx=\"3.9\" ry=\"10.8\" fill=\"#4C2C44\"/></g>\n  <path id=\"fa\" fill=\"none\" stroke=\"none\" d=\"M300 900 C290 640 300 400 420 300 C520 230 660 250 710 340 C750 420 740 600 740 900\"/><path id=\"fd\" fill=\"none\" stroke=\"none\" d=\"M616 606 C650 574 682 534 712 500 C744 540 740 700 740 890\"/>\n  <g id=\"l-f\"><path class=\"lead\" d=\"M254 420 L196 420\"/><circle class=\"dot\" cx=\"196\" cy=\"420\" r=\"5\"/><text class=\"s\" x=\"-46\" y=\"380\">before birth,</text><text class=\"s\" x=\"-46\" y=\"412\">little flow</text><text class=\"s\" x=\"-46\" y=\"444\">takes this road</text></g>\n  <g id=\"l-d\"><path class=\"lead\" d=\"M624 616 L560 690\"/><circle class=\"dot\" cx=\"560\" cy=\"690\" r=\"5\"/><text class=\"s\" x=\"380\" y=\"730\">the duct carries</text><text class=\"s\" x=\"380\" y=\"762\">most of the flow</text></g>\n  <g id=\"l-i\"><path class=\"lead\" d=\"M790 400 L840 350\"/><circle class=\"dot\" cx=\"840\" cy=\"350\" r=\"5\"/><text class=\"s\" x=\"812\" y=\"290\">the isthmus</text><text class=\"s\" x=\"812\" y=\"322\">stays narrow</text></g>\n  <g id=\"l-c\"><text class=\"bad big\" x=\"-46\" y=\"700\">Coarctation</text><text class=\"s\" x=\"-46\" y=\"740\">just opposite</text><text class=\"s\" x=\"-46\" y=\"772\">the duct</text></g>\n</svg>\n",
+   "hidden": [
+    "#co",
+    "#l-f",
+    "#l-d",
+    "#l-i",
+    "#l-c"
+   ],
+   "steps": [
+    {
+     "cue": "f",
+     "do": "flow",
+     "path": "#fa",
+     "until": "i",
+     "count": 2,
+     "dur": 4.0,
+     "color": "#7A1810",
+     "r": 7,
+     "note": "Fetal circulation: little flow through the left heart and the aortic arch."
+    },
+    {
+     "do": "show",
+     "target": "#l-f",
+     "at": 0.4
+    },
+    {
+     "cue": "d",
+     "do": "flow",
+     "path": "#fd",
+     "until": "i",
+     "count": 7,
+     "dur": 2.2,
+     "color": "#4C2C44",
+     "r": 8,
+     "note": "Most of the flow to the descending aorta comes through the ductus."
+    },
+    {
+     "do": "show",
+     "target": "#l-d",
+     "at": 0.4
+    },
+    {
+     "cue": "i",
+     "do": "show",
+     "target": "#l-i",
+     "note": "Reduced flow through the left heart: a narrow isthmus."
+    },
+    {
+     "do": "hide",
+     "target": "#l-f",
+     "dur": 0.3
+    },
+    {
+     "cue": "c",
+     "do": "show",
+     "target": "#co",
+     "dur": 0.9,
+     "note": "Coarctation: a narrowing opposite the ductus."
+    },
+    {
+     "do": "hide",
+     "target": "#l-i",
+     "dur": 0.3
+    },
+    {
+     "do": "show",
+     "target": "#l-c",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "say": "{a}So coarctation travels with a bicuspid aortic valve, its most frequent partner. {b}With a ventricular septal defect. {c}With the Taussig Bing heart, and Shone complex, a chain of left sided obstructions. {d}And with Turner syndrome.",
+   "title": "The company it keeps",
+   "items": [
+    {
+     "cue": "a",
+     "text": "**Bicuspid aortic valve:** the most frequent"
+    },
+    {
+     "cue": "b",
+     "text": "**Ventricular septal defect**"
+    },
+    {
+     "cue": "c",
+     "text": "**Taussig-Bing** anomaly, **Shone** complex"
+    },
+    {
+     "cue": "d",
+     "text": "**Turner** syndrome"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Coarctation keeps company with lesions that starve the left heart and arch of flow. {answer}A partial atrioventricular septal defect is not one of them.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Less flow before birth, **a narrow isthmus**"
+    }
+   ],
+   "answer": "C · **Partial AVSD: not associated**"
+  }
+ ],
+ "look": "plate"
+}

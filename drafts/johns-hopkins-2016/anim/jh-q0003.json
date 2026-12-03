@@ -1,0 +1,147 @@
+{
+ "id": "jh-q0003",
+ "topic": "Preoperative assessment",
+ "source": "Johns Hopkins · Q1.3",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which is correct regarding cardiac assessment of the thoracic surgical patient?",
+   "text": "Which is correct regarding **cardiac assessment** of the thoracic surgical patient?"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}E. {state}A patient who cannot climb more than two flights of stairs should have a formal cardiology evaluation.",
+   "options": [
+    "Cardiac complications are an uncommon cause of complications after surgery",
+    "Patients with stable congestive heart failure do not require additional testing",
+    "Cardiac catheterization is the initial screening modality",
+    "Diabetes is not a risk factor for cardiac complications",
+    "Cannot climb more than two flights of stairs: needs formal cardiology evaluation"
+   ],
+   "correct": 4,
+   "statement": "Cannot climb **two flights:** formal **cardiology evaluation.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "The staircase test",
+   "say": "{c}Stair climbing is a simple screen of the heart and the lungs together. {o}One flight, {t}then a second. {s}A patient who cannot climb more than two flights should have a formal cardiology evaluation.",
+   "svg": "<svg viewBox=\"0 120 1000 800\" xmlns=\"http://www.w3.org/2000/svg\">\n  <defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><g id=\"st\"><defs><radialGradient id=\"s3k1\" cx=\"0.2\" cy=\"0.1\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#FBF6EA\"/><stop offset=\".5\" stop-color=\"#EFE6D2\"/><stop offset=\"1\" stop-color=\"#D8CBB0\"/></radialGradient></defs><path class=\"body\" d=\"M60 800 L120 800 L120 764 L170 764 L170 728 L220 728 L220 692 L270 692 L270 656 L320 656 L320 620 L370 620 L370 584 L420 584 L540 584 L540 548 L590 548 L590 512 L640 512 L640 476 L690 476 L690 440 L740 440 L740 404 L790 404 L790 368 L840 368 L960 368 L960 840 L60 840 Z\" fill=\"url(#s3k1)\" stroke=\"#A39679\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/></g><path d=\"M120 800 L120 764 L170 764 L170 728 L220 728 L220 692 L270 692 L270 656 L320 656 L320 620 L370 620 L370 584 L420 584 L540 584 L540 548 L590 548 L590 512 L640 512 L640 476 L690 476 L690 440 L740 440 L740 404 L790 404 L790 368 L840 368 L960 368\" fill=\"none\" stroke=\"#fff\" stroke-width=\"5\" opacity=\".6\" transform=\"translate(0 4)\"/>\n  <text class=\"mono\" x=\"270\" y=\"890\" text-anchor=\"middle\">FIRST FLIGHT</text><text class=\"mono\" x=\"690\" y=\"890\" text-anchor=\"middle\">SECOND FLIGHT</text>\n  <g id=\"walker\"><g transform=\"translate(90 800) scale(0.728)\"><path d=\"M-13 -92 L-17 -8 M13 -92 L19 -8\" stroke=\"#2A2F3A\" stroke-width=\"26\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-13 -92 L-17 -8 M13 -92 L19 -8\" stroke=\"#4A5266\" stroke-width=\"20\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-32 -4 L-10 -4 M12 -4 L36 -4\" stroke=\"#25282D\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M-34 -148 L-44 -92 M34 -148 L46 -96\" stroke=\"#3F4D94\" stroke-width=\"20\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-34 -148 L-44 -92 M34 -148 L46 -96\" stroke=\"#7F92D6\" stroke-width=\"14\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-32 -152 C-32 -170 32 -170 32 -152 L27 -84 C27 -74 -27 -74 -27 -84 Z\" fill=\"#7F92D6\" stroke=\"#3F4D94\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><path d=\"M-20 -156 C-22 -130 -20 -104 -16 -86\" fill=\"none\" stroke=\"#AEBBEC\" stroke-width=\"8\" stroke-linecap=\"round\" opacity=\".8\"/><circle cx=\"0\" cy=\"-186\" r=\"23\" fill=\"#EBC9A8\" stroke=\"#A8805A\" stroke-width=\"3.5\"/><circle cx=\"-7\" cy=\"-193\" r=\"7\" fill=\"#fff\" opacity=\".4\"/></g></g>\n  <g id=\"hb\"><path d=\"M900 142 C882 114 844 142 900 188 C956 142 918 114 900 142 Z\" fill=\"#D63C20\" stroke=\"#8C2B21\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/></g>\n  <g id=\"l-o\"><text class=\"big\" x=\"60\" y=\"250\">One flight...</text></g>\n  <g id=\"l-t\"><text class=\"big\" x=\"60\" y=\"250\">...then a second</text></g>\n  <g id=\"l-s\"><text class=\"bad big\" x=\"60\" y=\"250\">Cannot go further?</text><text class=\"good\" x=\"60\" y=\"300\">Formal cardiology</text><text class=\"good\" x=\"60\" y=\"338\">evaluation</text></g>\n</svg>\n",
+   "hidden": [
+    "#hb",
+    "#l-o",
+    "#l-t",
+    "#l-s"
+   ],
+   "steps": [
+    {
+     "cue": "c",
+     "do": "pulse",
+     "target": "#walker",
+     "note": "Stair climbing: a simple test of cardiopulmonary reserve."
+    },
+    {
+     "cue": "o",
+     "do": "to",
+     "target": "#walker",
+     "dur": 2.0,
+     "ease": "none",
+     "note": "The first flight.",
+     "to": {
+      "x": 390,
+      "y": -216
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-o",
+     "at": 0.2
+    },
+    {
+     "cue": "t",
+     "do": "hide",
+     "target": "#l-o",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#l-t"
+    },
+    {
+     "do": "to",
+     "target": "#walker",
+     "dur": 2.2,
+     "ease": "none",
+     "note": "The second flight.",
+     "to": {
+      "x": 790,
+      "y": -432
+     }
+    },
+    {
+     "cue": "s",
+     "do": "hide",
+     "target": "#l-t",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#l-s",
+     "note": "Unable to climb more than two flights: formal cardiology evaluation."
+    },
+    {
+     "do": "show",
+     "target": "#hb",
+     "pop": true
+    },
+    {
+     "do": "to",
+     "target": "#hb",
+     "at": 0.4,
+     "repeat": 7,
+     "yoyo": true,
+     "dur": 0.28,
+     "to": {
+      "scale": 1.25,
+      "transformOrigin": "50% 50%"
+     }
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "say": "{a}Cardiac complications are among the commonest serious complications after thoracic surgery. {b}Diabetes and heart failure are risk factors that call for further testing. {c}And the first tests are noninvasive: catheterization is not the initial screen.",
+   "title": "Why the heart is checked",
+   "items": [
+    {
+     "cue": "a",
+     "text": "Cardiac complications are **common**",
+     "icon": "alert"
+    },
+    {
+     "cue": "b",
+     "text": "**Diabetes,** **heart failure:** test further"
+    },
+    {
+     "cue": "c",
+     "text": "First tests are **noninvasive**"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Two flights of stairs screen the heart before a lung resection. {answer}A patient who cannot climb more than two flights needs a formal cardiology evaluation.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Risk factors: **diabetes,** heart failure"
+    }
+   ],
+   "answer": "E · **Two flights, or a cardiology evaluation**"
+  }
+ ],
+ "look": "plate"
+}
