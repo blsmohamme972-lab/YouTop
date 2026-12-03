@@ -1,0 +1,187 @@
+{
+ "id": "jh-q0230",
+ "topic": "Septal myectomy",
+ "source": "Johns Hopkins · Q46.5",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which of these is a result of surgery for hypertrophic cardiomyopathy?",
+   "text": "**Results after surgery for HCM** include:"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}C: relief of symptoms in over 90 percent of patients. {state}Myectomy relieves symptoms in more than nine patients in ten.",
+   "options": [
+    "Operative mortality of 5 percent",
+    "Heart block and pacemaker incidence of 5 percent",
+    "Relief of symptoms in over 90 percent of patients",
+    "Long-term survival below the general population",
+    "Higher incidence of new bundle branch block compared with septal alcohol ablation"
+   ],
+   "correct": 2,
+   "statement": "Surgical myectomy relieves symptoms in **over 90%** of patients."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "figure",
+   "say": "{cut}The surgeon removes the bulging septal muscle, {aft}and afterwards the outflow jet runs free of the mitral leaflet.",
+   "title": "What the operation changes",
+   "image": "lib:images/bojar-perioperative-cardiac/fig-1.21.jpg",
+   "cite": "Bojar, Manual of Perioperative Care in Adult Cardiac Surgery, Fig. 1.21",
+   "marks": [
+    {
+     "cue": "cut",
+     "kind": "ring",
+     "x": 0.33,
+     "y": 0.2,
+     "r": 0.1,
+     "label": "Muscle to be removed",
+     "tone": "hl",
+     "side": "bottom"
+    },
+    {
+     "cue": "aft",
+     "kind": "ring",
+     "x": 0.79,
+     "y": 0.75,
+     "r": 0.1,
+     "label": "After: a free outflow",
+     "tone": "good",
+     "side": "top"
+    }
+   ]
+  },
+  {
+   "type": "draw",
+   "title": "Which bundle pays",
+   "say": "{his}The left bundle runs down the left side of the septum, the right bundle down the right. {myo}Myectomy carves the left side: new left bundle branch block is common. {alc}Alcohol ablation infarcts the basal septum and takes the right bundle: more complete block, more pacemakers.",
+   "svg": "<svg viewBox=\"40 40 820 650\" xmlns=\"http://www.w3.org/2000/svg\">\n  <text class=\"hl\" x=\"240\" y=\"84\" text-anchor=\"middle\">Myectomy</text>\n  <text class=\"hl\" x=\"660\" y=\"84\" text-anchor=\"middle\">Alcohol ablation</text>\n  \n  <rect x=\"180\" y=\"150\" width=\"120\" height=\"420\" rx=\"16\" class=\"muscle\"/>\n  <text class=\"mono\" x=\"136\" y=\"372\" text-anchor=\"middle\">LV</text><text class=\"mono\" x=\"344\" y=\"372\" text-anchor=\"middle\">RV</text>\n  <path id=\"lb-m\" d=\"M240 132 C210 160 196 230 196 548 M240 132 C224 180 218 270 218 548\" fill=\"none\" stroke=\"#FFD166\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n  <path id=\"rb-m\" d=\"M240 132 C270 160 284 230 284 548\" fill=\"none\" stroke=\"#FFD166\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n  <circle cx=\"240\" cy=\"128\" r=\"15\" fill=\"#FFD166\" stroke=\"#0C0B0A\" stroke-width=\"3\"/>\n  <path id=\"fl-m\" d=\"M240 132 C210 160 196 230 196 548\" fill=\"none\"/>\n  <path id=\"fr-m\" d=\"M240 132 C270 160 284 230 284 548\" fill=\"none\"/>\n  \n  <rect x=\"600\" y=\"150\" width=\"120\" height=\"420\" rx=\"16\" class=\"muscle\"/>\n  <text class=\"mono\" x=\"556\" y=\"372\" text-anchor=\"middle\">LV</text><text class=\"mono\" x=\"764\" y=\"372\" text-anchor=\"middle\">RV</text>\n  <path id=\"lb-a\" d=\"M660 132 C630 160 616 230 616 548 M660 132 C644 180 638 270 638 548\" fill=\"none\" stroke=\"#FFD166\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n  <path id=\"rb-a\" d=\"M660 132 C690 160 704 230 704 548\" fill=\"none\" stroke=\"#FFD166\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n  <circle cx=\"660\" cy=\"128\" r=\"15\" fill=\"#FFD166\" stroke=\"#0C0B0A\" stroke-width=\"3\"/>\n  <path id=\"fl-a\" d=\"M660 132 C630 160 616 230 616 548\" fill=\"none\"/>\n  <path id=\"fr-a\" d=\"M660 132 C690 160 704 230 704 548\" fill=\"none\"/>\n  <rect id=\"trough\" x=\"172\" y=\"196\" width=\"56\" height=\"170\" rx=\"10\" fill=\"#16090B\" stroke=\"#4ADE80\" stroke-width=\"4\"/>\n  <g id=\"alc\"><path d=\"M660 96 L690 180\" fill=\"none\" stroke=\"#7DD3FC\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-dasharray=\"3 9\"/><ellipse cx=\"682\" cy=\"268\" rx=\"52\" ry=\"78\" fill=\"#6B7280\" stroke=\"#9CA3AF\" stroke-width=\"3\"/></g>\n  <g id=\"r-m\"><text class=\"bad\" x=\"240\" y=\"622\" text-anchor=\"middle\">Left bundle</text><text class=\"bad\" x=\"240\" y=\"658\" text-anchor=\"middle\">branch block</text></g>\n  <g id=\"r-a\"><text class=\"bad\" x=\"660\" y=\"622\" text-anchor=\"middle\">Right bundle block,</text><text class=\"bad\" x=\"660\" y=\"658\" text-anchor=\"middle\">more pacemakers</text></g>\n</svg>\n",
+   "hidden": [],
+   "steps": [
+    {
+     "cue": "his",
+     "do": "flow",
+     "path": "#fl-m",
+     "until": "myo",
+     "count": 2,
+     "dur": 1.4,
+     "color": "#FFF3C4",
+     "r": 7,
+     "note": "Left bundle on the left side of the septum, right bundle on the right."
+    },
+    {
+     "do": "flow",
+     "path": "#fr-m",
+     "count": 2,
+     "dur": 1.4,
+     "color": "#FFF3C4",
+     "r": 7
+    },
+    {
+     "do": "flow",
+     "path": "#fl-a",
+     "count": 2,
+     "dur": 1.4,
+     "color": "#FFF3C4",
+     "r": 7
+    },
+    {
+     "do": "flow",
+     "path": "#fr-a",
+     "until": "alc",
+     "count": 2,
+     "dur": 1.4,
+     "color": "#FFF3C4",
+     "r": 7
+    },
+    {
+     "cue": "myo",
+     "do": "show",
+     "target": "#trough",
+     "pop": true,
+     "note": "Myectomy carves the left side of the septum: new LBBB is common."
+    },
+    {
+     "do": "to",
+     "target": "#lb-m",
+     "dur": 0.5,
+     "at": 0.3,
+     "to": {
+      "stroke": "#6B7280"
+     }
+    },
+    {
+     "do": "show",
+     "target": "#r-m",
+     "at": 0.6
+    },
+    {
+     "cue": "alc",
+     "do": "show",
+     "target": "#alc",
+     "note": "Alcohol ablation infarcts the basal septum: RBBB, and more pacemakers."
+    },
+    {
+     "do": "to",
+     "target": "#rb-a",
+     "dur": 0.5,
+     "at": 0.5,
+     "to": {
+      "stroke": "#6B7280"
+     }
+    },
+    {
+     "do": "show",
+     "target": "#r-a",
+     "at": 0.8
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "say": "{a}Symptoms are relieved in over 90 percent. {b}Operative mortality is under 1 percent in experienced centres. {c}Heart block needing a pacemaker is uncommon. {d}And long-term survival matches the general population.",
+   "title": "The results of myectomy",
+   "items": [
+    {
+     "cue": "a",
+     "text": "Symptom relief in over 90%",
+     "tone": "good",
+     "icon": "check"
+    },
+    {
+     "cue": "b",
+     "text": "Operative mortality under 1%",
+     "sub": "In experienced centres",
+     "tone": "good",
+     "icon": "check"
+    },
+    {
+     "cue": "c",
+     "text": "Pacemaker rarely needed",
+     "tone": "good",
+     "icon": "check"
+    },
+    {
+     "cue": "d",
+     "text": "Survival like the general population",
+     "tone": "good",
+     "icon": "check"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Myectomy is safe and durable, at the price of a left bundle branch block. {answer}Symptoms are relieved in over 90 percent of patients.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Safe and durable, at the price of a **left bundle branch block**"
+    }
+   ],
+   "answer": "C · Relief of symptoms in **over 90%**"
+  }
+ ]
+}
