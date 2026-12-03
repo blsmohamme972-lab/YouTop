@@ -1,0 +1,173 @@
+{
+ "id": "jh-q0263",
+ "topic": "Cell therapy for heart failure",
+ "source": "Johns Hopkins · Q53.3",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. In the REPAIR-AMI trial of bone marrow cells after acute myocardial infarction, which patient would gain the most ejection fraction, compared with placebo?",
+   "text": "Based on **REPAIR-AMI,** which patient has the **greatest improvement in LVEF** from BMC therapy?"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}C. {state}A baseline ejection fraction of 30 percent, with the cells given 6 days after the infarction.",
+   "options": [
+    "Baseline LVEF 30 percent, cells given within 12 h of infarction",
+    "Baseline LVEF 30 percent, cells given 1 day after infarction",
+    "Baseline LVEF 30 percent, cells given 6 days after infarction",
+    "Baseline LVEF 55 percent, cells given 1 day after infarction",
+    "Baseline LVEF 55 percent, cells given 6 days after infarction"
+   ],
+   "correct": 2,
+   "statement": "Greatest gain: **low baseline LVEF,** and cells given **after day 4.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "When, and in whom",
+   "say": "{t}In REPAIR-AMI, bone marrow cells were infused into the infarct artery, 3 to 7 days after reperfusion. {e}In the first 4 days the infarct is inflamed, and cells given then added little. {l}After day 4 they added about 5 points. {b}And the gain was in ventricles below the median, about 49 percent. A ventricle at 55 has little to regain.",
+   "svg": "<svg viewBox=\"0 0 900 920\" xmlns=\"http://www.w3.org/2000/svg\">\n  <text class=\"mono\" x=\"100\" y=\"70\">DAYS AFTER REPERFUSION</text>\n  <rect id=\"hot\" x=\"100\" y=\"150\" width=\"400\" height=\"112\" fill=\"url(#hatch-accent)\"/>\n  <g id=\"l-hot\"><text class=\"bad\" x=\"300\" y=\"130\" text-anchor=\"middle\">inflamed: cells do not last</text></g>\n  <path class=\"axis\" d=\"M100 262 L820 262\"/><path class=\"thin\" d=\"M100 262 L100 282\"/><text class=\"s\" x=\"100\" y=\"318\" text-anchor=\"middle\">0</text><path class=\"thin\" d=\"M200 262 L200 282\"/><text class=\"s\" x=\"200\" y=\"318\" text-anchor=\"middle\">1</text><path class=\"thin\" d=\"M300 262 L300 282\"/><text class=\"s\" x=\"300\" y=\"318\" text-anchor=\"middle\">2</text><path class=\"thin\" d=\"M400 262 L400 282\"/><text class=\"s\" x=\"400\" y=\"318\" text-anchor=\"middle\">3</text><path class=\"thin\" d=\"M500 262 L500 282\"/><text class=\"s\" x=\"500\" y=\"318\" text-anchor=\"middle\">4</text><path class=\"thin\" d=\"M600 262 L600 282\"/><text class=\"s\" x=\"600\" y=\"318\" text-anchor=\"middle\">5</text><path class=\"thin\" d=\"M700 262 L700 282\"/><text class=\"s\" x=\"700\" y=\"318\" text-anchor=\"middle\">6</text><path class=\"thin\" d=\"M800 262 L800 282\"/><text class=\"s\" x=\"800\" y=\"318\" text-anchor=\"middle\">7</text>\n  <g id=\"inf\"><circle class=\"sysA\" cx=\"200\" cy=\"206\" r=\"34\"/><text class=\"s\" x=\"200\" y=\"216\" text-anchor=\"middle\">cells</text></g>\n  <text class=\"mono\" x=\"100\" y=\"430\">GAIN IN LVEF OVER PLACEBO (POINTS)</text>\n  <path class=\"axis\" d=\"M100 800 L820 800\"/>\n  <rect id=\"b1\" class=\"sysB\" x=\"150\" y=\"800\" width=\"90\" height=\"0\"/><text id=\"v-b1\" class=\"good\" x=\"195\" y=\"534\" text-anchor=\"middle\">about +5</text><text class=\"s\" x=\"195\" y=\"840\" text-anchor=\"middle\">30%</text><rect id=\"b2\" class=\"neutral\" x=\"300\" y=\"800\" width=\"90\" height=\"0\"/><text id=\"v-b2\" class=\"s\" x=\"345\" y=\"768\" text-anchor=\"middle\">almost 0</text><text class=\"s\" x=\"345\" y=\"840\" text-anchor=\"middle\">55%</text><rect id=\"b3\" class=\"neutral\" x=\"520\" y=\"800\" width=\"90\" height=\"0\"/><text id=\"v-b3\" class=\"s\" x=\"565\" y=\"754\" text-anchor=\"middle\">little</text><text class=\"s\" x=\"565\" y=\"840\" text-anchor=\"middle\">day 1</text><rect id=\"b4\" class=\"sysB\" x=\"670\" y=\"800\" width=\"90\" height=\"0\"/><text id=\"v-b4\" class=\"good\" x=\"715\" y=\"534\" text-anchor=\"middle\">about +5</text><text class=\"s\" x=\"715\" y=\"840\" text-anchor=\"middle\">day 6</text>\n  <text x=\"270\" y=\"890\" text-anchor=\"middle\">baseline LVEF</text><text x=\"640\" y=\"890\" text-anchor=\"middle\">day cells given</text>\n</svg>\n",
+   "hidden": [],
+   "steps": [
+    {
+     "cue": "t",
+     "do": "show",
+     "target": "#inf",
+     "pop": true,
+     "note": "Intracoronary bone marrow cells, 3 to 7 days after reperfusion."
+    },
+    {
+     "cue": "e",
+     "do": "show",
+     "target": "#hot",
+     "note": "Days 0 to 4: a hostile, inflamed infarct."
+    },
+    {
+     "do": "show",
+     "target": "#l-hot",
+     "at": 0.3
+    },
+    {
+     "do": "to",
+     "target": "#b3",
+     "dur": 0.9,
+     "ease": "power2.out",
+     "at": 1.2,
+     "to": {
+      "attr": {
+       "y": 770,
+       "height": 30
+      }
+     }
+    },
+    {
+     "do": "show",
+     "target": "#v-b3",
+     "at": 0.7
+    },
+    {
+     "cue": "l",
+     "do": "to",
+     "target": "#inf",
+     "dur": 1.3,
+     "ease": "power2.inOut",
+     "note": "After day 4: the cells last and help.",
+     "to": {
+      "x": 500
+     }
+    },
+    {
+     "do": "to",
+     "target": "#b4",
+     "dur": 0.9,
+     "ease": "power2.out",
+     "at": 1.0,
+     "to": {
+      "attr": {
+       "y": 550,
+       "height": 250
+      }
+     }
+    },
+    {
+     "do": "show",
+     "target": "#v-b4",
+     "at": 0.7
+    },
+    {
+     "cue": "b",
+     "do": "to",
+     "target": "#b1",
+     "dur": 0.9,
+     "ease": "power2.out",
+     "note": "Benefit only below the median LVEF of about 49 percent.",
+     "to": {
+      "attr": {
+       "y": 550,
+       "height": 250
+      }
+     }
+    },
+    {
+     "do": "show",
+     "target": "#v-b1",
+     "at": 0.7
+    },
+    {
+     "do": "to",
+     "target": "#b2",
+     "dur": 0.9,
+     "ease": "power2.out",
+     "at": 1.4,
+     "to": {
+      "attr": {
+       "y": 784,
+       "height": 16
+      }
+     }
+    },
+    {
+     "do": "show",
+     "target": "#v-b2",
+     "at": 0.7
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{a}Within 12 hours is too early, {b}and so is day 1: the cells meet a hostile infarct. {e}On day 6 with an ejection fraction of 55, the timing is right, but the ventricle has little to gain.",
+   "items": [
+    {
+     "cue": "a",
+     "option": 0,
+     "why": "Within 12 hours: **too early**"
+    },
+    {
+     "cue": "b",
+     "option": 1,
+     "why": "Day 1: **still too early**"
+    },
+    {
+     "cue": "e",
+     "option": 4,
+     "why": "LVEF 55 percent: **little to gain**"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Sick ventricle, and patience: wait until after day 4. {answer}Baseline ejection fraction 30 percent, cells given on day 6.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "**Low LVEF** and **late infusion** gain the most"
+    }
+   ],
+   "answer": "C · **LVEF 30 percent, cells on day 6**"
+  }
+ ],
+ "look": "plate"
+}

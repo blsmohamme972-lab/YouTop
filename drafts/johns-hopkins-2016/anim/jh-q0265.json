@@ -1,0 +1,175 @@
+{
+ "id": "jh-q0265",
+ "topic": "Cell therapy for heart failure",
+ "source": "Johns Hopkins · Q53.5",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which cell delivery technique has been used most often in clinical trials of stem cell delivery to the heart?",
+   "text": "Which **cell delivery technique** has been used **most often** in clinical trials?"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}A: intracoronary infusion. {state}Most trials delivered the cells through a catheter in the coronary artery.",
+   "options": [
+    "Intracoronary infusion",
+    "Epicardial injection",
+    "Intravenous infusion",
+    "Endocardial injection",
+    "Coronary sinus infusion"
+   ],
+   "correct": 0,
+   "statement": "**Intracoronary infusion** is the route used most often in cell therapy trials."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Through the artery",
+   "say": "{c}A balloon catheter is passed into the infarct artery, in an ordinary catheter laboratory. {b}The balloon is inflated for a few minutes, to stop the flow. {i}The cells are infused beyond it. {m}They stick to the vessel wall, and move into the damaged muscle.",
+   "svg": "<svg viewBox=\"0 0 900 860\" xmlns=\"http://www.w3.org/2000/svg\">\n  <text class=\"mono\" x=\"60\" y=\"90\">THE INFARCT ARTERY</text>\n  <rect class=\"muscle\" x=\"60\" y=\"452\" width=\"780\" height=\"250\"/><rect class=\"neutral\" x=\"470\" y=\"452\" width=\"370\" height=\"250\"/>\n  <text class=\"s\" x=\"655\" y=\"684\" text-anchor=\"middle\">infarct</text><text class=\"s\" x=\"265\" y=\"684\" text-anchor=\"middle\">healthy muscle</text>\n  <rect class=\"red\" x=\"60\" y=\"300\" width=\"780\" height=\"130\" opacity=\".85\"/>\n  <path class=\"ln-neutral\" style=\"stroke:#99675F\" stroke-width=\"16\" d=\"M60 300 L840 300 M60 430 L840 430\"/>\n  <path id=\"cath\" class=\"ln-neutral\" style=\"stroke:#5C6068\" stroke-width=\"10\" d=\"M60 365 L400 365\"/>\n  <ellipse id=\"bal\" class=\"sysC\" cx=\"330\" cy=\"365\" rx=\"62\" ry=\"12\"/>\n  <path id=\"inf\" fill=\"none\" stroke=\"none\" d=\"M410 365 L820 365\"/>\n  <circle class=\"cl sysA\" cx=\"500\" cy=\"414\" r=\"11\"/><circle class=\"cl sysA\" cx=\"532\" cy=\"414\" r=\"11\"/><circle class=\"cl sysA\" cx=\"564\" cy=\"414\" r=\"11\"/><circle class=\"cl sysA\" cx=\"596\" cy=\"414\" r=\"11\"/><circle class=\"cl sysA\" cx=\"628\" cy=\"414\" r=\"11\"/><circle class=\"cl sysA\" cx=\"660\" cy=\"414\" r=\"11\"/><circle class=\"cl sysA\" cx=\"692\" cy=\"414\" r=\"11\"/><circle class=\"cl sysA\" cx=\"724\" cy=\"414\" r=\"11\"/><circle class=\"cl sysA\" cx=\"756\" cy=\"414\" r=\"11\"/><circle class=\"cl sysA\" cx=\"788\" cy=\"414\" r=\"11\"/>\n  <g id=\"l-b\"><text class=\"s\" x=\"330\" y=\"236\" text-anchor=\"middle\">balloon up: flow stops,</text><text class=\"s\" x=\"330\" y=\"268\" text-anchor=\"middle\">the cells stay</text></g>\n  <text id=\"l-m\" class=\"good\" x=\"450\" y=\"790\" text-anchor=\"middle\">the cells cross into the damaged muscle</text>\n</svg>\n",
+   "hidden": [],
+   "steps": [
+    {
+     "cue": "c",
+     "do": "draw",
+     "target": "#cath",
+     "dur": 1.0,
+     "note": "A balloon catheter in the infarct artery."
+    },
+    {
+     "do": "show",
+     "target": "#bal",
+     "at": 0.8
+    },
+    {
+     "cue": "b",
+     "do": "to",
+     "target": "#bal",
+     "dur": 0.8,
+     "ease": "back.out(1.6)",
+     "note": "Brief balloon inflations hold the cells in place.",
+     "to": {
+      "attr": {
+       "ry": 58
+      }
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-b",
+     "at": 0.5
+    },
+    {
+     "cue": "i",
+     "do": "flow",
+     "path": "#inf",
+     "count": 6,
+     "dur": 1.6,
+     "color": "#E6B94F",
+     "r": 10,
+     "note": "The cells are infused beyond the balloon."
+    },
+    {
+     "do": "show",
+     "target": ".cl",
+     "at": 1.2,
+     "stagger": 0.08,
+     "pop": true
+    },
+    {
+     "cue": "m",
+     "do": "to",
+     "target": ".cl",
+     "dur": 1.6,
+     "stagger": 0.06,
+     "ease": "power1.inOut",
+     "note": "Adhesion to the wall, then migration into the infarct.",
+     "to": {
+      "y": "random(70, 200)"
+     }
+    },
+    {
+     "do": "to",
+     "target": "#bal",
+     "dur": 0.6,
+     "to": {
+      "attr": {
+       "ry": 12
+      }
+     }
+    },
+    {
+     "do": "hide",
+     "target": "#l-b",
+     "dur": 0.3
+    },
+    {
+     "do": "show",
+     "target": "#l-m",
+     "at": 1.0
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "say": "{a}Injection into the muscle is the other main route: epicardial at open surgery, {b}or endocardial with a catheter needle. {c}Intravenous cells are trapped in the lungs. {d}The coronary sinus has rarely been used.",
+   "title": "The other routes",
+   "head": [
+    "Route",
+    "In practice"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "Intracoronary infusion",
+      "{+Most used+}"
+     ],
+     "hi": true
+    },
+    {
+     "cells": [
+      "Epicardial injection",
+      "At open surgery"
+     ],
+     "cue": "a"
+    },
+    {
+     "cells": [
+      "Endocardial injection",
+      "Catheter needle from inside"
+     ],
+     "cue": "b"
+    },
+    {
+     "cells": [
+      "Intravenous infusion",
+      "Cells trapped in the lungs"
+     ],
+     "cue": "c"
+    },
+    {
+     "cells": [
+      "Coronary sinus infusion",
+      "Rarely used"
+     ],
+     "cue": "d"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Simple, and done in any catheter laboratory. {answer}Intracoronary infusion is the route used most often.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "A standard **catheter laboratory** is enough"
+    }
+   ],
+   "answer": "A · **Intracoronary infusion**"
+  }
+ ],
+ "look": "plate"
+}

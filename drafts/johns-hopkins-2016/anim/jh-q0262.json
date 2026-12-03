@@ -1,0 +1,258 @@
+{
+ "id": "jh-q0262",
+ "topic": "Cell therapy for heart failure",
+ "source": "Johns Hopkins · Q53.2",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which of the following stem cell lines have been used in clinical trials for the treatment of cardiac disease?",
+   "text": "Which **stem cell lines** have been used in **clinical trials** for cardiac disease?"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}E: all of the above. {state}Mesenchymal stem cells, bone marrow cells, endothelial progenitor cells and skeletal myoblasts have all been tried in patients.",
+   "options": [
+    "Mesenchymal stem cells",
+    "BMCs",
+    "EPCs",
+    "Skeletal myoblasts",
+    "All of the above"
+   ],
+   "correct": 4,
+   "statement": "**All four** cell types have been used in clinical trials for heart disease."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Four cells, one scar",
+   "say": "{a}Bone marrow cells, infused into the infarct artery. {b}Mesenchymal stem cells. {c}Endothelial progenitor cells, taken from the blood. {d}And skeletal myoblasts, injected into the scar at surgery. {p}The gain has been modest, and it comes mostly from the signals the cells release.",
+   "svg": "<svg viewBox=\"0 0 900 880\" xmlns=\"http://www.w3.org/2000/svg\">\n  <g id=\"s-bm\"><circle class=\"panel\" cx=\"160\" cy=\"120\" r=\"58\"/><circle class=\"sysA\" cx=\"138\" cy=\"104\" r=\"13\"/><circle class=\"sysA\" cx=\"180\" cy=\"100\" r=\"13\"/><circle class=\"sysA\" cx=\"160\" cy=\"128\" r=\"13\"/><circle class=\"sysA\" cx=\"134\" cy=\"142\" r=\"13\"/><circle class=\"sysA\" cx=\"186\" cy=\"140\" r=\"13\"/><text class=\"s\" x=\"160\" y=\"212\" text-anchor=\"middle\">Bone marrow cells</text></g><g id=\"s-ms\"><circle class=\"panel\" cx=\"160\" cy=\"320\" r=\"58\"/><circle class=\"sysB\" cx=\"138\" cy=\"304\" r=\"13\"/><circle class=\"sysB\" cx=\"180\" cy=\"300\" r=\"13\"/><circle class=\"sysB\" cx=\"160\" cy=\"328\" r=\"13\"/><circle class=\"sysB\" cx=\"134\" cy=\"342\" r=\"13\"/><circle class=\"sysB\" cx=\"186\" cy=\"340\" r=\"13\"/><text class=\"s\" x=\"160\" y=\"412\" text-anchor=\"middle\">Mesenchymal stem cells</text></g><g id=\"s-ep\"><circle class=\"panel\" cx=\"160\" cy=\"520\" r=\"58\"/><circle class=\"sysC\" cx=\"138\" cy=\"504\" r=\"13\"/><circle class=\"sysC\" cx=\"180\" cy=\"500\" r=\"13\"/><circle class=\"sysC\" cx=\"160\" cy=\"528\" r=\"13\"/><circle class=\"sysC\" cx=\"134\" cy=\"542\" r=\"13\"/><circle class=\"sysC\" cx=\"186\" cy=\"540\" r=\"13\"/><text class=\"s\" x=\"160\" y=\"612\" text-anchor=\"middle\">Endothelial progenitor cells</text></g><g id=\"s-sk\"><circle class=\"panel\" cx=\"160\" cy=\"720\" r=\"58\"/><circle class=\"muscle-dark\" cx=\"138\" cy=\"704\" r=\"13\"/><circle class=\"muscle-dark\" cx=\"180\" cy=\"700\" r=\"13\"/><circle class=\"muscle-dark\" cx=\"160\" cy=\"728\" r=\"13\"/><circle class=\"muscle-dark\" cx=\"134\" cy=\"742\" r=\"13\"/><circle class=\"muscle-dark\" cx=\"186\" cy=\"740\" r=\"13\"/><text class=\"s\" x=\"160\" y=\"812\" text-anchor=\"middle\">Skeletal myoblasts</text></g>\n  <g transform=\"translate(330 110) scale(.75)\">\n  <path id=\"law\" class=\"wall\" d=\"M170 300 L212 164 C240 54 660 54 688 164 L730 300 Z\"/><path id=\"la\" class=\"cavity\" d=\"M208 300 L250 170 C270 96 630 96 650 170 L692 300 Z\"/>\n  <path id=\"lw\" class=\"muscle\" d=\"M176 300 C160 596 318 800 450 810 C582 800 740 596 724 300 Z\"/><path id=\"lc\" class=\"cavity\" d=\"M208 300 C196 566 330 766 450 774 C570 766 704 566 692 300 Z\"/>\n  <g id=\"pa\"><path class=\"muscle-dark\" d=\"M346 690 L360 596 L386 600 L392 706 Z\"/></g><g id=\"pp\"><path class=\"muscle-dark\" d=\"M554 690 L540 596 L514 600 L508 706 Z\"/></g>\n  <path id=\"ca\" class=\"chord\" d=\"M398 404 L302 620\"/><path id=\"cp\" class=\"chord\" d=\"M502 404 L598 620\"/>\n  <path id=\"ant\" class=\"leaflet\" d=\"M208 300 L398 404\"/><path id=\"post\" class=\"leaflet\" d=\"M692 300 L502 404\"/>\n<path id=\"scar\" class=\"neutral\" d=\"M262 610 C320 720 400 772 450 774 C500 772 580 720 638 610 C690 640 560 808 450 810 C340 808 210 640 262 610 Z\"/></g>\n  <path id=\"f-bm\" fill=\"none\" stroke=\"none\" d=\"M222 120 C360 120 420 760 668 700\"/><path id=\"f-ms\" fill=\"none\" stroke=\"none\" d=\"M222 320 C360 320 420 760 668 700\"/><path id=\"f-ep\" fill=\"none\" stroke=\"none\" d=\"M222 520 C360 520 420 760 668 700\"/><path id=\"f-sk\" fill=\"none\" stroke=\"none\" d=\"M222 720 C360 720 420 760 668 700\"/><circle class=\"c-bm sysA\" cx=\"552\" cy=\"607\" r=\"10\"/><circle class=\"c-bm sysA\" cx=\"636\" cy=\"694\" r=\"10\"/><circle class=\"c-bm sysA\" cx=\"720\" cy=\"680\" r=\"10\"/><circle class=\"c-ms sysB\" cx=\"573\" cy=\"635\" r=\"10\"/><circle class=\"c-ms sysB\" cx=\"657\" cy=\"702\" r=\"10\"/><circle class=\"c-ms sysB\" cx=\"741\" cy=\"660\" r=\"10\"/><circle class=\"c-ep sysC\" cx=\"594\" cy=\"660\" r=\"10\"/><circle class=\"c-ep sysC\" cx=\"678\" cy=\"702\" r=\"10\"/><circle class=\"c-ep sysC\" cx=\"762\" cy=\"635\" r=\"10\"/><circle class=\"c-sk muscle-dark\" cx=\"615\" cy=\"680\" r=\"10\"/><circle class=\"c-sk muscle-dark\" cx=\"699\" cy=\"694\" r=\"10\"/><circle class=\"c-sk muscle-dark\" cx=\"783\" cy=\"607\" r=\"10\"/>\n  <circle id=\"r1\" class=\"ln-sysB\" fill=\"none\" stroke-width=\"5\" opacity=\"0\" cx=\"668\" cy=\"680\" r=\"30\"/><circle id=\"r2\" class=\"ln-sysB\" fill=\"none\" stroke-width=\"5\" opacity=\"0\" cx=\"668\" cy=\"680\" r=\"30\"/>\n  <g id=\"l-scar\"><text class=\"s\" x=\"668\" y=\"790\" text-anchor=\"middle\">infarct scar</text></g>\n  <g id=\"l-sig\"><text class=\"good\" x=\"668\" y=\"846\" text-anchor=\"middle\">signals, not new muscle</text></g>\n</svg>\n",
+   "hidden": [],
+   "steps": [
+    {
+     "do": "to",
+     "target": "#pa",
+     "dur": 0.01,
+     "to": {
+      "x": -70,
+      "y": 20
+     }
+    },
+    {
+     "do": "to",
+     "target": "#pp",
+     "dur": 0.01,
+     "to": {
+      "x": 70,
+      "y": 20
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-scar",
+     "at": 0.1
+    },
+    {
+     "cue": "a",
+     "do": "pulse",
+     "target": "#s-bm",
+     "times": 1,
+     "scale": 1.06,
+     "note": "Bone marrow mononuclear cells."
+    },
+    {
+     "do": "flow",
+     "path": "#f-bm",
+     "at": 0.2,
+     "count": 4,
+     "dur": 1.1,
+     "color": "#E6B94F",
+     "r": 10
+    },
+    {
+     "do": "show",
+     "target": ".c-bm",
+     "at": 1.2,
+     "stagger": 0.1,
+     "pop": true
+    },
+    {
+     "cue": "b",
+     "do": "pulse",
+     "target": "#s-ms",
+     "times": 1,
+     "scale": 1.06,
+     "note": "Mesenchymal stem cells."
+    },
+    {
+     "do": "flow",
+     "path": "#f-ms",
+     "at": 0.2,
+     "count": 4,
+     "dur": 1.1,
+     "color": "#79B09F",
+     "r": 10
+    },
+    {
+     "do": "show",
+     "target": ".c-ms",
+     "at": 1.2,
+     "stagger": 0.1,
+     "pop": true
+    },
+    {
+     "cue": "c",
+     "do": "pulse",
+     "target": "#s-ep",
+     "times": 1,
+     "scale": 1.06,
+     "note": "Endothelial progenitor cells."
+    },
+    {
+     "do": "flow",
+     "path": "#f-ep",
+     "at": 0.2,
+     "count": 4,
+     "dur": 1.1,
+     "color": "#8A97D4",
+     "r": 10
+    },
+    {
+     "do": "show",
+     "target": ".c-ep",
+     "at": 1.2,
+     "stagger": 0.1,
+     "pop": true
+    },
+    {
+     "cue": "d",
+     "do": "pulse",
+     "target": "#s-sk",
+     "times": 1,
+     "scale": 1.06,
+     "note": "Skeletal myoblasts."
+    },
+    {
+     "do": "flow",
+     "path": "#f-sk",
+     "at": 0.2,
+     "count": 4,
+     "dur": 1.1,
+     "color": "#C4766A",
+     "r": 10
+    },
+    {
+     "do": "show",
+     "target": ".c-sk",
+     "at": 1.2,
+     "stagger": 0.1,
+     "pop": true
+    },
+    {
+     "cue": "p",
+     "do": "to",
+     "target": "#r1",
+     "dur": 0.05,
+     "note": "Paracrine effect: the cells signal; few become heart muscle.",
+     "to": {
+      "opacity": 1
+     }
+    },
+    {
+     "do": "to",
+     "target": "#r1",
+     "at": 0.1,
+     "dur": 1.8,
+     "ease": "power1.out",
+     "to": {
+      "attr": {
+       "r": 190
+      },
+      "opacity": 0
+     }
+    },
+    {
+     "do": "to",
+     "target": "#r2",
+     "at": 0.8,
+     "dur": 0.05,
+     "to": {
+      "opacity": 1
+     }
+    },
+    {
+     "do": "to",
+     "target": "#r2",
+     "at": 0.9,
+     "dur": 1.8,
+     "ease": "power1.out",
+     "to": {
+      "attr": {
+       "r": 190
+      },
+      "opacity": 0
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-sig",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "say": "{a}Skeletal myoblasts were tested in MAGIC. {b}Bone marrow cells in BOOST and REPAIR-AMI. {c}Mesenchymal stem cells in POSEIDON. {d}Progenitor cells in TOPCARE-AMI.",
+   "title": "The trials to know",
+   "head": [
+    "Cell",
+    "Trial"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "Skeletal myoblasts",
+      "MAGIC"
+     ],
+     "cue": "a"
+    },
+    {
+     "cells": [
+      "Bone marrow cells",
+      "BOOST, REPAIR-AMI"
+     ],
+     "cue": "b"
+    },
+    {
+     "cells": [
+      "Mesenchymal stem cells",
+      "POSEIDON"
+     ],
+     "cue": "c"
+    },
+    {
+     "cells": [
+      "Endothelial progenitor cells",
+      "TOPCARE-AMI"
+     ],
+     "cue": "d"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Four cell types, modest benefit, mostly by signalling. {answer}All of the above have been used in clinical trials.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Modest benefit, mostly **paracrine**"
+    }
+   ],
+   "answer": "E · **All of the above**"
+  }
+ ],
+ "look": "plate"
+}

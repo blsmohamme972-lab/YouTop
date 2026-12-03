@@ -86,3 +86,21 @@ def lv_morph(to, s, dur=1.8, cue=None, note=None, at=None):
         steps.append(to(i, attr={"d": s[k]}, **kw))
     steps.append(to("#pa", x=s["pa"][0], y=s["pa"][1], **kw)); steps.append(to("#pp", x=s["pp"][0], y=s["pp"][1], **kw))
     return steps
+
+LVR = dict(LVD); LVR.update(wall="M236 300 C226 520 300 690 450 700 C600 690 674 520 664 300 Z", cav="M276 300 C268 500 330 650 450 656 C570 650 632 500 624 300 Z",
+           la="M276 300 L290 170 C300 96 600 96 610 170 L624 300 Z", law="M238 300 L252 164 C262 54 638 54 648 164 L662 300 Z",
+           ant="M276 300 L452 336", post="M624 300 L448 336", ca="M452 336 L372 560", cp="M448 336 L528 560", pa=(0, -40), pp=(0, -40))
+SCAR = "M262 610 C320 720 400 772 450 774 C500 772 580 720 638 610 C690 640 560 808 450 810 C340 808 210 640 262 610 Z"   # the apical scar of LVD
+
+def ecg(x0, y, w, beats, h=70):
+    """Sinus rhythm as one path."""
+    b = w / beats; d = f"M{x0} {y}"
+    for _ in range(beats):
+        d += (f" l{.16*b:.1f} 0 q{.04*b:.1f} {-h*.2:.0f} {.08*b:.1f} 0 l{.06*b:.1f} 0 l{.02*b:.1f} {h*.12:.0f} l{.03*b:.1f} {-h*1.12:.0f} l{.03*b:.1f} {h*1.25:.0f} l{.02*b:.1f} {-h*.25:.0f}"
+              f" l{.1*b:.1f} 0 q{.07*b:.1f} {-h*.34:.0f} {.14*b:.1f} 0 l{.36*b:.1f} 0")
+    return d
+def vt(x0, y, w, n, h=62):
+    """Ventricular tachycardia: wide, fast, regular."""
+    a = w / n / 4; d = f"M{x0} {y}"
+    for _ in range(n): d += f" q{a:.1f} {-h * 2} {2 * a:.1f} 0 q{a:.1f} {h * 2} {2 * a:.1f} 0"
+    return d

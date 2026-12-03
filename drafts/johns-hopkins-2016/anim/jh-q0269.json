@@ -1,0 +1,181 @@
+{
+ "id": "jh-q0269",
+ "topic": "Minimally invasive coronary surgery",
+ "source": "Johns Hopkins · Q54.4",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Totally endoscopic coronary artery bypass surgery is associated with which of the following?",
+   "text": "**TECAB** surgery is associated with:"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}B. {state}TECAB is associated with prolonged cross-clamp and cardiopulmonary bypass times.",
+   "options": [
+    "Requirement for CPB and arrested heart",
+    "Prolonged cross-clamp and CPB times",
+    "Conversion to open incisions in about 20 percent of patients",
+    "Reduced midterm freedom from angina compared with standard CAB",
+    "Ideally suited for intramyocardial LAD"
+   ],
+   "correct": 1,
+   "statement": "TECAB brings **prolonged cross-clamp and CPB times.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Sewing through keyholes",
+   "say": "{p}In TECAB the chest stays closed. A camera and two robot arms pass through ports in the chest wall. {s}Every stitch of the anastomosis is placed from a distance, {t}so on the arrested heart the cross-clamp and bypass times run longer than in open surgery.",
+   "svg": "<svg viewBox=\"0 0 900 940\" xmlns=\"http://www.w3.org/2000/svg\">\n  <ellipse class=\"muscle\" cx=\"450\" cy=\"470\" rx=\"190\" ry=\"105\"/>\n  <path class=\"artery\" style=\"stroke-width:10\" d=\"M330 430 C400 450 480 470 590 520\"/>\n  <circle id=\"tgt\" class=\"dot\" cx=\"450\" cy=\"462\" r=\"9\"/>\n  <path class=\"ln-neutral\" stroke-width=\"46\" fill=\"none\" d=\"M70 290 C240 90 660 90 830 290\"/>\n  <rect class=\"panel\" x=\"238\" y=\"130\" width=\"34\" height=\"76\" rx=\"6\" transform=\"rotate(-24 255 168)\"/><rect class=\"panel\" x=\"433\" y=\"98\" width=\"34\" height=\"76\" rx=\"6\"/><rect class=\"panel\" x=\"628\" y=\"130\" width=\"34\" height=\"76\" rx=\"6\" transform=\"rotate(24 645 168)\"/>\n  <line id=\"a1\" class=\"ln-neutral\" style=\"stroke:#5C6068\" stroke-width=\"8\" stroke-linecap=\"round\" x1=\"222\" y1=\"92\" x2=\"425\" y2=\"448\"/>\n  <line id=\"a2\" class=\"ln-neutral\" style=\"stroke:#5C6068\" stroke-width=\"12\" stroke-linecap=\"round\" x1=\"450\" y1=\"50\" x2=\"450\" y2=\"330\"/>\n  <line id=\"a3\" class=\"ln-neutral\" style=\"stroke:#5C6068\" stroke-width=\"8\" stroke-linecap=\"round\" x1=\"678\" y1=\"92\" x2=\"475\" y2=\"448\"/>\n  <g id=\"l-p\"><text class=\"s\" x=\"450\" y=\"36\" text-anchor=\"middle\">camera</text><text class=\"s\" x=\"140\" y=\"76\" text-anchor=\"middle\">robot arm</text><text class=\"s\" x=\"760\" y=\"76\" text-anchor=\"middle\">robot arm</text></g>\n  <text class=\"mono\" x=\"80\" y=\"655\">TIME ON THE CLOCK</text>\n  <rect class=\"neutral\" x=\"560\" y=\"634\" width=\"26\" height=\"26\" rx=\"4\"/><text class=\"s\" x=\"596\" y=\"656\">open</text><rect class=\"accent\" x=\"690\" y=\"634\" width=\"26\" height=\"26\" rx=\"4\"/><text class=\"s\" x=\"726\" y=\"656\">TECAB</text>\n  <text x=\"80\" y=\"738\">Cross-clamp</text><rect id=\"c0\" class=\"neutral\" x=\"330\" y=\"690\" width=\"0\" height=\"30\" rx=\"4\"/><rect id=\"c1\" class=\"accent\" x=\"330\" y=\"728\" width=\"0\" height=\"30\" rx=\"4\"/>\n  <text x=\"80\" y=\"858\">Bypass</text><rect id=\"b0\" class=\"neutral\" x=\"330\" y=\"810\" width=\"0\" height=\"30\" rx=\"4\"/><rect id=\"b1\" class=\"accent\" x=\"330\" y=\"848\" width=\"0\" height=\"30\" rx=\"4\"/>\n</svg>\n",
+   "hidden": [],
+   "steps": [
+    {
+     "cue": "p",
+     "do": "draw",
+     "target": "#a2",
+     "dur": 0.6,
+     "note": "Ports only: a camera and two robotic arms."
+    },
+    {
+     "do": "draw",
+     "target": "#a1",
+     "at": 0.4,
+     "dur": 0.7
+    },
+    {
+     "do": "draw",
+     "target": "#a3",
+     "at": 0.6,
+     "dur": 0.7
+    },
+    {
+     "do": "show",
+     "target": "#l-p",
+     "at": 0.8
+    },
+    {
+     "cue": "s",
+     "do": "pulse",
+     "target": "#tgt",
+     "times": 3,
+     "scale": 1.8,
+     "note": "The anastomosis is sewn remotely: slower than by hand."
+    },
+    {
+     "do": "to",
+     "target": "#a1",
+     "at": 0.1,
+     "dur": 0.5,
+     "repeat": 5,
+     "yoyo": true,
+     "ease": "sine.inOut",
+     "to": {
+      "attr": {
+       "x2": 438
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#a3",
+     "at": 0.3,
+     "dur": 0.5,
+     "repeat": 5,
+     "yoyo": true,
+     "ease": "sine.inOut",
+     "to": {
+      "attr": {
+       "x2": 462
+      }
+     }
+    },
+    {
+     "cue": "t",
+     "do": "to",
+     "target": "#c0",
+     "dur": 0.8,
+     "note": "Longer cross-clamp and bypass times.",
+     "to": {
+      "attr": {
+       "width": 210
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#c1",
+     "at": 0.3,
+     "dur": 1.4,
+     "to": {
+      "attr": {
+       "width": 400
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#b0",
+     "at": 0.9,
+     "dur": 0.8,
+     "to": {
+      "attr": {
+       "width": 280
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#b1",
+     "at": 1.2,
+     "dur": 1.4,
+     "to": {
+      "attr": {
+       "width": 480
+      }
+     }
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{a}It can be done on the beating heart, so bypass is not always needed. {c}Conversion is well under 20 percent. {d}Freedom from angina matches standard surgery. {e}An intramyocardial L A D is hard to find through a scope.",
+   "items": [
+    {
+     "cue": "a",
+     "option": 0,
+     "why": "Also done on the **beating heart**"
+    },
+    {
+     "cue": "c",
+     "option": 2,
+     "why": "Conversion is **well under 20 percent**"
+    },
+    {
+     "cue": "d",
+     "option": 3,
+     "why": "Freedom from angina is **comparable**"
+    },
+    {
+     "cue": "e",
+     "option": 4,
+     "why": "Intramyocardial LAD: a **relative contraindication**"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}A closed chest costs time. {answer}Cross-clamp and bypass times are prolonged.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Closed chest, robot, **longer times**"
+    }
+   ],
+   "answer": "B · **Prolonged cross-clamp and CPB times**"
+  }
+ ],
+ "look": "plate"
+}
