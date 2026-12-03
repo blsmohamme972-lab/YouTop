@@ -85,6 +85,8 @@ def _tidy(x, key=None):
 def save(n, topic, ref, scenes):
     scenes = _tidy(scenes)
     lid = 'jh-q%04d' % n
+    for i, sc in enumerate(scenes):      # the same drawing in two scenes must not share mask and gradient ids (a hidden mask hides what it masks)
+        if sc.get('svg'): sc['svg'] = re.sub(r'(id="|url\(#)k(\d+)', lambda m: '%ss%dk%s' % (m.group(1), i, m.group(2)), sc['svg'])
     b = {"id": lid, "topic": topic, "source": "Johns Hopkins · Q" + ref, "scenes": scenes}
     if LOOK: b["look"] = LOOK
     with open(os.path.join(OUT, lid + '.json'), 'w', encoding='utf-8') as f:

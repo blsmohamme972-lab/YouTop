@@ -1,0 +1,155 @@
+{
+ "id": "jh-q0001",
+ "topic": "Preoperative assessment",
+ "source": "Johns Hopkins · Q1.1",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which of the following is correct regarding assessment of preoperative performance and functional status?",
+   "text": "Which is correct regarding **preoperative performance and functional status?**"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}D. {state}Less than twenty five shuttles is considered a prohibitive operative risk.",
+   "options": [
+    "A Karnofsky score of 10 percent is associated with a low risk of death",
+    "A Zubrod score of 10 is considered normal risk",
+    "A healthy adult should be able to climb one flight of stairs",
+    "Less than 25 shuttles is considered a prohibitive operative risk",
+    "A drop in oxygen saturation of 2 percent during activity is significant"
+   ],
+   "correct": 3,
+   "statement": "**Fewer than 25 shuttles:** a prohibitive operative risk."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "The shuttle walk",
+   "say": "{t}In the shuttle walk test, the patient walks back and forth between two cones, ten metres apart. {f}A beep sets the pace, and it comes faster at every level.",
+   "svg": "<svg viewBox=\"0 130 1000 800\" xmlns=\"http://www.w3.org/2000/svg\">\n  <defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><ellipse cx=\"500\" cy=\"530\" rx=\"430\" ry=\"20\" fill=\"#25282D\" opacity=\".16\" filter=\"url(#soft)\"/>\n  <path d=\"M60 524 L940 524\" stroke=\"#8F8A80\" stroke-width=\"5\" stroke-linecap=\"round\"/>\n  <path d=\"M160 520 L240 520\" stroke=\"#7A3A0E\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M170 514 L194 400 C196 392 204 392 206 400 L230 514 Z\" fill=\"#E8782A\" stroke=\"#9A4A12\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><path d=\"M180 470 L220 470 L215 446 L185 446 Z\" fill=\"#FBF6EA\"/><path d=\"M188 500 L198 410\" stroke=\"#F6B27A\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M760 520 L840 520\" stroke=\"#7A3A0E\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M770 514 L794 400 C796 392 804 392 806 400 L830 514 Z\" fill=\"#E8782A\" stroke=\"#9A4A12\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><path d=\"M780 470 L820 470 L815 446 L785 446 Z\" fill=\"#FBF6EA\"/><path d=\"M788 500 L798 410\" stroke=\"#F6B27A\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n  <g id=\"dim\"><path d=\"M200 330 L800 330 M200 312 L200 348 M800 312 L800 348\" fill=\"none\" stroke=\"#25282D\" stroke-width=\"4\" stroke-linecap=\"round\"/><text x=\"500\" y=\"312\" text-anchor=\"middle\">10 metres</text></g>\n  <g id=\"walker\"><g transform=\"translate(250 520) scale(0.922)\"><path d=\"M-13 -92 L-17 -8 M13 -92 L19 -8\" stroke=\"#2A2F3A\" stroke-width=\"26\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-13 -92 L-17 -8 M13 -92 L19 -8\" stroke=\"#4A5266\" stroke-width=\"20\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-32 -4 L-10 -4 M12 -4 L36 -4\" stroke=\"#25282D\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M-34 -148 L-44 -92 M34 -148 L46 -96\" stroke=\"#3F4D94\" stroke-width=\"20\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-34 -148 L-44 -92 M34 -148 L46 -96\" stroke=\"#7F92D6\" stroke-width=\"14\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-32 -152 C-32 -170 32 -170 32 -152 L27 -84 C27 -74 -27 -74 -27 -84 Z\" fill=\"#7F92D6\" stroke=\"#3F4D94\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><path d=\"M-20 -156 C-22 -130 -20 -104 -16 -86\" fill=\"none\" stroke=\"#AEBBEC\" stroke-width=\"8\" stroke-linecap=\"round\" opacity=\".8\"/><circle cx=\"0\" cy=\"-186\" r=\"23\" fill=\"#EBC9A8\" stroke=\"#A8805A\" stroke-width=\"3.5\"/><circle cx=\"-7\" cy=\"-193\" r=\"7\" fill=\"#fff\" opacity=\".4\"/></g></g>\n  <g id=\"beep\"><path d=\"M470 220 C486 206 486 184 470 170 M492 236 C520 212 520 178 492 154\" fill=\"none\" stroke=\"#25282D\" stroke-width=\"6\" stroke-linecap=\"round\"/><text class=\"s\" x=\"540\" y=\"206\">faster at every level</text></g>\n  <g id=\"bar\"><rect x=\"100\" y=\"690\" width=\"800\" height=\"52\" rx=\"12\" fill=\"#E4DFD4\" stroke=\"#8F8A80\" stroke-width=\"3\"/>\n    <rect id=\"fill\" x=\"103\" y=\"693\" width=\"0\" height=\"46\" rx=\"10\" fill=\"#D63C20\"/>\n    <path d=\"M500 670 L500 762\" stroke=\"#25282D\" stroke-width=\"5\" stroke-dasharray=\"5 9\"/>\n    <text class=\"s\" x=\"100\" y=\"790\" text-anchor=\"middle\">0</text><text class=\"s\" x=\"900\" y=\"790\" text-anchor=\"middle\">50</text><text x=\"500\" y=\"800\" text-anchor=\"middle\">25 shuttles · 250 m</text>\n    <text class=\"mono\" x=\"100\" y=\"664\">SHUTTLES COMPLETED</text></g>\n  <g id=\"l-p\"><text class=\"bad big\" x=\"500\" y=\"880\" text-anchor=\"middle\">Fewer than 25: prohibitive risk</text></g>\n</svg>\n",
+   "hidden": [
+    "#dim",
+    "#beep",
+    "#bar",
+    "#l-p"
+   ],
+   "steps": [
+    {
+     "cue": "t",
+     "do": "show",
+     "target": "#dim",
+     "note": "Two cones 10 metres apart; one length is one shuttle."
+    },
+    {
+     "do": "to",
+     "target": "#walker",
+     "at": 0.4,
+     "dur": 1.7,
+     "repeat": 5,
+     "yoyo": true,
+     "ease": "sine.inOut",
+     "to": {
+      "x": 500
+     }
+    },
+    {
+     "cue": "f",
+     "do": "show",
+     "target": "#beep",
+     "pop": true,
+     "note": "The pace is set by a beep and rises at every level."
+    },
+    {
+     "do": "pulse",
+     "target": "#beep",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "type": "draw",
+   "title": "Count the shuttles",
+   "say": "{c}The result is the number of shuttles completed. {l}Fewer than twenty five, that is under two hundred and fifty metres, {p}is considered a prohibitive operative risk.",
+   "svg": "<svg viewBox=\"0 130 1000 800\" xmlns=\"http://www.w3.org/2000/svg\">\n  <defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><ellipse cx=\"500\" cy=\"530\" rx=\"430\" ry=\"20\" fill=\"#25282D\" opacity=\".16\" filter=\"url(#soft)\"/>\n  <path d=\"M60 524 L940 524\" stroke=\"#8F8A80\" stroke-width=\"5\" stroke-linecap=\"round\"/>\n  <path d=\"M160 520 L240 520\" stroke=\"#7A3A0E\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M170 514 L194 400 C196 392 204 392 206 400 L230 514 Z\" fill=\"#E8782A\" stroke=\"#9A4A12\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><path d=\"M180 470 L220 470 L215 446 L185 446 Z\" fill=\"#FBF6EA\"/><path d=\"M188 500 L198 410\" stroke=\"#F6B27A\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M760 520 L840 520\" stroke=\"#7A3A0E\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M770 514 L794 400 C796 392 804 392 806 400 L830 514 Z\" fill=\"#E8782A\" stroke=\"#9A4A12\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><path d=\"M780 470 L820 470 L815 446 L785 446 Z\" fill=\"#FBF6EA\"/><path d=\"M788 500 L798 410\" stroke=\"#F6B27A\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n  <g id=\"dim\"><path d=\"M200 330 L800 330 M200 312 L200 348 M800 312 L800 348\" fill=\"none\" stroke=\"#25282D\" stroke-width=\"4\" stroke-linecap=\"round\"/><text x=\"500\" y=\"312\" text-anchor=\"middle\">10 metres</text></g>\n  <g id=\"walker\"><g transform=\"translate(250 520) scale(0.922)\"><path d=\"M-13 -92 L-17 -8 M13 -92 L19 -8\" stroke=\"#2A2F3A\" stroke-width=\"26\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-13 -92 L-17 -8 M13 -92 L19 -8\" stroke=\"#4A5266\" stroke-width=\"20\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-32 -4 L-10 -4 M12 -4 L36 -4\" stroke=\"#25282D\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M-34 -148 L-44 -92 M34 -148 L46 -96\" stroke=\"#3F4D94\" stroke-width=\"20\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-34 -148 L-44 -92 M34 -148 L46 -96\" stroke=\"#7F92D6\" stroke-width=\"14\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-32 -152 C-32 -170 32 -170 32 -152 L27 -84 C27 -74 -27 -74 -27 -84 Z\" fill=\"#7F92D6\" stroke=\"#3F4D94\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><path d=\"M-20 -156 C-22 -130 -20 -104 -16 -86\" fill=\"none\" stroke=\"#AEBBEC\" stroke-width=\"8\" stroke-linecap=\"round\" opacity=\".8\"/><circle cx=\"0\" cy=\"-186\" r=\"23\" fill=\"#EBC9A8\" stroke=\"#A8805A\" stroke-width=\"3.5\"/><circle cx=\"-7\" cy=\"-193\" r=\"7\" fill=\"#fff\" opacity=\".4\"/></g></g>\n  <g id=\"beep\"><path d=\"M470 220 C486 206 486 184 470 170 M492 236 C520 212 520 178 492 154\" fill=\"none\" stroke=\"#25282D\" stroke-width=\"6\" stroke-linecap=\"round\"/><text class=\"s\" x=\"540\" y=\"206\">faster at every level</text></g>\n  <g id=\"bar\"><rect x=\"100\" y=\"690\" width=\"800\" height=\"52\" rx=\"12\" fill=\"#E4DFD4\" stroke=\"#8F8A80\" stroke-width=\"3\"/>\n    <rect id=\"fill\" x=\"103\" y=\"693\" width=\"0\" height=\"46\" rx=\"10\" fill=\"#D63C20\"/>\n    <path d=\"M500 670 L500 762\" stroke=\"#25282D\" stroke-width=\"5\" stroke-dasharray=\"5 9\"/>\n    <text class=\"s\" x=\"100\" y=\"790\" text-anchor=\"middle\">0</text><text class=\"s\" x=\"900\" y=\"790\" text-anchor=\"middle\">50</text><text x=\"500\" y=\"800\" text-anchor=\"middle\">25 shuttles · 250 m</text>\n    <text class=\"mono\" x=\"100\" y=\"664\">SHUTTLES COMPLETED</text></g>\n  <g id=\"l-p\"><text class=\"bad big\" x=\"500\" y=\"880\" text-anchor=\"middle\">Fewer than 25: prohibitive risk</text></g>\n</svg>\n",
+   "hidden": [
+    "#beep",
+    "#bar",
+    "#l-p"
+   ],
+   "steps": [
+    {
+     "cue": "c",
+     "do": "show",
+     "target": "#bar",
+     "note": "The score is the number of 10-metre shuttles completed."
+    },
+    {
+     "do": "to",
+     "target": "#walker",
+     "at": 0.2,
+     "dur": 1.5,
+     "repeat": 3,
+     "yoyo": true,
+     "ease": "sine.inOut",
+     "to": {
+      "x": 500
+     }
+    },
+    {
+     "cue": "l",
+     "do": "to",
+     "target": "#fill",
+     "dur": 1.8,
+     "note": "Fewer than 25 shuttles: less than 250 metres.",
+     "to": {
+      "attr": {
+       "width": 300
+      }
+     }
+    },
+    {
+     "cue": "p",
+     "do": "show",
+     "target": "#l-p",
+     "note": "A prohibitive operative risk for lung resection."
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{a}A Karnofsky score of ten percent describes a dying patient, a very high risk. {b}A Zubrod score of zero, not ten, is normal. {e}And it is a fall in saturation of more than four percent that matters.",
+   "items": [
+    {
+     "cue": "a",
+     "option": 0,
+     "why": "Karnofsky 10 percent: **moribund**"
+    },
+    {
+     "cue": "b",
+     "option": 1,
+     "why": "Zubrod **0** is normal"
+    },
+    {
+     "cue": "e",
+     "option": 4,
+     "why": "Desaturation: **more than 4 percent**"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Two cones, ten metres, a quickening beep. {answer}Fewer than twenty five shuttles means a prohibitive operative risk.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "25 shuttles = **250 metres**"
+    }
+   ],
+   "answer": "D · **Fewer than 25 shuttles**"
+  }
+ ],
+ "look": "plate"
+}

@@ -1,0 +1,198 @@
+{
+ "id": "jh-q0387",
+ "topic": "Connective tissue disorders",
+ "source": "Johns Hopkins · Q82.5",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which of the following is true for outcomes after operation in patients with connective tissue disorders?",
+   "text": "Which is true for **outcomes after operation** in **connective tissue disorders?**"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}A. {state}Remodeling techniques should be considered obsolete for pediatric patients.",
+   "options": [
+    "Remodeling techniques should be considered obsolete for pediatric patients",
+    "Ten-year survival after root replacement in Marfan children is about 60 percent",
+    "The main cause for late reintervention is aortic regurgitation",
+    "Prophylactic root replacement eliminates late cardiovascular morbidity",
+    "Surgical mortality in Ehlers-Danlos is similar to other connective tissue disorders"
+   ],
+   "correct": 0,
+   "statement": "**Remodelling** is obsolete in **children.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Two ways to spare the valve",
+   "say": "{r}Remodelling replaces the sinuses, but leaves the annulus unsupported. {d}In these patients the annulus goes on dilating, and the valve leaks again. {k}Reimplantation, the David operation, fixes the annulus inside the graft, {s}so it cannot stretch.",
+   "svg": "<svg viewBox=\"60 60 1160 900\" xmlns=\"http://www.w3.org/2000/svg\">\n  <defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><g id=\"raw\"><defs><radialGradient id=\"s3k1\" cx=\"0.3\" cy=\"0.25\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#F4C6BA\"/><stop offset=\".5\" stop-color=\"#E7A193\"/><stop offset=\"1\" stop-color=\"#C97868\"/></radialGradient></defs><path class=\"body\" d=\"M206 880 L206 664 C206 640 232 630 260 640 L260 880 Z M454 880 L454 664 C454 640 428 630 400 640 L400 880 Z\" fill=\"url(#s3k1)\" stroke=\"#A9574A\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/></g><path id=\"rau\" d=\"M258 630 L402 630 L402 880 L258 880 Z\" fill=\"#F7DAD3\"/><g id=\"ra\"><path d=\"M252 640 C222 610 202 570 202 520 C202 470 240 440 246 410 L246 120 L414 120 L414 410 C420 440 458 470 458 520 C458 570 438 610 408 640 Z\" fill=\"#F7DAD3\" stroke=\"#8F8A80\" stroke-width=\"26\" stroke-linejoin=\"round\"/><path d=\"M252 640 C222 610 202 570 202 520 C202 470 240 440 246 410 L246 120 L414 120 L414 410 C420 440 458 470 458 520 C458 570 438 610 408 640 Z\" fill=\"#F7DAD3\" stroke=\"#F4F1EA\" stroke-width=\"19\" stroke-linejoin=\"round\"/><path d=\"M252 640 C222 610 202 570 202 520 C202 470 240 440 246 410 L246 120 L414 120 L414 410 C420 440 458 470 458 520 C458 570 438 610 408 640 Z\" fill=\"#F7DAD3\" stroke=\"#FFFFFF\" stroke-width=\"5.3\" stroke-linejoin=\"round\" transform=\"translate(-3.0 -1.9)\"/></g><rect x=\"206\" y=\"98\" width=\"248\" height=\"24\" fill=\"#F3F0EA\"/><path id=\"rav\" d=\"M266 641 L394 641\" stroke=\"#F7DAD3\" stroke-width=\"32\"/><g id=\"raL\"><path d=\"M252 640 C260 564 300 540 326 580\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"15\" stroke-linecap=\"round\"/><path d=\"M252 640 C260 564 300 540 326 580\" fill=\"none\" stroke=\"#F1E6CB\" stroke-width=\"9\" stroke-linecap=\"round\"/></g><g id=\"raR\"><path d=\"M408 640 C400 564 360 540 334 580\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"15\" stroke-linecap=\"round\"/><path d=\"M408 640 C400 564 360 540 334 580\" fill=\"none\" stroke=\"#F1E6CB\" stroke-width=\"9\" stroke-linecap=\"round\"/></g><ellipse id=\"ranl\" cx=\"252\" cy=\"642\" rx=\"14\" ry=\"21\" fill=\"#D9584A\" stroke=\"#8C2B21\" stroke-width=\"3.5\"/><ellipse id=\"ranr\" cx=\"408\" cy=\"642\" rx=\"14\" ry=\"21\" fill=\"#D9584A\" stroke=\"#8C2B21\" stroke-width=\"3.5\"/><g id=\"rbw\"><defs><radialGradient id=\"s3k2\" cx=\"0.3\" cy=\"0.25\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#F4C6BA\"/><stop offset=\".5\" stop-color=\"#E7A193\"/><stop offset=\"1\" stop-color=\"#C97868\"/></radialGradient></defs><path class=\"body\" d=\"M756 880 L756 664 C756 640 782 630 810 640 L810 880 Z M1004 880 L1004 664 C1004 640 978 630 950 640 L950 880 Z\" fill=\"url(#s3k2)\" stroke=\"#A9574A\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/></g><path id=\"rbu\" d=\"M808 630 L952 630 L952 880 L808 880 Z\" fill=\"#F7DAD3\"/><g id=\"rbk\"><path d=\"M778 560 C786 610 780 660 780 716 M982 560 C974 610 980 660 980 716\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#8F8A80\" stroke-width=\"19\"/><mask id=\"s3k3\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M778 560 C786 610 780 660 780 716 M982 560 C974 610 980 660 980 716\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"13\"/></mask><g mask=\"url(#s3k3)\"><path class=\"dk\" d=\"M778 560 C786 610 780 660 780 716 M982 560 C974 610 980 660 980 716\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#D9D4C8\" stroke-width=\"13\"/><path class=\"body\" d=\"M778 560 C786 610 780 660 780 716 M982 560 C974 610 980 660 980 716\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#F4F1EA\" stroke-width=\"10.4\" transform=\"translate(-0.9 -1.0)\"/><path class=\"hi\" d=\"M778 560 C786 610 780 660 780 716 M982 560 C974 610 980 660 980 716\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#FFFFFF\" stroke-width=\"3.9\" transform=\"translate(-1.9 -2.2)\" opacity=\".85\"/></g></g><g id=\"rb\"><path d=\"M802 640 C772 610 752 570 752 520 C752 470 790 440 796 410 L796 120 L964 120 L964 410 C970 440 1008 470 1008 520 C1008 570 988 610 958 640 Z\" fill=\"#F7DAD3\" stroke=\"#8F8A80\" stroke-width=\"26\" stroke-linejoin=\"round\"/><path d=\"M802 640 C772 610 752 570 752 520 C752 470 790 440 796 410 L796 120 L964 120 L964 410 C970 440 1008 470 1008 520 C1008 570 988 610 958 640 Z\" fill=\"#F7DAD3\" stroke=\"#F4F1EA\" stroke-width=\"19\" stroke-linejoin=\"round\"/><path d=\"M802 640 C772 610 752 570 752 520 C752 470 790 440 796 410 L796 120 L964 120 L964 410 C970 440 1008 470 1008 520 C1008 570 988 610 958 640 Z\" fill=\"#F7DAD3\" stroke=\"#FFFFFF\" stroke-width=\"5.3\" stroke-linejoin=\"round\" transform=\"translate(-3.0 -1.9)\"/></g><rect x=\"756\" y=\"98\" width=\"248\" height=\"24\" fill=\"#F3F0EA\"/><path id=\"rbv\" d=\"M816 641 L944 641\" stroke=\"#F7DAD3\" stroke-width=\"32\"/><g id=\"rbL\"><path d=\"M802 640 C810 564 850 540 876 580\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"15\" stroke-linecap=\"round\"/><path d=\"M802 640 C810 564 850 540 876 580\" fill=\"none\" stroke=\"#F1E6CB\" stroke-width=\"9\" stroke-linecap=\"round\"/></g><g id=\"rbR\"><path d=\"M958 640 C950 564 910 540 884 580\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"15\" stroke-linecap=\"round\"/><path d=\"M958 640 C950 564 910 540 884 580\" fill=\"none\" stroke=\"#F1E6CB\" stroke-width=\"9\" stroke-linecap=\"round\"/></g><ellipse id=\"rbnl\" cx=\"802\" cy=\"642\" rx=\"14\" ry=\"21\" fill=\"#D9584A\" stroke=\"#8C2B21\" stroke-width=\"3.5\"/><ellipse id=\"rbnr\" cx=\"958\" cy=\"642\" rx=\"14\" ry=\"21\" fill=\"#D9584A\" stroke=\"#8C2B21\" stroke-width=\"3.5\"/>\n  <path id=\"jet\" fill=\"none\" stroke=\"none\" d=\"M330 600 L330 880\"/>\n  <text x=\"330\" y=\"936\" text-anchor=\"middle\">remodelling</text><text x=\"880\" y=\"936\" text-anchor=\"middle\">reimplantation</text>\n  <g id=\"l-u\"><path class=\"lead\" d=\"M240 650 L150 560\"/><circle class=\"dot\" cx=\"150\" cy=\"560\" r=\"5\"/><text class=\"s\" x=\"76\" y=\"480\">annulus</text><text class=\"s\" x=\"76\" y=\"512\">left</text><text class=\"s\" x=\"76\" y=\"544\">free</text></g>\n  <g id=\"l-d\"><text class=\"bad big\" x=\"330\" y=\"92\" text-anchor=\"middle\">Dilates, leaks again</text></g>\n  <g id=\"l-k\"><path class=\"lead\" d=\"M986 690 L1060 620\"/><circle class=\"dot\" cx=\"1060\" cy=\"620\" r=\"5\"/><text class=\"s\" x=\"1040\" y=\"540\">annulus</text><text class=\"s\" x=\"1040\" y=\"572\">held inside</text><text class=\"s\" x=\"1040\" y=\"604\">the graft</text></g>\n  <g id=\"l-s\"><text class=\"good big\" x=\"880\" y=\"92\" text-anchor=\"middle\">Stays competent</text></g>\n</svg>\n",
+   "hidden": [
+    "#l-u",
+    "#l-d",
+    "#l-k",
+    "#l-s"
+   ],
+   "steps": [
+    {
+     "cue": "r",
+     "do": "show",
+     "target": "#l-u",
+     "note": "Remodelling: the sinuses are replaced, the annulus is unsupported."
+    },
+    {
+     "do": "pulse",
+     "target": "#ranl, #ranr",
+     "at": 0.3
+    },
+    {
+     "cue": "d",
+     "do": "to",
+     "target": "#ra path",
+     "dur": 2.0,
+     "note": "The annulus dilates and aortic regurgitation recurs.",
+     "to": {
+      "attr": {
+       "d": "M222 640 C192 610 194 570 194 520 C194 470 240 440 246 410 L246 120 L414 120 L414 410 C420 440 466 470 466 520 C466 570 468 610 438 640 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#raw path",
+     "dur": 2.0,
+     "to": {
+      "attr": {
+       "d": "M176 880 L176 664 C176 640 202 630 230 640 L230 880 Z M484 880 L484 664 C484 640 458 630 430 640 L430 880 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#rau",
+     "dur": 2.0,
+     "to": {
+      "attr": {
+       "d": "M228 630 L432 630 L432 880 L228 880 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#rav",
+     "dur": 2.0,
+     "to": {
+      "attr": {
+       "d": "M236 641 L424 641"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#ranl",
+     "dur": 2.0,
+     "to": {
+      "x": -30
+     }
+    },
+    {
+     "do": "to",
+     "target": "#ranr",
+     "dur": 2.0,
+     "to": {
+      "x": 30
+     }
+    },
+    {
+     "do": "to",
+     "target": "#raL path",
+     "dur": 2.0,
+     "to": {
+      "attr": {
+       "d": "M222 640 C230 576 274 556 296 594"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#raR path",
+     "dur": 2.0,
+     "to": {
+      "attr": {
+       "d": "M438 640 C430 576 386 556 364 594"
+      }
+     }
+    },
+    {
+     "do": "hide",
+     "target": "#l-u",
+     "dur": 0.3
+    },
+    {
+     "do": "flow",
+     "path": "#jet",
+     "at": 1.6,
+     "until": "k",
+     "count": 6,
+     "dur": 1.2,
+     "color": "#E8472A",
+     "r": 9
+    },
+    {
+     "do": "show",
+     "target": "#l-d",
+     "at": 1.4
+    },
+    {
+     "cue": "k",
+     "do": "show",
+     "target": "#l-k",
+     "note": "Reimplantation (David): the annulus is fixed inside the graft."
+    },
+    {
+     "do": "pulse",
+     "target": "#rbk",
+     "at": 0.3
+    },
+    {
+     "cue": "s",
+     "do": "show",
+     "target": "#l-s",
+     "note": "The preferred valve-sparing operation in children and young adults."
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "say": "{a}Replacing the root does not end the disease: the rest of the aorta stays at risk. {b}And patients with Ehlers Danlos syndrome carry a much higher surgical risk, because their tissues are fragile.",
+   "title": "After the root is replaced",
+   "items": [
+    {
+     "cue": "a",
+     "text": "The **rest of the aorta** stays at risk",
+     "icon": "alert"
+    },
+    {
+     "cue": "b",
+     "text": "Ehlers-Danlos: **much higher** surgical risk",
+     "tone": "bad"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}An unsupported annulus dilates in these children. {answer}Remodelling techniques should be considered obsolete for pediatric patients.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Reimplantation **fixes the annulus**"
+    }
+   ],
+   "answer": "A · **Remodelling is obsolete in children**"
+  }
+ ],
+ "look": "plate"
+}

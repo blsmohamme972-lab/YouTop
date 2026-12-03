@@ -1,0 +1,174 @@
+{
+ "id": "jh-q0386",
+ "topic": "Connective tissue disorders",
+ "source": "Johns Hopkins · Q82.4",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which of the following would not be a suitable patient for valve sparing root replacement?",
+   "text": "Who is **not suitable** for **valve-sparing root replacement?**"
+  },
+  {
+   "type": "answer",
+   "say": "The answer is {reveal}B. {state}A patient with asymmetric valve prolapse.",
+   "options": [
+    "Acute aortic dissection",
+    "Asymmetric valve prolapse",
+    "Annulus size 20 mm",
+    "Bicuspid aortic valve",
+    "Simultaneous mitral valve repair"
+   ],
+   "correct": 1,
+   "statement": "**Asymmetric valve prolapse** is not suitable."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Keep the valve, replace the wall",
+   "say": "{r}In valve sparing root replacement, the diseased sinuses are cut away, {g}and the patient's own valve is sewn inside a graft. {c}It lasts only if the cusps meet well, once the root is rebuilt.",
+   "svg": "<svg viewBox=\"-30 80 1030 880\" xmlns=\"http://www.w3.org/2000/svg\">\n  <defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><g id=\"rns\"><path class=\"muscle\" d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\"/><path d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" fill=\"url(#hatch)\" stroke=\"none\" opacity=\".55\"/><mask id=\"s3k1\"><path d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" fill=\"#fff\"/><path d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" fill=\"#000\" transform=\"translate(-9 -11)\"/></mask><path class=\"shade\" d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" mask=\"url(#s3k1)\"/></g><path id=\"rno\" d=\"M376 634 L524 634 L548 890 L378 890 Z\" fill=\"#F7DAD3\"/><g id=\"rnm\"><path d=\"M528 640 C534 720 542 800 550 880\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"16\" stroke-linecap=\"round\"/><path d=\"M528 640 C534 720 542 800 550 880\" fill=\"none\" stroke=\"#F1E6CB\" stroke-width=\"10\" stroke-linecap=\"round\"/></g><g id=\"rnlc\"><path d=\"M572 510 C628 500 668 530 698 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"20\"/><path class=\"body\" d=\"M572 510 C628 500 668 530 698 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"16\"/><path d=\"M572 510 C628 500 668 530 698 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"4.8\" transform=\"translate(-2.2 -2.6)\"/></g><g id=\"rnrc\"><path d=\"M328 510 C272 500 232 530 202 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"20\"/><path class=\"body\" d=\"M328 510 C272 500 232 530 202 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"16\"/><path d=\"M328 510 C272 500 232 530 202 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"4.8\" transform=\"translate(-2.2 -2.6)\"/></g><g id=\"rn\"><path d=\"M372 640 C342 610 322 570 322 520 C322 470 360 440 366 410 L366 120 L534 120 L534 410 C540 440 578 470 578 520 C578 570 558 610 528 640 Z\" fill=\"#F7DAD3\" stroke=\"#8C2B21\" stroke-width=\"26\" stroke-linejoin=\"round\"/><path d=\"M372 640 C342 610 322 570 322 520 C322 470 360 440 366 410 L366 120 L534 120 L534 410 C540 440 578 470 578 520 C578 570 558 610 528 640 Z\" fill=\"#F7DAD3\" stroke=\"#D9584A\" stroke-width=\"19\" stroke-linejoin=\"round\"/><path d=\"M372 640 C342 610 322 570 322 520 C322 470 360 440 366 410 L366 120 L534 120 L534 410 C540 440 578 470 578 520 C578 570 558 610 528 640 Z\" fill=\"#F7DAD3\" stroke=\"#F08A7B\" stroke-width=\"5.3\" stroke-linejoin=\"round\" transform=\"translate(-3.0 -1.9)\"/></g><rect class=\"cap\" x=\"326\" y=\"98\" width=\"248\" height=\"24\" fill=\"#F3F0EA\"/><path d=\"M386 641 L514 641\" stroke=\"#F7DAD3\" stroke-width=\"30\"/><g id=\"rnL\"><path d=\"M372 640 C380 564 420 540 446 580\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"15\" stroke-linecap=\"round\"/><path d=\"M372 640 C380 564 420 540 446 580\" fill=\"none\" stroke=\"#F1E6CB\" stroke-width=\"9\" stroke-linecap=\"round\"/></g><g id=\"rnR\"><path d=\"M528 640 C520 564 480 540 454 580\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"15\" stroke-linecap=\"round\"/><path d=\"M528 640 C520 564 480 540 454 580\" fill=\"none\" stroke=\"#F1E6CB\" stroke-width=\"9\" stroke-linecap=\"round\"/></g>\n  <g id=\"gr\"><g id=\"rg\"><path d=\"M372 640 C342 610 322 570 322 520 C322 470 360 440 366 410 L366 120 L534 120 L534 410 C540 440 578 470 578 520 C578 570 558 610 528 640 Z\" fill=\"#F7DAD3\" stroke=\"#8F8A80\" stroke-width=\"26\" stroke-linejoin=\"round\"/><path d=\"M372 640 C342 610 322 570 322 520 C322 470 360 440 366 410 L366 120 L534 120 L534 410 C540 440 578 470 578 520 C578 570 558 610 528 640 Z\" fill=\"#F7DAD3\" stroke=\"#F4F1EA\" stroke-width=\"19\" stroke-linejoin=\"round\"/><path d=\"M372 640 C342 610 322 570 322 520 C322 470 360 440 366 410 L366 120 L534 120 L534 410 C540 440 578 470 578 520 C578 570 558 610 528 640 Z\" fill=\"#F7DAD3\" stroke=\"#FFFFFF\" stroke-width=\"5.3\" stroke-linejoin=\"round\" transform=\"translate(-3.0 -1.9)\"/></g><rect x=\"326\" y=\"98\" width=\"248\" height=\"24\" fill=\"#F3F0EA\"/><path d=\"M386 643 L514 643\" stroke=\"#F7DAD3\" stroke-width=\"34\"/><g id=\"rgL\"><path d=\"M372 640 C380 564 420 540 446 580\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"15\" stroke-linecap=\"round\"/><path d=\"M372 640 C380 564 420 540 446 580\" fill=\"none\" stroke=\"#F1E6CB\" stroke-width=\"9\" stroke-linecap=\"round\"/></g><g id=\"rgR\"><path d=\"M528 640 C520 564 480 540 454 580\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"15\" stroke-linecap=\"round\"/><path d=\"M528 640 C520 564 480 540 454 580\" fill=\"none\" stroke=\"#F1E6CB\" stroke-width=\"9\" stroke-linecap=\"round\"/></g><path d=\"M354 150 L376 150 M524 150 L546 150\" stroke=\"#B9B4A8\" stroke-width=\"3\"/><path d=\"M354 176 L376 176 M524 176 L546 176\" stroke=\"#B9B4A8\" stroke-width=\"3\"/><path d=\"M354 202 L376 202 M524 202 L546 202\" stroke=\"#B9B4A8\" stroke-width=\"3\"/><path d=\"M354 228 L376 228 M524 228 L546 228\" stroke=\"#B9B4A8\" stroke-width=\"3\"/><path d=\"M354 254 L376 254 M524 254 L546 254\" stroke=\"#B9B4A8\" stroke-width=\"3\"/><path d=\"M354 280 L376 280 M524 280 L546 280\" stroke=\"#B9B4A8\" stroke-width=\"3\"/><path d=\"M354 306 L376 306 M524 306 L546 306\" stroke=\"#B9B4A8\" stroke-width=\"3\"/><path d=\"M354 332 L376 332 M524 332 L546 332\" stroke=\"#B9B4A8\" stroke-width=\"3\"/><path d=\"M354 358 L376 358 M524 358 L546 358\" stroke=\"#B9B4A8\" stroke-width=\"3\"/><path d=\"M354 384 L376 384 M524 384 L546 384\" stroke=\"#B9B4A8\" stroke-width=\"3\"/></g>\n  <path id=\"cl\" d=\"M300 470 C340 380 560 380 600 470\" fill=\"none\" stroke=\"#25282D\" stroke-width=\"5\" stroke-dasharray=\"4 10\" stroke-linecap=\"round\"/>\n  <g id=\"l-r\"><path class=\"lead\" d=\"M310 520 L150 420\"/><circle class=\"dot\" cx=\"150\" cy=\"420\" r=\"5\"/><text class=\"s\" x=\"-16\" y=\"340\">diseased</text><text class=\"s\" x=\"-16\" y=\"372\">sinuses are</text><text class=\"s\" x=\"-16\" y=\"404\">cut away</text></g>\n  <g id=\"l-g\"><path class=\"lead\" d=\"M560 300 L700 240\"/><circle class=\"dot\" cx=\"700\" cy=\"240\" r=\"5\"/><text class=\"s\" x=\"716\" y=\"220\">a graft replaces</text><text class=\"s\" x=\"716\" y=\"252\">the wall</text></g>\n  <g id=\"l-c\"><path class=\"lead\" d=\"M470 580 L700 520\"/><circle class=\"dot\" cx=\"700\" cy=\"520\" r=\"5\"/><text class=\"good\" x=\"716\" y=\"500\">the patient's own</text><text class=\"good\" x=\"716\" y=\"534\">cusps must meet</text></g>\n</svg>\n",
+   "hidden": [
+    "#gr",
+    "#cl",
+    "#l-r",
+    "#l-g",
+    "#l-c"
+   ],
+   "steps": [
+    {
+     "cue": "r",
+     "do": "show",
+     "target": "#cl",
+     "note": "The aneurysmal sinuses are excised."
+    },
+    {
+     "do": "show",
+     "target": "#l-r",
+     "at": 0.3
+    },
+    {
+     "cue": "g",
+     "do": "show",
+     "target": "#gr",
+     "dur": 1.2,
+     "note": "The native valve is resuspended inside a graft."
+    },
+    {
+     "do": "hide",
+     "target": "#cl",
+     "dur": 0.4
+    },
+    {
+     "do": "show",
+     "target": "#l-g",
+     "at": 0.6
+    },
+    {
+     "cue": "c",
+     "do": "show",
+     "target": "#l-c",
+     "note": "Durability depends on good coaptation of the native cusps."
+    },
+    {
+     "do": "pulse",
+     "target": "#rgL, #rgR",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "type": "draw",
+   "title": "One cusp hangs low",
+   "say": "{p}With marked, uneven prolapse, one cusp sags below the other. {j}The valve leaks in an eccentric jet, and a durable repair is unlikely. {v}This valve is better replaced.",
+   "svg": "<svg viewBox=\"-30 80 1030 880\" xmlns=\"http://www.w3.org/2000/svg\">\n  <defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><g id=\"rps\"><path class=\"muscle\" d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\"/><path d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" fill=\"url(#hatch)\" stroke=\"none\" opacity=\".55\"/><mask id=\"s4k2\"><path d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" fill=\"#fff\"/><path d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" fill=\"#000\" transform=\"translate(-9 -11)\"/></mask><path class=\"shade\" d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" mask=\"url(#s4k2)\"/></g><path id=\"rpo\" d=\"M376 634 L524 634 L548 890 L378 890 Z\" fill=\"#F7DAD3\"/><g id=\"rpm\"><path d=\"M528 640 C534 720 542 800 550 880\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"16\" stroke-linecap=\"round\"/><path d=\"M528 640 C534 720 542 800 550 880\" fill=\"none\" stroke=\"#F1E6CB\" stroke-width=\"10\" stroke-linecap=\"round\"/></g><g id=\"rplc\"><path d=\"M572 510 C628 500 668 530 698 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"20\"/><path class=\"body\" d=\"M572 510 C628 500 668 530 698 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"16\"/><path d=\"M572 510 C628 500 668 530 698 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"4.8\" transform=\"translate(-2.2 -2.6)\"/></g><g id=\"rprc\"><path d=\"M328 510 C272 500 232 530 202 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"20\"/><path class=\"body\" d=\"M328 510 C272 500 232 530 202 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"16\"/><path d=\"M328 510 C272 500 232 530 202 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"4.8\" transform=\"translate(-2.2 -2.6)\"/></g><g id=\"rp\"><path d=\"M372 640 C342 610 322 570 322 520 C322 470 360 440 366 410 L366 120 L534 120 L534 410 C540 440 578 470 578 520 C578 570 558 610 528 640 Z\" fill=\"#F7DAD3\" stroke=\"#8C2B21\" stroke-width=\"26\" stroke-linejoin=\"round\"/><path d=\"M372 640 C342 610 322 570 322 520 C322 470 360 440 366 410 L366 120 L534 120 L534 410 C540 440 578 470 578 520 C578 570 558 610 528 640 Z\" fill=\"#F7DAD3\" stroke=\"#D9584A\" stroke-width=\"19\" stroke-linejoin=\"round\"/><path d=\"M372 640 C342 610 322 570 322 520 C322 470 360 440 366 410 L366 120 L534 120 L534 410 C540 440 578 470 578 520 C578 570 558 610 528 640 Z\" fill=\"#F7DAD3\" stroke=\"#F08A7B\" stroke-width=\"5.3\" stroke-linejoin=\"round\" transform=\"translate(-3.0 -1.9)\"/></g><rect class=\"cap\" x=\"326\" y=\"98\" width=\"248\" height=\"24\" fill=\"#F3F0EA\"/><path d=\"M386 641 L514 641\" stroke=\"#F7DAD3\" stroke-width=\"30\"/><g id=\"rpL\"><path d=\"M372 640 C380 564 420 540 446 580\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"15\" stroke-linecap=\"round\"/><path d=\"M372 640 C380 564 420 540 446 580\" fill=\"none\" stroke=\"#F1E6CB\" stroke-width=\"9\" stroke-linecap=\"round\"/></g><g id=\"rpR\"><path d=\"M528 640 C520 564 480 540 454 580\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"15\" stroke-linecap=\"round\"/><path d=\"M528 640 C520 564 480 540 454 580\" fill=\"none\" stroke=\"#F1E6CB\" stroke-width=\"9\" stroke-linecap=\"round\"/></g>\n  <path id=\"jet\" fill=\"none\" stroke=\"none\" d=\"M446 632 C440 700 410 780 380 880\"/>\n  <g id=\"l-p\"><path class=\"lead\" d=\"M410 640 L150 520\"/><circle class=\"dot\" cx=\"150\" cy=\"520\" r=\"5\"/><text class=\"bad\" x=\"-16\" y=\"440\">one cusp</text><text class=\"bad\" x=\"-16\" y=\"474\">hangs below</text><text class=\"bad\" x=\"-16\" y=\"508\">the other</text></g>\n  <g id=\"l-j\"><text class=\"bad big\" x=\"660\" y=\"420\">Eccentric leak</text><text class=\"s\" x=\"660\" y=\"460\">a durable repair</text><text class=\"s\" x=\"660\" y=\"492\">is unlikely</text></g>\n  <g id=\"l-v\"><text class=\"big\" x=\"660\" y=\"620\">Replace the valve</text></g>\n</svg>\n",
+   "hidden": [
+    "#l-p",
+    "#l-j",
+    "#l-v"
+   ],
+   "steps": [
+    {
+     "cue": "p",
+     "do": "to",
+     "target": "#rpL path",
+     "dur": 1.4,
+     "note": "Asymmetric prolapse: one cusp below the level of the others.",
+     "to": {
+      "attr": {
+       "d": "M372 640 C392 610 410 610 440 656"
+      }
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-p",
+     "at": 0.6
+    },
+    {
+     "cue": "j",
+     "do": "flow",
+     "path": "#jet",
+     "until": "v",
+     "count": 6,
+     "dur": 1.3,
+     "color": "#E8472A",
+     "r": 9,
+     "note": "Eccentric regurgitation: a durable repair is unlikely."
+    },
+    {
+     "do": "show",
+     "target": "#l-j",
+     "at": 0.4
+    },
+    {
+     "cue": "v",
+     "do": "show",
+     "target": "#l-v",
+     "note": "Root and valve replacement is the better choice."
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "say": "{a}Acute dissection, {b}a bicuspid valve with good cusps, {c}a small annulus, {d}and a mitral repair at the same sitting do not, by themselves, rule it out.",
+   "title": "These do not rule it out",
+   "items": [
+    {
+     "cue": "a",
+     "text": "**Acute dissection**",
+     "tone": "good"
+    },
+    {
+     "cue": "b",
+     "text": "**Bicuspid valve** with good cusps",
+     "tone": "good"
+    },
+    {
+     "cue": "c",
+     "text": "A **small annulus**",
+     "tone": "good"
+    },
+    {
+     "cue": "d",
+     "text": "Concomitant **mitral repair**",
+     "tone": "good"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Sparing the valve needs cusps that meet. {answer}Asymmetric valve prolapse makes a patient unsuitable.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Good cusps: **spare.** Uneven prolapse: **replace**"
+    }
+   ],
+   "answer": "B · **Asymmetric valve prolapse**"
+  }
+ ],
+ "look": "plate"
+}

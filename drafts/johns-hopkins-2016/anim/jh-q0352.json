@@ -1,0 +1,161 @@
+{
+ "id": "jh-q0352",
+ "topic": "Transposition of the great arteries",
+ "source": "Johns Hopkins · Q74.3",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which is not correct regarding the clinical presentation of transposition of the great arteries?",
+   "text": "Which is **not correct** regarding the **clinical presentation of TGA?**"
+  },
+  {
+   "type": "answer",
+   "say": "The incorrect statement is {reveal}D. {state}Systolic murmurs are not present in ninety percent of infants; with an intact septum there is often no murmur at all.",
+   "options": [
+    "D-TGA is the most common cause of cyanosis in infants",
+    "Cyanosis is virtually universal with patients with D-TGA/IVS",
+    "Cyanosis is recognized in over 90 percent of neonates within the first 24 h",
+    "Systolic cardiac murmurs are present in 90 percent of infants",
+    "Murmurs may increase over time"
+   ],
+   "correct": 3,
+   "statement": "With an intact septum there is often **no murmur.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Blue, but quiet",
+   "say": "{a}The aorta rises in front, from the right ventricle, and carries blue blood to the body. {c}So cyanosis is the rule: more than ninety percent of these newborns are recognized within the first day. {q}Yet nothing in this heart is narrow, and nothing leaks.",
+   "svg": "<svg viewBox=\"-110 30 1110 900\" xmlns=\"http://www.w3.org/2000/svg\">\n  <defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><ellipse cx=\"520\" cy=\"912\" rx=\"280\" ry=\"26\" fill=\"#25282D\" opacity=\".16\" filter=\"url(#soft)\"/><g id=\"neck\"><path d=\"M500 176 L480 66 M590 144 L590 54 M672 164 L690 70\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"38\"/><mask id=\"s3k2\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M500 176 L480 66 M590 144 L590 54 M672 164 L690 70\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"32\"/></mask><g mask=\"url(#s3k2)\"><path class=\"dk\" d=\"M500 176 L480 66 M590 144 L590 54 M672 164 L690 70\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"32\"/><path class=\"body\" d=\"M500 176 L480 66 M590 144 L590 54 M672 164 L690 70\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"25.6\" transform=\"translate(-2.2 -2.6)\"/><path class=\"hi\" d=\"M500 176 L480 66 M590 144 L590 54 M672 164 L690 70\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"9.6\" transform=\"translate(-4.8 -5.4)\" opacity=\".85\"/></g></g><g transform=\"rotate(80 480 66)\"><ellipse cx=\"480\" cy=\"66\" rx=\"6.4\" ry=\"17.5\" fill=\"#F08A7B\" stroke=\"#8C2B21\" stroke-width=\"3\"/><ellipse cx=\"480\" cy=\"66\" rx=\"4.2\" ry=\"11.5\" fill=\"#6E1D16\"/></g><g transform=\"rotate(90 590 54)\"><ellipse cx=\"590\" cy=\"54\" rx=\"6.4\" ry=\"17.5\" fill=\"#F08A7B\" stroke=\"#8C2B21\" stroke-width=\"3\"/><ellipse cx=\"590\" cy=\"54\" rx=\"4.2\" ry=\"11.5\" fill=\"#6E1D16\"/></g><g transform=\"rotate(98 690 70)\"><ellipse cx=\"690\" cy=\"70\" rx=\"6.4\" ry=\"17.5\" fill=\"#F08A7B\" stroke=\"#8C2B21\" stroke-width=\"3\"/><ellipse cx=\"690\" cy=\"70\" rx=\"4.2\" ry=\"11.5\" fill=\"#6E1D16\"/></g><g id=\"ao\"><path d=\"M540 500 C520 420 470 320 480 240 C500 140 650 112 728 192 C764 240 760 330 756 480\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"90\"/><mask id=\"s3k3\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M540 500 C520 420 470 320 480 240 C500 140 650 112 728 192 C764 240 760 330 756 480\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"84\"/></mask><g mask=\"url(#s3k3)\"><path class=\"dk\" d=\"M540 500 C520 420 470 320 480 240 C500 140 650 112 728 192 C764 240 760 330 756 480\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"84\"/><path class=\"body\" d=\"M540 500 C520 420 470 320 480 240 C500 140 650 112 728 192 C764 240 760 330 756 480\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"67.2\" transform=\"translate(-5.9 -6.7)\"/><path class=\"hi\" d=\"M540 500 C520 420 470 320 480 240 C500 140 650 112 728 192 C764 240 760 330 756 480\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"25.2\" transform=\"translate(-12.6 -14.3)\" opacity=\".85\"/></g></g><g id=\"pab\"><path d=\"M152 332 C300 312 520 300 650 318 C720 302 800 312 872 338\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#3F4D94\" stroke-width=\"56\"/><mask id=\"s3k4\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M152 332 C300 312 520 300 650 318 C720 302 800 312 872 338\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"50\"/></mask><g mask=\"url(#s3k4)\"><path class=\"dk\" d=\"M152 332 C300 312 520 300 650 318 C720 302 800 312 872 338\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#5B6EBA\" stroke-width=\"50\"/><path class=\"body\" d=\"M152 332 C300 312 520 300 650 318 C720 302 800 312 872 338\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#7F92D6\" stroke-width=\"40.0\" transform=\"translate(-3.5 -4.0)\"/><path class=\"hi\" d=\"M152 332 C300 312 520 300 650 318 C720 302 800 312 872 338\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#AEBBEC\" stroke-width=\"15.0\" transform=\"translate(-7.5 -8.5)\" opacity=\".85\"/></g></g><g transform=\"rotate(0 152 332)\"><ellipse cx=\"152\" cy=\"332\" rx=\"10.0\" ry=\"26.5\" fill=\"#AEBBEC\" stroke=\"#3F4D94\" stroke-width=\"3\"/><ellipse cx=\"152\" cy=\"332\" rx=\"6.5\" ry=\"18.0\" fill=\"#2C3670\"/></g><g transform=\"rotate(0 872 338)\"><ellipse cx=\"872\" cy=\"338\" rx=\"10.0\" ry=\"26.5\" fill=\"#AEBBEC\" stroke=\"#3F4D94\" stroke-width=\"3\"/><ellipse cx=\"872\" cy=\"338\" rx=\"6.5\" ry=\"18.0\" fill=\"#2C3670\"/></g><g id=\"lvn\"><path d=\"M740 432 L868 414 M746 492 L870 496\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"34\"/><mask id=\"s3k5\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M740 432 L868 414 M746 492 L870 496\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"28\"/></mask><g mask=\"url(#s3k5)\"><path class=\"dk\" d=\"M740 432 L868 414 M746 492 L870 496\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"28\"/><path class=\"body\" d=\"M740 432 L868 414 M746 492 L870 496\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"22.4\" transform=\"translate(-2.0 -2.2)\"/><path class=\"hi\" d=\"M740 432 L868 414 M746 492 L870 496\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"8.4\" transform=\"translate(-4.2 -4.8)\" opacity=\".85\"/></g></g><g transform=\"rotate(-8 868 414)\"><ellipse cx=\"868\" cy=\"414\" rx=\"5.6\" ry=\"15.5\" fill=\"#F08A7B\" stroke=\"#8C2B21\" stroke-width=\"3\"/><ellipse cx=\"868\" cy=\"414\" rx=\"3.6\" ry=\"10.1\" fill=\"#6E1D16\"/></g><g transform=\"rotate(2 870 496)\"><ellipse cx=\"870\" cy=\"496\" rx=\"5.6\" ry=\"15.5\" fill=\"#F08A7B\" stroke=\"#8C2B21\" stroke-width=\"3\"/><ellipse cx=\"870\" cy=\"496\" rx=\"3.6\" ry=\"10.1\" fill=\"#6E1D16\"/></g><g id=\"rvn\"><path d=\"M250 440 L140 428 M250 506 L138 506\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"34\"/><mask id=\"s3k6\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M250 440 L140 428 M250 506 L138 506\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"28\"/></mask><g mask=\"url(#s3k6)\"><path class=\"dk\" d=\"M250 440 L140 428 M250 506 L138 506\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"28\"/><path class=\"body\" d=\"M250 440 L140 428 M250 506 L138 506\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"22.4\" transform=\"translate(-2.0 -2.2)\"/><path class=\"hi\" d=\"M250 440 L140 428 M250 506 L138 506\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"8.4\" transform=\"translate(-4.2 -4.8)\" opacity=\".85\"/></g></g><g transform=\"rotate(6 140 428)\"><ellipse cx=\"140\" cy=\"428\" rx=\"5.6\" ry=\"15.5\" fill=\"#F08A7B\" stroke=\"#8C2B21\" stroke-width=\"3\"/><ellipse cx=\"140\" cy=\"428\" rx=\"3.6\" ry=\"10.1\" fill=\"#6E1D16\"/></g><g transform=\"rotate(0 138 506)\"><ellipse cx=\"138\" cy=\"506\" rx=\"5.6\" ry=\"15.5\" fill=\"#F08A7B\" stroke=\"#8C2B21\" stroke-width=\"3\"/><ellipse cx=\"138\" cy=\"506\" rx=\"3.6\" ry=\"10.1\" fill=\"#6E1D16\"/></g><g id=\"laa\"><defs><radialGradient id=\"s3k7\" cx=\"0.3\" cy=\"0.25\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#F1CEC6\"/><stop offset=\".5\" stop-color=\"#DFAEA4\"/><stop offset=\"1\" stop-color=\"#C08A7F\"/></radialGradient></defs><path class=\"body\" d=\"M690 424 C716 384 790 388 804 440 C810 484 772 508 730 504 C700 500 678 462 690 424 Z\" fill=\"url(#s3k7)\" stroke=\"#96584E\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/></g><g id=\"svc\"><path d=\"M300 86 L300 380\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#3F4D94\" stroke-width=\"80\"/><mask id=\"s3k8\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M300 86 L300 380\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"74\"/></mask><g mask=\"url(#s3k8)\"><path class=\"dk\" d=\"M300 86 L300 380\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#5B6EBA\" stroke-width=\"74\"/><path class=\"body\" d=\"M300 86 L300 380\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#7F92D6\" stroke-width=\"59.2\" transform=\"translate(-5.2 -5.9)\"/><path class=\"hi\" d=\"M300 86 L300 380\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#AEBBEC\" stroke-width=\"22.2\" transform=\"translate(-11.1 -12.6)\" opacity=\".85\"/></g></g><g transform=\"rotate(90 300 86)\"><ellipse cx=\"300\" cy=\"86\" rx=\"14.8\" ry=\"38.5\" fill=\"#AEBBEC\" stroke=\"#3F4D94\" stroke-width=\"3\"/><ellipse cx=\"300\" cy=\"86\" rx=\"9.6\" ry=\"26.6\" fill=\"#2C3670\"/></g><g id=\"ivc\"><path d=\"M300 770 L300 600\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#3F4D94\" stroke-width=\"80\"/><mask id=\"s3k9\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M300 770 L300 600\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"74\"/></mask><g mask=\"url(#s3k9)\"><path class=\"dk\" d=\"M300 770 L300 600\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#5B6EBA\" stroke-width=\"74\"/><path class=\"body\" d=\"M300 770 L300 600\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#7F92D6\" stroke-width=\"59.2\" transform=\"translate(-5.2 -5.9)\"/><path class=\"hi\" d=\"M300 770 L300 600\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#AEBBEC\" stroke-width=\"22.2\" transform=\"translate(-11.1 -12.6)\" opacity=\".85\"/></g></g><g transform=\"rotate(90 300 770)\"><ellipse cx=\"300\" cy=\"770\" rx=\"14.8\" ry=\"38.5\" fill=\"#AEBBEC\" stroke=\"#3F4D94\" stroke-width=\"3\"/><ellipse cx=\"300\" cy=\"770\" rx=\"9.6\" ry=\"26.6\" fill=\"#2C3670\"/></g><g id=\"ra\"><defs><radialGradient id=\"s3k10\" cx=\"0.3\" cy=\"0.25\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#F1CEC6\"/><stop offset=\".5\" stop-color=\"#DFAEA4\"/><stop offset=\"1\" stop-color=\"#C08A7F\"/></radialGradient></defs><path class=\"body\" d=\"M336 332 C262 318 190 380 180 482 C172 584 232 654 322 654 C362 642 372 500 362 400 Z\" fill=\"url(#s3k10)\" stroke=\"#96584E\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/></g><g id=\"pa\"><path d=\"M610 500 C640 430 650 380 652 318\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#3F4D94\" stroke-width=\"86\"/><mask id=\"s3k11\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M610 500 C640 430 650 380 652 318\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"80\"/></mask><g mask=\"url(#s3k11)\"><path class=\"dk\" d=\"M610 500 C640 430 650 380 652 318\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#5B6EBA\" stroke-width=\"80\"/><path class=\"body\" d=\"M610 500 C640 430 650 380 652 318\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#7F92D6\" stroke-width=\"64.0\" transform=\"translate(-5.6 -6.4)\"/><path class=\"hi\" d=\"M610 500 C640 430 650 380 652 318\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#AEBBEC\" stroke-width=\"24.0\" transform=\"translate(-12.0 -13.6)\" opacity=\".85\"/></g></g><clipPath id=\"s3k1\"><rect x=\"370\" y=\"216\" width=\"230\" height=\"330\"/></clipPath><g clip-path=\"url(#s3k1)\"><g id=\"ao2\"><path d=\"M540 500 C520 420 470 320 480 240 C500 140 650 112 728 192 C764 240 760 330 756 480\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"90\"/><mask id=\"s3k12\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M540 500 C520 420 470 320 480 240 C500 140 650 112 728 192 C764 240 760 330 756 480\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"84\"/></mask><g mask=\"url(#s3k12)\"><path class=\"dk\" d=\"M540 500 C520 420 470 320 480 240 C500 140 650 112 728 192 C764 240 760 330 756 480\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"84\"/><path class=\"body\" d=\"M540 500 C520 420 470 320 480 240 C500 140 650 112 728 192 C764 240 760 330 756 480\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"67.2\" transform=\"translate(-5.9 -6.7)\"/><path class=\"hi\" d=\"M540 500 C520 420 470 320 480 240 C500 140 650 112 728 192 C764 240 760 330 756 480\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"25.2\" transform=\"translate(-12.6 -14.3)\" opacity=\".85\"/></g></g></g><g id=\"vent\"><defs><radialGradient id=\"s3k13\" cx=\"0.34\" cy=\"0.2\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#F4C6BA\"/><stop offset=\".5\" stop-color=\"#E7A193\"/><stop offset=\"1\" stop-color=\"#C97868\"/></radialGradient></defs><path class=\"body\" d=\"M352 470 C400 452 470 474 520 480 C560 486 612 470 652 476 C704 482 752 492 774 522 C802 612 742 792 642 886 C622 902 590 900 568 886 C440 822 330 722 318 622 C314 560 330 502 352 470 Z\" fill=\"url(#s3k13)\" stroke=\"#A9574A\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/></g><g id=\"gl\"><path d=\"M372 520 C352 580 360 660 420 740\" fill=\"none\" stroke=\"#fff\" stroke-width=\"14\" stroke-linecap=\"round\" opacity=\"0.3\"/></g><g id=\"raa\"><defs><radialGradient id=\"s3k14\" cx=\"0.3\" cy=\"0.25\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#F1CEC6\"/><stop offset=\".5\" stop-color=\"#DFAEA4\"/><stop offset=\"1\" stop-color=\"#C08A7F\"/></radialGradient></defs><path class=\"body\" d=\"M338 384 C380 352 452 384 472 442 C474 474 440 490 400 484 C368 480 340 472 332 452 Z\" fill=\"url(#s3k14)\" stroke=\"#96584E\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/></g><path d=\"M452 482 C400 484 350 524 330 604 M650 494 C674 584 678 722 630 874\" fill=\"none\" stroke=\"#B0584C\" stroke-width=\"26\" stroke-linecap=\"round\" opacity=\".28\"/><g id=\"lad\"><path d=\"M648 492 C672 582 676 722 628 872\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"15\"/><path class=\"body\" d=\"M648 492 C672 582 676 722 628 872\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"11\"/><path d=\"M648 492 C672 582 676 722 628 872\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"3.3\" transform=\"translate(-1.5 -1.8)\"/></g><g id=\"dg\"><path d=\"M664 584 C700 612 720 652 726 704\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"12\"/><path class=\"body\" d=\"M664 584 C700 612 720 652 726 704\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"8\"/><path d=\"M664 584 C700 612 720 652 726 704\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"2.4\" transform=\"translate(-1.1 -1.3)\"/></g><g id=\"rca\"><path d=\"M456 482 C402 484 352 524 330 602 C324 642 332 682 352 712\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"15\"/><path class=\"body\" d=\"M456 482 C402 484 352 524 330 602 C324 642 332 682 352 712\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"11\"/><path d=\"M456 482 C402 484 352 524 330 602 C324 642 332 682 352 712\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"3.3\" transform=\"translate(-1.5 -1.8)\"/></g><g id=\"am\"><path d=\"M372 546 C430 580 470 640 486 700\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"12\"/><path class=\"body\" d=\"M372 546 C430 580 470 640 486 700\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"8\"/><path d=\"M372 546 C430 580 470 640 486 700\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"2.4\" transform=\"translate(-1.1 -1.3)\"/></g>\n  <g id=\"l-a\"><path class=\"lead\" d=\"M470 300 L110 180\"/><circle class=\"dot\" cx=\"110\" cy=\"180\" r=\"5\"/><text class=\"s\" x=\"-96\" y=\"130\">aorta in front,</text><text class=\"s\" x=\"-96\" y=\"162\">from the right ventricle</text></g>\n  <g id=\"l-c\"><text class=\"bad big\" x=\"-96\" y=\"800\">Blue on day one</text><text class=\"s\" x=\"-96\" y=\"840\">over 90 percent are</text><text class=\"s\" x=\"-96\" y=\"872\">recognized in 24 hours</text></g>\n  <g id=\"l-q\"><text class=\"big\" x=\"790\" y=\"700\">...but quiet</text></g>\n</svg>\n",
+   "hidden": [
+    "#l-a",
+    "#l-c",
+    "#l-q"
+   ],
+   "steps": [
+    {
+     "cue": "a",
+     "do": "show",
+     "target": "#l-a",
+     "note": "The aorta arises from the right ventricle: deoxygenated blood to the body."
+    },
+    {
+     "do": "pulse",
+     "target": "#ao2",
+     "at": 0.3
+    },
+    {
+     "cue": "c",
+     "do": "show",
+     "target": "#l-c",
+     "note": "Cyanosis is nearly universal; over 90 percent are recognized within 24 hours."
+    },
+    {
+     "cue": "q",
+     "do": "show",
+     "target": "#l-q",
+     "note": "With an intact septum there is no turbulent flow."
+    }
+   ]
+  },
+  {
+   "type": "draw",
+   "title": "What the stethoscope hears",
+   "say": "{n}With an intact septum, the two heart sounds are followed by silence: often no murmur at all. {m}A murmur belongs to a septal defect, or to outflow obstruction. {g}And as the lung resistance falls, it may grow louder over the first weeks.",
+   "svg": "<svg viewBox=\"-60 130 1180 760\" xmlns=\"http://www.w3.org/2000/svg\">\n  <path d=\"M60 250 L60 410\" stroke=\"rgba(37,40,45,.12)\" stroke-width=\"2\"/><path d=\"M130 250 L130 410\" stroke=\"rgba(37,40,45,.12)\" stroke-width=\"2\"/><path d=\"M200 250 L200 410\" stroke=\"rgba(37,40,45,.12)\" stroke-width=\"2\"/><path d=\"M270 250 L270 410\" stroke=\"rgba(37,40,45,.12)\" stroke-width=\"2\"/><path d=\"M340 250 L340 410\" stroke=\"rgba(37,40,45,.12)\" stroke-width=\"2\"/><path d=\"M410 250 L410 410\" stroke=\"rgba(37,40,45,.12)\" stroke-width=\"2\"/><path d=\"M480 250 L480 410\" stroke=\"rgba(37,40,45,.12)\" stroke-width=\"2\"/><path d=\"M550 250 L550 410\" stroke=\"rgba(37,40,45,.12)\" stroke-width=\"2\"/><path d=\"M620 250 L620 410\" stroke=\"rgba(37,40,45,.12)\" stroke-width=\"2\"/><path d=\"M690 250 L690 410\" stroke=\"rgba(37,40,45,.12)\" stroke-width=\"2\"/><path d=\"M760 250 L760 410\" stroke=\"rgba(37,40,45,.12)\" stroke-width=\"2\"/><path d=\"M830 250 L830 410\" stroke=\"rgba(37,40,45,.12)\" stroke-width=\"2\"/><path d=\"M900 250 L900 410\" stroke=\"rgba(37,40,45,.12)\" stroke-width=\"2\"/><path d=\"M970 250 L970 410\" stroke=\"rgba(37,40,45,.12)\" stroke-width=\"2\"/><path d=\"M1040 250 L1040 410\" stroke=\"rgba(37,40,45,.12)\" stroke-width=\"2\"/><path d=\"M60 580 L60 740\" stroke=\"rgba(37,40,45,.12)\" stroke-width=\"2\"/><path d=\"M130 580 L130 740\" stroke=\"rgba(37,40,45,.12)\" stroke-width=\"2\"/><path d=\"M200 580 L200 740\" stroke=\"rgba(37,40,45,.12)\" stroke-width=\"2\"/><path d=\"M270 580 L270 740\" stroke=\"rgba(37,40,45,.12)\" stroke-width=\"2\"/><path d=\"M340 580 L340 740\" stroke=\"rgba(37,40,45,.12)\" stroke-width=\"2\"/><path d=\"M410 580 L410 740\" stroke=\"rgba(37,40,45,.12)\" stroke-width=\"2\"/><path d=\"M480 580 L480 740\" stroke=\"rgba(37,40,45,.12)\" stroke-width=\"2\"/><path d=\"M550 580 L550 740\" stroke=\"rgba(37,40,45,.12)\" stroke-width=\"2\"/><path d=\"M620 580 L620 740\" stroke=\"rgba(37,40,45,.12)\" stroke-width=\"2\"/><path d=\"M690 580 L690 740\" stroke=\"rgba(37,40,45,.12)\" stroke-width=\"2\"/><path d=\"M760 580 L760 740\" stroke=\"rgba(37,40,45,.12)\" stroke-width=\"2\"/><path d=\"M830 580 L830 740\" stroke=\"rgba(37,40,45,.12)\" stroke-width=\"2\"/><path d=\"M900 580 L900 740\" stroke=\"rgba(37,40,45,.12)\" stroke-width=\"2\"/><path d=\"M970 580 L970 740\" stroke=\"rgba(37,40,45,.12)\" stroke-width=\"2\"/><path d=\"M1040 580 L1040 740\" stroke=\"rgba(37,40,45,.12)\" stroke-width=\"2\"/><path d=\"M40 330 L1060 330 M40 660 L1060 660\" stroke=\"rgba(37,40,45,.18)\" stroke-width=\"2\"/>\n  <text class=\"mono\" x=\"40\" y=\"220\">INTACT SEPTUM</text><text class=\"mono\" x=\"40\" y=\"550\">WITH A SEPTAL DEFECT OR OUTFLOW OBSTRUCTION</text>\n  <path id=\"t1\" fill=\"none\" stroke=\"#25282D\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\" d=\"M40 330 L48 276 L56 378 L64 294 L72 356 L80 330 L230 330 L237 290 L244 364 L251 310 L258 330 L370 330 370 330 L378 276 L386 378 L394 294 L402 356 L410 330 L560 330 L567 290 L574 364 L581 310 L588 330 L700 330 700 330 L708 276 L716 378 L724 294 L732 356 L740 330 L890 330 L897 290 L904 364 L911 310 L918 330 L1030 330\"/>\n  <path id=\"t2\" fill=\"none\" stroke=\"#25282D\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\" d=\"M40 660 L48 606 L56 708 L64 624 L72 686 L80 660 L230 660 L237 620 L244 694 L251 640 L258 660 L370 660 370 660 L378 606 L386 708 L394 624 L402 686 L410 660 L560 660 L567 620 L574 694 L581 640 L588 660 L700 660 700 660 L708 606 L716 708 L724 624 L732 686 L740 660 L890 660 L897 620 L904 694 L911 640 L918 660 L1030 660\"/>\n  <g id=\"mm\" fill=\"none\" stroke=\"#E8472A\" stroke-width=\"4\" stroke-linejoin=\"round\"><path id=\"m1\" d=\"M88 660 L96 666 L103 651 L111 670 L118 648 L126 673 L133 647 L141 674 L148 646 L156 674 L164 646 L171 674 L179 647 L186 673 L194 648 L201 670 L209 651 L216 666 L224 660\"/><path id=\"m2\" d=\"M418 660 L426 666 L433 651 L441 670 L448 648 L456 673 L463 647 L471 674 L478 646 L486 674 L494 646 L501 674 L509 647 L516 673 L524 648 L531 670 L539 651 L546 666 L554 660\"/><path id=\"m3\" d=\"M748 660 L756 666 L763 651 L771 670 L778 648 L786 673 L793 647 L801 674 L808 646 L816 674 L824 646 L831 674 L839 647 L846 673 L854 648 L861 670 L869 651 L876 666 L884 660\"/></g>\n  <g id=\"s12\"><text class=\"s\" x=\"60\" y=\"430\" text-anchor=\"middle\">S1</text><text class=\"s\" x=\"244\" y=\"430\" text-anchor=\"middle\">S2</text></g>\n  <g id=\"l-n\"><text class=\"good big\" x=\"1060\" y=\"230\" text-anchor=\"end\">Often no murmur</text></g>\n  <g id=\"l-m\"><text class=\"bad big\" x=\"1060\" y=\"790\" text-anchor=\"end\">Systolic murmur</text><text class=\"s\" x=\"1060\" y=\"830\" text-anchor=\"end\">and it may grow louder with time</text></g>\n</svg>\n",
+   "hidden": [
+    "#t1",
+    "#t2",
+    "#mm",
+    "#s12",
+    "#l-n",
+    "#l-m"
+   ],
+   "steps": [
+    {
+     "cue": "n",
+     "do": "draw",
+     "target": "#t1",
+     "dur": 2.2,
+     "note": "Intact septum: first and second heart sounds, often no murmur."
+    },
+    {
+     "do": "show",
+     "target": "#s12",
+     "at": 0.6
+    },
+    {
+     "do": "show",
+     "target": "#l-n",
+     "at": 1.6
+    },
+    {
+     "cue": "m",
+     "do": "draw",
+     "target": "#t2",
+     "dur": 1.6,
+     "note": "A systolic murmur points to a VSD or left ventricular outflow obstruction."
+    },
+    {
+     "do": "show",
+     "target": "#mm",
+     "at": 1.0
+    },
+    {
+     "do": "show",
+     "target": "#l-m",
+     "at": 1.2
+    },
+    {
+     "cue": "g",
+     "do": "to",
+     "target": "#m1",
+     "dur": 0.8,
+     "note": "The murmur may increase as pulmonary vascular resistance falls.",
+     "to": {
+      "attr": {
+       "d": "M88 660 L96 670 L103 646 L111 676 L118 642 L126 680 L133 639 L141 681 L148 638 L156 682 L164 638 L171 681 L179 639 L186 680 L194 642 L201 676 L209 646 L216 670 L224 660"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#m2",
+     "at": 0.5,
+     "dur": 0.8,
+     "to": {
+      "attr": {
+       "d": "M418 660 L426 676 L433 637 L441 687 L448 630 L456 692 L463 626 L471 695 L478 624 L486 696 L494 624 L501 695 L509 626 L516 692 L524 630 L531 687 L539 637 L546 676 L554 660"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#m3",
+     "at": 1.0,
+     "dur": 0.8,
+     "to": {
+      "attr": {
+       "d": "M748 660 L756 684 L763 627 L771 699 L778 617 L786 707 L793 611 L801 711 L808 608 L816 712 L824 608 L831 711 L839 611 L846 707 L854 617 L861 699 L869 627 L876 684 L884 660"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Transposition is the commonest cyanotic lesion of the newborn, and nearly every baby is blue. {answer}But a systolic murmur is often absent.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Commonest cyanotic lesion **in the newborn**"
+    }
+   ],
+   "answer": "D · **Murmur in 90 percent: false**"
+  }
+ ],
+ "look": "plate"
+}

@@ -1,0 +1,217 @@
+{
+ "id": "jh-q0385",
+ "topic": "Connective tissue disorders",
+ "source": "Johns Hopkins · Q82.3",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which is not an indication for surgery in patients with connective tissue disorders?",
+   "text": "Which is **not an indication** for surgery in **connective tissue disorders?**"
+  },
+  {
+   "type": "answer",
+   "say": "The answer is {reveal}E. {state}An eight year old patient with a z score over three: that alone is not an indication.",
+   "options": [
+    "Marfan syndrome and aortic root size 5 cm",
+    "Bicuspid aortic valve and aneurysm growth rate 12 mm during the last year",
+    "Progressive aortic insufficiency",
+    "Family history of premature aortic dissection",
+    "Eight-year old patient with z-score over 3"
+   ],
+   "correct": 4,
+   "statement": "A **z-score over 3** alone is **not** an indication."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "What sends the root to surgery",
+   "say": "{s}First, size: a root of about five centimetres in Marfan syndrome, and less in Loeys Dietz. {g}Second, speed: a root that grows fast. {r}Third, a valve that leaks more and more. {f}And fourth, a family history of early dissection.",
+   "svg": "<svg viewBox=\"60 60 1160 900\" xmlns=\"http://www.w3.org/2000/svg\">\n  <defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><g id=\"rts\"><path class=\"muscle\" d=\"M102 890 L102 700 C102 660 192 644 252 636 L258 890 Z\"/><path d=\"M102 890 L102 700 C102 660 192 644 252 636 L258 890 Z\" fill=\"url(#hatch)\" stroke=\"none\" opacity=\".55\"/><mask id=\"s3k1\"><path d=\"M102 890 L102 700 C102 660 192 644 252 636 L258 890 Z\" fill=\"#fff\"/><path d=\"M102 890 L102 700 C102 660 192 644 252 636 L258 890 Z\" fill=\"#000\" transform=\"translate(-9 -11)\"/></mask><path class=\"shade\" d=\"M102 890 L102 700 C102 660 192 644 252 636 L258 890 Z\" mask=\"url(#s3k1)\"/></g><path id=\"rto\" d=\"M256 634 L404 634 L428 890 L258 890 Z\" fill=\"#F7DAD3\"/><g id=\"rtm\"><path d=\"M408 640 C414 720 422 800 430 880\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"16\" stroke-linecap=\"round\"/><path d=\"M408 640 C414 720 422 800 430 880\" fill=\"none\" stroke=\"#F1E6CB\" stroke-width=\"10\" stroke-linecap=\"round\"/></g><g id=\"rtlc\"><path d=\"M452 510 C508 500 548 530 578 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"20\"/><path class=\"body\" d=\"M452 510 C508 500 548 530 578 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"16\"/><path d=\"M452 510 C508 500 548 530 578 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"4.8\" transform=\"translate(-2.2 -2.6)\"/></g><g id=\"rtrc\"><path d=\"M208 510 C152 500 112 530 82 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"20\"/><path class=\"body\" d=\"M208 510 C152 500 112 530 82 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"16\"/><path d=\"M208 510 C152 500 112 530 82 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"4.8\" transform=\"translate(-2.2 -2.6)\"/></g><g id=\"rt\"><path d=\"M252 640 C222 610 202 570 202 520 C202 470 240 440 246 410 L246 120 L414 120 L414 410 C420 440 458 470 458 520 C458 570 438 610 408 640 Z\" fill=\"#F7DAD3\" stroke=\"#8C2B21\" stroke-width=\"26\" stroke-linejoin=\"round\"/><path d=\"M252 640 C222 610 202 570 202 520 C202 470 240 440 246 410 L246 120 L414 120 L414 410 C420 440 458 470 458 520 C458 570 438 610 408 640 Z\" fill=\"#F7DAD3\" stroke=\"#D9584A\" stroke-width=\"19\" stroke-linejoin=\"round\"/><path d=\"M252 640 C222 610 202 570 202 520 C202 470 240 440 246 410 L246 120 L414 120 L414 410 C420 440 458 470 458 520 C458 570 438 610 408 640 Z\" fill=\"#F7DAD3\" stroke=\"#F08A7B\" stroke-width=\"5.3\" stroke-linejoin=\"round\" transform=\"translate(-3.0 -1.9)\"/></g><rect class=\"cap\" x=\"206\" y=\"98\" width=\"248\" height=\"24\" fill=\"#F3F0EA\"/><path d=\"M266 641 L394 641\" stroke=\"#F7DAD3\" stroke-width=\"30\"/><g id=\"rtL\"><path d=\"M252 640 C260 564 300 540 326 580\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"15\" stroke-linecap=\"round\"/><path d=\"M252 640 C260 564 300 540 326 580\" fill=\"none\" stroke=\"#F1E6CB\" stroke-width=\"9\" stroke-linecap=\"round\"/></g><g id=\"rtR\"><path d=\"M408 640 C400 564 360 540 334 580\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"15\" stroke-linecap=\"round\"/><path d=\"M408 640 C400 564 360 540 334 580\" fill=\"none\" stroke=\"#F1E6CB\" stroke-width=\"9\" stroke-linecap=\"round\"/></g>\n  <path id=\"cal\" d=\"M202 520 L458 520 M202 496 L202 544 M458 496 L458 544\" fill=\"none\" stroke=\"#25282D\" stroke-width=\"5\" stroke-linecap=\"round\"/>\n  <path id=\"jet\" fill=\"none\" stroke=\"none\" d=\"M330 590 L330 870\"/>\n  <text class=\"mono\" x=\"640\" y=\"170\">INDICATIONS</text>\n  <g id=\"i1\"><circle cx=\"668\" cy=\"248\" r=\"24\" fill=\"#25282D\"/><text x=\"668\" y=\"260\" text-anchor=\"middle\" style=\"fill:#F3F0EA\">1</text><text x=\"712\" y=\"254\">Size: about 5 cm</text><text class=\"s\" x=\"712\" y=\"288\">in Marfan; less in Loeys-Dietz</text></g><g id=\"i2\"><circle cx=\"668\" cy=\"388\" r=\"24\" fill=\"#25282D\"/><text x=\"668\" y=\"400\" text-anchor=\"middle\" style=\"fill:#F3F0EA\">2</text><text x=\"712\" y=\"394\">Fast growth</text><text class=\"s\" x=\"712\" y=\"428\">a root that widens quickly</text></g>\n  <g id=\"i3\"><circle cx=\"668\" cy=\"528\" r=\"24\" fill=\"#25282D\"/><text x=\"668\" y=\"540\" text-anchor=\"middle\" style=\"fill:#F3F0EA\">3</text><text x=\"712\" y=\"534\">Progressive regurgitation</text><text class=\"s\" x=\"712\" y=\"568\">the valve leaks more and more</text></g><g id=\"i4\"><circle cx=\"668\" cy=\"668\" r=\"24\" fill=\"#25282D\"/><text x=\"668\" y=\"680\" text-anchor=\"middle\" style=\"fill:#F3F0EA\">4</text><text x=\"712\" y=\"674\">Family history</text><text class=\"s\" x=\"712\" y=\"708\">of premature dissection</text></g>\n</svg>\n",
+   "hidden": [
+    "#cal",
+    "#i1",
+    "#i2",
+    "#i3",
+    "#i4"
+   ],
+   "steps": [
+    {
+     "cue": "s",
+     "do": "show",
+     "target": "#cal",
+     "note": "Absolute size: about 5 cm in Marfan syndrome, less in Loeys-Dietz."
+    },
+    {
+     "do": "show",
+     "target": "#i1",
+     "at": 0.2
+    },
+    {
+     "do": "to",
+     "target": "#rt path",
+     "at": 0.5,
+     "dur": 1.6,
+     "to": {
+      "attr": {
+       "d": "M252 640 C222 610 170 570 170 520 C170 470 224 440 230 410 L230 120 L430 120 L430 410 C436 440 490 470 490 520 C490 570 438 610 408 640 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#cal",
+     "at": 0.5,
+     "dur": 1.6,
+     "to": {
+      "attr": {
+       "d": "M170 520 L490 520 M170 496 L170 544 M490 496 L490 544"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#rtlc, #rtrc",
+     "at": 0.5,
+     "dur": 0.4,
+     "to": {
+      "opacity": 0
+     }
+    },
+    {
+     "cue": "g",
+     "do": "show",
+     "target": "#i2",
+     "note": "Rapid growth of the aneurysm."
+    },
+    {
+     "do": "to",
+     "target": "#rt path",
+     "at": 0.2,
+     "dur": 1.0,
+     "to": {
+      "attr": {
+       "d": "M252 640 C222 610 146 570 146 520 C146 470 208 440 214 410 L214 120 L446 120 L446 410 C452 440 514 470 514 520 C514 570 438 610 408 640 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#cal",
+     "at": 0.2,
+     "dur": 1.0,
+     "to": {
+      "attr": {
+       "d": "M146 520 L514 520 M146 496 L146 544 M514 496 L514 544"
+      }
+     }
+    },
+    {
+     "cue": "r",
+     "do": "show",
+     "target": "#i3",
+     "note": "Progressive aortic insufficiency."
+    },
+    {
+     "do": "to",
+     "target": "#rtL path",
+     "dur": 0.9,
+     "to": {
+      "attr": {
+       "d": "M252 640 C260 576 274 556 296 594"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#rtR path",
+     "dur": 0.9,
+     "to": {
+      "attr": {
+       "d": "M408 640 C400 576 386 556 364 594"
+      }
+     }
+    },
+    {
+     "do": "flow",
+     "path": "#jet",
+     "at": 0.6,
+     "until": "f",
+     "count": 6,
+     "dur": 1.2,
+     "color": "#E8472A",
+     "r": 9
+    },
+    {
+     "cue": "f",
+     "do": "show",
+     "target": "#i4",
+     "note": "A family history of premature aortic dissection."
+    }
+   ]
+  },
+  {
+   "type": "draw",
+   "title": "A z-score alone",
+   "say": "{z}A z score only says how far the root lies from the average for the child's size. {m}A value just over three, in an eight year old, {n}is a reason to watch closely: not, by itself, a reason to operate.",
+   "svg": "<svg viewBox=\"60 130 1160 800\" xmlns=\"http://www.w3.org/2000/svg\">\n  <path d=\"M200 640 L1080 360 L1080 560 L200 760 Z\" fill=\"#2E7D66\" opacity=\".16\"/>\n  <path d=\"M200 700 L1080 460\" stroke=\"#2E7D66\" stroke-width=\"5\" fill=\"none\"/>\n  <path id=\"z3\" d=\"M200 610 L1080 310\" stroke=\"#D63C20\" stroke-width=\"4\" stroke-dasharray=\"6 12\" fill=\"none\"/>\n  <path d=\"M200 800 L200 220 M200 800 L1080 800\" stroke=\"#25282D\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/>\n  <text class=\"mono\" x=\"640\" y=\"860\" text-anchor=\"middle\">BODY SIZE</text><text class=\"mono\" transform=\"translate(150 510) rotate(-90)\" text-anchor=\"middle\">ROOT DIAMETER</text>\n  <text class=\"s\" x=\"1094\" y=\"468\">average</text><text class=\"s\" x=\"1094\" y=\"368\" style=\"fill:#2E7D66\">+2</text><text class=\"s\" x=\"1094\" y=\"568\" style=\"fill:#2E7D66\">−2</text>\n  <g id=\"l-3\"><text class=\"bad\" x=\"1094\" y=\"318\">z = +3</text></g>\n  <g id=\"pt\"><circle cx=\"520\" cy=\"486\" r=\"17\" fill=\"#25282D\"/><circle cx=\"520\" cy=\"486\" r=\"34\" fill=\"none\" stroke=\"#25282D\" stroke-width=\"3\"/></g>\n  <g id=\"l-p\"><path class=\"lead\" d=\"M500 462 L420 340\"/><circle class=\"dot\" cx=\"420\" cy=\"340\" r=\"5\"/><text class=\"s\" x=\"250\" y=\"270\">eight years old,</text><text class=\"s\" x=\"250\" y=\"302\">z-score just over 3</text></g>\n  <g id=\"l-w\"><text class=\"good big\" x=\"640\" y=\"700\" text-anchor=\"middle\">Watch closely</text><text class=\"s\" x=\"640\" y=\"742\" text-anchor=\"middle\">not, by itself, a reason to operate</text></g>\n</svg>\n",
+   "hidden": [
+    "#z3",
+    "#l-3",
+    "#pt",
+    "#l-p",
+    "#l-w"
+   ],
+   "steps": [
+    {
+     "cue": "z",
+     "do": "show",
+     "target": "#z3",
+     "note": "The z-score: distance from the mean for body size."
+    },
+    {
+     "do": "show",
+     "target": "#l-3",
+     "at": 0.3
+    },
+    {
+     "cue": "m",
+     "do": "show",
+     "target": "#pt",
+     "pop": true,
+     "note": "An eight-year-old with a z-score just over 3."
+    },
+    {
+     "do": "show",
+     "target": "#l-p",
+     "at": 0.4
+    },
+    {
+     "do": "pulse",
+     "target": "#pt",
+     "at": 0.8
+    },
+    {
+     "cue": "n",
+     "do": "show",
+     "target": "#l-w",
+     "note": "A moderate z-score alone is not an indication for surgery."
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Absolute size, the rate of growth, the valve and the family decide. {answer}A z score over three in an eight year old is not, alone, an indication.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Size, growth, leak, **family history**"
+    }
+   ],
+   "answer": "E · **A z-score over 3 alone: no**"
+  }
+ ],
+ "look": "plate"
+}
