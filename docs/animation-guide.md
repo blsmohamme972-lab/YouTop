@@ -270,3 +270,21 @@ all be fixed, and notes. Then look at every sheet and ask:
 
 Storyboards are kept in `drafts/<book id>/anim/<lesson id>.json`. Publishing them with the lessons
 and playing them in the app is described in `docs/status.md` (the Animation section).
+
+## Drawings that look professional (the owner's correction, 2026-12-03)
+
+The owner rejected drawings made of plain ellipses, boxes and flat strokes ("الرسم ليس احترافي"). A drawing must look like a plate
+from an anatomy atlas. `drafts/johns-hopkins-2016/anim/src/atlas.py` holds the kit; use it and add to it:
+
+- `cel(d, cls, ident, hatch=)`: a closed shape with its own-colour outline and a darker rim on the lower right (two-tone
+  shading). `hatch=True` marks a cut face. `tube(d, width, kind, ident)`: a vessel with outline, body and shaded side
+  (`art`, `ven`, `neu`, `gold`). `ground(cx, cy, rx)`: the one soft shadow under the object. Start a drawing with `DEFS`.
+- Ready anatomy: `heart()` (frontal section: four chambers, valves, chords, papillary muscles, great vessels, every part with
+  an id), `short_axis()` (ventricles cut across; morph `#cav` with `ring(*SAX, r, rt)`), `kidney()`, `skin()`,
+  `valve_frame()` + `occluder(kind)` + `plume()` (mechanical valves and their jets).
+- `inset(drawing, box, at, scale)` shows one part of a drawing enlarged and returns a function that takes a point of the
+  drawing to the page; `tr(path, T)` takes a whole path through it (for flows and labels).
+- A shaded shape is several paths: morph all of them (`to("#lad path", attr={"d": ...})`), dye the body only
+  (`"#lad .body"`). A group that must grow or shrink is scaled whole (`svgOrigin`).
+- The subject fills most of the width; one primary label; labels in clear space with a dot and a leader.
+- Look at a new drawing alone at full size before animating it (a page with `style.css`, class `look-plate`, and the svg).

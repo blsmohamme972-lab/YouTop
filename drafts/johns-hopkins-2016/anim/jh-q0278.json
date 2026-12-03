@@ -1,0 +1,158 @@
+{
+ "id": "jh-q0278",
+ "topic": "Intraoperative echocardiography",
+ "source": "Johns Hopkins · Q56.3",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which of the following is an echocardiographic finding of severe mitral regurgitation?",
+   "text": "Which is an echo finding of **severe mitral regurgitation?**"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}C. {state}An eccentric jet that strikes the atrial wall and swirls round it means severe mitral regurgitation.",
+   "options": [
+    "Regurgitant jet >20 percent of LA area",
+    "Vena contracta >4 mm",
+    "Eccentric wall-impinging jet",
+    "LV end-diastolic dimension >60 mm",
+    "LA dimension >4.5 cm"
+   ],
+   "correct": 2,
+   "statement": "An **eccentric wall-impinging jet** is a sign of severe mitral regurgitation."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "The jet that hides",
+   "say": "{c}A central jet spreads freely in the atrium, so its colour area shows its size. {f}Now a leaflet flails. {e}The jet is thrown sideways, strikes the wall, and clings to it all the way round: the Coanda effect. {s}Flattened on the wall, it looks small on colour Doppler. Its area underestimates a severe leak.",
+   "svg": "<svg viewBox=\"0 0 900 1010\" xmlns=\"http://www.w3.org/2000/svg\">\n  <clipPath id=\"k13\"><rect x=\"65\" y=\"30\" width=\"769\" height=\"769\" rx=\"20\"/></clipPath><g clip-path=\"url(#k13)\"><g transform=\"translate(-1100.0 -599.1) scale(2.33)\"><defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><ellipse cx=\"470\" cy=\"922\" rx=\"290\" ry=\"26\" fill=\"#25282D\" opacity=\".16\" filter=\"url(#soft)\"/><g id=\"rpa\"><path d=\"M186 264 C300 248 430 252 566 268\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#46539A\" stroke-width=\"53\"/><path class=\"body\" d=\"M186 264 C300 248 430 252 566 268\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#7F92D6\" stroke-width=\"46\"/><mask id=\"k1\" maskUnits=\"userSpaceOnUse\" x=\"-200\" y=\"-200\" width=\"1500\" height=\"1600\"><path d=\"M186 264 C300 248 430 252 566 268\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"46\"/><path d=\"M186 264 C300 248 430 252 566 268\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#000\" stroke-width=\"46\" transform=\"translate(-5 -6)\"/></mask><path d=\"M186 264 C300 248 430 252 566 268\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"rgba(60,25,40,.22)\" stroke-width=\"46\" mask=\"url(#k1)\"/></g><g id=\"ao\"><path d=\"M742 396 C750 300 722 190 612 160 C520 136 438 196 432 296 C430 350 476 410 552 456\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#9C3327\" stroke-width=\"79\"/><path class=\"body\" d=\"M742 396 C750 300 722 190 612 160 C520 136 438 196 432 296 C430 350 476 410 552 456\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"72\"/><mask id=\"k2\" maskUnits=\"userSpaceOnUse\" x=\"-200\" y=\"-200\" width=\"1500\" height=\"1600\"><path d=\"M742 396 C750 300 722 190 612 160 C520 136 438 196 432 296 C430 350 476 410 552 456\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"72\"/><path d=\"M742 396 C750 300 722 190 612 160 C520 136 438 196 432 296 C430 350 476 410 552 456\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#000\" stroke-width=\"72\" transform=\"translate(-5 -6)\"/></mask><path d=\"M742 396 C750 300 722 190 612 160 C520 136 438 196 432 296 C430 350 476 410 552 456\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"rgba(60,25,40,.22)\" stroke-width=\"72\" mask=\"url(#k2)\"/></g><g id=\"neck\"><path d=\"M520 150 L512 84 M590 140 L592 74 M654 168 L674 104\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#9C3327\" stroke-width=\"33\"/><path class=\"body\" d=\"M520 150 L512 84 M590 140 L592 74 M654 168 L674 104\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"26\"/><mask id=\"k3\" maskUnits=\"userSpaceOnUse\" x=\"-200\" y=\"-200\" width=\"1500\" height=\"1600\"><path d=\"M520 150 L512 84 M590 140 L592 74 M654 168 L674 104\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"26\"/><path d=\"M520 150 L512 84 M590 140 L592 74 M654 168 L674 104\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#000\" stroke-width=\"26\" transform=\"translate(-5 -6)\"/></mask><path d=\"M520 150 L512 84 M590 140 L592 74 M654 168 L674 104\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"rgba(60,25,40,.22)\" stroke-width=\"26\" mask=\"url(#k3)\"/></g><g id=\"svc\"><path d=\"M282 92 L282 320\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#46539A\" stroke-width=\"67\"/><path class=\"body\" d=\"M282 92 L282 320\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#7F92D6\" stroke-width=\"60\"/><mask id=\"k4\" maskUnits=\"userSpaceOnUse\" x=\"-200\" y=\"-200\" width=\"1500\" height=\"1600\"><path d=\"M282 92 L282 320\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"60\"/><path d=\"M282 92 L282 320\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#000\" stroke-width=\"60\" transform=\"translate(-5 -6)\"/></mask><path d=\"M282 92 L282 320\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"rgba(60,25,40,.22)\" stroke-width=\"60\" mask=\"url(#k4)\"/></g><g id=\"ivc\"><path d=\"M222 700 L222 500\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#46539A\" stroke-width=\"63\"/><path class=\"body\" d=\"M222 700 L222 500\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#7F92D6\" stroke-width=\"56\"/><mask id=\"k5\" maskUnits=\"userSpaceOnUse\" x=\"-200\" y=\"-200\" width=\"1500\" height=\"1600\"><path d=\"M222 700 L222 500\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"56\"/><path d=\"M222 700 L222 500\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#000\" stroke-width=\"56\" transform=\"translate(-5 -6)\"/></mask><path d=\"M222 700 L222 500\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"rgba(60,25,40,.22)\" stroke-width=\"56\" mask=\"url(#k5)\"/></g><g id=\"lpa\"><path d=\"M560 268 C640 262 720 254 796 244\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#46539A\" stroke-width=\"53\"/><path class=\"body\" d=\"M560 268 C640 262 720 254 796 244\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#7F92D6\" stroke-width=\"46\"/><mask id=\"k6\" maskUnits=\"userSpaceOnUse\" x=\"-200\" y=\"-200\" width=\"1500\" height=\"1600\"><path d=\"M560 268 C640 262 720 254 796 244\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"46\"/><path d=\"M560 268 C640 262 720 254 796 244\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#000\" stroke-width=\"46\" transform=\"translate(-5 -6)\"/></mask><path d=\"M560 268 C640 262 720 254 796 244\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"rgba(60,25,40,.22)\" stroke-width=\"46\" mask=\"url(#k6)\"/></g><g id=\"pvs\"><path d=\"M770 344 L852 326 M776 404 L854 412\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#9C3327\" stroke-width=\"37\"/><path class=\"body\" d=\"M770 344 L852 326 M776 404 L854 412\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"30\"/><mask id=\"k7\" maskUnits=\"userSpaceOnUse\" x=\"-200\" y=\"-200\" width=\"1500\" height=\"1600\"><path d=\"M770 344 L852 326 M776 404 L854 412\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"30\"/><path d=\"M770 344 L852 326 M776 404 L854 412\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#000\" stroke-width=\"30\" transform=\"translate(-5 -6)\"/></mask><path d=\"M770 344 L852 326 M776 404 L854 412\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"rgba(60,25,40,.22)\" stroke-width=\"30\" mask=\"url(#k7)\"/></g><g id=\"la\"><path class=\"wall\" d=\"M566 318 C628 280 744 292 776 356 C796 408 764 440 700 442 L588 450 C560 420 548 366 566 318 Z\"/><mask id=\"k8\"><path d=\"M566 318 C628 280 744 292 776 356 C796 408 764 440 700 442 L588 450 C560 420 548 366 566 318 Z\" fill=\"#fff\"/><path d=\"M566 318 C628 280 744 292 776 356 C796 408 764 440 700 442 L588 450 C560 420 548 366 566 318 Z\" fill=\"#000\" transform=\"translate(-9 -11)\"/></mask><path class=\"shade\" d=\"M566 318 C628 280 744 292 776 356 C796 408 764 440 700 442 L588 450 C560 420 548 366 566 318 Z\" mask=\"url(#k8)\"/></g><path d=\"M580 330 C636 300 730 308 758 360 C772 400 750 424 700 426 L598 432 C576 410 568 368 580 330 Z\" id=\"lac\" fill=\"#F7DAD3\"/><g id=\"ra\"><path class=\"wall\" d=\"M236 292 C176 322 150 424 170 500 C180 540 222 532 262 524 L398 496 C412 430 396 350 352 306 C322 282 266 278 236 292 Z\"/><mask id=\"k9\"><path d=\"M236 292 C176 322 150 424 170 500 C180 540 222 532 262 524 L398 496 C412 430 396 350 352 306 C322 282 266 278 236 292 Z\" fill=\"#fff\"/><path d=\"M236 292 C176 322 150 424 170 500 C180 540 222 532 262 524 L398 496 C412 430 396 350 352 306 C322 282 266 278 236 292 Z\" fill=\"#000\" transform=\"translate(-9 -11)\"/></mask><path class=\"shade\" d=\"M236 292 C176 322 150 424 170 500 C180 540 222 532 262 524 L398 496 C412 430 396 350 352 306 C322 282 266 278 236 292 Z\" mask=\"url(#k9)\"/></g><path d=\"M244 308 C194 336 170 424 186 492 C194 520 224 514 258 508 L384 482 C394 426 380 358 342 320 C316 300 270 296 244 308 Z\" id=\"rac\" fill=\"#DDE2F4\"/><g id=\"vent\"><path class=\"muscle\" d=\"M246 520 C226 600 268 748 420 872 C470 912 540 916 584 880 C700 792 780 660 764 520 C758 468 730 440 696 432 L572 440 L548 396 C520 372 470 366 440 378 L402 470 Z\"/><path d=\"M246 520 C226 600 268 748 420 872 C470 912 540 916 584 880 C700 792 780 660 764 520 C758 468 730 440 696 432 L572 440 L548 396 C520 372 470 366 440 378 L402 470 Z\" fill=\"url(#hatch)\" stroke=\"none\" opacity=\".55\"/><mask id=\"k10\"><path d=\"M246 520 C226 600 268 748 420 872 C470 912 540 916 584 880 C700 792 780 660 764 520 C758 468 730 440 696 432 L572 440 L548 396 C520 372 470 366 440 378 L402 470 Z\" fill=\"#fff\"/><path d=\"M246 520 C226 600 268 748 420 872 C470 912 540 916 584 880 C700 792 780 660 764 520 C758 468 730 440 696 432 L572 440 L548 396 C520 372 470 366 440 378 L402 470 Z\" fill=\"#000\" transform=\"translate(-9 -11)\"/></mask><path class=\"shade\" d=\"M246 520 C226 600 268 748 420 872 C470 912 540 916 584 880 C700 792 780 660 764 520 C758 468 730 440 696 432 L572 440 L548 396 C520 372 470 366 440 378 L402 470 Z\" mask=\"url(#k10)\"/></g><g id=\"root\"><path d=\"M578 488 C556 456 530 430 506 406\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#9C3327\" stroke-width=\"63\"/><path class=\"body\" d=\"M578 488 C556 456 530 430 506 406\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"56\"/><mask id=\"k11\" maskUnits=\"userSpaceOnUse\" x=\"-200\" y=\"-200\" width=\"1500\" height=\"1600\"><path d=\"M578 488 C556 456 530 430 506 406\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"56\"/><path d=\"M578 488 C556 456 530 430 506 406\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#000\" stroke-width=\"56\" transform=\"translate(-5 -6)\"/></mask><path d=\"M578 488 C556 456 530 430 506 406\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"rgba(60,25,40,.22)\" stroke-width=\"56\" mask=\"url(#k11)\"/></g><path id=\"lv\" d=\"M688 462 C716 540 706 650 654 740 C624 798 584 846 552 858 C522 800 508 700 510 610 C511 550 520 500 540 462 Z\" fill=\"#F7DAD3\" stroke=\"#A9574A\" stroke-width=\"2.5\"/><path id=\"rv\" d=\"M288 532 C280 628 330 752 446 848 C470 858 478 832 470 792 C456 700 452 610 458 530 C462 478 474 432 492 404 L446 398 C434 436 414 472 392 506 Z\" fill=\"#DDE2F4\" stroke=\"#A9574A\" stroke-width=\"2.5\"/><path d=\"M602 418 L684 416 L686 468 L600 468 Z\" fill=\"#F7DAD3\"/><path d=\"M290 496 L392 472 L400 508 L292 540 Z\" fill=\"#DDE2F4\"/><path d=\"M543 462 C549 441 566 441 569 460 C574 441 591 441 597 462\" fill=\"none\" stroke=\"#F4E9D2\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"566\" cy=\"270\" r=\"31\" fill=\"#7F92D6\" stroke=\"#46539A\" stroke-width=\"3.5\"/><g id=\"pa\"><path d=\"M470 404 C480 350 516 308 566 270\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#46539A\" stroke-width=\"69\"/><path class=\"body\" d=\"M470 404 C480 350 516 308 566 270\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#7F92D6\" stroke-width=\"62\"/><mask id=\"k12\" maskUnits=\"userSpaceOnUse\" x=\"-200\" y=\"-200\" width=\"1500\" height=\"1600\"><path d=\"M470 404 C480 350 516 308 566 270\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"62\"/><path d=\"M470 404 C480 350 516 308 566 270\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#000\" stroke-width=\"62\" transform=\"translate(-5 -6)\"/></mask><path d=\"M470 404 C480 350 516 308 566 270\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"rgba(60,25,40,.22)\" stroke-width=\"62\" mask=\"url(#k12)\"/></g><path d=\"M520 262 L622 262\" stroke=\"#7F92D6\" stroke-width=\"38\" fill=\"none\"/><path d=\"M441 398 C448 420 466 422 470 400 C476 422 494 420 500 402\" fill=\"none\" stroke=\"#F4E9D2\" stroke-width=\"4\" stroke-linecap=\"round\"/><g id=\"pm\"><path class=\"muscle-dark\" d=\"M690 668 C672 650 650 632 640 612 C640 660 644 706 656 744 Z\"/><path class=\"muscle-dark\" d=\"M618 806 C610 776 600 744 594 716 C584 750 578 800 578 842 Z\"/><path class=\"chord\" fill=\"none\" d=\"M640 614 L666 532 M640 614 L634 550 M594 718 L632 552 M594 718 L662 534\"/><path class=\"muscle-dark\" d=\"M338 690 C352 670 362 650 366 630 C374 660 372 700 356 730 Z\"/><path class=\"chord\" fill=\"none\" d=\"M366 632 L310 586 M366 632 L362 574\"/></g><path id=\"band\" d=\"M462 700 C436 716 398 720 362 712\" fill=\"none\" stroke=\"#CF8274\" stroke-width=\"9\" stroke-linecap=\"round\"/><g id=\"mv\"><path id=\"mva\" class=\"tissue\" style=\"stroke-width:2.5\" d=\"M592 448 C600 490 612 524 634 552 C628 520 618 486 608 448 Z\"/><path id=\"mvp\" class=\"tissue\" style=\"stroke-width:2.5\" d=\"M694 448 C690 490 680 514 664 534 C676 506 682 480 680 448 Z\"/></g><g id=\"tv\"><path class=\"tissue\" style=\"stroke-width:2.5\" d=\"M394 500 C392 532 380 554 362 574 C372 548 378 528 380 502 Z\"/><path class=\"tissue\" style=\"stroke-width:2.5\" d=\"M284 528 C288 552 296 570 310 588 C304 566 298 548 298 524 Z\"/></g></g></g><rect x=\"65\" y=\"30\" width=\"769\" height=\"769\" rx=\"20\" fill=\"none\" stroke=\"rgba(37,40,45,.28)\" stroke-width=\"2.5\"/>\n  <path id=\"cj\" fill=\"none\" stroke=\"none\" d=\"M405 440 L438 193\"/>\n  <ellipse id=\"puff\" class=\"sysC\" style=\"fill-opacity:.55;stroke:none\" cx=\"424\" cy=\"296\" rx=\"52\" ry=\"118\"/>\n  <path id=\"swirl\" stroke=\"#E8472A\" stroke-width=\"30\" stroke-linecap=\"round\" fill=\"none\" opacity=\".45\" d=\"M405 440 C321 407 261 333 261 254 C279 151 414 114 545 133 C643 151 685 230 671 314 C652 370 601 389 545 389\"/>\n  <path id=\"ej\" fill=\"none\" stroke=\"none\" d=\"M405 440 C321 407 261 333 261 254 C279 151 414 114 545 133 C643 151 685 230 671 314 C652 370 601 389 545 389\"/>\n  <g id=\"l-c\"><text x=\"65\" y=\"868\">Central jet</text><text class=\"s\" x=\"65\" y=\"906\">its colour area shows its size</text></g>\n  <g id=\"l-e\"><text class=\"bad\" x=\"65\" y=\"868\">Eccentric jet</text><text class=\"s\" x=\"65\" y=\"906\">it clings to the atrial wall</text></g>\n  <text id=\"l-s\" class=\"bad big\" x=\"65\" y=\"980\">Looks small, is severe</text>\n</svg>\n",
+   "hidden": [],
+   "steps": [
+    {
+     "cue": "c",
+     "do": "show",
+     "target": "#puff",
+     "note": "A central jet: colour area reflects severity."
+    },
+    {
+     "do": "flow",
+     "path": "#cj",
+     "count": 3,
+     "dur": 0.8,
+     "color": "#5F6DB8",
+     "r": 10
+    },
+    {
+     "do": "show",
+     "target": "#l-c",
+     "at": 0.4
+    },
+    {
+     "cue": "f",
+     "do": "hide",
+     "target": "#puff",
+     "dur": 0.4
+    },
+    {
+     "do": "hide",
+     "target": "#l-c",
+     "dur": 0.3
+    },
+    {
+     "do": "to",
+     "target": "#mvp",
+     "dur": 0.7,
+     "ease": "power2.out",
+     "note": "A flail posterior leaflet throws the jet toward the opposite wall.",
+     "to": {
+      "attr": {
+       "d": "M694 448 C676 436 660 428 640 424 C660 422 680 430 690 440 Z"
+      }
+     }
+    },
+    {
+     "cue": "e",
+     "do": "flow",
+     "path": "#ej",
+     "until": "s",
+     "count": 6,
+     "dur": 1.7,
+     "color": "#E8472A",
+     "r": 11,
+     "note": "Coanda effect: the jet adheres to the atrial wall."
+    },
+    {
+     "do": "draw",
+     "target": "#swirl",
+     "dur": 1.7
+    },
+    {
+     "do": "show",
+     "target": "#l-e",
+     "at": 0.6
+    },
+    {
+     "cue": "s",
+     "do": "show",
+     "target": "#l-s",
+     "note": "Jet area underestimates an eccentric jet."
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "say": "{a}A jet area above 40 percent of the atrium, not 20. {b}A vena contracta of 7 millimetres or more, not 4. {c}Large chambers support the diagnosis, but are not specific.",
+   "title": "The numbers for severe",
+   "head": [
+    "Sign",
+    "Severe when"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "Jet area",
+      "Over 40 percent of the left atrium"
+     ],
+     "cue": "a"
+    },
+    {
+     "cells": [
+      "Vena contracta",
+      "7 mm or more"
+     ],
+     "cue": "b"
+    },
+    {
+     "cells": [
+      "Large LV or LA",
+      "Supportive, not specific"
+     ],
+     "cue": "c"
+    },
+    {
+     "cells": [
+      "Eccentric wall-impinging jet",
+      "{-Severe-}"
+     ],
+     "hi": true
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}A jet on the wall is bigger than it looks. {answer}An eccentric wall-impinging jet means severe mitral regurgitation.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "On the wall: **bigger than it looks**"
+    }
+   ],
+   "answer": "C · **Eccentric wall-impinging jet**"
+  }
+ ],
+ "look": "plate"
+}

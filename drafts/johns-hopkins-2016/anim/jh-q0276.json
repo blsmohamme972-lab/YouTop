@@ -1,0 +1,298 @@
+{
+ "id": "jh-q0276",
+ "topic": "Intraoperative echocardiography",
+ "source": "Johns Hopkins · Q56.1",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which is correct for the assessment of left ventricular regional wall motion by anaesthesia?",
+   "text": "Which is correct for assessment of **LV regional wall motion?**"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}D. {state}Dyskinesis is paradoxical systolic motion: the segment moves outward while the rest of the ventricle contracts.",
+   "options": [
+    "Normal >40 percent thickening",
+    "Mild hypokinesis = 25 to 40 percent thickening",
+    "Severe hypokinesis = 20 percent thickening",
+    "Dyskinesis = paradoxical systolic motion",
+    "Akinetic <10 percent thickening"
+   ],
+   "correct": 3,
+   "statement": "**Dyskinesis** is **paradoxical systolic motion.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Four grades of one segment",
+   "say": "{n}This is the left ventricle cut across, as the probe sees it. In systole a normal segment moves in, and thickens by more than 30 percent. {h}A hypokinetic segment thickens less. {a}An akinetic segment does not thicken at all. {d}A dyskinetic segment does the opposite: it bulges outward in systole.",
+   "svg": "<svg viewBox=\"60 60 760 800\" xmlns=\"http://www.w3.org/2000/svg\">\n  <defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><ellipse cx=\"470\" cy=\"730\" rx=\"330\" ry=\"24\" fill=\"#25282D\" opacity=\".16\" filter=\"url(#soft)\"/><g id=\"rvw\"><path class=\"muscle\" d=\"M392 224 C250 190 110 300 108 450 C106 600 250 712 392 676 C330 610 300 530 300 450 C300 370 330 290 392 224 Z\"/><path d=\"M392 224 C250 190 110 300 108 450 C106 600 250 712 392 676 C330 610 300 530 300 450 C300 370 330 290 392 224 Z\" fill=\"url(#hatch)\" stroke=\"none\" opacity=\".55\"/><mask id=\"k1\"><path d=\"M392 224 C250 190 110 300 108 450 C106 600 250 712 392 676 C330 610 300 530 300 450 C300 370 330 290 392 224 Z\" fill=\"#fff\"/><path d=\"M392 224 C250 190 110 300 108 450 C106 600 250 712 392 676 C330 610 300 530 300 450 C300 370 330 290 392 224 Z\" fill=\"#000\" transform=\"translate(-9 -11)\"/></mask><path class=\"shade\" d=\"M392 224 C250 190 110 300 108 450 C106 600 250 712 392 676 C330 610 300 530 300 450 C300 370 330 290 392 224 Z\" mask=\"url(#k1)\"/></g><path id=\"rvc\" d=\"M356 250 C250 240 140 330 138 450 C136 570 250 662 356 650 C300 590 274 520 274 450 C274 380 300 310 356 250 Z\" fill=\"#DDE2F4\" stroke=\"#A9574A\" stroke-width=\"2.5\"/><g id=\"lvw\"><path class=\"muscle\" d=\"M750 450 C750 312 638 200 500 200 C362 200 250 312 250 450 C250 588 362 700 500 700 C638 700 750 588 750 450 Z\"/><path d=\"M750 450 C750 312 638 200 500 200 C362 200 250 312 250 450 C250 588 362 700 500 700 C638 700 750 588 750 450 Z\" fill=\"url(#hatch)\" stroke=\"none\" opacity=\".55\"/><mask id=\"k2\"><path d=\"M750 450 C750 312 638 200 500 200 C362 200 250 312 250 450 C250 588 362 700 500 700 C638 700 750 588 750 450 Z\" fill=\"#fff\"/><path d=\"M750 450 C750 312 638 200 500 200 C362 200 250 312 250 450 C250 588 362 700 500 700 C638 700 750 588 750 450 Z\" fill=\"#000\" transform=\"translate(-9 -11)\"/></mask><path class=\"shade\" d=\"M750 450 C750 312 638 200 500 200 C362 200 250 312 250 450 C250 588 362 700 500 700 C638 700 750 588 750 450 Z\" mask=\"url(#k2)\"/></g><path id=\"cav\" d=\"M668 450 C668 357 593 282 500 282 C407 282 332 357 332 450 C332 543 407 618 500 618 C593 618 668 543 668 450 Z\" fill=\"#F7DAD3\" stroke=\"#A9574A\" stroke-width=\"2.5\"/><g id=\"pm1\"><circle class=\"muscle-dark\" cx=\"400\" cy=\"578\" r=\"38\"/></g><g id=\"pm2\"><circle class=\"muscle-dark\" cx=\"620\" cy=\"558\" r=\"38\"/></g>\n  <path id=\"arc\" class=\"ln-accent\" stroke-width=\"8\" fill=\"none\" stroke-linecap=\"round\" d=\"M372 178 C440 148 560 148 628 178\"/>\n  <g id=\"l-seg\"><circle class=\"dot\" cx=\"500\" cy=\"156\" r=\"6\"/><path class=\"lead\" d=\"M500 156 L560 104\"/><text class=\"s\" x=\"570\" y=\"102\">anterior wall</text></g>\n  <text class=\"s\" x=\"206\" y=\"462\" text-anchor=\"middle\">RV</text>\n  <text id=\"g1\" class=\"good big\" x=\"440\" y=\"810\" text-anchor=\"middle\">Normal: thickens over 30%</text><text id=\"g2\" class=\"big\" x=\"440\" y=\"810\" text-anchor=\"middle\">Hypokinesis: thickens less</text><text id=\"g3\" class=\"big\" x=\"440\" y=\"810\" text-anchor=\"middle\">Akinesis: no thickening</text><text id=\"g4\" class=\"bad big\" x=\"440\" y=\"810\" text-anchor=\"middle\">Dyskinesis: moves outward</text>\n</svg>\n",
+   "hidden": [],
+   "steps": [
+    {
+     "cue": "n",
+     "do": "show",
+     "target": "#arc",
+     "dur": 0.3
+    },
+    {
+     "do": "show",
+     "target": "#l-seg",
+     "dur": 0.3
+    },
+    {
+     "cue": "n",
+     "do": "to",
+     "target": "#cav",
+     "note": "Normal: the wall moves in and thickens.",
+     "dur": 0.55,
+     "repeat": 3,
+     "yoyo": true,
+     "ease": "sine.inOut",
+     "to": {
+      "attr": {
+       "d": "M608 450 C608 390 560 342 500 342 C440 342 392 390 392 450 C392 510 440 558 500 558 C560 558 608 510 608 450 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#pm1",
+     "dur": 0.55,
+     "repeat": 3,
+     "yoyo": true,
+     "ease": "sine.inOut",
+     "to": {
+      "x": 36,
+      "y": -46
+     }
+    },
+    {
+     "do": "to",
+     "target": "#pm2",
+     "dur": 0.55,
+     "repeat": 3,
+     "yoyo": true,
+     "ease": "sine.inOut",
+     "to": {
+      "x": -44,
+      "y": -39
+     }
+    },
+    {
+     "do": "show",
+     "target": "#g1",
+     "at": 0.2
+    },
+    {
+     "cue": "h",
+     "do": "hide",
+     "target": "#g1",
+     "dur": 0.2
+    },
+    {
+     "do": "to",
+     "target": "#cav",
+     "note": "Hypokinesis: mild 10 to 30 percent, severe under 10 percent.",
+     "dur": 0.55,
+     "repeat": 3,
+     "yoyo": true,
+     "ease": "sine.inOut",
+     "to": {
+      "attr": {
+       "d": "M608 450 C608 390 560 302 500 302 C440 302 392 390 392 450 C392 510 440 558 500 558 C560 558 608 510 608 450 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#pm1",
+     "dur": 0.55,
+     "repeat": 3,
+     "yoyo": true,
+     "ease": "sine.inOut",
+     "to": {
+      "x": 36,
+      "y": -46
+     }
+    },
+    {
+     "do": "to",
+     "target": "#pm2",
+     "dur": 0.55,
+     "repeat": 3,
+     "yoyo": true,
+     "ease": "sine.inOut",
+     "to": {
+      "x": -44,
+      "y": -39
+     }
+    },
+    {
+     "do": "show",
+     "target": "#g2",
+     "at": 0.2
+    },
+    {
+     "cue": "a",
+     "do": "hide",
+     "target": "#g2",
+     "dur": 0.2
+    },
+    {
+     "do": "to",
+     "target": "#cav",
+     "note": "Akinesis: the segment does not thicken at all.",
+     "dur": 0.55,
+     "repeat": 3,
+     "yoyo": true,
+     "ease": "sine.inOut",
+     "to": {
+      "attr": {
+       "d": "M608 450 C608 390 560 282 500 282 C440 282 392 390 392 450 C392 510 440 558 500 558 C560 558 608 510 608 450 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#pm1",
+     "dur": 0.55,
+     "repeat": 3,
+     "yoyo": true,
+     "ease": "sine.inOut",
+     "to": {
+      "x": 36,
+      "y": -46
+     }
+    },
+    {
+     "do": "to",
+     "target": "#pm2",
+     "dur": 0.55,
+     "repeat": 3,
+     "yoyo": true,
+     "ease": "sine.inOut",
+     "to": {
+      "x": -44,
+      "y": -39
+     }
+    },
+    {
+     "do": "show",
+     "target": "#g3",
+     "at": 0.2
+    },
+    {
+     "cue": "d",
+     "do": "hide",
+     "target": "#g3",
+     "dur": 0.2
+    },
+    {
+     "do": "to",
+     "target": "#cav",
+     "note": "Dyskinesis: paradoxical systolic bulging.",
+     "dur": 0.55,
+     "repeat": 3,
+     "yoyo": true,
+     "ease": "sine.inOut",
+     "to": {
+      "attr": {
+       "d": "M608 450 C608 390 560 242 500 242 C440 242 392 390 392 450 C392 510 440 558 500 558 C560 558 608 510 608 450 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#pm1",
+     "dur": 0.55,
+     "repeat": 3,
+     "yoyo": true,
+     "ease": "sine.inOut",
+     "to": {
+      "x": 36,
+      "y": -46
+     }
+    },
+    {
+     "do": "to",
+     "target": "#pm2",
+     "dur": 0.55,
+     "repeat": 3,
+     "yoyo": true,
+     "ease": "sine.inOut",
+     "to": {
+      "x": -44,
+      "y": -39
+     }
+    },
+    {
+     "do": "show",
+     "target": "#g4",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "say": "{a}Normal: above 30 percent. {b}Mild hypokinesis: 10 to 30. {c}Severe hypokinesis: below 10. {d}Akinesis: none.",
+   "title": "The grading on the screen",
+   "head": [
+    "Grade",
+    "Systolic thickening"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "Normal",
+      "Over 30 percent"
+     ],
+     "cue": "a"
+    },
+    {
+     "cells": [
+      "Mild hypokinesis",
+      "10 to 30 percent"
+     ],
+     "cue": "b"
+    },
+    {
+     "cells": [
+      "Severe hypokinesis",
+      "Under 10 percent"
+     ],
+     "cue": "c"
+    },
+    {
+     "cells": [
+      "Akinesis",
+      "None"
+     ],
+     "cue": "d"
+    },
+    {
+     "cells": [
+      "Dyskinesis",
+      "{-Outward motion-}"
+     ],
+     "hi": true
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}A new wall motion abnormality is an early sign of ischaemia, often before the E C G. {answer}Dyskinesis is paradoxical systolic motion.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "New wall motion abnormality: **early ischaemia**"
+    }
+   ],
+   "answer": "D · **Dyskinesis = paradoxical systolic motion**"
+  }
+ ],
+ "look": "plate"
+}

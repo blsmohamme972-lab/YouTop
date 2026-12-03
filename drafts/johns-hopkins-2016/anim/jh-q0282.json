@@ -1,0 +1,165 @@
+{
+ "id": "jh-q0282",
+ "topic": "Cardiac MRI",
+ "source": "Johns Hopkins · Q57.2",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Patients having gadolinium enhanced M R I are at risk of nephrogenic systemic fibrosis if they have what?",
+   "text": "Patients undergoing gadolinium enhanced MRI are at risk of **NSF** if they have:"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}D: renal failure. {state}Gadolinium leaves the body only through the kidneys.",
+   "options": [
+    "Liver failure",
+    "Heart failure",
+    "Pancreatic insufficiency",
+    "Renal failure",
+    "Prior CVA"
+   ],
+   "correct": 3,
+   "statement": "**Renal failure** puts a patient at risk of nephrogenic systemic fibrosis."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "One way out",
+   "say": "{g}Gadolinium is cleared by the kidneys. Within hours, it is in the urine. {f}When the kidneys fail, that door is shut. The contrast stays in the body for a long time. {s}It settles in the skin, the joints and the organs, and sets off fibrosis: thick bundles of collagen.",
+   "svg": "<svg viewBox=\"40 60 860 860\" xmlns=\"http://www.w3.org/2000/svg\">\n  <defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs>\n  <g><path d=\"M60 150 L880 150\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#9C3327\" stroke-width=\"47\"/><path class=\"body\" d=\"M60 150 L880 150\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"40\"/><mask id=\"k1\" maskUnits=\"userSpaceOnUse\" x=\"-200\" y=\"-200\" width=\"1500\" height=\"1600\"><path d=\"M60 150 L880 150\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"40\"/><path d=\"M60 150 L880 150\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#000\" stroke-width=\"40\" transform=\"translate(-5 -6)\"/></mask><path d=\"M60 150 L880 150\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"rgba(60,25,40,.22)\" stroke-width=\"40\" mask=\"url(#k1)\"/></g><g><path d=\"M710 170 L710 420\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#9C3327\" stroke-width=\"29\"/><path class=\"body\" d=\"M710 170 L710 420\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"22\"/><mask id=\"k2\" maskUnits=\"userSpaceOnUse\" x=\"-200\" y=\"-200\" width=\"1500\" height=\"1600\"><path d=\"M710 170 L710 420\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"22\"/><path d=\"M710 170 L710 420\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#000\" stroke-width=\"22\" transform=\"translate(-5 -6)\"/></mask><path d=\"M710 170 L710 420\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"rgba(60,25,40,.22)\" stroke-width=\"22\" mask=\"url(#k2)\"/></g>\n  <g id=\"kid\"><g id=\"rart\"><path d=\"M520 170 C520 300 470 392 400 420\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#9C3327\" stroke-width=\"31\"/><path class=\"body\" d=\"M520 170 C520 300 470 392 400 420\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"24\"/><mask id=\"k3\" maskUnits=\"userSpaceOnUse\" x=\"-200\" y=\"-200\" width=\"1500\" height=\"1600\"><path d=\"M520 170 C520 300 470 392 400 420\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"24\"/><path d=\"M520 170 C520 300 470 392 400 420\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#000\" stroke-width=\"24\" transform=\"translate(-5 -6)\"/></mask><path d=\"M520 170 C520 300 470 392 400 420\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"rgba(60,25,40,.22)\" stroke-width=\"24\" mask=\"url(#k3)\"/></g><g id=\"ureter\"><path d=\"M402 442 C440 470 450 560 446 780\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#9A7420\" stroke-width=\"27\"/><path class=\"body\" d=\"M402 442 C440 470 450 560 446 780\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#E6B94F\" stroke-width=\"20\"/><mask id=\"k4\" maskUnits=\"userSpaceOnUse\" x=\"-200\" y=\"-200\" width=\"1500\" height=\"1600\"><path d=\"M402 442 C440 470 450 560 446 780\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"20\"/><path d=\"M402 442 C440 470 450 560 446 780\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#000\" stroke-width=\"20\" transform=\"translate(-5 -6)\"/></mask><path d=\"M402 442 C440 470 450 560 446 780\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"rgba(60,25,40,.22)\" stroke-width=\"20\" mask=\"url(#k4)\"/></g><g><path class=\"muscle-dark\" d=\"M290 200 C400 196 448 290 410 372 C392 410 392 450 410 488 C448 570 400 664 290 660 C186 660 130 560 130 430 C130 300 186 200 290 200 Z\"/><mask id=\"k5\"><path d=\"M290 200 C400 196 448 290 410 372 C392 410 392 450 410 488 C448 570 400 664 290 660 C186 660 130 560 130 430 C130 300 186 200 290 200 Z\" fill=\"#fff\"/><path d=\"M290 200 C400 196 448 290 410 372 C392 410 392 450 410 488 C448 570 400 664 290 660 C186 660 130 560 130 430 C130 300 186 200 290 200 Z\" fill=\"#000\" transform=\"translate(-9 -11)\"/></mask><path class=\"shade\" d=\"M290 200 C400 196 448 290 410 372 C392 410 392 450 410 488 C448 570 400 664 290 660 C186 660 130 560 130 430 C130 300 186 200 290 200 Z\" mask=\"url(#k5)\"/></g><path d=\"M290 236 C376 234 410 300 380 368 C360 410 360 450 380 492 C410 560 376 626 290 624 C208 624 166 540 166 430 C166 320 208 236 290 236 Z\" fill=\"#E6A99C\"/><path d=\"M344 370 L334 430\" stroke=\"#EDE1C6\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M363 283 L303 291 L344 370 Z\" fill=\"#B9614F\" stroke=\"#8E453A\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M318 363 L334 430\" stroke=\"#EDE1C6\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M298 257 L245 284 L318 363 Z\" fill=\"#B9614F\" stroke=\"#8E453A\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M294 386 L334 430\" stroke=\"#EDE1C6\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M233 302 L196 350 L294 386 Z\" fill=\"#B9614F\" stroke=\"#8E453A\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M285 430 L334 430\" stroke=\"#EDE1C6\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M192 400 L192 460 L285 430 Z\" fill=\"#B9614F\" stroke=\"#8E453A\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M294 474 L334 430\" stroke=\"#EDE1C6\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M196 510 L233 558 L294 474 Z\" fill=\"#B9614F\" stroke=\"#8E453A\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M318 497 L334 430\" stroke=\"#EDE1C6\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M245 576 L298 603 L318 497 Z\" fill=\"#B9614F\" stroke=\"#8E453A\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M344 490 L334 430\" stroke=\"#EDE1C6\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M303 569 L363 577 L344 490 Z\" fill=\"#B9614F\" stroke=\"#8E453A\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path class=\"tissue\" style=\"stroke-width:2.5\" d=\"M410 404 C372 398 334 412 322 430 C334 448 372 462 410 456 C420 444 420 416 410 404 Z\"/></g>\n  <path id=\"kf\" class=\"neutral\" style=\"opacity:.82\" d=\"M290 200 C400 196 448 290 410 372 C392 410 392 450 410 488 C448 570 400 664 290 660 C186 660 130 560 130 430 C130 300 186 200 290 200 Z\"/>\n  <g><path class=\"tissue\" d=\"M560 420 L860 420 L860 720 L560 720 Z\"/><mask id=\"k6\"><path d=\"M560 420 L860 420 L860 720 L560 720 Z\" fill=\"#fff\"/><path d=\"M560 420 L860 420 L860 720 L560 720 Z\" fill=\"#000\" transform=\"translate(-9 -11)\"/></mask><path class=\"shade\" d=\"M560 420 L860 420 L860 720 L560 720 Z\" mask=\"url(#k6)\"/></g><rect id=\"derm\" x=\"560\" y=\"446\" width=\"300\" height=\"184\" fill=\"#F4D6CB\" stroke=\"#B98578\" stroke-width=\"2\"/><rect x=\"560\" y=\"630\" width=\"300\" height=\"90\" fill=\"#F6E3A8\" stroke=\"#B9973F\" stroke-width=\"2\"/><circle cx=\"590\" cy=\"664\" r=\"22\" fill=\"#F9ECC0\" stroke=\"#C9A94F\" stroke-width=\"2\"/><circle cx=\"641\" cy=\"682\" r=\"26\" fill=\"#F9ECC0\" stroke=\"#C9A94F\" stroke-width=\"2\"/><circle cx=\"692\" cy=\"664\" r=\"22\" fill=\"#F9ECC0\" stroke=\"#C9A94F\" stroke-width=\"2\"/><circle cx=\"743\" cy=\"682\" r=\"26\" fill=\"#F9ECC0\" stroke=\"#C9A94F\" stroke-width=\"2\"/><circle cx=\"794\" cy=\"664\" r=\"22\" fill=\"#F9ECC0\" stroke=\"#C9A94F\" stroke-width=\"2\"/><circle cx=\"839\" cy=\"682\" r=\"26\" fill=\"#F9ECC0\" stroke=\"#C9A94F\" stroke-width=\"2\"/><path class=\"fib\" fill=\"none\" stroke=\"#C98E7E\" stroke-width=\"3\" d=\"M568 490 C620 474 650 506 710 490 C770 474 800 506 852 490\"/><path class=\"fib2\" fill=\"none\" stroke=\"#9C5443\" stroke-width=\"9\" stroke-linecap=\"round\" d=\"M570 504 C635 484 665 524 725 502 C776 484 815 520 850 504\"/><path class=\"fib\" fill=\"none\" stroke=\"#C98E7E\" stroke-width=\"3\" d=\"M568 526 C620 510 650 542 710 526 C770 510 800 542 852 526\"/><path class=\"fib2\" fill=\"none\" stroke=\"#9C5443\" stroke-width=\"9\" stroke-linecap=\"round\" d=\"M570 540 C635 520 665 560 725 538 C776 520 815 556 850 540\"/><path class=\"fib\" fill=\"none\" stroke=\"#C98E7E\" stroke-width=\"3\" d=\"M568 562 C620 546 650 578 710 562 C770 546 800 578 852 562\"/><path class=\"fib2\" fill=\"none\" stroke=\"#9C5443\" stroke-width=\"9\" stroke-linecap=\"round\" d=\"M570 576 C635 556 665 596 725 574 C776 556 815 592 850 576\"/><path class=\"fib\" fill=\"none\" stroke=\"#C98E7E\" stroke-width=\"3\" d=\"M568 598 C620 582 650 614 710 598 C770 582 800 614 852 598\"/><path class=\"fib2\" fill=\"none\" stroke=\"#9C5443\" stroke-width=\"9\" stroke-linecap=\"round\" d=\"M570 612 C635 592 665 632 725 610 C776 592 815 628 850 612\"/><path d=\"M560 420 L860 420 L860 450 C830 470 812 438 782 456 C752 474 734 440 704 458 C674 474 656 440 626 458 C596 472 578 446 560 456 Z\" fill=\"#E8C6A0\" stroke=\"#A07E52\" stroke-width=\"2.5\"/><circle class=\"dep\" cx=\"610\" cy=\"500\" r=\"9\" fill=\"#FBF9F4\" stroke=\"#5F6DB8\" stroke-width=\"3\"/><circle class=\"dep\" cx=\"668\" cy=\"540\" r=\"9\" fill=\"#FBF9F4\" stroke=\"#5F6DB8\" stroke-width=\"3\"/><circle class=\"dep\" cx=\"716\" cy=\"496\" r=\"9\" fill=\"#FBF9F4\" stroke=\"#5F6DB8\" stroke-width=\"3\"/><circle class=\"dep\" cx=\"770\" cy=\"548\" r=\"9\" fill=\"#FBF9F4\" stroke=\"#5F6DB8\" stroke-width=\"3\"/><circle class=\"dep\" cx=\"816\" cy=\"506\" r=\"9\" fill=\"#FBF9F4\" stroke=\"#5F6DB8\" stroke-width=\"3\"/><circle class=\"dep\" cx=\"640\" cy=\"590\" r=\"9\" fill=\"#FBF9F4\" stroke=\"#5F6DB8\" stroke-width=\"3\"/><circle class=\"dep\" cx=\"742\" cy=\"596\" r=\"9\" fill=\"#FBF9F4\" stroke=\"#5F6DB8\" stroke-width=\"3\"/><circle class=\"dep\" cx=\"800\" cy=\"600\" r=\"9\" fill=\"#FBF9F4\" stroke=\"#5F6DB8\" stroke-width=\"3\"/>\n  <path id=\"fa\" fill=\"none\" stroke=\"none\" d=\"M70 150 L520 150 C520 300 470 392 400 426 C440 470 450 560 446 790\"/>\n  <path id=\"fb\" fill=\"none\" stroke=\"none\" d=\"M70 150 L710 150 L710 440\"/>\n  <text class=\"mono\" x=\"70\" y=\"104\">GADOLINIUM IN THE BLOOD</text>\n  <text class=\"s\" x=\"710\" y=\"770\" text-anchor=\"middle\">skin</text>\n  <text id=\"l-u\" class=\"good\" x=\"290\" y=\"740\" text-anchor=\"middle\">out in the urine</text>\n  <g id=\"l-k\"><text class=\"bad\" x=\"250\" y=\"716\" text-anchor=\"middle\">eGFR under 30,</text><text class=\"bad\" x=\"250\" y=\"756\" text-anchor=\"middle\">AKI, dialysis</text></g>\n  <g id=\"l-s\"><text class=\"bad big\" x=\"470\" y=\"850\" text-anchor=\"middle\">Skin hard as wood, joints stiff</text></g>\n</svg>\n",
+   "hidden": [
+    "#kf",
+    ".fib2"
+   ],
+   "steps": [
+    {
+     "cue": "g",
+     "do": "flow",
+     "path": "#fa",
+     "until": "f",
+     "count": 6,
+     "dur": 2.6,
+     "color": "#FBF9F4",
+     "r": 9,
+     "note": "Normal kidneys: gadolinium is excreted within hours."
+    },
+    {
+     "do": "show",
+     "target": "#l-u",
+     "at": 1.4
+    },
+    {
+     "cue": "f",
+     "do": "hide",
+     "target": "#l-u",
+     "dur": 0.3
+    },
+    {
+     "do": "show",
+     "target": "#kf",
+     "dur": 0.8,
+     "note": "Renal failure: gadolinium is retained."
+    },
+    {
+     "do": "to",
+     "target": "#kid",
+     "at": 0.2,
+     "dur": 0.8,
+     "to": {
+      "scale": 0.9,
+      "transformOrigin": "50% 50%"
+     }
+    },
+    {
+     "do": "to",
+     "target": "#kf",
+     "at": 0.2,
+     "dur": 0.8,
+     "to": {
+      "scale": 0.9,
+      "transformOrigin": "50% 50%"
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-k",
+     "at": 0.8
+    },
+    {
+     "do": "flow",
+     "path": "#fb",
+     "at": 1.0,
+     "until": "s",
+     "count": 5,
+     "dur": 2.2,
+     "color": "#FBF9F4",
+     "r": 9
+    },
+    {
+     "cue": "s",
+     "do": "show",
+     "target": ".dep",
+     "stagger": 0.12,
+     "pop": true,
+     "note": "It deposits in tissue and triggers fibrosis."
+    },
+    {
+     "do": "show",
+     "target": ".fib2",
+     "at": 1.0,
+     "stagger": 0.2
+    },
+    {
+     "do": "to",
+     "target": "#derm",
+     "at": 1.0,
+     "dur": 1.2,
+     "to": {
+      "fill": "#DDB09A"
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-s",
+     "at": 1.8
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "say": "{a}Check renal function before giving gadolinium. {b}With severe kidney disease, avoid it, or use a safer agent at the lowest dose. {c}The disease can disable, and can kill.",
+   "title": "Before the contrast",
+   "items": [
+    {
+     "cue": "a",
+     "text": "**Check the eGFR** first"
+    },
+    {
+     "cue": "b",
+     "text": "Severe disease: **avoid,** or lowest dose of a safer agent",
+     "icon": "alert"
+    },
+    {
+     "cue": "c",
+     "text": "Fibrosis of skin, joints and organs: **can be fatal**",
+     "tone": "bad"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}No kidneys, no way out for gadolinium. {answer}The risk factor is renal failure.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Gadolinium leaves **only by the kidneys**"
+    }
+   ],
+   "answer": "D · **Renal failure**"
+  }
+ ],
+ "look": "plate"
+}

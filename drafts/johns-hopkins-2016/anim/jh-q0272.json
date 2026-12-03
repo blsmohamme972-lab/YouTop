@@ -1,0 +1,254 @@
+{
+ "id": "jh-q0272",
+ "topic": "Coronary angiography",
+ "source": "Johns Hopkins · Q55.2",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which of the following statements about angiographic views is false?",
+   "text": "Which statement about **coronary angiographic projections** is **false?**"
+  },
+  {
+   "type": "answer",
+   "say": "The false statement is {reveal}D. {state}The mid to distal L A D is not seen best in the L A O caudal projection; it is seen best in cranial views.",
+   "options": [
+    "The ostium of the LM is best seen in the LAO or LAO cranial projection",
+    "The distal LM is best seen in an AP or shallow RAO caudal view",
+    "The LCx is best visualized in the RAO or LAO caudal projection",
+    "The mid-to-distal LAD is best visualized in the LAO caudal projection",
+    "The ostium of the RPDA is best seen using a shallow RAO view"
+   ],
+   "correct": 3,
+   "statement": "The **mid-to-distal LAD** is best seen in **cranial** views, not LAO caudal."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Where the camera stands",
+   "say": "{s}For the L A O caudal view, the detector is tilted toward the feet. It is the spider view: it opens the left main and its split. {f}But from there the L A D runs toward the camera, so it looks short. {c}Tilt the detector toward the head. Now the L A D is laid out along its whole length, with its septal and diagonal branches.",
+   "svg": "<svg viewBox=\"0 0 900 940\" xmlns=\"http://www.w3.org/2000/svg\">\n  <defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><g><path class=\"neutral\" d=\"M188 250 C188 229 171 212 150 212 C129 212 112 229 112 250 C112 271 129 288 150 288 C171 288 188 271 188 250 Z\"/><mask id=\"k1\"><path d=\"M188 250 C188 229 171 212 150 212 C129 212 112 229 112 250 C112 271 129 288 150 288 C171 288 188 271 188 250 Z\" fill=\"#fff\"/><path d=\"M188 250 C188 229 171 212 150 212 C129 212 112 229 112 250 C112 271 129 288 150 288 C171 288 188 271 188 250 Z\" fill=\"#000\" transform=\"translate(-9 -11)\"/></mask><path class=\"shade\" d=\"M188 250 C188 229 171 212 150 212 C129 212 112 229 112 250 C112 271 129 288 150 288 C171 288 188 271 188 250 Z\" mask=\"url(#k1)\"/></g><g><path class=\"neutral\" d=\"M224 220 L760 220 C794 220 794 284 760 284 L224 284 C190 284 190 220 224 220 Z\"/><mask id=\"k2\"><path d=\"M224 220 L760 220 C794 220 794 284 760 284 L224 284 C190 284 190 220 224 220 Z\" fill=\"#fff\"/><path d=\"M224 220 L760 220 C794 220 794 284 760 284 L224 284 C190 284 190 220 224 220 Z\" fill=\"#000\" transform=\"translate(-9 -11)\"/></mask><path class=\"shade\" d=\"M224 220 L760 220 C794 220 794 284 760 284 L224 284 C190 284 190 220 224 220 Z\" mask=\"url(#k2)\"/></g>\n  <circle class=\"accent\" cx=\"380\" cy=\"252\" r=\"12\"/>\n  <text class=\"mono\" x=\"150\" y=\"330\" text-anchor=\"middle\">HEAD</text><text class=\"mono\" x=\"740\" y=\"330\" text-anchor=\"middle\">FEET</text>\n  <line id=\"beam\" class=\"thin\" x1=\"380\" y1=\"252\" x2=\"380\" y2=\"100\"/>\n  <g id=\"det\"><rect class=\"sysC\" x=\"330\" y=\"74\" width=\"100\" height=\"28\" rx=\"6\"/></g>\n  <text id=\"l-cau\" class=\"s\" x=\"560\" y=\"52\" text-anchor=\"middle\">tilted to the feet: caudal</text>\n  <text id=\"l-cra\" class=\"good\" x=\"250\" y=\"52\" text-anchor=\"middle\">tilted to the head: cranial</text>\n  <circle class=\"panel\" cx=\"450\" cy=\"640\" r=\"262\"/>\n  <g id=\"lcx\"><path d=\"M420 566 C426 650 470 730 566 770\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#9C3327\" stroke-width=\"22\"/><path class=\"body\" d=\"M420 566 C426 650 470 730 566 770\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"15\"/><mask id=\"k3\" maskUnits=\"userSpaceOnUse\" x=\"-200\" y=\"-200\" width=\"1500\" height=\"1600\"><path d=\"M420 566 C426 650 470 730 566 770\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"15\"/><path d=\"M420 566 C426 650 470 730 566 770\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#000\" stroke-width=\"15\" transform=\"translate(-5 -6)\"/></mask><path d=\"M420 566 C426 650 470 730 566 770\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"rgba(60,25,40,.22)\" stroke-width=\"15\" mask=\"url(#k3)\"/></g><g id=\"lad\"><path d=\"M420 566 C470 548 520 540 566 552\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#9C3327\" stroke-width=\"22\"/><path class=\"body\" d=\"M420 566 C470 548 520 540 566 552\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"15\"/><mask id=\"k4\" maskUnits=\"userSpaceOnUse\" x=\"-200\" y=\"-200\" width=\"1500\" height=\"1600\"><path d=\"M420 566 C470 548 520 540 566 552\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"15\"/><path d=\"M420 566 C470 548 520 540 566 552\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#000\" stroke-width=\"15\" transform=\"translate(-5 -6)\"/></mask><path d=\"M420 566 C470 548 520 540 566 552\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"rgba(60,25,40,.22)\" stroke-width=\"15\" mask=\"url(#k4)\"/></g><g id=\"lm\"><path d=\"M320 520 L420 566\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#9C3327\" stroke-width=\"29\"/><path class=\"body\" d=\"M320 520 L420 566\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"22\"/><mask id=\"k5\" maskUnits=\"userSpaceOnUse\" x=\"-200\" y=\"-200\" width=\"1500\" height=\"1600\"><path d=\"M320 520 L420 566\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"22\"/><path d=\"M320 520 L420 566\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#000\" stroke-width=\"22\" transform=\"translate(-5 -6)\"/></mask><path d=\"M320 520 L420 566\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"rgba(60,25,40,.22)\" stroke-width=\"22\" mask=\"url(#k5)\"/></g>\n  <g id=\"sp\"><text class=\"s\" x=\"330\" y=\"494\">LM</text><text class=\"s\" x=\"580\" y=\"792\">LCx</text><text x=\"584\" y=\"540\">LAD</text></g>\n  <text id=\"l-short\" class=\"bad\" x=\"560\" y=\"492\" text-anchor=\"middle\">foreshortened</text>\n  <g id=\"br\"><path class=\"artery\" style=\"stroke-width:6\" d=\"M432 566 L500 540 M492 650 L566 640 M548 736 L610 740 M410 546 L400 610 M468 618 L444 676 M524 700 L494 752\"/></g>\n  <g id=\"cr\"><text class=\"s\" x=\"270\" y=\"462\">LM</text><text class=\"s\" x=\"300\" y=\"620\">LCx</text><text class=\"good\" x=\"630\" y=\"800\">LAD</text></g>\n  <text id=\"l-long\" class=\"good\" x=\"640\" y=\"600\" text-anchor=\"middle\">laid out</text><text id=\"l-long2\" class=\"good\" x=\"640\" y=\"640\" text-anchor=\"middle\">full length</text>\n</svg>\n",
+   "hidden": [],
+   "steps": [
+    {
+     "cue": "s",
+     "do": "to",
+     "target": "#det",
+     "dur": 1.0,
+     "ease": "power2.inOut",
+     "note": "LAO caudal, the spider view: left main bifurcation.",
+     "to": {
+      "x": 150
+     }
+    },
+    {
+     "do": "to",
+     "target": "#beam",
+     "dur": 1.0,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "x2": 530
+      }
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-cau",
+     "at": 0.6
+    },
+    {
+     "do": "show",
+     "target": "#sp",
+     "at": 0.2
+    },
+    {
+     "cue": "f",
+     "do": "pulse",
+     "target": "#lad",
+     "times": 2,
+     "scale": 1.0,
+     "note": "The LAD is foreshortened in caudal views."
+    },
+    {
+     "do": "to",
+     "target": "#lad .body",
+     "dur": 0.4,
+     "to": {
+      "stroke": "#E8472A"
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-short",
+     "at": 0.3
+    },
+    {
+     "cue": "c",
+     "do": "to",
+     "target": "#det",
+     "dur": 1.2,
+     "ease": "power2.inOut",
+     "note": "RAO cranial or AP cranial: the mid and distal LAD.",
+     "to": {
+      "x": -130
+     }
+    },
+    {
+     "do": "to",
+     "target": "#beam",
+     "dur": 1.2,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "x2": 250
+      }
+     }
+    },
+    {
+     "do": "hide",
+     "target": "#l-cau",
+     "dur": 0.3
+    },
+    {
+     "do": "hide",
+     "target": "#sp",
+     "dur": 0.3
+    },
+    {
+     "do": "hide",
+     "target": "#l-short",
+     "dur": 0.3
+    },
+    {
+     "do": "show",
+     "target": "#l-cra",
+     "at": 0.8
+    },
+    {
+     "do": "to",
+     "target": "#lm path",
+     "dur": 1.5,
+     "ease": "power2.inOut",
+     "at": 0.6,
+     "to": {
+      "attr": {
+       "d": "M296 478 L350 500"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#lad path",
+     "dur": 1.5,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M350 500 C430 560 520 690 596 806"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#lcx path",
+     "dur": 1.5,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M350 500 C338 540 342 572 360 594"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#lad .body",
+     "at": 0.6,
+     "dur": 0.6,
+     "to": {
+      "stroke": "#D9584A"
+     }
+    },
+    {
+     "do": "show",
+     "target": "#cr",
+     "at": 2.0
+    },
+    {
+     "do": "show",
+     "target": "#br",
+     "at": 2.1
+    },
+    {
+     "do": "show",
+     "target": "#l-long",
+     "at": 2.4
+    },
+    {
+     "do": "show",
+     "target": "#l-long2",
+     "at": 2.4
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "say": "{a}Left main ostium: L A O, or L A O cranial. {b}Distal left main: A P, or shallow R A O caudal. {c}Circumflex: caudal views. {d}The ostium of the posterior descending artery: a shallow R A O.",
+   "title": "The true statements",
+   "head": [
+    "Segment",
+    "Best view"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "Left main ostium",
+      "LAO or LAO cranial"
+     ],
+     "cue": "a"
+    },
+    {
+     "cells": [
+      "Distal left main",
+      "AP or shallow RAO caudal"
+     ],
+     "cue": "b"
+    },
+    {
+     "cells": [
+      "Circumflex",
+      "RAO or LAO caudal"
+     ],
+     "cue": "c"
+    },
+    {
+     "cells": [
+      "Right PDA ostium",
+      "Shallow RAO"
+     ],
+     "cue": "d"
+    },
+    {
+     "cells": [
+      "Mid-to-distal LAD",
+      "{+RAO or AP cranial+}"
+     ],
+     "hi": true
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Caudal for the left main and circumflex, cranial for the L A D. {answer}The mid to distal L A D belongs to cranial views.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "**Caudal:** left main, circumflex. **Cranial:** LAD"
+    }
+   ],
+   "answer": "D · LAD in LAO caudal: **false**"
+  }
+ ],
+ "look": "plate"
+}

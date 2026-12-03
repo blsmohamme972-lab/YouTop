@@ -18,7 +18,12 @@ The owner: «اكمل ٥٠ انميشن، استخدم الستايل المنا
   if the owner reports odd colours, they have not installed 2.9.2.
 - **The fifty**: the next lessons in book order that have no Animation, `jh-q0239` to `jh-q0328` (ids missing in
   between do not exist). Sources `drafts/johns-hopkins-2016/anim/src/l/<n>.py`, written and checked one at a time.
-- **Done and published: `jh-q0239` to `jh-q0269` (30 of 50).** Next: `jh-q0270`. `src/parts.py` holds drawings to reuse (`heart4`, `lv_long` + `lv_morph`, `myocardium`, `cells`, `antibody`).
+- **Done and published: `jh-q0239` to `jh-q0283` (43 of 50).** Next: `jh-q0286`, `0287`, `0323` to `0326`, `0328`.
+- **The owner on 2026-12-03, after seeing the first thirty: «الرسم ليس احترافي، ارسم شكل افضل في الدروس القادمة».** Plain ellipses and
+  boxes are not accepted. From `jh-q0276` on (and 270, 272, 273 redrawn) every drawing is built from `src/atlas.py`: real anatomy
+  with two-tone shading, own-colour outlines, hatched cut faces and one contact shadow (`heart()`, `short_axis()`, `kidney()`,
+  `skin()`, `valve_frame()`, `tube()`, `cel()`, `inset()` to enlarge a part). Draw new things the same way; look at each at full
+  size before using it. See "Drawings that look professional" in `docs/animation-guide.md`. `src/parts.py` holds drawings to reuse (`heart4`, `lv_long` + `lv_morph`, `myocardium`, `cells`, `antibody`).
 - Publish every ten: `anim.py attach <export> <the new json files>` then `publish.py <export> --no-check -m "..."`.
 
 ## ANIMATIONS (the owner, 2026-12-02): a third tab; start here for that work

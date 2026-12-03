@@ -1,0 +1,180 @@
+{
+ "id": "jh-q0281",
+ "topic": "Cardiac MRI",
+ "source": "Johns Hopkins · Q57.1",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. What is the purpose of delayed enhancement M R I?",
+   "text": "What is the purpose of **delayed enhancement MRI?**"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}D. {state}It detects myocardial scar and infarction: muscle that is no longer viable.",
+   "options": [
+    "Identification of perfusion changes",
+    "Delineation of myocardial edema due to contusion",
+    "Coronary angiography",
+    "Detection of myocardial scar and infarction (nonviable myocardium)",
+    "Verification of CT coronary angiography"
+   ],
+   "correct": 3,
+   "statement": "Delayed enhancement shows **scar and infarction:** nonviable myocardium."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Bright is dead",
+   "say": "{g}Gadolinium reaches the whole heart with the blood. {w}It leaves healthy muscle within minutes, but lingers in the wide spaces of a scar. {m}Image the heart 10 minutes later: living muscle is dark, and the scar is bright. {t}Its depth predicts recovery. Scar in less than half the wall: the segment will probably recover after revascularisation. {f}Full thickness: it will not.",
+   "svg": "<svg viewBox=\"50 110 800 800\" xmlns=\"http://www.w3.org/2000/svg\">\n  <defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><ellipse cx=\"470\" cy=\"730\" rx=\"330\" ry=\"24\" fill=\"#25282D\" opacity=\".16\" filter=\"url(#soft)\"/><g id=\"rvw\"><path class=\"muscle\" d=\"M392 224 C250 190 110 300 108 450 C106 600 250 712 392 676 C330 610 300 530 300 450 C300 370 330 290 392 224 Z\"/><path d=\"M392 224 C250 190 110 300 108 450 C106 600 250 712 392 676 C330 610 300 530 300 450 C300 370 330 290 392 224 Z\" fill=\"url(#hatch)\" stroke=\"none\" opacity=\".55\"/><mask id=\"k1\"><path d=\"M392 224 C250 190 110 300 108 450 C106 600 250 712 392 676 C330 610 300 530 300 450 C300 370 330 290 392 224 Z\" fill=\"#fff\"/><path d=\"M392 224 C250 190 110 300 108 450 C106 600 250 712 392 676 C330 610 300 530 300 450 C300 370 330 290 392 224 Z\" fill=\"#000\" transform=\"translate(-9 -11)\"/></mask><path class=\"shade\" d=\"M392 224 C250 190 110 300 108 450 C106 600 250 712 392 676 C330 610 300 530 300 450 C300 370 330 290 392 224 Z\" mask=\"url(#k1)\"/></g><path id=\"rvc\" d=\"M356 250 C250 240 140 330 138 450 C136 570 250 662 356 650 C300 590 274 520 274 450 C274 380 300 310 356 250 Z\" fill=\"#DDE2F4\" stroke=\"#A9574A\" stroke-width=\"2.5\"/><g id=\"lvw\"><path class=\"muscle\" d=\"M750 450 C750 312 638 200 500 200 C362 200 250 312 250 450 C250 588 362 700 500 700 C638 700 750 588 750 450 Z\"/><path d=\"M750 450 C750 312 638 200 500 200 C362 200 250 312 250 450 C250 588 362 700 500 700 C638 700 750 588 750 450 Z\" fill=\"url(#hatch)\" stroke=\"none\" opacity=\".55\"/><mask id=\"k2\"><path d=\"M750 450 C750 312 638 200 500 200 C362 200 250 312 250 450 C250 588 362 700 500 700 C638 700 750 588 750 450 Z\" fill=\"#fff\"/><path d=\"M750 450 C750 312 638 200 500 200 C362 200 250 312 250 450 C250 588 362 700 500 700 C638 700 750 588 750 450 Z\" fill=\"#000\" transform=\"translate(-9 -11)\"/></mask><path class=\"shade\" d=\"M750 450 C750 312 638 200 500 200 C362 200 250 312 250 450 C250 588 362 700 500 700 C638 700 750 588 750 450 Z\" mask=\"url(#k2)\"/></g><path id=\"cav\" d=\"M668 450 C668 357 593 282 500 282 C407 282 332 357 332 450 C332 543 407 618 500 618 C593 618 668 543 668 450 Z\" fill=\"#F7DAD3\" stroke=\"#A9574A\" stroke-width=\"2.5\"/>\n  <path id=\"scar\" class=\"neutral\" d=\"M616 285 A202 202 0 0 0 325 349 L355 366 A168 168 0 0 1 596 312 Z\"/>\n  <path id=\"circ\" fill=\"none\" stroke=\"none\" d=\"M709 450 C709 335 615 241 500 241 C385 241 291 335 291 450 C291 565 385 659 500 659 C615 659 709 565 709 450 Z\"/>\n  <circle class=\"gd\" cx=\"563\" cy=\"277\" r=\"9\" fill=\"#E6B94F\" stroke=\"#9A7420\" stroke-width=\"2\"/><circle class=\"gd\" cx=\"507\" cy=\"260\" r=\"9\" fill=\"#E6B94F\" stroke=\"#9A7420\" stroke-width=\"2\"/><circle class=\"gd\" cx=\"456\" cy=\"273\" r=\"9\" fill=\"#E6B94F\" stroke=\"#9A7420\" stroke-width=\"2\"/><circle class=\"gd\" cx=\"406\" cy=\"287\" r=\"9\" fill=\"#E6B94F\" stroke=\"#9A7420\" stroke-width=\"2\"/><circle class=\"gd\" cx=\"368\" cy=\"322\" r=\"9\" fill=\"#E6B94F\" stroke=\"#9A7420\" stroke-width=\"2\"/><circle class=\"gd\" cx=\"531\" cy=\"275\" r=\"9\" fill=\"#E6B94F\" stroke=\"#9A7420\" stroke-width=\"2\"/><circle class=\"gd\" cx=\"390\" cy=\"310\" r=\"9\" fill=\"#E6B94F\" stroke=\"#9A7420\" stroke-width=\"2\"/><g id=\"mri\"><rect x=\"70\" y=\"150\" width=\"760\" height=\"600\" rx=\"26\" fill=\"#17191C\"/>\n  <path d=\"M356 250 C250 240 140 330 138 450 C136 570 250 662 356 650 C300 590 274 520 274 450 C274 380 300 310 356 250 Z\" fill=\"#6F747B\"/>\n  <path d=\"M750 450 C750 312 638 200 500 200 C362 200 250 312 250 450 C250 588 362 700 500 700 C638 700 750 588 750 450 Z\" fill=\"#0B0C0E\" stroke=\"#3A3D42\" stroke-width=\"2\"/><path d=\"M668 450 C668 357 593 282 500 282 C407 282 332 357 332 450 C332 543 407 618 500 618 C593 618 668 543 668 450 Z\" fill=\"#7C8188\"/>\n  <path id=\"lge\" d=\"M616 285 A202 202 0 0 0 325 349 L355 366 A168 168 0 0 1 596 312 Z\" fill=\"#F7F5EE\"/></g>\n  <text id=\"t0\" class=\"mono\" x=\"450\" y=\"140\" text-anchor=\"middle\">GADOLINIUM ARRIVES</text>\n  <text id=\"t1\" class=\"mono\" x=\"450\" y=\"140\" text-anchor=\"middle\">10 MINUTES LATER</text>\n  <g id=\"l-s\"><circle class=\"dot\" cx=\"440\" cy=\"274\" r=\"6\"/><path class=\"lead\" d=\"M440 274 L250 196\"/><text class=\"s\" x=\"90\" y=\"190\">old infarct</text></g>\n  <text id=\"v1\" class=\"good big\" x=\"450\" y=\"820\" text-anchor=\"middle\">Under half the wall: will recover</text>\n  <text id=\"v2\" class=\"bad big\" x=\"450\" y=\"820\" text-anchor=\"middle\">Full thickness: will not recover</text>\n  <text id=\"v0\" class=\"big\" x=\"450\" y=\"820\" text-anchor=\"middle\">Bright is dead</text>\n</svg>\n",
+   "hidden": [
+    "#mri"
+   ],
+   "steps": [
+    {
+     "cue": "g",
+     "do": "show",
+     "target": "#t0",
+     "dur": 0.3
+    },
+    {
+     "do": "show",
+     "target": "#l-s",
+     "dur": 0.3
+    },
+    {
+     "do": "flow",
+     "path": "#circ",
+     "count": 7,
+     "dur": 2.2,
+     "color": "#E6B94F",
+     "r": 9,
+     "note": "Contrast arrives everywhere with the blood."
+    },
+    {
+     "cue": "w",
+     "do": "show",
+     "target": ".gd",
+     "stagger": 0.08,
+     "pop": true,
+     "note": "It washes out of normal muscle and stays in scar."
+    },
+    {
+     "cue": "m",
+     "do": "hide",
+     "target": "#t0",
+     "dur": 0.2
+    },
+    {
+     "do": "hide",
+     "target": "#l-s",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#mri",
+     "dur": 0.6,
+     "note": "Delayed enhancement: scar bright, viable muscle dark."
+    },
+    {
+     "do": "show",
+     "target": "#t1",
+     "at": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#v0",
+     "at": 0.6
+    },
+    {
+     "cue": "t",
+     "do": "hide",
+     "target": "#v0",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#v1",
+     "note": "Transmural extent under 50 percent: viable."
+    },
+    {
+     "cue": "f",
+     "do": "hide",
+     "target": "#v1",
+     "dur": 0.2
+    },
+    {
+     "do": "to",
+     "target": "#lge",
+     "dur": 1.0,
+     "ease": "power2.inOut",
+     "note": "Transmural scar: no recovery after revascularisation.",
+     "to": {
+      "attr": {
+       "d": "M643 245 A250 250 0 0 0 283 325 L355 366 A168 168 0 0 1 596 312 Z"
+      }
+     }
+    },
+    {
+     "do": "show",
+     "target": "#v2",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "say": "{a}Perfusion is seen on the first pass of contrast. {b}Oedema, on T 2 weighted images. {c}The coronary arteries, by M R or C T angiography.",
+   "title": "Each question has its own sequence",
+   "head": [
+    "To see",
+    "Use"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "Scar, viability",
+      "{+Delayed enhancement+}"
+     ],
+     "hi": true
+    },
+    {
+     "cells": [
+      "Perfusion",
+      "First-pass imaging"
+     ],
+     "cue": "a"
+    },
+    {
+     "cells": [
+      "Oedema",
+      "T2-weighted imaging"
+     ],
+     "cue": "b"
+    },
+    {
+     "cells": [
+      "Coronary arteries",
+      "MR or CT angiography"
+     ],
+     "cue": "c"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Ten minutes after gadolinium, bright is dead. {answer}Delayed enhancement detects scar and infarction.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Ten minutes after gadolinium: **bright is dead**"
+    }
+   ],
+   "answer": "D · **Scar and infarction (nonviable myocardium)**"
+  }
+ ],
+ "look": "plate"
+}

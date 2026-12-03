@@ -1,0 +1,178 @@
+{
+ "id": "jh-q0273",
+ "topic": "Balloon aortic valvuloplasty",
+ "source": "Johns Hopkins · Q55.3",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which of the following is an indication for percutaneous balloon aortic valvuloplasty?",
+   "text": "Which is an indication for **percutaneous balloon aortic valvuloplasty?**"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}D: A and C. {state}A bridge to surgery in an unstable patient, and palliation in a patient who cannot have surgery.",
+   "options": [
+    "Bridge to surgery in an unstable patient with severe aortic stenosis and heart failure",
+    "Octogenarians or nonagenarians who have severe aortic stenosis",
+    "Palliation in critical aortic stenosis when surgery is ruled out by comorbidities",
+    "A and C",
+    "All of the above"
+   ],
+   "correct": 3,
+   "statement": "Balloon valvuloplasty: a **bridge to surgery,** or **palliation.** Not for age alone."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "A crack, not a cure",
+   "say": "{s}In severe aortic stenosis, calcium holds the three cusps almost shut. {b}A balloon is inflated across the valve, and cracks the calcium. {g}The opening is wider, but only a little. {r}And within months the valve narrows again.",
+   "svg": "<svg viewBox=\"0 0 900 900\" xmlns=\"http://www.w3.org/2000/svg\">\n  <text class=\"mono\" x=\"450\" y=\"110\" text-anchor=\"middle\">AORTIC VALVE, SEEN FROM ABOVE</text>\n  <defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><ellipse cx=\"450\" cy=\"716\" rx=\"250\" ry=\"22\" fill=\"#25282D\" opacity=\".16\" filter=\"url(#soft)\"/><g><path class=\"wall\" d=\"M712 440 C712 295 595 178 450 178 C305 178 188 295 188 440 C188 585 305 702 450 702 C595 702 712 585 712 440 Z\"/><path d=\"M712 440 C712 295 595 178 450 178 C305 178 188 295 188 440 C188 585 305 702 450 702 C595 702 712 585 712 440 Z\" fill=\"url(#hatch)\" stroke=\"none\" opacity=\".55\"/><mask id=\"k1\"><path d=\"M712 440 C712 295 595 178 450 178 C305 178 188 295 188 440 C188 585 305 702 450 702 C595 702 712 585 712 440 Z\" fill=\"#fff\"/><path d=\"M712 440 C712 295 595 178 450 178 C305 178 188 295 188 440 C188 585 305 702 450 702 C595 702 712 585 712 440 Z\" fill=\"#000\" transform=\"translate(-9 -11)\"/></mask><path class=\"shade\" d=\"M712 440 C712 295 595 178 450 178 C305 178 188 295 188 440 C188 585 305 702 450 702 C595 702 712 585 712 440 Z\" mask=\"url(#k1)\"/></g><g><path class=\"tissue\" d=\"M682 440 C682 312 578 208 450 208 C322 208 218 312 218 440 C218 568 322 672 450 672 C578 672 682 568 682 440 Z\"/><mask id=\"k2\"><path d=\"M682 440 C682 312 578 208 450 208 C322 208 218 312 218 440 C218 568 322 672 450 672 C578 672 682 568 682 440 Z\" fill=\"#fff\"/><path d=\"M682 440 C682 312 578 208 450 208 C322 208 218 312 218 440 C218 568 322 672 450 672 C578 672 682 568 682 440 Z\" fill=\"#000\" transform=\"translate(-7 -8)\"/></mask><path class=\"shade\" d=\"M682 440 C682 312 578 208 450 208 C322 208 218 312 218 440 C218 568 322 672 450 672 C578 672 682 568 682 440 Z\" mask=\"url(#k2)\"/></g>\n  <path class=\"thin\" d=\"M450 440 L450 208 M450 440 L249 556 M450 440 L651 556\"/><circle class=\"sysA\" cx=\"580\" cy=\"365\" r=\"26\"/><circle class=\"sysA\" cx=\"558\" cy=\"421\" r=\"16\"/><circle class=\"sysA\" cx=\"519\" cy=\"342\" r=\"14\"/><circle class=\"sysA\" cx=\"320\" cy=\"365\" r=\"24\"/><circle class=\"sysA\" cx=\"347\" cy=\"422\" r=\"15\"/><circle class=\"sysA\" cx=\"374\" cy=\"350\" r=\"16\"/><circle class=\"sysA\" cx=\"450\" cy=\"590\" r=\"26\"/><circle class=\"sysA\" cx=\"412\" cy=\"545\" r=\"15\"/><circle class=\"sysA\" cx=\"494\" cy=\"549\" r=\"16\"/>\n  <path id=\"or\" class=\"red\" d=\"M450 406 L421 457 L479 457 Z\"/>\n  <circle id=\"bal\" class=\"sysC\" style=\"fill-opacity:.8\" cx=\"450\" cy=\"440\" r=\"20\"/>\n  <g id=\"l-ca\"><path class=\"lead\" d=\"M590 330 L700 250\"/><text class=\"hl\" x=\"706\" y=\"240\">calcium</text></g>\n  <text id=\"a0\" class=\"bad big\" x=\"450\" y=\"790\" text-anchor=\"middle\">valve area about 0.6 cm2</text>\n  <text id=\"a1\" class=\"good big\" x=\"450\" y=\"790\" text-anchor=\"middle\">about 0.9 cm2: a modest gain</text>\n  <text id=\"a2\" class=\"bad big\" x=\"450\" y=\"790\" text-anchor=\"middle\">narrow again within months</text>\n</svg>\n",
+   "hidden": [],
+   "steps": [
+    {
+     "cue": "s",
+     "do": "show",
+     "target": "#a0",
+     "note": "Calcific aortic stenosis: a fixed, narrow orifice."
+    },
+    {
+     "do": "show",
+     "target": "#l-ca",
+     "at": 0.4
+    },
+    {
+     "cue": "b",
+     "do": "show",
+     "target": "#bal",
+     "dur": 0.3,
+     "note": "The balloon splits calcium and stretches the annulus."
+    },
+    {
+     "do": "to",
+     "target": "#bal",
+     "dur": 1.0,
+     "ease": "back.out(1.4)",
+     "to": {
+      "attr": {
+       "r": 118
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#or",
+     "at": 0.3,
+     "dur": 1.0,
+     "to": {
+      "attr": {
+       "d": "M450 340 L363 490 L537 490 Z"
+      }
+     }
+    },
+    {
+     "do": "hide",
+     "target": "#l-ca",
+     "dur": 0.3
+    },
+    {
+     "cue": "g",
+     "do": "hide",
+     "target": "#bal",
+     "dur": 0.5
+    },
+    {
+     "do": "to",
+     "target": "#or",
+     "dur": 0.6,
+     "to": {
+      "attr": {
+       "d": "M450 358 L379 481 L521 481 Z"
+      }
+     }
+    },
+    {
+     "do": "hide",
+     "target": "#a0",
+     "dur": 0.3
+    },
+    {
+     "do": "show",
+     "target": "#a1",
+     "at": 0.4,
+     "note": "A modest gain in valve area."
+    },
+    {
+     "cue": "r",
+     "do": "to",
+     "target": "#or",
+     "dur": 2.2,
+     "ease": "power1.inOut",
+     "note": "Restenosis within 6 to 12 months.",
+     "to": {
+      "attr": {
+       "d": "M450 396 L412 462 L488 462 Z"
+      }
+     }
+    },
+    {
+     "do": "hide",
+     "target": "#a1",
+     "dur": 0.3
+    },
+    {
+     "do": "show",
+     "target": "#a2",
+     "at": 1.0
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "say": "{a}An unstable patient in heart failure: a bridge, until surgery is safe. {b}A patient who can never have surgery: palliation. {c}But age alone is no reason. A fit patient of 85 is offered a new valve, surgical or transcatheter.",
+   "title": "So who gets a balloon?",
+   "head": [
+    "Patient",
+    "Balloon?"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "Unstable, heart failure: bridge to surgery",
+      "{+Yes+}"
+     ],
+     "cue": "a"
+    },
+    {
+     "cells": [
+      "Not a surgical candidate: palliation",
+      "{+Yes+}"
+     ],
+     "cue": "b"
+    },
+    {
+     "cells": [
+      "Old, but fit",
+      "{-No: valve replacement-}"
+     ],
+     "cue": "c",
+     "hi": true
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}The balloon buys time; it does not last. {answer}A bridge to surgery, or palliation: A and C.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "It **buys time;** the result does not last"
+    }
+   ],
+   "answer": "D · **A and C**"
+  }
+ ],
+ "look": "plate"
+}

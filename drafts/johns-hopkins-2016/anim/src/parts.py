@@ -104,3 +104,15 @@ def vt(x0, y, w, n, h=62):
     a = w / n / 4; d = f"M{x0} {y}"
     for _ in range(n): d += f" q{a:.1f} {-h * 2} {2 * a:.1f} 0 q{a:.1f} {h * 2} {2 * a:.1f} 0"
     return d
+
+import math
+def blob(cx, cy, r, rt=None):
+    """A circle of four curves whose top point can sit at another radius (rt): every blob morphs into every other."""
+    rt = r if rt is None else rt; k = 0.5523
+    f = lambda *v: " ".join(f"{x:.0f}" for x in v)
+    return (f"M{f(cx + r, cy)} C{f(cx + r, cy - k * r, cx + k * r, cy - rt, cx, cy - rt)} C{f(cx - k * r, cy - rt, cx - r, cy - k * r, cx - r, cy)}"
+            f" C{f(cx - r, cy + k * r, cx - k * r, cy + r, cx, cy + r)} C{f(cx + k * r, cy + r, cx + r, cy + k * r, cx + r, cy)} Z")
+def sector(cx, cy, r1, r2, a1, a2):
+    """Part of a ring between two radii and two angles (degrees, counter-clockwise from 3 o'clock)."""
+    p = lambda r, a: f"{cx + r * math.cos(math.radians(a)):.0f} {cy - r * math.sin(math.radians(a)):.0f}"
+    return f"M{p(r2, a1)} A{r2} {r2} 0 0 0 {p(r2, a2)} L{p(r1, a2)} A{r1} {r1} 0 0 1 {p(r1, a1)} Z"

@@ -1,0 +1,162 @@
+{
+ "id": "jh-q0274",
+ "topic": "Treatment of heart failure",
+ "source": "Johns Hopkins · Q55.4",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which of the following treatments has not been shown to improve survival in patients with heart failure?",
+   "text": "Which treatment has **not** been shown to **improve survival** in heart failure?"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}C: dobutamine. {state}It makes the heart beat harder for a while, but it has never been shown to lengthen life.",
+   "options": [
+    "Surgical revascularization",
+    "Angiotensin converting enzyme inhibitors",
+    "Dobutamine",
+    "Beta-blockers",
+    "None of the above"
+   ],
+   "correct": 2,
+   "statement": "**Dobutamine** has not been shown to improve survival in heart failure."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "What lifts the curve",
+   "say": "{b}This is survival in heart failure, falling year by year. {a}An A C E inhibitor lifts the curve. {bb}A beta-blocker lifts it again. {r}Surgical revascularisation, in ischaemic cardiomyopathy, lifts it once more. {d}Dobutamine does not: long-term inotropes bring more arrhythmia, and more deaths.",
+   "svg": "<svg viewBox=\"0 0 900 880\" xmlns=\"http://www.w3.org/2000/svg\">\n  <path class=\"axis\" d=\"M120 150 L120 720 L830 720\"/>\n  <text class=\"s\" x=\"120\" y=\"128\" text-anchor=\"middle\">alive</text><text class=\"s\" x=\"830\" y=\"764\" text-anchor=\"end\">years</text>\n  <text class=\"mono\" x=\"475\" y=\"800\" text-anchor=\"middle\">SCHEMATIC, NOT TO SCALE</text>\n  <path id=\"base\" class=\"ln-neutral\" stroke-width=\"8\" fill=\"none\" d=\"M120 190 C300 370 560 560 820 640\"/>\n  <path id=\"tx\" class=\"ln-sysB\" stroke-width=\"10\" fill=\"none\" d=\"M120 190 C300 370 560 560 820 640\"/>\n  <path id=\"dob\" class=\"ln-accent\" stroke-width=\"10\" fill=\"none\" d=\"M120 190 C300 430 560 660 820 700\"/>\n  <text id=\"l-0\" class=\"s\" x=\"700\" y=\"690\">heart failure</text>\n  <text id=\"t1\" class=\"good\" x=\"520\" y=\"200\">+ ACE inhibitor</text><text id=\"t2\" class=\"good\" x=\"520\" y=\"246\">+ beta-blocker</text><text id=\"t3\" class=\"good\" x=\"520\" y=\"292\">+ revascularisation</text>\n  <g id=\"l-d\"><text class=\"bad\" x=\"150\" y=\"600\">dobutamine:</text><text class=\"bad\" x=\"150\" y=\"640\">no gain in survival</text></g>\n</svg>\n",
+   "hidden": [],
+   "steps": [
+    {
+     "cue": "b",
+     "do": "draw",
+     "target": "#base",
+     "dur": 1.4,
+     "note": "Untreated heart failure with a low ejection fraction."
+    },
+    {
+     "do": "show",
+     "target": "#l-0",
+     "at": 1.2
+    },
+    {
+     "do": "show",
+     "target": "#tx",
+     "at": 1.5,
+     "dur": 0.1
+    },
+    {
+     "cue": "a",
+     "do": "to",
+     "target": "#tx",
+     "dur": 1.0,
+     "ease": "power2.out",
+     "note": "ACE inhibitors improve survival.",
+     "to": {
+      "attr": {
+       "d": "M120 190 C300 340 560 500 820 572"
+      }
+     }
+    },
+    {
+     "do": "show",
+     "target": "#t1",
+     "at": 0.2
+    },
+    {
+     "cue": "bb",
+     "do": "to",
+     "target": "#tx",
+     "dur": 1.0,
+     "ease": "power2.out",
+     "note": "Beta-blockers improve survival.",
+     "to": {
+      "attr": {
+       "d": "M120 190 C300 310 560 440 820 504"
+      }
+     }
+    },
+    {
+     "do": "show",
+     "target": "#t2",
+     "at": 0.2
+    },
+    {
+     "cue": "r",
+     "do": "to",
+     "target": "#tx",
+     "dur": 1.0,
+     "ease": "power2.out",
+     "note": "Revascularisation improves long-term survival (STICH, 10 years).",
+     "to": {
+      "attr": {
+       "d": "M120 190 C300 282 560 386 820 440"
+      }
+     }
+    },
+    {
+     "do": "show",
+     "target": "#t3",
+     "at": 0.2
+    },
+    {
+     "cue": "d",
+     "do": "hide",
+     "target": "#l-0",
+     "dur": 0.2
+    },
+    {
+     "do": "draw",
+     "target": "#dob",
+     "dur": 1.4,
+     "note": "Inotropes: more output today, not more years."
+    },
+    {
+     "do": "show",
+     "target": "#l-d",
+     "at": 0.8
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "say": "{a}It raises contractility and output within minutes. {b}That helps in cardiogenic shock, or as a bridge to a device or a transplant. {c}It treats the moment, not the disease.",
+   "title": "What dobutamine is for",
+   "items": [
+    {
+     "cue": "a",
+     "text": "More **contractility,** more output",
+     "tone": "good",
+     "icon": "check"
+    },
+    {
+     "cue": "b",
+     "text": "For **cardiogenic shock,** or as a **bridge**"
+    },
+    {
+     "cue": "c",
+     "text": "Long term: **arrhythmia,** higher mortality",
+     "tone": "bad",
+     "icon": "alert"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Drugs that unload the heart prolong life; drugs that whip it do not. {answer}Dobutamine has not been shown to improve survival.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "**Unload** the heart, do not whip it"
+    }
+   ],
+   "answer": "C · **Dobutamine**"
+  }
+ ],
+ "look": "plate"
+}
