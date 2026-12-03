@@ -30,7 +30,7 @@ save(347, "Total anomalous pulmonary venous connection", "73.2", [
    "**Unobstructed** drainage: presentation may be **delayed**."),
  DIV,
  D("Veins that missed the left atrium",
-   "{c}Behind the heart, the four pulmonary veins join a confluence that never reached the left atrium. {v}In the supracardiac form, a vertical vein carries it up to the innominate vein, and back to the right heart. {u}The path is wide open: a large shunt, mild cyanosis, and a baby who presents weeks later.",
+   "{c}Behind the heart, the four pulmonary veins join a confluence, not the left atrium. {v}In the supracardiac form, a vertical vein carries it up to the innominate vein, and back to the right heart. {u}The path is wide open: a large shunt, mild cyanosis, and a baby who presents weeks later.",
    svg,
    [to(GHOST, "c", opacity=0.16, dur=0.9, note="The pulmonary veins join a confluence behind the heart, not the left atrium."), show("#l-c", at=0.6),
     show("#vv", "v", dur=0.9, note="Supracardiac: a vertical vein to the innominate vein and the superior vena cava."), show("#l-v", at=0.6),

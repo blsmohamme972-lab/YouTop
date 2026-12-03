@@ -37,7 +37,7 @@ save(351, "Transposition of the great arteries", "74.2", [
    "**Effective systemic flow** = the anatomic **left-to-right shunt**."),
  DIV,
  D("Two circuits that never meet",
-   "{l}In transposition, the right ventricle pumps blue blood to the body, and gets it straight back. {r}The left ventricle sends red blood to the lungs, and gets that back too. {b}Only blood that crosses from left to right, through an atrial opening, a septal defect or the duct, carries oxygen to the body. {e}That shunt is the effective systemic flow.",
+   "{l}In transposition, the right ventricle pumps blue blood to the body, and gets it straight back. {r}The left ventricle sends red blood to the lungs, and gets that back too. {b}Only blood that crosses from left to right, through a septal opening or the duct, carries oxygen to the body. {e}That shunt is the effective systemic flow.",
    svg,
    [flow("#fl", "l", until="b", count=8, dur=3.4, color="#2C3670", r=9, note="Systemic loop: right ventricle, aorta, body, and back."), pulse("#rvx", at=0.2),
     flow("#fr", "r", until="b", count=8, dur=3.4, color="#7A1810", r=9, note="Pulmonary loop: left ventricle, lungs, and back."), pulse("#lvx", at=0.2), show("#l-1", at=0.6),

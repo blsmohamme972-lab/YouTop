@@ -132,23 +132,23 @@
   },
   {
    "type": "number",
-   "say": "{n}Survival is excellent: above ninety percent at ten years, and babies with an intact septum do best of all.",
+   "say": "{n}Survival after the arterial switch is excellent: above ninety percent at ten years.",
    "title": "Ten years after the arterial switch",
    "cue": "n",
    "value": "90",
    "unit": "%",
    "prefix": ">",
    "caption": "actuarial survival at **10 years**",
-   "sub": "intact septum: the **lowest** mortality"
+   "sub": "after the arterial switch"
   },
   {
    "type": "whynot",
-   "say": "{d}After a Rastelli repair, about eighty percent survive ten years. {e}And both the Rastelli and the Nikaidoh still need later work on the right ventricular outflow.",
+   "say": "{a}Babies with an intact septum have the lowest mortality, not the highest. {e}And the Rastelli and the Nikaidoh repairs still need later work on the right ventricular outflow.",
    "items": [
     {
-     "cue": "d",
-     "option": 3,
-     "why": "Rastelli: about **80 percent** at 10 years"
+     "cue": "a",
+     "option": 0,
+     "why": "Intact septum: the **lowest** mortality"
     },
     {
      "cue": "e",
