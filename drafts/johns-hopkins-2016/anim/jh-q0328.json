@@ -1,0 +1,249 @@
+{
+ "id": "jh-q0328",
+ "topic": "Pulmonary atresia with VSD and MAPCAs",
+ "source": "Johns Hopkins · Q69.3",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which is not required during cardiac catheterization before repair of pulmonary atresia with V S D and collaterals?",
+   "text": "Which is **not required** at catheterization before repair of **PA-VSD with MAPCAs?**"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}E: selective coronary angiography. {state}The coronary arteries are usually normal.",
+   "options": [
+    "Delineation of true PA anatomy",
+    "RV pressures",
+    "Assessment of collateral distribution",
+    "Venous wedge angiography",
+    "Selective coronary angiography"
+   ],
+   "correct": 4,
+   "statement": "**Selective coronary angiography** is not required."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Chart every collateral",
+   "say": "{c}Each collateral is injected in turn: where it starts, how it runs, {n}where it narrows, {z}and which lung segments it feeds. {r}Pressures are measured too, in the collaterals and in the right ventricle.",
+   "svg": "<svg viewBox=\"-130 120 1000 800\" xmlns=\"http://www.w3.org/2000/svg\">\n  <defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><ellipse cx=\"500\" cy=\"800\" rx=\"330\" ry=\"26\" fill=\"#25282D\" opacity=\".16\" filter=\"url(#soft)\"/><g id=\"lungr\"><path class=\"wall\" d=\"M446 262 C392 206 304 232 254 332 C204 440 172 600 182 716 C232 760 384 742 434 702 C446 600 450 420 446 262 Z\"/><mask id=\"k1\"><path d=\"M446 262 C392 206 304 232 254 332 C204 440 172 600 182 716 C232 760 384 742 434 702 C446 600 450 420 446 262 Z\" fill=\"#fff\"/><path d=\"M446 262 C392 206 304 232 254 332 C204 440 172 600 182 716 C232 760 384 742 434 702 C446 600 450 420 446 262 Z\" fill=\"#000\" transform=\"translate(-9 -11)\"/></mask><path class=\"shade\" d=\"M446 262 C392 206 304 232 254 332 C204 440 172 600 182 716 C232 760 384 742 434 702 C446 600 450 420 446 262 Z\" mask=\"url(#k1)\"/></g><g id=\"lungl\"><path class=\"wall\" d=\"M554 262 C608 206 696 232 746 332 C796 440 828 600 818 716 C770 758 664 750 604 706 C574 650 600 566 574 486 C560 424 552 330 554 262 Z\"/><mask id=\"k2\"><path d=\"M554 262 C608 206 696 232 746 332 C796 440 828 600 818 716 C770 758 664 750 604 706 C574 650 600 566 574 486 C560 424 552 330 554 262 Z\" fill=\"#fff\"/><path d=\"M554 262 C608 206 696 232 746 332 C796 440 828 600 818 716 C770 758 664 750 604 706 C574 650 600 566 574 486 C560 424 552 330 554 262 Z\" fill=\"#000\" transform=\"translate(-9 -11)\"/></mask><path class=\"shade\" d=\"M554 262 C608 206 696 232 746 332 C796 440 828 600 818 716 C770 758 664 750 604 706 C574 650 600 566 574 486 C560 424 552 330 554 262 Z\" mask=\"url(#k2)\"/></g><ellipse id=\"z1\" cx=\"300\" cy=\"470\" rx=\"86\" ry=\"96\" class=\"sysA\" style=\"opacity:.75\"/><ellipse id=\"z2\" cx=\"318\" cy=\"640\" rx=\"96\" ry=\"70\" class=\"sysB\" style=\"opacity:.75\"/><ellipse id=\"z3\" cx=\"706\" cy=\"480\" rx=\"80\" ry=\"92\" class=\"sysC\" style=\"opacity:.75\"/><ellipse id=\"z4\" cx=\"700\" cy=\"664\" rx=\"86\" ry=\"60\" class=\"sysA\" style=\"opacity:.75\"/><g id=\"dao\"><path d=\"M428 250 C428 168 500 158 500 250 L500 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#9C3327\" stroke-width=\"51\"/><path class=\"body\" d=\"M428 250 C428 168 500 158 500 250 L500 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"44\"/><mask id=\"k3\" maskUnits=\"userSpaceOnUse\" x=\"-200\" y=\"-200\" width=\"1500\" height=\"1600\"><path d=\"M428 250 C428 168 500 158 500 250 L500 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"44\"/><path d=\"M428 250 C428 168 500 158 500 250 L500 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#000\" stroke-width=\"44\" transform=\"translate(-5 -6)\"/></mask><path d=\"M428 250 C428 168 500 158 500 250 L500 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"rgba(60,25,40,.22)\" stroke-width=\"44\" mask=\"url(#k3)\"/></g><g id=\"m1\"><path d=\"M500 420 C452 424 436 470 388 462 C346 456 330 492 296 512\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#9C3327\" stroke-width=\"22\"/><path class=\"body\" d=\"M500 420 C452 424 436 470 388 462 C346 456 330 492 296 512\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"15\"/><mask id=\"k4\" maskUnits=\"userSpaceOnUse\" x=\"-200\" y=\"-200\" width=\"1500\" height=\"1600\"><path d=\"M500 420 C452 424 436 470 388 462 C346 456 330 492 296 512\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"15\"/><path d=\"M500 420 C452 424 436 470 388 462 C346 456 330 492 296 512\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#000\" stroke-width=\"15\" transform=\"translate(-3 -3)\"/></mask><path d=\"M500 420 C452 424 436 470 388 462 C346 456 330 492 296 512\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"rgba(60,25,40,.22)\" stroke-width=\"15\" mask=\"url(#k4)\"/></g><path id=\"f1\" d=\"M500 420 C452 424 436 470 388 462 C346 456 330 492 296 512\" fill=\"none\" stroke=\"none\"/><g id=\"m2\"><path d=\"M500 520 C444 536 410 590 348 628\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#9C3327\" stroke-width=\"22\"/><path class=\"body\" d=\"M500 520 C444 536 410 590 348 628\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"15\"/><mask id=\"k5\" maskUnits=\"userSpaceOnUse\" x=\"-200\" y=\"-200\" width=\"1500\" height=\"1600\"><path d=\"M500 520 C444 536 410 590 348 628\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"15\"/><path d=\"M500 520 C444 536 410 590 348 628\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#000\" stroke-width=\"15\" transform=\"translate(-3 -3)\"/></mask><path d=\"M500 520 C444 536 410 590 348 628\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"rgba(60,25,40,.22)\" stroke-width=\"15\" mask=\"url(#k5)\"/></g><path id=\"f2\" d=\"M500 520 C444 536 410 590 348 628\" fill=\"none\" stroke=\"none\"/><g id=\"m3\"><path d=\"M500 444 C552 436 580 478 628 466 C668 456 690 496 714 530\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#9C3327\" stroke-width=\"22\"/><path class=\"body\" d=\"M500 444 C552 436 580 478 628 466 C668 456 690 496 714 530\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"15\"/><mask id=\"k6\" maskUnits=\"userSpaceOnUse\" x=\"-200\" y=\"-200\" width=\"1500\" height=\"1600\"><path d=\"M500 444 C552 436 580 478 628 466 C668 456 690 496 714 530\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"15\"/><path d=\"M500 444 C552 436 580 478 628 466 C668 456 690 496 714 530\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#000\" stroke-width=\"15\" transform=\"translate(-3 -3)\"/></mask><path d=\"M500 444 C552 436 580 478 628 466 C668 456 690 496 714 530\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"rgba(60,25,40,.22)\" stroke-width=\"15\" mask=\"url(#k6)\"/></g><path id=\"f3\" d=\"M500 444 C552 436 580 478 628 466 C668 456 690 496 714 530\" fill=\"none\" stroke=\"none\"/><g id=\"m4\"><path d=\"M500 560 C556 574 610 610 670 656\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#9C3327\" stroke-width=\"22\"/><path class=\"body\" d=\"M500 560 C556 574 610 610 670 656\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"15\"/><mask id=\"k7\" maskUnits=\"userSpaceOnUse\" x=\"-200\" y=\"-200\" width=\"1500\" height=\"1600\"><path d=\"M500 560 C556 574 610 610 670 656\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"15\"/><path d=\"M500 560 C556 574 610 610 670 656\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#000\" stroke-width=\"15\" transform=\"translate(-3 -3)\"/></mask><path d=\"M500 560 C556 574 610 610 670 656\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"rgba(60,25,40,.22)\" stroke-width=\"15\" mask=\"url(#k7)\"/></g><path id=\"f4\" d=\"M500 560 C556 574 610 610 670 656\" fill=\"none\" stroke=\"none\"/><g id=\"tpa\"><g><path d=\"M500 350 C464 330 420 344 384 388 M500 350 C536 330 580 344 616 388\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#46539A\" stroke-width=\"16\"/><path class=\"body\" d=\"M500 350 C464 330 420 344 384 388 M500 350 C536 330 580 344 616 388\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#7F92D6\" stroke-width=\"9\"/><mask id=\"k8\" maskUnits=\"userSpaceOnUse\" x=\"-200\" y=\"-200\" width=\"1500\" height=\"1600\"><path d=\"M500 350 C464 330 420 344 384 388 M500 350 C536 330 580 344 616 388\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"9\"/><path d=\"M500 350 C464 330 420 344 384 388 M500 350 C536 330 580 344 616 388\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#000\" stroke-width=\"9\" transform=\"translate(-2 -2)\"/></mask><path d=\"M500 350 C464 330 420 344 384 388 M500 350 C536 330 580 344 616 388\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"rgba(60,25,40,.22)\" stroke-width=\"9\" mask=\"url(#k8)\"/></g><circle cx=\"500\" cy=\"350\" r=\"9\" fill=\"#7F92D6\" stroke=\"#46539A\" stroke-width=\"3\"/></g>\n  <path id=\"cath\" fill=\"none\" stroke=\"#25282D\" stroke-width=\"5\" stroke-linecap=\"round\" d=\"M506 900 L506 450 C506 428 494 420 476 422\"/>\n  <circle id=\"sten\" cx=\"628\" cy=\"466\" r=\"20\" fill=\"none\" stroke=\"#E8472A\" stroke-width=\"5\"/>\n  <g id=\"l-c\"><path class=\"lead\" d=\"M296 512 L150 420\"/><circle class=\"dot\" cx=\"150\" cy=\"420\" r=\"5\"/><text class=\"s\" x=\"138\" y=\"396\" text-anchor=\"end\">each collateral:</text><text class=\"s\" x=\"138\" y=\"428\" text-anchor=\"end\">origin, course</text></g>\n  <g id=\"l-st\"><path class=\"lead\" d=\"M642 450 L756 270\"/><circle class=\"dot\" cx=\"756\" cy=\"270\" r=\"5\"/><text class=\"s\" x=\"730\" y=\"250\">narrowing</text></g>\n  <g id=\"l-z\"><text class=\"good big\" x=\"-116\" y=\"850\">Which segments it feeds</text></g>\n  <g id=\"l-p\"><text class=\"good big\" x=\"-116\" y=\"850\">Pressures</text><text class=\"s\" x=\"-116\" y=\"888\">collaterals, right ventricle</text></g>\n</svg>\n",
+   "hidden": [
+    "#cath",
+    "#sten",
+    "#z1",
+    "#z2",
+    "#z3",
+    "#z4",
+    "#l-c",
+    "#l-st",
+    "#l-z",
+    "#l-p"
+   ],
+   "steps": [
+    {
+     "cue": "c",
+     "do": "draw",
+     "target": "#cath",
+     "dur": 1.2,
+     "note": "Every collateral: origin, course, stenoses."
+    },
+    {
+     "do": "flow",
+     "path": "#f1",
+     "at": 1.2,
+     "until": "n",
+     "count": 4,
+     "dur": 1.4,
+     "color": "#FBF9F4",
+     "r": 6
+    },
+    {
+     "do": "show",
+     "target": "#l-c",
+     "at": 1.0
+    },
+    {
+     "cue": "n",
+     "do": "show",
+     "target": "#sten",
+     "pop": true
+    },
+    {
+     "do": "pulse",
+     "target": "#sten",
+     "at": 0.4
+    },
+    {
+     "do": "show",
+     "target": "#l-st",
+     "at": 0.2
+    },
+    {
+     "do": "flow",
+     "path": "#f3",
+     "at": 0.2,
+     "until": "z",
+     "count": 4,
+     "dur": 1.4,
+     "color": "#FBF9F4",
+     "r": 6
+    },
+    {
+     "cue": "z",
+     "do": "show",
+     "target": "#z1, #z3, #z2, #z4",
+     "stagger": 0.3,
+     "note": "And the lung segments each one supplies."
+    },
+    {
+     "do": "flow",
+     "path": "#f2",
+     "at": 0.4,
+     "until": "r",
+     "count": 3,
+     "dur": 1.4,
+     "color": "#FBF9F4",
+     "r": 6
+    },
+    {
+     "do": "flow",
+     "path": "#f4",
+     "at": 0.6,
+     "until": "r",
+     "count": 3,
+     "dur": 1.4,
+     "color": "#FBF9F4",
+     "r": 6
+    },
+    {
+     "do": "show",
+     "target": "#l-z",
+     "at": 0.6
+    },
+    {
+     "cue": "r",
+     "do": "hide",
+     "target": "#l-z",
+     "dur": 0.3
+    },
+    {
+     "do": "show",
+     "target": "#l-p",
+     "at": 0.3,
+     "note": "Pressures in the collaterals and the right ventricle."
+    }
+   ]
+  },
+  {
+   "type": "draw",
+   "title": "Lighting the hidden arteries",
+   "say": "{h}The true pulmonary arteries must be shown, but sometimes they do not fill. {w}Then a catheter is wedged in a pulmonary vein, and contrast is pushed backwards, through the capillaries, into the arteries. {s}They light up.",
+   "svg": "<svg viewBox=\"-130 120 1000 800\" xmlns=\"http://www.w3.org/2000/svg\">\n  <defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><ellipse cx=\"500\" cy=\"800\" rx=\"330\" ry=\"26\" fill=\"#25282D\" opacity=\".16\" filter=\"url(#soft)\"/><g id=\"lungr\"><path class=\"wall\" d=\"M446 262 C392 206 304 232 254 332 C204 440 172 600 182 716 C232 760 384 742 434 702 C446 600 450 420 446 262 Z\"/><mask id=\"k9\"><path d=\"M446 262 C392 206 304 232 254 332 C204 440 172 600 182 716 C232 760 384 742 434 702 C446 600 450 420 446 262 Z\" fill=\"#fff\"/><path d=\"M446 262 C392 206 304 232 254 332 C204 440 172 600 182 716 C232 760 384 742 434 702 C446 600 450 420 446 262 Z\" fill=\"#000\" transform=\"translate(-9 -11)\"/></mask><path class=\"shade\" d=\"M446 262 C392 206 304 232 254 332 C204 440 172 600 182 716 C232 760 384 742 434 702 C446 600 450 420 446 262 Z\" mask=\"url(#k9)\"/></g><g id=\"lungl\"><path class=\"wall\" d=\"M554 262 C608 206 696 232 746 332 C796 440 828 600 818 716 C770 758 664 750 604 706 C574 650 600 566 574 486 C560 424 552 330 554 262 Z\"/><mask id=\"k10\"><path d=\"M554 262 C608 206 696 232 746 332 C796 440 828 600 818 716 C770 758 664 750 604 706 C574 650 600 566 574 486 C560 424 552 330 554 262 Z\" fill=\"#fff\"/><path d=\"M554 262 C608 206 696 232 746 332 C796 440 828 600 818 716 C770 758 664 750 604 706 C574 650 600 566 574 486 C560 424 552 330 554 262 Z\" fill=\"#000\" transform=\"translate(-9 -11)\"/></mask><path class=\"shade\" d=\"M554 262 C608 206 696 232 746 332 C796 440 828 600 818 716 C770 758 664 750 604 706 C574 650 600 566 574 486 C560 424 552 330 554 262 Z\" mask=\"url(#k10)\"/></g><g id=\"dao\"><path d=\"M428 250 C428 168 500 158 500 250 L500 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#9C3327\" stroke-width=\"51\"/><path class=\"body\" d=\"M428 250 C428 168 500 158 500 250 L500 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"44\"/><mask id=\"k11\" maskUnits=\"userSpaceOnUse\" x=\"-200\" y=\"-200\" width=\"1500\" height=\"1600\"><path d=\"M428 250 C428 168 500 158 500 250 L500 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"44\"/><path d=\"M428 250 C428 168 500 158 500 250 L500 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#000\" stroke-width=\"44\" transform=\"translate(-5 -6)\"/></mask><path d=\"M428 250 C428 168 500 158 500 250 L500 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"rgba(60,25,40,.22)\" stroke-width=\"44\" mask=\"url(#k11)\"/></g><g id=\"tpa\" style=\"opacity:.28\"><g><path d=\"M500 350 C464 330 420 344 384 388 M500 350 C536 330 580 344 616 388\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#46539A\" stroke-width=\"16\"/><path class=\"body\" d=\"M500 350 C464 330 420 344 384 388 M500 350 C536 330 580 344 616 388\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#7F92D6\" stroke-width=\"9\"/><mask id=\"k12\" maskUnits=\"userSpaceOnUse\" x=\"-200\" y=\"-200\" width=\"1500\" height=\"1600\"><path d=\"M500 350 C464 330 420 344 384 388 M500 350 C536 330 580 344 616 388\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"9\"/><path d=\"M500 350 C464 330 420 344 384 388 M500 350 C536 330 580 344 616 388\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#000\" stroke-width=\"9\" transform=\"translate(-2 -2)\"/></mask><path d=\"M500 350 C464 330 420 344 384 388 M500 350 C536 330 580 344 616 388\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"rgba(60,25,40,.22)\" stroke-width=\"9\" mask=\"url(#k12)\"/></g><circle cx=\"500\" cy=\"350\" r=\"9\" fill=\"#7F92D6\" stroke=\"#46539A\" stroke-width=\"3\"/></g>\n  <g id=\"vein\"><g><path d=\"M300 566 C350 586 400 580 452 600\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#8F8A80\" stroke-width=\"25\"/><path class=\"body\" d=\"M300 566 C350 586 400 580 452 600\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#DDD8CF\" stroke-width=\"18\"/><mask id=\"k13\" maskUnits=\"userSpaceOnUse\" x=\"-200\" y=\"-200\" width=\"1500\" height=\"1600\"><path d=\"M300 566 C350 586 400 580 452 600\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"18\"/><path d=\"M300 566 C350 586 400 580 452 600\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#000\" stroke-width=\"18\" transform=\"translate(-3 -3)\"/></mask><path d=\"M300 566 C350 586 400 580 452 600\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"rgba(60,25,40,.22)\" stroke-width=\"18\" mask=\"url(#k13)\"/></g></g>\n  <path id=\"cath\" fill=\"none\" stroke=\"#25282D\" stroke-width=\"5\" stroke-linecap=\"round\" d=\"M470 900 C470 720 468 640 452 602 C420 584 370 588 334 572\"/>\n  <path id=\"back\" fill=\"none\" stroke=\"none\" d=\"M330 572 C296 540 316 440 384 388 C420 344 464 330 500 350 C536 330 580 344 616 388\"/>\n  <g id=\"l-v\"><path class=\"lead\" d=\"M300 590 L150 660\"/><circle class=\"dot\" cx=\"150\" cy=\"660\" r=\"5\"/><text class=\"s\" x=\"138\" y=\"668\" text-anchor=\"end\">pulmonary vein</text></g>\n  <g id=\"l-h\"><text class=\"bad big\" x=\"-116\" y=\"850\">Hidden: they do not fill</text></g>\n  <g id=\"l-w\"><text class=\"good big\" x=\"-116\" y=\"850\">Venous wedge angiography</text><text class=\"s\" x=\"-116\" y=\"888\">contrast pushed backwards</text></g>\n</svg>\n",
+   "hidden": [
+    "#vein",
+    "#cath",
+    "#l-v",
+    "#l-h",
+    "#l-w"
+   ],
+   "steps": [
+    {
+     "cue": "h",
+     "do": "show",
+     "target": "#l-h",
+     "note": "The true pulmonary arteries may not fill from the aorta."
+    },
+    {
+     "cue": "w",
+     "do": "hide",
+     "target": "#l-h",
+     "dur": 0.3
+    },
+    {
+     "do": "show",
+     "target": "#vein",
+     "note": "Pulmonary venous wedge angiography."
+    },
+    {
+     "do": "show",
+     "target": "#l-v",
+     "at": 0.3
+    },
+    {
+     "do": "draw",
+     "target": "#cath",
+     "at": 0.5,
+     "dur": 1.4
+    },
+    {
+     "do": "show",
+     "target": "#l-w",
+     "at": 0.8
+    },
+    {
+     "do": "flow",
+     "path": "#back",
+     "at": 2.2,
+     "count": 7,
+     "dur": 2.4,
+     "color": "#FBF9F4",
+     "r": 7
+    },
+    {
+     "cue": "s",
+     "do": "to",
+     "target": "#tpa",
+     "dur": 0.6,
+     "note": "The true pulmonary arteries appear.",
+     "to": {
+      "opacity": 1
+     }
+    },
+    {
+     "do": "to",
+     "target": "#tpa .body",
+     "at": 0.2,
+     "dur": 0.8,
+     "to": {
+      "stroke": "#FBF9F4"
+     }
+    },
+    {
+     "do": "pulse",
+     "target": "#tpa",
+     "at": 0.9
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "say": "{a}The coronary arteries are usually normal. {b}The aortogram and the echo show them well enough.",
+   "title": "And the coronaries?",
+   "items": [
+    {
+     "cue": "a",
+     "text": "Coronary arteries: **usually normal**"
+    },
+    {
+     "cue": "b",
+     "text": "Seen well enough on the **aortogram** and by **echo**"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Chart the true arteries, every collateral and the pressures. {answer}Selective coronary angiography is not required.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "True PAs, **every collateral,** pressures, wedge angiography"
+    }
+   ],
+   "answer": "E · **No selective coronary angiography**"
+  }
+ ],
+ "look": "plate"
+}

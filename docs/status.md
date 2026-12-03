@@ -4,7 +4,7 @@ Updated 2026-12-03 (Animations: the second fifty in a new look, 10 published, se
 `docs/content-guide.md` and the `youtop-lessons` skill. Rewrite this file whenever the state changes (it replaces the
 `status-<n>.txt` files in the Drive folder "YouTop private", which stop at 7).
 
-## ANIMATIONS, THE SECOND FIFTY (the owner, 2026-12-03): in progress; start here
+## ANIMATIONS, THE SECOND FIFTY (the owner, 2026-12-03): done and published
 
 The owner: «اكمل ٥٠ انميشن، استخدم الستايل المناسب الافضل من github.com/blsmohamme972-lab/lemo-opuscar», then
 «github.com/anthropics/skills Use». One agent, alone, no helpers (the economy rule below stands).
@@ -18,7 +18,10 @@ The owner: «اكمل ٥٠ انميشن، استخدم الستايل المنا
   if the owner reports odd colours, they have not installed 2.9.2.
 - **The fifty**: the next lessons in book order that have no Animation, `jh-q0239` to `jh-q0328` (ids missing in
   between do not exist). Sources `drafts/johns-hopkins-2016/anim/src/l/<n>.py`, written and checked one at a time.
-- **Done and published: `jh-q0239` to `jh-q0283` (43 of 50).** Next: `jh-q0286`, `0287`, `0323` to `0326`, `0328`.
+- **Done and published: all 50, `jh-q0239` to `jh-q0328`** (2026-12-03). Johns Hopkins now has 100 lessons with an
+  Animation (`jh-q0151` to `0328`). Next lessons without one start at `jh-q0329`.
+- `jh-q0239` to `0269` have the earlier, simpler drawings; from `jh-q0270` on the drawings use the atlas kit (the owner's
+  correction "الرسم ليس احترافي" was for the coming lessons). Redraw the older ones only if the owner asks.
 - **The owner on 2026-12-03, after seeing the first thirty: «الرسم ليس احترافي، ارسم شكل افضل في الدروس القادمة».** Plain ellipses and
   boxes are not accepted. From `jh-q0276` on (and 270, 272, 273 redrawn) every drawing is built from `src/atlas.py`: real anatomy
   with two-tone shading, own-colour outlines, hatched cut faces and one contact shadow (`heart()`, `short_axis()`, `kidney()`,

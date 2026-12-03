@@ -1,0 +1,291 @@
+{
+ "id": "jh-q0326",
+ "topic": "Pulmonary atresia with VSD and MAPCAs",
+ "source": "Johns Hopkins · Q69.1",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which is correct regarding the anatomy of pulmonary atresia with ventricular septal defect and major aortopulmonary collaterals?",
+   "text": "Which is correct regarding the anatomy of **PA-VSD with MAPCAs?**"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}B. {state}The collaterals probably originate from the splanchnic vessels.",
+   "options": [
+    "A large central confluence of the main PAs is usually present",
+    "The MAPCAs probably originate from the splanchnic vessels",
+    "Most MAPCAs originate from the distal descending thoracic aorta",
+    "The VSD is typically posteriorly malaligned",
+    "The defect is not associated with the VATER syndrome"
+   ],
+   "correct": 1,
+   "statement": "MAPCAs probably originate from the **splanchnic vessels.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Old vessels that never left",
+   "say": "{b}In the early embryo, the lung buds grow from the foregut, and their first blood comes from the gut's own vessels: the splanchnic plexus. {s}Normally the sixth arch takes over, and the plexus fades. {x}In pulmonary atresia it never arrives. The old vessels persist, and grow.",
+   "svg": "<svg viewBox=\"-60 100 960 840\" xmlns=\"http://www.w3.org/2000/svg\">\n  <defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><ellipse cx=\"480\" cy=\"860\" rx=\"300\" ry=\"26\" fill=\"#25282D\" opacity=\".16\" filter=\"url(#soft)\"/><g id=\"daorta\"><path d=\"M690 150 L690 840\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#9C3327\" stroke-width=\"51\"/><path class=\"body\" d=\"M690 150 L690 840\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"44\"/><mask id=\"k1\" maskUnits=\"userSpaceOnUse\" x=\"-200\" y=\"-200\" width=\"1500\" height=\"1600\"><path d=\"M690 150 L690 840\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"44\"/><path d=\"M690 150 L690 840\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#000\" stroke-width=\"44\" transform=\"translate(-5 -6)\"/></mask><path d=\"M690 150 L690 840\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"rgba(60,25,40,.22)\" stroke-width=\"44\" mask=\"url(#k1)\"/></g><path class=\"splo\" d=\"M690 430 C560 350 420 372 372 444\" fill=\"none\" stroke=\"#9C3327\" stroke-width=\"10\" stroke-linecap=\"round\"/><path class=\"spl\" d=\"M690 430 C560 350 420 372 372 444\" fill=\"none\" stroke=\"#D9584A\" stroke-width=\"5\" stroke-linecap=\"round\"/><path class=\"splo\" d=\"M690 505 C560 610 400 610 356 540\" fill=\"none\" stroke=\"#9C3327\" stroke-width=\"10\" stroke-linecap=\"round\"/><path class=\"spl\" d=\"M690 505 C560 610 400 610 356 540\" fill=\"none\" stroke=\"#D9584A\" stroke-width=\"5\" stroke-linecap=\"round\"/><path class=\"splo\" d=\"M690 580 C560 660 420 640 380 580\" fill=\"none\" stroke=\"#9C3327\" stroke-width=\"10\" stroke-linecap=\"round\"/><path class=\"spl\" d=\"M690 580 C560 660 420 640 380 580\" fill=\"none\" stroke=\"#D9584A\" stroke-width=\"5\" stroke-linecap=\"round\"/><g id=\"gut\"><path d=\"M460 150 L460 840\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#9A7420\" stroke-width=\"65\"/><path class=\"body\" d=\"M460 150 L460 840\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#E6B94F\" stroke-width=\"58\"/><mask id=\"k2\" maskUnits=\"userSpaceOnUse\" x=\"-200\" y=\"-200\" width=\"1500\" height=\"1600\"><path d=\"M460 150 L460 840\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"58\"/><path d=\"M460 150 L460 840\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#000\" stroke-width=\"58\" transform=\"translate(-5 -6)\"/></mask><path d=\"M460 150 L460 840\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"rgba(60,25,40,.22)\" stroke-width=\"58\" mask=\"url(#k2)\"/></g><g id=\"buds\"><path class=\"wall\" d=\"M440 420 C400 396 330 420 318 490 C308 560 350 610 404 600 C430 594 446 566 460 566 C474 566 490 594 516 600 C570 610 612 560 602 490 C590 420 520 396 480 420 C472 426 448 426 440 420 Z\"/><mask id=\"k3\"><path d=\"M440 420 C400 396 330 420 318 490 C308 560 350 610 404 600 C430 594 446 566 460 566 C474 566 490 594 516 600 C570 610 612 560 602 490 C590 420 520 396 480 420 C472 426 448 426 440 420 Z\" fill=\"#fff\"/><path d=\"M440 420 C400 396 330 420 318 490 C308 560 350 610 404 600 C430 594 446 566 460 566 C474 566 490 594 516 600 C570 610 612 560 602 490 C590 420 520 396 480 420 C472 426 448 426 440 420 Z\" fill=\"#000\" transform=\"translate(-9 -11)\"/></mask><path class=\"shade\" d=\"M440 420 C400 396 330 420 318 490 C308 560 350 610 404 600 C430 594 446 566 460 566 C474 566 490 594 516 600 C570 610 612 560 602 490 C590 420 520 396 480 420 C472 426 448 426 440 420 Z\" mask=\"url(#k3)\"/></g><path class=\"splo\" d=\"M690 400 C620 392 600 440 560 452\" fill=\"none\" stroke=\"#9C3327\" stroke-width=\"10\" stroke-linecap=\"round\"/><path class=\"spl\" d=\"M690 400 C620 392 600 440 560 452\" fill=\"none\" stroke=\"#D9584A\" stroke-width=\"5\" stroke-linecap=\"round\"/><path class=\"splo\" d=\"M690 470 C640 478 620 500 584 508\" fill=\"none\" stroke=\"#9C3327\" stroke-width=\"10\" stroke-linecap=\"round\"/><path class=\"spl\" d=\"M690 470 C640 478 620 500 584 508\" fill=\"none\" stroke=\"#D9584A\" stroke-width=\"5\" stroke-linecap=\"round\"/><path class=\"splo\" d=\"M690 540 C640 560 600 566 566 560\" fill=\"none\" stroke=\"#9C3327\" stroke-width=\"10\" stroke-linecap=\"round\"/><path class=\"spl\" d=\"M690 540 C640 560 600 566 566 560\" fill=\"none\" stroke=\"#D9584A\" stroke-width=\"5\" stroke-linecap=\"round\"/><g id=\"six\"><g><path d=\"M250 180 C300 250 360 330 400 420\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#46539A\" stroke-width=\"23\"/><path class=\"body\" d=\"M250 180 C300 250 360 330 400 420\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#7F92D6\" stroke-width=\"16\"/><mask id=\"k4\" maskUnits=\"userSpaceOnUse\" x=\"-200\" y=\"-200\" width=\"1500\" height=\"1600\"><path d=\"M250 180 C300 250 360 330 400 420\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"16\"/><path d=\"M250 180 C300 250 360 330 400 420\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#000\" stroke-width=\"16\" transform=\"translate(-3 -3)\"/></mask><path d=\"M250 180 C300 250 360 330 400 420\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"rgba(60,25,40,.22)\" stroke-width=\"16\" mask=\"url(#k4)\"/></g></g>\n  <path id=\"e1\" fill=\"none\" stroke=\"none\" d=\"M690 430 C560 350 420 372 372 444\"/><path id=\"e2\" fill=\"none\" stroke=\"none\" d=\"M690 470 C640 478 620 500 584 508\"/><path id=\"e3\" fill=\"none\" stroke=\"none\" d=\"M690 580 C560 660 420 640 380 580\"/>\n  <g id=\"cross\"><path class=\"ln-accent\" stroke-width=\"8\" fill=\"none\" stroke-linecap=\"round\" d=\"M318 300 L366 348 M366 300 L318 348\"/></g>\n  <text class=\"s\" x=\"460\" y=\"136\" text-anchor=\"middle\">foregut</text><text class=\"s\" x=\"690\" y=\"136\" text-anchor=\"middle\">aorta</text>\n  <g id=\"l-b\"><path class=\"lead\" d=\"M330 500 L110 500\"/><circle class=\"dot\" cx=\"110\" cy=\"500\" r=\"5\"/><text class=\"s\" x=\"98\" y=\"508\" text-anchor=\"end\">lung buds</text></g>\n  <g id=\"l-s\"><path class=\"lead\" d=\"M392 618 L200 712\"/><circle class=\"dot\" cx=\"200\" cy=\"712\" r=\"5\"/><text class=\"s\" x=\"188\" y=\"720\" text-anchor=\"end\">splanchnic plexus</text></g>\n  <g id=\"l-6\"><text class=\"s\" x=\"-40\" y=\"220\">sixth arch:</text><text class=\"s\" x=\"-40\" y=\"252\">the pulmonary artery</text></g>\n  <g id=\"l-m\"><text class=\"bad big\" x=\"-40\" y=\"912\">The plexus persists: MAPCAs</text></g>\n</svg>\n",
+   "hidden": [
+    "#l-b",
+    "#l-s",
+    "#six",
+    "#l-6",
+    "#cross",
+    "#l-m"
+   ],
+   "steps": [
+    {
+     "cue": "b",
+     "do": "show",
+     "target": "#l-b",
+     "note": "The lung buds are first fed by a splanchnic plexus."
+    },
+    {
+     "do": "flow",
+     "path": "#e1",
+     "at": 1.4,
+     "until": "s",
+     "count": 3,
+     "dur": 1.6,
+     "color": "#FBF9F4",
+     "r": 7
+    },
+    {
+     "do": "flow",
+     "path": "#e2",
+     "at": 1.4,
+     "until": "s",
+     "count": 2,
+     "dur": 1.0,
+     "color": "#FBF9F4",
+     "r": 7
+    },
+    {
+     "do": "flow",
+     "path": "#e3",
+     "at": 1.4,
+     "until": "s",
+     "count": 3,
+     "dur": 1.6,
+     "color": "#FBF9F4",
+     "r": 7
+    },
+    {
+     "do": "show",
+     "target": "#l-s",
+     "at": 2.2
+    },
+    {
+     "cue": "s",
+     "do": "show",
+     "target": "#six",
+     "dur": 0.9,
+     "note": "Normally the sixth arch becomes the pulmonary artery."
+    },
+    {
+     "do": "show",
+     "target": "#l-6",
+     "at": 0.3
+    },
+    {
+     "do": "to",
+     "target": ".spl, .splo",
+     "at": 1.2,
+     "dur": 1.0,
+     "to": {
+      "opacity": 0.2
+     }
+    },
+    {
+     "do": "hide",
+     "target": "#l-s",
+     "at": 1.2,
+     "dur": 0.4
+    },
+    {
+     "cue": "x",
+     "do": "show",
+     "target": "#cross",
+     "pop": true,
+     "note": "Pulmonary atresia: the plexus persists as collaterals."
+    },
+    {
+     "do": "to",
+     "target": "#six",
+     "at": 0.2,
+     "dur": 0.6,
+     "to": {
+      "opacity": 0.25
+     }
+    },
+    {
+     "do": "to",
+     "target": ".spl, .splo",
+     "at": 0.6,
+     "dur": 0.8,
+     "to": {
+      "opacity": 1
+     }
+    },
+    {
+     "do": "to",
+     "target": ".spl",
+     "at": 1.2,
+     "dur": 1.4,
+     "to": {
+      "attr": {
+       "stroke-width": 13
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": ".splo",
+     "at": 1.2,
+     "dur": 1.4,
+     "to": {
+      "attr": {
+       "stroke-width": 19
+      }
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-m",
+     "at": 1.8
+    }
+   ]
+  },
+  {
+   "type": "draw",
+   "title": "What it leaves behind",
+   "say": "{m}Most collaterals leave the proximal descending thoracic aorta, and wind their way to the lungs. {p}The true central pulmonary arteries are small, or absent.",
+   "svg": "<svg viewBox=\"-130 120 1000 800\" xmlns=\"http://www.w3.org/2000/svg\">\n  <defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><ellipse cx=\"500\" cy=\"800\" rx=\"330\" ry=\"26\" fill=\"#25282D\" opacity=\".16\" filter=\"url(#soft)\"/><g id=\"lungr\"><path class=\"wall\" d=\"M446 262 C392 206 304 232 254 332 C204 440 172 600 182 716 C232 760 384 742 434 702 C446 600 450 420 446 262 Z\"/><mask id=\"k5\"><path d=\"M446 262 C392 206 304 232 254 332 C204 440 172 600 182 716 C232 760 384 742 434 702 C446 600 450 420 446 262 Z\" fill=\"#fff\"/><path d=\"M446 262 C392 206 304 232 254 332 C204 440 172 600 182 716 C232 760 384 742 434 702 C446 600 450 420 446 262 Z\" fill=\"#000\" transform=\"translate(-9 -11)\"/></mask><path class=\"shade\" d=\"M446 262 C392 206 304 232 254 332 C204 440 172 600 182 716 C232 760 384 742 434 702 C446 600 450 420 446 262 Z\" mask=\"url(#k5)\"/></g><g id=\"lungl\"><path class=\"wall\" d=\"M554 262 C608 206 696 232 746 332 C796 440 828 600 818 716 C770 758 664 750 604 706 C574 650 600 566 574 486 C560 424 552 330 554 262 Z\"/><mask id=\"k6\"><path d=\"M554 262 C608 206 696 232 746 332 C796 440 828 600 818 716 C770 758 664 750 604 706 C574 650 600 566 574 486 C560 424 552 330 554 262 Z\" fill=\"#fff\"/><path d=\"M554 262 C608 206 696 232 746 332 C796 440 828 600 818 716 C770 758 664 750 604 706 C574 650 600 566 574 486 C560 424 552 330 554 262 Z\" fill=\"#000\" transform=\"translate(-9 -11)\"/></mask><path class=\"shade\" d=\"M554 262 C608 206 696 232 746 332 C796 440 828 600 818 716 C770 758 664 750 604 706 C574 650 600 566 574 486 C560 424 552 330 554 262 Z\" mask=\"url(#k6)\"/></g><ellipse id=\"z1\" cx=\"300\" cy=\"470\" rx=\"86\" ry=\"96\" class=\"sysA\" style=\"opacity:.75\"/><ellipse id=\"z2\" cx=\"318\" cy=\"640\" rx=\"96\" ry=\"70\" class=\"sysB\" style=\"opacity:.75\"/><ellipse id=\"z3\" cx=\"706\" cy=\"480\" rx=\"80\" ry=\"92\" class=\"sysC\" style=\"opacity:.75\"/><ellipse id=\"z4\" cx=\"700\" cy=\"664\" rx=\"86\" ry=\"60\" class=\"sysA\" style=\"opacity:.75\"/><g id=\"dao\"><path d=\"M428 250 C428 168 500 158 500 250 L500 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#9C3327\" stroke-width=\"51\"/><path class=\"body\" d=\"M428 250 C428 168 500 158 500 250 L500 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"44\"/><mask id=\"k7\" maskUnits=\"userSpaceOnUse\" x=\"-200\" y=\"-200\" width=\"1500\" height=\"1600\"><path d=\"M428 250 C428 168 500 158 500 250 L500 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"44\"/><path d=\"M428 250 C428 168 500 158 500 250 L500 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#000\" stroke-width=\"44\" transform=\"translate(-5 -6)\"/></mask><path d=\"M428 250 C428 168 500 158 500 250 L500 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"rgba(60,25,40,.22)\" stroke-width=\"44\" mask=\"url(#k7)\"/></g><g id=\"m1\"><path d=\"M500 420 C452 424 436 470 388 462 C346 456 330 492 296 512\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#9C3327\" stroke-width=\"22\"/><path class=\"body\" d=\"M500 420 C452 424 436 470 388 462 C346 456 330 492 296 512\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"15\"/><mask id=\"k8\" maskUnits=\"userSpaceOnUse\" x=\"-200\" y=\"-200\" width=\"1500\" height=\"1600\"><path d=\"M500 420 C452 424 436 470 388 462 C346 456 330 492 296 512\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"15\"/><path d=\"M500 420 C452 424 436 470 388 462 C346 456 330 492 296 512\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#000\" stroke-width=\"15\" transform=\"translate(-3 -3)\"/></mask><path d=\"M500 420 C452 424 436 470 388 462 C346 456 330 492 296 512\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"rgba(60,25,40,.22)\" stroke-width=\"15\" mask=\"url(#k8)\"/></g><path id=\"f1\" d=\"M500 420 C452 424 436 470 388 462 C346 456 330 492 296 512\" fill=\"none\" stroke=\"none\"/><g id=\"m2\"><path d=\"M500 520 C444 536 410 590 348 628\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#9C3327\" stroke-width=\"22\"/><path class=\"body\" d=\"M500 520 C444 536 410 590 348 628\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"15\"/><mask id=\"k9\" maskUnits=\"userSpaceOnUse\" x=\"-200\" y=\"-200\" width=\"1500\" height=\"1600\"><path d=\"M500 520 C444 536 410 590 348 628\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"15\"/><path d=\"M500 520 C444 536 410 590 348 628\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#000\" stroke-width=\"15\" transform=\"translate(-3 -3)\"/></mask><path d=\"M500 520 C444 536 410 590 348 628\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"rgba(60,25,40,.22)\" stroke-width=\"15\" mask=\"url(#k9)\"/></g><path id=\"f2\" d=\"M500 520 C444 536 410 590 348 628\" fill=\"none\" stroke=\"none\"/><g id=\"m3\"><path d=\"M500 444 C552 436 580 478 628 466 C668 456 690 496 714 530\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#9C3327\" stroke-width=\"22\"/><path class=\"body\" d=\"M500 444 C552 436 580 478 628 466 C668 456 690 496 714 530\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"15\"/><mask id=\"k10\" maskUnits=\"userSpaceOnUse\" x=\"-200\" y=\"-200\" width=\"1500\" height=\"1600\"><path d=\"M500 444 C552 436 580 478 628 466 C668 456 690 496 714 530\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"15\"/><path d=\"M500 444 C552 436 580 478 628 466 C668 456 690 496 714 530\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#000\" stroke-width=\"15\" transform=\"translate(-3 -3)\"/></mask><path d=\"M500 444 C552 436 580 478 628 466 C668 456 690 496 714 530\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"rgba(60,25,40,.22)\" stroke-width=\"15\" mask=\"url(#k10)\"/></g><path id=\"f3\" d=\"M500 444 C552 436 580 478 628 466 C668 456 690 496 714 530\" fill=\"none\" stroke=\"none\"/><g id=\"m4\"><path d=\"M500 560 C556 574 610 610 670 656\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#9C3327\" stroke-width=\"22\"/><path class=\"body\" d=\"M500 560 C556 574 610 610 670 656\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"15\"/><mask id=\"k11\" maskUnits=\"userSpaceOnUse\" x=\"-200\" y=\"-200\" width=\"1500\" height=\"1600\"><path d=\"M500 560 C556 574 610 610 670 656\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"15\"/><path d=\"M500 560 C556 574 610 610 670 656\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#000\" stroke-width=\"15\" transform=\"translate(-3 -3)\"/></mask><path d=\"M500 560 C556 574 610 610 670 656\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"rgba(60,25,40,.22)\" stroke-width=\"15\" mask=\"url(#k11)\"/></g><path id=\"f4\" d=\"M500 560 C556 574 610 610 670 656\" fill=\"none\" stroke=\"none\"/><g id=\"tpa\"><g><path d=\"M500 350 C464 330 420 344 384 388 M500 350 C536 330 580 344 616 388\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#46539A\" stroke-width=\"16\"/><path class=\"body\" d=\"M500 350 C464 330 420 344 384 388 M500 350 C536 330 580 344 616 388\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#7F92D6\" stroke-width=\"9\"/><mask id=\"k12\" maskUnits=\"userSpaceOnUse\" x=\"-200\" y=\"-200\" width=\"1500\" height=\"1600\"><path d=\"M500 350 C464 330 420 344 384 388 M500 350 C536 330 580 344 616 388\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"9\"/><path d=\"M500 350 C464 330 420 344 384 388 M500 350 C536 330 580 344 616 388\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#000\" stroke-width=\"9\" transform=\"translate(-2 -2)\"/></mask><path d=\"M500 350 C464 330 420 344 384 388 M500 350 C536 330 580 344 616 388\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"rgba(60,25,40,.22)\" stroke-width=\"9\" mask=\"url(#k12)\"/></g><circle cx=\"500\" cy=\"350\" r=\"9\" fill=\"#7F92D6\" stroke=\"#46539A\" stroke-width=\"3\"/></g>\n  <g id=\"l-pa\"><path class=\"lead\" d=\"M384 388 L150 300\"/><circle class=\"dot\" cx=\"150\" cy=\"300\" r=\"5\"/><text class=\"s\" x=\"138\" y=\"276\" text-anchor=\"end\">true pulmonary</text><text class=\"s\" x=\"138\" y=\"308\" text-anchor=\"end\">arteries: small</text></g>\n  <g id=\"l-pr\"><path d=\"M534 404 L534 580 M534 404 L522 404 M534 580 L522 580\" fill=\"none\" stroke=\"#3E8F6E\" stroke-width=\"5\" stroke-linecap=\"round\"/></g>\n  <g id=\"l-pt\"><text class=\"good big\" x=\"-116\" y=\"850\">Proximal descending aorta</text><text class=\"s\" x=\"-116\" y=\"888\">where most collaterals arise</text></g>\n</svg>\n",
+   "hidden": [
+    "#m1",
+    "#m2",
+    "#m3",
+    "#m4",
+    "#z1",
+    "#z2",
+    "#z3",
+    "#z4",
+    "#l-pa",
+    "#l-pr",
+    "#l-pt"
+   ],
+   "steps": [
+    {
+     "cue": "m",
+     "do": "show",
+     "target": "#m1, #m3, #m2, #m4",
+     "stagger": 0.3,
+     "note": "Collaterals arise mostly from the proximal descending aorta."
+    },
+    {
+     "do": "show",
+     "target": "#l-pr",
+     "at": 0.8
+    },
+    {
+     "do": "show",
+     "target": "#l-pt",
+     "at": 1.0
+    },
+    {
+     "do": "flow",
+     "path": "#f1",
+     "at": 1.4,
+     "until": "p",
+     "count": 3,
+     "dur": 1.6,
+     "color": "#FBF9F4",
+     "r": 6
+    },
+    {
+     "do": "flow",
+     "path": "#f3",
+     "at": 1.6,
+     "until": "p",
+     "count": 3,
+     "dur": 1.6,
+     "color": "#FBF9F4",
+     "r": 6
+    },
+    {
+     "do": "flow",
+     "path": "#f2",
+     "at": 1.8,
+     "until": "p",
+     "count": 3,
+     "dur": 1.6,
+     "color": "#FBF9F4",
+     "r": 6
+    },
+    {
+     "do": "flow",
+     "path": "#f4",
+     "at": 2.0,
+     "until": "p",
+     "count": 3,
+     "dur": 1.6,
+     "color": "#FBF9F4",
+     "r": 6
+    },
+    {
+     "cue": "p",
+     "do": "pulse",
+     "target": "#tpa",
+     "note": "The true pulmonary arteries are small or absent."
+    },
+    {
+     "do": "show",
+     "target": "#l-pa"
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{a}A large central confluence is the exception, not the rule. {c}The collaterals leave the proximal aorta, not the distal. {d}The defect is an anterior malalignment, as in tetralogy. {e}And the lesion can come with VATER.",
+   "items": [
+    {
+     "cue": "a",
+     "option": 0,
+     "why": "Central PAs are **small or absent**"
+    },
+    {
+     "cue": "c",
+     "option": 2,
+     "why": "From the **proximal** descending aorta"
+    },
+    {
+     "cue": "d",
+     "option": 3,
+     "why": "**Anterior** malalignment, as in tetralogy"
+    },
+    {
+     "cue": "e",
+     "option": 4,
+     "why": "It **is** associated with VATER"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}No pulmonary artery arrived, so the gut's old vessels stayed. {answer}The collaterals probably originate from the splanchnic vessels.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "The sixth arch fails; the **splanchnic plexus persists**"
+    }
+   ],
+   "answer": "B · **MAPCAs come from the splanchnic vessels**"
+  }
+ ],
+ "look": "plate"
+}

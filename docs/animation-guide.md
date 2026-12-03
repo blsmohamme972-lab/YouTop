@@ -282,6 +282,10 @@ from an anatomy atlas. `drafts/johns-hopkins-2016/anim/src/atlas.py` holds the k
 - Ready anatomy: `heart()` (frontal section: four chambers, valves, chords, papillary muscles, great vessels, every part with
   an id), `short_axis()` (ventricles cut across; morph `#cav` with `ring(*SAX, r, rt)`), `kidney()`, `skin()`,
   `valve_frame()` + `occluder(kind)` + `plume()` (mechanical valves and their jets).
+  `heart("tof")` and `heart("repaired")` (tetralogy of Fallot before and after repair; `RV_DIL`, `VENT_DIL` to dilate the
+  right ventricle), `conduction()` (sinus node, AV node, His bundle and branches, laid over `heart()`), `arteriole()` (a small
+  artery cut across; morph `#lumen` and `#endo` with `ring`), `mapcas()` (lungs, descending aorta, collaterals, small true
+  pulmonary arteries) and `embryo()` (foregut, lung buds, splanchnic plexus, sixth arch).
 - `inset(drawing, box, at, scale)` shows one part of a drawing enlarged and returns a function that takes a point of the
   drawing to the page; `tr(path, T)` takes a whole path through it (for flows and labels).
 - A shaded shape is several paths: morph all of them (`to("#lad path", attr={"d": ...})`), dye the body only
