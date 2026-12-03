@@ -1,0 +1,160 @@
+{
+ "id": "jh-q0234",
+ "topic": "Pericardiectomy",
+ "source": "Johns Hopkins · Q47.4",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Predictors of poor outcome after pericardiectomy include all but which of the following?",
+   "text": "Predictors of **poor outcome after pericardiectomy** include all **but** which of the following:"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}E: hypernatremia. {state}A high sodium does not predict a poor result; a low sodium does.",
+   "options": [
+    "Prior radiation",
+    "Renal insufficiency",
+    "Poor ventricular function",
+    "NYHA class IV symptoms",
+    "Hypernatremia"
+   ],
+   "correct": 4,
+   "statement": "**Hypernatremia** does not predict a poor outcome. Hyponatremia does."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Why radiation is the worst",
+   "say": "{shell}In constriction a rigid shell stops the heart from filling. {peel}Pericardiectomy peels it away, {free}and the heart fills again. {rad}But radiation scars the muscle as well as the pericardium: with the shell gone, the heart is still stiff. That is why radiation carries the worst outcome.",
+   "svg": "<svg viewBox=\"40 150 820 560\" xmlns=\"http://www.w3.org/2000/svg\">\n  <text class=\"hl\" x=\"240\" y=\"196\" text-anchor=\"middle\">Constriction</text>\n  <text class=\"hl\" x=\"660\" y=\"196\" text-anchor=\"middle\">After radiation</text>\n  <g fill=\"none\" stroke-linecap=\"round\"><path d=\"M230 300 L220 234\" stroke=\"#C93A3A\" stroke-width=\"36\"/><path d=\"M282 304 L306 242\" stroke=\"#5B8DEF\" stroke-width=\"30\"/></g>\n  <g id=\"o-l\"><g id=\"i-l\"><path class=\"muscle\" d=\"M150 310 C190 275 270 275 320 310 C370 350 390 430 370 500 C355 560 310 595 270 600 C200 595 125 550 100 480 C80 420 95 350 150 310 Z\"/><path d=\"M260 296 C282 400 284 510 272 596\" fill=\"none\" stroke=\"#D98272\" stroke-width=\"3\" opacity=\".6\"/></g></g>\n  <path id=\"sa-l\" class=\"shell\" d=\"M150 310 C190 275 270 275 320 310 C370 350 390 430 370 500 C355 560 310 595 270 600 C200 595 125 550 100 480 C80 420 95 350 150 310 Z\" fill=\"none\" stroke=\"#E8DCC0\" stroke-width=\"26\" stroke-linecap=\"butt\" pathLength=\"100\" stroke-dasharray=\"50 50\"/><path id=\"sb-l\" class=\"shell\" d=\"M150 310 C190 275 270 275 320 310 C370 350 390 430 370 500 C355 560 310 595 270 600 C200 595 125 550 100 480 C80 420 95 350 150 310 Z\" fill=\"none\" stroke=\"#E8DCC0\" stroke-width=\"26\" stroke-linecap=\"butt\" pathLength=\"100\" stroke-dasharray=\"50 50\" stroke-dashoffset=\"50\"/>\n  <g fill=\"none\" stroke-linecap=\"round\"><path d=\"M650 300 L640 234\" stroke=\"#C93A3A\" stroke-width=\"36\"/><path d=\"M702 304 L726 242\" stroke=\"#5B8DEF\" stroke-width=\"30\"/></g>\n  <g id=\"o-r\"><g id=\"i-r\"><path class=\"muscle\" d=\"M570 310 C610 275 690 275 740 310 C790 350 810 430 790 500 C775 560 730 595 690 600 C620 595 545 550 520 480 C500 420 515 350 570 310 Z\"/><path d=\"M680 296 C702 400 704 510 692 596\" fill=\"none\" stroke=\"#D98272\" stroke-width=\"3\" opacity=\".6\"/><g id=\"fib\"><ellipse cx=\"590\" cy=\"370\" rx=\"16\" ry=\"7\" fill=\"#C9CED6\" opacity=\".85\" transform=\"rotate(20 590 370)\"/><ellipse cx=\"660\" cy=\"340\" rx=\"16\" ry=\"7\" fill=\"#C9CED6\" opacity=\".85\" transform=\"rotate(-30 660 340)\"/><ellipse cx=\"740\" cy=\"400\" rx=\"16\" ry=\"7\" fill=\"#C9CED6\" opacity=\".85\" transform=\"rotate(40 740 400)\"/><ellipse cx=\"630\" cy=\"440\" rx=\"16\" ry=\"7\" fill=\"#C9CED6\" opacity=\".85\" transform=\"rotate(-15 630 440)\"/><ellipse cx=\"720\" cy=\"480\" rx=\"16\" ry=\"7\" fill=\"#C9CED6\" opacity=\".85\" transform=\"rotate(25 720 480)\"/><ellipse cx=\"620\" cy=\"520\" rx=\"16\" ry=\"7\" fill=\"#C9CED6\" opacity=\".85\" transform=\"rotate(60 620 520)\"/><ellipse cx=\"680\" cy=\"400\" rx=\"16\" ry=\"7\" fill=\"#C9CED6\" opacity=\".85\" transform=\"rotate(70 680 400)\"/><ellipse cx=\"730\" cy=\"340\" rx=\"16\" ry=\"7\" fill=\"#C9CED6\" opacity=\".85\" transform=\"rotate(10 730 340)\"/><ellipse cx=\"670\" cy=\"540\" rx=\"16\" ry=\"7\" fill=\"#C9CED6\" opacity=\".85\" transform=\"rotate(-40 670 540)\"/></g></g></g>\n  <path id=\"sa-r\" class=\"shell\" d=\"M570 310 C610 275 690 275 740 310 C790 350 810 430 790 500 C775 560 730 595 690 600 C620 595 545 550 520 480 C500 420 515 350 570 310 Z\" fill=\"none\" stroke=\"#E8DCC0\" stroke-width=\"26\" stroke-linecap=\"butt\" pathLength=\"100\" stroke-dasharray=\"50 50\"/><path id=\"sb-r\" class=\"shell\" d=\"M570 310 C610 275 690 275 740 310 C790 350 810 430 790 500 C775 560 730 595 690 600 C620 595 545 550 520 480 C500 420 515 350 570 310 Z\" fill=\"none\" stroke=\"#E8DCC0\" stroke-width=\"26\" stroke-linecap=\"butt\" pathLength=\"100\" stroke-dasharray=\"50 50\" stroke-dashoffset=\"50\"/>\n  <g id=\"t-l\"><text class=\"good\" x=\"240\" y=\"660\" text-anchor=\"middle\">Fills again</text></g>\n  <g id=\"t-r\"><text class=\"bad\" x=\"660\" y=\"660\" text-anchor=\"middle\">Muscle scarred too:</text><text class=\"bad\" x=\"660\" y=\"696\" text-anchor=\"middle\">still stiff</text></g>\n</svg>\n",
+   "hidden": [
+    "#fib"
+   ],
+   "steps": [
+    {
+     "cue": "shell",
+     "do": "to",
+     "target": "#i-l, #i-r",
+     "dur": 0.4,
+     "repeat": 60,
+     "yoyo": true,
+     "ease": "sine.inOut",
+     "note": "A thick, rigid pericardium: the heart cannot fill.",
+     "to": {
+      "scale": 1.025,
+      "transformOrigin": "50% 50%"
+     }
+    },
+    {
+     "cue": "peel",
+     "do": "to",
+     "target": "#sa-l, #sa-r",
+     "dur": 1.4,
+     "ease": "power2.in",
+     "note": "Pericardiectomy peels the shell away.",
+     "to": {
+      "x": 70,
+      "y": -14,
+      "opacity": 0
+     }
+    },
+    {
+     "do": "to",
+     "target": "#sb-l, #sb-r",
+     "dur": 1.4,
+     "ease": "power2.in",
+     "to": {
+      "x": -70,
+      "y": 14,
+      "opacity": 0
+     }
+    },
+    {
+     "cue": "free",
+     "do": "to",
+     "target": "#o-l",
+     "dur": 0.45,
+     "repeat": 40,
+     "yoyo": true,
+     "ease": "sine.inOut",
+     "note": "Freed, the heart fills and empties fully again.",
+     "to": {
+      "scale": 1.09,
+      "transformOrigin": "50% 50%"
+     }
+    },
+    {
+     "do": "show",
+     "target": "#t-l",
+     "at": 0.4
+    },
+    {
+     "cue": "rad",
+     "do": "show",
+     "target": "#fib",
+     "dur": 0.8,
+     "note": "After radiation the muscle is scarred as well: the worst long-term outcome."
+    },
+    {
+     "do": "show",
+     "target": "#t-r",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "say": "{a}Prior radiation, {b}renal insufficiency, {c}poor ventricular function, {d}and class 4 symptoms all predict a poor result. {e}So does a low sodium, not a high one.",
+   "title": "What predicts a poor result",
+   "items": [
+    {
+     "cue": "a",
+     "text": "Prior radiation",
+     "sub": "The myocardium is damaged too",
+     "tone": "bad",
+     "icon": "alert"
+    },
+    {
+     "cue": "b",
+     "text": "Renal insufficiency",
+     "tone": "bad",
+     "icon": "alert"
+    },
+    {
+     "cue": "c",
+     "text": "Poor ventricular function",
+     "tone": "bad",
+     "icon": "alert"
+    },
+    {
+     "cue": "d",
+     "text": "NYHA class IV symptoms",
+     "sub": "Operate before this stage",
+     "tone": "bad",
+     "icon": "alert"
+    },
+    {
+     "cue": "e",
+     "text": "Hyponatremia",
+     "sub": "A low sodium, not a high one",
+     "tone": "bad",
+     "icon": "alert"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Operate before the patient reaches class 4, and expect least from the irradiated heart. {answer}Hypernatremia is not a predictor of poor outcome.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Operate **before class IV;** the irradiated heart does worst"
+    }
+   ],
+   "answer": "E · **Hypernatremia** is not a predictor"
+  }
+ ]
+}

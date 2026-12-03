@@ -1,0 +1,195 @@
+{
+ "id": "jh-q0267",
+ "topic": "Minimally invasive aortic valve surgery",
+ "source": "Johns Hopkins · Q54.2",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Peripheral cannulation is required for which of these incisions for minimally invasive aortic valve surgery?",
+   "text": "**Peripheral cannulation is required** for which incision for minimally invasive aortic valve surgery?"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}E. {state}Peripheral cannulation is not required for any of these incisions.",
+   "options": [
+    "\"J\" partial upper sternotomy",
+    "Midline lower half sternotomy",
+    "Inverted \"T\" upper half sternotomy",
+    "Parasternal incision",
+    "Peripheral cannulation is not required for any of these incisions"
+   ],
+   "correct": 4,
+   "statement": "**None** of these incisions requires peripheral cannulation."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Four small doors, one view",
+   "say": "{j}A J shaped upper sternotomy. {t}An inverted T. {l}A lower half sternotomy. {p}A right parasternal incision. {c}Each one opens straight onto the ascending aorta and the right atrium, so both cannulas go in centrally. {f}The femoral vessels remain an option when exposure is poor.",
+   "svg": "<svg viewBox=\"0 0 900 940\" xmlns=\"http://www.w3.org/2000/svg\">\n  <ellipse class=\"muscle\" cx=\"470\" cy=\"570\" rx=\"150\" ry=\"118\"/>\n  <ellipse id=\"ra\" class=\"blue\" cx=\"352\" cy=\"505\" rx=\"60\" ry=\"84\"/>\n  <path id=\"ao\" class=\"artery\" style=\"stroke-width:62\" d=\"M440 480 C440 390 430 310 500 258\"/>\n  <path class=\"panel\" opacity=\".72\" d=\"M395 110 L505 110 L498 200 L490 640 Q450 680 410 640 L402 200 Z\"/>\n  <path class=\"ln-neutral\" stroke-width=\"14\" opacity=\".75\" d=\"M402 170 C360 164 320 174 280 192 M498 170 C540 164 580 174 620 192\"/><path class=\"ln-neutral\" stroke-width=\"14\" opacity=\".75\" d=\"M402 250 C360 244 320 254 280 272 M498 250 C540 244 580 254 620 272\"/><path class=\"ln-neutral\" stroke-width=\"14\" opacity=\".75\" d=\"M402 330 C360 324 320 334 280 352 M498 330 C540 324 580 334 620 352\"/><path class=\"ln-neutral\" stroke-width=\"14\" opacity=\".75\" d=\"M402 410 C360 404 320 414 280 432 M498 410 C540 404 580 414 620 432\"/><path class=\"ln-neutral\" stroke-width=\"14\" opacity=\".75\" d=\"M402 490 C360 484 320 494 280 512 M498 490 C540 484 580 494 620 512\"/><path class=\"ln-neutral\" stroke-width=\"14\" opacity=\".75\" d=\"M402 570 C360 564 320 574 280 592 M498 570 C540 564 580 574 620 592\"/><path id=\"i1\" class=\"ln-accent\" stroke-width=\"9\" stroke-linecap=\"round\" fill=\"none\" d=\"M450 125 L450 350 Q450 384 385 394\"/><path id=\"i2\" class=\"ln-accent\" stroke-width=\"9\" stroke-linecap=\"round\" fill=\"none\" d=\"M450 125 L450 372 M385 372 L515 372\"/><path id=\"i3\" class=\"ln-accent\" stroke-width=\"9\" stroke-linecap=\"round\" fill=\"none\" d=\"M450 340 L450 640\"/><path id=\"i4\" class=\"ln-accent\" stroke-width=\"9\" stroke-linecap=\"round\" fill=\"none\" d=\"M372 215 L372 400\"/>\n  <text class=\"mono\" x=\"670\" y=\"150\">INCISIONS</text><text id=\"t1\" x=\"670\" y=\"210\">J upper</text><text id=\"t2\" x=\"670\" y=\"274\">inverted T</text><text id=\"t3\" x=\"670\" y=\"338\">lower half</text><text id=\"t4\" x=\"670\" y=\"402\">parasternal</text>\n  <path id=\"ca\" class=\"ln-neutral\" style=\"stroke:#5C6068\" stroke-width=\"13\" stroke-linecap=\"round\" d=\"M600 130 L506 262\"/>\n  <path id=\"cv\" class=\"ln-neutral\" style=\"stroke:#5C6068\" stroke-width=\"13\" stroke-linecap=\"round\" d=\"M190 640 L336 516\"/>\n  <g id=\"l-ca\"><text class=\"s\" x=\"560\" y=\"100\">aortic cannula</text></g>\n  <g id=\"l-cv\"><text class=\"s\" x=\"60\" y=\"690\">venous cannula:</text><text class=\"s\" x=\"60\" y=\"722\">right atrium</text></g>\n  <text id=\"l-dir\" class=\"good big\" x=\"450\" y=\"820\" text-anchor=\"middle\">Central cannulation through each</text>\n  <text id=\"l-fem\" class=\"s\" x=\"450\" y=\"880\" text-anchor=\"middle\">femoral cannulation: an option, never a requirement</text>\n</svg>\n",
+   "hidden": [],
+   "steps": [
+    {
+     "cue": "j",
+     "do": "draw",
+     "target": "#i1",
+     "dur": 0.8
+    },
+    {
+     "do": "show",
+     "target": "#t1",
+     "at": 0.3
+    },
+    {
+     "cue": "t",
+     "do": "to",
+     "target": "#i1",
+     "dur": 0.3,
+     "to": {
+      "opacity": 0.22
+     }
+    },
+    {
+     "do": "draw",
+     "target": "#i2",
+     "dur": 0.8
+    },
+    {
+     "do": "show",
+     "target": "#t2",
+     "at": 0.3
+    },
+    {
+     "cue": "l",
+     "do": "to",
+     "target": "#i2",
+     "dur": 0.3,
+     "to": {
+      "opacity": 0.22
+     }
+    },
+    {
+     "do": "draw",
+     "target": "#i3",
+     "dur": 0.8
+    },
+    {
+     "do": "show",
+     "target": "#t3",
+     "at": 0.3
+    },
+    {
+     "cue": "p",
+     "do": "to",
+     "target": "#i3",
+     "dur": 0.3,
+     "to": {
+      "opacity": 0.22
+     }
+    },
+    {
+     "do": "draw",
+     "target": "#i4",
+     "dur": 0.8
+    },
+    {
+     "do": "show",
+     "target": "#t4",
+     "at": 0.3
+    },
+    {
+     "cue": "c",
+     "do": "to",
+     "target": "#i4",
+     "dur": 0.3,
+     "to": {
+      "opacity": 0.22
+     }
+    },
+    {
+     "do": "draw",
+     "target": "#ca",
+     "dur": 0.7,
+     "note": "Aortic cannula in the ascending aorta, venous cannula in the right atrium."
+    },
+    {
+     "do": "draw",
+     "target": "#cv",
+     "at": 0.4,
+     "dur": 0.7
+    },
+    {
+     "do": "show",
+     "target": "#l-ca",
+     "at": 0.6
+    },
+    {
+     "do": "show",
+     "target": "#l-cv",
+     "at": 0.9
+    },
+    {
+     "do": "pulse",
+     "target": "#ao",
+     "at": 1.0,
+     "times": 1,
+     "scale": 1.04
+    },
+    {
+     "do": "pulse",
+     "target": "#ra",
+     "at": 1.2,
+     "times": 1,
+     "scale": 1.06
+    },
+    {
+     "do": "show",
+     "target": "#l-dir",
+     "at": 1.6
+    },
+    {
+     "cue": "f",
+     "do": "show",
+     "target": "#l-fem",
+     "note": "Peripheral cannulation: for poor exposure."
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "say": "{a}Femoral cannulation is chosen when the exposure is poor. {b}It is used more often with a right anterior mini-thoracotomy. {c}It adds its own risks: retrograde flow, and injury to the femoral vessels.",
+   "title": "When the groin is used",
+   "items": [
+    {
+     "cue": "a",
+     "text": "**Poor exposure:** go peripheral"
+    },
+    {
+     "cue": "b",
+     "text": "More often with a **right mini-thoracotomy**"
+    },
+    {
+     "cue": "c",
+     "text": "Risks: **retrograde flow,** vessel injury",
+     "tone": "bad",
+     "icon": "alert"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}A partial sternotomy still shows the aorta and the right atrium. {answer}Peripheral cannulation is not required for any of these incisions.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Aorta and right atrium are **cannulated directly**"
+    }
+   ],
+   "answer": "E · **Not required for any of them**"
+  }
+ ],
+ "look": "plate"
+}

@@ -1,0 +1,229 @@
+{
+ "id": "jh-q0187",
+ "topic": "Infective endocarditis",
+ "source": "Johns Hopkins · Q38.2",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which statement about the pathogenesis of endocarditis is incorrect?",
+   "text": "Which is **incorrect** regarding the **pathogenesis** of endocarditis?"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}A: damage occurs to the epicardial surface. {state}That is wrong. The damage is to the endocardium, the inner surface.",
+   "options": [
+    "Damage occurs to the epicardial surface of a cardiac structure",
+    "Thrombus and platelets accumulate on the damaged surface",
+    "The patient develops a transient bloodstream infection",
+    "Infectious organisms deposit on the nonbacterial thrombotic focus",
+    "Organisms multiply at the infected site"
+   ],
+   "correct": 0,
+   "statement": "Endocarditis begins with damage to the **endocardium,** the inner surface, not the epicardium."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "How a vegetation forms",
+   "say": "{inn}Endocarditis begins on the endocardium, the inner lining that faces the blood, {out}not on the epicardium, the outer surface. {dmg}A turbulent jet strips the endothelium. {plt}Platelets and fibrin cover the bare spot: a sterile thrombus. {bact}Bacteria pass by in the blood, {stick}stick to it, {grow}and multiply into a vegetation.",
+   "svg": "<svg viewBox=\"0 40 900 650\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect x=\"60\" y=\"70\" width=\"780\" height=\"262\" fill=\"#3A1015\"/>\n  <text class=\"mono\" x=\"84\" y=\"112\">BLOOD</text>\n  <rect class=\"muscle\" x=\"60\" y=\"332\" width=\"780\" height=\"228\"/>\n  <text class=\"mono\" x=\"450\" y=\"486\" text-anchor=\"middle\" style=\"fill:rgba(255,255,255,.75)\">MYOCARDIUM</text>\n  <rect id=\"epi\" x=\"60\" y=\"560\" width=\"780\" height=\"30\" fill=\"#A8894F\" stroke=\"#D9BE84\" stroke-width=\"3\"/>\n  <rect id=\"bare\" x=\"388\" y=\"320\" width=\"126\" height=\"14\" fill=\"#E8A33D\"/>\n  <g class=\"cell\"><rect class=\"tissue\" x=\"60\" y=\"298\" width=\"62\" height=\"36\" rx=\"9\"/><ellipse cx=\"91\" cy=\"316\" rx=\"11\" ry=\"6\" fill=\"#B08968\"/></g>\n<g class=\"cell\"><rect class=\"tissue\" x=\"125\" y=\"298\" width=\"62\" height=\"36\" rx=\"9\"/><ellipse cx=\"156\" cy=\"316\" rx=\"11\" ry=\"6\" fill=\"#B08968\"/></g>\n<g class=\"cell\"><rect class=\"tissue\" x=\"190\" y=\"298\" width=\"62\" height=\"36\" rx=\"9\"/><ellipse cx=\"221\" cy=\"316\" rx=\"11\" ry=\"6\" fill=\"#B08968\"/></g>\n<g class=\"cell\"><rect class=\"tissue\" x=\"255\" y=\"298\" width=\"62\" height=\"36\" rx=\"9\"/><ellipse cx=\"286\" cy=\"316\" rx=\"11\" ry=\"6\" fill=\"#B08968\"/></g>\n<g class=\"cell\"><rect class=\"tissue\" x=\"320\" y=\"298\" width=\"62\" height=\"36\" rx=\"9\"/><ellipse cx=\"351\" cy=\"316\" rx=\"11\" ry=\"6\" fill=\"#B08968\"/></g>\n<g id=\"e5\" class=\"cell\"><rect class=\"tissue\" x=\"385\" y=\"298\" width=\"62\" height=\"36\" rx=\"9\"/><ellipse cx=\"416\" cy=\"316\" rx=\"11\" ry=\"6\" fill=\"#B08968\"/></g>\n<g id=\"e6\" class=\"cell\"><rect class=\"tissue\" x=\"450\" y=\"298\" width=\"62\" height=\"36\" rx=\"9\"/><ellipse cx=\"481\" cy=\"316\" rx=\"11\" ry=\"6\" fill=\"#B08968\"/></g>\n<g class=\"cell\"><rect class=\"tissue\" x=\"515\" y=\"298\" width=\"62\" height=\"36\" rx=\"9\"/><ellipse cx=\"546\" cy=\"316\" rx=\"11\" ry=\"6\" fill=\"#B08968\"/></g>\n<g class=\"cell\"><rect class=\"tissue\" x=\"580\" y=\"298\" width=\"62\" height=\"36\" rx=\"9\"/><ellipse cx=\"611\" cy=\"316\" rx=\"11\" ry=\"6\" fill=\"#B08968\"/></g>\n<g class=\"cell\"><rect class=\"tissue\" x=\"645\" y=\"298\" width=\"62\" height=\"36\" rx=\"9\"/><ellipse cx=\"676\" cy=\"316\" rx=\"11\" ry=\"6\" fill=\"#B08968\"/></g>\n<g class=\"cell\"><rect class=\"tissue\" x=\"710\" y=\"298\" width=\"62\" height=\"36\" rx=\"9\"/><ellipse cx=\"741\" cy=\"316\" rx=\"11\" ry=\"6\" fill=\"#B08968\"/></g>\n<g class=\"cell\"><rect class=\"tissue\" x=\"775\" y=\"298\" width=\"62\" height=\"36\" rx=\"9\"/><ellipse cx=\"806\" cy=\"316\" rx=\"11\" ry=\"6\" fill=\"#B08968\"/></g>\n\n  <path id=\"jet\" d=\"M150 96 C260 126 380 204 448 296\" fill=\"none\"/>\n  <path id=\"stream\" d=\"M60 170 C300 140 600 215 840 170\" fill=\"none\"/>\n  <g id=\"nbte\"><ellipse cx=\"410\" cy=\"308\" rx=\"17\" ry=\"9\" fill=\"#F3E9D2\" stroke=\"#BFAE84\" stroke-width=\"2\"/><ellipse cx=\"440\" cy=\"306\" rx=\"17\" ry=\"9\" fill=\"#F3E9D2\" stroke=\"#BFAE84\" stroke-width=\"2\"/><ellipse cx=\"470\" cy=\"308\" rx=\"17\" ry=\"9\" fill=\"#F3E9D2\" stroke=\"#BFAE84\" stroke-width=\"2\"/><ellipse cx=\"498\" cy=\"308\" rx=\"17\" ry=\"9\" fill=\"#F3E9D2\" stroke=\"#BFAE84\" stroke-width=\"2\"/><ellipse cx=\"425\" cy=\"290\" rx=\"17\" ry=\"9\" fill=\"#F3E9D2\" stroke=\"#BFAE84\" stroke-width=\"2\"/><ellipse cx=\"455\" cy=\"288\" rx=\"17\" ry=\"9\" fill=\"#F3E9D2\" stroke=\"#BFAE84\" stroke-width=\"2\"/><ellipse cx=\"485\" cy=\"290\" rx=\"17\" ry=\"9\" fill=\"#F3E9D2\" stroke=\"#BFAE84\" stroke-width=\"2\"/><ellipse cx=\"440\" cy=\"272\" rx=\"17\" ry=\"9\" fill=\"#F3E9D2\" stroke=\"#BFAE84\" stroke-width=\"2\"/><ellipse cx=\"470\" cy=\"272\" rx=\"17\" ry=\"9\" fill=\"#F3E9D2\" stroke=\"#BFAE84\" stroke-width=\"2\"/><ellipse cx=\"455\" cy=\"256\" rx=\"17\" ry=\"9\" fill=\"#F3E9D2\" stroke=\"#BFAE84\" stroke-width=\"2\"/></g>\n  <path id=\"fib\" d=\"M392 318 L470 262 M512 318 L436 262 M402 297 L506 297\" fill=\"none\" stroke=\"#F87171\" stroke-width=\"3\" stroke-linecap=\"round\"/>\n  <g id=\"stuck\"><circle cx=\"428\" cy=\"282\" r=\"7\" fill=\"#4ADE80\"/><circle cx=\"463\" cy=\"264\" r=\"7\" fill=\"#4ADE80\"/><circle cx=\"490\" cy=\"300\" r=\"7\" fill=\"#4ADE80\"/></g>\n  <g id=\"veg\"><path d=\"M384 320 C356 250 398 190 452 182 C508 176 550 240 520 320 Z\" fill=\"#D9C7A0\" stroke=\"#F3E9D2\" stroke-width=\"3\"/><circle cx=\"439\" cy=\"219\" r=\"6.5\" fill=\"#4ADE80\"/><circle cx=\"448\" cy=\"283\" r=\"6.5\" fill=\"#4ADE80\"/><circle cx=\"503\" cy=\"268\" r=\"6.5\" fill=\"#4ADE80\"/><circle cx=\"410\" cy=\"246\" r=\"6.5\" fill=\"#4ADE80\"/><circle cx=\"472\" cy=\"207\" r=\"6.5\" fill=\"#4ADE80\"/><circle cx=\"462\" cy=\"227\" r=\"6.5\" fill=\"#4ADE80\"/><circle cx=\"453\" cy=\"253\" r=\"6.5\" fill=\"#4ADE80\"/><circle cx=\"409\" cy=\"270\" r=\"6.5\" fill=\"#4ADE80\"/><circle cx=\"452\" cy=\"207\" r=\"6.5\" fill=\"#4ADE80\"/><circle cx=\"503\" cy=\"272\" r=\"6.5\" fill=\"#4ADE80\"/><circle cx=\"413\" cy=\"228\" r=\"6.5\" fill=\"#4ADE80\"/><circle cx=\"478\" cy=\"280\" r=\"6.5\" fill=\"#4ADE80\"/><circle cx=\"472\" cy=\"207\" r=\"6.5\" fill=\"#4ADE80\"/><circle cx=\"471\" cy=\"274\" r=\"6.5\" fill=\"#4ADE80\"/><circle cx=\"448\" cy=\"206\" r=\"6.5\" fill=\"#4ADE80\"/><circle cx=\"426\" cy=\"205\" r=\"6.5\" fill=\"#4ADE80\"/><circle cx=\"469\" cy=\"217\" r=\"6.5\" fill=\"#4ADE80\"/><circle cx=\"435\" cy=\"253\" r=\"6.5\" fill=\"#4ADE80\"/><circle cx=\"416\" cy=\"269\" r=\"6.5\" fill=\"#4ADE80\"/></g>\n  <g id=\"l-in\"><text class=\"good\" x=\"84\" y=\"386\">Endocardium: the inner lining</text><path class=\"lead good\" d=\"M120 356 L120 338\"/></g>\n  <g id=\"l-out\"><text class=\"bad\" x=\"84\" y=\"640\">Epicardium: the outer surface</text><path class=\"lead bad\" d=\"M120 612 L120 594\"/></g>\n  <g id=\"l-dmg\"><text class=\"bad\" x=\"566\" y=\"236\">Endothelium</text><text class=\"bad\" x=\"566\" y=\"272\">stripped</text><path class=\"lead bad\" d=\"M560 262 L512 312\"/></g>\n  <g id=\"l-nbte\"><text class=\"hl\" x=\"566\" y=\"236\">Sterile thrombus</text><text class=\"s\" x=\"566\" y=\"270\">platelets and fibrin</text><path class=\"lead hl\" d=\"M560 250 L510 284\"/></g>\n  <g id=\"l-bact\"><text class=\"good\" x=\"566\" y=\"130\">Bacteraemia</text></g>\n  <g id=\"l-veg\"><text class=\"bad\" x=\"566\" y=\"236\">Vegetation</text><path class=\"lead bad\" d=\"M560 236 L524 250\"/></g>\n</svg>\n",
+   "hidden": [
+    "#bare"
+   ],
+   "steps": [
+    {
+     "cue": "inn",
+     "do": "pulse",
+     "target": ".cell",
+     "times": 1,
+     "scale": 1.12,
+     "note": "The endocardium lines the inside of the heart, facing the blood."
+    },
+    {
+     "do": "show",
+     "target": "#l-in"
+    },
+    {
+     "cue": "out",
+     "do": "to",
+     "target": "#epi",
+     "dur": 0.4,
+     "repeat": 1,
+     "yoyo": true,
+     "to": {
+      "fill": "#F87171"
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-out"
+    },
+    {
+     "cue": "dmg",
+     "do": "flow",
+     "path": "#jet",
+     "until": "plt",
+     "count": 6,
+     "dur": 0.9,
+     "note": "A turbulent jet strips the endothelium."
+    },
+    {
+     "do": "to",
+     "target": "#e5, #e6",
+     "dur": 0.9,
+     "at": 0.5,
+     "to": {
+      "x": 70,
+      "y": -70,
+      "rotation": 50,
+      "opacity": 0,
+      "transformOrigin": "50% 50%"
+     }
+    },
+    {
+     "do": "show",
+     "target": "#bare",
+     "at": 0.6
+    },
+    {
+     "do": "show",
+     "target": "#l-dmg",
+     "at": 0.6
+    },
+    {
+     "cue": "plt",
+     "do": "hide",
+     "target": "#l-dmg",
+     "dur": 0.25
+    },
+    {
+     "do": "show",
+     "target": "#nbte ellipse",
+     "pop": true,
+     "stagger": 0.09,
+     "dur": 0.35,
+     "note": "Platelets and fibrin cover the bare spot: a sterile thrombus."
+    },
+    {
+     "do": "draw",
+     "target": "#fib",
+     "dur": 0.8,
+     "at": 0.8
+    },
+    {
+     "do": "show",
+     "target": "#l-nbte",
+     "at": 0.6
+    },
+    {
+     "cue": "bact",
+     "do": "flow",
+     "path": "#stream",
+     "count": 7,
+     "dur": 2.4,
+     "color": "#4ADE80",
+     "r": 7,
+     "note": "A transient bacteraemia brings organisms past the thrombus."
+    },
+    {
+     "do": "show",
+     "target": "#l-bact"
+    },
+    {
+     "cue": "stick",
+     "do": "show",
+     "target": "#stuck circle",
+     "pop": true,
+     "stagger": 0.15,
+     "note": "They stick to it..."
+    },
+    {
+     "cue": "grow",
+     "do": "hide",
+     "target": "#l-nbte",
+     "dur": 0.25
+    },
+    {
+     "do": "show",
+     "target": "#veg",
+     "pop": true,
+     "dur": 1.1,
+     "note": "...and multiply, sheltered inside: a vegetation."
+    },
+    {
+     "do": "hide",
+     "target": "#nbte, #fib, #stuck",
+     "dur": 0.6,
+     "at": 0.3
+    },
+    {
+     "do": "show",
+     "target": "#l-veg",
+     "at": 0.7
+    },
+    {
+     "do": "to",
+     "target": "#veg",
+     "dur": 0.7,
+     "repeat": 7,
+     "yoyo": true,
+     "ease": "sine.inOut",
+     "at": 1.2,
+     "to": {
+      "rotation": 5,
+      "svgOrigin": "452 320"
+     }
+    }
+   ]
+  },
+  {
+   "type": "figure",
+   "say": "The vegetation sits where the jet strikes: {ao}on an aortic cusp, {mi}or on the atrial side of a mitral leaflet.",
+   "title": "Where vegetations sit",
+   "image": "lib:images/kirklin-5e/fig-14.4.jpg",
+   "cite": "Kirklin/Barratt-Boyes Cardiac Surgery, 5th ed., Fig. 14.4",
+   "marks": [
+    {
+     "cue": "ao",
+     "kind": "ring",
+     "x": 0.286,
+     "y": 0.272,
+     "r": 0.045,
+     "label": "Aortic valve vegetation",
+     "tone": "hl",
+     "side": "bottom"
+    },
+    {
+     "cue": "mi",
+     "kind": "ring",
+     "x": 0.31,
+     "y": 0.895,
+     "r": 0.05,
+     "label": "Mitral valve vegetation",
+     "tone": "hl",
+     "side": "top"
+    }
+   ],
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 0.5,
+    "h": 1
+   }
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Damaged endothelium, sterile thrombus, bacteraemia, vegetation. {answer}It begins on the endocardium, never the epicardium.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Damaged endothelium, **sterile thrombus,** bacteraemia, vegetation"
+    }
+   ],
+   "answer": "A · The damage is **endocardial,** not epicardial"
+  }
+ ]
+}

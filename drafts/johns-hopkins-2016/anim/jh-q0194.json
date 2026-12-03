@@ -1,0 +1,239 @@
+{
+ "id": "jh-q0194",
+ "topic": "Ascending aortic aneurysm",
+ "source": "Johns Hopkins · Q39.4",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which of these is not an indication for surgery?",
+   "text": "Which is **not** an indication for **surgery** on the ascending aorta?"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}E: an ascending aorta of 4.5 centimetres, without a heritable connective tissue disorder. {state}At 4.5 centimetres, a normal aortic wall is watched, not operated.",
+   "options": [
+    "Symptomatic aneurysm",
+    "Ten percent increase in size over 1 year",
+    "Ascending aorta diameter of 4 cm in LDS",
+    "Progressive aortic insufficiency",
+    "Ascending aorta diameter of 4.5 cm and nonheritable connective tissue disorder"
+   ],
+   "correct": 4,
+   "statement": "An ascending aorta of **4.5 cm** with no heritable disorder is watched, not operated."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "The threshold depends on the wall",
+   "say": "The threshold depends on the wall. {lds}In Loeys-Dietz syndrome the aorta dissects early: operate at about 4 centimetres. {q}At 4.5, with a normal wall, we only watch. {mfs}In Marfan syndrome, operate at 5. {deg}And with no heritable disorder, at 5.5.",
+   "svg": "<svg viewBox=\"40 66 820 650\" xmlns=\"http://www.w3.org/2000/svg\">\n  <circle id=\"ao\" cx=\"450\" cy=\"284\" r=\"98\" fill=\"#5E1418\" stroke=\"#C98A8A\" stroke-width=\"14\"/>\n  <text class=\"mono\" x=\"450\" y=\"104\" text-anchor=\"middle\">ASCENDING AORTA</text>\n  <text id=\"t35\" class=\"big\" x=\"450\" y=\"296\" text-anchor=\"middle\">3.5 cm</text><text id=\"t40\" class=\"big\" x=\"450\" y=\"296\" text-anchor=\"middle\">4.0 cm</text><text id=\"t45\" class=\"big\" x=\"450\" y=\"296\" text-anchor=\"middle\">4.5 cm</text><text id=\"t50\" class=\"big\" x=\"450\" y=\"296\" text-anchor=\"middle\">5.0 cm</text><text id=\"t55\" class=\"big\" x=\"450\" y=\"296\" text-anchor=\"middle\">5.5 cm</text>\n  <path class=\"axis\" d=\"M80 620 L820 620\"/>\n  <path class=\"thin\" d=\"M100 620 L100 636\"/><text class=\"s\" x=\"100\" y=\"672\" text-anchor=\"middle\">3.5</text><path class=\"thin\" d=\"M240 620 L240 636\"/><text class=\"s\" x=\"240\" y=\"672\" text-anchor=\"middle\">4.0</text><path class=\"thin\" d=\"M380 620 L380 636\"/><text class=\"s\" x=\"380\" y=\"672\" text-anchor=\"middle\">4.5</text><path class=\"thin\" d=\"M520 620 L520 636\"/><text class=\"s\" x=\"520\" y=\"672\" text-anchor=\"middle\">5.0</text><path class=\"thin\" d=\"M660 620 L660 636\"/><text class=\"s\" x=\"660\" y=\"672\" text-anchor=\"middle\">5.5</text><path class=\"thin\" d=\"M800 620 L800 636\"/><text class=\"s\" x=\"800\" y=\"672\" text-anchor=\"middle\">6.0</text>\n  <text class=\"s\" x=\"820\" y=\"704\" text-anchor=\"end\" style=\"font-size:24px\">diameter, cm</text>\n  <path id=\"mark\" d=\"M100 612 l-13 -22 l26 0 Z\" fill=\"#FFD166\"/>\n  <g id=\"f40\"><path class=\"thin\" d=\"M240 618 L240 526\"/><text class=\"bad\" x=\"240\" y=\"486\" text-anchor=\"middle\">Loeys-Dietz</text><text class=\"s\" x=\"240\" y=\"516\" text-anchor=\"middle\" style=\"font-size:24px\">operate</text></g>\n  <g id=\"f45\"><path class=\"thin\" d=\"M380 618 L380 592\"/><text class=\"good\" x=\"380\" y=\"552\" text-anchor=\"middle\">Normal wall</text><text class=\"s\" x=\"380\" y=\"582\" text-anchor=\"middle\" style=\"font-size:24px\">watch</text></g>\n  <g id=\"f50\"><path class=\"thin\" d=\"M520 618 L520 526\"/><text class=\"bad\" x=\"520\" y=\"486\" text-anchor=\"middle\">Marfan</text><text class=\"s\" x=\"520\" y=\"516\" text-anchor=\"middle\" style=\"font-size:24px\">operate</text></g>\n  <g id=\"f55\"><path class=\"thin\" d=\"M660 618 L660 592\"/><text class=\"bad\" x=\"660\" y=\"552\" text-anchor=\"middle\">All others</text><text class=\"s\" x=\"660\" y=\"582\" text-anchor=\"middle\" style=\"font-size:24px\">operate</text></g>\n</svg>\n",
+   "hidden": [
+    "#t40",
+    "#t45",
+    "#t50",
+    "#t55"
+   ],
+   "steps": [
+    {
+     "cue": "lds",
+     "do": "to",
+     "target": "#ao",
+     "dur": 1.1,
+     "note": "Loeys-Dietz: dissection at small diameters. Operate at about 4.0 to 4.2 cm.",
+     "to": {
+      "attr": {
+       "r": 112
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#mark",
+     "dur": 1.1,
+     "to": {
+      "x": 140
+     }
+    },
+    {
+     "do": "hide",
+     "target": "#t35",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#t40",
+     "at": 0.5,
+     "dur": 0.3
+    },
+    {
+     "do": "show",
+     "target": "#f40",
+     "at": 0.9,
+     "pop": true
+    },
+    {
+     "cue": "q",
+     "do": "to",
+     "target": "#ao",
+     "dur": 1.1,
+     "note": "4.5 cm with a normal wall: imaging every 6 to 12 months.",
+     "to": {
+      "attr": {
+       "r": 126
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#mark",
+     "dur": 1.1,
+     "to": {
+      "x": 280
+     }
+    },
+    {
+     "do": "hide",
+     "target": "#t40",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#t45",
+     "at": 0.5,
+     "dur": 0.3
+    },
+    {
+     "do": "show",
+     "target": "#f45",
+     "at": 0.9,
+     "pop": true
+    },
+    {
+     "cue": "mfs",
+     "do": "to",
+     "target": "#ao",
+     "dur": 1.1,
+     "note": "Marfan syndrome: operate at 5.0 cm.",
+     "to": {
+      "attr": {
+       "r": 140
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#mark",
+     "dur": 1.1,
+     "to": {
+      "x": 420
+     }
+    },
+    {
+     "do": "hide",
+     "target": "#t45",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#t50",
+     "at": 0.5,
+     "dur": 0.3
+    },
+    {
+     "do": "show",
+     "target": "#f50",
+     "at": 0.9,
+     "pop": true
+    },
+    {
+     "cue": "deg",
+     "do": "to",
+     "target": "#ao",
+     "dur": 1.1,
+     "note": "No heritable disorder: operate at 5.5 cm.",
+     "to": {
+      "attr": {
+       "r": 154
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#mark",
+     "dur": 1.1,
+     "to": {
+      "x": 560
+     }
+    },
+    {
+     "do": "hide",
+     "target": "#t50",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#t55",
+     "at": 0.5,
+     "dur": 0.3
+    },
+    {
+     "do": "show",
+     "target": "#f55",
+     "at": 0.9,
+     "pop": true
+    },
+    {
+     "do": "to",
+     "target": "#ao",
+     "dur": 0.5,
+     "at": 1.0,
+     "to": {
+      "stroke": "#F87171"
+     }
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "say": "Size is not everything. Operate at any diameter for {a}symptoms, {b}rapid growth, half a centimetre a year or more, {c}or progressive aortic regurgitation.",
+   "title": "Size is not everything",
+   "items": [
+    {
+     "cue": "a",
+     "text": "Symptoms",
+     "sub": "Pain from the aneurysm means impending rupture or dissection",
+     "tone": "bad",
+     "icon": "alert"
+    },
+    {
+     "cue": "b",
+     "text": "Rapid growth",
+     "sub": "0.5 cm or more in a year",
+     "tone": "bad",
+     "icon": "alert"
+    },
+    {
+     "cue": "c",
+     "text": "Progressive aortic regurgitation",
+     "sub": "The dilating root pulls the cusps apart",
+     "tone": "bad",
+     "icon": "alert"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}4 in Loeys-Dietz, 5 in Marfan, 5.5 for the rest. {answer}4.5 centimetres with a normal wall is not an indication.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "**4.0** Loeys-Dietz · **5.0** Marfan · **5.5** everyone else"
+    }
+   ],
+   "answer": "E · **4.5 cm** without a heritable disorder: watch"
+  }
+ ]
+}

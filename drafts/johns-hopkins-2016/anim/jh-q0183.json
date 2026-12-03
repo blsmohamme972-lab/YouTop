@@ -1,0 +1,194 @@
+{
+ "id": "jh-q0183",
+ "topic": "Tricuspid valve surgery",
+ "source": "Johns Hopkins · Q37.3",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which of these is not an indication for tricuspid valve surgery?",
+   "text": "Which of the following is **not** an indication for **tricuspid valve surgery?**"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}E: regurgitation with a pulmonary artery systolic pressure below 60. {state}That alone is no reason to operate.",
+   "options": [
+    "Severe TR in patients with mitral disease requiring mitral valve surgery",
+    "Severe symptomatic primary TR",
+    "Severe TR secondary to diseased or abnormal tricuspid leaflets",
+    "TR at mitral surgery with pulmonary hypertension or tricuspid annular dilation",
+    "TR and pulmonary artery systolic pressure less than 60 mm Hg"
+   ],
+   "correct": 4,
+   "statement": "TR with a PA systolic pressure **below 60 mm Hg** is not, on its own, an indication for surgery."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Functional tricuspid regurgitation",
+   "say": "Most tricuspid regurgitation is functional. {n}The leaflets are normal and meet in the centre. {d}When the right ventricle dilates, the annulus stretches along its free wall, {gap}the leaflets are pulled apart, and the valve leaks. {ring}A ring brings the annulus back, {close}and the leaflets meet again.",
+   "svg": "<svg viewBox=\"0 110 900 580\" xmlns=\"http://www.w3.org/2000/svg\">\n  <circle cx=\"450\" cy=\"380\" r=\"262\" fill=\"#3A1820\" stroke=\"#B8707A\" stroke-width=\"5\"/>\n  <text class=\"mono\" x=\"450\" y=\"598\" text-anchor=\"middle\">RIGHT ATRIUM</text>\n  <g id=\"valve\">\n    <circle cx=\"450\" cy=\"380\" r=\"150\" fill=\"#F1DFC0\" stroke=\"#C98A8A\" stroke-width=\"9\"/>\n    <g fill=\"none\" stroke=\"#5A2A33\" stroke-width=\"5\" stroke-linecap=\"round\">\n      <path d=\"M443 387 L320.1 305.0\"/><path d=\"M443 387 L597.7 406.0\"/><path d=\"M443 387 L398.7 521.0\"/>\n    </g>\n    <text x=\"478\" y=\"305\" text-anchor=\"middle\" style=\"fill:#8A6352;font-size:19px;letter-spacing:.1em\">ANTERIOR</text>\n    <text x=\"505\" y=\"470\" text-anchor=\"middle\" style=\"fill:#8A6352;font-size:19px;letter-spacing:.1em\">POSTERIOR</text>\n    <text x=\"362\" y=\"418\" text-anchor=\"middle\" style=\"fill:#8A6352;font-size:19px;letter-spacing:.1em\">SEPTAL</text>\n    <path id=\"gap\" d=\"M366.8 336.2 Q449 383 538.9 398.8 Q445 395 415.5 470.1 Q435 387 366.8 336.2 Z\" fill=\"#B91C1C\" stroke=\"#5A2A33\" stroke-width=\"4\" stroke-linejoin=\"round\"/>\n    <path id=\"ring\" d=\"M328.9 270.9 A163 163 0 1 1 318.1 475.8\" fill=\"none\" stroke=\"#4ADE80\" stroke-width=\"15\" stroke-linecap=\"round\"/>\n  </g>\n  <circle id=\"ok\" cx=\"443\" cy=\"387\" r=\"38\" fill=\"none\" stroke=\"#4ADE80\" stroke-width=\"6\"/>\n  <circle cx=\"255.9\" cy=\"331.6\" r=\"10\" fill=\"#FFD166\"/>\n  <text x=\"150\" y=\"301.6\" text-anchor=\"end\" style=\"font-size:28px\">AV node</text><path class=\"lead\" d=\"M156 297.6 L241.9 327.6\"/>\n  <g id=\"l-dil\"><text class=\"hl\" x=\"748\" y=\"250\">Annulus</text><text class=\"hl\" x=\"748\" y=\"286\">stretches</text><path class=\"lead hl\" d=\"M742 262 L672 290\"/></g>\n  <g id=\"l-leak\"><text class=\"bad\" x=\"748\" y=\"560\">Leaflets</text><text class=\"bad\" x=\"748\" y=\"596\">pulled apart</text><path class=\"lead bad\" d=\"M742 560 L520 410\"/></g>\n  <g id=\"l-ring\"><text class=\"good\" x=\"748\" y=\"250\">Annuloplasty</text><text class=\"good\" x=\"748\" y=\"286\">ring</text><path class=\"lead good\" d=\"M742 262 L668 280\"/></g>\n  <g id=\"l-open\"><text class=\"good\" x=\"150\" y=\"371.6\" text-anchor=\"end\" style=\"font-size:26px\">ring left</text><text class=\"good\" x=\"150\" y=\"403.6\" text-anchor=\"end\" style=\"font-size:26px\">open here</text></g>\n</svg>\n",
+   "hidden": [],
+   "steps": [
+    {
+     "cue": "n",
+     "do": "show",
+     "target": "#ok",
+     "pop": true,
+     "note": "Normal: three leaflets meet in the centre."
+    },
+    {
+     "cue": "d",
+     "do": "hide",
+     "target": "#ok",
+     "dur": 0.25
+    },
+    {
+     "do": "to",
+     "target": "#valve",
+     "dur": 1.8,
+     "note": "The right ventricle dilates: the annulus stretches along its free wall.",
+     "to": {
+      "scale": 1.2,
+      "svgOrigin": "309 431"
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-dil",
+     "at": 0.9
+    },
+    {
+     "cue": "gap",
+     "do": "show",
+     "target": "#gap",
+     "pop": true,
+     "note": "The leaflets no longer meet: functional regurgitation."
+    },
+    {
+     "do": "show",
+     "target": "#l-leak",
+     "at": 0.3
+    },
+    {
+     "cue": "ring",
+     "do": "hide",
+     "target": "#l-dil, #l-leak",
+     "dur": 0.3
+    },
+    {
+     "do": "draw",
+     "target": "#ring",
+     "dur": 1.3,
+     "note": "An annuloplasty ring, left open at the AV node."
+    },
+    {
+     "do": "show",
+     "target": "#l-ring, #l-open",
+     "at": 0.8
+    },
+    {
+     "cue": "close",
+     "do": "to",
+     "target": "#valve",
+     "dur": 1.3,
+     "note": "The annulus is reduced and the leaflets meet again.",
+     "to": {
+      "scale": 1,
+      "svgOrigin": "309 431"
+     }
+    },
+    {
+     "do": "hide",
+     "target": "#gap",
+     "dur": 0.9
+    },
+    {
+     "do": "hide",
+     "target": "#l-ring",
+     "dur": 0.3
+    },
+    {
+     "do": "show",
+     "target": "#ok",
+     "at": 1.3,
+     "pop": true
+    }
+   ]
+  },
+  {
+   "type": "figure",
+   "say": "{c}Sutures are placed round the annulus, {d}then the ring is tied down, open near the conduction tissue.",
+   "title": "Ring annuloplasty",
+   "image": "lib:images/bojar-perioperative-cardiac/fig-1.19.jpg",
+   "cite": "Bojar, Manual of Perioperative Care in Adult Cardiac Surgery, Fig. 1.19",
+   "marks": [
+    {
+     "cue": "c",
+     "kind": "pointer",
+     "x": 0.33,
+     "y": 0.8,
+     "label": "Sutures round the annulus",
+     "side": "top"
+    },
+    {
+     "cue": "d",
+     "kind": "ring",
+     "x": 0.735,
+     "y": 0.845,
+     "r": 0.07,
+     "label": "Open at the AV node and His bundle",
+     "tone": "hl",
+     "side": "top"
+    }
+   ],
+   "crop": {
+    "x": 0,
+    "y": 0.55,
+    "w": 1,
+    "h": 0.45
+   }
+  },
+  {
+   "type": "points",
+   "say": "{a}Repair the valve when regurgitation is severe. {b}At mitral surgery, repair even milder regurgitation if the annulus is 40 millimetres or more, or with pulmonary hypertension. {c}A leak alone, with a pulmonary pressure below 60, does not qualify.",
+   "title": "When to operate",
+   "items": [
+    {
+     "cue": "a",
+     "text": "Severe TR",
+     "sub": "At left-sided valve surgery, or symptomatic primary TR",
+     "tone": "good",
+     "icon": "check"
+    },
+    {
+     "cue": "b",
+     "text": "Milder TR at mitral surgery",
+     "sub": "If the annulus is 40 mm or more, or with pulmonary hypertension",
+     "tone": "good",
+     "icon": "check"
+    },
+    {
+     "cue": "c",
+     "text": "TR with PA pressure below 60 mm Hg",
+     "sub": "Not an indication by itself",
+     "tone": "bad",
+     "icon": "cross"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Functional tricuspid regurgitation is a disease of the annulus. {answer}A leak with a pulmonary pressure below 60 is not, by itself, an indication.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Functional TR is a disease of the **annulus:** treat it with a ring"
+    }
+   ],
+   "answer": "E · TR with PA systolic pressure **below 60 mm Hg** is not an indication"
+  }
+ ]
+}

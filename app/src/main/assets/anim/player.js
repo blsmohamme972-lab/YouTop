@@ -12,8 +12,17 @@
   const room = () => { const box = document.getElementById("stage").parentNode; return [box.clientWidth || window.innerWidth || 0, box.clientHeight || window.innerHeight || 0]; };
   if (D.audio) { const [w, h] = room(); if (w && h) STAGE_H = Math.round(Math.min(2400, Math.max(1920, 1080 * h / w))); document.documentElement.style.setProperty("--H", STAGE_H + "px"); }
   if (D.app) document.body.classList.add("app");
+  // "look": "plate" in a storyboard chooses the pale anatomy-plate look; its colours come from style.css.
+  const LOOK = /^[a-z]+$/.test(B.look || "") ? B.look : "";
+  if (LOOK) document.documentElement.classList.add("look-" + LOOK);
+  const CSSV = getComputedStyle(document.documentElement), cv = (n, d) => (CSSV.getPropertyValue(n) || "").trim() || d;
   const SCENE_H = STAGE_H - (D.app ? 260 : 480), SCENE_W = 936;
-  const AMBER = "#FFD166", GOOD = "#4ADE80", BAD = "#F87171", SKY = "#7DD3FC", INK = "#0C0B0A";
+  const AMBER = cv("--amber", "#FFD166"), GOOD = cv("--good", "#4ADE80"), BAD = cv("--bad", "#F87171"), SKY = cv("--sky", "#7DD3FC"), INK = cv("--ink", "#0C0B0A");
+  const FG = cv("--fg", "255, 255, 255"), AMBER_C = cv("--amber-c", "255, 209, 102"), MARK = cv("--mark", "#FFD166"), ON = cv("--on", "#0C0B0A");
+  // Hatching for a cut face: fill="url(#hatch)" (also #hatch-accent) in a drawing.
+  { const h = document.createElement("div"); h.style.cssText = "position:absolute;width:0;height:0;overflow:hidden";
+    const pat = (id, col) => `<pattern id="${id}" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="14" stroke="${col}" stroke-width="3.2"/></pattern>`;
+    h.innerHTML = `<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0"><defs>${pat("hatch", "rgba(" + FG + ",.42)")}${pat("hatch-accent", "#E8472A")}</defs></svg>`; document.body.append(h); }
   const TONE = { amber: AMBER, hl: AMBER, good: GOOD, bad: BAD, sky: SKY };
 
   const $ = (s, r) => (r || document).querySelector(s);
@@ -24,11 +33,11 @@
   const rich = s => esc(s).replace(/\*\*(.+?)\*\*/g, '<em class="hl">$1</em>').replace(/\{\+(.+?)\+\}/g, '<em class="good">$1</em>').replace(/\{-(.+?)-\}/g, '<em class="bad">$1</em>');
   const plain = s => String(s).replace(/\*\*|\{\+|\+\}|\{-|-\}/g, "");
   const ICON = {
-    check: '<svg viewBox="0 0 24 24" fill="none" stroke="#0C0B0A" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>',
-    cross: '<svg viewBox="0 0 24 24" fill="none" stroke="#0C0B0A" stroke-width="3.4" stroke-linecap="round"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg>',
-    plus: '<svg viewBox="0 0 24 24" fill="none" stroke="#FFD166" stroke-width="2.6" stroke-linecap="round"><path d="M12 4v16M4 12h16"/></svg>',
-    dot: '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="5" fill="#0C0B0A"/></svg>',
-    alert: '<svg viewBox="0 0 24 24" fill="none" stroke="#0C0B0A" stroke-width="3.2" stroke-linecap="round"><path d="M12 5v9M12 18.6v.2"/></svg>',
+    check: '<svg viewBox="0 0 24 24" fill="none" stroke="' + ON + '" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>',
+    cross: '<svg viewBox="0 0 24 24" fill="none" stroke="' + ON + '" stroke-width="3.4" stroke-linecap="round"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg>',
+    plus: '<svg viewBox="0 0 24 24" fill="none" stroke="' + MARK + '" stroke-width="2.6" stroke-linecap="round"><path d="M12 4v16M4 12h16"/></svg>',
+    dot: '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="5" fill="' + ON + '"/></svg>',
+    alert: '<svg viewBox="0 0 24 24" fill="none" stroke="' + ON + '" stroke-width="3.2" stroke-linecap="round"><path d="M12 5v9M12 18.6v.2"/></svg>',
   };
 
   /** Wraps every word of an element in a span.w, keeping the <em> marks. */
@@ -85,7 +94,12 @@
     tl.set(path, { opacity: 1 }, t);
     tl.to(path, { strokeDashoffset: 0, duration: dur || 0.6, ease: "power2.inOut" }, t);
   }
+  // The line above a scene. In the plate look a drawing or a book picture is a numbered figure, and the
+  // plain scenes carry no line (the voice has already said "Additional info").
+  let FIGN = 0;
+  const addInfo = fig => LOOK === "plate" ? (fig ? "Fig. " + (++FIGN) : "") : "Additional info";
   function kicker(text, extra) {
+    if (!text) { const k = el("div", "kicker none", "<span></span><span class=\"rule\"></span>"); k.style.display = "none"; return k; }
     const k = el("div", "kicker", `<span>${esc(text)}</span>${extra ? `<span class="n">${esc(extra)}</span>` : ""}<span class="rule"></span>`);
     return k;
   }
@@ -177,7 +191,7 @@
       for (const g of good) {
         tl.to(g, { borderColor: GOOD, duration: 0.4 }, tr);
         tl.to($(".glow", g), { opacity: 1, duration: 0.5 }, tr);
-        tl.to($(".badge", g), { backgroundColor: GOOD, borderColor: GOOD, color: INK, duration: 0.35 }, tr);
+        tl.to($(".badge", g), { backgroundColor: GOOD, borderColor: GOOD, color: ON, duration: 0.35 }, tr);
         tl.fromTo(g, { scale: 1 }, { scale: 1.035, duration: 0.22, ease: "power2.out", yoyo: true, repeat: 1 }, tr);
       }
       const hs = wrong.map(r => r.offsetHeight);
@@ -215,7 +229,7 @@
 
   BUILD.figure = function (sc, s, root, inner, n) {
     root.classList.add("f");
-    const k = kicker("Additional info"); inner.append(k);
+    const k = kicker(addInfo(true)); inner.append(k);
     let title = null;
     if (sc.title) { title = el("div", "title", rich(sc.title)); inner.append(title); }
     const wrap = el("div", "fwrap"), frame = el("div", "frame"), img = el("img"), shade = el("div", "shade");
@@ -259,9 +273,9 @@
       const map = (x, y) => [(x - V.x) / V.w * FW, (y - V.y) / V.h * FH];
       const scale = () => FW / V.w;       // image pixels per unit of normalised width
       // the pointer: one glowing dot that travels from mark to mark
-      const ptr = svg("g", { opacity: 0 }), ripples = [0, 1].map(() => svg("circle", { r: 16, fill: "none", stroke: AMBER, "stroke-width": 4, opacity: 0 }));
+      const ptr = svg("g", { opacity: 0 }), ripples = [0, 1].map(() => svg("circle", { r: 16, fill: "none", stroke: MARK, "stroke-width": 4, opacity: 0 }));
       ripples.forEach(r => ptr.append(r));
-      ptr.append(svg("circle", { r: 26, fill: "rgba(255,209,102,.28)" }), svg("circle", { r: 13, fill: AMBER, stroke: "#fff", "stroke-width": 4 }));
+      ptr.append(svg("circle", { r: 26, fill: MARK, opacity: 0.28 }), svg("circle", { r: 13, fill: MARK, stroke: "#fff", "stroke-width": 4 }));
       let ptrAt = null;
       const spot = { x: 0.5, y: 0.5, r: 2, a: 0 };
       const paint = () => { const [px, py] = map(spot.x, spot.y), R = spot.r * scale(); shade.style.background = `radial-gradient(circle at ${px}px ${py}px, rgba(0,0,0,0) ${R}px, rgba(0,0,0,${spot.a}) ${R + 46}px)`; };
@@ -271,7 +285,7 @@
       let noteNow = null;
       if (sc.note) { noteNow = noteEls[0][1]; tl.fromTo(noteNow, { autoAlpha: 0, y: 16 }, { autoAlpha: 1, y: 0, duration: 0.5 }, s.start + 0.8); }
       marks.forEach((m, i) => {
-        const t = times[i], col = TONE[m.tone] || AMBER, nodes = [];
+        const t = times[i], col = TONE[m.tone] || MARK, nodes = [];
         const fresh = i === 0 || Math.abs(times[i] - times[i - 1]) > 0.05;
         if (fresh) { // older marks leave unless they asked to stay
           for (const l of live.splice(0)) if (!l.keep) tl.to(l.nodes, { autoAlpha: 0, duration: 0.35, ease: "power2.in" }, t - 0.1); else live.push(l);
@@ -449,7 +463,7 @@
 
   BUILD.draw = function (sc, s, root, inner, n) {
     root.classList.add("dr");
-    const k = kicker(sc.kicker || "Additional info"); inner.append(k);
+    const k = kicker(sc.kicker || addInfo(true)); inner.append(k);
     let title = null;
     if (sc.title) { title = el("div", "title", rich(sc.title)); inner.append(title); }
     const host = el("div", "dwrap"), notes = el("div", "notes"); inner.append(host);
@@ -474,7 +488,7 @@
   };
 
   BUILD.points = function (sc, s, root, inner, n) {
-    const k = kicker(sc.kicker || "Additional info"); inner.append(k);
+    const k = kicker(sc.kicker || addInfo(false)); inner.append(k);
     let title = null;
     if (sc.title) { title = el("div", "title", rich(sc.title)); inner.append(title); }
     const list = el("div", "plist");
@@ -500,13 +514,13 @@
   };
 
   BUILD.chain = function (sc, s, root, inner, n) {
-    const k = kicker(sc.kicker || "Additional info"); inner.append(k);
+    const k = kicker(sc.kicker || addInfo(false)); inner.append(k);
     let title = null;
     if (sc.title) { title = el("div", "title", rich(sc.title)); inner.append(title); }
     const box = el("div", "chain"), nodes = [], links = [];
     sc.steps.forEach((st, i) => {
       st = typeof st === "string" ? { text: st } : st;
-      if (i) { const l = el("div", "link", '<svg viewBox="0 0 40 64" fill="none" stroke="rgba(255,255,255,.6)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 3V56"/><path d="M8 44L20 58L32 44"/></svg>'); box.append(l); links.push(l); }
+      if (i) { const l = el("div", "link", '<svg viewBox="0 0 40 64" fill="none" stroke="rgba(' + FG + ',.6)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 3V56"/><path d="M8 44L20 58L32 44"/></svg>'); box.append(l); links.push(l); }
       const e = el("div", "node" + (st.tone ? " " + st.tone : ""), `<div class="ntext">${rich(st.text)}</div>${st.sub ? `<div class="nsub">${rich(st.sub)}</div>` : ""}`);
       box.append(e); nodes.push([st, e]);
     });
@@ -524,7 +538,7 @@
   };
 
   BUILD.compare = function (sc, s, root, inner, n) {
-    const k = kicker(sc.kicker || "Additional info"); inner.append(k);
+    const k = kicker(sc.kicker || addInfo(false)); inner.append(k);
     let title = null;
     if (sc.title) { title = el("div", "title", rich(sc.title)); inner.append(title); }
     const box = el("div", "cmp"), sides = [];
@@ -567,7 +581,7 @@
         const t = Math.max(when(s, it, i, items.length, `scene ${n} item ${i + 1}`), s.start + 0.45 + i * 0.15);
         tl.fromTo(e, { autoAlpha: 0, y: 40 }, { autoAlpha: 1, y: 0, duration: 0.55 }, t);
         tl.from($(".wwhy", e), { autoAlpha: 0, y: 14, duration: 0.5 }, t + 0.45);
-        tl.to($(".wopt", e), { color: "rgba(255,255,255,.45)", duration: 0.4 }, t + 0.4);
+        tl.to($(".wopt", e), { color: "rgba(" + FG + ",.45)", duration: 0.4 }, t + 0.4);
       });
       KEYS.push({ t: s.end - 0.45, label: "why not" });
     };
@@ -575,7 +589,7 @@
 
   BUILD.number = function (sc, s, root, inner, n) {
     root.classList.add("n");
-    const k = kicker(sc.kicker || "Additional info"); inner.append(k);
+    const k = kicker(sc.kicker || addInfo(false)); inner.append(k);
     let title = null;
     if (sc.title) { title = el("div", "title", rich(sc.title)); inner.append(title); }
     const big = el("div", "big-n", `${sc.prefix ? `<span class="pre">${esc(sc.prefix)}</span>` : ""}<span class="val">${esc(sc.value)}</span>${sc.unit ? `<span class="unit">${esc(sc.unit)}</span>` : ""}`);
@@ -598,7 +612,7 @@
   };
 
   BUILD.table = function (sc, s, root, inner, n) {
-    const k = kicker(sc.kicker || "Additional info"); inner.append(k);
+    const k = kicker(sc.kicker || addInfo(false)); inner.append(k);
     let title = null;
     if (sc.title) { title = el("div", "title", rich(sc.title)); inner.append(title); }
     const t = el("table", "tbl");
@@ -617,7 +631,7 @@
         tl.fromTo(tr, { autoAlpha: 0, x: -40 }, { autoAlpha: 1, x: 0, duration: 0.55 }, tt);
         if (r.hi) {
           const c = cueTime(s, r.hiCue, "table"), th = (c != null ? c : tt + 0.8);
-          tl.to(tr.cells, { backgroundColor: "rgba(255,209,102,.14)", borderColor: "rgba(255,209,102,.65)", duration: 0.5 }, th);
+          tl.to(tr.cells, { backgroundColor: "rgba(" + AMBER_C + (LOOK ? ",.3)" : ",.14)"), borderColor: LOOK ? "#C98A12" : "rgba(255,209,102,.65)", duration: 0.5 }, th);
         }
       });
       KEYS.push({ t: s.end - 0.45, label: "table" });
@@ -676,7 +690,7 @@
       tl.to(cap, { autoAlpha: 0, duration: 0.1, ease: "none" }, c.t1);
       c.words.forEach((w, i) => {
         tl.to(spans[i], { color: AMBER, duration: 0.08, ease: "none" }, w.t);
-        tl.to(spans[i], { color: "rgba(255,255,255,.95)", duration: 0.14, ease: "none" }, i + 1 < c.words.length ? c.words[i + 1].t : c.t1 - 0.05);
+        tl.to(spans[i], { color: "rgba(" + FG + ",.95)", duration: 0.14, ease: "none" }, i + 1 < c.words.length ? c.words[i + 1].t : c.t1 - 0.05);
       });
     }
   }

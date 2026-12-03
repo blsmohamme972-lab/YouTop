@@ -1,0 +1,171 @@
+{
+ "id": "jh-q0226",
+ "topic": "Hypertrophic cardiomyopathy",
+ "source": "Johns Hopkins · Q46.1",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which of these is not true of the morphology of hypertrophic cardiomyopathy?",
+   "text": "Which of the following is **not true** regarding morphology of **HCM?**"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}A: the phenotype closely correlates with the genotype. {state}That is false: the same mutation gives very different hearts.",
+   "options": [
+    "The phenotype closely correlates with the genotype",
+    "Up to 20 percent of patients will have anomalies of the papillary muscles",
+    "Coronary flow reserve is reduced",
+    "CAD is present in 5 to 15 percent of patients",
+    "LAD muscular bridging is found in 15 percent"
+   ],
+   "correct": 0,
+   "statement": "In HCM the phenotype does **not** closely follow the genotype."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "One mutation, two hearts",
+   "say": "{same}Two brothers carry exactly the same mutation. {a}In one, the septum grows massively thick. {b}In the other, the heart looks almost normal. {so}The gene does not predict the heart, so every carrier is followed with echocardiography.",
+   "svg": "<svg viewBox=\"40 60 820 750\" xmlns=\"http://www.w3.org/2000/svg\">\n  <path d=\"M354.0 112 L354.0 148\" stroke=\"rgba(255,255,255,.45)\" stroke-width=\"3\"/><path d=\"M402.0 112 L402.0 148\" stroke=\"rgba(255,255,255,.45)\" stroke-width=\"3\"/><path d=\"M450.0 112 L450.0 148\" stroke=\"rgba(255,255,255,.45)\" stroke-width=\"3\"/><path d=\"M498.0 112 L498.0 148\" stroke=\"rgba(255,255,255,.45)\" stroke-width=\"3\"/><path d=\"M546.0 112 L546.0 148\" stroke=\"rgba(255,255,255,.45)\" stroke-width=\"3\"/><path d=\"M330 130 Q354.0 86 378 130 Q402.0 174 426 130 Q450.0 86 474 130 Q498.0 174 522 130 Q546.0 86 570 130\" fill=\"none\" stroke=\"#7DD3FC\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M330 130 Q354.0 174 378 130 Q402.0 86 426 130 Q450.0 174 474 130 Q498.0 86 522 130 Q546.0 174 570 130\" fill=\"none\" stroke=\"#E5EAF0\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n  <circle id=\"mut\" cx=\"450\" cy=\"130\" r=\"13\" fill=\"#F87171\" stroke=\"#0C0B0A\" stroke-width=\"3\"/>\n  <g id=\"l-gene\"><text class=\"bad\" x=\"600\" y=\"140\">One mutation</text></g>\n  <path id=\"la\" d=\"M400 172 C340 240 280 270 250 318\" fill=\"none\" stroke=\"rgba(255,255,255,.5)\" stroke-width=\"3\" stroke-dasharray=\"4 9\" stroke-linecap=\"round\"/>\n  <path id=\"lb\" d=\"M500 172 C560 240 620 270 650 318\" fill=\"none\" stroke=\"rgba(255,255,255,.5)\" stroke-width=\"3\" stroke-dasharray=\"4 9\" stroke-linecap=\"round\"/>\n  <g id=\"ha\">\n    <path d=\"M154 390 C60 400 60 520 154 530\" fill=\"none\" stroke=\"#6E2A2A\" stroke-width=\"16\" stroke-linecap=\"round\"/>\n    <circle class=\"out\" cx=\"250\" cy=\"460\" r=\"112\" fill=\"#9B3D3A\" stroke=\"#D98272\" stroke-width=\"4\"/>\n    <ellipse class=\"cav\" cx=\"250\" cy=\"460\" rx=\"80\" ry=\"80\" fill=\"#2B0E11\"/>\n    <text class=\"mono lvt\" x=\"250\" y=\"469\" text-anchor=\"middle\">LV</text></g>\n  <g id=\"hb\">\n    <path d=\"M554 390 C460 400 460 520 554 530\" fill=\"none\" stroke=\"#6E2A2A\" stroke-width=\"16\" stroke-linecap=\"round\"/>\n    <circle class=\"out\" cx=\"650\" cy=\"460\" r=\"112\" fill=\"#9B3D3A\" stroke=\"#D98272\" stroke-width=\"4\"/>\n    <ellipse class=\"cav\" cx=\"650\" cy=\"460\" rx=\"80\" ry=\"80\" fill=\"#2B0E11\"/>\n    <text class=\"mono lvt\" x=\"650\" y=\"469\" text-anchor=\"middle\">LV</text></g>\n  <text class=\"mono\" x=\"250\" y=\"620\" text-anchor=\"middle\">BROTHER A</text>\n  <text class=\"mono\" x=\"650\" y=\"620\" text-anchor=\"middle\">BROTHER B</text>\n  <text class=\"s\" x=\"96\" y=\"470\" text-anchor=\"middle\" style=\"font-size:22px\">septum</text>\n  <g id=\"t-a\"><text class=\"bad\" x=\"250\" y=\"668\" text-anchor=\"middle\">Massive</text><text class=\"bad\" x=\"250\" y=\"704\" text-anchor=\"middle\">hypertrophy</text></g>\n  <g id=\"t-b\"><text class=\"good\" x=\"650\" y=\"668\" text-anchor=\"middle\">Almost</text><text class=\"good\" x=\"650\" y=\"704\" text-anchor=\"middle\">normal</text></g>\n  <g id=\"t-so\"><text class=\"big hl\" x=\"450\" y=\"786\" text-anchor=\"middle\">Genotype does not predict phenotype</text></g>\n</svg>\n",
+   "hidden": [],
+   "steps": [
+    {
+     "cue": "same",
+     "do": "pulse",
+     "target": "#mut",
+     "times": 2,
+     "scale": 1.4,
+     "note": "Two brothers carry exactly the same mutation."
+    },
+    {
+     "do": "show",
+     "target": "#l-gene"
+    },
+    {
+     "do": "draw",
+     "target": "#la, #lb",
+     "dur": 0.9,
+     "at": 0.5
+    },
+    {
+     "cue": "a",
+     "do": "to",
+     "target": "#ha .cav",
+     "dur": 1.8,
+     "note": "In one, the septum grows massively thick.",
+     "to": {
+      "attr": {
+       "rx": 30,
+       "ry": 56,
+       "cx": 286
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#ha .out",
+     "dur": 1.8,
+     "to": {
+      "attr": {
+       "r": 124
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#ha .lvt",
+     "dur": 1.8,
+     "to": {
+      "attr": {
+       "x": 286
+      },
+      "opacity": 0.9
+     }
+    },
+    {
+     "do": "show",
+     "target": "#t-a",
+     "at": 1.0
+    },
+    {
+     "cue": "b",
+     "do": "to",
+     "target": "#hb .cav",
+     "dur": 1.2,
+     "note": "In the other, the heart looks almost normal.",
+     "to": {
+      "attr": {
+       "rx": 74,
+       "ry": 74
+      }
+     }
+    },
+    {
+     "do": "show",
+     "target": "#t-b",
+     "at": 0.6
+    },
+    {
+     "cue": "so",
+     "do": "show",
+     "target": "#t-so",
+     "pop": true,
+     "note": "So every carrier of the mutation is followed with echocardiography."
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "say": "The other statements are true. {p}Papillary muscle anomalies in up to 20 percent. {f}A reduced coronary flow reserve. {c}Coronary disease in 5 to 15 percent, {b}and a muscular bridge over the LAD in 15.",
+   "title": "The true statements",
+   "head": [
+    "Finding in HCM",
+    "How often"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "Papillary muscle anomalies",
+      "Up to 20%"
+     ],
+     "cue": "p"
+    },
+    {
+     "cells": [
+      "Reduced coronary flow reserve",
+      "Usual"
+     ],
+     "cue": "f"
+    },
+    {
+     "cells": [
+      "Coronary artery disease",
+      "5 to 15%"
+     ],
+     "cue": "c"
+    },
+    {
+     "cells": [
+      "Muscular bridge over the LAD",
+      "About 15%"
+     ],
+     "cue": "b"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}One mutation, many faces. {answer}In hypertrophic cardiomyopathy the phenotype does not closely follow the genotype.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "One mutation, **many faces:** screen every carrier with echo"
+    }
+   ],
+   "answer": "A · Phenotype does **not** closely correlate with genotype"
+  }
+ ]
+}

@@ -1,0 +1,159 @@
+{
+ "id": "jh-q0260",
+ "topic": "Surgical ventricular restoration",
+ "source": "Johns Hopkins · Q52.5",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Physiologic changes after surgical ventricular restoration include which of the following?",
+   "text": "**Physiologic changes** following **SVR** include which of the following?"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}A. {state}Both the end-systolic and the end-diastolic volume of the left ventricle decrease.",
+   "options": [
+    "Decrease in both LV end-systolic and end-diastolic volumes",
+    "No change in LV ejection fraction",
+    "Increase in plasma norepinephrine",
+    "Reduced LV torsional mechanics",
+    "Reduced peak filling rates"
+   ],
+   "correct": 0,
+   "statement": "After restoration, **end-systolic and end-diastolic volumes both decrease.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "The loop moves left",
+   "say": "{n}Follow one heartbeat as a loop of pressure against volume. Before surgery the ventricle is large, so the loop sits far to the right. {s}Restoration takes the scar out of the cavity, and the whole loop shifts left: both volumes fall. {ef}End-systolic volume falls the most, so the ejection fraction rises.",
+   "svg": "<svg viewBox=\"0 0 900 860\" xmlns=\"http://www.w3.org/2000/svg\">\n  <text class=\"mono\" x=\"450\" y=\"70\" text-anchor=\"middle\">LEFT VENTRICLE: PRESSURE AND VOLUME IN ONE BEAT</text>\n  <path class=\"axis\" d=\"M140 150 L140 720 L850 720\"/>\n  <text class=\"s\" x=\"140\" y=\"130\" text-anchor=\"middle\">pressure</text><text class=\"s\" x=\"850\" y=\"816\" text-anchor=\"end\">volume</text>\n  <path id=\"ghost\" class=\"guide\" fill=\"none\" d=\"M812 663 L812 416 Q700 234 588 321 L588 690 Q700 701 812 663 Z\"/>\n  <path id=\"lp\" class=\"sysC\" style=\"fill-opacity:.45\" d=\"M812 663 L812 416 Q700 234 588 321 L588 690 Q700 701 812 663 Z\"/>\n  <g id=\"gE\"><path class=\"guide\" d=\"M812 674 L812 720\"/><circle class=\"dot\" cx=\"812\" cy=\"720\" r=\"7\"/><text x=\"812\" y=\"772\" text-anchor=\"middle\">EDV</text></g><g id=\"gS\"><path class=\"guide\" d=\"M588 674 L588 720\"/><circle class=\"dot\" cx=\"588\" cy=\"720\" r=\"7\"/><text x=\"588\" y=\"772\" text-anchor=\"middle\">ESV</text></g>\n  <text id=\"l-b\" x=\"700\" y=\"205\" text-anchor=\"middle\">EF about 30%</text>\n  <text id=\"l-a\" class=\"good big\" x=\"436\" y=\"205\" text-anchor=\"middle\">EF about 40%</text>\n  <text id=\"l-g\" class=\"s\" x=\"720\" y=\"540\" text-anchor=\"middle\">before</text>\n</svg>\n",
+   "hidden": [],
+   "steps": [
+    {
+     "cue": "n",
+     "do": "show",
+     "target": "#lp",
+     "note": "Before: a dilated ventricle, large volumes."
+    },
+    {
+     "do": "flow",
+     "path": "#lp",
+     "at": 0.4,
+     "until": "s",
+     "count": 1,
+     "dur": 2.4,
+     "color": "#25282D",
+     "r": 9
+    },
+    {
+     "do": "show",
+     "target": "#gE",
+     "at": 1.0
+    },
+    {
+     "do": "show",
+     "target": "#gS",
+     "at": 1.3
+    },
+    {
+     "do": "show",
+     "target": "#l-b",
+     "at": 1.8
+    },
+    {
+     "cue": "s",
+     "do": "show",
+     "target": "#ghost",
+     "dur": 0.3
+    },
+    {
+     "do": "show",
+     "target": "#l-g",
+     "dur": 0.3
+    },
+    {
+     "do": "hide",
+     "target": "#l-b",
+     "dur": 0.3
+    },
+    {
+     "do": "to",
+     "target": "#lp",
+     "dur": 1.8,
+     "ease": "power2.inOut",
+     "note": "After: end-diastolic and end-systolic volume both smaller.",
+     "to": {
+      "attr": {
+       "d": "M540 663 L540 416 Q436 234 332 321 L332 690 Q436 701 540 663 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#gE",
+     "dur": 1.8,
+     "ease": "power2.inOut",
+     "to": {
+      "x": -272.0
+     }
+    },
+    {
+     "do": "to",
+     "target": "#gS",
+     "dur": 1.8,
+     "ease": "power2.inOut",
+     "to": {
+      "x": -256.0
+     }
+    },
+    {
+     "cue": "ef",
+     "do": "show",
+     "target": "#l-a",
+     "note": "Ejection fraction rises by about 10 points."
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{b}So the ejection fraction does change: it rises. {c}As heart failure eases, plasma norepinephrine falls. {d}Torsion improves with the restored shape, {e}and the ventricle fills faster, not slower.",
+   "items": [
+    {
+     "cue": "b",
+     "option": 1,
+     "why": "Ejection fraction **rises**"
+    },
+    {
+     "cue": "c",
+     "option": 2,
+     "why": "Norepinephrine **falls**"
+    },
+    {
+     "cue": "d",
+     "option": 3,
+     "why": "Torsion **improves**"
+    },
+    {
+     "cue": "e",
+     "option": 4,
+     "why": "Peak filling rate **improves**"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}A smaller, better shaped ventricle works better in every measure. {answer}End-systolic and end-diastolic volumes both decrease.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Volumes down, **ejection fraction up,** neurohormones down"
+    }
+   ],
+   "answer": "A · **Both volumes decrease**"
+  }
+ ],
+ "look": "plate"
+}

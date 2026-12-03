@@ -1,0 +1,202 @@
+{
+ "id": "jh-q0236",
+ "topic": "Cardiac tumours",
+ "source": "Johns Hopkins · Q48.1",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. The primary treatment of which of these tumours does not involve surgical excision?",
+   "text": "The primary treatment of which of the following tumors does **not** involve **surgical excision?**"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}C: rhabdomyoma. {state}Rhabdomyomas regress on their own, so they are observed.",
+   "options": [
+    "Myxoma",
+    "Papillary fibroelastoma",
+    "Rhabdomyoma",
+    "Liposarcoma",
+    "Rhabdomyosarcoma"
+   ],
+   "correct": 2,
+   "statement": "**Rhabdomyoma** is observed, not excised: most regress in early childhood."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "A tumour that goes away",
+   "say": "{many}Rhabdomyomas are the commonest heart tumours of infancy: several nodules, buried in the ventricular walls and the septum. {ts}Most of these children have tuberous sclerosis. {shrink}Left alone, the tumours shrink during the first years of life, {gone}and most disappear. {op}Surgery is kept for the few that obstruct flow or cause dangerous arrhythmias.",
+   "svg": "<svg viewBox=\"60 90 800 780\" xmlns=\"http://www.w3.org/2000/svg\">\n  <path class=\"muscle\" d=\"M170 140 C100 220 96 420 190 590 C262 706 372 770 398 780 C470 762 590 690 630 530 C664 380 610 210 520 158 C430 110 260 104 170 140 Z\"/>\n  <ellipse cx=\"250\" cy=\"262\" rx=\"88\" ry=\"80\" class=\"cavity\"/><ellipse cx=\"482\" cy=\"252\" rx=\"92\" ry=\"76\" class=\"cavity\"/>\n  <path class=\"cavity\" d=\"M196 396 C200 500 280 640 372 716 C366 600 364 480 362 396 Z\"/>\n  <path class=\"cavity\" d=\"M424 396 C424 500 428 620 424 716 C500 676 574 556 584 396 Z\"/>\n  <text class=\"mono\" x=\"250\" y=\"270\" text-anchor=\"middle\">RA</text><text class=\"mono\" x=\"482\" y=\"260\" text-anchor=\"middle\">LA</text>\n  <text class=\"mono\" x=\"278\" y=\"470\" text-anchor=\"middle\">RV</text><text class=\"mono\" x=\"500\" y=\"470\" text-anchor=\"middle\">LV</text>\n  <circle class=\"nod\" cx=\"393\" cy=\"520\" r=\"36\" fill=\"#F3E9D2\" stroke=\"#FFFFFF\" stroke-width=\"3\"/><circle class=\"nod\" cx=\"592\" cy=\"474\" r=\"30\" fill=\"#F3E9D2\" stroke=\"#FFFFFF\" stroke-width=\"3\"/><circle class=\"nod\" cx=\"196\" cy=\"500\" r=\"26\" fill=\"#F3E9D2\" stroke=\"#FFFFFF\" stroke-width=\"3\"/><circle class=\"nod\" cx=\"452\" cy=\"706\" r=\"24\" fill=\"#F3E9D2\" stroke=\"#FFFFFF\" stroke-width=\"3\"/><circle class=\"nod\" cx=\"300\" cy=\"610\" r=\"22\" fill=\"#F3E9D2\" stroke=\"#FFFFFF\" stroke-width=\"3\"/>\n  <g id=\"l-rh\"><text class=\"hl\" x=\"700\" y=\"330\">Several</text><text class=\"hl\" x=\"700\" y=\"366\">nodules</text><text class=\"s\" x=\"700\" y=\"400\" style=\"font-size:24px\">in the walls</text><path class=\"lead hl\" d=\"M694 350 L624 462\"/></g>\n  <g id=\"l-ts\"><rect class=\"panel\" x=\"672\" y=\"470\" width=\"180\" height=\"98\" rx=\"16\"/><text class=\"sky\" x=\"762\" y=\"512\" text-anchor=\"middle\" style=\"font-size:28px\">Tuberous</text><text class=\"sky\" x=\"762\" y=\"546\" text-anchor=\"middle\" style=\"font-size:28px\">sclerosis</text></g>\n  <!-- the years -->\n  <path class=\"axis\" d=\"M150 826 L770 826\"/>\n  <g class=\"thin\"><path d=\"M150 816 L150 836\"/><path d=\"M400 816 L400 836\"/><path d=\"M770 816 L770 836\"/></g>\n  <text class=\"s\" x=\"150\" y=\"866\" text-anchor=\"middle\" style=\"font-size:24px\">birth</text><text class=\"s\" x=\"400\" y=\"866\" text-anchor=\"middle\" style=\"font-size:24px\">1 year</text><text class=\"s\" x=\"770\" y=\"866\" text-anchor=\"middle\" style=\"font-size:24px\">4 years</text>\n  <circle id=\"age\" cx=\"150\" cy=\"826\" r=\"13\" fill=\"#FFD166\"/>\n  <g id=\"l-gone\"><text class=\"good\" x=\"700\" y=\"330\">They</text><text class=\"good\" x=\"700\" y=\"366\">regress</text></g>\n</svg>\n",
+   "hidden": [],
+   "steps": [
+    {
+     "cue": "many",
+     "do": "show",
+     "target": ".nod",
+     "pop": true,
+     "stagger": 0.15,
+     "note": "The commonest heart tumour of infancy: several nodules in the walls."
+    },
+    {
+     "do": "show",
+     "target": "#l-rh",
+     "at": 0.6
+    },
+    {
+     "cue": "ts",
+     "do": "show",
+     "target": "#l-ts",
+     "pop": true,
+     "note": "Most of these children have tuberous sclerosis."
+    },
+    {
+     "cue": "shrink",
+     "do": "to",
+     "target": "#age",
+     "dur": 1.8,
+     "ease": "none",
+     "note": "Left alone, they shrink in the first years of life.",
+     "to": {
+      "attr": {
+       "cx": 400
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": ".nod",
+     "dur": 1.8,
+     "to": {
+      "scale": 0.55,
+      "transformOrigin": "50% 50%"
+     }
+    },
+    {
+     "do": "hide",
+     "target": "#l-rh",
+     "dur": 0.3
+    },
+    {
+     "cue": "gone",
+     "do": "to",
+     "target": "#age",
+     "dur": 1.6,
+     "ease": "none",
+     "note": "Most disappear.",
+     "to": {
+      "attr": {
+       "cx": 770
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": ".nod",
+     "dur": 1.6,
+     "to": {
+      "scale": 0,
+      "opacity": 0,
+      "transformOrigin": "50% 50%"
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-gone",
+     "at": 0.9
+    },
+    {
+     "cue": "op",
+     "do": "pulse",
+     "target": "#l-gone",
+     "times": 1,
+     "scale": 1.04,
+     "note": "Surgery only for obstruction, or arrhythmia that cannot be controlled."
+    }
+   ]
+  },
+  {
+   "type": "figure",
+   "say": "{a}On echo they are bright masses, {b}here in both ventricles.",
+   "title": "On echo",
+   "image": "lib:images/mavroudis-pediatric/fig-40.3.jpg",
+   "cite": "Mavroudis, Pediatric Cardiac Surgery, Fig. 40.3",
+   "marks": [
+    {
+     "cue": "a",
+     "kind": "ring",
+     "x": 0.63,
+     "y": 0.42,
+     "r": 0.055,
+     "label": "Rhabdomyoma",
+     "tone": "hl",
+     "side": "top",
+     "keep": true
+    },
+    {
+     "cue": "b",
+     "kind": "ring",
+     "x": 0.59,
+     "y": 0.635,
+     "r": 0.06,
+     "label": "Another, in the left ventricle",
+     "tone": "hl",
+     "side": "bottom"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "say": "{m}A myxoma is excised promptly. {p}So is a papillary fibroelastoma, because it embolises. {s}Sarcomas are resected when possible. {r}Only the rhabdomyoma is watched.",
+   "title": "The other tumours",
+   "head": [
+    "Tumour",
+    "Treatment"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "Myxoma",
+      "Prompt excision"
+     ],
+     "cue": "m"
+    },
+    {
+     "cells": [
+      "Papillary fibroelastoma",
+      "Excision: it embolises"
+     ],
+     "cue": "p"
+    },
+    {
+     "cells": [
+      "Sarcomas",
+      "Resection when possible"
+     ],
+     "cue": "s"
+    },
+    {
+     "cells": [
+      "Rhabdomyoma",
+      "Observation: it regresses"
+     ],
+     "cue": "r",
+     "hi": true
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Multiple tumours in an infant with tuberous sclerosis: wait, they regress. {answer}Rhabdomyoma is not treated by excision.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Multiple tumours, an infant, **tuberous sclerosis:** wait"
+    }
+   ],
+   "answer": "C · **Rhabdomyoma**"
+  }
+ ]
+}

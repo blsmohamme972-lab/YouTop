@@ -1,0 +1,241 @@
+{
+ "id": "jh-q0279",
+ "topic": "Intraoperative echocardiography",
+ "source": "Johns Hopkins · Q56.4",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which of the following is an echocardiographic finding of severe aortic regurgitation?",
+   "text": "Which is an echocardiographic finding of **severe aortic regurgitation?**"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}A. {state}A left ventricular end-systolic dimension greater than 50 millimetres.",
+   "options": [
+    "LV end-systolic dimension >50 mm",
+    "Pressure half-time <300 ms",
+    "Vena contracta >4 mm",
+    "Systolic flow reversal in thoracic aorta",
+    "Proximal regurgitant color jet/LVOT diameter >50 percent"
+   ],
+   "correct": 0,
+   "statement": "**LV end-systolic dimension over 50 mm** marks severe aortic regurgitation."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "How small can it squeeze?",
+   "say": "{n}A healthy ventricle squeezes down to about 30 millimetres at the end of systole. {v}With a leaking aortic valve, it must take the leak back in with every beat, and it dilates. {s}When it can no longer squeeze below 50 millimetres, the muscle is starting to fail. {o}That is a reason to operate, even with no symptoms.",
+   "svg": "<svg viewBox=\"180 130 640 730\" xmlns=\"http://www.w3.org/2000/svg\">\n  <g id=\"lvg\"><defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><ellipse cx=\"470\" cy=\"730\" rx=\"330\" ry=\"24\" fill=\"#25282D\" opacity=\".16\" filter=\"url(#soft)\"/><g id=\"lvw\"><path class=\"muscle\" d=\"M750 450 C750 312 638 200 500 200 C362 200 250 312 250 450 C250 588 362 700 500 700 C638 700 750 588 750 450 Z\"/><path d=\"M750 450 C750 312 638 200 500 200 C362 200 250 312 250 450 C250 588 362 700 500 700 C638 700 750 588 750 450 Z\" fill=\"url(#hatch)\" stroke=\"none\" opacity=\".55\"/><mask id=\"k1\"><path d=\"M750 450 C750 312 638 200 500 200 C362 200 250 312 250 450 C250 588 362 700 500 700 C638 700 750 588 750 450 Z\" fill=\"#fff\"/><path d=\"M750 450 C750 312 638 200 500 200 C362 200 250 312 250 450 C250 588 362 700 500 700 C638 700 750 588 750 450 Z\" fill=\"#000\" transform=\"translate(-9 -11)\"/></mask><path class=\"shade\" d=\"M750 450 C750 312 638 200 500 200 C362 200 250 312 250 450 C250 588 362 700 500 700 C638 700 750 588 750 450 Z\" mask=\"url(#k1)\"/></g><path id=\"cav\" d=\"M610 450 C610 389 561 340 500 340 C439 340 390 389 390 450 C390 511 439 560 500 560 C561 560 610 511 610 450 Z\" fill=\"#F7DAD3\" stroke=\"#A9574A\" stroke-width=\"2.5\"/></g>\n  <path id=\"lim\" class=\"guide\" d=\"M390.0 170 L390.0 730 M610.0 170 L610.0 730\"/>\n  <text id=\"l-lim\" class=\"s\" x=\"500\" y=\"156\" text-anchor=\"middle\">50 mm</text>\n  <line id=\"cal\" stroke=\"#25282D\" stroke-width=\"5\" stroke-linecap=\"round\" x1=\"390.0\" y1=\"450\" x2=\"610.0\" y2=\"450\"/>\n  <text id=\"v1\" class=\"good big\" x=\"500\" y=\"792\" text-anchor=\"middle\">End-systole: 30 mm</text>\n  <text id=\"v2\" class=\"big\" x=\"500\" y=\"792\" text-anchor=\"middle\">Volume overload: it dilates</text>\n  <text id=\"v3\" class=\"bad big\" x=\"500\" y=\"792\" text-anchor=\"middle\">End-systole: 55 mm</text>\n  <text id=\"v4\" class=\"bad\" x=\"500\" y=\"840\" text-anchor=\"middle\">operate, even without symptoms</text>\n</svg>\n",
+   "hidden": [],
+   "steps": [
+    {
+     "do": "to",
+     "target": "#lvg",
+     "dur": 0.01,
+     "to": {
+      "scale": 0.8,
+      "svgOrigin": "500 450"
+     }
+    },
+    {
+     "cue": "n",
+     "do": "to",
+     "target": "#cav",
+     "dur": 0.9,
+     "ease": "power2.inOut",
+     "note": "Normal: the cavity empties well in systole.",
+     "to": {
+      "attr": {
+       "d": "M566 450 C566 414 536 384 500 384 C464 384 434 414 434 450 C434 486 464 516 500 516 C536 516 566 486 566 450 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#cal",
+     "dur": 0.9,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "x1": 434.0,
+       "x2": 566.0
+      }
+     }
+    },
+    {
+     "do": "show",
+     "target": "#v1",
+     "at": 0.5
+    },
+    {
+     "cue": "v",
+     "do": "hide",
+     "target": "#v1",
+     "dur": 0.3
+    },
+    {
+     "do": "to",
+     "target": "#lvg",
+     "dur": 1.4,
+     "ease": "power2.inOut",
+     "to": {
+      "scale": 1.0,
+      "transformOrigin": "50% 50%",
+      "svgOrigin": "500 450"
+     }
+    },
+    {
+     "do": "to",
+     "target": "#cav",
+     "dur": 1.4,
+     "ease": "power2.inOut",
+     "note": "Chronic aortic regurgitation: a volume-loaded, dilated ventricle.",
+     "to": {
+      "attr": {
+       "d": "M654 450 C654 365 585 296 500 296 C415 296 346 365 346 450 C346 535 415 604 500 604 C585 604 654 535 654 450 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#cal",
+     "dur": 1.4,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "x1": 346.0,
+       "x2": 654.0
+      }
+     }
+    },
+    {
+     "do": "show",
+     "target": "#v2",
+     "at": 0.5
+    },
+    {
+     "do": "show",
+     "target": "#lim",
+     "at": 1.0
+    },
+    {
+     "do": "show",
+     "target": "#l-lim",
+     "at": 1.0
+    },
+    {
+     "cue": "s",
+     "do": "hide",
+     "target": "#v2",
+     "dur": 0.3
+    },
+    {
+     "do": "to",
+     "target": "#cav",
+     "dur": 1.0,
+     "ease": "power2.inOut",
+     "note": "End-systolic dimension over 50 mm (or 25 mm/m2).",
+     "to": {
+      "attr": {
+       "d": "M621 450 C621 383 567 329 500 329 C433 329 379 383 379 450 C379 517 433 571 500 571 C567 571 621 517 621 450 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#cal",
+     "dur": 1.0,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "x1": 379.0,
+       "x2": 621.0
+      }
+     }
+    },
+    {
+     "do": "show",
+     "target": "#v3",
+     "at": 0.7
+    },
+    {
+     "do": "to",
+     "target": "#cal",
+     "at": 0.9,
+     "dur": 0.3,
+     "to": {
+      "stroke": "#E8472A"
+     }
+    },
+    {
+     "cue": "o",
+     "do": "show",
+     "target": "#v4",
+     "note": "An indication for valve surgery in the asymptomatic patient."
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "say": "{a}Pressure half-time under 200 milliseconds, not 300. {b}Vena contracta over 6 millimetres. {c}A jet at least 65 percent of the outflow tract. {d}And the flow reversal in the aorta is holodiastolic, not systolic.",
+   "title": "The other thresholds, corrected",
+   "head": [
+    "Sign",
+    "Severe when"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "LV end-systolic dimension",
+      "{-Over 50 mm-}"
+     ],
+     "hi": true
+    },
+    {
+     "cells": [
+      "Pressure half-time",
+      "Under 200 ms"
+     ],
+     "cue": "a"
+    },
+    {
+     "cells": [
+      "Vena contracta",
+      "Over 6 mm"
+     ],
+     "cue": "b"
+    },
+    {
+     "cells": [
+      "Jet width / LVOT",
+      "65 percent or more"
+     ],
+     "cue": "c"
+    },
+    {
+     "cells": [
+      "Aortic flow reversal",
+      "Holodiastolic"
+     ],
+     "cue": "d"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}A ventricle that cannot empty is running out of reserve. {answer}An end-systolic dimension over 50 millimetres.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Cannot empty: **running out of reserve**"
+    }
+   ],
+   "answer": "A · **LV end-systolic dimension over 50 mm**"
+  }
+ ],
+ "look": "plate"
+}

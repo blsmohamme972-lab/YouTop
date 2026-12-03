@@ -1,0 +1,155 @@
+{
+ "id": "jh-q0244",
+ "topic": "Heart transplant rejection",
+ "source": "Johns Hopkins · Q49.4",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. A heart transplant biopsy is graded mild, 1 R, with no antibody-mediated rejection. What is the most appropriate therapy?",
+   "text": "Heart transplant biopsy: **mild (1R),** with **no antibody-mediated rejection (AMR0).**",
+   "ask": "What is the most appropriate therapy?"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}A: no treatment. {state}Mild cellular rejection, grade 1 R, usually settles by itself.",
+   "options": [
+    "No treatment",
+    "Two-week course of ATGAM",
+    "Intravenous corticosteroid pulse",
+    "IVIg with or without rituximab",
+    "Basiliximab (anti-CD25 antibody) treatment"
+   ],
+   "correct": 0,
+   "statement": "Grade **1R** without antibody-mediated rejection needs **no treatment,** only surveillance."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "How much is too much",
+   "say": "{n}The biopsy is graded by the lymphocytes among the heart muscle cells. {g1}Grade 1 R: a light infiltrate, with at most one focus of myocyte damage. {ok}It settles by itself, so it is only watched, with surveillance biopsies. {g2}Two or more foci of damage make grade 2 R. {rx}That is treated with a steroid pulse.",
+   "svg": "<svg viewBox=\"0 0 900 880\" xmlns=\"http://www.w3.org/2000/svg\">\n  <text class=\"mono\" x=\"450\" y=\"70\" text-anchor=\"middle\">ENDOMYOCARDIAL BIOPSY</text>\n  <g id=\"m00\" class=\"myo\"><rect class=\"muscle\" x=\"22\" y=\"120\" width=\"140\" height=\"72\" rx=\"36\"/><ellipse cx=\"92\" cy=\"156\" rx=\"17\" ry=\"10\" fill=\"#A9574A\"/></g><g id=\"m01\" class=\"myo\"><rect class=\"muscle\" x=\"178\" y=\"120\" width=\"140\" height=\"72\" rx=\"36\"/><ellipse cx=\"248\" cy=\"156\" rx=\"17\" ry=\"10\" fill=\"#A9574A\"/></g><g id=\"m02\" class=\"myo\"><rect class=\"muscle\" x=\"334\" y=\"120\" width=\"140\" height=\"72\" rx=\"36\"/><ellipse cx=\"404\" cy=\"156\" rx=\"17\" ry=\"10\" fill=\"#A9574A\"/></g><g id=\"m03\" class=\"myo\"><rect class=\"muscle\" x=\"490\" y=\"120\" width=\"140\" height=\"72\" rx=\"36\"/><ellipse cx=\"560\" cy=\"156\" rx=\"17\" ry=\"10\" fill=\"#A9574A\"/></g><g id=\"m04\" class=\"myo\"><rect class=\"muscle\" x=\"646\" y=\"120\" width=\"140\" height=\"72\" rx=\"36\"/><ellipse cx=\"716\" cy=\"156\" rx=\"17\" ry=\"10\" fill=\"#A9574A\"/></g><g id=\"m10\" class=\"myo\"><rect class=\"muscle\" x=\"100\" y=\"208\" width=\"140\" height=\"72\" rx=\"36\"/><ellipse cx=\"170\" cy=\"244\" rx=\"17\" ry=\"10\" fill=\"#A9574A\"/></g><g id=\"m11\" class=\"myo\"><rect class=\"muscle\" x=\"256\" y=\"208\" width=\"140\" height=\"72\" rx=\"36\"/><ellipse cx=\"326\" cy=\"244\" rx=\"17\" ry=\"10\" fill=\"#A9574A\"/></g><g id=\"m12\" class=\"myo\"><rect class=\"muscle\" x=\"412\" y=\"208\" width=\"140\" height=\"72\" rx=\"36\"/><ellipse cx=\"482\" cy=\"244\" rx=\"17\" ry=\"10\" fill=\"#A9574A\"/></g><g id=\"m13\" class=\"myo\"><rect class=\"muscle\" x=\"568\" y=\"208\" width=\"140\" height=\"72\" rx=\"36\"/><ellipse cx=\"638\" cy=\"244\" rx=\"17\" ry=\"10\" fill=\"#A9574A\"/></g><g id=\"m14\" class=\"myo\"><rect class=\"muscle\" x=\"724\" y=\"208\" width=\"140\" height=\"72\" rx=\"36\"/><ellipse cx=\"794\" cy=\"244\" rx=\"17\" ry=\"10\" fill=\"#A9574A\"/></g><g id=\"m20\" class=\"myo\"><rect class=\"muscle\" x=\"22\" y=\"296\" width=\"140\" height=\"72\" rx=\"36\"/><ellipse cx=\"92\" cy=\"332\" rx=\"17\" ry=\"10\" fill=\"#A9574A\"/></g><g id=\"m21\" class=\"myo\"><rect class=\"muscle\" x=\"178\" y=\"296\" width=\"140\" height=\"72\" rx=\"36\"/><ellipse cx=\"248\" cy=\"332\" rx=\"17\" ry=\"10\" fill=\"#A9574A\"/></g><g id=\"m22\" class=\"myo\"><rect class=\"muscle\" x=\"334\" y=\"296\" width=\"140\" height=\"72\" rx=\"36\"/><ellipse cx=\"404\" cy=\"332\" rx=\"17\" ry=\"10\" fill=\"#A9574A\"/></g><g id=\"m23\" class=\"myo\"><rect class=\"muscle\" x=\"490\" y=\"296\" width=\"140\" height=\"72\" rx=\"36\"/><ellipse cx=\"560\" cy=\"332\" rx=\"17\" ry=\"10\" fill=\"#A9574A\"/></g><g id=\"m24\" class=\"myo\"><rect class=\"muscle\" x=\"646\" y=\"296\" width=\"140\" height=\"72\" rx=\"36\"/><ellipse cx=\"716\" cy=\"332\" rx=\"17\" ry=\"10\" fill=\"#A9574A\"/></g><g id=\"m30\" class=\"myo\"><rect class=\"muscle\" x=\"100\" y=\"384\" width=\"140\" height=\"72\" rx=\"36\"/><ellipse cx=\"170\" cy=\"420\" rx=\"17\" ry=\"10\" fill=\"#A9574A\"/></g><g id=\"m31\" class=\"myo\"><rect class=\"muscle\" x=\"256\" y=\"384\" width=\"140\" height=\"72\" rx=\"36\"/><ellipse cx=\"326\" cy=\"420\" rx=\"17\" ry=\"10\" fill=\"#A9574A\"/></g><g id=\"m32\" class=\"myo\"><rect class=\"muscle\" x=\"412\" y=\"384\" width=\"140\" height=\"72\" rx=\"36\"/><ellipse cx=\"482\" cy=\"420\" rx=\"17\" ry=\"10\" fill=\"#A9574A\"/></g><g id=\"m33\" class=\"myo\"><rect class=\"muscle\" x=\"568\" y=\"384\" width=\"140\" height=\"72\" rx=\"36\"/><ellipse cx=\"638\" cy=\"420\" rx=\"17\" ry=\"10\" fill=\"#A9574A\"/></g><g id=\"m34\" class=\"myo\"><rect class=\"muscle\" x=\"724\" y=\"384\" width=\"140\" height=\"72\" rx=\"36\"/><ellipse cx=\"794\" cy=\"420\" rx=\"17\" ry=\"10\" fill=\"#A9574A\"/></g><g id=\"m40\" class=\"myo\"><rect class=\"muscle\" x=\"22\" y=\"472\" width=\"140\" height=\"72\" rx=\"36\"/><ellipse cx=\"92\" cy=\"508\" rx=\"17\" ry=\"10\" fill=\"#A9574A\"/></g><g id=\"m41\" class=\"myo\"><rect class=\"muscle\" x=\"178\" y=\"472\" width=\"140\" height=\"72\" rx=\"36\"/><ellipse cx=\"248\" cy=\"508\" rx=\"17\" ry=\"10\" fill=\"#A9574A\"/></g><g id=\"m42\" class=\"myo\"><rect class=\"muscle\" x=\"334\" y=\"472\" width=\"140\" height=\"72\" rx=\"36\"/><ellipse cx=\"404\" cy=\"508\" rx=\"17\" ry=\"10\" fill=\"#A9574A\"/></g><g id=\"m43\" class=\"myo\"><rect class=\"muscle\" x=\"490\" y=\"472\" width=\"140\" height=\"72\" rx=\"36\"/><ellipse cx=\"560\" cy=\"508\" rx=\"17\" ry=\"10\" fill=\"#A9574A\"/></g><g id=\"m44\" class=\"myo\"><rect class=\"muscle\" x=\"646\" y=\"472\" width=\"140\" height=\"72\" rx=\"36\"/><ellipse cx=\"716\" cy=\"508\" rx=\"17\" ry=\"10\" fill=\"#A9574A\"/></g>\n  <circle class=\"sysC f1\" style=\"stroke-width:2\" cx=\"474\" cy=\"285\" r=\"12\"/><circle class=\"sysC f1\" style=\"stroke-width:2\" cx=\"443\" cy=\"314\" r=\"12\"/><circle class=\"sysC f1\" style=\"stroke-width:2\" cx=\"371\" cy=\"310\" r=\"12\"/><circle class=\"sysC f1\" style=\"stroke-width:2\" cx=\"330\" cy=\"294\" r=\"12\"/><circle class=\"sysC f1\" style=\"stroke-width:2\" cx=\"367\" cy=\"266\" r=\"12\"/><circle class=\"sysC f1\" style=\"stroke-width:2\" cx=\"449\" cy=\"266\" r=\"12\"/>\n  <circle class=\"sysC f2\" style=\"stroke-width:2\" cx=\"817\" cy=\"378\" r=\"12\"/><circle class=\"sysC f2\" style=\"stroke-width:2\" cx=\"789\" cy=\"408\" r=\"12\"/><circle class=\"sysC f2\" style=\"stroke-width:2\" cx=\"724\" cy=\"420\" r=\"12\"/><circle class=\"sysC f2\" style=\"stroke-width:2\" cx=\"685\" cy=\"413\" r=\"12\"/><circle class=\"sysC f2\" style=\"stroke-width:2\" cx=\"619\" cy=\"383\" r=\"12\"/><circle class=\"sysC f2\" style=\"stroke-width:2\" cx=\"641\" cy=\"359\" r=\"12\"/><circle class=\"sysC f2\" style=\"stroke-width:2\" cx=\"671\" cy=\"344\" r=\"12\"/><circle class=\"sysC f2\" style=\"stroke-width:2\" cx=\"734\" cy=\"336\" r=\"12\"/><circle class=\"sysC f2\" style=\"stroke-width:2\" cx=\"771\" cy=\"347\" r=\"12\"/><circle class=\"sysC f2\" style=\"stroke-width:2\" cx=\"269\" cy=\"371\" r=\"12\"/><circle class=\"sysC f2\" style=\"stroke-width:2\" cx=\"246\" cy=\"400\" r=\"12\"/><circle class=\"sysC f2\" style=\"stroke-width:2\" cx=\"184\" cy=\"411\" r=\"12\"/><circle class=\"sysC f2\" style=\"stroke-width:2\" cx=\"101\" cy=\"395\" r=\"12\"/><circle class=\"sysC f2\" style=\"stroke-width:2\" cx=\"82\" cy=\"374\" r=\"12\"/><circle class=\"sysC f2\" style=\"stroke-width:2\" cx=\"106\" cy=\"350\" r=\"12\"/><circle class=\"sysC f2\" style=\"stroke-width:2\" cx=\"158\" cy=\"335\" r=\"12\"/><circle class=\"sysC f2\" style=\"stroke-width:2\" cx=\"218\" cy=\"348\" r=\"12\"/>\n  <g id=\"g1\"><text class=\"big\" x=\"450\" y=\"640\" text-anchor=\"middle\">1R · mild</text><text class=\"s\" x=\"450\" y=\"684\" text-anchor=\"middle\">a light infiltrate, at most one focus of damage</text></g>\n  <g id=\"ok\"><rect class=\"sysB\" x=\"150\" y=\"730\" width=\"600\" height=\"104\" rx=\"52\"/><text class=\"big\" x=\"450\" y=\"796\" text-anchor=\"middle\" style=\"fill:#FBF9F4\">No treatment: watch</text></g>\n  <g id=\"g2\"><text class=\"bad big\" x=\"450\" y=\"640\" text-anchor=\"middle\">2R · moderate</text><text class=\"s\" x=\"450\" y=\"684\" text-anchor=\"middle\">two or more foci with myocyte damage</text></g>\n  <g id=\"rx\"><rect class=\"sysA\" x=\"150\" y=\"730\" width=\"600\" height=\"104\" rx=\"52\"/><text class=\"big\" x=\"450\" y=\"796\" text-anchor=\"middle\">IV steroid pulse</text></g>\n</svg>\n",
+   "hidden": [],
+   "steps": [
+    {
+     "cue": "n",
+     "do": "pulse",
+     "target": ".myo",
+     "times": 1,
+     "scale": 1.03,
+     "stagger": 0.02,
+     "note": "Normal myocardium: no infiltrate, grade 0."
+    },
+    {
+     "cue": "g1",
+     "do": "show",
+     "target": ".f1",
+     "stagger": 0.08,
+     "note": "1R: lymphocytes between the cells, hardly any damage."
+    },
+    {
+     "do": "show",
+     "target": "#g1"
+    },
+    {
+     "cue": "ok",
+     "do": "show",
+     "target": "#ok",
+     "pop": true,
+     "note": "More immunosuppression would only add harm."
+    },
+    {
+     "cue": "g2",
+     "do": "hide",
+     "target": "#g1",
+     "dur": 0.2
+    },
+    {
+     "do": "hide",
+     "target": "#ok",
+     "dur": 0.3
+    },
+    {
+     "do": "show",
+     "target": "#g2",
+     "dur": 0.3
+    },
+    {
+     "do": "show",
+     "target": ".f2",
+     "stagger": 0.04
+    },
+    {
+     "do": "to",
+     "target": "#m11 rect, #m33 rect, #m20 rect",
+     "at": 0.7,
+     "dur": 0.6,
+     "note": "2R: several foci, each with injured myocytes.",
+     "to": {
+      "fill": "#E8472A",
+      "stroke": "#8E2B1A"
+     }
+    },
+    {
+     "cue": "rx",
+     "do": "show",
+     "target": "#rx",
+     "pop": true
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "say": "{a}Grade 2 R or higher, or any rejection with haemodynamic compromise: pulse steroids. {b}Antithymocyte globulin is added when it is severe or resistant. {c}Antibody-mediated rejection: I V I G, with or without rituximab.",
+   "title": "Grade and therapy",
+   "head": [
+    "Biopsy",
+    "Therapy"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "0R or 1R, stable",
+      "{+None: surveillance biopsies+}"
+     ],
+     "hi": true
+    },
+    {
+     "cells": [
+      "2R or 3R, or unstable",
+      "IV corticosteroid pulse"
+     ],
+     "cue": "a"
+    },
+    {
+     "cells": [
+      "Severe or steroid-resistant",
+      "Antithymocyte globulin"
+     ],
+     "cue": "b"
+    },
+    {
+     "cells": [
+      "Antibody-mediated",
+      "IVIg, with or without rituximab"
+     ],
+     "cue": "c"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Treat the grade and the patient, not the mere presence of lymphocytes. {answer}Grade 1 R, no antibody-mediated rejection: no treatment.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Treat from **2R,** or when the heart **fails**"
+    }
+   ],
+   "answer": "A · **No treatment**"
+  }
+ ],
+ "look": "plate"
+}

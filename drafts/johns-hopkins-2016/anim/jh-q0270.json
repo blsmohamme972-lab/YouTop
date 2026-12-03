@@ -1,0 +1,150 @@
+{
+ "id": "jh-q0270",
+ "topic": "Minimally invasive mitral surgery",
+ "source": "Johns Hopkins · Q54.5",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which of the following is the strongest contraindication to minimally invasive mitral valve surgery?",
+   "text": "Which is the **strongest contraindication** to minimally invasive mitral valve surgery?"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}C. {state}An atherosclerotic plaque more than 2 millimetres high in the aortic arch.",
+   "options": [
+    "Obesity",
+    "Pectus excavatum",
+    "Atherosclerotic plaque >2 mm in height in aortic arch",
+    "Previous right thoracotomy",
+    "Breast augmentation"
+   ],
+   "correct": 2,
+   "statement": "**Aortic arch plaque over 2 mm** is the strongest contraindication."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Blood that runs the wrong way",
+   "say": "{n}Through a small chest incision, the arterial cannula usually goes in the femoral artery. {r}So the pump drives blood backwards, up the aorta. {e}At a diseased arch the jet scours the plaque, and debris is carried into the head vessels. {s}With such an arch, cannulate centrally, or open the sternum.",
+   "svg": "<svg viewBox=\"0 -90 900 1010\" xmlns=\"http://www.w3.org/2000/svg\">\n  <ellipse id=\"brain\" class=\"neutral\" cx=\"450\" cy=\"-20\" rx=\"120\" ry=\"56\"/><text class=\"s\" x=\"450\" y=\"-12\" text-anchor=\"middle\">brain</text>\n  <defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><ellipse cx=\"420\" cy=\"850\" rx=\"280\" ry=\"22\" fill=\"#25282D\" opacity=\".16\" filter=\"url(#soft)\"/>\n  <g><path d=\"M390 200 L390 60 M450 200 L450 40 M510 200 L510 60\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#9C3327\" stroke-width=\"29\"/><path class=\"body\" d=\"M390 200 L390 60 M450 200 L450 40 M510 200 L510 60\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"22\"/><mask id=\"k1\" maskUnits=\"userSpaceOnUse\" x=\"-200\" y=\"-200\" width=\"1500\" height=\"1600\"><path d=\"M390 200 L390 60 M450 200 L450 40 M510 200 L510 60\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"22\"/><path d=\"M390 200 L390 60 M450 200 L450 40 M510 200 L510 60\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#000\" stroke-width=\"22\" transform=\"translate(-5 -6)\"/></mask><path d=\"M390 200 L390 60 M450 200 L450 40 M510 200 L510 60\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"rgba(60,25,40,.22)\" stroke-width=\"22\" mask=\"url(#k1)\"/></g>\n  <g><path d=\"M300 540 C300 300 330 200 450 200 C570 200 600 300 600 520 L600 820\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#9C3327\" stroke-width=\"69\"/><path class=\"body\" d=\"M300 540 C300 300 330 200 450 200 C570 200 600 300 600 520 L600 820\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"62\"/><mask id=\"k2\" maskUnits=\"userSpaceOnUse\" x=\"-200\" y=\"-200\" width=\"1500\" height=\"1600\"><path d=\"M300 540 C300 300 330 200 450 200 C570 200 600 300 600 520 L600 820\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"62\"/><path d=\"M300 540 C300 300 330 200 450 200 C570 200 600 300 600 520 L600 820\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#000\" stroke-width=\"62\" transform=\"translate(-5 -6)\"/></mask><path d=\"M300 540 C300 300 330 200 450 200 C570 200 600 300 600 520 L600 820\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"rgba(60,25,40,.22)\" stroke-width=\"62\" mask=\"url(#k2)\"/></g>\n  <g><path class=\"muscle\" d=\"M196 600 C176 520 250 486 306 508 C372 486 436 536 414 628 C398 700 330 744 292 758 C236 730 206 676 196 600 Z\"/><mask id=\"k3\"><path d=\"M196 600 C176 520 250 486 306 508 C372 486 436 536 414 628 C398 700 330 744 292 758 C236 730 206 676 196 600 Z\" fill=\"#fff\"/><path d=\"M196 600 C176 520 250 486 306 508 C372 486 436 536 414 628 C398 700 330 744 292 758 C236 730 206 676 196 600 Z\" fill=\"#000\" transform=\"translate(-9 -11)\"/></mask><path class=\"shade\" d=\"M196 600 C176 520 250 486 306 508 C372 486 436 536 414 628 C398 700 330 744 292 758 C236 730 206 676 196 600 Z\" mask=\"url(#k3)\"/></g>\n  <path id=\"plq\" class=\"sysA\" d=\"M452 229 C470 196 520 196 548 240 Z\"/>\n  <path id=\"can\" class=\"ln-neutral\" style=\"stroke:#5C6068\" stroke-width=\"16\" stroke-linecap=\"round\" d=\"M740 880 L606 800\"/>\n  <path id=\"retro\" fill=\"none\" stroke=\"none\" d=\"M600 800 L600 520 C600 300 570 200 450 200\"/>\n  <path id=\"deb\" fill=\"none\" stroke=\"none\" d=\"M505 214 C480 205 452 190 450 30\"/>\n  <g id=\"l-can\"><text class=\"s\" x=\"640\" y=\"910\">femoral arterial cannula</text></g>\n  <g id=\"l-ret\"><text class=\"s\" x=\"650\" y=\"500\">blood pumped</text><text class=\"s\" x=\"650\" y=\"532\">backwards</text></g>\n  <g id=\"l-plq\"><path class=\"lead\" d=\"M500 232 L470 318\"/><text class=\"hl\" x=\"450\" y=\"356\" text-anchor=\"middle\">plaque</text><text class=\"hl\" x=\"450\" y=\"394\" text-anchor=\"middle\">over 2 mm</text></g>\n  <text id=\"l-st\" class=\"bad big\" x=\"660\" y=\"-10\">stroke</text>\n  <text id=\"l-alt\" class=\"good\" x=\"330\" y=\"800\" text-anchor=\"middle\">Diseased arch:</text><text id=\"l-alt2\" class=\"good\" x=\"330\" y=\"840\" text-anchor=\"middle\">cannulate centrally</text>\n</svg>\n",
+   "hidden": [],
+   "steps": [
+    {
+     "cue": "n",
+     "do": "draw",
+     "target": "#can",
+     "dur": 0.7,
+     "note": "Peripheral cannulation: the femoral artery."
+    },
+    {
+     "do": "show",
+     "target": "#l-can",
+     "at": 0.4
+    },
+    {
+     "cue": "r",
+     "do": "flow",
+     "path": "#retro",
+     "until": "s",
+     "count": 5,
+     "dur": 2.2,
+     "color": "#FBF9F4",
+     "r": 9,
+     "note": "Retrograde perfusion of the whole aorta."
+    },
+    {
+     "do": "show",
+     "target": "#l-ret",
+     "at": 0.4
+    },
+    {
+     "cue": "e",
+     "do": "pulse",
+     "target": "#plq",
+     "times": 2,
+     "scale": 1.12,
+     "note": "Atheroma in the arch is loosened by the retrograde jet."
+    },
+    {
+     "do": "show",
+     "target": "#l-plq",
+     "at": 0.2
+    },
+    {
+     "do": "flow",
+     "path": "#deb",
+     "at": 1.0,
+     "count": 4,
+     "dur": 1.4,
+     "color": "#25282D",
+     "r": 7
+    },
+    {
+     "do": "to",
+     "target": "#brain",
+     "at": 2.2,
+     "dur": 0.6,
+     "to": {
+      "fill": "#E8472A"
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-st",
+     "at": 2.3
+    },
+    {
+     "cue": "s",
+     "do": "show",
+     "target": "#l-alt",
+     "note": "Safer: central aortic cannulation, or a conventional sternotomy."
+    },
+    {
+     "do": "show",
+     "target": "#l-alt2"
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{a}Obesity, {b}pectus excavatum, {d}a previous right thoracotomy with its adhesions, {e}and breast implants all make the approach harder. None of them forbids it.",
+   "items": [
+    {
+     "cue": "a",
+     "option": 0,
+     "why": "Harder exposure, **not forbidden**"
+    },
+    {
+     "cue": "b",
+     "option": 1,
+     "why": "Displaced heart, **still possible**"
+    },
+    {
+     "cue": "d",
+     "option": 3,
+     "why": "Adhesions: **harder,** not forbidden"
+    },
+    {
+     "cue": "e",
+     "option": 4,
+     "why": "The incision is **placed around** the implant"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Femoral cannulation means retrograde flow past the arch. {answer}Arch plaque over 2 millimetres is the strongest contraindication.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Retrograde flow + arch atheroma = **stroke**"
+    }
+   ],
+   "answer": "C · **Aortic arch plaque over 2 mm**"
+  }
+ ],
+ "look": "plate"
+}

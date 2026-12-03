@@ -1,0 +1,277 @@
+{
+ "id": "jh-q0184",
+ "topic": "Combined valve and CABG",
+ "source": "Johns Hopkins · Q37.4",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. A patient needs mitral and tricuspid repair, with a bypass graft to the PDA. What is the proper sequence?",
+   "text": "A patient needs **mitral and tricuspid repair** with a **bypass graft to the PDA.**",
+   "ask": "What is the proper sequence for this operation?"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}B: distal anastomosis, mitral repair, proximal anastomosis, tricuspid repair. {state}Distal first, tricuspid last.",
+   "options": [
+    "Mitral repair, tricuspid repair, distal anastomosis, proximal anastomosis",
+    "Distal anastomosis, mitral repair, proximal anastomosis, tricuspid repair",
+    "Distal anastomosis, mitral repair, tricuspid repair, proximal anastomosis",
+    "Tricuspid repair, mitral repair, distal anastomosis, proximal anastomosis",
+    "Mitral repair, distal anastomosis, tricuspid repair, proximal anastomosis"
+   ],
+   "correct": 1,
+   "statement": "**Distal** anastomosis, **mitral** repair, **proximal** anastomosis, then **tricuspid** repair."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "The order, step by step",
+   "say": "{clamp}The aorta is clamped and the heart arrested. {distal}First, the distal anastomosis, while the heart can still be lifted to reach the PDA. {mitral}Second, the mitral repair; after it, lifting the heart is unsafe. {prox}Third, the proximal anastomosis. {off}The clamp comes off, {tric}and the tricuspid valve is repaired last, on a beating heart.",
+   "svg": "<svg viewBox=\"0 70 900 730\" xmlns=\"http://www.w3.org/2000/svg\">\n  <!-- aorta -->\n  <path d=\"M432 262 C428 205 434 150 476 96\" fill=\"none\" stroke=\"#C93A3A\" stroke-width=\"40\" stroke-linecap=\"round\"/>\n  <g id=\"heart\">\n    <path id=\"body\" class=\"muscle\" d=\"M350 250 C400 215 500 215 560 250 C625 290 655 370 630 450 C610 510 560 550 510 560 C430 555 340 505 310 430 C285 365 295 290 350 250 Z\"/>\n    <path d=\"M476 232 C500 330 512 450 508 556\" fill=\"none\" stroke=\"#D98272\" stroke-width=\"3\" opacity=\".6\"/>\n    <text class=\"mono\" x=\"395\" y=\"470\" text-anchor=\"middle\">RV</text>\n    <text class=\"mono\" x=\"572\" y=\"455\" text-anchor=\"middle\">LV</text>\n    <path id=\"pda0\" d=\"M340 468 C385 520 445 548 506 552\" fill=\"none\" stroke=\"#EF4444\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-dasharray=\"3 12\" opacity=\".75\"/>\n    <path id=\"pda\" d=\"M340 468 C385 520 445 548 506 552\" fill=\"none\" stroke=\"#EF4444\" stroke-width=\"9\" stroke-linecap=\"round\"/>\n    <path id=\"graft\" d=\"M430 532 C380 606 300 592 258 524\" fill=\"none\" stroke=\"#F5C16C\" stroke-width=\"13\" stroke-linecap=\"round\"/>\n    <ellipse id=\"mring\" cx=\"548\" cy=\"335\" rx=\"46\" ry=\"30\" transform=\"rotate(-24 548 335)\" fill=\"none\" stroke=\"#4ADE80\" stroke-width=\"8\"/>\n    <ellipse id=\"tring\" cx=\"372\" cy=\"372\" rx=\"36\" ry=\"50\" transform=\"rotate(14 372 372)\" fill=\"none\" stroke=\"#4ADE80\" stroke-width=\"8\"/>\n  </g>\n  <!-- the cross-clamp -->\n  <g id=\"clamp\"><path d=\"M336 150 L548 176\" fill=\"none\" stroke=\"#EEF2F6\" stroke-width=\"15\" stroke-linecap=\"round\"/><path d=\"M336 150 L548 176\" fill=\"none\" stroke=\"#8D99A6\" stroke-width=\"7\" stroke-linecap=\"round\"/><circle cx=\"318\" cy=\"147\" r=\"15\" fill=\"none\" stroke=\"#EEF2F6\" stroke-width=\"6\"/></g>\n  <g id=\"l-clamp\"><text x=\"590\" y=\"160\">Cross-clamp</text><text class=\"s\" x=\"590\" y=\"194\">heart arrested</text></g>\n  <g id=\"l-lift\"><text class=\"hl\" x=\"664\" y=\"560\">Heart lifted:</text><text class=\"hl\" x=\"664\" y=\"596\">PDA in view</text></g>\n  <g id=\"l-graft\"><text x=\"232\" y=\"560\" text-anchor=\"end\">Vein graft</text><text class=\"s\" x=\"232\" y=\"594\" text-anchor=\"end\">sewn to PDA</text></g>\n  <g id=\"l-mitral\"><text class=\"good\" x=\"672\" y=\"320\">Mitral</text><text class=\"good\" x=\"672\" y=\"356\">repair</text><path class=\"lead good\" d=\"M666 330 L600 334\"/></g>\n  <g id=\"l-prox\"><text x=\"262\" y=\"186\" text-anchor=\"end\">Proximal,</text><text class=\"s\" x=\"262\" y=\"220\" text-anchor=\"end\">on the aorta</text><path class=\"lead\" d=\"M270 196 L402 214\"/></g>\n  <g id=\"l-off\"><text class=\"good\" x=\"590\" y=\"160\">Clamp off</text><text class=\"s\" x=\"590\" y=\"194\">heart beating</text></g>\n  <g id=\"l-tric\"><text class=\"good\" x=\"212\" y=\"362\" text-anchor=\"end\">Tricuspid</text><text class=\"good\" x=\"212\" y=\"398\" text-anchor=\"end\">repair</text><path class=\"lead good\" d=\"M220 372 L330 372\"/></g>\n  <!-- the order -->\n  <path id=\"br1\" d=\"M37 680 L37 668 L652 668 L652 680\" fill=\"none\" stroke=\"rgba(255,255,255,.5)\" stroke-width=\"3\"/>\n  <text id=\"bt1\" class=\"mono\" x=\"344\" y=\"652\" text-anchor=\"middle\" style=\"font-size:22px\">CLAMP ON · HEART ARRESTED</text>\n  <path id=\"br2\" d=\"M667 680 L667 668 L862 668 L862 680\" fill=\"none\" stroke=\"#4ADE80\" stroke-width=\"3\"/>\n  <text id=\"bt2\" class=\"mono\" x=\"764\" y=\"652\" text-anchor=\"middle\" style=\"font-size:22px;fill:#4ADE80\">BEATING</text>\n  <rect id=\"c1\" class=\"panel\" x=\"37\" y=\"700\" width=\"195\" height=\"74\" rx=\"16\"/><text id=\"ct1\" x=\"134\" y=\"748\" text-anchor=\"middle\" style=\"font-size:30px\">1  Distal</text>\n<rect id=\"c2\" class=\"panel\" x=\"247\" y=\"700\" width=\"195\" height=\"74\" rx=\"16\"/><text id=\"ct2\" x=\"344\" y=\"748\" text-anchor=\"middle\" style=\"font-size:30px\">2  Mitral</text>\n<rect id=\"c3\" class=\"panel\" x=\"457\" y=\"700\" width=\"195\" height=\"74\" rx=\"16\"/><text id=\"ct3\" x=\"554\" y=\"748\" text-anchor=\"middle\" style=\"font-size:30px\">3  Proximal</text>\n<rect id=\"c4\" class=\"panel\" x=\"667\" y=\"700\" width=\"195\" height=\"74\" rx=\"16\"/><text id=\"ct4\" x=\"764\" y=\"748\" text-anchor=\"middle\" style=\"font-size:30px\">4  Tricuspid</text>\n</svg>\n",
+   "hidden": [
+    "#pda"
+   ],
+   "steps": [
+    {
+     "cue": "clamp",
+     "do": "show",
+     "target": "#clamp",
+     "note": "The aorta is clamped: the heart is arrested and ischaemic."
+    },
+    {
+     "do": "show",
+     "target": "#l-clamp",
+     "at": 0.2
+    },
+    {
+     "do": "to",
+     "target": "#body",
+     "dur": 0.9,
+     "at": 0.3,
+     "to": {
+      "fill": "#5F3A40",
+      "stroke": "#9C7A7A"
+     }
+    },
+    {
+     "do": "show",
+     "target": "#br1, #bt1",
+     "at": 0.4
+    },
+    {
+     "cue": "distal",
+     "do": "to",
+     "target": "#heart",
+     "dur": 1.0,
+     "note": "1. Distal anastomosis: the heart is lifted to reach the PDA.",
+     "to": {
+      "rotation": -13,
+      "svgOrigin": "440 250"
+     }
+    },
+    {
+     "do": "to",
+     "target": "#c1",
+     "dur": 0.4,
+     "to": {
+      "fill": "rgba(255,209,102,.2)",
+      "stroke": "#FFD166"
+     }
+    },
+    {
+     "do": "hide",
+     "target": "#l-clamp",
+     "dur": 0.3
+    },
+    {
+     "do": "hide",
+     "target": "#pda0",
+     "dur": 0.4,
+     "at": 0.6
+    },
+    {
+     "do": "show",
+     "target": "#pda",
+     "at": 0.6
+    },
+    {
+     "do": "show",
+     "target": "#l-lift",
+     "at": 0.8
+    },
+    {
+     "do": "draw",
+     "target": "#graft",
+     "dur": 0.9,
+     "at": 1.3
+    },
+    {
+     "do": "show",
+     "target": "#l-graft",
+     "at": 1.8
+    },
+    {
+     "cue": "mitral",
+     "do": "hide",
+     "target": "#l-lift, #l-graft",
+     "dur": 0.3
+    },
+    {
+     "do": "to",
+     "target": "#heart",
+     "dur": 0.9,
+     "note": "2. Mitral repair. After a ring is in, the heart is not lifted again.",
+     "to": {
+      "rotation": 0,
+      "svgOrigin": "440 250"
+     }
+    },
+    {
+     "do": "to",
+     "target": "#c2",
+     "dur": 0.4,
+     "to": {
+      "fill": "rgba(255,209,102,.2)",
+      "stroke": "#FFD166"
+     }
+    },
+    {
+     "do": "show",
+     "target": "#mring",
+     "at": 0.8,
+     "pop": true
+    },
+    {
+     "do": "show",
+     "target": "#l-mitral",
+     "at": 0.9
+    },
+    {
+     "cue": "prox",
+     "do": "to",
+     "target": "#graft",
+     "dur": 1.2,
+     "note": "3. Proximal anastomosis, under the same clamp.",
+     "to": {
+      "attr": {
+       "d": "M430 532 C236 566 226 300 420 216"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#c3",
+     "dur": 0.4,
+     "to": {
+      "fill": "rgba(255,209,102,.2)",
+      "stroke": "#FFD166"
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-prox",
+     "at": 0.8
+    },
+    {
+     "cue": "off",
+     "do": "hide",
+     "target": "#clamp, #l-prox",
+     "dur": 0.4
+    },
+    {
+     "do": "to",
+     "target": "#body",
+     "dur": 0.8,
+     "note": "The clamp comes off: the heart is perfused and beats again.",
+     "to": {
+      "fill": "#9B3D3A",
+      "stroke": "#D98272"
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-off",
+     "at": 0.3
+    },
+    {
+     "do": "show",
+     "target": "#br2, #bt2",
+     "at": 0.3
+    },
+    {
+     "do": "to",
+     "target": "#heart",
+     "dur": 0.36,
+     "repeat": 17,
+     "yoyo": true,
+     "ease": "sine.inOut",
+     "at": 0.8,
+     "to": {
+      "scale": 1.035,
+      "transformOrigin": "50% 50%"
+     }
+    },
+    {
+     "cue": "tric",
+     "do": "show",
+     "target": "#tring",
+     "pop": true,
+     "note": "4. Tricuspid repair, on a beating heart: less ischaemic time."
+    },
+    {
+     "do": "to",
+     "target": "#c4",
+     "dur": 0.4,
+     "to": {
+      "fill": "rgba(74,222,128,.2)",
+      "stroke": "#4ADE80"
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-tric",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "say": "Two reasons. {a}A heart with a mitral ring should not be lifted: the atrioventricular groove can tear. {b}And the right heart can be opened with the clamp off, which shortens the ischaemic time.",
+   "title": "Why this order",
+   "items": [
+    {
+     "cue": "a",
+     "text": "Never lift the heart after the mitral repair",
+     "sub": "A rigid ring can tear the atrioventricular groove: so the PDA is grafted first",
+     "tone": "bad",
+     "icon": "alert"
+    },
+    {
+     "cue": "b",
+     "text": "The tricuspid valve needs no clamp",
+     "sub": "The right heart is opened while the heart beats: shorter ischaemic time",
+     "tone": "good",
+     "icon": "check"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Do first what needs a lifted, arrested heart, {b}and last what can be done while it beats. {answer}Distal, mitral, proximal, tricuspid.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "First, whatever needs a **lifted, arrested** heart"
+    },
+    {
+     "cue": "b",
+     "text": "Last, what can be done on a **beating** heart"
+    }
+   ],
+   "answer": "B · Distal, mitral, proximal, tricuspid"
+  }
+ ]
+}

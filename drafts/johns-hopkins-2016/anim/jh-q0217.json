@@ -1,0 +1,241 @@
+{
+ "id": "jh-q0217",
+ "topic": "Permanent pacing",
+ "source": "Johns Hopkins · Q44.2",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which of these is not a class 1 indication for a permanent pacemaker?",
+   "text": "Which of the following is **not** a **class I** indication for a permanent pacemaker?"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}C: asymptomatic left anterior fascicular block with first-degree AV block. {state}No symptoms, and every beat conducts: no pacemaker.",
+   "options": [
+    "Sinus node dysfunction with symptomatic bradycardia",
+    "AVB in symptom-free patients in AF with pauses >5 seconds",
+    "Asymptomatic LAFB and first degree AVB",
+    "Third degree AVB that results from required drug therapy for medical conditions",
+    "Alternating RBBB and LBBB"
+   ],
+   "correct": 2,
+   "statement": "Asymptomatic **left anterior fascicular block with first-degree AV block** needs no pacemaker."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Does every beat get through?",
+   "say": "{normal}Every impulse runs from the sinus node through the AV node, the bundle of His, and three fascicles. {first}A first-degree block only slows the AV node. {lafb}A blocked anterior fascicle still leaves two ways down. Every beat arrives: no pacemaker. {alt}But when right and left bundle branch block alternate, {third}complete block is near, and pacing is class 1.",
+   "svg": "<svg viewBox=\"60 80 800 730\" xmlns=\"http://www.w3.org/2000/svg\">\n  <path d=\"M170 140 C100 220 96 420 190 590 C262 706 372 770 398 780 C470 762 590 690 630 530 C664 380 610 210 520 158 C430 110 260 104 170 140 Z\" fill=\"#1B1315\" stroke=\"rgba(255,255,255,.25)\" stroke-width=\"4\"/>\n  <path d=\"M120 372 C240 330 480 330 646 400\" fill=\"none\" stroke=\"rgba(255,255,255,.14)\" stroke-width=\"4\"/>\n  <path d=\"M388 380 L400 776\" fill=\"none\" stroke=\"rgba(255,255,255,.14)\" stroke-width=\"4\"/>\n  <text class=\"mono\" x=\"270\" y=\"300\" text-anchor=\"middle\" style=\"font-size:22px\">ATRIA</text>\n  <text class=\"mono\" x=\"300\" y=\"560\" text-anchor=\"middle\" style=\"font-size:22px\">RV</text><text class=\"mono\" x=\"510\" y=\"610\" text-anchor=\"middle\" style=\"font-size:22px\">LV</text>\n  <path d=\"M210 190 C270 230 330 300 380 360\" fill=\"none\" stroke=\"#FFD166\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"3 12\"/><path d=\"M380 360 L396 424\" fill=\"none\" stroke=\"#FFD166\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M396 424 C380 520 330 590 290 640\" fill=\"none\" stroke=\"#FFD166\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path id=\"laf\" d=\"M396 424 L430 462 C470 474 510 496 540 520\" fill=\"none\" stroke=\"#FFD166\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M396 424 L430 462 C456 540 480 620 500 690\" fill=\"none\" stroke=\"#FFD166\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  <circle cx=\"210\" cy=\"190\" r=\"20\" fill=\"#FFD166\" stroke=\"#0C0B0A\" stroke-width=\"3\"/>\n  <circle id=\"avn\" cx=\"380\" cy=\"360\" r=\"18\" fill=\"#FFD166\" stroke=\"#0C0B0A\" stroke-width=\"3\"/>\n  <text x=\"242\" y=\"184\" style=\"font-size:27px\">SA node</text>\n  <text x=\"408\" y=\"350\" style=\"font-size:27px\">AV node</text>\n  <text class=\"s\" x=\"282\" y=\"676\" text-anchor=\"middle\" style=\"font-size:23px\">right bundle</text>\n  <text class=\"s\" x=\"560\" y=\"560\" style=\"font-size:23px\">anterior</text>\n  <text class=\"s\" x=\"516\" y=\"726\" style=\"font-size:23px\">posterior</text>\n  <path id=\"f-av\" d=\"M210 190 C270 230 330 300 380 360 L396 424\" fill=\"none\"/><path id=\"f-r\" d=\"M396 424 C380 520 330 590 290 640\" fill=\"none\"/><path id=\"f-la\" d=\"M396 424 L430 462 C470 474 510 496 540 520\" fill=\"none\"/><path id=\"f-lp\" d=\"M396 424 L430 462 C456 540 480 620 500 690\" fill=\"none\"/>\n  <g id=\"x-la\" transform=\"rotate(25 486 482)\"><rect x=\"464\" y=\"475\" width=\"44\" height=\"14\" rx=\"5\" fill=\"#F87171\" stroke=\"#0C0B0A\" stroke-width=\"2\"/></g><g id=\"x-r\" transform=\"rotate(-55 350 560)\"><rect x=\"328\" y=\"553\" width=\"44\" height=\"14\" rx=\"5\" fill=\"#F87171\" stroke=\"#0C0B0A\" stroke-width=\"2\"/></g><g id=\"x-l\" transform=\"rotate(45 414 444)\"><rect x=\"392\" y=\"437\" width=\"44\" height=\"14\" rx=\"5\" fill=\"#F87171\" stroke=\"#0C0B0A\" stroke-width=\"2\"/></g><g id=\"x-his\" transform=\"rotate(-14 388 392)\"><rect x=\"366\" y=\"385\" width=\"44\" height=\"14\" rx=\"5\" fill=\"#F87171\" stroke=\"#0C0B0A\" stroke-width=\"2\"/></g>\n  <g id=\"l-1\"><text class=\"sky\" x=\"668\" y=\"300\">First-degree:</text><text class=\"sky\" x=\"668\" y=\"336\">a slow node</text></g>\n  <g id=\"l-2\"><text class=\"bad\" x=\"668\" y=\"430\">One fascicle</text><text class=\"bad\" x=\"668\" y=\"466\">blocked</text></g>\n  <g id=\"v-no\"><text class=\"big good\" x=\"668\" y=\"570\">No pacing</text><text class=\"s\" x=\"668\" y=\"604\">every beat arrives</text></g>\n  <g id=\"l-3\"><text class=\"bad\" x=\"668\" y=\"300\">Alternating</text><text class=\"bad\" x=\"668\" y=\"336\">bundle block</text></g>\n  <g id=\"l-4\"><text class=\"bad\" x=\"668\" y=\"430\">Complete</text><text class=\"bad\" x=\"668\" y=\"466\">block</text></g>\n  <g id=\"v-yes\"><text class=\"big bad\" x=\"668\" y=\"570\">Pace</text><text class=\"s\" x=\"668\" y=\"604\">class I</text></g>\n</svg>\n",
+   "hidden": [],
+   "steps": [
+    {
+     "cue": "normal",
+     "do": "flow",
+     "path": "#f-av",
+     "until": "third",
+     "count": 3,
+     "dur": 1.5,
+     "color": "#FFF3C4",
+     "r": 7,
+     "note": "Sinus node, AV node, His bundle, then three fascicles."
+    },
+    {
+     "do": "flow",
+     "path": "#f-r",
+     "until": "alt",
+     "count": 2,
+     "dur": 1.3,
+     "color": "#FFF3C4",
+     "r": 7,
+     "at": 0.6
+    },
+    {
+     "do": "flow",
+     "path": "#f-la",
+     "until": "lafb",
+     "count": 2,
+     "dur": 1.3,
+     "color": "#FFF3C4",
+     "r": 7,
+     "at": 0.6
+    },
+    {
+     "do": "flow",
+     "path": "#f-lp",
+     "until": "alt",
+     "count": 2,
+     "dur": 1.3,
+     "color": "#FFF3C4",
+     "r": 7,
+     "at": 0.6
+    },
+    {
+     "cue": "first",
+     "do": "to",
+     "target": "#avn",
+     "dur": 0.4,
+     "note": "First-degree block: the AV node is only slow. Every impulse passes.",
+     "to": {
+      "fill": "#7DD3FC"
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-1"
+    },
+    {
+     "cue": "lafb",
+     "do": "show",
+     "target": "#x-la",
+     "pop": true,
+     "note": "A blocked anterior fascicle leaves two ways down: every beat arrives."
+    },
+    {
+     "do": "to",
+     "target": "#laf",
+     "dur": 0.4,
+     "to": {
+      "stroke": "#6B7280"
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-2",
+     "at": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#v-no",
+     "at": 1.6,
+     "pop": true
+    },
+    {
+     "cue": "alt",
+     "do": "hide",
+     "target": "#l-1, #l-2, #v-no, #x-la",
+     "dur": 0.3
+    },
+    {
+     "do": "to",
+     "target": "#laf",
+     "dur": 0.3,
+     "to": {
+      "stroke": "#FFD166"
+     }
+    },
+    {
+     "do": "to",
+     "target": "#avn",
+     "dur": 0.3,
+     "to": {
+      "fill": "#FFD166"
+     }
+    },
+    {
+     "do": "show",
+     "target": "#x-r",
+     "at": 0.2,
+     "note": "Alternating right and left bundle branch block: both bundles are failing."
+    },
+    {
+     "do": "show",
+     "target": "#x-l",
+     "at": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#l-3",
+     "at": 0.2
+    },
+    {
+     "do": "to",
+     "target": "#x-r",
+     "dur": 0.45,
+     "repeat": 7,
+     "yoyo": true,
+     "at": 0.5,
+     "to": {
+      "opacity": 0.15
+     }
+    },
+    {
+     "do": "to",
+     "target": "#x-l",
+     "dur": 0.45,
+     "repeat": 7,
+     "yoyo": true,
+     "at": 0.95,
+     "to": {
+      "opacity": 0.15
+     }
+    },
+    {
+     "cue": "third",
+     "do": "show",
+     "target": "#x-his",
+     "pop": true,
+     "note": "Complete block is near: a class I indication for pacing."
+    },
+    {
+     "do": "show",
+     "target": "#l-4"
+    },
+    {
+     "do": "show",
+     "target": "#v-yes",
+     "at": 0.5,
+     "pop": true
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "say": "Class 1 also includes {a}sinus node dysfunction with symptomatic bradycardia, {b}atrial fibrillation with pauses over 5 seconds, {c}third-degree block, even when caused by a drug the patient needs, {d}and alternating bundle branch block.",
+   "title": "Class I indications",
+   "items": [
+    {
+     "cue": "a",
+     "text": "Sinus node dysfunction",
+     "sub": "With symptomatic bradycardia",
+     "tone": "good",
+     "icon": "check"
+    },
+    {
+     "cue": "b",
+     "text": "AV block in AF with pauses over 5 s",
+     "sub": "Even without symptoms",
+     "tone": "good",
+     "icon": "check"
+    },
+    {
+     "cue": "c",
+     "text": "Third-degree AV block",
+     "sub": "Even when caused by a drug that must be continued",
+     "tone": "good",
+     "icon": "check"
+    },
+    {
+     "cue": "d",
+     "text": "Alternating bundle branch block",
+     "tone": "good",
+     "icon": "check"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Pace for symptoms, or when complete block threatens. {answer}An asymptomatic fascicular block with a long PR interval is not class 1.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Pace for **symptoms,** or when **complete block** threatens"
+    }
+   ],
+   "answer": "C · Asymptomatic **LAFB + first-degree AV block:** no pacemaker"
+  }
+ ]
+}

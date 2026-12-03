@@ -1,0 +1,212 @@
+{
+ "id": "jh-q0205",
+ "topic": "After dissection repair",
+ "source": "Johns Hopkins · Q41.5",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which of these reduces the risk of reoperation after surgical repair of aortic dissection?",
+   "text": "Which of the following **reduces the risk of reoperation** after surgical repair of aortic dissection?"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}D: beta-blocker therapy after the operation. {state}Beta-blockers protect the aorta that is left behind.",
+   "options": [
+    "Full root replacement",
+    "Open distal anastomosis",
+    "Total arch replacement",
+    "Beta-blocker therapy after operation",
+    "Biologic glue reinforcement of proximal suture line"
+   ],
+   "correct": 3,
+   "statement": "**Beta-blocker therapy** after the repair reduces the need for reoperation."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "The aorta left behind",
+   "say": "{rep}The operation replaces the ascending aorta, but beyond the graft, the dissection remains. {beat}Every heartbeat sends a steep pressure pulse into the false lumen. {grow}Over the years it enlarges, and that is the commonest reason to operate again. {bb}A beta-blocker makes the pulse gentler, and the residual aorta grows slowly.",
+   "svg": "<svg viewBox=\"20 70 860 700\" xmlns=\"http://www.w3.org/2000/svg\">\n  <g fill=\"none\" stroke-linejoin=\"round\">\n    <path d=\"M338 232 L330 156 M398 226 L400 148 M456 252 L474 180\" stroke=\"#C93A3A\" stroke-width=\"20\" stroke-linecap=\"round\"/>\n    <!-- beyond the graft: false lumen (outer) and true lumen (inner) -->\n    <path d=\"M290 256 C380 196 500 250 500 380 L500 750\" stroke=\"#6B2F6E\" stroke-width=\"78\"/>\n    <path id=\"an\" d=\"M538 400 C538 480 538 560 538 640 Z\" fill=\"#6B2F6E\" stroke=\"none\"/>\n    <path d=\"M300 270 C376 224 478 262 478 380 L478 750\" stroke=\"#C93A3A\" stroke-width=\"34\"/>\n    <!-- the graft -->\n    <path d=\"M240 632 L240 380 C240 320 256 280 292 255\" stroke=\"#F1E7CF\" stroke-width=\"72\"/>\n    <path d=\"M240 632 L240 380 C240 320 256 280 292 255\" stroke=\"#CDBE9A\" stroke-width=\"72\" stroke-dasharray=\"3 17\"/>\n  </g>\n  <g id=\"heart\"><path class=\"muscle\" d=\"M166 632 L314 632 L330 736 L150 736 Z\"/><text class=\"mono\" x=\"240\" y=\"696\" text-anchor=\"middle\" style=\"fill:rgba(255,255,255,.85)\">HEART</text></g>\n  <path id=\"pw\" d=\"M240 620 L240 380 C240 320 256 280 300 266 C376 224 478 262 478 380 L478 750\" fill=\"none\"/>\n  <!-- the pressure pulse -->\n  <rect class=\"panel\" x=\"604\" y=\"112\" width=\"250\" height=\"196\" rx=\"18\"/>\n  <text class=\"mono\" x=\"729\" y=\"100\" text-anchor=\"middle\">PRESSURE PULSE</text>\n  <path id=\"steep\" d=\"M620 284 L664 284 L686 146 C712 170 744 244 800 264 L838 268\" fill=\"none\" stroke=\"#F87171\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  <path id=\"gentle\" d=\"M620 284 L664 284 L720 200 C744 212 772 252 810 266 L838 270\" fill=\"none\" stroke=\"#4ADE80\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  <g id=\"l-steep\"><text class=\"bad\" x=\"729\" y=\"348\" text-anchor=\"middle\">Steep upstroke</text></g>\n  <g id=\"l-bb\"><text class=\"good\" x=\"729\" y=\"348\" text-anchor=\"middle\">Beta-blocker:</text><text class=\"good\" x=\"729\" y=\"384\" text-anchor=\"middle\">gentler pulse</text></g>\n  <g id=\"l-graft\"><text x=\"186\" y=\"440\" text-anchor=\"end\">Graft</text><path class=\"lead\" d=\"M192 432 L206 432\"/></g>\n  <g id=\"l-res\"><text x=\"368\" y=\"452\" text-anchor=\"middle\" style=\"font-size:27px\">Residual</text><text x=\"368\" y=\"484\" text-anchor=\"middle\" style=\"font-size:27px\">dissection</text></g>\n  <g id=\"l-re\"><text class=\"bad\" x=\"640\" y=\"516\">Aneurysm:</text><text class=\"bad\" x=\"640\" y=\"552\">reoperation</text></g>\n  <g id=\"l-ok\"><text class=\"good\" x=\"600\" y=\"516\">Slow growth</text></g>\n</svg>\n",
+   "hidden": [],
+   "steps": [
+    {
+     "cue": "rep",
+     "do": "show",
+     "target": "#l-graft",
+     "note": "The repair replaces the ascending aorta. Beyond the graft, the dissection remains."
+    },
+    {
+     "do": "show",
+     "target": "#l-res",
+     "at": 0.9
+    },
+    {
+     "cue": "beat",
+     "do": "to",
+     "target": "#heart",
+     "dur": 0.3,
+     "repeat": 21,
+     "yoyo": true,
+     "ease": "sine.inOut",
+     "note": "Every heartbeat sends a steep pressure pulse into the false lumen.",
+     "to": {
+      "scale": 1.07,
+      "transformOrigin": "50% 50%"
+     }
+    },
+    {
+     "do": "flow",
+     "path": "#pw",
+     "until": "bb",
+     "count": 6,
+     "dur": 1.1,
+     "color": "#FFD9D9",
+     "r": 9
+    },
+    {
+     "do": "draw",
+     "target": "#steep",
+     "dur": 0.9,
+     "at": 0.3
+    },
+    {
+     "do": "show",
+     "target": "#l-steep",
+     "at": 0.8
+    },
+    {
+     "cue": "grow",
+     "do": "to",
+     "target": "#an",
+     "dur": 2.4,
+     "note": "Over the years the false lumen enlarges: the commonest reason to reoperate.",
+     "to": {
+      "attr": {
+       "d": "M538 400 C650 450 650 590 538 640 Z"
+      }
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-re",
+     "at": 1.4
+    },
+    {
+     "cue": "bb",
+     "do": "hide",
+     "target": "#steep, #l-steep, #l-re",
+     "dur": 0.3
+    },
+    {
+     "do": "draw",
+     "target": "#gentle",
+     "dur": 0.9,
+     "note": "A beta-blocker lowers the force of each beat: the residual aorta grows slowly."
+    },
+    {
+     "do": "show",
+     "target": "#l-bb",
+     "at": 0.5
+    },
+    {
+     "do": "to",
+     "target": "#heart",
+     "dur": 0.55,
+     "repeat": 13,
+     "yoyo": true,
+     "ease": "sine.inOut",
+     "to": {
+      "scale": 1.03,
+      "transformOrigin": "50% 50%"
+     }
+    },
+    {
+     "do": "flow",
+     "path": "#pw",
+     "count": 3,
+     "dur": 2.4,
+     "color": "#FFD9D9",
+     "r": 7
+    },
+    {
+     "do": "to",
+     "target": "#an",
+     "dur": 1.6,
+     "at": 0.4,
+     "to": {
+      "attr": {
+       "d": "M538 400 C568 470 568 570 538 640 Z"
+      }
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-ok",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "Of the other options, {a}a root replacement {c}or a total arch replacement has not been shown to reduce reoperation, {e}and glue can damage the aortic wall.",
+   "items": [
+    {
+     "cue": "a",
+     "option": 0,
+     "why": "Not shown to reduce reoperation"
+    },
+    {
+     "cue": "c",
+     "option": 2,
+     "why": "A bigger operation, without that benefit"
+    },
+    {
+     "cue": "e",
+     "option": 4,
+     "why": "Glue can damage the aortic tissue"
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "say": "After the repair: {a}a beta-blocker for life, {b}strict control of blood pressure, {c}and regular imaging of the whole aorta.",
+   "title": "After the repair",
+   "items": [
+    {
+     "cue": "a",
+     "text": "Beta-blocker for life",
+     "sub": "Lowers the force and the rate of each beat",
+     "tone": "good",
+     "icon": "check"
+    },
+    {
+     "cue": "b",
+     "text": "Strict blood pressure control",
+     "tone": "good",
+     "icon": "check"
+    },
+    {
+     "cue": "c",
+     "text": "Imaging of the whole aorta",
+     "sub": "CT or MRI at regular intervals, to catch enlargement",
+     "tone": "good",
+     "icon": "check"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Most repairs leave a dissected aorta beyond the graft. {answer}A beta-blocker after the operation reduces reoperation.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Beyond the graft, the dissection **remains**"
+    }
+   ],
+   "answer": "D · **Beta-blocker** therapy after the operation"
+  }
+ ]
+}

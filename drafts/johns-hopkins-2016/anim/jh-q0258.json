@@ -1,0 +1,186 @@
+{
+ "id": "jh-q0258",
+ "topic": "Surgical ventricular restoration",
+ "source": "Johns Hopkins · Q52.3",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which of the following is a relative contraindication to surgical ventricular restoration?",
+   "text": "Which is a **relative contraindication** to **surgical ventricular restoration?**"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}B: pulmonary hypertension. {state}It means advanced disease and a strained right ventricle, which may not survive the operation.",
+   "options": [
+    "Single area of infarction",
+    "Pulmonary hypertension",
+    "Presence of concomitant coronary artery disease",
+    "Presence of severe mitral insufficiency",
+    "Presence of severe tricuspid insufficiency"
+   ],
+   "correct": 1,
+   "statement": "**Pulmonary hypertension** is a relative contraindication to ventricular restoration."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Pressure runs backwards",
+   "say": "{n}Blood passes from the right ventricle through the lungs to the left heart. {lv}Restoration leaves a smaller, stiffer left ventricle, and for a time it fills at a higher pressure. {b}That pressure is passed back to the lungs. {rv}A right ventricle that already faces pulmonary hypertension has no reserve left.",
+   "svg": "<svg viewBox=\"0 0 900 820\" xmlns=\"http://www.w3.org/2000/svg\">\n  <text class=\"mono\" x=\"450\" y=\"70\" text-anchor=\"middle\">FILLING PRESSURES, FROM RIGHT TO LEFT HEART</text>\n  <path class=\"vein\" style=\"stroke-width:30\" d=\"M200 435 L250 435\"/><path class=\"artery\" style=\"stroke-width:30\" d=\"M420 435 L470 435 M640 435 L690 435\"/>\n  <g id=\"c0\"><rect class=\"muscle\" x=\"30\" y=\"360\" width=\"170\" height=\"150\" rx=\"26\"/><text x=\"115\" y=\"448\" text-anchor=\"middle\">RV</text></g><g id=\"c1\"><rect class=\"neutral\" x=\"250\" y=\"360\" width=\"170\" height=\"150\" rx=\"26\"/><text x=\"335\" y=\"448\" text-anchor=\"middle\">Lungs</text></g><g id=\"c2\"><rect class=\"wall\" x=\"470\" y=\"360\" width=\"170\" height=\"150\" rx=\"26\"/><text x=\"555\" y=\"448\" text-anchor=\"middle\">LA</text></g><g id=\"c3\"><rect class=\"muscle\" x=\"690\" y=\"360\" width=\"170\" height=\"150\" rx=\"26\"/><text x=\"775\" y=\"448\" text-anchor=\"middle\">LV</text></g>\n  <rect class=\"panel\" x=\"85\" y=\"120\" width=\"60\" height=\"210\" rx=\"8\"/><rect id=\"p0\" class=\"sysC\" style=\"stroke:none\" x=\"89\" y=\"286\" width=\"52\" height=\"40\" rx=\"5\"/><rect class=\"panel\" x=\"305\" y=\"120\" width=\"60\" height=\"210\" rx=\"8\"/><rect id=\"p1\" class=\"sysC\" style=\"stroke:none\" x=\"309\" y=\"282\" width=\"52\" height=\"44\" rx=\"5\"/><rect class=\"panel\" x=\"525\" y=\"120\" width=\"60\" height=\"210\" rx=\"8\"/><rect id=\"p2\" class=\"sysC\" style=\"stroke:none\" x=\"529\" y=\"290\" width=\"52\" height=\"36\" rx=\"5\"/><rect class=\"panel\" x=\"745\" y=\"120\" width=\"60\" height=\"210\" rx=\"8\"/><rect id=\"p3\" class=\"sysC\" style=\"stroke:none\" x=\"749\" y=\"290\" width=\"52\" height=\"36\" rx=\"5\"/>\n  <path id=\"route\" fill=\"none\" stroke=\"none\" d=\"M115 435 L775 435\"/>\n  <g id=\"l-lv\"><text class=\"s\" x=\"775\" y=\"560\" text-anchor=\"middle\">after restoration:</text><text class=\"s\" x=\"775\" y=\"594\" text-anchor=\"middle\">smaller, stiffer</text></g>\n  <g id=\"l-ph\"><text class=\"bad\" x=\"335\" y=\"560\" text-anchor=\"middle\">pulmonary</text><text class=\"bad\" x=\"335\" y=\"594\" text-anchor=\"middle\">hypertension</text></g>\n  <g id=\"l-rv\"><text class=\"bad big\" x=\"450\" y=\"720\" text-anchor=\"middle\">The right ventricle fails</text></g>\n</svg>\n",
+   "hidden": [],
+   "steps": [
+    {
+     "cue": "n",
+     "do": "flow",
+     "path": "#route",
+     "until": "rv",
+     "count": 5,
+     "dur": 3.0,
+     "color": "#D9584A",
+     "r": 10,
+     "note": "Right ventricle, lungs, left atrium, left ventricle."
+    },
+    {
+     "cue": "lv",
+     "do": "to",
+     "target": "#c3 rect",
+     "dur": 0.9,
+     "note": "Smaller cavity: a higher filling pressure at first.",
+     "to": {
+      "attr": {
+       "x": 716,
+       "width": 118,
+       "y": 380,
+       "height": 110
+      }
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-lv"
+    },
+    {
+     "do": "to",
+     "target": "#p3",
+     "at": 0.5,
+     "dur": 0.9,
+     "to": {
+      "attr": {
+       "y": 166,
+       "height": 160
+      },
+      "fill": "#E8472A"
+     }
+    },
+    {
+     "cue": "b",
+     "do": "to",
+     "target": "#p2",
+     "dur": 0.8,
+     "note": "Left atrial pressure rises, then pulmonary pressure.",
+     "to": {
+      "attr": {
+       "y": 176,
+       "height": 150
+      },
+      "fill": "#E8472A"
+     }
+    },
+    {
+     "do": "to",
+     "target": "#p1",
+     "at": 0.7,
+     "dur": 0.8,
+     "to": {
+      "attr": {
+       "y": 196,
+       "height": 130
+      },
+      "fill": "#E8472A"
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-ph",
+     "at": 0.9
+    },
+    {
+     "cue": "rv",
+     "do": "to",
+     "target": "#c0 rect",
+     "dur": 1.0,
+     "note": "High afterload on a weak right ventricle: it dilates and fails.",
+     "to": {
+      "fill": "#E8472A",
+      "stroke": "#8E2B1A",
+      "attr": {
+       "x": 14,
+       "width": 202,
+       "y": 344,
+       "height": 182
+      }
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-rv",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "say": "{a}A single area of infarction is the best case for restoration. {b}Coronary disease is bypassed, {c}and severe mitral or tricuspid insufficiency is repaired, at the same operation.",
+   "title": "The other options",
+   "head": [
+    "Finding",
+    "What it means"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "Single area of infarction",
+      "{+The ideal candidate+}"
+     ],
+     "cue": "a"
+    },
+    {
+     "cells": [
+      "Coronary artery disease",
+      "Bypass at the same operation"
+     ],
+     "cue": "b"
+    },
+    {
+     "cells": [
+      "Severe mitral or tricuspid insufficiency",
+      "Repair at the same operation"
+     ],
+     "cue": "c"
+    },
+    {
+     "cells": [
+      "Pulmonary hypertension",
+      "{-Relative contraindication-}"
+     ],
+     "hi": true
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Restoration needs a right ventricle with reserve. {answer}Pulmonary hypertension is a relative contraindication.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "The **right ventricle** must have reserve"
+    }
+   ],
+   "answer": "B · **Pulmonary hypertension**"
+  }
+ ],
+ "look": "plate"
+}

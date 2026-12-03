@@ -1,0 +1,160 @@
+{
+ "id": "jh-q0251",
+ "topic": "Mechanical circulatory support",
+ "source": "Johns Hopkins · Q51.1",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which is not a currently accepted use for mechanical circulatory support?",
+   "text": "Which is **not** a currently accepted use for **mechanical circulatory support?**"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}D: a bridge to donation. {state}A pump is never implanted to preserve a patient's organs for other people.",
+   "options": [
+    "Bridge to transplant: support while awaiting a heart",
+    "Destination therapy: lifelong support for end-stage heart failure",
+    "Bridge to recovery: unload the heart after a reversible insult",
+    "Bridge to donation: support while assessing organs for transplant",
+    "Bridge to bridge: support before deciding on a permanent device"
+   ],
+   "correct": 3,
+   "statement": "**Bridge to donation** is not an accepted use of mechanical circulatory support."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Where each bridge leads",
+   "say": "{t}A pump can carry a patient to a transplant. {r}It can rest the heart until it recovers. {d}It can buy time to decide who is a candidate for a permanent device. {dt}Or it can stay for life: destination therapy. {x}Every one of these serves the patient. A bridge to donation would serve somebody else, and it is not an indication.",
+   "svg": "<svg viewBox=\"0 0 900 860\" xmlns=\"http://www.w3.org/2000/svg\">\n  <text class=\"mono\" x=\"150\" y=\"210\" text-anchor=\"middle\">THE PATIENT</text>\n  <path id=\"br-t\" class=\"ln-sysB\" stroke-width=\"14\" stroke-linecap=\"round\" d=\"M250 430 C380 430 420 110 556 110\"/><path id=\"br-r\" class=\"ln-sysB\" stroke-width=\"14\" stroke-linecap=\"round\" d=\"M250 430 C380 430 420 270 556 270\"/><path id=\"br-d\" class=\"ln-sysB\" stroke-width=\"14\" stroke-linecap=\"round\" d=\"M250 430 C380 430 420 430 556 430\"/><path id=\"br-x\" class=\"ln-accent\" stroke-width=\"14\" stroke-linecap=\"round\" d=\"M250 430 C380 430 420 750 556 750\"/>\n  <circle class=\"muscle\" cx=\"150\" cy=\"430\" r=\"104\"/>\n  <circle class=\"metal\" cx=\"150\" cy=\"430\" r=\"46\"/><path class=\"line\" d=\"M150 398 L150 462 M118 430 L182 430\"/>\n  <text class=\"s\" x=\"150\" y=\"256\" text-anchor=\"middle\">failing heart</text><text class=\"s\" x=\"150\" y=\"290\" text-anchor=\"middle\">on a pump</text>\n  <g id=\"b-t\"><rect class=\"panel\" x=\"560\" y=\"54\" width=\"310\" height=\"112\" rx=\"14\"/><text x=\"715\" y=\"106\" text-anchor=\"middle\">Transplant</text><text class=\"s\" x=\"715\" y=\"144\" text-anchor=\"middle\">bridge to transplant</text></g><g id=\"b-r\"><rect class=\"panel\" x=\"560\" y=\"214\" width=\"310\" height=\"112\" rx=\"14\"/><text x=\"715\" y=\"266\" text-anchor=\"middle\">Recovery</text><text class=\"s\" x=\"715\" y=\"304\" text-anchor=\"middle\">bridge to recovery</text></g><g id=\"b-d\"><rect class=\"panel\" x=\"560\" y=\"374\" width=\"310\" height=\"112\" rx=\"14\"/><text x=\"715\" y=\"426\" text-anchor=\"middle\">A decision</text><text class=\"s\" x=\"715\" y=\"464\" text-anchor=\"middle\">bridge to bridge</text></g><g id=\"b-x\"><rect class=\"panel\" x=\"560\" y=\"694\" width=\"310\" height=\"112\" rx=\"14\"/><text x=\"715\" y=\"746\" text-anchor=\"middle\">Organ donation</text><text class=\"s\" x=\"715\" y=\"784\" text-anchor=\"middle\">not a use</text></g>\n  <g id=\"b-dt\"><rect class=\"sysA\" x=\"40\" y=\"660\" width=\"330\" height=\"112\" rx=\"14\"/><text x=\"205\" y=\"712\" text-anchor=\"middle\">Destination therapy</text><text class=\"s\" x=\"205\" y=\"750\" text-anchor=\"middle\" style=\"fill:#25282D\">the pump for life</text></g>\n  <path id=\"br-dt\" class=\"ln-sysA\" stroke-width=\"14\" stroke-linecap=\"round\" d=\"M150 534 L150 656\"/>\n  <g id=\"cross\"><path class=\"line\" style=\"stroke:#25282D; stroke-width:10\" d=\"M420 590 L480 650 M480 590 L420 650\"/></g>\n</svg>\n",
+   "hidden": [],
+   "steps": [
+    {
+     "cue": "t",
+     "do": "draw",
+     "target": "#br-t",
+     "dur": 0.8,
+     "note": "Bridge to transplant: perfusion kept up while waiting for a heart."
+    },
+    {
+     "do": "show",
+     "target": "#b-t",
+     "at": 0.5
+    },
+    {
+     "cue": "r",
+     "do": "draw",
+     "target": "#br-r",
+     "dur": 0.8,
+     "note": "Bridge to recovery: a reversible insult, such as myocarditis."
+    },
+    {
+     "do": "show",
+     "target": "#b-r",
+     "at": 0.5
+    },
+    {
+     "cue": "d",
+     "do": "draw",
+     "target": "#br-d",
+     "dur": 0.8,
+     "note": "Bridge to bridge: temporary support until candidacy is clear."
+    },
+    {
+     "do": "show",
+     "target": "#b-d",
+     "at": 0.5
+    },
+    {
+     "cue": "dt",
+     "do": "draw",
+     "target": "#br-dt",
+     "dur": 0.6,
+     "note": "Destination therapy: permanent, for those who cannot be transplanted."
+    },
+    {
+     "do": "show",
+     "target": "#b-dt",
+     "at": 0.4
+    },
+    {
+     "cue": "x",
+     "do": "draw",
+     "target": "#br-x",
+     "dur": 0.8
+    },
+    {
+     "do": "show",
+     "target": "#b-x",
+     "at": 0.5
+    },
+    {
+     "do": "show",
+     "target": "#cross",
+     "at": 3.2,
+     "pop": true,
+     "note": "Support is given only for the patient's own benefit."
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "say": "{a}Bridge to transplant and destination therapy are the two commonest. {b}Bridge to recovery and bridge to bridge use temporary devices.",
+   "title": "The accepted uses",
+   "head": [
+    "Use",
+    "Aim"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "Bridge to transplant",
+      "Keep the organs perfused until a heart comes"
+     ],
+     "cue": "a"
+    },
+    {
+     "cells": [
+      "Destination therapy",
+      "Permanent, when transplant is not possible"
+     ]
+    },
+    {
+     "cells": [
+      "Bridge to recovery",
+      "Unload the heart while it heals"
+     ],
+     "cue": "b"
+    },
+    {
+     "cells": [
+      "Bridge to bridge",
+      "Time to decide on a permanent device"
+     ]
+    },
+    {
+     "cells": [
+      "Bridge to donation",
+      "{-Not an indication-}"
+     ],
+     "hi": true
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Transplant, recovery, decision, destination. {answer}A bridge to donation is not an accepted use.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Four uses: **transplant, recovery, decision, destination**"
+    }
+   ],
+   "answer": "D · **Bridge to donation** is not accepted"
+  }
+ ],
+ "look": "plate"
+}

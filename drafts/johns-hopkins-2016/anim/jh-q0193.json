@@ -1,0 +1,237 @@
+{
+ "id": "jh-q0193",
+ "topic": "Inflammatory aneurysms",
+ "source": "Johns Hopkins · Q39.3",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which statement is true of the other forms of aneurysmal disease?",
+   "text": "Which is **true** for other forms of **aneurysmal disease?**"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}D: the leading cause of death in Behcet disease is aneurysm rupture. {state}In Behcet disease, a ruptured aneurysm is what kills.",
+   "options": [
+    "Syphilitic aortitis is due to chronic inflammation of the adventitia",
+    "Takayasu arteritis primarily results in subclavian aneurysms",
+    "Mycotic aneurysms are typically diffuse and fusiform",
+    "The leading cause of death in Behcet disease is aneurysm rupture",
+    "Giant cell arteritis is not associated with thoracic aneurysms"
+   ],
+   "correct": 3,
+   "statement": "In Behçet disease the leading cause of death is **rupture of an aneurysm.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Two shapes of aneurysm",
+   "say": "Aneurysms come in two shapes. {fus}Fusiform: the whole circumference dilates, as in degenerative disease. {inf}Saccular: inflammation or infection eats through one spot of the wall, {sac}and a pouch blows out, as in infection and in Behcet disease. {rup}It ruptures readily.",
+   "svg": "<svg viewBox=\"50 90 790 740\" xmlns=\"http://www.w3.org/2000/svg\">\n  <path id=\"fu\" d=\"M160 130 C160 300 160 520 160 690 L280 690 C280 520 280 300 280 130 Z\" fill=\"#5E1418\"/>\n  <path id=\"fl\" d=\"M160 130 C160 300 160 520 160 690\" fill=\"none\" stroke=\"#C98A8A\" stroke-width=\"20\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path id=\"fr\" d=\"M280 130 C280 300 280 520 280 690\" fill=\"none\" stroke=\"#C98A8A\" stroke-width=\"20\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  <path id=\"sl\" d=\"M500 130 L500 690 L620 690 L620 490 C620 470 620 430 620 410 C620 390 620 350 620 330 L620 130 Z\" fill=\"#5E1418\"/>\n  <path d=\"M500 130 L500 690\" fill=\"none\" stroke=\"#C98A8A\" stroke-width=\"20\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path id=\"sw\" d=\"M620 130 L620 330 C620 350 620 390 620 410 C620 430 620 470 620 490 L620 690\" fill=\"none\" stroke=\"#C98A8A\" stroke-width=\"20\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  <g id=\"infl\"><circle cx=\"622\" cy=\"372\" r=\"9\" fill=\"#FFD166\"/><circle cx=\"618\" cy=\"410\" r=\"9\" fill=\"#FFD166\"/><circle cx=\"622\" cy=\"448\" r=\"9\" fill=\"#FFD166\"/></g>\n  <g id=\"burst\"><rect x=\"750\" y=\"392\" width=\"30\" height=\"36\" fill=\"#0E0D0C\"/><path d=\"M764 388 L782 372 M770 410 L796 410 M764 432 L782 448\" fill=\"none\" stroke=\"#F87171\" stroke-width=\"6\" stroke-linecap=\"round\"/></g>\n  <path id=\"j1\" d=\"M762 404 C800 380 830 350 850 300\" fill=\"none\"/><path id=\"j2\" d=\"M764 410 C810 410 850 420 880 440\" fill=\"none\"/><path id=\"j3\" d=\"M762 416 C800 450 820 500 836 560\" fill=\"none\"/>\n  <g id=\"t-f\"><text x=\"220\" y=\"752\" text-anchor=\"middle\" class=\"hl\">Fusiform</text><text x=\"220\" y=\"788\" text-anchor=\"middle\" class=\"s\">diffuse: degenerative</text></g>\n  <g id=\"t-s\"><text x=\"590\" y=\"752\" text-anchor=\"middle\" class=\"hl\">Saccular</text><text x=\"590\" y=\"788\" text-anchor=\"middle\" class=\"s\">focal: infection, Behçet</text></g>\n  <g id=\"l-rup\"><text class=\"big bad\" x=\"660\" y=\"262\">Rupture</text></g>\n</svg>\n",
+   "hidden": [],
+   "steps": [
+    {
+     "cue": "fus",
+     "do": "to",
+     "target": "#fl",
+     "dur": 1.4,
+     "note": "Fusiform: the whole circumference dilates.",
+     "to": {
+      "attr": {
+       "d": "M160 130 C82 300 82 520 160 690"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#fr",
+     "dur": 1.4,
+     "to": {
+      "attr": {
+       "d": "M280 130 C358 300 358 520 280 690"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#fu",
+     "dur": 1.4,
+     "to": {
+      "attr": {
+       "d": "M160 130 C82 300 82 520 160 690 L280 690 C358 520 358 300 280 130 Z"
+      }
+     }
+    },
+    {
+     "do": "show",
+     "target": "#t-f",
+     "at": 0.6
+    },
+    {
+     "cue": "inf",
+     "do": "show",
+     "target": "#infl circle",
+     "pop": true,
+     "stagger": 0.12,
+     "note": "Inflammation or infection destroys one spot of the wall."
+    },
+    {
+     "do": "to",
+     "target": "#infl",
+     "dur": 0.4,
+     "repeat": 5,
+     "yoyo": true,
+     "at": 0.4,
+     "to": {
+      "scale": 1.25,
+      "transformOrigin": "50% 50%"
+     }
+    },
+    {
+     "cue": "sac",
+     "do": "to",
+     "target": "#sw",
+     "dur": 1.5,
+     "ease": "power2.out",
+     "note": "Saccular: a focal pouch blows out.",
+     "to": {
+      "attr": {
+       "d": "M620 130 L620 330 C670 296 764 326 764 410 C764 494 670 524 620 490 L620 690"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#sl",
+     "dur": 1.5,
+     "ease": "power2.out",
+     "to": {
+      "attr": {
+       "d": "M500 130 L500 690 L620 690 L620 490 C670 524 764 494 764 410 C764 326 670 296 620 330 L620 130 Z"
+      }
+     }
+    },
+    {
+     "do": "hide",
+     "target": "#infl",
+     "dur": 0.5
+    },
+    {
+     "do": "show",
+     "target": "#t-s",
+     "at": 0.7
+    },
+    {
+     "cue": "rup",
+     "do": "show",
+     "target": "#burst",
+     "dur": 0.2,
+     "note": "It ruptures readily: the leading cause of death in Behçet disease."
+    },
+    {
+     "do": "flow",
+     "path": "#j1",
+     "count": 5,
+     "dur": 1.0
+    },
+    {
+     "do": "flow",
+     "path": "#j2",
+     "count": 5,
+     "dur": 1.0
+    },
+    {
+     "do": "flow",
+     "path": "#j3",
+     "count": 5,
+     "dur": 1.0
+    },
+    {
+     "do": "show",
+     "target": "#l-rup",
+     "pop": true,
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "type": "figure",
+   "say": "{sac}Here is one on CT: a saccular, infected aneurysm of the aortic arch.",
+   "title": "A saccular aneurysm",
+   "image": "lib:images/rutherford-vascular/fig-78.1.jpg",
+   "cite": "Rutherford's Vascular Surgery, Fig. 78.1",
+   "marks": [
+    {
+     "cue": "sac",
+     "kind": "ring",
+     "x": 0.5,
+     "y": 0.37,
+     "r": 0.15,
+     "label": "Saccular mycotic aneurysm",
+     "tone": "bad",
+     "side": "bottom"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "say": "{b}Behcet disease: aneurysms that rupture. {s}Syphilis destroys the media of the ascending aorta. {t}Takayasu mostly narrows and blocks. {m}Mycotic aneurysms are saccular and focal. {g}Giant cell arteritis does cause thoracic aneurysms.",
+   "title": "Which disease does what",
+   "head": [
+    "Disease",
+    "What it does"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "Behçet",
+      "Aneurysms that rupture: the leading cause of death"
+     ],
+     "cue": "b",
+     "hi": true
+    },
+    {
+     "cells": [
+      "Syphilis",
+      "Destroys the media of the ascending aorta"
+     ],
+     "cue": "s"
+    },
+    {
+     "cells": [
+      "Takayasu",
+      "Stenosis and occlusion more than aneurysm"
+     ],
+     "cue": "t"
+    },
+    {
+     "cells": [
+      "Mycotic",
+      "Saccular and focal, not fusiform"
+     ],
+     "cue": "m"
+    },
+    {
+     "cells": [
+      "Giant cell arteritis",
+      "Thoracic aortic aneurysm, years later"
+     ],
+     "cue": "g"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Saccular aneurysms come from a wall destroyed at one spot. {answer}In Behcet disease, aneurysm rupture is the leading cause of death.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "**Saccular** aneurysm: a wall destroyed at one spot"
+    }
+   ],
+   "answer": "D · In Behçet disease, **aneurysm rupture** is the leading cause of death"
+  }
+ ]
+}

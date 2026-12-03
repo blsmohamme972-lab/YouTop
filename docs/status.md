@@ -1,8 +1,33 @@
 # Where the work stands
 
-Updated 2026-12-02 (Animations: a third tab, tool, app 2.9, first storyboards; before that, 2026-11-26: pictures-first production line; a style and quotation source per hundred lessons; SESAT 13 pictures checked; SESATS 12 prompts 1-100 with 100 new symbols). Whoever works on YouTop next: read `CLAUDE.md`, then this, then
+Updated 2026-12-03 (Animations: the second fifty in a new look, 10 published, see the first section; the first fifty written and published; before that, 2026-11-26: pictures-first production line; a style and quotation source per hundred lessons; SESAT 13 pictures checked; SESATS 12 prompts 1-100 with 100 new symbols). Whoever works on YouTop next: read `CLAUDE.md`, then this, then
 `docs/content-guide.md` and the `youtop-lessons` skill. Rewrite this file whenever the state changes (it replaces the
 `status-<n>.txt` files in the Drive folder "YouTop private", which stop at 7).
+
+## ANIMATIONS, THE SECOND FIFTY (the owner, 2026-12-03): done and published
+
+The owner: «اكمل ٥٠ انميشن، استخدم الستايل المناسب الافضل من github.com/blsmohamme972-lab/lemo-opuscar», then
+«github.com/anthropics/skills Use». One agent, alone, no helpers (the economy rule below stands).
+
+- **Style chosen: "Color-Coded Mechanism"** of lemo-opuscar (an anatomy plate: pale ground, one flat colour for each
+  system, one accent, leader labels), refined with `frontend-design` of anthropics/skills (plain scenes as rows on
+  hairlines instead of cards, numbered figures, the boldness kept for the drawing). It is the **plate look**:
+  `"look": "plate"` in a storyboard; described in `docs/animation-guide.md`. The first fifty keep the dark page.
+- **App 2.9.2 (versionCode 22)** knows the plate look (only `tools/anim/player` changed, synced into the app). Built,
+  signed with the real key and sent to the owner on 2026-12-03. **On an older app the new films show wrong colours**:
+  if the owner reports odd colours, they have not installed 2.9.2.
+- **The fifty**: the next lessons in book order that have no Animation, `jh-q0239` to `jh-q0328` (ids missing in
+  between do not exist). Sources `drafts/johns-hopkins-2016/anim/src/l/<n>.py`, written and checked one at a time.
+- **Done and published: all 50, `jh-q0239` to `jh-q0328`** (2026-12-03). Johns Hopkins now has 100 lessons with an
+  Animation (`jh-q0151` to `0328`). Next lessons without one start at `jh-q0329`.
+- `jh-q0239` to `0269` have the earlier, simpler drawings; from `jh-q0270` on the drawings use the atlas kit (the owner's
+  correction "الرسم ليس احترافي" was for the coming lessons). Redraw the older ones only if the owner asks.
+- **The owner on 2026-12-03, after seeing the first thirty: «الرسم ليس احترافي، ارسم شكل افضل في الدروس القادمة».** Plain ellipses and
+  boxes are not accepted. From `jh-q0276` on (and 270, 272, 273 redrawn) every drawing is built from `src/atlas.py`: real anatomy
+  with two-tone shading, own-colour outlines, hatched cut faces and one contact shadow (`heart()`, `short_axis()`, `kidney()`,
+  `skin()`, `valve_frame()`, `tube()`, `cel()`, `inset()` to enlarge a part). Draw new things the same way; look at each at full
+  size before using it. See "Drawings that look professional" in `docs/animation-guide.md`. `src/parts.py` holds drawings to reuse (`heart4`, `lv_long` + `lv_morph`, `myocardium`, `cells`, `antibody`).
+- Publish every ten: `anim.py attach <export> <the new json files>` then `publish.py <export> --no-check -m "..."`.
 
 ## ANIMATIONS (the owner, 2026-12-02): a third tab; start here for that work
 
@@ -44,25 +69,43 @@ groups of agents or workflows unless the owner asks, no production before the ow
 batched steps, short messages. Quality stays: `anim.py` checks every film, and the medicine and every preview sheet
 are checked before anything is published.
 
-State on 2026-12-02:
+State on 2026-12-03 (the owner: «اكمل ٥٠ درس بشكل احترافي جدا بنفسك دون فتح عدة عملاء»; the work took two days):
 
-- App 2.9 (versionCode 20) built, signed and sent to the owner; the work is on branch `ccr-4d386cf7-4se1m2`.
-- Published with their Animation: `jh-q0178` (made by hand, the model) and the four pilot lessons `jh-q0182`,
-  `jh-q0207`, `jh-q0218`, `jh-q0231` (each written by one agent and checked by a second; all four judged good, answers
-  match the lessons). The lesson `jh-q0182` had a scanning slip in option A ("0.7 em"), corrected to "0.7 cm".
-- **2.9 showed the Animation tab all black on the owner's phone** (voice and progress bar worked). Cause found in
-  code: the WebView had no layout params, so the page saw a height of 0 and scaled the film to nothing. Fixed in
-  **2.9.1 (versionCode 21), sent to the owner; not yet confirmed on their phone.** If still black, ask for a screenshot;
-  the Robolectric screen test cannot draw WebView content, so only the phone can confirm it.
-- **Next, asked by the owner ("اكمل ١٠ دروس اخرى"):** animations for `jh-q0179`, `0180`, `0183`, `0184`, `0186`,
-  `0187`, `0189`, `0190`, `0191`, `0192`. Started (one agent per lesson, no second reviewer, per the economy rule) and
-  then stopped by the owner's "Stop and handoff" before any file was written: nothing of them exists yet. Check the
-  medicine and every preview sheet yourself before publishing them.
-- Merged into `main` on 2026-12-02 (pull request #194): `main` holds the code of 2.9.1 that the owner's phone runs.
-- **Waiting for the owner's opinion of the look on their phone before the other 45** (`jh-q0179` to `jh-q0238`, in book
-  order, less the five done). Do not start them unasked.
-- After 2.9 was sent, one small player fix was made (a ring on a book picture showed as a dot before it was drawn);
-  it reaches the phone with the next APK (`tools/anim/sync-app.sh` was run).
+- **The fifty are done.** Johns Hopkins `jh-q0178` to `jh-q0238` in book order, every lesson of that range, each with
+  its Animation: storyboards in `drafts/johns-hopkins-2016/anim/`, sources in `anim/src/l/`.
+- **All fifty are published** on `content` (2026-12-03) and were read back from the public address. GitHub refused
+  pushes twice in these two days (403, "push_denied"); each time the owner reconnected GitHub at
+  claude.ai/connect-github and the push went through at once. If it happens again, ask them for exactly that.
+- **Next, when the owner asks:** more Animations (the next lessons in book order are `jh-q0239` onwards; the owner
+  first said "fifty to begin with"), or back to the pictures-first line below. Ask which.
+- One agent wrote all of them, one lesson at a time, no helpers (the owner's order). Each film: question, answer,
+  "Additional info", one or two drawings that move (a heart that dilates, a clot that organises, a cast peeled out,
+  an action potential drawn), a book picture with a pointer where the library has a clear one, a short list or
+  table, the recap. 60 to 75 seconds each. Every preview sheet was looked at; the medicine follows the lesson's own
+  explanation and standard textbooks (numbers that could not be confirmed were left out).
+- **How they are written (use this; it is fast):** `drafts/johns-hopkins-2016/anim/src/`. `sb.py` has small helpers
+  so a storyboard is a short Python file (`src/l/<n>.py`, the drawing as plain SVG text); `run.py <n>` builds
+  `anim/jh-q<n>.json`, runs the preview and saves compact sheets of the moments; `show.py <n> …` prints the lessons'
+  questions. Set `YOUTOP_IMAGES`, `YOUTOP_EXPORT` (a `publish.py --export` folder) and `YOUTOP_SHEETS`. The 37+5
+  sources in `src/l/` are the models: copy the closest one.
+- Things learned the hard way:
+  - The voice (edge-tts) fails with a certificate error in cloud sessions until the proxy certificate is added:
+    `cat /root/.ccr/ca-bundle.crt >> $(python3 -c "import certifi;print(certifi.where())")`.
+  - The voice speaks about 2.2 words a second: **keep a film under about 150 spoken words** or it passes 75 s.
+  - In a drawing, `font-size` and `fill` on a `<text>` must be written as `style="..."`; plain attributes lose to the
+    player's stylesheet.
+  - A thing hidden by a step cannot be brought back with `show` (it would start hidden): use
+    `{"do": "to", "to": {"autoAlpha": 1}}`. A dashed line that is drawn with `draw` ends up solid.
+  - Punctuation right after a `**marked**` word wraps alone to the next line: `sb.py` moves it inside the mark.
+  - `"random(-80, 80)"` works as a value in `to` (used for the muscle fibres in disarray, `jh-q0227`).
+  - `preview` now also notes labels of a drawing that overlap or run off the screen (`render.js`).
+  - `publish.py` without `--no-check` reads every file of every book back, one by one (over ten minutes): publish
+    with `--no-check` and compare the new `.anim` files and `catalog.json` with `curl` yourself.
+- App: 2.9.1 (versionCode 21) is what the owner has; **whether the black Animation tab is fixed on their phone is
+  still not confirmed** (asked again on 2026-12-02, no answer yet). The player was not changed today, so no new APK
+  is needed for these films.
+- This branch is not merged into `main` yet (it holds drafts, this file and the small `render.js`/`anim.py` change;
+  nothing the phone runs). Merge it when the fifty are done.
 
 ## THE OWNER'S PLAN OF 2026-11-26: PICTURES FIRST, ALL CARDIAC SURGERY; start here
 

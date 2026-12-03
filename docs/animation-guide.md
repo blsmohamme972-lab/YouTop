@@ -225,6 +225,36 @@ book's name and the figure number.
 Use the plain scenes sparingly: one or two a film. Each screen should hold little: a title of a few
 words, lines of a few words. The voice carries the sentence; the screen carries the key words.
 
+## The plate look (from `jh-q0239` on)
+
+The owner asked (2026-12-03) for the next fifty in the best fitting style of their style library,
+`blsmohamme972-lab/lemo-opuscar`, and to use the design guidance of `anthropics/skills`
+(`frontend-design`). The style chosen is **Color-Coded Mechanism** ("coloured like an anatomy
+plate"): a pale flat ground, one flat colour for each system with an outline in a darker shade of
+the same colour, one accent for the part the film is about, labels that grow out of the part on a
+thin leader, a figure line in spaced capitals. A storyboard takes it with **`"look": "plate"`** at
+its top (`sb.py` writes it by default); films without it keep the dark page. It needs app 2.9.2 or
+newer. Everything above still holds; what changes when you draw:
+
+- The ground is pale: write dark text. Never `fill="#fff"` text on the ground; white text only on a
+  filled shape (`style="fill:#FBF9F4"`).
+- **Colour is the structure.** Give every part the class of its system and keep the same meaning
+  through the film: `muscle`, `wall`, `cavity`, `artery`, `vein` for anatomy; `sysA` (warm yellow),
+  `sysB` (grey green), `sysC` (grey violet) for three things to tell apart (donor and recipient,
+  drug and target, three risk factors); `neutral` for whatever is not being discussed; `accent`
+  (red-orange) for the one part the film is about, at its moment. Lines in those colours:
+  `ln-neutral`, `ln-sysA`, `ln-sysB`, `ln-sysC`, `ln-accent` (give `stroke-width`).
+- A part changes by being **dyed**, not faded in whole: `to(target, fill="#E8472A", stroke="#8E2B1A")`.
+- A cut face is hatched: `fill="url(#hatch)"` (or `#hatch-accent`). `shade` laid over a solid is
+  its darker side.
+- A label has a `lead` (a thin solid line here) that starts in a `dot` on the part:
+  `<circle class="dot" r="6"/>`. One or two labels a stage; the rest of the plate stays quiet.
+- In the plain scenes the rows sit on hairlines, like the legend of a plate, and a drawing or a book
+  picture is numbered by itself ("Fig. 1"). Write notes as sentences: "1. The heart is explanted."
+- Moving a thing that has a `transform` attribute: `x` and `y` in `to` are then absolute positions,
+  and a `rotate(...)` in that attribute breaks the move. Draw it turned instead.
+- `src/parts.py` has shared parts (a field of myocardium, scattered cells, an antibody).
+
 ## What the preview tells you
 
 `preview` makes the voice, lays the film out and saves sheets of three moments each (the end of
@@ -240,3 +270,25 @@ all be fixed, and notes. Then look at every sheet and ask:
 
 Storyboards are kept in `drafts/<book id>/anim/<lesson id>.json`. Publishing them with the lessons
 and playing them in the app is described in `docs/status.md` (the Animation section).
+
+## Drawings that look professional (the owner's correction, 2026-12-03)
+
+The owner rejected drawings made of plain ellipses, boxes and flat strokes ("الرسم ليس احترافي"). A drawing must look like a plate
+from an anatomy atlas. `drafts/johns-hopkins-2016/anim/src/atlas.py` holds the kit; use it and add to it:
+
+- `cel(d, cls, ident, hatch=)`: a closed shape with its own-colour outline and a darker rim on the lower right (two-tone
+  shading). `hatch=True` marks a cut face. `tube(d, width, kind, ident)`: a vessel with outline, body and shaded side
+  (`art`, `ven`, `neu`, `gold`). `ground(cx, cy, rx)`: the one soft shadow under the object. Start a drawing with `DEFS`.
+- Ready anatomy: `heart()` (frontal section: four chambers, valves, chords, papillary muscles, great vessels, every part with
+  an id), `short_axis()` (ventricles cut across; morph `#cav` with `ring(*SAX, r, rt)`), `kidney()`, `skin()`,
+  `valve_frame()` + `occluder(kind)` + `plume()` (mechanical valves and their jets).
+  `heart("tof")` and `heart("repaired")` (tetralogy of Fallot before and after repair; `RV_DIL`, `VENT_DIL` to dilate the
+  right ventricle), `conduction()` (sinus node, AV node, His bundle and branches, laid over `heart()`), `arteriole()` (a small
+  artery cut across; morph `#lumen` and `#endo` with `ring`), `mapcas()` (lungs, descending aorta, collaterals, small true
+  pulmonary arteries) and `embryo()` (foregut, lung buds, splanchnic plexus, sixth arch).
+- `inset(drawing, box, at, scale)` shows one part of a drawing enlarged and returns a function that takes a point of the
+  drawing to the page; `tr(path, T)` takes a whole path through it (for flows and labels).
+- A shaded shape is several paths: morph all of them (`to("#lad path", attr={"d": ...})`), dye the body only
+  (`"#lad .body"`). A group that must grow or shrink is scaled whole (`svgOrigin`).
+- The subject fills most of the width; one primary label; labels in clear space with a dot and a leader.
+- Look at a new drawing alone at full size before animating it (a page with `style.css`, class `look-plate`, and the svg).

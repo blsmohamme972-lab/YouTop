@@ -1,0 +1,190 @@
+{
+ "id": "jh-q0215",
+ "topic": "Surgery for atrial fibrillation",
+ "source": "Johns Hopkins · Q43.5",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which statement is true of outcomes after surgery for atrial fibrillation?",
+   "text": "Which is **true** regarding **outcomes after surgery** for atrial fibrillation?"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}B: one-year freedom from atrial fibrillation after Cox-Maze 4, off antiarrhythmic medications, is 80 percent. {state}Eighty percent at one year, without drugs.",
+   "options": [
+    "Long-term freedom from AF after Cox-Maze IV for lone AF is 80 percent",
+    "One-year freedom from AF after Cox-Maze IV off antiarrhythmic medications is 80 percent",
+    "A biatrial lesion set does not improve late freedom from AF",
+    "Isolation of the entire posterior left atrium does not improve drug-free freedom from AF",
+    "Freedom from AF after PVI for paroxysmal AF ranges between 65 and 80 percent"
+   ],
+   "correct": 1,
+   "statement": "One year after Cox-Maze IV, about **80%** are free of AF without antiarrhythmic drugs."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Building the lesion set",
+   "say": "{pvi}Isolating the pulmonary veins comes first. {box}Joining the rings isolates the whole posterior wall, the box lesion: better drug-free success. {mi}A mitral line and removal of the appendage complete the left side. {ra}Right atrial lines make it biatrial: better late freedom.",
+   "svg": "<svg viewBox=\"30 70 840 700\" xmlns=\"http://www.w3.org/2000/svg\">\n  <!-- left atrium from behind -->\n  <path d=\"M206 284 L104 238\" fill=\"none\" stroke=\"#8A4A55\" stroke-width=\"50\" stroke-linecap=\"round\"/><path d=\"M206 478 L104 524\" fill=\"none\" stroke=\"#8A4A55\" stroke-width=\"50\" stroke-linecap=\"round\"/><path d=\"M474 284 L576 238\" fill=\"none\" stroke=\"#8A4A55\" stroke-width=\"50\" stroke-linecap=\"round\"/><path d=\"M474 478 L576 524\" fill=\"none\" stroke=\"#8A4A55\" stroke-width=\"50\" stroke-linecap=\"round\"/>\n  <path id=\"laa\" d=\"M232 240 C204 184 262 156 300 190 C320 208 308 236 286 246 Z\" fill=\"#5A2A33\" stroke=\"#B8707A\" stroke-width=\"5\"/>\n  <rect x=\"180\" y=\"230\" width=\"320\" height=\"300\" rx=\"86\" fill=\"#3A1820\" stroke=\"#B8707A\" stroke-width=\"6\"/>\n  <rect id=\"box\" x=\"196\" y=\"246\" width=\"288\" height=\"268\" rx=\"60\" fill=\"rgba(74,222,128,.16)\"/>\n  <text class=\"mono\" x=\"340\" y=\"372\" text-anchor=\"middle\">LEFT ATRIUM</text>\n  <text class=\"s\" x=\"340\" y=\"404\" text-anchor=\"middle\" style=\"font-size:23px\">posterior wall</text>\n  <path d=\"M236 592 C300 618 380 618 444 592\" fill=\"none\" stroke=\"#F1DFC0\" stroke-width=\"9\" stroke-linecap=\"round\"/>\n  <text class=\"s\" x=\"340\" y=\"644\" text-anchor=\"middle\" style=\"font-size:23px\">mitral annulus</text>\n  <ellipse class=\"pvi\" cx=\"176\" cy=\"381\" rx=\"52\" ry=\"150\" fill=\"none\" stroke=\"#4ADE80\" stroke-width=\"7\" stroke-dasharray=\"15 9\" stroke-linecap=\"round\"/><ellipse class=\"pvi\" cx=\"504\" cy=\"381\" rx=\"52\" ry=\"150\" fill=\"none\" stroke=\"#4ADE80\" stroke-width=\"7\" stroke-dasharray=\"15 9\" stroke-linecap=\"round\"/>\n  <path class=\"bx\" d=\"M196 244 L484 244\" fill=\"none\" stroke=\"#4ADE80\" stroke-width=\"7\" stroke-dasharray=\"15 9\" stroke-linecap=\"round\"/><path class=\"bx\" d=\"M196 518 L484 518\" fill=\"none\" stroke=\"#4ADE80\" stroke-width=\"7\" stroke-dasharray=\"15 9\" stroke-linecap=\"round\"/>\n  <path id=\"mi\" d=\"M390 518 L390 604\" fill=\"none\" stroke=\"#4ADE80\" stroke-width=\"7\" stroke-dasharray=\"15 9\" stroke-linecap=\"round\"/>\n  <path id=\"cut\" d=\"M222 252 L296 236\" fill=\"none\" stroke=\"#4ADE80\" stroke-width=\"8\" stroke-linecap=\"round\"/>\n  <!-- right atrium -->\n  <g id=\"ra\"><path d=\"M720 250 L720 130 M720 520 L720 632\" fill=\"none\" stroke=\"#5B8DEF\" stroke-width=\"44\" stroke-linecap=\"round\"/>\n    <ellipse cx=\"720\" cy=\"385\" rx=\"104\" ry=\"150\" fill=\"#3A1820\" stroke=\"#B8707A\" stroke-width=\"6\"/>\n    <text class=\"mono\" x=\"772\" y=\"330\" text-anchor=\"middle\" style=\"font-size:20px\">RIGHT</text><text class=\"mono\" x=\"772\" y=\"356\" text-anchor=\"middle\" style=\"font-size:20px\">ATRIUM</text></g>\n  <path class=\"ral\" d=\"M720 150 L720 620\" fill=\"none\" stroke=\"#4ADE80\" stroke-width=\"7\" stroke-dasharray=\"15 9\" stroke-linecap=\"round\"/><path class=\"ral\" d=\"M720 440 L800 480\" fill=\"none\" stroke=\"#4ADE80\" stroke-width=\"7\" stroke-dasharray=\"15 9\" stroke-linecap=\"round\"/>\n  <!-- the meter -->\n  <text class=\"mono\" x=\"110\" y=\"696\">FREEDOM FROM AF</text>\n  <rect class=\"panel\" x=\"110\" y=\"710\" width=\"680\" height=\"28\" rx=\"14\"/>\n  <rect id=\"bar\" x=\"110\" y=\"710\" width=\"40\" height=\"28\" rx=\"14\" fill=\"#4ADE80\"/>\n  <g id=\"l-80\"><text class=\"good\" x=\"800\" y=\"696\" text-anchor=\"end\">80% at 1 year, off drugs</text></g>\n  <g id=\"l-pvi\"><text class=\"good\" x=\"334\" y=\"206\" style=\"font-size:28px\">Vein isolation</text></g>\n  <g id=\"l-box\"><text class=\"good\" x=\"334\" y=\"206\" style=\"font-size:28px\">Box lesion</text></g>\n</svg>\n",
+   "hidden": [
+    "#box"
+   ],
+   "steps": [
+    {
+     "cue": "pvi",
+     "do": "draw",
+     "target": ".pvi",
+     "dur": 1.0,
+     "note": "First, the pulmonary veins are isolated."
+    },
+    {
+     "do": "show",
+     "target": "#l-pvi",
+     "at": 0.4
+    },
+    {
+     "do": "to",
+     "target": "#bar",
+     "dur": 1.0,
+     "at": 0.5,
+     "to": {
+      "attr": {
+       "width": 250
+      }
+     }
+    },
+    {
+     "cue": "box",
+     "do": "hide",
+     "target": "#l-pvi",
+     "dur": 0.25
+    },
+    {
+     "do": "draw",
+     "target": ".bx",
+     "dur": 0.8,
+     "note": "Box lesion: the whole posterior wall is isolated. Better drug-free success."
+    },
+    {
+     "do": "show",
+     "target": "#box",
+     "at": 0.6
+    },
+    {
+     "do": "show",
+     "target": "#l-box",
+     "at": 0.4
+    },
+    {
+     "do": "to",
+     "target": "#bar",
+     "dur": 1.0,
+     "at": 0.6,
+     "to": {
+      "attr": {
+       "width": 380
+      }
+     }
+    },
+    {
+     "cue": "mi",
+     "do": "draw",
+     "target": "#mi",
+     "dur": 0.6,
+     "note": "A line to the mitral annulus, and the appendage is removed."
+    },
+    {
+     "do": "draw",
+     "target": "#cut",
+     "dur": 0.4,
+     "at": 0.7
+    },
+    {
+     "do": "to",
+     "target": "#laa",
+     "dur": 0.5,
+     "at": 0.9,
+     "to": {
+      "opacity": 0.25
+     }
+    },
+    {
+     "do": "to",
+     "target": "#bar",
+     "dur": 0.8,
+     "at": 0.6,
+     "to": {
+      "attr": {
+       "width": 460
+      }
+     }
+    },
+    {
+     "cue": "ra",
+     "do": "show",
+     "target": "#ra",
+     "note": "Right atrial lines make the set biatrial: better late freedom from AF."
+    },
+    {
+     "do": "draw",
+     "target": ".ral",
+     "dur": 0.9,
+     "at": 0.5
+    },
+    {
+     "do": "to",
+     "target": "#bar",
+     "dur": 1.0,
+     "at": 0.8,
+     "to": {
+      "attr": {
+       "width": 544
+      }
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-80",
+     "at": 1.5,
+     "pop": true
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{a}Eighty percent is the one-year figure: later, it falls. {c}A biatrial set does improve late freedom, {d}and so does isolating the posterior wall.",
+   "items": [
+    {
+     "cue": "a",
+     "option": 0,
+     "why": "80% is the one-year figure: later it is lower"
+    },
+    {
+     "cue": "c",
+     "option": 2,
+     "why": "A biatrial set does improve late freedom"
+    },
+    {
+     "cue": "d",
+     "option": 3,
+     "why": "The box lesion does improve drug-free success"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}A more complete lesion set gives more durable rhythm control. {answer}Cox-Maze 4: 80 percent free of fibrillation, off drugs, at one year.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "A more **complete lesion set** gives more durable sinus rhythm"
+    }
+   ],
+   "answer": "B · Cox-Maze IV: **80%** free of AF, off drugs, at one year"
+  }
+ ]
+}

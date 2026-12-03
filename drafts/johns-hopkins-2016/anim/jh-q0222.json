@@ -1,0 +1,196 @@
+{
+ "id": "jh-q0222",
+ "topic": "Chronic thromboembolic disease",
+ "source": "Johns Hopkins · Q45.2",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Once the mean pulmonary artery pressure exceeds 50 millimetres of mercury, what is the approximate 3-year mortality?",
+   "text": "Once the mean pulmonary artery pressure exceeds **50 mm Hg,** the **3-year mortality** is approximately:"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}E: 90 percent. {state}Above a mean pressure of 50, about nine in ten die within three years without treatment.",
+   "options": [
+    "10 percent",
+    "20 percent",
+    "40 percent",
+    "75 percent",
+    "90 percent"
+   ],
+   "correct": 4,
+   "statement": "With a mean PA pressure above 50 mm Hg, about **90%** die within 3 years if untreated."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Pressure and the right ventricle",
+   "say": "{rise}Fibrous obstruction raises the pressure in the pulmonary arteries, and anticoagulation cannot remove it. {fifty}Once the mean pressure passes 50, the right ventricle dilates, the septum flattens, and the heart fails. {die}Untreated, about nine patients in ten die within three years. {op}That is why operable disease goes to endarterectomy without delay.",
+   "svg": "<svg viewBox=\"40 100 820 700\" xmlns=\"http://www.w3.org/2000/svg\">\n  <text class=\"mono\" x=\"250\" y=\"134\" text-anchor=\"middle\">MEAN PA PRESSURE</text>\n  <path d=\"M110.0 330.0 A140 140 0 0 1 390.0 330.0\" fill=\"none\" stroke=\"#3B4350\" stroke-width=\"22\" stroke-linecap=\"round\"/>\n  <path d=\"M320.0 208.8 A140 140 0 0 1 390.0 330.0\" fill=\"none\" stroke=\"#F87171\" stroke-width=\"22\" stroke-linecap=\"round\"/>\n  <path d=\"M124 330 L96 330\" stroke=\"#EEF2F6\" stroke-width=\"4\"/><text class=\"s\" x=\"66\" y=\"338\" text-anchor=\"middle\" style=\"font-size:24px\">0</text><path d=\"M187 221 L173 197\" stroke=\"#EEF2F6\" stroke-width=\"4\"/><text class=\"s\" x=\"158\" y=\"179\" text-anchor=\"middle\" style=\"font-size:24px\">25</text><path d=\"M313 221 L327 197\" stroke=\"#EEF2F6\" stroke-width=\"4\"/><text class=\"s\" x=\"342\" y=\"179\" text-anchor=\"middle\" style=\"font-size:24px\">50</text><path d=\"M376 330 L404 330\" stroke=\"#EEF2F6\" stroke-width=\"4\"/><text class=\"s\" x=\"434\" y=\"338\" text-anchor=\"middle\" style=\"font-size:24px\">75</text>\n  <path id=\"needle\" d=\"M250 330 L250 212\" stroke=\"#FFD166\" stroke-width=\"8\" stroke-linecap=\"round\" transform=\"rotate(-54.0 250 330)\"/>\n  <circle cx=\"250\" cy=\"330\" r=\"14\" fill=\"#FFD166\"/>\n  <text id=\"r15\" class=\"big\" x=\"250\" y=\"410\" text-anchor=\"middle\">15 mm Hg</text>\n  <text id=\"r30\" class=\"big hl\" x=\"250\" y=\"410\" text-anchor=\"middle\">30 mm Hg</text>\n  <text id=\"r50\" class=\"big bad\" x=\"250\" y=\"410\" text-anchor=\"middle\">over 50</text>\n  <!-- the ventricles in short axis -->\n  <path id=\"rv\" d=\"M640 244 C490 232 490 428 640 416 Z\" fill=\"#2B0E11\" stroke=\"#B5655A\" stroke-width=\"13\" stroke-linejoin=\"round\"/>\n  <path id=\"lv\" d=\"M650 250 C694.2 250 730 285.8 730 330 C730 374.2 694.2 410 650 410 C605.8 410 570 374.2 570 330 C570 285.8 605.8 250 650 250 Z\" fill=\"#2B0E11\" stroke=\"#9B3D3A\" stroke-width=\"28\"/>\n  <text class=\"mono\" x=\"560\" y=\"338\" text-anchor=\"end\">RV</text><text class=\"mono\" x=\"668\" y=\"338\" text-anchor=\"middle\">LV</text>\n  <g id=\"l-rv\"><text class=\"bad\" x=\"620\" y=\"496\" text-anchor=\"middle\">RV dilates,</text><text class=\"bad\" x=\"620\" y=\"532\" text-anchor=\"middle\">septum flattens</text></g>\n  <g id=\"ppl\" fill=\"#E5EAF0\"><g class=\"pp dead\"><circle cx=\"150\" cy=\"610\" r=\"15\"/><path d=\"M130 676 C130 636 170 636 170 676 Z\"/></g><g class=\"pp dead\"><circle cx=\"216\" cy=\"610\" r=\"15\"/><path d=\"M196 676 C196 636 236 636 236 676 Z\"/></g><g class=\"pp dead\"><circle cx=\"282\" cy=\"610\" r=\"15\"/><path d=\"M262 676 C262 636 302 636 302 676 Z\"/></g><g class=\"pp dead\"><circle cx=\"348\" cy=\"610\" r=\"15\"/><path d=\"M328 676 C328 636 368 636 368 676 Z\"/></g><g class=\"pp dead\"><circle cx=\"414\" cy=\"610\" r=\"15\"/><path d=\"M394 676 C394 636 434 636 434 676 Z\"/></g><g class=\"pp dead\"><circle cx=\"480\" cy=\"610\" r=\"15\"/><path d=\"M460 676 C460 636 500 636 500 676 Z\"/></g><g class=\"pp ok\"><circle cx=\"546\" cy=\"610\" r=\"15\"/><path d=\"M526 676 C526 636 566 636 566 676 Z\"/></g><g class=\"pp dead\"><circle cx=\"612\" cy=\"610\" r=\"15\"/><path d=\"M592 676 C592 636 632 636 632 676 Z\"/></g><g class=\"pp dead\"><circle cx=\"678\" cy=\"610\" r=\"15\"/><path d=\"M658 676 C658 636 698 636 698 676 Z\"/></g><g class=\"pp dead\"><circle cx=\"744\" cy=\"610\" r=\"15\"/><path d=\"M724 676 C724 636 764 636 764 676 Z\"/></g></g>\n  <g id=\"l-d\"><text class=\"bad\" x=\"450\" y=\"740\" text-anchor=\"middle\">3 years, untreated: 9 in 10 have died</text></g>\n</svg>\n",
+   "hidden": [],
+   "steps": [
+    {
+     "cue": "rise",
+     "do": "to",
+     "target": "#needle",
+     "dur": 1.8,
+     "note": "Organised clot obstructs the arteries: the pressure climbs.",
+     "to": {
+      "rotation": -18.0,
+      "svgOrigin": "250 330"
+     }
+    },
+    {
+     "do": "hide",
+     "target": "#r15",
+     "dur": 0.2,
+     "at": 0.6
+    },
+    {
+     "do": "show",
+     "target": "#r30",
+     "at": 0.8
+    },
+    {
+     "do": "to",
+     "target": "#rv",
+     "dur": 1.8,
+     "to": {
+      "attr": {
+       "d": "M640 236 C456 222 456 438 640 424 Z"
+      }
+     }
+    },
+    {
+     "cue": "fifty",
+     "do": "to",
+     "target": "#needle",
+     "dur": 1.6,
+     "note": "Above 50 mm Hg the right ventricle dilates and fails.",
+     "to": {
+      "rotation": 44.4,
+      "svgOrigin": "250 330"
+     }
+    },
+    {
+     "do": "hide",
+     "target": "#r30",
+     "dur": 0.2,
+     "at": 0.6
+    },
+    {
+     "do": "show",
+     "target": "#r50",
+     "at": 0.8,
+     "pop": true
+    },
+    {
+     "do": "to",
+     "target": "#rv",
+     "dur": 1.6,
+     "to": {
+      "attr": {
+       "d": "M640 228 C420 210 420 450 640 432 Z",
+       "stroke-width": 20
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#lv",
+     "dur": 1.6,
+     "to": {
+      "attr": {
+       "d": "M650 250 C694.2 250 730 285.8 730 330 C730 374.2 694.2 410 650 410 C624 410 616 374 616 330 C616 286 624 250 650 250 Z"
+      }
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-rv",
+     "at": 1.2
+    },
+    {
+     "cue": "die",
+     "do": "show",
+     "target": ".pp",
+     "stagger": 0.05,
+     "dur": 0.3,
+     "note": "Untreated, about 9 in 10 are dead within 3 years."
+    },
+    {
+     "do": "to",
+     "target": ".dead",
+     "dur": 0.5,
+     "stagger": 0.12,
+     "at": 1.0,
+     "to": {
+      "fill": "#4B5563",
+      "opacity": 0.45
+     }
+    },
+    {
+     "do": "to",
+     "target": ".ok",
+     "dur": 0.5,
+     "at": 1.0,
+     "to": {
+      "fill": "#4ADE80"
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-d",
+     "at": 1.6
+    },
+    {
+     "cue": "op",
+     "do": "pulse",
+     "target": ".ok",
+     "times": 2,
+     "scale": 1.25,
+     "note": "That outlook is why operable disease goes to endarterectomy early."
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "say": "{a}Death comes from right heart failure. {b}Anticoagulation prevents new clot, but cannot remove the scar. {c}Only endarterectomy can bring the pressure back down.",
+   "title": "What decides the outcome",
+   "items": [
+    {
+     "cue": "a",
+     "text": "Right heart failure is the cause of death",
+     "tone": "bad",
+     "icon": "alert"
+    },
+    {
+     "cue": "b",
+     "text": "Anticoagulation cannot remove the scar",
+     "sub": "It only prevents new clot"
+    },
+    {
+     "cue": "c",
+     "text": "Pulmonary endarterectomy",
+     "sub": "The one treatment that removes the obstruction",
+     "tone": "good",
+     "icon": "check"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}In chronic thromboembolic disease, the pressure tells the prognosis. {answer}Mean pressure above 50: about 90 percent mortality at three years.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "The **pressure** tells the prognosis"
+    }
+   ],
+   "answer": "E · Mean PA pressure above 50 mm Hg: **90%** mortality at 3 years"
+  }
+ ]
+}

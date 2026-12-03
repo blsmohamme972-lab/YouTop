@@ -1,0 +1,242 @@
+{
+ "id": "jh-q0283",
+ "topic": "Cardiac MRI",
+ "source": "Johns Hopkins · Q57.3",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Valvular regurgitation is best quantified using which M R I technique?",
+   "text": "**Valvular regurgitation** is best quantified using:"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}B: velocity encoded M R I. {state}It measures the speed and the direction of blood, so the flow each way can be counted.",
+   "options": [
+    "Delayed enhancement MRI",
+    "Velocity-encoded MRI",
+    "Bright-blood steady state free precession MRI",
+    "T2-weighted MRI",
+    "First-pass perfusion GRE MRI"
+   ],
+   "correct": 1,
+   "statement": "**Velocity-encoded (phase-contrast) MRI** quantifies regurgitation."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Counting the blood both ways",
+   "say": "{p}A plane is laid across the aorta, just above the valve. {s}In systole, every pixel of that plane reports blood moving forward, and how fast. {d}In diastole, a leaking valve lets blood fall back, and the pixels report that too. {c}Add the pixels up, beat by beat: forward volume, backward volume, and the regurgitant fraction.",
+   "svg": "<svg viewBox=\"60 150 820 830\" xmlns=\"http://www.w3.org/2000/svg\">\n  <defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><g><path d=\"M260 960 L260 190\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#9C3327\" stroke-width=\"177\"/><path class=\"body\" d=\"M260 960 L260 190\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"170\"/><mask id=\"k1\" maskUnits=\"userSpaceOnUse\" x=\"-200\" y=\"-200\" width=\"1500\" height=\"1600\"><path d=\"M260 960 L260 190\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"170\"/><path d=\"M260 960 L260 190\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#000\" stroke-width=\"170\" transform=\"translate(-5 -6)\"/></mask><path d=\"M260 960 L260 190\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"rgba(60,25,40,.22)\" stroke-width=\"170\" mask=\"url(#k1)\"/></g>\n  <path id=\"c1\" fill=\"none\" stroke=\"#F4E9D2\" stroke-width=\"9\" stroke-linecap=\"round\" d=\"M176 742 C186 700 190 670 186 640\"/><path id=\"c2\" fill=\"none\" stroke=\"#F4E9D2\" stroke-width=\"9\" stroke-linecap=\"round\" d=\"M344 742 C334 700 330 670 334 640\"/>\n  <ellipse id=\"plane\" class=\"sysC\" style=\"fill-opacity:.6\" cx=\"260\" cy=\"470\" rx=\"92\" ry=\"24\"/>\n  <path id=\"up\" fill=\"none\" stroke=\"none\" d=\"M260 940 L260 200\"/><path id=\"down\" fill=\"none\" stroke=\"none\" d=\"M260 440 L260 930\"/>\n  <text class=\"s\" x=\"260\" y=\"230\" text-anchor=\"middle\" style=\"fill:#FBF9F4\">aorta</text><text class=\"s\" x=\"412\" y=\"750\">valve</text>\n  <path id=\"lead\" class=\"lead\" d=\"M352 470 L520 356\"/>\n  <circle class=\"panel\" cx=\"660\" cy=\"320\" r=\"156\"/><rect class=\"px p2\" x=\"518\" y=\"282\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p2\" x=\"518\" y=\"308\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p2\" x=\"518\" y=\"334\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p2\" x=\"544\" y=\"230\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p2\" x=\"544\" y=\"256\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p2\" x=\"544\" y=\"282\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p2\" x=\"544\" y=\"308\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p2\" x=\"544\" y=\"334\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p2\" x=\"544\" y=\"360\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p2\" x=\"544\" y=\"386\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p2\" x=\"570\" y=\"204\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p2\" x=\"570\" y=\"230\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p2\" x=\"570\" y=\"256\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p1\" x=\"570\" y=\"282\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p1\" x=\"570\" y=\"308\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p1\" x=\"570\" y=\"334\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p2\" x=\"570\" y=\"360\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p2\" x=\"570\" y=\"386\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p2\" x=\"570\" y=\"412\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p2\" x=\"596\" y=\"204\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p2\" x=\"596\" y=\"230\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p1\" x=\"596\" y=\"256\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p1\" x=\"596\" y=\"282\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p1\" x=\"596\" y=\"308\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p1\" x=\"596\" y=\"334\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p1\" x=\"596\" y=\"360\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p2\" x=\"596\" y=\"386\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p2\" x=\"596\" y=\"412\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p2\" x=\"622\" y=\"178\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p2\" x=\"622\" y=\"204\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p1\" x=\"622\" y=\"230\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p1\" x=\"622\" y=\"256\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p0\" x=\"622\" y=\"282\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p0\" x=\"622\" y=\"308\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p0\" x=\"622\" y=\"334\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p1\" x=\"622\" y=\"360\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p1\" x=\"622\" y=\"386\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p2\" x=\"622\" y=\"412\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p2\" x=\"622\" y=\"438\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p2\" x=\"648\" y=\"178\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p2\" x=\"648\" y=\"204\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p1\" x=\"648\" y=\"230\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p1\" x=\"648\" y=\"256\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p0\" x=\"648\" y=\"282\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p0\" x=\"648\" y=\"308\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p0\" x=\"648\" y=\"334\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p1\" x=\"648\" y=\"360\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p1\" x=\"648\" y=\"386\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p2\" x=\"648\" y=\"412\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p2\" x=\"648\" y=\"438\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p2\" x=\"674\" y=\"178\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p2\" x=\"674\" y=\"204\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p1\" x=\"674\" y=\"230\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p1\" x=\"674\" y=\"256\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p0\" x=\"674\" y=\"282\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p0\" x=\"674\" y=\"308\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p0\" x=\"674\" y=\"334\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p1\" x=\"674\" y=\"360\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p1\" x=\"674\" y=\"386\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p2\" x=\"674\" y=\"412\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p2\" x=\"674\" y=\"438\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p2\" x=\"700\" y=\"204\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p2\" x=\"700\" y=\"230\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p1\" x=\"700\" y=\"256\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p1\" x=\"700\" y=\"282\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p1\" x=\"700\" y=\"308\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p1\" x=\"700\" y=\"334\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p1\" x=\"700\" y=\"360\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p2\" x=\"700\" y=\"386\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p2\" x=\"700\" y=\"412\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p2\" x=\"726\" y=\"204\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p2\" x=\"726\" y=\"230\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p2\" x=\"726\" y=\"256\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p1\" x=\"726\" y=\"282\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p1\" x=\"726\" y=\"308\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p1\" x=\"726\" y=\"334\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p2\" x=\"726\" y=\"360\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p2\" x=\"726\" y=\"386\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p2\" x=\"726\" y=\"412\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p2\" x=\"752\" y=\"230\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p2\" x=\"752\" y=\"256\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p2\" x=\"752\" y=\"282\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p2\" x=\"752\" y=\"308\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p2\" x=\"752\" y=\"334\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p2\" x=\"752\" y=\"360\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p2\" x=\"752\" y=\"386\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p2\" x=\"778\" y=\"282\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p2\" x=\"778\" y=\"308\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/><rect class=\"px p2\" x=\"778\" y=\"334\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#C9C4BA\"/>\n  <path class=\"axis\" d=\"M480 800 L870 800\"/>\n  <path id=\"fwd\" class=\"sysB\" style=\"fill-opacity:.6\" d=\"M480 800 C540 580 620 580 680 800 Z\"/><path id=\"rev\" class=\"accent\" style=\"fill-opacity:.7\" d=\"M680 800 C730 868 800 856 866 804 L866 800 Z\"/>\n  <text id=\"l-f\" class=\"good\" x=\"580\" y=\"570\" text-anchor=\"middle\">forward 100 mL</text><text id=\"l-r\" class=\"bad\" x=\"776\" y=\"900\" text-anchor=\"middle\">back 40 mL</text>\n  <text id=\"l-rf\" class=\"bad\" x=\"676\" y=\"962\" text-anchor=\"middle\">Regurgitant fraction 40%</text>\n  <text id=\"l-ex\" class=\"mono\" x=\"480\" y=\"840\" style=\"font-size:20px\">EXAMPLE</text>\n</svg>\n",
+   "hidden": [],
+   "steps": [
+    {
+     "cue": "p",
+     "do": "show",
+     "target": "#plane",
+     "pop": true,
+     "note": "An imaging plane across the vessel."
+    },
+    {
+     "do": "draw",
+     "target": "#lead",
+     "at": 0.4,
+     "dur": 0.5
+    },
+    {
+     "do": "show",
+     "target": ".px",
+     "at": 0.6,
+     "stagger": 0.004,
+     "dur": 0.2
+    },
+    {
+     "cue": "s",
+     "do": "flow",
+     "path": "#up",
+     "count": 5,
+     "dur": 1.3,
+     "color": "#FBF9F4",
+     "r": 11,
+     "note": "Systole: forward velocity in every pixel."
+    },
+    {
+     "do": "to",
+     "target": ".p0",
+     "at": 0.3,
+     "dur": 0.5,
+     "to": {
+      "fill": "#2F7D62"
+     }
+    },
+    {
+     "do": "to",
+     "target": ".p1",
+     "at": 0.3,
+     "dur": 0.5,
+     "to": {
+      "fill": "#4C9A80"
+     }
+    },
+    {
+     "do": "to",
+     "target": ".p2",
+     "at": 0.3,
+     "dur": 0.5,
+     "to": {
+      "fill": "#8CC4AE"
+     }
+    },
+    {
+     "do": "show",
+     "target": "#fwd",
+     "at": 0.8
+    },
+    {
+     "do": "show",
+     "target": "#l-f",
+     "at": 1.0
+    },
+    {
+     "cue": "d",
+     "do": "to",
+     "target": "#c1",
+     "dur": 0.4,
+     "note": "Diastole: the leak runs backward through the plane.",
+     "to": {
+      "attr": {
+       "d": "M176 742 C206 700 232 690 252 692"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#c2",
+     "dur": 0.4,
+     "to": {
+      "attr": {
+       "d": "M344 742 C314 700 288 690 268 692"
+      }
+     }
+    },
+    {
+     "do": "flow",
+     "path": "#down",
+     "at": 0.3,
+     "count": 3,
+     "dur": 1.3,
+     "color": "#FBF9F4",
+     "r": 11
+    },
+    {
+     "do": "to",
+     "target": ".p0",
+     "at": 0.4,
+     "dur": 0.5,
+     "to": {
+      "fill": "#E8472A"
+     }
+    },
+    {
+     "do": "to",
+     "target": ".p1",
+     "at": 0.4,
+     "dur": 0.5,
+     "to": {
+      "fill": "#EE7A60"
+     }
+    },
+    {
+     "do": "to",
+     "target": ".p2",
+     "at": 0.4,
+     "dur": 0.5,
+     "to": {
+      "fill": "#C9C4BA"
+     }
+    },
+    {
+     "do": "show",
+     "target": "#rev",
+     "at": 0.9
+    },
+    {
+     "do": "show",
+     "target": "#l-r",
+     "at": 1.1
+    },
+    {
+     "cue": "c",
+     "do": "show",
+     "target": "#l-rf",
+     "note": "Regurgitant fraction = backward volume / forward volume."
+    },
+    {
+     "do": "show",
+     "target": "#l-ex",
+     "dur": 0.3
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "say": "{a}Delayed enhancement shows scar. {b}Bright blood cine shows motion and size. {c}T 2 shows oedema. {d}First pass shows perfusion. None of them measures flow.",
+   "title": "What the other sequences show",
+   "head": [
+    "Sequence",
+    "Shows"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "Velocity-encoded",
+      "{+Flow, both directions+}"
+     ],
+     "hi": true
+    },
+    {
+     "cells": [
+      "Delayed enhancement",
+      "Scar"
+     ],
+     "cue": "a"
+    },
+    {
+     "cells": [
+      "Cine (SSFP)",
+      "Motion and volumes"
+     ],
+     "cue": "b"
+    },
+    {
+     "cells": [
+      "T2-weighted",
+      "Oedema"
+     ],
+     "cue": "c"
+    },
+    {
+     "cells": [
+      "First-pass",
+      "Perfusion"
+     ],
+     "cue": "d"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Only velocity encoding measures flow. {answer}Regurgitation is best quantified with velocity encoded M R I.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Forward and backward flow, **beat by beat**"
+    }
+   ],
+   "answer": "B · **Velocity-encoded MRI**"
+  }
+ ],
+ "look": "plate"
+}

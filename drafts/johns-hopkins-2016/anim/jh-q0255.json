@@ -1,0 +1,179 @@
+{
+ "id": "jh-q0255",
+ "topic": "Mechanical circulatory support",
+ "source": "Johns Hopkins · Q51.5",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which statement is correct about device-specific complications of mechanical circulatory support?",
+   "text": "Which is correct regarding **device-specific complications** of mechanical circulatory support?"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}D: overall infection rates are about 30 percent. {state}About one patient in three has an infection, and most start at the driveline.",
+   "options": [
+    "Transfusion is required in less than 50 percent of patients",
+    "Suppressive long-term antibiotics are necessary to reduce infection",
+    "Thromboembolism is the most common complication",
+    "Overall infection rates are about 30 percent",
+    "Postimplant organ failure occurs in less than 10 percent"
+   ],
+   "correct": 3,
+   "statement": "Overall **infection** rates with mechanical support are about **30 percent.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "The way in",
+   "say": "{e}The driveline breaks the skin, and it is there for good. Most infections start at its exit. {t}From there, bacteria can track along the line {p}to the pump pocket, {b}and, less often but more gravely, into the blood. {c}Careful dressing and a line held still prevent most of them. Long-term antibiotics are not routine.",
+   "svg": "<svg viewBox=\"0 0 900 900\" xmlns=\"http://www.w3.org/2000/svg\">\n  <path class=\"panel\" d=\"M280 40 C280 10 620 10 620 40 L720 160 L700 880 L200 880 L180 160 Z\"/>\n  <path class=\"muscle\" d=\"M450 250 C390 240 340 280 350 340 C360 410 440 450 480 470 C540 430 590 370 580 310 C570 260 510 240 450 250 Z\"/>\n  <path class=\"graft\" style=\"stroke-width:12\" d=\"M470 520 C380 500 320 380 360 290\"/>\n  <circle class=\"metal\" cx=\"500\" cy=\"510\" r=\"42\"/><path class=\"line\" d=\"M500 482 L500 538 M472 510 L528 510\"/>\n  <path id=\"dl\" class=\"ln-neutral\" style=\"stroke:#3A3D42\" stroke-width=\"9\" stroke-linecap=\"round\" d=\"M324 664 C370 620 420 570 466 536\"/>\n  <path class=\"ln-neutral\" style=\"stroke:#3A3D42\" stroke-width=\"9\" stroke-linecap=\"round\" d=\"M324 664 C250 720 190 720 120 700\"/>\n  <rect class=\"neutral\" x=\"30\" y=\"650\" width=\"100\" height=\"120\" rx=\"14\"/><text class=\"s\" x=\"80\" y=\"806\" text-anchor=\"middle\">controller</text>\n  <path id=\"track\" fill=\"none\" stroke=\"none\" d=\"M324 664 C370 620 420 570 466 536\"/>\n  <circle class=\"accent bug\" style=\"stroke-width:2\" cx=\"305\" cy=\"640\" r=\"9\"/><circle class=\"accent bug\" style=\"stroke-width:2\" cx=\"317\" cy=\"643\" r=\"9\"/><circle class=\"accent bug\" style=\"stroke-width:2\" cx=\"293\" cy=\"658\" r=\"9\"/><circle class=\"accent bug\" style=\"stroke-width:2\" cx=\"354\" cy=\"682\" r=\"9\"/><circle class=\"accent bug\" style=\"stroke-width:2\" cx=\"343\" cy=\"647\" r=\"9\"/><circle class=\"accent bug\" style=\"stroke-width:2\" cx=\"327\" cy=\"651\" r=\"9\"/><circle class=\"accent bug\" style=\"stroke-width:2\" cx=\"300\" cy=\"640\" r=\"9\"/><circle class=\"accent bug\" style=\"stroke-width:2\" cx=\"303\" cy=\"690\" r=\"9\"/><circle class=\"accent bug\" style=\"stroke-width:2\" cx=\"348\" cy=\"682\" r=\"9\"/><circle class=\"accent bug\" style=\"stroke-width:2\" cx=\"346\" cy=\"646\" r=\"9\"/><circle class=\"accent bug\" style=\"stroke-width:2\" cx=\"310\" cy=\"672\" r=\"9\"/><circle class=\"accent bug\" style=\"stroke-width:2\" cx=\"341\" cy=\"685\" r=\"9\"/>\n  <g id=\"l-exit\"><circle class=\"dot\" cx=\"324\" cy=\"664\" r=\"6\"/><path class=\"lead\" d=\"M324 664 L420 760\"/><text class=\"bad\" x=\"428\" y=\"772\">Driveline exit:</text><text class=\"bad\" x=\"428\" y=\"810\">most infections</text></g>\n  <circle id=\"pocket\" class=\"ln-accent\" stroke-width=\"7\" stroke-dasharray=\"10 8\" cx=\"500\" cy=\"510\" r=\"64\"/>\n  <g id=\"l-pocket\"><path class=\"lead\" d=\"M560 530 L640 590\"/><text class=\"bad\" x=\"560\" y=\"626\">pump pocket</text></g>\n  <circle id=\"blood\" class=\"ln-accent\" stroke-width=\"7\" stroke-dasharray=\"10 8\" cx=\"466\" cy=\"350\" r=\"140\"/>\n  <g id=\"l-blood\"><text class=\"bad\" x=\"466\" y=\"186\" text-anchor=\"middle\">bloodstream: rarer, graver</text></g>\n  <g id=\"shield\"><circle class=\"sysB\" cx=\"324\" cy=\"664\" r=\"50\"/><path class=\"line\" style=\"stroke:#FBF9F4; stroke-width:8\" d=\"M300 664 L318 684 L350 646\"/></g>\n</svg>\n",
+   "hidden": [],
+   "steps": [
+    {
+     "cue": "e",
+     "do": "show",
+     "target": ".bug",
+     "stagger": 0.05,
+     "note": "The exit site: a permanent break in the skin."
+    },
+    {
+     "do": "show",
+     "target": "#l-exit",
+     "at": 0.3
+    },
+    {
+     "cue": "t",
+     "do": "flow",
+     "path": "#track",
+     "until": "c",
+     "count": 5,
+     "dur": 2.2,
+     "color": "#E8472A",
+     "r": 9
+    },
+    {
+     "do": "hide",
+     "target": "#l-exit",
+     "dur": 0.3
+    },
+    {
+     "cue": "p",
+     "do": "draw",
+     "target": "#pocket",
+     "dur": 0.7,
+     "note": "Pocket infection: harder to clear."
+    },
+    {
+     "do": "show",
+     "target": "#l-pocket",
+     "at": 0.3
+    },
+    {
+     "cue": "b",
+     "do": "draw",
+     "target": "#blood",
+     "dur": 0.9,
+     "note": "Bloodstream and pump infection: the most serious."
+    },
+    {
+     "do": "show",
+     "target": "#l-blood",
+     "at": 0.4
+    },
+    {
+     "cue": "c",
+     "do": "hide",
+     "target": "#pocket",
+     "dur": 0.3
+    },
+    {
+     "do": "hide",
+     "target": "#blood",
+     "dur": 0.3
+    },
+    {
+     "do": "hide",
+     "target": "#l-pocket",
+     "dur": 0.3
+    },
+    {
+     "do": "hide",
+     "target": "#l-blood",
+     "dur": 0.3
+    },
+    {
+     "do": "to",
+     "target": ".bug",
+     "dur": 0.6,
+     "stagger": 0.03,
+     "to": {
+      "opacity": 0,
+      "scale": 0.2,
+      "transformOrigin": "50% 50%"
+     }
+    },
+    {
+     "do": "show",
+     "target": "#shield",
+     "at": 0.5,
+     "pop": true,
+     "note": "Driveline care, not suppressive antibiotics."
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "say": "{a}Bleeding, not thromboembolism, is the commonest complication, {b}and most patients need transfusion. {c}Organ failure after implantation is not rare.",
+   "title": "The other options",
+   "head": [
+    "Complication",
+    "How often"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "Bleeding",
+      "The most common; most are transfused"
+     ],
+     "cue": "a"
+    },
+    {
+     "cells": [
+      "Infection",
+      "{-About 30 percent-}"
+     ],
+     "hi": true
+    },
+    {
+     "cells": [
+      "Thromboembolism, stroke",
+      "Less common than bleeding"
+     ],
+     "cue": "b"
+    },
+    {
+     "cells": [
+      "Organ failure after implant",
+      "Not rare: more than 10 percent"
+     ],
+     "cue": "c"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Bleeding is the commonest, infection follows the driveline. {answer}Infection: about 30 percent overall.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "**Bleeding** is commonest; **infection** follows the driveline"
+    }
+   ],
+   "answer": "D · Infection rates of about **30 percent**"
+  }
+ ],
+ "look": "plate"
+}

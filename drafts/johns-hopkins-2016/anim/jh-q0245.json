@@ -1,0 +1,185 @@
+{
+ "id": "jh-q0245",
+ "topic": "Heart transplant rejection",
+ "source": "Johns Hopkins · Q49.5",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which finding is characteristic of moderate or severe cardiac rejection?",
+   "text": "Which of the following is characteristic of **moderate or severe** cardiac rejection?"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}A: multiple foci of myocyte injury. {state}Moderate and severe cellular rejection are defined by damage to the muscle cells in more than one place.",
+   "options": [
+    "Multiple foci of myocyte injury",
+    "Positive staining for complement C4d",
+    "Heavy infiltrate of lymphocytes interdigitating between myocytes",
+    "Macrophages filling arterioles and capillaries",
+    "Plugging of small blood vessels with thrombin"
+   ],
+   "correct": 0,
+   "statement": "Grades **2R and 3R** show **multiple foci of myocyte injury.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Count the foci",
+   "say": "{g1}Mild rejection, 1 R: lymphocytes, with no more than one focus of myocyte damage. {g2}Moderate, 2 R: two or more foci, each with injured myocytes. {g3}Severe, 3 R: the infiltrate is diffuse, with many foci, oedema or haemorrhage. {amr}C 4 d on the capillaries, and macrophages inside them, are a different disease: antibody-mediated rejection.",
+   "svg": "<svg viewBox=\"0 0 900 880\" xmlns=\"http://www.w3.org/2000/svg\">\n  <text class=\"mono\" x=\"450\" y=\"70\" text-anchor=\"middle\">ENDOMYOCARDIAL BIOPSY</text>\n  <g id=\"m00\" class=\"myo\"><rect class=\"muscle\" x=\"22\" y=\"120\" width=\"140\" height=\"72\" rx=\"36\"/><ellipse cx=\"92\" cy=\"156\" rx=\"17\" ry=\"10\" fill=\"#A9574A\"/></g><g id=\"m01\" class=\"myo\"><rect class=\"muscle\" x=\"178\" y=\"120\" width=\"140\" height=\"72\" rx=\"36\"/><ellipse cx=\"248\" cy=\"156\" rx=\"17\" ry=\"10\" fill=\"#A9574A\"/></g><g id=\"m02\" class=\"myo\"><rect class=\"muscle\" x=\"334\" y=\"120\" width=\"140\" height=\"72\" rx=\"36\"/><ellipse cx=\"404\" cy=\"156\" rx=\"17\" ry=\"10\" fill=\"#A9574A\"/></g><g id=\"m03\" class=\"myo\"><rect class=\"muscle\" x=\"490\" y=\"120\" width=\"140\" height=\"72\" rx=\"36\"/><ellipse cx=\"560\" cy=\"156\" rx=\"17\" ry=\"10\" fill=\"#A9574A\"/></g><g id=\"m04\" class=\"myo\"><rect class=\"muscle\" x=\"646\" y=\"120\" width=\"140\" height=\"72\" rx=\"36\"/><ellipse cx=\"716\" cy=\"156\" rx=\"17\" ry=\"10\" fill=\"#A9574A\"/></g><g id=\"m10\" class=\"myo\"><rect class=\"muscle\" x=\"100\" y=\"208\" width=\"140\" height=\"72\" rx=\"36\"/><ellipse cx=\"170\" cy=\"244\" rx=\"17\" ry=\"10\" fill=\"#A9574A\"/></g><g id=\"m11\" class=\"myo\"><rect class=\"muscle\" x=\"256\" y=\"208\" width=\"140\" height=\"72\" rx=\"36\"/><ellipse cx=\"326\" cy=\"244\" rx=\"17\" ry=\"10\" fill=\"#A9574A\"/></g><g id=\"m12\" class=\"myo\"><rect class=\"muscle\" x=\"412\" y=\"208\" width=\"140\" height=\"72\" rx=\"36\"/><ellipse cx=\"482\" cy=\"244\" rx=\"17\" ry=\"10\" fill=\"#A9574A\"/></g><g id=\"m13\" class=\"myo\"><rect class=\"muscle\" x=\"568\" y=\"208\" width=\"140\" height=\"72\" rx=\"36\"/><ellipse cx=\"638\" cy=\"244\" rx=\"17\" ry=\"10\" fill=\"#A9574A\"/></g><g id=\"m14\" class=\"myo\"><rect class=\"muscle\" x=\"724\" y=\"208\" width=\"140\" height=\"72\" rx=\"36\"/><ellipse cx=\"794\" cy=\"244\" rx=\"17\" ry=\"10\" fill=\"#A9574A\"/></g><g id=\"m20\" class=\"myo\"><rect class=\"muscle\" x=\"22\" y=\"296\" width=\"140\" height=\"72\" rx=\"36\"/><ellipse cx=\"92\" cy=\"332\" rx=\"17\" ry=\"10\" fill=\"#A9574A\"/></g><g id=\"m21\" class=\"myo\"><rect class=\"muscle\" x=\"178\" y=\"296\" width=\"140\" height=\"72\" rx=\"36\"/><ellipse cx=\"248\" cy=\"332\" rx=\"17\" ry=\"10\" fill=\"#A9574A\"/></g><g id=\"m22\" class=\"myo\"><rect class=\"muscle\" x=\"334\" y=\"296\" width=\"140\" height=\"72\" rx=\"36\"/><ellipse cx=\"404\" cy=\"332\" rx=\"17\" ry=\"10\" fill=\"#A9574A\"/></g><g id=\"m23\" class=\"myo\"><rect class=\"muscle\" x=\"490\" y=\"296\" width=\"140\" height=\"72\" rx=\"36\"/><ellipse cx=\"560\" cy=\"332\" rx=\"17\" ry=\"10\" fill=\"#A9574A\"/></g><g id=\"m24\" class=\"myo\"><rect class=\"muscle\" x=\"646\" y=\"296\" width=\"140\" height=\"72\" rx=\"36\"/><ellipse cx=\"716\" cy=\"332\" rx=\"17\" ry=\"10\" fill=\"#A9574A\"/></g><g id=\"m30\" class=\"myo\"><rect class=\"muscle\" x=\"100\" y=\"384\" width=\"140\" height=\"72\" rx=\"36\"/><ellipse cx=\"170\" cy=\"420\" rx=\"17\" ry=\"10\" fill=\"#A9574A\"/></g><g id=\"m31\" class=\"myo\"><rect class=\"muscle\" x=\"256\" y=\"384\" width=\"140\" height=\"72\" rx=\"36\"/><ellipse cx=\"326\" cy=\"420\" rx=\"17\" ry=\"10\" fill=\"#A9574A\"/></g><g id=\"m32\" class=\"myo\"><rect class=\"muscle\" x=\"412\" y=\"384\" width=\"140\" height=\"72\" rx=\"36\"/><ellipse cx=\"482\" cy=\"420\" rx=\"17\" ry=\"10\" fill=\"#A9574A\"/></g><g id=\"m33\" class=\"myo\"><rect class=\"muscle\" x=\"568\" y=\"384\" width=\"140\" height=\"72\" rx=\"36\"/><ellipse cx=\"638\" cy=\"420\" rx=\"17\" ry=\"10\" fill=\"#A9574A\"/></g><g id=\"m34\" class=\"myo\"><rect class=\"muscle\" x=\"724\" y=\"384\" width=\"140\" height=\"72\" rx=\"36\"/><ellipse cx=\"794\" cy=\"420\" rx=\"17\" ry=\"10\" fill=\"#A9574A\"/></g><g id=\"m40\" class=\"myo\"><rect class=\"muscle\" x=\"22\" y=\"472\" width=\"140\" height=\"72\" rx=\"36\"/><ellipse cx=\"92\" cy=\"508\" rx=\"17\" ry=\"10\" fill=\"#A9574A\"/></g><g id=\"m41\" class=\"myo\"><rect class=\"muscle\" x=\"178\" y=\"472\" width=\"140\" height=\"72\" rx=\"36\"/><ellipse cx=\"248\" cy=\"508\" rx=\"17\" ry=\"10\" fill=\"#A9574A\"/></g><g id=\"m42\" class=\"myo\"><rect class=\"muscle\" x=\"334\" y=\"472\" width=\"140\" height=\"72\" rx=\"36\"/><ellipse cx=\"404\" cy=\"508\" rx=\"17\" ry=\"10\" fill=\"#A9574A\"/></g><g id=\"m43\" class=\"myo\"><rect class=\"muscle\" x=\"490\" y=\"472\" width=\"140\" height=\"72\" rx=\"36\"/><ellipse cx=\"560\" cy=\"508\" rx=\"17\" ry=\"10\" fill=\"#A9574A\"/></g><g id=\"m44\" class=\"myo\"><rect class=\"muscle\" x=\"646\" y=\"472\" width=\"140\" height=\"72\" rx=\"36\"/><ellipse cx=\"716\" cy=\"508\" rx=\"17\" ry=\"10\" fill=\"#A9574A\"/></g>\n  <circle class=\"sysC f1\" style=\"stroke-width:2\" cx=\"490\" cy=\"284\" r=\"12\"/><circle class=\"sysC f1\" style=\"stroke-width:2\" cx=\"469\" cy=\"313\" r=\"12\"/><circle class=\"sysC f1\" style=\"stroke-width:2\" cx=\"400\" cy=\"320\" r=\"12\"/><circle class=\"sysC f1\" style=\"stroke-width:2\" cx=\"352\" cy=\"320\" r=\"12\"/><circle class=\"sysC f1\" style=\"stroke-width:2\" cx=\"325\" cy=\"291\" r=\"12\"/><circle class=\"sysC f1\" style=\"stroke-width:2\" cx=\"357\" cy=\"259\" r=\"12\"/><circle class=\"sysC f1\" style=\"stroke-width:2\" cx=\"415\" cy=\"253\" r=\"12\"/><circle class=\"sysC f1\" style=\"stroke-width:2\" cx=\"462\" cy=\"266\" r=\"12\"/>\n  <circle class=\"sysC f2\" style=\"stroke-width:2\" cx=\"817\" cy=\"378\" r=\"12\"/><circle class=\"sysC f2\" style=\"stroke-width:2\" cx=\"789\" cy=\"408\" r=\"12\"/><circle class=\"sysC f2\" style=\"stroke-width:2\" cx=\"724\" cy=\"420\" r=\"12\"/><circle class=\"sysC f2\" style=\"stroke-width:2\" cx=\"685\" cy=\"413\" r=\"12\"/><circle class=\"sysC f2\" style=\"stroke-width:2\" cx=\"619\" cy=\"383\" r=\"12\"/><circle class=\"sysC f2\" style=\"stroke-width:2\" cx=\"641\" cy=\"359\" r=\"12\"/><circle class=\"sysC f2\" style=\"stroke-width:2\" cx=\"671\" cy=\"344\" r=\"12\"/><circle class=\"sysC f2\" style=\"stroke-width:2\" cx=\"734\" cy=\"336\" r=\"12\"/><circle class=\"sysC f2\" style=\"stroke-width:2\" cx=\"771\" cy=\"347\" r=\"12\"/><circle class=\"sysC f2\" style=\"stroke-width:2\" cx=\"269\" cy=\"371\" r=\"12\"/><circle class=\"sysC f2\" style=\"stroke-width:2\" cx=\"246\" cy=\"400\" r=\"12\"/><circle class=\"sysC f2\" style=\"stroke-width:2\" cx=\"184\" cy=\"411\" r=\"12\"/><circle class=\"sysC f2\" style=\"stroke-width:2\" cx=\"101\" cy=\"395\" r=\"12\"/><circle class=\"sysC f2\" style=\"stroke-width:2\" cx=\"82\" cy=\"374\" r=\"12\"/><circle class=\"sysC f2\" style=\"stroke-width:2\" cx=\"106\" cy=\"350\" r=\"12\"/><circle class=\"sysC f2\" style=\"stroke-width:2\" cx=\"158\" cy=\"335\" r=\"12\"/><circle class=\"sysC f2\" style=\"stroke-width:2\" cx=\"218\" cy=\"348\" r=\"12\"/>\n  <circle class=\"sysC f3\" style=\"stroke-width:2\" cx=\"832\" cy=\"336\" r=\"12\"/><circle class=\"sysC f3\" style=\"stroke-width:2\" cx=\"792\" cy=\"415\" r=\"12\"/><circle class=\"sysC f3\" style=\"stroke-width:2\" cx=\"790\" cy=\"430\" r=\"12\"/><circle class=\"sysC f3\" style=\"stroke-width:2\" cx=\"762\" cy=\"446\" r=\"12\"/><circle class=\"sysC f3\" style=\"stroke-width:2\" cx=\"663\" cy=\"512\" r=\"12\"/><circle class=\"sysC f3\" style=\"stroke-width:2\" cx=\"629\" cy=\"494\" r=\"12\"/><circle class=\"sysC f3\" style=\"stroke-width:2\" cx=\"564\" cy=\"535\" r=\"12\"/><circle class=\"sysC f3\" style=\"stroke-width:2\" cx=\"385\" cy=\"502\" r=\"12\"/><circle class=\"sysC f3\" style=\"stroke-width:2\" cx=\"227\" cy=\"519\" r=\"12\"/><circle class=\"sysC f3\" style=\"stroke-width:2\" cx=\"211\" cy=\"492\" r=\"12\"/><circle class=\"sysC f3\" style=\"stroke-width:2\" cx=\"236\" cy=\"465\" r=\"12\"/><circle class=\"sysC f3\" style=\"stroke-width:2\" cx=\"154\" cy=\"416\" r=\"12\"/><circle class=\"sysC f3\" style=\"stroke-width:2\" cx=\"122\" cy=\"403\" r=\"12\"/><circle class=\"sysC f3\" style=\"stroke-width:2\" cx=\"84\" cy=\"375\" r=\"12\"/><circle class=\"sysC f3\" style=\"stroke-width:2\" cx=\"50\" cy=\"296\" r=\"12\"/><circle class=\"sysC f3\" style=\"stroke-width:2\" cx=\"106\" cy=\"248\" r=\"12\"/><circle class=\"sysC f3\" style=\"stroke-width:2\" cx=\"156\" cy=\"210\" r=\"12\"/><circle class=\"sysC f3\" style=\"stroke-width:2\" cx=\"244\" cy=\"196\" r=\"12\"/><circle class=\"sysC f3\" style=\"stroke-width:2\" cx=\"381\" cy=\"130\" r=\"12\"/><circle class=\"sysC f3\" style=\"stroke-width:2\" cx=\"456\" cy=\"142\" r=\"12\"/><circle class=\"sysC f3\" style=\"stroke-width:2\" cx=\"466\" cy=\"165\" r=\"12\"/><circle class=\"sysC f3\" style=\"stroke-width:2\" cx=\"542\" cy=\"180\" r=\"12\"/><circle class=\"sysC f3\" style=\"stroke-width:2\" cx=\"689\" cy=\"201\" r=\"12\"/><circle class=\"sysC f3\" style=\"stroke-width:2\" cx=\"754\" cy=\"239\" r=\"12\"/><circle class=\"sysC f3\" style=\"stroke-width:2\" cx=\"842\" cy=\"279\" r=\"12\"/><circle class=\"sysC f3\" style=\"stroke-width:2\" cx=\"764\" cy=\"266\" r=\"12\"/><circle class=\"sysC f3\" style=\"stroke-width:2\" cx=\"687\" cy=\"339\" r=\"12\"/><circle class=\"sysC f3\" style=\"stroke-width:2\" cx=\"635\" cy=\"380\" r=\"12\"/><circle class=\"sysC f3\" style=\"stroke-width:2\" cx=\"633\" cy=\"393\" r=\"12\"/><circle class=\"sysC f3\" style=\"stroke-width:2\" cx=\"564\" cy=\"435\" r=\"12\"/><circle class=\"sysC f3\" style=\"stroke-width:2\" cx=\"432\" cy=\"441\" r=\"12\"/><circle class=\"sysC f3\" style=\"stroke-width:2\" cx=\"354\" cy=\"434\" r=\"12\"/><circle class=\"sysC f3\" style=\"stroke-width:2\" cx=\"316\" cy=\"418\" r=\"12\"/><circle class=\"sysC f3\" style=\"stroke-width:2\" cx=\"232\" cy=\"395\" r=\"12\"/><circle class=\"sysC f3\" style=\"stroke-width:2\" cx=\"207\" cy=\"359\" r=\"12\"/><circle class=\"sysC f3\" style=\"stroke-width:2\" cx=\"217\" cy=\"317\" r=\"12\"/><circle class=\"sysC f3\" style=\"stroke-width:2\" cx=\"283\" cy=\"276\" r=\"12\"/><circle class=\"sysC f3\" style=\"stroke-width:2\" cx=\"400\" cy=\"256\" r=\"12\"/><circle class=\"sysC f3\" style=\"stroke-width:2\" cx=\"406\" cy=\"232\" r=\"12\"/><circle class=\"sysC f3\" style=\"stroke-width:2\" cx=\"528\" cy=\"258\" r=\"12\"/><circle class=\"sysC f3\" style=\"stroke-width:2\" cx=\"661\" cy=\"278\" r=\"12\"/><circle class=\"sysC f3\" style=\"stroke-width:2\" cx=\"640\" cy=\"289\" r=\"12\"/>\n  <g id=\"amr\"><g id=\"cap1\"><ellipse cx=\"326\" cy=\"288\" rx=\"40\" ry=\"24\" fill=\"#F8E6E0\" stroke=\"#D9584A\" stroke-width=\"7\"/></g><g id=\"cap2\"><ellipse cx=\"482\" cy=\"376\" rx=\"40\" ry=\"24\" fill=\"#F8E6E0\" stroke=\"#D9584A\" stroke-width=\"7\"/></g>\n    <ellipse class=\"c4d ln-sysA\" stroke-width=\"9\" cx=\"326\" cy=\"288\" rx=\"50\" ry=\"33\"/><ellipse class=\"c4d ln-sysA\" stroke-width=\"9\" cx=\"482\" cy=\"376\" rx=\"50\" ry=\"33\"/>\n    <circle class=\"neutral\" cx=\"314\" cy=\"288\" r=\"13\"/><circle class=\"neutral\" cx=\"342\" cy=\"288\" r=\"13\"/><circle class=\"neutral\" cx=\"472\" cy=\"376\" r=\"13\"/><circle class=\"neutral\" cx=\"500\" cy=\"376\" r=\"13\"/>\n  </g>\n  <g id=\"g1\"><text class=\"big\" x=\"450\" y=\"640\" text-anchor=\"middle\">1R · mild</text><text class=\"s\" x=\"450\" y=\"684\" text-anchor=\"middle\">infiltrate with at most one focus of damage</text></g>\n  <g id=\"g2\"><text class=\"bad big\" x=\"450\" y=\"640\" text-anchor=\"middle\">2R · moderate</text><text class=\"s\" x=\"450\" y=\"684\" text-anchor=\"middle\">two or more foci of myocyte injury</text></g>\n  <g id=\"g3\"><text class=\"bad big\" x=\"450\" y=\"640\" text-anchor=\"middle\">3R · severe</text><text class=\"s\" x=\"450\" y=\"684\" text-anchor=\"middle\">diffuse infiltrate, many foci, oedema or haemorrhage</text></g>\n  <g id=\"g4\"><text class=\"hl big\" x=\"450\" y=\"640\" text-anchor=\"middle\">Antibody-mediated</text><text class=\"s\" x=\"450\" y=\"684\" text-anchor=\"middle\">C4d on the capillaries, macrophages inside them</text></g>\n</svg>\n",
+   "hidden": [
+    "#amr"
+   ],
+   "steps": [
+    {
+     "cue": "g1",
+     "do": "show",
+     "target": ".f1",
+     "stagger": 0.06,
+     "note": "One focus at most: mild."
+    },
+    {
+     "do": "show",
+     "target": "#g1"
+    },
+    {
+     "do": "to",
+     "target": "#m11 rect",
+     "at": 0.8,
+     "dur": 0.5,
+     "to": {
+      "fill": "#E8472A",
+      "stroke": "#8E2B1A"
+     }
+    },
+    {
+     "cue": "g2",
+     "do": "hide",
+     "target": "#g1",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#g2",
+     "dur": 0.3
+    },
+    {
+     "do": "show",
+     "target": ".f2",
+     "stagger": 0.04
+    },
+    {
+     "do": "to",
+     "target": "#m11 rect, #m33 rect, #m20 rect",
+     "at": 0.6,
+     "dur": 0.6,
+     "note": "Several foci of injured myocytes: moderate.",
+     "to": {
+      "fill": "#E8472A",
+      "stroke": "#8E2B1A"
+     }
+    },
+    {
+     "cue": "g3",
+     "do": "hide",
+     "target": "#g2",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#g3",
+     "dur": 0.3
+    },
+    {
+     "do": "show",
+     "target": ".f3",
+     "stagger": 0.02
+    },
+    {
+     "do": "to",
+     "target": "#m02 rect, #m13 rect, #m22 rect, #m31 rect, #m42 rect, #m24 rect",
+     "at": 0.6,
+     "dur": 0.6,
+     "stagger": 0.08,
+     "note": "Diffuse damage: severe.",
+     "to": {
+      "fill": "#E8472A",
+      "stroke": "#8E2B1A"
+     }
+    },
+    {
+     "cue": "amr",
+     "do": "hide",
+     "target": "#g3",
+     "dur": 0.2
+    },
+    {
+     "do": "to",
+     "target": ".f1, .f2, .f3",
+     "dur": 0.5,
+     "to": {
+      "opacity": 0.12
+     }
+    },
+    {
+     "do": "to",
+     "target": ".myo rect",
+     "dur": 0.5,
+     "to": {
+      "fill": "#E7A193",
+      "stroke": "#A9574A"
+     }
+    },
+    {
+     "do": "show",
+     "target": "#amr",
+     "at": 0.4,
+     "note": "Antibody-mediated rejection is read on the vessels, not on the myocytes."
+    },
+    {
+     "do": "pulse",
+     "target": ".c4d",
+     "at": 0.9,
+     "times": 2,
+     "scale": 1.12
+    },
+    {
+     "do": "show",
+     "target": "#g4",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{a}C 4 d staining {b}and macrophages in the capillaries are the marks of antibody-mediated rejection, not of cellular rejection.",
+   "items": [
+    {
+     "cue": "a",
+     "option": 1,
+     "why": "C4d: antibody-mediated rejection"
+    },
+    {
+     "cue": "b",
+     "option": 3,
+     "why": "Intravascular macrophages: antibody-mediated rejection"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Cellular rejection is graded by myocyte damage: one focus is mild, several are moderate. {answer}Moderate or severe: multiple foci of myocyte injury.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "One focus: **1R.** Two or more: **2R.** Diffuse: **3R**"
+    }
+   ],
+   "answer": "A · **Multiple foci of myocyte injury**"
+  }
+ ],
+ "look": "plate"
+}

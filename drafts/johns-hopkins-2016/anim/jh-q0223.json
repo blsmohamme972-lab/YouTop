@@ -1,0 +1,174 @@
+{
+ "id": "jh-q0223",
+ "topic": "Chronic thromboembolic disease",
+ "source": "Johns Hopkins · Q45.3",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which of these is the gold standard for diagnosing chronic thromboembolic pulmonary hypertension?",
+   "text": "Which of the following is the **gold standard** for diagnosing **CTEPH?**"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}C: pulmonary angiography. {state}Pulmonary angiography confirms the diagnosis, and shows whether the disease is operable.",
+   "options": [
+    "Pulmonary function testing",
+    "Ventilation-perfusion scan",
+    "Pulmonary angiography",
+    "Transesophageal echocardiography",
+    "CT angiography"
+   ],
+   "correct": 2,
+   "statement": "**Pulmonary angiography** is the gold standard for diagnosing CTEPH and judging operability."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Reading the angiogram",
+   "say": "{inj}Contrast is injected straight into the pulmonary artery. {norm}A healthy branch fills out to the edge of the lung. {web}Chronic clot shows as webs and bands, {pouch}as pouches where an artery ends blindly, {cut}and as abrupt cut-offs. The angiogram shows where the disease starts, and so whether the surgeon can reach it.",
+   "svg": "<svg viewBox=\"160 60 700 760\" xmlns=\"http://www.w3.org/2000/svg\">\n  <path d=\"M830 380 C720 380 630 370 560 360\" fill=\"none\" stroke=\"#262B34\" stroke-width=\"46\" stroke-linecap=\"round\"/><path d=\"M560 360 C500 320 440 250 400 170\" fill=\"none\" stroke=\"#262B34\" stroke-width=\"26\" stroke-linecap=\"round\"/><path d=\"M470 268 C420 250 360 240 310 250\" fill=\"none\" stroke=\"#262B34\" stroke-width=\"12\" stroke-linecap=\"round\"/><path d=\"M430 210 C420 160 440 120 470 92\" fill=\"none\" stroke=\"#262B34\" stroke-width=\"11\" stroke-linecap=\"round\"/><path d=\"M400 170 C360 150 320 132 280 142\" fill=\"none\" stroke=\"#262B34\" stroke-width=\"11\" stroke-linecap=\"round\"/><path d=\"M560 362 C520 366 480 372 456 376\" fill=\"none\" stroke=\"#262B34\" stroke-width=\"22\" stroke-linecap=\"round\"/><path d=\"M430 380 C390 386 350 394 320 400\" fill=\"none\" stroke=\"#262B34\" stroke-width=\"26\" stroke-linecap=\"round\"/><path d=\"M362 392 C330 420 300 440 262 450\" fill=\"none\" stroke=\"#262B34\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M330 398 C290 390 260 380 228 382\" fill=\"none\" stroke=\"#262B34\" stroke-width=\"10\" stroke-linecap=\"round\"/>\n  <path d=\"M560 362 C540 430 522 500 502 556\" fill=\"none\" stroke=\"#262B34\" stroke-width=\"30\" stroke-linecap=\"round\"/><path d=\"M502 556 C480 620 440 680 400 730\" fill=\"none\" stroke=\"#262B34\" stroke-width=\"24\" stroke-linecap=\"round\"/><path d=\"M470 640 C430 650 390 650 350 640\" fill=\"none\" stroke=\"#262B34\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M440 690 C420 720 420 750 430 782\" fill=\"none\" stroke=\"#262B34\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M542 440 C562 470 578 496 588 522\" fill=\"none\" stroke=\"#262B34\" stroke-width=\"15\" stroke-linecap=\"round\"/><path d=\"M588 522 C600 560 608 600 612 640\" fill=\"none\" stroke=\"#262B34\" stroke-width=\"14\" stroke-linecap=\"round\"/>\n  <path id=\"trunk\" d=\"M830 380 C720 380 630 370 560 360\" fill=\"none\" stroke=\"#E8EEF5\" stroke-width=\"46\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  <path class=\"up\" d=\"M560 360 C500 320 440 250 400 170\" fill=\"none\" stroke=\"#E8EEF5\" stroke-width=\"26\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path class=\"up\" d=\"M470 268 C420 250 360 240 310 250\" fill=\"none\" stroke=\"#E8EEF5\" stroke-width=\"12\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path class=\"up\" d=\"M430 210 C420 160 440 120 470 92\" fill=\"none\" stroke=\"#E8EEF5\" stroke-width=\"11\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path class=\"up\" d=\"M400 170 C360 150 320 132 280 142\" fill=\"none\" stroke=\"#E8EEF5\" stroke-width=\"11\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  <path class=\"mid\" d=\"M560 362 C520 366 480 372 456 376\" fill=\"none\" stroke=\"#E8EEF5\" stroke-width=\"22\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path class=\"mid\" d=\"M456 376 L430 380\" fill=\"none\" stroke=\"#E8EEF5\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path class=\"mid\" d=\"M430 380 C390 386 350 394 320 400\" fill=\"none\" stroke=\"#E8EEF5\" stroke-width=\"28\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path class=\"mid\" d=\"M362 392 C330 420 300 440 262 450\" fill=\"none\" stroke=\"#E8EEF5\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path class=\"mid\" d=\"M330 398 C290 390 260 380 228 382\" fill=\"none\" stroke=\"#E8EEF5\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  <path id=\"webl\" d=\"M442 362 L446 396\" fill=\"none\" stroke=\"#0E0D0C\" stroke-width=\"5\" stroke-linecap=\"round\"/>\n  <path id=\"low\" d=\"M560 362 C540 430 522 500 502 556\" fill=\"none\" stroke=\"#E8EEF5\" stroke-width=\"30\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  <path id=\"cutv\" d=\"M542 440 C562 470 578 496 588 522\" fill=\"none\" stroke=\"#E8EEF5\" stroke-width=\"15\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  <path id=\"cath\" d=\"M860 398 C780 394 700 386 640 378\" fill=\"none\" stroke=\"#FFD166\" stroke-width=\"5\" stroke-linecap=\"round\"/>\n  <text class=\"mono\" x=\"800\" y=\"340\" text-anchor=\"middle\" style=\"font-size:22px\">CATHETER</text>\n  <g id=\"l-n\"><text class=\"good\" x=\"176\" y=\"304\">Fills to the</text><text class=\"good\" x=\"176\" y=\"340\">periphery</text></g>\n  <g id=\"l-w\"><text class=\"bad\" x=\"444\" y=\"446\" text-anchor=\"middle\">Web</text><path class=\"lead bad\" d=\"M444 414 L444 400\"/></g>\n  <g id=\"l-p\"><text class=\"bad\" x=\"460\" y=\"566\" text-anchor=\"end\">Pouch</text><path class=\"lead bad\" d=\"M466 558 L486 556\"/></g>\n  <g id=\"l-c\"><text class=\"bad\" x=\"620\" y=\"540\">Cut-off</text></g>\n  <g id=\"l-x\"><text class=\"s\" x=\"300\" y=\"720\" text-anchor=\"middle\" style=\"font-size:25px\">no flow beyond</text></g>\n</svg>\n",
+   "hidden": [],
+   "steps": [
+    {
+     "cue": "inj",
+     "do": "show",
+     "target": "#cath",
+     "note": "Contrast is injected straight into the pulmonary artery."
+    },
+    {
+     "do": "draw",
+     "target": "#trunk",
+     "dur": 1.0,
+     "at": 0.3
+    },
+    {
+     "cue": "norm",
+     "do": "draw",
+     "target": ".up",
+     "dur": 0.9,
+     "stagger": 0.3,
+     "note": "A healthy branch fills out to the edge of the lung."
+    },
+    {
+     "do": "show",
+     "target": "#l-n",
+     "at": 1.0
+    },
+    {
+     "cue": "web",
+     "do": "draw",
+     "target": ".mid",
+     "dur": 0.5,
+     "stagger": 0.3,
+     "note": "A web or band: a tight ring, with dilation beyond it."
+    },
+    {
+     "do": "show",
+     "target": "#webl",
+     "at": 0.4
+    },
+    {
+     "do": "show",
+     "target": "#l-w",
+     "at": 0.8
+    },
+    {
+     "cue": "pouch",
+     "do": "draw",
+     "target": "#low",
+     "dur": 1.0,
+     "note": "A pouch: the artery ends blindly."
+    },
+    {
+     "do": "show",
+     "target": "#l-p",
+     "at": 0.9
+    },
+    {
+     "do": "show",
+     "target": "#l-x",
+     "at": 1.2
+    },
+    {
+     "cue": "cut",
+     "do": "draw",
+     "target": "#cutv",
+     "dur": 0.7,
+     "note": "An abrupt cut-off. The pattern tells the surgeon what can be reached."
+    },
+    {
+     "do": "show",
+     "target": "#l-c",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "type": "figure",
+   "say": "{pch}Here the lower lobe artery ends in a pouch, {up}while the upper lobe still fills.",
+   "title": "A real angiogram",
+   "image": "lib:images/shields-thoracic/fig-79.4.jpg",
+   "cite": "Shields' General Thoracic Surgery, Fig. 79.4",
+   "marks": [
+    {
+     "cue": "pch",
+     "kind": "ring",
+     "x": 0.25,
+     "y": 0.7,
+     "r": 0.075,
+     "label": "Pouch defect",
+     "tone": "bad",
+     "side": "bottom"
+    },
+    {
+     "cue": "up",
+     "kind": "pointer",
+     "x": 0.22,
+     "y": 0.3,
+     "label": "Upper lobe fills",
+     "side": "top"
+    }
+   ],
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 0.49,
+    "h": 1
+   }
+  },
+  {
+   "type": "whynot",
+   "say": "{b}A ventilation-perfusion scan is the best screening test: if it is normal, CTEPH is practically excluded. {e}CT angiography can miss webs in the smaller branches.",
+   "items": [
+    {
+     "cue": "b",
+     "option": 1,
+     "why": "The best screening test, not the gold standard"
+    },
+    {
+     "cue": "e",
+     "option": 4,
+     "why": "Can miss webs and bands in small branches"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Screen with a V/Q scan; {b}confirm, and plan surgery, with angiography. {answer}Pulmonary angiography is the gold standard.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "**Screen** with a V/Q scan"
+    },
+    {
+     "cue": "b",
+     "text": "**Confirm** and plan surgery with angiography"
+    }
+   ],
+   "answer": "C · **Pulmonary angiography** is the gold standard"
+  }
+ ]
+}

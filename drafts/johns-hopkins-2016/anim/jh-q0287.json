@@ -1,0 +1,285 @@
+{
+ "id": "jh-q0287",
+ "topic": "Pulmonary vascular resistance",
+ "source": "Johns Hopkins · Q60.2",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which of the following decreases pulmonary vascular resistance?",
+   "text": "Which of the following **decreases PVR?**"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}E: sildenafil. {state}It relaxes the pulmonary arteries.",
+   "options": [
+    "Hypoxia",
+    "Acidosis",
+    "Polycythemia",
+    "Agitation",
+    "Sildenafil"
+   ],
+   "correct": 4,
+   "statement": "**Sildenafil** decreases pulmonary vascular resistance."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "What tightens the vessel",
+   "say": "{v}Here is a small pulmonary artery, cut across: a ring of smooth muscle around the lumen. {h}Hypoxia and acidosis make the muscle contract. {g}So do agitation and pain, through catecholamines. {p}And polycythemia thickens the blood itself. All four raise resistance.",
+   "svg": "<svg viewBox=\"40 150 900 620\" xmlns=\"http://www.w3.org/2000/svg\">\n  <defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><ellipse cx=\"330\" cy=\"716\" rx=\"250\" ry=\"26\" fill=\"#25282D\" opacity=\".16\" filter=\"url(#soft)\"/><g><path class=\"tissue\" d=\"M586 440 C586 299 471 184 330 184 C189 184 74 299 74 440 C74 581 189 696 330 696 C471 696 586 581 586 440 Z\"/><mask id=\"k1\"><path d=\"M586 440 C586 299 471 184 330 184 C189 184 74 299 74 440 C74 581 189 696 330 696 C471 696 586 581 586 440 Z\" fill=\"#fff\"/><path d=\"M586 440 C586 299 471 184 330 184 C189 184 74 299 74 440 C74 581 189 696 330 696 C471 696 586 581 586 440 Z\" fill=\"#000\" transform=\"translate(-9 -11)\"/></mask><path class=\"shade\" d=\"M586 440 C586 299 471 184 330 184 C189 184 74 299 74 440 C74 581 189 696 330 696 C471 696 586 581 586 440 Z\" mask=\"url(#k1)\"/></g><g><path class=\"muscle\" d=\"M560 440 C560 313 457 210 330 210 C203 210 100 313 100 440 C100 567 203 670 330 670 C457 670 560 567 560 440 Z\"/><path d=\"M560 440 C560 313 457 210 330 210 C203 210 100 313 100 440 C100 567 203 670 330 670 C457 670 560 567 560 440 Z\" fill=\"url(#hatch)\" stroke=\"none\" opacity=\".55\"/><mask id=\"k2\"><path d=\"M560 440 C560 313 457 210 330 210 C203 210 100 313 100 440 C100 567 203 670 330 670 C457 670 560 567 560 440 Z\" fill=\"#fff\"/><path d=\"M560 440 C560 313 457 210 330 210 C203 210 100 313 100 440 C100 567 203 670 330 670 C457 670 560 567 560 440 Z\" fill=\"#000\" transform=\"translate(-9 -11)\"/></mask><path class=\"shade\" d=\"M560 440 C560 313 457 210 330 210 C203 210 100 313 100 440 C100 567 203 670 330 670 C457 670 560 567 560 440 Z\" mask=\"url(#k2)\"/></g><path d=\"M488 462 L552 440\" stroke=\"#A9574A\" stroke-width=\"2.5\" opacity=\".7\"/><path d=\"M456 539 L522 551\" stroke=\"#A9574A\" stroke-width=\"2.5\" opacity=\".7\"/><path d=\"M390 588 L441 632\" stroke=\"#A9574A\" stroke-width=\"2.5\" opacity=\".7\"/><path d=\"M308 598 L330 662\" stroke=\"#A9574A\" stroke-width=\"2.5\" opacity=\".7\"/><path d=\"M231 566 L219 632\" stroke=\"#A9574A\" stroke-width=\"2.5\" opacity=\".7\"/><path d=\"M182 500 L138 551\" stroke=\"#A9574A\" stroke-width=\"2.5\" opacity=\".7\"/><path d=\"M172 418 L108 440\" stroke=\"#A9574A\" stroke-width=\"2.5\" opacity=\".7\"/><path d=\"M204 341 L138 329\" stroke=\"#A9574A\" stroke-width=\"2.5\" opacity=\".7\"/><path d=\"M270 292 L219 248\" stroke=\"#A9574A\" stroke-width=\"2.5\" opacity=\".7\"/><path d=\"M352 282 L330 218\" stroke=\"#A9574A\" stroke-width=\"2.5\" opacity=\".7\"/><path d=\"M429 314 L441 248\" stroke=\"#A9574A\" stroke-width=\"2.5\" opacity=\".7\"/><path d=\"M478 380 L522 329\" stroke=\"#A9574A\" stroke-width=\"2.5\" opacity=\".7\"/><path id=\"endo\" d=\"M462 440 C462 367 403 308 330 308 C257 308 198 367 198 440 C198 513 257 572 330 572 C403 572 462 513 462 440 Z\" fill=\"#F4E9D2\" stroke=\"#A8935F\" stroke-width=\"2.5\"/><path id=\"lumen\" d=\"M450 440 C450 374 396 320 330 320 C264 320 210 374 210 440 C210 506 264 560 330 560 C396 560 450 506 450 440 Z\" fill=\"#C9D0EE\" stroke=\"#46539A\" stroke-width=\"2.5\"/>\n  <g id=\"l-m\"><path class=\"lead\" d=\"M508 330 L640 230\"/><circle class=\"dot\" cx=\"640\" cy=\"230\" r=\"5\"/><text class=\"s\" x=\"654\" y=\"238\">smooth muscle</text></g>\n  <text id=\"c0\" class=\"bad\" x=\"640\" y=\"300\">Hypoxia</text><text id=\"c1\" class=\"bad\" x=\"640\" y=\"360\">Acidosis</text><text id=\"c2\" class=\"bad\" x=\"640\" y=\"420\">Agitation, pain</text><text id=\"c3\" class=\"bad\" x=\"640\" y=\"480\">Polycythemia</text>\n  <g id=\"l-r\"><text class=\"bad big\" x=\"640\" y=\"580\">Resistance rises</text></g>\n</svg>\n",
+   "hidden": [
+    "#l-m",
+    "#c0",
+    "#c1",
+    "#c2",
+    "#c3",
+    "#l-r"
+   ],
+   "steps": [
+    {
+     "cue": "v",
+     "do": "show",
+     "target": "#l-m",
+     "note": "Resistance is set by the smooth muscle around the lumen."
+    },
+    {
+     "cue": "h",
+     "do": "show",
+     "target": "#c0, #c1",
+     "stagger": 0.5,
+     "note": "Hypoxia and acidosis constrict the pulmonary arteries."
+    },
+    {
+     "do": "to",
+     "target": "#lumen",
+     "at": 0.3,
+     "dur": 1.2,
+     "to": {
+      "attr": {
+       "d": "M422 440 C422 389 381 348 330 348 C279 348 238 389 238 440 C238 491 279 532 330 532 C381 532 422 491 422 440 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#endo",
+     "at": 0.3,
+     "dur": 1.2,
+     "to": {
+      "attr": {
+       "d": "M434 440 C434 383 387 336 330 336 C273 336 226 383 226 440 C226 497 273 544 330 544 C387 544 434 497 434 440 Z"
+      }
+     }
+    },
+    {
+     "cue": "g",
+     "do": "show",
+     "target": "#c2",
+     "note": "Agitation and pain: catecholamines constrict further."
+    },
+    {
+     "do": "to",
+     "target": "#lumen",
+     "at": 0.3,
+     "dur": 1.2,
+     "to": {
+      "attr": {
+       "d": "M396 440 C396 404 366 374 330 374 C294 374 264 404 264 440 C264 476 294 506 330 506 C366 506 396 476 396 440 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#endo",
+     "at": 0.3,
+     "dur": 1.2,
+     "to": {
+      "attr": {
+       "d": "M408 440 C408 397 373 362 330 362 C287 362 252 397 252 440 C252 483 287 518 330 518 C373 518 408 483 408 440 Z"
+      }
+     }
+    },
+    {
+     "cue": "p",
+     "do": "show",
+     "target": "#c3",
+     "note": "Polycythemia: thicker blood, more resistance."
+    },
+    {
+     "do": "to",
+     "target": "#lumen",
+     "at": 0.3,
+     "dur": 1.0,
+     "to": {
+      "fill": "#8E9ADB"
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-r",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "type": "draw",
+   "title": "What opens it",
+   "say": "{no}Nitric oxide makes cyclic G M P, the signal that relaxes the muscle. {pde}Phosphodiesterase five destroys that signal. {s}Sildenafil blocks the enzyme. Cyclic G M P lasts longer, and the artery opens.",
+   "svg": "<svg viewBox=\"40 150 900 620\" xmlns=\"http://www.w3.org/2000/svg\">\n  <defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><ellipse cx=\"330\" cy=\"716\" rx=\"250\" ry=\"26\" fill=\"#25282D\" opacity=\".16\" filter=\"url(#soft)\"/><g><path class=\"tissue\" d=\"M586 440 C586 299 471 184 330 184 C189 184 74 299 74 440 C74 581 189 696 330 696 C471 696 586 581 586 440 Z\"/><mask id=\"k3\"><path d=\"M586 440 C586 299 471 184 330 184 C189 184 74 299 74 440 C74 581 189 696 330 696 C471 696 586 581 586 440 Z\" fill=\"#fff\"/><path d=\"M586 440 C586 299 471 184 330 184 C189 184 74 299 74 440 C74 581 189 696 330 696 C471 696 586 581 586 440 Z\" fill=\"#000\" transform=\"translate(-9 -11)\"/></mask><path class=\"shade\" d=\"M586 440 C586 299 471 184 330 184 C189 184 74 299 74 440 C74 581 189 696 330 696 C471 696 586 581 586 440 Z\" mask=\"url(#k3)\"/></g><g><path class=\"muscle\" d=\"M560 440 C560 313 457 210 330 210 C203 210 100 313 100 440 C100 567 203 670 330 670 C457 670 560 567 560 440 Z\"/><path d=\"M560 440 C560 313 457 210 330 210 C203 210 100 313 100 440 C100 567 203 670 330 670 C457 670 560 567 560 440 Z\" fill=\"url(#hatch)\" stroke=\"none\" opacity=\".55\"/><mask id=\"k4\"><path d=\"M560 440 C560 313 457 210 330 210 C203 210 100 313 100 440 C100 567 203 670 330 670 C457 670 560 567 560 440 Z\" fill=\"#fff\"/><path d=\"M560 440 C560 313 457 210 330 210 C203 210 100 313 100 440 C100 567 203 670 330 670 C457 670 560 567 560 440 Z\" fill=\"#000\" transform=\"translate(-9 -11)\"/></mask><path class=\"shade\" d=\"M560 440 C560 313 457 210 330 210 C203 210 100 313 100 440 C100 567 203 670 330 670 C457 670 560 567 560 440 Z\" mask=\"url(#k4)\"/></g><path d=\"M488 462 L552 440\" stroke=\"#A9574A\" stroke-width=\"2.5\" opacity=\".7\"/><path d=\"M456 539 L522 551\" stroke=\"#A9574A\" stroke-width=\"2.5\" opacity=\".7\"/><path d=\"M390 588 L441 632\" stroke=\"#A9574A\" stroke-width=\"2.5\" opacity=\".7\"/><path d=\"M308 598 L330 662\" stroke=\"#A9574A\" stroke-width=\"2.5\" opacity=\".7\"/><path d=\"M231 566 L219 632\" stroke=\"#A9574A\" stroke-width=\"2.5\" opacity=\".7\"/><path d=\"M182 500 L138 551\" stroke=\"#A9574A\" stroke-width=\"2.5\" opacity=\".7\"/><path d=\"M172 418 L108 440\" stroke=\"#A9574A\" stroke-width=\"2.5\" opacity=\".7\"/><path d=\"M204 341 L138 329\" stroke=\"#A9574A\" stroke-width=\"2.5\" opacity=\".7\"/><path d=\"M270 292 L219 248\" stroke=\"#A9574A\" stroke-width=\"2.5\" opacity=\".7\"/><path d=\"M352 282 L330 218\" stroke=\"#A9574A\" stroke-width=\"2.5\" opacity=\".7\"/><path d=\"M429 314 L441 248\" stroke=\"#A9574A\" stroke-width=\"2.5\" opacity=\".7\"/><path d=\"M478 380 L522 329\" stroke=\"#A9574A\" stroke-width=\"2.5\" opacity=\".7\"/><path id=\"endo\" d=\"M412 440 C412 395 375 358 330 358 C285 358 248 395 248 440 C248 485 285 522 330 522 C375 522 412 485 412 440 Z\" fill=\"#F4E9D2\" stroke=\"#A8935F\" stroke-width=\"2.5\"/><path id=\"lumen\" d=\"M400 440 C400 401 369 370 330 370 C291 370 260 401 260 440 C260 479 291 510 330 510 C369 510 400 479 400 440 Z\" fill=\"#C9D0EE\" stroke=\"#46539A\" stroke-width=\"2.5\"/>\n  <g id=\"n-no\"><rect class=\"sysB\" x=\"675.0\" y=\"190\" width=\"110\" height=\"60\" rx=\"30\"/><text x=\"730\" y=\"231\" text-anchor=\"middle\">NO</text></g><path id=\"a1\" class=\"line\" fill=\"none\" d=\"M730 256 L730 318 M718 304 L730 320 L742 304\"/>\n  <g id=\"n-cg\"><rect class=\"sysA\" x=\"655.0\" y=\"326\" width=\"150\" height=\"60\" rx=\"30\"/><text x=\"730\" y=\"367\" text-anchor=\"middle\">cGMP</text></g><path id=\"a2\" class=\"line\" fill=\"none\" d=\"M730 392 L730 454 M718 440 L730 456 L742 440\"/>\n  <text id=\"n-rx\" class=\"good\" x=\"730\" y=\"500\" text-anchor=\"middle\">muscle relaxes</text>\n  <g id=\"pde\"><path class=\"accent\" d=\"M892 356 L856 336 A42 42 0 1 1 856 376 Z\"/><text class=\"s\" x=\"892\" y=\"432\" text-anchor=\"middle\">PDE-5</text></g>\n  <path id=\"cut\" class=\"ln-accent\" stroke-width=\"5\" fill=\"none\" d=\"M846 356 L814 356 M824 346 L812 356 L824 366\"/>\n  <g id=\"sil\"><path d=\"M892 200 L930 232 L892 264 L854 232 Z\" fill=\"#7F92D6\" stroke=\"#46539A\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><text class=\"s\" x=\"880\" y=\"182\" text-anchor=\"middle\">sildenafil</text></g>\n  <path id=\"blk\" class=\"line\" fill=\"none\" d=\"M892 268 L892 300 M874 300 L910 300\"/>\n  <g id=\"l-o\"><text class=\"good big\" x=\"640\" y=\"600\">The artery opens</text><text class=\"s\" x=\"640\" y=\"640\">resistance falls</text></g>\n</svg>\n",
+   "hidden": [
+    "#n-no",
+    "#a1",
+    "#n-cg",
+    "#a2",
+    "#n-rx",
+    "#pde",
+    "#cut",
+    "#sil",
+    "#blk",
+    "#l-o"
+   ],
+   "steps": [
+    {
+     "cue": "no",
+     "do": "show",
+     "target": "#n-no",
+     "pop": true,
+     "note": "Nitric oxide raises cyclic GMP, which relaxes smooth muscle."
+    },
+    {
+     "do": "draw",
+     "target": "#a1",
+     "at": 0.4,
+     "dur": 0.4
+    },
+    {
+     "do": "show",
+     "target": "#n-cg",
+     "at": 0.8,
+     "pop": true
+    },
+    {
+     "do": "draw",
+     "target": "#a2",
+     "at": 1.4,
+     "dur": 0.4
+    },
+    {
+     "do": "show",
+     "target": "#n-rx",
+     "at": 1.8
+    },
+    {
+     "cue": "pde",
+     "do": "show",
+     "target": "#pde",
+     "pop": true,
+     "note": "Phosphodiesterase-5 breaks cyclic GMP down."
+    },
+    {
+     "do": "draw",
+     "target": "#cut",
+     "at": 0.5,
+     "dur": 0.4
+    },
+    {
+     "do": "to",
+     "target": "#n-cg",
+     "at": 0.9,
+     "dur": 0.6,
+     "to": {
+      "opacity": 0.35
+     }
+    },
+    {
+     "cue": "s",
+     "do": "show",
+     "target": "#sil",
+     "pop": true,
+     "note": "Sildenafil blocks PDE-5: cyclic GMP lasts longer."
+    },
+    {
+     "do": "draw",
+     "target": "#blk",
+     "at": 0.4,
+     "dur": 0.3
+    },
+    {
+     "do": "to",
+     "target": "#pde, #cut",
+     "at": 0.7,
+     "dur": 0.5,
+     "to": {
+      "opacity": 0.25
+     }
+    },
+    {
+     "do": "to",
+     "target": "#n-cg",
+     "at": 1.0,
+     "dur": 0.5,
+     "to": {
+      "opacity": 1
+     }
+    },
+    {
+     "do": "to",
+     "target": "#lumen",
+     "at": 1.6,
+     "dur": 1.6,
+     "to": {
+      "attr": {
+       "d": "M480 440 C480 357 413 290 330 290 C247 290 180 357 180 440 C180 523 247 590 330 590 C413 590 480 523 480 440 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#endo",
+     "at": 1.6,
+     "dur": 1.6,
+     "to": {
+      "attr": {
+       "d": "M492 440 C492 351 419 278 330 278 C241 278 168 351 168 440 C168 529 241 602 330 602 C419 602 492 529 492 440 Z"
+      }
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-o",
+     "at": 2.4
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "say": "{a}Oxygen, mild alkalosis and sedation keep resistance low. {b}Sildenafil also helps to wean inhaled nitric oxide.",
+   "title": "After a child's heart operation",
+   "items": [
+    {
+     "cue": "a",
+     "text": "**Oxygen, mild alkalosis, sedation:** resistance stays low"
+    },
+    {
+     "cue": "b",
+     "text": "Sildenafil helps to **wean inhaled nitric oxide**"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Hypoxia, acidosis, thick blood and agitation tighten. {answer}Sildenafil lowers pulmonary vascular resistance.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Hypoxia, acidosis, polycythemia, agitation: **PVR up**"
+    }
+   ],
+   "answer": "E · **Sildenafil lowers PVR**"
+  }
+ ],
+ "look": "plate"
+}

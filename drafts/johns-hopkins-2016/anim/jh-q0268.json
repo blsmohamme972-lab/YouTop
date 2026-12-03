@@ -1,0 +1,170 @@
+{
+ "id": "jh-q0268",
+ "topic": "Minimally invasive coronary surgery",
+ "source": "Johns Hopkins · Q54.3",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which statement is correct about minimally invasive coronary artery bypass surgery?",
+   "text": "Which is correct regarding **minimally invasive coronary artery bypass** surgery?"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}D. {state}Wound complications occur in nearly 10 percent of MIDCAB patients.",
+   "options": [
+    "Early mortality exceeds 2 percent for MIDCAB",
+    "Less than 5 percent of MIDCAB LIMA-LAD grafts have significant stenosis at angiography",
+    "Anastomotic revision is less common with MIDCAB compared with standard CAB",
+    "Wound complications occur in nearly 10 percent of MIDCAB patients",
+    "Stroke is more common after multivessel minimally invasive CAB than standard CAB"
+   ],
+   "correct": 3,
+   "statement": "**Wound complications** occur in nearly **10 percent** of MIDCAB patients."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "One graft through the ribs",
+   "say": "{i}MIDCAB works through a small left anterior thoracotomy. {s}The ribs are spread. {g}The left internal mammary artery is taken down and sewn to the L A D, on the beating heart, with no pump. {w}The price is paid at the wound: spread ribs bring pain, infection and poor healing.",
+   "svg": "<svg viewBox=\"0 0 900 900\" xmlns=\"http://www.w3.org/2000/svg\">\n  <ellipse class=\"muscle\" cx=\"490\" cy=\"450\" rx=\"190\" ry=\"165\"/>\n  <path id=\"lad\" class=\"artery\" style=\"stroke-width:11\" d=\"M430 310 C468 390 500 480 520 590\"/>\n  <rect class=\"panel\" x=\"250\" y=\"100\" width=\"70\" height=\"540\" rx=\"22\"/>\n  <path id=\"r1\" class=\"ln-neutral\" stroke-width=\"16\" opacity=\".8\" fill=\"none\" d=\"M320 170 C480 156 660 180 800 240\"/><path id=\"r2\" class=\"ln-neutral\" stroke-width=\"16\" opacity=\".8\" fill=\"none\" d=\"M320 250 C480 236 660 260 800 320\"/><path id=\"r3\" class=\"ln-neutral\" stroke-width=\"16\" opacity=\".8\" fill=\"none\" d=\"M320 330 C480 316 660 340 800 400\"/><path id=\"r4\" class=\"ln-neutral\" stroke-width=\"16\" opacity=\".8\" fill=\"none\" d=\"M320 410 C480 396 660 420 800 480\"/><path id=\"r5\" class=\"ln-neutral\" stroke-width=\"16\" opacity=\".8\" fill=\"none\" d=\"M320 490 C480 476 660 500 800 560\"/><path id=\"r6\" class=\"ln-neutral\" stroke-width=\"16\" opacity=\".8\" fill=\"none\" d=\"M320 570 C480 556 660 580 800 640\"/>\n  <path id=\"lima\" class=\"ln-sysA\" stroke-width=\"10\" stroke-linecap=\"round\" fill=\"none\" d=\"M352 110 C352 200 354 300 354 400\"/>\n  <path id=\"inc\" class=\"ln-accent\" stroke-width=\"10\" stroke-linecap=\"round\" d=\"M400 452 L620 470\"/>\n  <text class=\"mono\" x=\"285\" y=\"80\" text-anchor=\"middle\">STERNUM</text>\n  <g id=\"l-lima\"><text class=\"hl\" x=\"130\" y=\"250\">LIMA</text><path class=\"lead\" d=\"M210 240 L344 240\"/></g>\n  <g id=\"l-lad\"><circle class=\"dot\" cx=\"514\" cy=\"560\" r=\"6\"/><path class=\"lead\" d=\"M514 560 L600 668\"/><text x=\"610\" y=\"690\">LAD</text></g>\n  <g id=\"l-inc\"><text class=\"s\" x=\"640\" y=\"130\">small left</text><text class=\"s\" x=\"640\" y=\"162\">thoracotomy</text></g>\n  <text id=\"l-w\" class=\"bad big\" x=\"450\" y=\"780\" text-anchor=\"middle\">Wound complications: nearly 10%</text>\n  <text id=\"l-w2\" class=\"s\" x=\"450\" y=\"836\" text-anchor=\"middle\">pain, infection, poor healing, lung hernia</text>\n</svg>\n",
+   "hidden": [],
+   "steps": [
+    {
+     "cue": "i",
+     "do": "show",
+     "target": "#l-lima",
+     "dur": 0.3
+    },
+    {
+     "do": "show",
+     "target": "#l-lad",
+     "dur": 0.3
+    },
+    {
+     "do": "draw",
+     "target": "#inc",
+     "dur": 0.7,
+     "note": "A small left anterior thoracotomy."
+    },
+    {
+     "do": "show",
+     "target": "#l-inc",
+     "at": 0.4
+    },
+    {
+     "cue": "s",
+     "do": "to",
+     "target": "#r4",
+     "dur": 0.9,
+     "ease": "power2.inOut",
+     "note": "A rib spreader opens the space.",
+     "to": {
+      "y": -20
+     }
+    },
+    {
+     "do": "to",
+     "target": "#r5",
+     "dur": 0.9,
+     "ease": "power2.inOut",
+     "to": {
+      "y": 22
+     }
+    },
+    {
+     "do": "hide",
+     "target": "#inc",
+     "dur": 0.5
+    },
+    {
+     "cue": "g",
+     "do": "to",
+     "target": "#lima",
+     "dur": 1.6,
+     "ease": "power2.inOut",
+     "note": "LIMA to LAD, off pump, on the beating heart.",
+     "to": {
+      "attr": {
+       "d": "M352 110 C352 230 400 340 474 428"
+      }
+     }
+    },
+    {
+     "do": "pulse",
+     "target": "#lad",
+     "at": 1.5,
+     "times": 2,
+     "scale": 1.0
+    },
+    {
+     "cue": "w",
+     "do": "show",
+     "target": "#l-w",
+     "note": "Chest wall complications are the weak point."
+    },
+    {
+     "do": "show",
+     "target": "#l-w2",
+     "at": 0.5
+    },
+    {
+     "do": "to",
+     "target": "#r4",
+     "dur": 0.5,
+     "to": {
+      "stroke": "#E8472A"
+     }
+    },
+    {
+     "do": "to",
+     "target": "#r5",
+     "dur": 0.5,
+     "to": {
+      "stroke": "#E8472A"
+     }
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{a}Early mortality is low, under 1 to 2 percent. {b}Graft stenosis is not that rare, {c}and revision is not less common: the suture line is made through a small opening, on a moving heart. {e}Stroke is not more common, because the aorta is often left untouched.",
+   "items": [
+    {
+     "cue": "a",
+     "option": 0,
+     "why": "Early mortality is **under 1 to 2 percent**"
+    },
+    {
+     "cue": "b",
+     "option": 1,
+     "why": "Graft stenosis is **not that rare**"
+    },
+    {
+     "cue": "c",
+     "option": 2,
+     "why": "Revision is **not less common**"
+    },
+    {
+     "cue": "e",
+     "option": 4,
+     "why": "Stroke is **not more common**"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}A small incision, but spread ribs. {answer}Wound complications occur in nearly 10 percent.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Small incision, **spread ribs**"
+    }
+   ],
+   "answer": "D · **Wound complications in nearly 10 percent**"
+  }
+ ],
+ "look": "plate"
+}

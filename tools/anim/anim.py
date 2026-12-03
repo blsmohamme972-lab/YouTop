@@ -405,6 +405,7 @@ def cmd_preview(a):
         sheets.append(name)
     bad, warn = check(board, path.parent, a.published, timing)
     bad += res["issues"]
+    warn += res.get("layout", [])      # labels of a drawing that overlap or run off the screen
     print(f"{board['id']}: {timing['duration']:.1f} s, {len(board['scenes'])} scenes")
     for n, (s, tm) in enumerate(zip(board["scenes"], timing["scenes"])):
         print(f"  {n + 1:>2} {s['type']:<9} {tm['a0']:5.1f} - {tm['a1']:5.1f} s")

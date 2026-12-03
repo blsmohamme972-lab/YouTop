@@ -1,0 +1,92 @@
+"""Helpers to write a storyboard as Python and save it as JSON in drafts/."""
+import json, os, sys, subprocess, re
+OUT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))      # drafts/<book>/anim
+STEPKEYS = {'cue','at','dur','ease','note','pop','stagger','opacity','repeat','yoyo','times','scale','until','count','r','color'}
+LOOK = os.environ.get("YOUTOP_LOOK", "plate") or None      # the pale anatomy-plate look (docs/animation-guide.md); None for the first fifty's dark page
+def Q(say, text, ask=None, facts=None):
+    d = {"type": "question", "say": say, "text": text}
+    if facts: d["facts"] = facts
+    if ask: d["ask"] = ask
+    return d
+def A(say, options, correct, statement):
+    return {"type": "answer", "say": say, "options": options, "correct": correct, "statement": statement}
+DIV = {"type": "divider", "say": "Additional info."}
+def _st(do, target, cue, kw):
+    d = {}
+    if cue: d["cue"] = cue
+    d["do"] = do
+    if target: d["target"] = target
+    d.update(kw)
+    return d
+def show(t, cue=None, **kw): return _st("show", t, cue, kw)
+def hide(t, cue=None, **kw): return _st("hide", t, cue, kw)
+def drw(t, cue=None, **kw): return _st("draw", t, cue, kw)
+def pulse(t, cue=None, **kw): return _st("pulse", t, cue, kw)
+def to(t, cue=None, **kw):
+    step = {k: v for k, v in kw.items() if k in STEPKEYS - {'opacity','scale','r'}}
+    props = {k: v for k, v in kw.items() if k not in step}
+    d = _st("to", t, cue, step); d["to"] = props
+    return d
+def flow(path, cue=None, **kw):
+    d = {}
+    if cue: d["cue"] = cue
+    d["do"] = "flow"; d["path"] = path; d.update(kw)
+    return d
+def note(text, cue=None):
+    """A note alone (no motion): a show of nothing is not allowed, so it rides on a harmless step."""
+    raise NotImplementedError
+def SVG(vb, body):
+    return '<svg viewBox="%s" xmlns="http://www.w3.org/2000/svg">\n%s\n</svg>\n' % (vb, body.strip('\n'))
+def D(title, say, svg, steps, hidden=None):
+    return {"type": "draw", "title": title, "say": say, "svg": svg, "hidden": hidden or [], "steps": steps}
+def F(title, say, image, cite, marks, crop=None, draw=None):
+    d = {"type": "figure", "say": say, "title": title, "image": image, "cite": cite, "marks": marks}
+    if crop: d["crop"] = crop
+    if draw: d["draw"] = draw
+    return d
+def M(kind, cue, **kw):
+    d = {"cue": cue, "kind": kind}; d.update(kw); return d
+def P(title, say, items): return {"type": "points", "say": say, "title": title, "items": items}
+def I(cue, text, sub=None, tone=None, icon=None):
+    d = {"cue": cue, "text": text}
+    if sub: d["sub"] = sub
+    if tone: d["tone"] = tone
+    if icon: d["icon"] = icon
+    return d
+def CH(title, say, steps): return {"type": "chain", "say": say, "title": title, "steps": steps}
+def CMP(title, say, a, b): return {"type": "compare", "say": say, "title": title, "sides": [a, b]}
+def SIDE(cue, title, tone, lines): return {"cue": cue, "title": title, "tone": tone, "lines": lines}
+def WN(say, items): return {"type": "whynot", "say": say, "items": items}
+def W(cue, option, why): return {"cue": cue, "option": option, "why": why}
+def NUM(title, say, cue, value, unit=None, prefix=None, caption=None, sub=None):
+    d = {"type": "number", "say": say, "title": title, "cue": cue, "value": value}
+    for k, v in (("unit", unit), ("prefix", prefix), ("caption", caption), ("sub", sub)):
+        if v: d[k] = v
+    return d
+def TB(title, say, head, rows): return {"type": "table", "say": say, "title": title, "head": head, "rows": rows}
+def ROW(cells, cue=None, hi=False):
+    d = {"cells": cells}
+    if cue: d["cue"] = cue
+    if hi: d["hi"] = True
+    return d
+def R(say, lines, answer):
+    return {"type": "recap", "say": say, "lines": [{"cue": c, "text": t} for c, t in lines], "answer": answer}
+def _tidy(x, key=None):
+    """Punctuation right after a marked word would wrap to the next line alone: take it inside the mark."""
+    if isinstance(x, dict):
+        return {k: (v if k in ("say", "svg", "image", "cite") else _tidy(v, k)) for k, v in x.items()}
+    if isinstance(x, list):
+        return [_tidy(v, key) for v in x]
+    if isinstance(x, str):
+        x = re.sub(r"\*\*(.+?)\*\*([,.:;?!]+)", r"**\1\2**", x)
+        x = re.sub(r"\{\+(.+?)\+\}([,.:;?!]+)", r"{+\1\2+}", x)
+        x = re.sub(r"\{-(.+?)-\}([,.:;?!]+)", r"{-\1\2-}", x)
+    return x
+def save(n, topic, ref, scenes):
+    scenes = _tidy(scenes)
+    lid = 'jh-q%04d' % n
+    b = {"id": lid, "topic": topic, "source": "Johns Hopkins · Q" + ref, "scenes": scenes}
+    if LOOK: b["look"] = LOOK
+    with open(os.path.join(OUT, lid + '.json'), 'w', encoding='utf-8') as f:
+        json.dump(b, f, ensure_ascii=False, indent=1); f.write('\n')
+    return lid
