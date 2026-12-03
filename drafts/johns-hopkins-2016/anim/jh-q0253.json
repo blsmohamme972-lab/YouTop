@@ -1,0 +1,153 @@
+{
+ "id": "jh-q0253",
+ "topic": "Ventricular assist devices",
+ "source": "Johns Hopkins · Q51.3",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which statement is true of permanent mechanical circulatory devices?",
+   "text": "Which of the following is **true** regarding **permanent** mechanical circulatory devices?"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}A: device placement is usually performed on cardiopulmonary bypass. {state}The ventricle is opened at its apex, so the heart is supported on bypass while the pump goes in.",
+   "options": [
+    "Device placement usually is performed on cardiopulmonary bypass",
+    "Inflow in the right superior pulmonary vein, outflow in the aortic arch",
+    "Postoperative anticoagulation with Coumadin is optional for most devices",
+    "The device is positioned within the peritoneum",
+    "The drive line should be tunneled out through the left lower quadrant"
+   ],
+   "correct": 0,
+   "statement": "Permanent assist devices are usually implanted **on cardiopulmonary bypass.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Where each part goes",
+   "say": "{in}The inflow cannula is cored into the apex of the left ventricle. {pump}The pump sits in the pericardium, or in a pocket in front of the peritoneum, never inside it. {out}The outflow graft is sewn to the ascending aorta. {flow}Blood now bypasses the failing ventricle. {dl}The driveline is tunnelled out through the abdominal wall.",
+   "svg": "<svg viewBox=\"60 30 800 1000\" xmlns=\"http://www.w3.org/2000/svg\">\n  \n  <path id=\"ao\" class=\"artery\" style=\"stroke-width:50\" d=\"M456 214 C452 150 440 110 400 70\"/>\n  <path class=\"vein\" style=\"stroke-width:44\" d=\"M520 210 C540 150 600 110 660 100\"/>\n  <path id=\"hbody\" class=\"muscle\" d=\"M450 170 C330 150 190 200 180 350 C170 520 300 700 520 800 C640 720 760 560 750 380 C745 230 600 150 450 170 Z\"/>\n  <path id=\"ra\" class=\"cavity\" style=\"fill:#DCE4F4\" d=\"M212 340 C212 252 330 224 408 250 L408 400 L226 400 C216 380 212 360 212 340 Z\"/>\n  <path id=\"la\" class=\"cavity\" d=\"M494 240 C590 212 714 262 718 360 L714 400 L494 400 Z\"/>\n  <path id=\"rv\" class=\"cavity\" style=\"fill:#DCE4F4\" d=\"M236 440 L408 440 L430 698 C340 650 262 560 236 440 Z\"/>\n  <path id=\"lv\" class=\"cavity\" d=\"M494 440 L714 440 C700 580 622 700 526 762 C502 700 494 560 494 440 Z\"/>\n  <path id=\"lvot\" class=\"cavity\" d=\"M436 214 L476 214 L494 440 L462 440 Z\"/>\n  <g id=\"av\"><path class=\"leaflet\" style=\"stroke-width:7\" d=\"M436 222 L454 244 M476 222 L458 244\"/></g>\n  <g id=\"tv\"><path class=\"leaflet\" style=\"stroke-width:7\" d=\"M236 420 L300 432 M408 420 L344 432\"/></g>\n  <g id=\"mv\"><path class=\"leaflet\" style=\"stroke-width:7\" d=\"M508 420 L574 434 M714 420 L640 434\"/></g>\n\n  <path id=\"graft\" class=\"graft\" d=\"M452 846 C250 830 96 620 116 380 C128 240 250 130 400 112\"/>\n  <path id=\"inflow\" class=\"metal\" d=\"M500 742 L556 742 L548 812 L508 812 Z\"/>\n  <g id=\"pump\"><circle class=\"metal\" cx=\"520\" cy=\"846\" r=\"56\"/><path class=\"line\" d=\"M520 808 L520 884 M482 846 L558 846\"/></g>\n  <path id=\"lvadpath\" fill=\"none\" stroke=\"none\" d=\"M600 560 C580 660 540 720 528 760 L520 846 L452 846 C250 830 96 620 116 380 C128 240 250 130 400 112 L420 70\"/>\n\n  <path id=\"line\" class=\"ln-neutral\" style=\"stroke:#3A3D42\" stroke-width=\"9\" stroke-linecap=\"round\" d=\"M572 860 C660 880 700 930 690 990\"/>\n  <path id=\"skin\" class=\"guide\" d=\"M560 960 L840 960\"/>\n  <g id=\"l-in\"><circle class=\"dot\" cx=\"552\" cy=\"776\" r=\"6\"/><path class=\"lead\" d=\"M552 776 L690 760\"/><text x=\"698\" y=\"756\">Inflow:</text><text x=\"698\" y=\"794\">LV apex</text></g>\n  <g id=\"l-out\"><circle class=\"dot\" cx=\"250\" cy=\"170\" r=\"6\"/><path class=\"lead\" d=\"M250 170 L200 116\"/><text x=\"76\" y=\"62\">Outflow:</text><text x=\"76\" y=\"100\">ascending aorta</text></g>\n  <g id=\"l-pump\"><circle class=\"dot\" cx=\"470\" cy=\"880\" r=\"6\"/><path class=\"lead\" d=\"M470 880 L330 930\"/><text x=\"322\" y=\"930\" text-anchor=\"end\">Pump: in the</text><text x=\"322\" y=\"968\" text-anchor=\"end\">pericardium</text></g>\n  <g id=\"l-dl\"><text class=\"s\" x=\"840\" y=\"944\" text-anchor=\"end\">skin</text><text x=\"560\" y=\"1010\" text-anchor=\"end\">Driveline, tunnelled out</text></g>\n</svg>\n",
+   "hidden": [
+    "#inflow",
+    "#pump"
+   ],
+   "steps": [
+    {
+     "cue": "in",
+     "do": "show",
+     "target": "#inflow",
+     "pop": true,
+     "note": "Inflow: the left ventricular apex, not a pulmonary vein."
+    },
+    {
+     "do": "show",
+     "target": "#l-in"
+    },
+    {
+     "cue": "pump",
+     "do": "show",
+     "target": "#pump",
+     "pop": true,
+     "note": "The pump: pericardial or preperitoneal, never intraperitoneal."
+    },
+    {
+     "do": "show",
+     "target": "#l-pump"
+    },
+    {
+     "do": "hide",
+     "target": "#l-in",
+     "dur": 0.3
+    },
+    {
+     "cue": "out",
+     "do": "draw",
+     "target": "#graft",
+     "dur": 1.4,
+     "note": "Outflow: the ascending aorta, not the arch."
+    },
+    {
+     "do": "show",
+     "target": "#l-out",
+     "at": 1.0
+    },
+    {
+     "do": "hide",
+     "target": "#l-pump",
+     "dur": 0.3
+    },
+    {
+     "cue": "flow",
+     "do": "flow",
+     "path": "#lvadpath",
+     "count": 7,
+     "dur": 2.6,
+     "color": "#D9584A",
+     "r": 10
+    },
+    {
+     "do": "hide",
+     "target": "#l-out",
+     "dur": 0.3
+    },
+    {
+     "cue": "dl",
+     "do": "draw",
+     "target": "#line",
+     "dur": 1.0,
+     "note": "The driveline carries power and control through the skin."
+    },
+    {
+     "do": "show",
+     "target": "#skin"
+    },
+    {
+     "do": "show",
+     "target": "#l-dl",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{c}Warfarin is required, usually with aspirin, to keep the pump free of clot. {b}{d}{e}The other options put the cannulas, the pump or the driveline in the wrong place.",
+   "items": [
+    {
+     "cue": "c",
+     "option": 2,
+     "why": "Warfarin is required, usually with aspirin"
+    },
+    {
+     "cue": "b",
+     "option": 1,
+     "why": "Inflow is the LV apex; outflow the ascending aorta"
+    },
+    {
+     "cue": "d",
+     "option": 3,
+     "why": "Pericardium or preperitoneal pocket"
+    },
+    {
+     "cue": "e",
+     "option": 4,
+     "why": "Tunnelled through the upper abdominal wall"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Apex in, ascending aorta out, warfarin always. {answer}And the implantation is usually done on cardiopulmonary bypass.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "**Apex** in, **ascending aorta** out, **warfarin** always"
+    }
+   ],
+   "answer": "A · Implanted **on cardiopulmonary bypass**"
+  }
+ ],
+ "look": "plate"
+}

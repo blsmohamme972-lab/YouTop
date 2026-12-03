@@ -1,0 +1,229 @@
+{
+ "id": "jh-q0256",
+ "topic": "Ischaemic cardiomyopathy",
+ "source": "Johns Hopkins · Q52.1",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which statement is true of the ventricular remodelling caused by ischaemic cardiomyopathy?",
+   "text": "Which is true regarding the pathophysiology of **ICM-induced ventricular remodeling?**"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}B. {state}Mitral insufficiency that develops as the ventricle dilates makes global systolic function worse.",
+   "options": [
+    "There is an increase in the end-systolic diameter and volume of the LV",
+    "Concomitant mitral insufficiency worsens global systolic function",
+    "Progressive dilation of the LV eventually leads to aortic insufficiency",
+    "The ventricle becomes more elliptical shaped",
+    "Wall stress is decreased as the ventricle thins and dilates"
+   ],
+   "correct": 1,
+   "statement": "**Mitral insufficiency** from remodelling **worsens global systolic function.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "A ventricle that loses its shape",
+   "say": "{n}A healthy left ventricle is an ellipse, and its mitral leaflets meet. {d}After infarction it dilates, thins, and turns into a sphere. {t}The papillary muscles move apart and pull the leaflets down, {mr}so the valve leaks. {loop}The leak adds volume, the ventricle dilates more, and forward output falls.",
+   "svg": "<svg viewBox=\"120 30 660 830\" xmlns=\"http://www.w3.org/2000/svg\">\n  \n  <path id=\"law\" class=\"wall\" d=\"M262 300 L262 164 C262 54 638 54 638 164 L638 300 Z\"/><path id=\"la\" class=\"cavity\" d=\"M300 300 L300 170 C300 96 600 96 600 170 L600 300 Z\"/>\n  <path id=\"lw\" class=\"muscle\" d=\"M250 300 C250 560 350 780 450 824 C550 780 650 560 650 300 Z\"/><path id=\"lc\" class=\"cavity\" d=\"M300 300 C300 520 380 720 450 762 C520 720 600 520 600 300 Z\"/>\n  <g id=\"pa\"><path class=\"muscle-dark\" d=\"M346 690 L360 596 L386 600 L392 706 Z\"/></g><g id=\"pp\"><path class=\"muscle-dark\" d=\"M554 690 L540 596 L514 600 L508 706 Z\"/></g>\n  <path id=\"ca\" class=\"chord\" d=\"M454 332 L372 600\"/><path id=\"cp\" class=\"chord\" d=\"M446 332 L528 600\"/>\n  <path id=\"ant\" class=\"leaflet\" d=\"M300 300 L454 332\"/><path id=\"post\" class=\"leaflet\" d=\"M600 300 L446 332\"/>\n\n  <path id=\"jet\" fill=\"none\" stroke=\"none\" d=\"M450 396 L450 150\"/>\n  <text class=\"mono\" x=\"450\" y=\"200\" text-anchor=\"middle\">LEFT ATRIUM</text>\n  <g id=\"l-n\"><text class=\"good\" x=\"450\" y=\"520\" text-anchor=\"middle\">elliptical</text></g>\n  <g id=\"l-s\"><text class=\"bad\" x=\"450\" y=\"520\" text-anchor=\"middle\">spherical</text></g>\n  <g id=\"l-t\"><circle class=\"dot\" cx=\"398\" cy=\"404\" r=\"6\"/><path class=\"lead\" d=\"M398 404 L300 470\"/><text class=\"s\" x=\"230\" y=\"500\">leaflets</text><text class=\"s\" x=\"230\" y=\"532\">tethered</text></g>\n  <text id=\"l-mr\" class=\"bad\" x=\"450\" y=\"250\" text-anchor=\"middle\">mitral regurgitation</text>\n</svg>\n",
+   "hidden": [],
+   "steps": [
+    {
+     "cue": "n",
+     "do": "show",
+     "target": "#l-n",
+     "note": "Normal: an ellipse, leaflets closing on the annular plane."
+    },
+    {
+     "cue": "d",
+     "do": "hide",
+     "target": "#l-n",
+     "dur": 0.3
+    },
+    {
+     "do": "to",
+     "target": "#lw",
+     "dur": 2.0,
+     "ease": "power2.inOut",
+     "note": "Remodelling: dilated, thin-walled, spherical.",
+     "to": {
+      "attr": {
+       "d": "M176 300 C160 596 318 800 450 810 C582 800 740 596 724 300 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#lc",
+     "dur": 2.0,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M208 300 C196 566 330 766 450 774 C570 766 704 566 692 300 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#la",
+     "dur": 2.0,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M208 300 L250 170 C270 96 630 96 650 170 L692 300 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#law",
+     "dur": 2.0,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M170 300 L212 164 C240 54 660 54 688 164 L730 300 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#ant",
+     "dur": 2.0,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M208 300 L398 404"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#post",
+     "dur": 2.0,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M692 300 L502 404"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#ca",
+     "dur": 2.0,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M398 404 L302 620"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#cp",
+     "dur": 2.0,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M502 404 L598 620"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#pa",
+     "dur": 2.0,
+     "ease": "power2.inOut",
+     "to": {
+      "x": -70,
+      "y": 20
+     }
+    },
+    {
+     "do": "to",
+     "target": "#pp",
+     "dur": 2.0,
+     "ease": "power2.inOut",
+     "to": {
+      "x": 70,
+      "y": 20
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-s",
+     "at": 1.6
+    },
+    {
+     "cue": "t",
+     "do": "show",
+     "target": "#l-t",
+     "note": "Papillary muscles displaced: the leaflets are tethered and cannot meet."
+    },
+    {
+     "cue": "mr",
+     "do": "flow",
+     "path": "#jet",
+     "count": 5,
+     "dur": 0.8,
+     "color": "#E8472A",
+     "r": 10
+    },
+    {
+     "do": "show",
+     "target": "#l-mr"
+    },
+    {
+     "do": "hide",
+     "target": "#l-t",
+     "dur": 0.3
+    },
+    {
+     "cue": "loop",
+     "do": "pulse",
+     "target": "#lw",
+     "times": 2,
+     "scale": 1.03,
+     "note": "Regurgitation, volume load, more dilation: a vicious circle."
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{d}The ventricle becomes more spherical, not more elliptical. {e}By Laplace's law, a larger radius and a thinner wall raise wall stress. {c}And dilation makes the mitral valve leak, not the aortic.",
+   "items": [
+    {
+     "cue": "d",
+     "option": 3,
+     "why": "It becomes more **spherical**"
+    },
+    {
+     "cue": "e",
+     "option": 4,
+     "why": "Wall stress **rises:** bigger radius, thinner wall"
+    },
+    {
+     "cue": "c",
+     "option": 2,
+     "why": "Dilation causes **mitral,** not aortic, insufficiency"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Dilation tethers the mitral valve, and the leak feeds the dilation. {answer}Mitral insufficiency worsens global systolic function.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Sphere, tethering, regurgitation: a **vicious circle**"
+    }
+   ],
+   "answer": "B · Mitral insufficiency **worsens systolic function**"
+  }
+ ],
+ "look": "plate"
+}

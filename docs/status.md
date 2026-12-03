@@ -16,9 +16,9 @@ The owner: «اكمل ٥٠ انميشن، استخدم الستايل المنا
 - **App 2.9.2 (versionCode 22)** knows the plate look (only `tools/anim/player` changed, synced into the app). Built,
   signed with the real key and sent to the owner on 2026-12-03. **On an older app the new films show wrong colours**:
   if the owner reports odd colours, they have not installed 2.9.2.
-- **The fifty**: the next lessons in book order that have no Animation, `jh-q0239` to `jh-q0329` (ids missing in
+- **The fifty**: the next lessons in book order that have no Animation, `jh-q0239` to `jh-q0328` (ids missing in
   between do not exist). Sources `drafts/johns-hopkins-2016/anim/src/l/<n>.py`, written and checked one at a time.
-- **Done and published: `jh-q0239` to `jh-q0248` (10 of 50).** Next: `jh-q0249`.
+- **Done and published: `jh-q0239` to `jh-q0258` (20 of 50).** Next: `jh-q0259`. `src/parts.py` holds drawings to reuse (`heart4`, `lv_long` + `lv_morph`, `myocardium`, `cells`, `antibody`).
 - Publish every ten: `anim.py attach <export> <the new json files>` then `publish.py <export> --no-check -m "..."`.
 
 ## ANIMATIONS (the owner, 2026-12-02): a third tab; start here for that work

@@ -1,0 +1,136 @@
+{
+ "id": "jh-q0250",
+ "topic": "Cardiac allograft vasculopathy",
+ "source": "Johns Hopkins · Q50.5",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. At 5 years after cardiac transplantation, what percentage of recipients will have cardiac allograft vasculopathy?",
+   "text": "At **5 years** after cardiac transplantation, what percentage of recipients will have **CAV?**"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}C: 30 percent. {state}About a third of recipients have allograft vasculopathy at 5 years.",
+   "options": [
+    "10 percent",
+    "20 percent",
+    "30 percent",
+    "40 percent",
+    "50 percent"
+   ],
+   "correct": 2,
+   "statement": "About **30 percent** of heart recipients have allograft vasculopathy at **5 years.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Not ordinary coronary disease",
+   "say": "{a}Ordinary atherosclerosis makes focal plaques, on one side of a proximal artery. {c}Allograft vasculopathy is different. The immune system thickens the intima all the way round, along the whole artery, down to its smallest branches. {n}So there is rarely a target for a stent or a graft.",
+   "svg": "<svg viewBox=\"0 0 900 860\" xmlns=\"http://www.w3.org/2000/svg\">\n  <text class=\"mono\" x=\"450\" y=\"60\" text-anchor=\"middle\">ORDINARY ATHEROSCLEROSIS</text>\n  <rect class=\"red\" x=\"80\" y=\"110\" width=\"740\" height=\"150\" opacity=\".85\"/>\n  <path class=\"ln-neutral\" style=\"stroke:#99675F\" stroke-width=\"16\" d=\"M80 110 L820 110 M80 260 L820 260\"/>\n  <path id=\"plq\" class=\"sysA\" d=\"M250 118 C300 118 330 118 380 118 C360 118 330 118 250 118 Z\"/>\n  <text id=\"l-plq\" class=\"s\" x=\"450\" y=\"320\" text-anchor=\"middle\">focal, eccentric, proximal: a stent or a graft can fix it</text>\n\n  <text class=\"mono\" x=\"450\" y=\"440\" text-anchor=\"middle\">ALLOGRAFT VASCULOPATHY</text>\n  <rect class=\"red\" x=\"80\" y=\"490\" width=\"740\" height=\"180\" opacity=\".85\"/>\n    <rect id=\"thT\" class=\"accent\" x=\"80\" y=\"490\" width=\"740\" height=\"6\" style=\"stroke:none\"/>\n  <rect id=\"thB\" class=\"accent\" x=\"80\" y=\"664\" width=\"740\" height=\"6\" style=\"stroke:none\"/>\n  <path class=\"ln-neutral\" style=\"stroke:#99675F\" stroke-width=\"16\" d=\"M80 490 L820 490 M80 670 L820 670\"/>\n  <text id=\"l-cav\" class=\"s\" x=\"450\" y=\"730\" text-anchor=\"middle\">diffuse, concentric, the whole length, to the smallest branches</text>\n  <text id=\"l-no\" class=\"bad big\" x=\"450\" y=\"800\" text-anchor=\"middle\">Nothing focal to bypass or stent</text>\n</svg>\n",
+   "hidden": [],
+   "steps": [
+    {
+     "cue": "a",
+     "do": "to",
+     "target": "#plq",
+     "dur": 1.2,
+     "note": "Atherosclerosis: a focal, eccentric plaque.",
+     "to": {
+      "attr": {
+       "d": "M250 118 C300 118 330 118 380 118 C360 200 290 215 250 118 Z"
+      }
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-plq",
+     "at": 0.8
+    },
+    {
+     "cue": "c",
+     "do": "to",
+     "target": "#thT",
+     "dur": 2.2,
+     "ease": "power1.inOut",
+     "note": "CAV: immune-driven, concentric intimal thickening.",
+     "to": {
+      "attr": {
+       "height": 62
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#thB",
+     "dur": 2.2,
+     "ease": "power1.inOut",
+     "to": {
+      "attr": {
+       "height": 62,
+       "y": 608
+      }
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-cav",
+     "at": 1.4
+    },
+    {
+     "cue": "n",
+     "do": "show",
+     "target": "#l-no",
+     "note": "Treatment: prevention, then retransplantation."
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "say": "{n}About 30 percent at 5 years, and about half of recipients by 10 years. It is a leading cause of late death and of retransplantation.",
+   "title": "How common",
+   "cue": "n",
+   "value": "30",
+   "unit": "%",
+   "caption": "of recipients have CAV at 5 years",
+   "sub": "About 50 percent at 10 years"
+  },
+  {
+   "type": "points",
+   "say": "{a}The transplanted heart has no nerves, so there is no angina. {b}It shows as heart failure, arrhythmia or sudden death, and is looked for with routine angiography. {c}Statins slow it.",
+   "title": "A silent disease",
+   "items": [
+    {
+     "cue": "a",
+     "text": "Denervated heart: **no angina**",
+     "tone": "bad",
+     "icon": "alert"
+    },
+    {
+     "cue": "b",
+     "text": "Found by **surveillance angiography**"
+    },
+    {
+     "cue": "c",
+     "text": "**Statins** from the start slow it",
+     "tone": "good",
+     "icon": "check"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Diffuse and concentric, not focal. {answer}Allograft vasculopathy: about 30 percent at 5 years.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "CAV is **diffuse and concentric,** so it cannot be bypassed"
+    }
+   ],
+   "answer": "C · **30 percent**"
+  }
+ ],
+ "look": "plate"
+}

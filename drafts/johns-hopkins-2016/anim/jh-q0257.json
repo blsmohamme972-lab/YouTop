@@ -1,0 +1,284 @@
+{
+ "id": "jh-q0257",
+ "topic": "Surgical ventricular restoration",
+ "source": "Johns Hopkins · Q52.2",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which of the following is not an indication for surgical ventricular restoration?",
+   "text": "Which is **not** an indication for **surgical ventricular restoration** (SVR)?"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}D: reduced right ventricular function. {state}A weak right ventricle is a risk of the operation, not a reason for it.",
+   "options": [
+    "Asynergy of greater than 35 percent of the LV",
+    "Enlarged LV with end-diastolic volume index above 120 mL/m2",
+    "Akinetic anterior wall",
+    "Reduced right ventricular function",
+    "Clinical evidence of CHF"
+   ],
+   "correct": 3,
+   "statement": "**Reduced right ventricular function** is not an indication: it argues against restoration."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "What restoration does",
+   "say": "{s}After an anterior infarct, part of the dilated ventricle is scar that no longer contracts. {r}The surgeon opens the scar, and runs a stitch round the border where living muscle begins. {p}A patch closes that ring, and the scar is left outside. {e}The ventricle is smaller and elliptical again.",
+   "svg": "<svg viewBox=\"120 30 660 880\" xmlns=\"http://www.w3.org/2000/svg\">\n  \n  <path id=\"law\" class=\"wall\" d=\"M170 300 L212 164 C240 54 660 54 688 164 L730 300 Z\"/><path id=\"la\" class=\"cavity\" d=\"M208 300 L250 170 C270 96 630 96 650 170 L692 300 Z\"/>\n  <path id=\"lw\" class=\"muscle\" d=\"M176 300 C160 596 318 800 450 810 C582 800 740 596 724 300 Z\"/><path id=\"lc\" class=\"cavity\" d=\"M208 300 C196 566 330 766 450 774 C570 766 704 566 692 300 Z\"/>\n  <g id=\"pa\"><path class=\"muscle-dark\" d=\"M346 690 L360 596 L386 600 L392 706 Z\"/></g><g id=\"pp\"><path class=\"muscle-dark\" d=\"M554 690 L540 596 L514 600 L508 706 Z\"/></g>\n  <path id=\"ca\" class=\"chord\" d=\"M398 404 L302 620\"/><path id=\"cp\" class=\"chord\" d=\"M502 404 L598 620\"/>\n  <path id=\"ant\" class=\"leaflet\" d=\"M208 300 L398 404\"/><path id=\"post\" class=\"leaflet\" d=\"M692 300 L502 404\"/>\n\n  <path id=\"scar\" class=\"neutral\" d=\"M262 610 C320 720 400 772 450 774 C500 772 580 720 638 610 C690 640 560 808 450 810 C340 808 210 640 262 610 Z\"/>\n  <path id=\"ring\" class=\"suture\" stroke-dasharray=\"10 9\" d=\"M262 610 C340 660 560 660 638 610\"/>\n  <path id=\"patch\" class=\"ln-sysA\" stroke-width=\"18\" stroke-linecap=\"round\" d=\"M300 668 C380 700 520 700 600 668\"/>\n  <g id=\"l-scar\"><circle class=\"dot\" cx=\"450\" cy=\"792\" r=\"6\"/><path class=\"lead\" d=\"M450 792 L450 846\"/><text x=\"450\" y=\"886\" text-anchor=\"middle\">scar: does not contract</text></g>\n  <g id=\"l-patch\"><circle class=\"dot\" cx=\"450\" cy=\"692\" r=\"6\"/><path class=\"lead\" d=\"M450 692 L560 790\"/><text class=\"hl\" x=\"570\" y=\"802\">patch</text></g>\n  <text id=\"l-end\" class=\"good\" x=\"450\" y=\"500\" text-anchor=\"middle\">smaller, elliptical</text>\n</svg>\n",
+   "hidden": [
+    "#patch"
+   ],
+   "steps": [
+    {
+     "do": "to",
+     "target": "#pa",
+     "dur": 0.01,
+     "to": {
+      "x": -70,
+      "y": 20
+     }
+    },
+    {
+     "do": "to",
+     "target": "#pp",
+     "dur": 0.01,
+     "to": {
+      "x": 70,
+      "y": 20
+     }
+    },
+    {
+     "cue": "s",
+     "do": "pulse",
+     "target": "#scar",
+     "times": 1,
+     "scale": 1.02,
+     "note": "Akinetic or dyskinetic wall: wasted volume."
+    },
+    {
+     "do": "show",
+     "target": "#l-scar"
+    },
+    {
+     "cue": "r",
+     "do": "hide",
+     "target": "#l-scar",
+     "dur": 0.3
+    },
+    {
+     "do": "draw",
+     "target": "#ring",
+     "dur": 1.0,
+     "note": "A purse-string at the edge of the scar."
+    },
+    {
+     "cue": "p",
+     "do": "show",
+     "target": "#patch",
+     "note": "The patch excludes the scar from the cavity."
+    },
+    {
+     "do": "show",
+     "target": "#l-patch",
+     "at": 0.3
+    },
+    {
+     "cue": "e",
+     "do": "hide",
+     "target": "#l-patch",
+     "dur": 0.3
+    },
+    {
+     "do": "hide",
+     "target": "#scar",
+     "dur": 0.6
+    },
+    {
+     "do": "hide",
+     "target": "#ring",
+     "dur": 0.4
+    },
+    {
+     "do": "to",
+     "target": "#patch",
+     "dur": 1.2,
+     "to": {
+      "y": -22,
+      "opacity": 0
+     }
+    },
+    {
+     "do": "to",
+     "target": "#lw",
+     "dur": 1.6,
+     "ease": "power2.inOut",
+     "note": "Volume and wall stress fall; the remaining muscle works better.",
+     "to": {
+      "attr": {
+       "d": "M236 300 C226 520 300 690 450 700 C600 690 674 520 664 300 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#lc",
+     "dur": 1.6,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M276 300 C268 500 330 650 450 656 C570 650 632 500 624 300 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#la",
+     "dur": 1.6,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M276 300 L290 170 C300 96 600 96 610 170 L624 300 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#law",
+     "dur": 1.6,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M238 300 L252 164 C262 54 638 54 648 164 L662 300 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#ant",
+     "dur": 1.6,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M276 300 L452 336"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#post",
+     "dur": 1.6,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M624 300 L448 336"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#ca",
+     "dur": 1.6,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M452 336 L372 560"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#cp",
+     "dur": 1.6,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M448 336 L528 560"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#pa",
+     "dur": 1.6,
+     "ease": "power2.inOut",
+     "to": {
+      "x": 0,
+      "y": -40
+     }
+    },
+    {
+     "do": "to",
+     "target": "#pp",
+     "dur": 1.6,
+     "ease": "power2.inOut",
+     "to": {
+      "x": 0,
+      "y": -40
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-end",
+     "at": 1.4
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "say": "{a}An anterior infarct with an akinetic or dyskinetic wall. {b}More than 35 percent of the ventricle not contracting. {c}A large ventricle, and symptoms of heart failure. {d}Not a failing right ventricle.",
+   "title": "Who is a candidate",
+   "head": [
+    "Finding",
+    "For restoration?"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "Akinetic or dyskinetic anterior wall",
+      "{+Yes+}"
+     ],
+     "cue": "a"
+    },
+    {
+     "cells": [
+      "Asynergy above 35 percent",
+      "{+Yes+}"
+     ],
+     "cue": "b"
+    },
+    {
+     "cells": [
+      "EDV index above 120 mL/m2, heart failure",
+      "{+Yes+}"
+     ],
+     "cue": "c"
+    },
+    {
+     "cells": [
+      "Reduced right ventricular function",
+      "{-No: a risk factor-}"
+     ],
+     "cue": "d",
+     "hi": true
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Restoration removes scar from a large left ventricle. {answer}Reduced right ventricular function is not an indication.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Scar excluded: a **smaller, elliptical** left ventricle"
+    }
+   ],
+   "answer": "D · **Reduced right ventricular function**"
+  }
+ ],
+ "look": "plate"
+}
