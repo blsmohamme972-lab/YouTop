@@ -1,6 +1,6 @@
 # Where the work stands
 
-Updated 2026-12-03 (Animations: the first fifty are written; 42 published and the last 8 waiting for a push that GitHub refused, see the Animations section; before that, 2026-11-26: pictures-first production line; a style and quotation source per hundred lessons; SESAT 13 pictures checked; SESATS 12 prompts 1-100 with 100 new symbols). Whoever works on YouTop next: read `CLAUDE.md`, then this, then
+Updated 2026-12-03 (Animations: the first fifty written and published, see the Animations section; before that, 2026-11-26: pictures-first production line; a style and quotation source per hundred lessons; SESAT 13 pictures checked; SESATS 12 prompts 1-100 with 100 new symbols). Whoever works on YouTop next: read `CLAUDE.md`, then this, then
 `docs/content-guide.md` and the `youtop-lessons` skill. Rewrite this file whenever the state changes (it replaces the
 `status-<n>.txt` files in the Drive folder "YouTop private", which stop at 7).
 
@@ -48,16 +48,9 @@ State on 2026-12-03 (the owner: «اكمل ٥٠ درس بشكل احترافي �
 
 - **The fifty are done.** Johns Hopkins `jh-q0178` to `jh-q0238` in book order, every lesson of that range, each with
   its Animation: storyboards in `drafts/johns-hopkins-2016/anim/`, sources in `anim/src/l/`.
-- **Published: check before you trust this line.** `0178` to `0229` (42) are on `content` and were read back from the
-  public address. The last eight (`jh-q0230`, `0232` to `0238`) were attached and committed in `.content` on
-  2026-12-03, but **GitHub refused the push (403, "push_denied") again**, as it had the evening before; the owner
-  must reconnect GitHub (claude.ai/connect-github) each time this happens. To check: `curl -sI
-  https://raw.githubusercontent.com/blsmohamme972-lab/YouTop/content/books/johns-hopkins-2016/media/jh-q0238.anim`
-  (200 = published). If it is 404: `publish.py --export F`, `anim.py attach F drafts/johns-hopkins-2016/anim/jh-q023[02-8].json`
-  (0230, 0232 to 0238), `publish.py F --no-check -m "..."`.
-- The same refusal may have kept the last commits of this branch (`ccr-49bd2aee-k7fvgo`) off GitHub: if
-  `drafts/johns-hopkins-2016/anim/jh-q0238.json` is missing, the owner has them as a file
-  (`youtop-unpushed-2026-12-03.bundle`; `git pull <file> ccr-49bd2aee-k7fvgo`).
+- **All fifty are published** on `content` (2026-12-03) and were read back from the public address. GitHub refused
+  pushes twice in these two days (403, "push_denied"); each time the owner reconnected GitHub at
+  claude.ai/connect-github and the push went through at once. If it happens again, ask them for exactly that.
 - **Next, when the owner asks:** more Animations (the next lessons in book order are `jh-q0239` onwards; the owner
   first said "fifty to begin with"), or back to the pictures-first line below. Ask which.
 - One agent wrote all of them, one lesson at a time, no helpers (the owner's order). Each film: question, answer,
