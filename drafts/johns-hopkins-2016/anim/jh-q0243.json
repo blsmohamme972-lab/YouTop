@@ -1,0 +1,169 @@
+{
+ "id": "jh-q0243",
+ "topic": "Lung transplant rejection",
+ "source": "Johns Hopkins · Q49.3",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. A lung transplant biopsy shows moderate parenchymal rejection, grade A 3, with no bronchiolar inflammation, B 0. What is the most appropriate therapy?",
+   "text": "Lung transplant biopsy: **moderate rejection (A3)** with **no bronchiolar inflammation (B0).**",
+   "ask": "What is the most appropriate therapy?"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}C: an intravenous corticosteroid pulse. {state}Acute cellular rejection of grade A 2 or higher is treated with pulse steroids.",
+   "options": [
+    "No treatment",
+    "Two-week course of ATGAM",
+    "Intravenous corticosteroid pulse",
+    "IVIg with or without rituximab",
+    "Basiliximab (anti-CD25 antibody) treatment"
+   ],
+   "correct": 2,
+   "statement": "Acute cellular rejection **A2 or higher** is treated with an **IV corticosteroid pulse.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Reading the biopsy",
+   "say": "{a1}The A grade counts lymphocytes around the small vessels. Grade A 1: a few cells. {a2}A 2: a clear cuff. {a3}A 3: dense cuffs that spill into the alveolar walls. {b}The B grade is the airway; here it is clean. {rx}Pulse steroids clear the infiltrate.",
+   "svg": "<svg viewBox=\"0 0 900 900\" xmlns=\"http://www.w3.org/2000/svg\">\n  <circle class=\"ln-neutral\" stroke-width=\"5\" cx=\"70\" cy=\"110\" r=\"60\"/><circle class=\"ln-neutral\" stroke-width=\"5\" cx=\"198\" cy=\"110\" r=\"60\"/><circle class=\"ln-neutral\" stroke-width=\"5\" cx=\"326\" cy=\"110\" r=\"60\"/><circle class=\"ln-neutral\" stroke-width=\"5\" cx=\"454\" cy=\"110\" r=\"60\"/><circle class=\"ln-neutral\" stroke-width=\"5\" cx=\"582\" cy=\"110\" r=\"60\"/><circle class=\"ln-neutral\" stroke-width=\"5\" cx=\"710\" cy=\"110\" r=\"60\"/><circle class=\"ln-neutral\" stroke-width=\"5\" cx=\"838\" cy=\"110\" r=\"60\"/><circle class=\"ln-neutral\" stroke-width=\"5\" cx=\"134\" cy=\"220\" r=\"60\"/><circle class=\"ln-neutral\" stroke-width=\"5\" cx=\"262\" cy=\"220\" r=\"60\"/><circle class=\"ln-neutral\" stroke-width=\"5\" cx=\"390\" cy=\"220\" r=\"60\"/><circle class=\"ln-neutral\" stroke-width=\"5\" cx=\"518\" cy=\"220\" r=\"60\"/><circle class=\"ln-neutral\" stroke-width=\"5\" cx=\"646\" cy=\"220\" r=\"60\"/><circle class=\"ln-neutral\" stroke-width=\"5\" cx=\"774\" cy=\"220\" r=\"60\"/><circle class=\"ln-neutral\" stroke-width=\"5\" cx=\"70\" cy=\"330\" r=\"60\"/><circle class=\"ln-neutral\" stroke-width=\"5\" cx=\"454\" cy=\"330\" r=\"60\"/><circle class=\"ln-neutral\" stroke-width=\"5\" cx=\"838\" cy=\"330\" r=\"60\"/><circle class=\"ln-neutral\" stroke-width=\"5\" cx=\"134\" cy=\"440\" r=\"60\"/><circle class=\"ln-neutral\" stroke-width=\"5\" cx=\"390\" cy=\"440\" r=\"60\"/><circle class=\"ln-neutral\" stroke-width=\"5\" cx=\"518\" cy=\"440\" r=\"60\"/><circle class=\"ln-neutral\" stroke-width=\"5\" cx=\"774\" cy=\"440\" r=\"60\"/><circle class=\"ln-neutral\" stroke-width=\"5\" cx=\"70\" cy=\"550\" r=\"60\"/><circle class=\"ln-neutral\" stroke-width=\"5\" cx=\"198\" cy=\"550\" r=\"60\"/><circle class=\"ln-neutral\" stroke-width=\"5\" cx=\"326\" cy=\"550\" r=\"60\"/><circle class=\"ln-neutral\" stroke-width=\"5\" cx=\"454\" cy=\"550\" r=\"60\"/><circle class=\"ln-neutral\" stroke-width=\"5\" cx=\"582\" cy=\"550\" r=\"60\"/><circle class=\"ln-neutral\" stroke-width=\"5\" cx=\"710\" cy=\"550\" r=\"60\"/><circle class=\"ln-neutral\" stroke-width=\"5\" cx=\"838\" cy=\"550\" r=\"60\"/><circle class=\"ln-neutral\" stroke-width=\"5\" cx=\"134\" cy=\"660\" r=\"60\"/><circle class=\"ln-neutral\" stroke-width=\"5\" cx=\"262\" cy=\"660\" r=\"60\"/><circle class=\"ln-neutral\" stroke-width=\"5\" cx=\"390\" cy=\"660\" r=\"60\"/><circle class=\"ln-neutral\" stroke-width=\"5\" cx=\"518\" cy=\"660\" r=\"60\"/><circle class=\"ln-neutral\" stroke-width=\"5\" cx=\"646\" cy=\"660\" r=\"60\"/><circle class=\"ln-neutral\" stroke-width=\"5\" cx=\"774\" cy=\"660\" r=\"60\"/>\n  <circle class=\"ln-accent\" style=\"stroke:#D9584A\" stroke-width=\"20\" cx=\"270\" cy=\"350\" r=\"56\"/><circle class=\"red\" cx=\"270\" cy=\"350\" r=\"44\" opacity=\".35\"/>\n  <circle class=\"ln-sysB\" stroke-width=\"22\" cx=\"660\" cy=\"350\" r=\"70\"/>\n  <text class=\"s\" x=\"270\" y=\"360\" text-anchor=\"middle\">vessel</text><text class=\"s\" x=\"660\" y=\"360\" text-anchor=\"middle\">airway</text>\n  <circle class=\"sysC a1\" style=\"stroke-width:2\" cx=\"352\" cy=\"346\" r=\"11\"/><circle class=\"sysC a1\" style=\"stroke-width:2\" cx=\"324\" cy=\"411\" r=\"11\"/><circle class=\"sysC a1\" style=\"stroke-width:2\" cx=\"252\" cy=\"430\" r=\"11\"/><circle class=\"sysC a1\" style=\"stroke-width:2\" cx=\"189\" cy=\"387\" r=\"11\"/><circle class=\"sysC a1\" style=\"stroke-width:2\" cx=\"189\" cy=\"313\" r=\"11\"/><circle class=\"sysC a1\" style=\"stroke-width:2\" cx=\"246\" cy=\"263\" r=\"11\"/><circle class=\"sysC a1\" style=\"stroke-width:2\" cx=\"321\" cy=\"288\" r=\"11\"/><circle class=\"sysC a2\" style=\"stroke-width:2\" cx=\"353\" cy=\"348\" r=\"11\"/><circle class=\"sysC a2\" style=\"stroke-width:2\" cx=\"350\" cy=\"386\" r=\"11\"/><circle class=\"sysC a2\" style=\"stroke-width:2\" cx=\"331\" cy=\"410\" r=\"11\"/><circle class=\"sysC a2\" style=\"stroke-width:2\" cx=\"307\" cy=\"426\" r=\"11\"/><circle class=\"sysC a2\" style=\"stroke-width:2\" cx=\"273\" cy=\"434\" r=\"11\"/><circle class=\"sysC a2\" style=\"stroke-width:2\" cx=\"234\" cy=\"426\" r=\"11\"/><circle class=\"sysC a2\" style=\"stroke-width:2\" cx=\"208\" cy=\"413\" r=\"11\"/><circle class=\"sysC a2\" style=\"stroke-width:2\" cx=\"188\" cy=\"384\" r=\"11\"/><circle class=\"sysC a2\" style=\"stroke-width:2\" cx=\"185\" cy=\"349\" r=\"11\"/><circle class=\"sysC a2\" style=\"stroke-width:2\" cx=\"191\" cy=\"314\" r=\"11\"/><circle class=\"sysC a2\" style=\"stroke-width:2\" cx=\"206\" cy=\"287\" r=\"11\"/><circle class=\"sysC a2\" style=\"stroke-width:2\" cx=\"239\" cy=\"270\" r=\"11\"/><circle class=\"sysC a2\" style=\"stroke-width:2\" cx=\"269\" cy=\"265\" r=\"11\"/><circle class=\"sysC a2\" style=\"stroke-width:2\" cx=\"303\" cy=\"269\" r=\"11\"/><circle class=\"sysC a2\" style=\"stroke-width:2\" cx=\"333\" cy=\"291\" r=\"11\"/><circle class=\"sysC a2\" style=\"stroke-width:2\" cx=\"347\" cy=\"318\" r=\"11\"/><circle class=\"sysC a2\" style=\"stroke-width:2\" cx=\"378\" cy=\"354\" r=\"11\"/><circle class=\"sysC a2\" style=\"stroke-width:2\" cx=\"366\" cy=\"402\" r=\"11\"/><circle class=\"sysC a2\" style=\"stroke-width:2\" cx=\"329\" cy=\"440\" r=\"11\"/><circle class=\"sysC a2\" style=\"stroke-width:2\" cx=\"269\" cy=\"461\" r=\"11\"/><circle class=\"sysC a2\" style=\"stroke-width:2\" cx=\"213\" cy=\"443\" r=\"11\"/><circle class=\"sysC a2\" style=\"stroke-width:2\" cx=\"172\" cy=\"406\" r=\"11\"/><circle class=\"sysC a2\" style=\"stroke-width:2\" cx=\"165\" cy=\"351\" r=\"11\"/><circle class=\"sysC a2\" style=\"stroke-width:2\" cx=\"180\" cy=\"294\" r=\"11\"/><circle class=\"sysC a2\" style=\"stroke-width:2\" cx=\"218\" cy=\"257\" r=\"11\"/><circle class=\"sysC a2\" style=\"stroke-width:2\" cx=\"271\" cy=\"242\" r=\"11\"/><circle class=\"sysC a2\" style=\"stroke-width:2\" cx=\"327\" cy=\"261\" r=\"11\"/><circle class=\"sysC a2\" style=\"stroke-width:2\" cx=\"363\" cy=\"298\" r=\"11\"/><circle class=\"sysC a3\" style=\"stroke-width:2\" cx=\"150\" cy=\"230\" r=\"11\"/><circle class=\"sysC a3\" style=\"stroke-width:2\" cx=\"118\" cy=\"300\" r=\"11\"/><circle class=\"sysC a3\" style=\"stroke-width:2\" cx=\"120\" cy=\"410\" r=\"11\"/><circle class=\"sysC a3\" style=\"stroke-width:2\" cx=\"160\" cy=\"480\" r=\"11\"/><circle class=\"sysC a3\" style=\"stroke-width:2\" cx=\"250\" cy=\"500\" r=\"11\"/><circle class=\"sysC a3\" style=\"stroke-width:2\" cx=\"350\" cy=\"490\" r=\"11\"/><circle class=\"sysC a3\" style=\"stroke-width:2\" cx=\"420\" cy=\"420\" r=\"11\"/><circle class=\"sysC a3\" style=\"stroke-width:2\" cx=\"430\" cy=\"300\" r=\"11\"/><circle class=\"sysC a3\" style=\"stroke-width:2\" cx=\"380\" cy=\"220\" r=\"11\"/><circle class=\"sysC a3\" style=\"stroke-width:2\" cx=\"290\" cy=\"190\" r=\"11\"/><circle class=\"sysC a3\" style=\"stroke-width:2\" cx=\"200\" cy=\"200\" r=\"11\"/><circle class=\"sysC a3\" style=\"stroke-width:2\" cx=\"70\" cy=\"350\" r=\"11\"/><circle class=\"sysC a3\" style=\"stroke-width:2\" cx=\"210\" cy=\"560\" r=\"11\"/><circle class=\"sysC a3\" style=\"stroke-width:2\" cx=\"330\" cy=\"570\" r=\"11\"/><circle class=\"sysC a3\" style=\"stroke-width:2\" cx=\"470\" cy=\"360\" r=\"11\"/><circle class=\"sysC a3\" style=\"stroke-width:2\" cx=\"450\" cy=\"230\" r=\"11\"/><circle class=\"sysC a3\" style=\"stroke-width:2\" cx=\"100\" cy=\"500\" r=\"11\"/><circle class=\"sysC a3\" style=\"stroke-width:2\" cx=\"60\" cy=\"250\" r=\"11\"/>\n  <g id=\"l-b0\"><circle class=\"dot\" cx=\"716\" cy=\"412\" r=\"6\"/><path class=\"lead\" d=\"M716 412 L760 520\"/><rect x=\"596\" y=\"522\" width=\"300\" height=\"48\" rx=\"8\" fill=\"#F3F0EA\"/><text class=\"good\" x=\"746\" y=\"556\" text-anchor=\"middle\">B0: airway clean</text></g>\n  <g id=\"g1\"><text class=\"big\" x=\"450\" y=\"770\" text-anchor=\"middle\">A1 · minimal</text><text class=\"s\" x=\"450\" y=\"812\" text-anchor=\"middle\">a few cells around a vessel</text></g>\n  <g id=\"g2\"><text class=\"big\" x=\"450\" y=\"770\" text-anchor=\"middle\">A2 · mild</text><text class=\"s\" x=\"450\" y=\"812\" text-anchor=\"middle\">a clear cuff around the vessels</text></g>\n  <g id=\"g3\"><text class=\"bad big\" x=\"450\" y=\"770\" text-anchor=\"middle\">A3 · moderate</text><text class=\"s\" x=\"450\" y=\"812\" text-anchor=\"middle\">dense cuffs spilling into the alveolar walls</text></g>\n  <g id=\"rx\"><rect class=\"sysA\" x=\"100\" y=\"726\" width=\"700\" height=\"110\" rx=\"55\"/><text class=\"big\" x=\"450\" y=\"796\" text-anchor=\"middle\">IV methylprednisolone pulse</text></g>\n</svg>\n",
+   "hidden": [],
+   "steps": [
+    {
+     "cue": "a1",
+     "do": "show",
+     "target": ".a1",
+     "stagger": 0.05,
+     "note": "A = acute rejection around the vessels."
+    },
+    {
+     "do": "show",
+     "target": "#g1"
+    },
+    {
+     "cue": "a2",
+     "do": "hide",
+     "target": "#g1",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#g2",
+     "dur": 0.3
+    },
+    {
+     "do": "show",
+     "target": ".a2",
+     "stagger": 0.03
+    },
+    {
+     "cue": "a3",
+     "do": "hide",
+     "target": "#g2",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#g3",
+     "dur": 0.3
+    },
+    {
+     "do": "show",
+     "target": ".a3",
+     "stagger": 0.04,
+     "note": "A3: the infiltrate extends into the alveolar septa."
+    },
+    {
+     "cue": "b",
+     "do": "show",
+     "target": "#l-b0",
+     "note": "B = small airways. B0: no lymphocytic bronchiolitis."
+    },
+    {
+     "cue": "rx",
+     "do": "hide",
+     "target": "#g3",
+     "dur": 0.2
+    },
+    {
+     "do": "hide",
+     "target": "#l-b0",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#rx",
+     "pop": true,
+     "note": "Treated even without symptoms: repeated rejection leads to chronic rejection."
+    },
+    {
+     "do": "to",
+     "target": ".a1, .a2, .a3",
+     "at": 0.8,
+     "dur": 0.9,
+     "stagger": 0.02,
+     "to": {
+      "opacity": 0,
+      "scale": 0.3,
+      "transformOrigin": "50% 50%"
+     }
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "say": "{a}Steroid-resistant rejection: antithymocyte globulin. {b}Antibody-mediated rejection: I V I G, with or without rituximab. {c}Basiliximab is for induction, not for treatment.",
+   "title": "The right drug for the right rejection",
+   "head": [
+    "Situation",
+    "Therapy"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "Cellular rejection, A2 or higher",
+      "{+IV corticosteroid pulse+}"
+     ],
+     "hi": true
+    },
+    {
+     "cells": [
+      "Steroid-resistant",
+      "Antithymocyte globulin"
+     ],
+     "cue": "a"
+    },
+    {
+     "cells": [
+      "Antibody-mediated",
+      "IVIg, with or without rituximab"
+     ],
+     "cue": "b"
+    },
+    {
+     "cells": [
+      "Induction at transplant",
+      "Basiliximab (anti-CD25)"
+     ],
+     "cue": "c"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}A is for the vessels, B is for the bronchioles. {answer}Grade A 3, B 0: an intravenous steroid pulse.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "**A** = perivascular infiltrate, **B** = bronchioles"
+    }
+   ],
+   "answer": "C · **Intravenous corticosteroid pulse**"
+  }
+ ],
+ "look": "plate"
+}

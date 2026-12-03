@@ -1,0 +1,195 @@
+{
+ "id": "jh-q0240",
+ "topic": "Cardiac sarcoma",
+ "source": "Johns Hopkins · Q48.5",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which characteristic would make a primary sarcoma of the heart unresectable?",
+   "text": "Which characteristic would render a **primary sarcoma of the heart** **unresectable?**"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}A: involvement of the mitral valve annulus. {state}The annulus is part of the heart's fibrous skeleton, and it cannot be cut out and rebuilt.",
+   "options": [
+    "Involvement of the mitral valve annulus",
+    "Involvement of two-thirds of the left atrial wall",
+    "Involvement of two-thirds of the right atrial wall",
+    "Involvement of the right ventricular free wall",
+    "Involvement of the aortic valve"
+   ],
+   "correct": 0,
+   "statement": "Tumour in the **mitral annulus,** part of the fibrous skeleton, cannot be resected."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "What can be rebuilt",
+   "say": "{sk}The valve rings are joined in one fibrous skeleton, the frame of the heart. {w}Tumour in an atrial wall, even two-thirds of it, is cut out and the wall is patched. {av}An involved aortic valve is replaced. {mv}But tumour in the mitral annulus sits in the frame itself. It cannot be removed with a clear margin.",
+   "svg": "<svg viewBox=\"0 0 900 860\" xmlns=\"http://www.w3.org/2000/svg\">\n  <text class=\"mono\" x=\"450\" y=\"44\" text-anchor=\"middle\">BASE OF THE HEART · FROM ABOVE</text>\n  <path id=\"lawall\" class=\"ln-neutral\" stroke-width=\"30\" stroke-linecap=\"round\" d=\"M250 400 C80 420 60 640 190 730 C260 778 380 770 440 700\"/>\n  <path id=\"rawall\" class=\"ln-neutral\" stroke-width=\"30\" stroke-linecap=\"round\" d=\"M650 400 C820 420 850 640 720 730 C650 778 530 770 470 700\"/>\n  <circle class=\"neutral\" cx=\"420\" cy=\"170\" r=\"78\"/><path class=\"thin\" d=\"M420 170 L420 92\"/><path class=\"thin\" d=\"M420 170 L352 209\"/><path class=\"thin\" d=\"M420 170 L488 209\"/>\n  <g id=\"skel\">\n    <ellipse class=\"sysA\" cx=\"300\" cy=\"560\" rx=\"150\" ry=\"118\"/>\n    <ellipse class=\"sysA\" cx=\"610\" cy=\"560\" rx=\"140\" ry=\"122\"/>\n    <circle class=\"sysA\" cx=\"455\" cy=\"350\" r=\"92\"/>\n    <path class=\"sysA\" d=\"M388 412 L360 470 L440 500 L470 440 Z\"/>\n    <path class=\"sysA\" d=\"M520 414 L470 440 L480 505 L560 468 Z\"/>\n  </g>\n  <ellipse class=\"cavity\" cx=\"300\" cy=\"560\" rx=\"122\" ry=\"90\"/><path class=\"thin\" d=\"M190 560 C250 610 350 610 410 560\"/>\n  <ellipse class=\"cavity\" cx=\"610\" cy=\"560\" rx=\"112\" ry=\"94\"/><path class=\"thin\" d=\"M610 590 L610 652 M610 590 L512 548 M610 590 L708 548\"/>\n  <circle id=\"avc\" class=\"cavity\" cx=\"455\" cy=\"350\" r=\"64\"/><g id=\"avcusps\"><path class=\"thin\" d=\"M455 350 L455 286\"/><path class=\"thin\" d=\"M455 350 L400 382\"/><path class=\"thin\" d=\"M455 350 L510 382\"/></g>\n  <text class=\"s\" x=\"326\" y=\"150\" text-anchor=\"end\">Pulmonary</text>\n  <text class=\"s\" x=\"300\" y=\"530\" text-anchor=\"middle\">Mitral</text>\n  <text class=\"s\" x=\"610\" y=\"530\" text-anchor=\"middle\">Tricuspid</text>\n  <text class=\"s\" x=\"566\" y=\"330\">Aortic</text>\n  <g id=\"l-skel\"><circle class=\"dot\" cx=\"455\" cy=\"455\" r=\"6\"/><path class=\"lead\" d=\"M455 455 L700 300\"/><text class=\"hl\" x=\"708\" y=\"290\">Fibrous skeleton</text></g>\n\n  <path id=\"t1\" class=\"ln-accent\" stroke-width=\"34\" stroke-linecap=\"round\" d=\"M96 520 C80 600 120 690 190 730\"/>\n  <path id=\"p1\" class=\"ln-sysB\" stroke-width=\"30\" stroke-linecap=\"round\" d=\"M96 520 C80 600 120 690 190 730\"/>\n  <g id=\"l-1\"><text class=\"good\" x=\"40\" y=\"820\">Atrial wall: excise and patch</text></g>\n\n  <circle id=\"t2\" class=\"accent\" cx=\"455\" cy=\"350\" r=\"50\"/>\n  <g id=\"p2\"><circle class=\"metal\" cx=\"455\" cy=\"350\" r=\"66\"/><circle class=\"cavity\" cx=\"455\" cy=\"350\" r=\"48\"/><path class=\"line\" d=\"M455 302 L455 398\"/></g>\n  <g id=\"l-2\"><text class=\"good\" x=\"860\" y=\"820\" text-anchor=\"end\">Aortic valve: replace</text></g>\n\n  <path id=\"t3\" class=\"ln-accent\" stroke-width=\"36\" stroke-linecap=\"round\" d=\"M168 620 C210 690 330 700 410 640\"/>\n  <g id=\"x3\"><path class=\"bad\" fill=\"none\" stroke-width=\"12\" stroke-linecap=\"round\" d=\"M250 610 L350 710 M350 610 L250 710\"/></g>\n  <g id=\"l-3\"><text class=\"bad big\" x=\"450\" y=\"822\" text-anchor=\"middle\">Mitral annulus: unresectable</text></g>\n</svg>\n",
+   "hidden": [
+    "#p2"
+   ],
+   "steps": [
+    {
+     "cue": "sk",
+     "do": "pulse",
+     "target": "#skel",
+     "times": 1,
+     "scale": 1.04,
+     "note": "The fibrous skeleton holds the valves and the chambers together."
+    },
+    {
+     "do": "show",
+     "target": "#l-skel"
+    },
+    {
+     "cue": "w",
+     "do": "hide",
+     "target": "#l-skel",
+     "dur": 0.3
+    },
+    {
+     "do": "show",
+     "target": "#t1",
+     "note": "Atrial wall: resect, then rebuild with a patch."
+    },
+    {
+     "do": "hide",
+     "target": "#t1",
+     "at": 1.6,
+     "dur": 0.4
+    },
+    {
+     "do": "draw",
+     "target": "#p1",
+     "at": 1.8,
+     "dur": 0.9
+    },
+    {
+     "do": "show",
+     "target": "#l-1",
+     "at": 2.0
+    },
+    {
+     "cue": "av",
+     "do": "show",
+     "target": "#t2",
+     "pop": true,
+     "note": "Aortic valve: excise and replace it."
+    },
+    {
+     "do": "hide",
+     "target": "#t2",
+     "at": 1.2,
+     "dur": 0.4
+    },
+    {
+     "do": "hide",
+     "target": "#avcusps",
+     "at": 1.2,
+     "dur": 0.3
+    },
+    {
+     "do": "show",
+     "target": "#p2",
+     "at": 1.4
+    },
+    {
+     "do": "show",
+     "target": "#l-2",
+     "at": 1.5
+    },
+    {
+     "cue": "mv",
+     "do": "hide",
+     "target": "#l-1",
+     "dur": 0.3
+    },
+    {
+     "do": "hide",
+     "target": "#l-2",
+     "dur": 0.3
+    },
+    {
+     "do": "show",
+     "target": "#t3",
+     "note": "Mitral annulus: no clear margin without breaking the frame."
+    },
+    {
+     "do": "pulse",
+     "target": "#t3",
+     "at": 0.6,
+     "times": 2,
+     "scale": 1.05
+    },
+    {
+     "do": "show",
+     "target": "#x3",
+     "at": 2.2,
+     "pop": true
+    },
+    {
+     "do": "show",
+     "target": "#l-3",
+     "at": 2.4
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "say": "{a}Left or right atrial wall: patch. {b}Right ventricular free wall: reconstruct. {c}Aortic valve: replace. {d}Mitral annulus: unresectable.",
+   "title": "Resectable or not",
+   "head": [
+    "Tumour in",
+    "Surgeon's answer"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "Atrial wall (even two-thirds)",
+      "Excise, patch with pericardium"
+     ],
+     "cue": "a"
+    },
+    {
+     "cells": [
+      "RV free wall",
+      "Excise and reconstruct"
+     ],
+     "cue": "b"
+    },
+    {
+     "cells": [
+      "Aortic valve",
+      "Replace the valve"
+     ],
+     "cue": "c"
+    },
+    {
+     "cells": [
+      "Mitral annulus",
+      "{-Unresectable-}"
+     ],
+     "cue": "d",
+     "hi": true
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Walls and valves can be rebuilt; the skeleton cannot. {answer}Mitral annulus involvement makes a cardiac sarcoma unresectable.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Walls and valves can be rebuilt; the **fibrous skeleton** cannot"
+    }
+   ],
+   "answer": "A · Involvement of the **mitral valve annulus**"
+  }
+ ],
+ "look": "plate"
+}

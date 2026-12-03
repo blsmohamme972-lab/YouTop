@@ -1,0 +1,159 @@
+{
+ "id": "jh-q0246",
+ "topic": "Heart transplantation",
+ "source": "Johns Hopkins · Q50.1",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which of the following is a contraindication to cardiac transplantation?",
+   "text": "Which of the following is a **contraindication** to cardiac transplantation?"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}A: a recipient pulmonary vascular resistance greater than 5 Wood units. {state}A new right ventricle cannot pump against fixed pulmonary hypertension.",
+   "options": [
+    "Recipient PVR is greater than 5 Wood units",
+    "Recipient had breast cancer 5 years ago",
+    "Recipient was transfused 2 months ago",
+    "Recipient had an LVAD placed 2 months ago",
+    "Recipient has a creatinine of 2.0"
+   ],
+   "correct": 0,
+   "statement": "A fixed **PVR above 5 Wood units** is a contraindication to heart transplantation."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "The new right ventricle meets old lungs",
+   "say": "{n}The donor right ventricle is thin, and has only ever pumped into low resistance. {h}Years of left heart failure narrow the recipient's lung vessels. {f}Against that resistance the new ventricle dilates and fails, within hours of the transplant.",
+   "svg": "<svg viewBox=\"0 0 900 860\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect class=\"panel\" x=\"360\" y=\"96\" width=\"300\" height=\"230\" rx=\"20\"/>\n  <text class=\"mono\" x=\"510\" y=\"80\" text-anchor=\"middle\">RECIPIENT'S LUNG VESSELS</text>\n  <path class=\"vein\" style=\"stroke-width:44\" d=\"M206 450 L206 210 L380 210\"/>\n  <path id=\"bed\" class=\"vein\" style=\"stroke-width:44\" d=\"M380 210 L640 210\"/>\n  <path class=\"artery\" style=\"stroke-width:44\" d=\"M640 210 L790 210 L790 470\"/>\n  <path id=\"route\" fill=\"none\" stroke=\"none\" d=\"M206 560 L206 210 L790 210 L790 470\"/>\n  <path id=\"rv\" d=\"M110 520 C110 420 250 400 300 470 L300 650 C260 730 110 720 110 620 Z\" fill=\"#F8E6E0\" stroke=\"#CF8274\" stroke-width=\"18\" stroke-linejoin=\"round\"/>\n  <rect class=\"wall\" x=\"700\" y=\"470\" width=\"180\" height=\"150\" rx=\"40\"/>\n  <text class=\"s\" x=\"790\" y=\"556\" text-anchor=\"middle\">left atrium</text>\n  <text id=\"l-rv\" x=\"206\" y=\"560\" text-anchor=\"middle\">Donor RV</text>\n  <text id=\"l-rv2\" class=\"s\" x=\"206\" y=\"790\" text-anchor=\"middle\">thin wall, never trained</text>\n  <g id=\"n1\"><text class=\"good\" x=\"510\" y=\"290\" text-anchor=\"middle\">Low resistance</text></g>\n  <g id=\"n2\"><text class=\"bad big\" x=\"510\" y=\"292\" text-anchor=\"middle\">PVR above 5</text></g>\n  <g id=\"fail\"><text class=\"bad big\" x=\"600\" y=\"760\" text-anchor=\"middle\">Acute right heart failure</text></g>\n</svg>\n",
+   "hidden": [],
+   "steps": [
+    {
+     "cue": "n",
+     "do": "flow",
+     "path": "#route",
+     "until": "h",
+     "count": 6,
+     "dur": 1.6,
+     "color": "#6F8FD0",
+     "r": 11
+    },
+    {
+     "do": "show",
+     "target": "#n1",
+     "note": "Normal lungs: the thin right ventricle empties easily."
+    },
+    {
+     "cue": "h",
+     "do": "hide",
+     "target": "#n1",
+     "dur": 0.3
+    },
+    {
+     "do": "to",
+     "target": "#bed",
+     "dur": 1.4,
+     "note": "Fixed pulmonary hypertension: the resistance does not fall with vasodilators.",
+     "to": {
+      "strokeWidth": 10
+     }
+    },
+    {
+     "do": "show",
+     "target": "#n2",
+     "at": 0.9
+    },
+    {
+     "do": "flow",
+     "path": "#route",
+     "at": 0.4,
+     "count": 2,
+     "dur": 5,
+     "color": "#6F8FD0",
+     "r": 11
+    },
+    {
+     "cue": "f",
+     "do": "to",
+     "target": "#rv",
+     "dur": 1.6,
+     "ease": "power2.inOut",
+     "note": "The donor right ventricle distends and fails.",
+     "to": {
+      "attr": {
+       "d": "M40 520 C40 380 270 370 330 460 L330 680 C280 800 40 780 40 640 Z"
+      },
+      "stroke": "#E8472A",
+      "strokeWidth": 9
+     }
+    },
+    {
+     "do": "to",
+     "target": "#l-rv2",
+     "dur": 0.3,
+     "to": {
+      "opacity": 0
+     }
+    },
+    {
+     "do": "show",
+     "target": "#fail",
+     "at": 1.0
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "say": "{n}Resistance is the pressure drop across the lungs, divided by the cardiac output. Above 5 Wood units, and fixed: no isolated heart transplant.",
+   "title": "How it is measured",
+   "cue": "n",
+   "value": "5",
+   "unit": "Wood units",
+   "prefix": ">",
+   "caption": "(mean PA pressure minus wedge pressure) ÷ cardiac output",
+   "sub": "Tested with vasodilators at right heart catheterisation: if it falls, transplant is possible"
+  },
+  {
+   "type": "whynot",
+   "say": "{b}A cancer treated five years ago, {c}a transfusion, {d}a recent L V A D {e}and a creatinine of 2 are not contraindications in themselves.",
+   "items": [
+    {
+     "cue": "b",
+     "option": 1,
+     "why": "Treated, five years free of disease"
+    },
+    {
+     "cue": "c",
+     "option": 2,
+     "why": "Needs a crossmatch, not a refusal"
+    },
+    {
+     "cue": "d",
+     "option": 3,
+     "why": "An LVAD is a bridge to transplant"
+    },
+    {
+     "cue": "e",
+     "option": 4,
+     "why": "Not a contraindication in itself"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}The donor right ventricle cannot face fixed pulmonary hypertension. {answer}A P V R above 5 Wood units contraindicates heart transplantation.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Thin donor RV + high fixed resistance = **acute RV failure**"
+    }
+   ],
+   "answer": "A · **PVR greater than 5 Wood units**"
+  }
+ ],
+ "look": "plate"
+}

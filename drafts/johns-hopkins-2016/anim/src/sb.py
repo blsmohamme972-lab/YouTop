@@ -2,6 +2,7 @@
 import json, os, sys, subprocess, re
 OUT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))      # drafts/<book>/anim
 STEPKEYS = {'cue','at','dur','ease','note','pop','stagger','opacity','repeat','yoyo','times','scale','until','count','r','color'}
+LOOK = os.environ.get("YOUTOP_LOOK", "plate") or None      # the pale anatomy-plate look (docs/animation-guide.md); None for the first fifty's dark page
 def Q(say, text, ask=None, facts=None):
     d = {"type": "question", "say": say, "text": text}
     if facts: d["facts"] = facts
@@ -85,6 +86,7 @@ def save(n, topic, ref, scenes):
     scenes = _tidy(scenes)
     lid = 'jh-q%04d' % n
     b = {"id": lid, "topic": topic, "source": "Johns Hopkins · Q" + ref, "scenes": scenes}
+    if LOOK: b["look"] = LOOK
     with open(os.path.join(OUT, lid + '.json'), 'w', encoding='utf-8') as f:
         json.dump(b, f, ensure_ascii=False, indent=1); f.write('\n')
     return lid

@@ -1,0 +1,193 @@
+{
+ "id": "jh-q0241",
+ "topic": "Transplant immunology",
+ "source": "Johns Hopkins · Q49.1",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which statement is true of the indirect pathway of allorecognition?",
+   "text": "Which is true regarding the mechanism of the **indirect allorecognition** pathway?"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}B. {state}Debris of dead donor cells is eaten by antigen-presenting cells, which show it on M H C class two to C D 4 T cells.",
+   "options": [
+    "Donor APCs present nonself antigen on MHC class I and II to CD4+ T cells",
+    "Necrotic nonself debris is phagocytized by APCs and shown on MHC class II to CD4+ T cells",
+    "Exosomes carry MHC from donor APCs to recipient APCs",
+    "Necrotic cells coated in complement activate macrophages",
+    "Bacterial infection activates TLR on neutrophils"
+   ],
+   "correct": 1,
+   "statement": "Indirect: the **recipient's own APCs** show donor debris on **MHC class II** to **CD4+** T cells."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "The indirect pathway",
+   "say": "{die}A cell of the graft dies and falls apart. {eat}An antigen-presenting cell of the recipient swallows the debris and cuts it into peptides. {show}It displays a donor peptide on its own M H C class two. {t}A C D 4 T cell reads it, {act}and is activated against the graft.",
+   "svg": "<svg viewBox=\"0 0 900 900\" xmlns=\"http://www.w3.org/2000/svg\">\n  <text class=\"mono\" x=\"200\" y=\"50\" text-anchor=\"middle\">DONOR GRAFT</text>\n  <text class=\"mono\" x=\"660\" y=\"50\" text-anchor=\"middle\">RECIPIENT</text>\n  <path class=\"guide\" d=\"M410 80 L410 640\"/>\n  <g id=\"cell\"><rect class=\"sysA\" x=\"90\" y=\"150\" width=\"220\" height=\"150\" rx=\"34\"/><circle cx=\"200\" cy=\"225\" r=\"34\" fill=\"#9A7420\"/></g>\n  <g id=\"deb\">\n    <path class=\"sysA frag\" d=\"M100 160 L190 160 L170 220 L96 214 Z\"/><path class=\"sysA frag\" d=\"M200 158 L300 164 L296 222 L190 226 Z\"/>\n    <path class=\"sysA frag\" d=\"M96 230 L176 236 L186 296 L104 290 Z\"/><path class=\"sysA frag\" d=\"M200 240 L300 236 L292 292 L204 296 Z\"/>\n  </g>\n  <text id=\"l-cell\" class=\"s\" x=\"200\" y=\"350\" text-anchor=\"middle\">donor cell</text>\n  <text id=\"l-deb\" class=\"hl\" x=\"200\" y=\"350\" text-anchor=\"middle\">dies: debris</text>\n\n  <g id=\"apc\">\n    <path class=\"sysC\" d=\"M560 150 C660 120 790 170 800 280 C808 370 730 430 640 420 C560 412 500 350 505 270 C508 215 520 170 560 150 Z\"/>\n    <path class=\"sysC\" style=\"stroke:none\" d=\"M505 270 C470 250 450 262 436 250 C452 290 480 300 510 300 Z\"/>\n    <circle cx=\"670\" cy=\"270\" r=\"44\" fill=\"#4C5795\"/>\n  </g>\n  <text x=\"655\" y=\"112\" text-anchor=\"middle\">Recipient's own APC</text>\n  <g id=\"mhc\"><rect class=\"sysB\" x=\"622\" y=\"412\" width=\"76\" height=\"62\" rx=\"10\"/><text x=\"660\" y=\"455\" text-anchor=\"middle\" style=\"font-size:30px; fill:#FBF9F4\">II</text></g>\n  <path id=\"pep\" class=\"sysA\" d=\"M642 474 L678 474 L672 500 L648 500 Z\"/>\n  <g id=\"l-mhc\"><circle class=\"dot\" cx=\"622\" cy=\"444\" r=\"6\"/><path class=\"lead\" d=\"M622 444 L470 470\"/><text x=\"462\" y=\"482\" text-anchor=\"end\">its own MHC class II</text></g>\n\n  <g id=\"tc\">\n    <circle class=\"sysC\" cx=\"660\" cy=\"660\" r=\"96\"/><circle cx=\"660\" cy=\"672\" r=\"52\" fill=\"#4C5795\"/>\n    <rect class=\"neutral\" x=\"636\" y=\"540\" width=\"48\" height=\"40\" rx=\"8\"/>\n    <text x=\"530\" y=\"672\" text-anchor=\"end\" class=\"big\">CD4+ T cell</text>\n  </g>\n  <g id=\"act\"><circle class=\"ln-accent\" cx=\"660\" cy=\"624\" r=\"118\" stroke-width=\"7\"/><circle class=\"ln-accent\" cx=\"660\" cy=\"624\" r=\"142\" stroke-width=\"4\" opacity=\".6\"/></g>\n  <text id=\"l-act\" class=\"bad\" x=\"660\" y=\"826\" text-anchor=\"middle\">activated against the graft</text>\n</svg>\n",
+   "hidden": [
+    "#deb"
+   ],
+   "steps": [
+    {
+     "cue": "die",
+     "do": "hide",
+     "target": "#cell",
+     "dur": 0.3
+    },
+    {
+     "do": "hide",
+     "target": "#l-cell",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#deb",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#l-deb",
+     "at": 0.3
+    },
+    {
+     "do": "to",
+     "target": ".frag",
+     "at": 0.2,
+     "dur": 0.8,
+     "note": "Necrotic donor cell: nonself debris.",
+     "to": {
+      "x": "random(-22, 22)",
+      "y": "random(-18, 18)",
+      "rotation": "random(-25, 25)",
+      "transformOrigin": "50% 50%"
+     }
+    },
+    {
+     "cue": "eat",
+     "do": "to",
+     "target": ".frag",
+     "dur": 1.3,
+     "stagger": 0.12,
+     "ease": "power2.in",
+     "note": "Phagocytosed and processed by the recipient's APC.",
+     "to": {
+      "x": 440,
+      "y": 50,
+      "scale": 0.25,
+      "opacity": 0,
+      "transformOrigin": "50% 50%"
+     }
+    },
+    {
+     "do": "hide",
+     "target": "#l-deb",
+     "dur": 0.3
+    },
+    {
+     "do": "pulse",
+     "target": "#apc",
+     "at": 1.2,
+     "times": 1,
+     "scale": 1.04
+    },
+    {
+     "cue": "show",
+     "do": "show",
+     "target": "#mhc",
+     "pop": true,
+     "note": "Donor peptide shown on self MHC class II."
+    },
+    {
+     "do": "show",
+     "target": "#pep",
+     "at": 0.4,
+     "pop": true
+    },
+    {
+     "do": "show",
+     "target": "#l-mhc",
+     "at": 0.5
+    },
+    {
+     "cue": "t",
+     "do": "show",
+     "target": "#tc",
+     "note": "A CD4+ T cell recognises it."
+    },
+    {
+     "do": "to",
+     "target": "#tc",
+     "at": 0.2,
+     "dur": 0.7,
+     "to": {
+      "y": -36
+     }
+    },
+    {
+     "cue": "act",
+     "do": "show",
+     "target": "#act",
+     "pop": true,
+     "note": "T-cell help: antibodies and chronic rejection."
+    },
+    {
+     "do": "pulse",
+     "target": "#act",
+     "at": 0.4,
+     "times": 2,
+     "scale": 1.06
+    },
+    {
+     "do": "show",
+     "target": "#l-act",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "say": "{a}Direct: donor antigen-presenting cells, carried in the graft, show intact donor M H C. That is option A. {b}Indirect: recipient cells present donor peptides, for as long as the graft lives. It drives chronic rejection.",
+   "title": "Direct against indirect",
+   "sides": [
+    {
+     "cue": "a",
+     "title": "Direct",
+     "tone": "sky",
+     "lines": [
+      "**Donor** APCs from the graft",
+      "Intact donor MHC, class I and II",
+      "Strong early: acute rejection"
+     ]
+    },
+    {
+     "cue": "b",
+     "title": "Indirect",
+     "tone": "hl",
+     "lines": [
+      "**Recipient** APCs",
+      "Donor peptide on self MHC II",
+      "Lasts for the graft's life: chronic rejection"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Indirect means the recipient's own cells do the presenting. {answer}Donor debris, on M H C class two, to C D 4 T cells.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Indirect: the **recipient's own APCs** present"
+    }
+   ],
+   "answer": "B · Donor debris shown on **MHC II** to **CD4+** T cells"
+  }
+ ],
+ "look": "plate"
+}

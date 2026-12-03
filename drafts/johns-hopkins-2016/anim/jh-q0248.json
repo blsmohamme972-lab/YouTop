@@ -1,0 +1,194 @@
+{
+ "id": "jh-q0248",
+ "topic": "Heart transplantation",
+ "source": "Johns Hopkins · Q50.3",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. A potential heart recipient has had a recent blood transfusion. What is the appropriate strategy before transplantation?",
+   "text": "A potential recipient has received a **recent blood transfusion.**",
+   "ask": "What is the appropriate strategy before transplantation?"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}A: perform a prospective crossmatch. {state}A transfusion can raise new antibodies, so the recipient's serum is tested against the donor's cells before the heart is accepted.",
+   "options": [
+    "Perform a prospective crossmatch",
+    "Perform a virtual crossmatch",
+    "Wait 2 weeks, perform PRA, and then list for a crossmatch",
+    "Accept an appropriate donor and wait for the retrospective crossmatch",
+    "Pretreat with thymoglobulin; adjust immunosuppression by the retrospective crossmatch"
+   ],
+   "correct": 0,
+   "statement": "After a recent transfusion, do a **prospective crossmatch** before accepting a heart."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Why the list is out of date",
+   "say": "{l}The antibody screen lists the anti H L A antibodies the patient had when it was taken. {tx}A transfusion since then can raise a new one, that the list does not show. {mix}So the recipient's fresh serum is mixed with the donor's lymphocytes. {pos}If an antibody binds and kills them, the crossmatch is positive, and that heart would be rejected at once.",
+   "svg": "<svg viewBox=\"0 0 900 940\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect class=\"panel\" x=\"30\" y=\"70\" width=\"330\" height=\"300\" rx=\"16\"/>\n  <text class=\"mono\" x=\"195\" y=\"54\" text-anchor=\"middle\">ANTIBODY SCREEN</text>\n  <text class=\"s\" x=\"195\" y=\"118\" text-anchor=\"middle\">taken last month</text>\n  <g class=\"\" transform=\"translate(120 250)\"><path class=\"ln-sysC\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M0 0 L0 -34 M0 -34 L-20 -62 M0 -34 L20 -62\"/></g><g class=\"\" transform=\"translate(200 250)\"><path class=\"ln-sysC\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M0 0 L0 -34 M0 -34 L-20 -62 M0 -34 L20 -62\"/></g>\n  <text class=\"s\" x=\"160\" y=\"300\" text-anchor=\"middle\">known antibodies</text>\n  <text id=\"miss\" class=\"bad big\" x=\"290\" y=\"246\" text-anchor=\"middle\">?</text>\n  <g id=\"bag\"><path class=\"red\" d=\"M520 80 L740 80 L756 250 C756 290 504 290 504 250 Z\"/><path class=\"line\" d=\"M630 80 L630 40\"/><text x=\"630\" y=\"190\" text-anchor=\"middle\" style=\"fill:#FBF9F4\">Transfusion</text></g>\n  <g id=\"newab\" class=\"\" transform=\"translate(826 260)\"><path class=\"ln-accent\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M0 0 L0 -34 M0 -34 L-20 -62 M0 -34 L20 -62\"/></g>\n  <text id=\"l-new\" class=\"bad\" x=\"826\" y=\"306\" text-anchor=\"middle\">new</text>\n  <text id=\"l-new2\" class=\"bad\" x=\"826\" y=\"344\" text-anchor=\"middle\">anti-HLA</text>\n  <path class=\"line\" d=\"M230 470 L230 800 C230 860 670 860 670 800 L670 470\"/>\n  <text class=\"mono\" x=\"450\" y=\"452\" text-anchor=\"middle\">PROSPECTIVE CROSSMATCH</text>\n  <g id=\"dc0\"><circle class=\"sysA\" cx=\"330\" cy=\"640\" r=\"34\"/><circle cx=\"330\" cy=\"640\" r=\"14\" fill=\"#9A7420\"/></g><g id=\"dc1\"><circle class=\"sysA\" cx=\"450\" cy=\"700\" r=\"34\"/><circle cx=\"450\" cy=\"700\" r=\"14\" fill=\"#9A7420\"/></g><g id=\"dc2\"><circle class=\"sysA\" cx=\"570\" cy=\"640\" r=\"34\"/><circle cx=\"570\" cy=\"640\" r=\"14\" fill=\"#9A7420\"/></g><g id=\"dc3\"><circle class=\"sysA\" cx=\"390\" cy=\"760\" r=\"34\"/><circle cx=\"390\" cy=\"760\" r=\"14\" fill=\"#9A7420\"/></g><g id=\"dc4\"><circle class=\"sysA\" cx=\"520\" cy=\"770\" r=\"34\"/><circle cx=\"520\" cy=\"770\" r=\"14\" fill=\"#9A7420\"/></g>\n  <text class=\"s\" x=\"450\" y=\"596\" text-anchor=\"middle\">donor lymphocytes</text>\n  <g id=\"s1\" class=\"\" transform=\"translate(280 560)\"><path class=\"ln-sysC\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M0 0 L0 -34 M0 -34 L-20 -62 M0 -34 L20 -62\"/></g><g id=\"s2\" class=\"\" transform=\"translate(620 560)\"><path class=\"ln-sysC\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M0 0 L0 -34 M0 -34 L-20 -62 M0 -34 L20 -62\"/></g><g id=\"s3\" class=\"\" transform=\"translate(450 500)\"><path class=\"ln-accent\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M0 0 L0 34 M0 34 L-20 62 M0 34 L20 62\"/></g>\n  <text id=\"l-ser\" class=\"s\" x=\"110\" y=\"560\" text-anchor=\"middle\">recipient</text><text id=\"l-ser2\" class=\"s\" x=\"110\" y=\"594\" text-anchor=\"middle\">serum</text>\n  <text id=\"pos\" class=\"bad big\" x=\"450\" y=\"912\" text-anchor=\"middle\">Positive: refuse this donor</text>\n</svg>\n",
+   "hidden": [
+    "#miss"
+   ],
+   "steps": [
+    {
+     "cue": "l",
+     "do": "pulse",
+     "target": "#miss",
+     "times": 0,
+     "note": "A virtual crossmatch compares this list with the donor's HLA type."
+    },
+    {
+     "cue": "tx",
+     "do": "show",
+     "target": "#bag",
+     "pop": true,
+     "note": "Blood carries foreign HLA: new antibodies can appear."
+    },
+    {
+     "do": "show",
+     "target": "#newab",
+     "at": 1.0,
+     "pop": true
+    },
+    {
+     "do": "show",
+     "target": "#l-new",
+     "at": 1.0
+    },
+    {
+     "do": "show",
+     "target": "#l-new2",
+     "at": 1.0
+    },
+    {
+     "do": "show",
+     "target": "#miss",
+     "at": 1.8,
+     "pop": true
+    },
+    {
+     "cue": "mix",
+     "do": "show",
+     "target": "#s1",
+     "note": "Prospective: real serum against real donor cells, before the transplant."
+    },
+    {
+     "do": "show",
+     "target": "#s2"
+    },
+    {
+     "do": "show",
+     "target": "#s3"
+    },
+    {
+     "do": "show",
+     "target": "#l-ser"
+    },
+    {
+     "do": "show",
+     "target": "#l-ser2"
+    },
+    {
+     "do": "to",
+     "target": "#s1",
+     "at": 0.5,
+     "dur": 1.0,
+     "to": {
+      "x": 270,
+      "y": 780
+     }
+    },
+    {
+     "do": "to",
+     "target": "#s2",
+     "at": 0.5,
+     "dur": 1.0,
+     "to": {
+      "x": 630,
+      "y": 780
+     }
+    },
+    {
+     "cue": "pos",
+     "do": "to",
+     "target": "#s3",
+     "dur": 0.7,
+     "note": "A positive crossmatch predicts hyperacute rejection.",
+     "to": {
+      "y": 604
+     }
+    },
+    {
+     "do": "to",
+     "target": "#dc1 circle",
+     "at": 0.7,
+     "dur": 0.4,
+     "to": {
+      "fill": "#E8472A",
+      "stroke": "#8E2B1A"
+     }
+    },
+    {
+     "do": "to",
+     "target": "#dc1",
+     "at": 1.1,
+     "dur": 0.7,
+     "to": {
+      "scale": 1.5,
+      "opacity": 0.25,
+      "transformOrigin": "50% 50%"
+     }
+    },
+    {
+     "do": "show",
+     "target": "#pos",
+     "at": 1.0
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "say": "{a}A virtual crossmatch is done on paper, and is only as good as the last antibody screen. {b}A prospective crossmatch is done in the laboratory, before the transplant, and catches new antibodies. A retrospective one comes too late.",
+   "title": "Virtual against prospective",
+   "sides": [
+    {
+     "cue": "a",
+     "title": "Virtual",
+     "tone": "sky",
+     "lines": [
+      "Listed antibodies against donor HLA type",
+      "Fast, no donor cells needed",
+      "Misses antibodies made since the screen"
+     ]
+    },
+    {
+     "cue": "b",
+     "title": "Prospective",
+     "tone": "good",
+     "lines": [
+      "Recipient serum + donor lymphocytes",
+      "Before the heart is accepted",
+      "Right after transfusion or in sensitised patients"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Transfusion, pregnancy and assist devices sensitise. {answer}After a recent transfusion: a prospective crossmatch.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Transfusion can raise **new anti-HLA antibodies**"
+    }
+   ],
+   "answer": "A · **Prospective crossmatch**"
+  }
+ ],
+ "look": "plate"
+}

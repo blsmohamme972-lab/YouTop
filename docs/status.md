@@ -1,8 +1,25 @@
 # Where the work stands
 
-Updated 2026-12-03 (Animations: the first fifty written and published, see the Animations section; before that, 2026-11-26: pictures-first production line; a style and quotation source per hundred lessons; SESAT 13 pictures checked; SESATS 12 prompts 1-100 with 100 new symbols). Whoever works on YouTop next: read `CLAUDE.md`, then this, then
+Updated 2026-12-03 (Animations: the second fifty in a new look, 10 published, see the first section; the first fifty written and published; before that, 2026-11-26: pictures-first production line; a style and quotation source per hundred lessons; SESAT 13 pictures checked; SESATS 12 prompts 1-100 with 100 new symbols). Whoever works on YouTop next: read `CLAUDE.md`, then this, then
 `docs/content-guide.md` and the `youtop-lessons` skill. Rewrite this file whenever the state changes (it replaces the
 `status-<n>.txt` files in the Drive folder "YouTop private", which stop at 7).
+
+## ANIMATIONS, THE SECOND FIFTY (the owner, 2026-12-03): in progress; start here
+
+The owner: «اكمل ٥٠ انميشن، استخدم الستايل المناسب الافضل من github.com/blsmohamme972-lab/lemo-opuscar», then
+«github.com/anthropics/skills Use». One agent, alone, no helpers (the economy rule below stands).
+
+- **Style chosen: "Color-Coded Mechanism"** of lemo-opuscar (an anatomy plate: pale ground, one flat colour for each
+  system, one accent, leader labels), refined with `frontend-design` of anthropics/skills (plain scenes as rows on
+  hairlines instead of cards, numbered figures, the boldness kept for the drawing). It is the **plate look**:
+  `"look": "plate"` in a storyboard; described in `docs/animation-guide.md`. The first fifty keep the dark page.
+- **App 2.9.2 (versionCode 22)** knows the plate look (only `tools/anim/player` changed, synced into the app). Built,
+  signed with the real key and sent to the owner on 2026-12-03. **On an older app the new films show wrong colours**:
+  if the owner reports odd colours, they have not installed 2.9.2.
+- **The fifty**: the next lessons in book order that have no Animation, `jh-q0239` to `jh-q0329` (ids missing in
+  between do not exist). Sources `drafts/johns-hopkins-2016/anim/src/l/<n>.py`, written and checked one at a time.
+- **Done and published: `jh-q0239` to `jh-q0248` (10 of 50).** Next: `jh-q0249`.
+- Publish every ten: `anim.py attach <export> <the new json files>` then `publish.py <export> --no-check -m "..."`.
 
 ## ANIMATIONS (the owner, 2026-12-02): a third tab; start here for that work
 
