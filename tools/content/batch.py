@@ -536,12 +536,17 @@ def cmd_build(args):
         shutil.copyfile(args.batch, work / "batch.txt")
     prompts = work / f"image-prompts-{min(numbers)}-{max(numbers)}.json"
     with_scene = [b for b in items if b.get("scene") and b.get("palette")]
-    prompts.write_text(json.dumps({"items": [{"info": image_prompt(cfg, b)} for b in with_scene]}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    check = subprocess.run([sys.executable, str(ROOT / "tools/content/validate.py"), str(book_dir), str(prompts)])
+    # A batch whose numbers have gaps (pictures-first: only the lessons whose picture arrived are built) gets
+    # no prompts file here: the prompts went to the owner long before, and a prompts file must run without gaps.
+    gaps = sorted(numbers) != list(range(min(numbers), max(numbers) + 1))
+    if not gaps:
+        prompts.write_text(json.dumps({"items": [{"info": image_prompt(cfg, b)} for b in with_scene]}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    check = subprocess.run([sys.executable, str(ROOT / "tools/content/validate.py"), str(book_dir)] + ([] if gaps else [str(prompts)]))
     if check.returncode != 0:
         die("validate.py found problems (above); fix the batch file and build again")
     print(f"\n{len(lessons)} lesson(s) built into {book_dir}")
-    print(f"Image prompts for the owner (send them this file): {prompts}")
+    if not gaps:
+        print(f"Image prompts for the owner (send them this file): {prompts}")
     print(f"Publish:  python3 tools/content/publish.py {folder} -m \"{cfg['sourceLabel']}: lessons {min(numbers)}-{max(numbers)}\"")
 
 
