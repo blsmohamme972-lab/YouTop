@@ -1,8 +1,35 @@
 # Where the work stands
 
-Updated 2026-12-03 (Animations: thirty more with a better drawing kit, 130 in all, see the first section; the second fifty in the plate look; the first fifty written and published; before that, 2026-11-26: pictures-first production line; a style and quotation source per hundred lessons; SESAT 13 pictures checked; SESATS 12 prompts 1-100 with 100 new symbols). Whoever works on YouTop next: read `CLAUDE.md`, then this, then
+Updated 2026-12-12 (the night of "complete what is missing": see the first section; before that, 2026-12-03: Animations: thirty more with a better drawing kit, 130 in all, see the first section; the second fifty in the plate look; the first fifty written and published; before that, 2026-11-26: pictures-first production line; a style and quotation source per hundred lessons; SESAT 13 pictures checked; SESATS 12 prompts 1-100 with 100 new symbols). Whoever works on YouTop next: read `CLAUDE.md`, then this, then
 `docs/content-guide.md` and the `youtop-lessons` skill. Rewrite this file whenever the state changes (it replaces the
 `status-<n>.txt` files in the Drive folder "YouTop private", which stop at 7).
+
+## NIGHT OF 2026-12-12: "COMPLETE WHAT IS MISSING" (the owner: «اعمل دون توقف اثناء ليل اكمل نقص»); start here
+
+The owner had uploaded about 210 pictures whose lessons were not on the phone. One agent, alone (the economy rule
+stands), works through them in this order; this section is rewritten as each part is finished.
+
+1. **Johns Hopkins: done.** 36 new pictures were in the Drive folder for unpublished lessons. **35 published complete**
+   (picture, spots, circles, the kept recorded voice): 98, 99, 101, 103-113, 115-122, 344, 346, 353, 359, 362, 365, 368,
+   374, 379-382, 392. Johns Hopkins now has **310 published lessons** (130 with an Animation). Work files:
+   `drafts/johns-hopkins-2016/pictures-2026-12-12/` (also on `content` under `work/`).
+   - **389 is held back: `389.png` shows the scene of lesson 354** (switchman, iron clamp on the money pipe, balloon and
+     patch), not ALCAPA and Takeuchi. Ask the owner for the real picture of 389.
+   - 344 is published: the folder now has the real picture (2,488,137 bytes) beside the old copy of 328.
+   - Still without a picture: 11, 114, 124, 151, 161, 165, 174, 181, 185, 188, 196-202, 206, 264, 275, 284-285, 288-322,
+     327, 332, 335-336, 341, 345, 348-350, 355-358, 366-367, 370-372, 376, 378, 384, 388-391, 393-422.
+   - **A fault found and fixed in `batch.py build`:** rebuilding a batch dropped the `animation` of lessons that had one
+     (18 lessons would have lost their Animation at the next publish). `build` now carries `animation` and `rev` over.
+     After any rebuild, compare the folder with the export before publishing.
+   - The local `.content` worktree of an old session can be on a history the `content` branch no longer has
+     ("refusing to merge unrelated histories" from `publish.py --export`): remove it (`git worktree remove .content`,
+     `git branch -D content`) and export again.
+2. **SESAT 13, second hundred** (101-125 adult, 251-328 congenital): pictures are in the Drive folder for 101-116, 118-121,
+   124, 125, 251-261, 263-267, 269-272, 274-312, 314-328 (96 of 103; missing 117, 122, 123, 262, 268, 273, 313). These
+   lessons have only their prompts: story, quotation, explanation, voice, spots and circles are being written to the
+   real pictures, ten at a time, each ten published when done. Progress is noted here.
+3. **SESATS 12**: 76 pictures are in its folder (among 1-116). Same work after SESAT 13.
+4. Then the open Redo notes (65 issues, #111-#193) that need new picture prompts.
 
 ## ANIMATIONS, THIRTY MORE WITH BETTER DRAWINGS (the owner, 2026-12-03): done and published
 

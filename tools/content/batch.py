@@ -459,6 +459,11 @@ def build_lesson(cfg, b, q, book_dir, old, force, problems, warnings):
         # Keep what later steps added (picture, spots, recorded voice) wherever the text is unchanged.
         if old.get("image"):
             lesson["image"] = old["image"]
+        # The Animation (anim.py attach) and the version (publish.py --redone) are added outside this tool:
+        # a rebuild must never take them away from a lesson that has them.
+        for k in ("animation", "rev"):
+            if k in old and k not in lesson:
+                lesson[k] = old[k]
         if old.get("marks"):
             # The numbered circles belong to the picture, not to the wording.
             lesson["marks"] = old["marks"]
