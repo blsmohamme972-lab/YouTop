@@ -1,0 +1,152 @@
+{
+ "id": "shahzad-q0130",
+ "topic": "Endocarditis and the brain",
+ "source": "Shahzad · Q130",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. A forty-two year old man with an embolic stroke has aortic valve endocarditis. Which statement about embolism and neurological complications of endocarditis is correct?",
+   "text": "Endocarditis: which is correct about **emboli to the brain?**",
+   "facts": [
+    "42-year-old man",
+    "Embolic stroke",
+    "Aortic valve endocarditis"
+   ]
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}C. {state}Staphylococcus aureus infection increases the risk of neurological complications.",
+   "options": [
+    "A mycotic aneurysm contraindicates early surgery",
+    "Brain abscess is the commonest neurological event",
+    "Staph. aureus raises the risk of neurological complications",
+    "Neurological events raise overall mortality by 50%",
+    "Vegetation size does not affect embolism"
+   ],
+   "correct": 2,
+   "statement": "**Staph. aureus** raises the neurological risk."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "From the valve to the brain",
+   "say": "{v}In endocarditis, a vegetation grows on the aortic valve. {e}Pieces of it break off and are carried to the brain. Stroke is by far the commonest neurological event. {s}Staphylococcus aureus is aggressive and destructive. It makes large, friable vegetations, and so it raises the risk to the brain.",
+   "svg": "<svg viewBox=\"-260 -310 1500 1250\" xmlns=\"http://www.w3.org/2000/svg\">\n<g transform=\"translate(450 -150) scale(1.35) translate(-450 150)\"><g transform=\"translate(-190 -20)\"><g transform=\"translate(335 -290) scale(.5)\"><g id=\"br\"><defs><radialGradient id=\"s3k1\" cx=\"0.35\" cy=\"0.25\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#F8F0DC\"/><stop offset=\".5\" stop-color=\"#EDE1C6\"/><stop offset=\"1\" stop-color=\"#D5C49B\"/></radialGradient></defs><path class=\"body\" d=\"M250 400 C240 280 340 190 500 190 C660 190 780 270 780 390 C780 460 740 510 680 520 C660 570 600 590 560 570 L548 640 L470 640 L478 552 C400 560 290 520 250 400 Z\" fill=\"url(#s3k1)\" stroke=\"#A8935F\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/></g><path d=\"M320 330 C360 290 400 330 440 290 C470 260 520 300 560 260\" fill=\"none\" stroke=\"#A8935F\" stroke-width=\"7\" stroke-linecap=\"round\" opacity=\".7\"/><path d=\"M300 420 C350 390 380 440 430 400 C480 360 520 420 580 370 C620 340 680 380 720 340\" fill=\"none\" stroke=\"#A8935F\" stroke-width=\"7\" stroke-linecap=\"round\" opacity=\".7\"/><path d=\"M380 500 C420 470 470 520 520 480 C570 440 620 500 680 450\" fill=\"none\" stroke=\"#A8935F\" stroke-width=\"7\" stroke-linecap=\"round\" opacity=\".7\"/><g id=\"emb\"><circle class=\"em\" cx=\"360\" cy=\"360\" r=\"16\" fill=\"#25282D\"/><circle class=\"em\" cx=\"470\" cy=\"300\" r=\"16\" fill=\"#25282D\"/><circle class=\"em\" cx=\"590\" cy=\"330\" r=\"16\" fill=\"#25282D\"/><circle class=\"em\" cx=\"520\" cy=\"430\" r=\"16\" fill=\"#25282D\"/><circle class=\"em\" cx=\"660\" cy=\"420\" r=\"16\" fill=\"#25282D\"/></g></g></g></g><g id=\"roots\"><path class=\"muscle\" d=\"M222 950 L222 760 C222 720 312 704 372 696 L378 950 Z\"/><path d=\"M222 950 L222 760 C222 720 312 704 372 696 L378 950 Z\" fill=\"url(#hatch)\" stroke=\"none\" opacity=\".55\"/><mask id=\"s3k2\"><path d=\"M222 950 L222 760 C222 720 312 704 372 696 L378 950 Z\" fill=\"#fff\"/><path d=\"M222 950 L222 760 C222 720 312 704 372 696 L378 950 Z\" fill=\"#000\" transform=\"translate(-9 -11)\"/></mask><path class=\"shade\" d=\"M222 950 L222 760 C222 720 312 704 372 696 L378 950 Z\" mask=\"url(#s3k2)\"/></g><path id=\"rooto\" d=\"M376 694 L524 694 L548 950 L378 950 Z\" fill=\"#F7DAD3\"/><g id=\"rootm\"><path d=\"M528 700 C534 780 542 860 550 940\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"16\" stroke-linecap=\"round\"/><path d=\"M528 700 C534 780 542 860 550 940\" fill=\"none\" stroke=\"#F1E6CB\" stroke-width=\"10\" stroke-linecap=\"round\"/></g><g id=\"rootlc\"><path d=\"M572 570 C628 560 668 590 698 640\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"20\"/><path class=\"body\" d=\"M572 570 C628 560 668 590 698 640\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"16\"/><path d=\"M572 570 C628 560 668 590 698 640\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"4.8\" transform=\"translate(-2.2 -2.6)\"/></g><g id=\"rootrc\"><path d=\"M328 570 C272 560 232 590 202 640\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"20\"/><path class=\"body\" d=\"M328 570 C272 560 232 590 202 640\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"16\"/><path d=\"M328 570 C272 560 232 590 202 640\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"4.8\" transform=\"translate(-2.2 -2.6)\"/></g><g id=\"root\"><path d=\"M372 700 C342 670 322 630 322 580 C322 530 360 500 366 470 L366 120 L534 120 L534 470 C540 500 578 530 578 580 C578 630 558 670 528 700 Z\" fill=\"#F7DAD3\" stroke=\"#8C2B21\" stroke-width=\"26\" stroke-linejoin=\"round\"/><path d=\"M372 700 C342 670 322 630 322 580 C322 530 360 500 366 470 L366 120 L534 120 L534 470 C540 500 578 530 578 580 C578 630 558 670 528 700 Z\" fill=\"#F7DAD3\" stroke=\"#D9584A\" stroke-width=\"19\" stroke-linejoin=\"round\"/><path d=\"M372 700 C342 670 322 630 322 580 C322 530 360 500 366 470 L366 120 L534 120 L534 470 C540 500 578 530 578 580 C578 630 558 670 528 700 Z\" fill=\"#F7DAD3\" stroke=\"#F08A7B\" stroke-width=\"5.3\" stroke-linejoin=\"round\" transform=\"translate(-3.0 -1.9)\"/></g><rect class=\"cap\" x=\"326\" y=\"98\" width=\"248\" height=\"24\" fill=\"#F3F0EA\"/><path d=\"M386 701 L514 701\" stroke=\"#F7DAD3\" stroke-width=\"30\"/><g id=\"rootL\"><path d=\"M372 700 C380 624 420 600 446 640\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"15\" stroke-linecap=\"round\"/><path d=\"M372 700 C380 624 420 600 446 640\" fill=\"none\" stroke=\"#F1E6CB\" stroke-width=\"9\" stroke-linecap=\"round\"/></g><g id=\"rootR\"><path d=\"M528 700 C520 624 480 600 454 640\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"15\" stroke-linecap=\"round\"/><path d=\"M528 700 C520 624 480 600 454 640\" fill=\"none\" stroke=\"#F1E6CB\" stroke-width=\"9\" stroke-linecap=\"round\"/></g>\n  <path id=\"veg\" d=\"M392 590 C380 568 396 546 414 554 C426 536 452 544 448 564 C466 570 460 596 440 600 C430 616 400 612 392 590 Z\" fill=\"#B9A24A\" stroke=\"#6E5E1E\" stroke-width=\"4\"/>\n  <path id=\"up\" d=\"M420 580 C430 440 450 300 450 120 C450 20 446 -60 440 -130\" fill=\"none\" stroke=\"none\"/>\n  <g id=\"b-s\"><rect x=\"720\" y=\"480\" width=\"242\" height=\"46\" rx=\"23\" fill=\"#C0392B\"/><text x=\"841.0\" y=\"512\" text-anchor=\"middle\" style=\"fill:#FBF9F4;font-size:26px;font-weight:600\">Staph. aureus</text></g>\n  <g id=\"l-v\"><path class=\"lead\" d=\"M714 654 L430 580\"/><circle class=\"dot\" cx=\"430\" cy=\"580\" r=\"6\"/><text class=\"hl\" x=\"720\" y=\"660\" text-anchor=\"start\">a vegetation on</text><text class=\"hl\" x=\"720\" y=\"696\" text-anchor=\"start\">the aortic valve</text></g>\n  <g id=\"l-e\"><text class=\"bad\" x=\"640\" y=\"120\" text-anchor=\"start\">pieces break off</text><text class=\"bad\" x=\"640\" y=\"156\" text-anchor=\"start\">and reach the brain:</text><text class=\"bad\" x=\"640\" y=\"192\" text-anchor=\"start\">stroke is the</text><text class=\"bad\" x=\"640\" y=\"228\" text-anchor=\"start\">commonest event</text></g>\n  <g id=\"l-s\"><text class=\"bad\" x=\"640\" y=\"120\" text-anchor=\"start\">aggressive, destructive;</text><text class=\"bad\" x=\"640\" y=\"156\" text-anchor=\"start\">large, friable vegetations:</text><text class=\"bad\" x=\"640\" y=\"192\" text-anchor=\"start\">more brain complications</text></g>\n</svg>\n",
+   "hidden": [
+    "#emb",
+    "#veg",
+    "#b-s",
+    "#l-v",
+    "#l-e",
+    "#l-s"
+   ],
+   "steps": [
+    {
+     "cue": "v",
+     "do": "show",
+     "target": "#veg",
+     "pop": true,
+     "note": "Aortic valve vegetation."
+    },
+    {
+     "do": "show",
+     "target": "#l-v",
+     "at": 0.4
+    },
+    {
+     "cue": "e",
+     "do": "flow",
+     "path": "#up",
+     "until": "s",
+     "count": 3,
+     "dur": 1.6,
+     "color": "#6E5E1E",
+     "r": 9
+    },
+    {
+     "do": "show",
+     "target": "#emb",
+     "at": 1.4
+    },
+    {
+     "do": "show",
+     "target": "#l-e",
+     "at": 0.3,
+     "note": "Stroke: the commonest neurological event."
+    },
+    {
+     "cue": "s",
+     "do": "show",
+     "target": "#b-s",
+     "pop": true,
+     "note": "S. aureus: large friable vegetations, more neurological complications."
+    },
+    {
+     "do": "to",
+     "target": "#veg",
+     "at": 0.4,
+     "dur": 1.2,
+     "to": {
+      "scale": 1.6,
+      "svgOrigin": "420 580"
+     }
+    },
+    {
+     "do": "flow",
+     "path": "#up",
+     "at": 0.8,
+     "count": 6,
+     "dur": 1.1,
+     "color": "#6E5E1E",
+     "r": 10
+    },
+    {
+     "do": "hide",
+     "target": "#l-e",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#l-s",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{e}Size matters: large or growing vegetations embolise more. {b}Stroke, not brain abscess, is the commonest event. {a}And a mycotic aneurysm may shrink once the heart infection is removed: it does not forbid early surgery.",
+   "items": [
+    {
+     "cue": "e",
+     "option": "Size does not matter",
+     "why": "**Large or growing** vegetations embolise more."
+    },
+    {
+     "cue": "b",
+     "option": "Abscess is commonest",
+     "why": "**Stroke** is far commoner."
+    },
+    {
+     "cue": "a",
+     "option": "Mycotic aneurysm forbids surgery",
+     "why": "It may **regress** after the infection is removed."
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Large vegetations throw more emboli, and stroke is the usual result. {answer}Staphylococcus aureus raises the risk to the brain.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Bigger vegetation, more **emboli;** stroke commonest"
+    }
+   ],
+   "answer": "C · **Staph. aureus** raises the risk"
+  }
+ ],
+ "look": "plate"
+}

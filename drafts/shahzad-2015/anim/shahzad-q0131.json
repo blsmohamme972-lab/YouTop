@@ -1,0 +1,249 @@
+{
+ "id": "shahzad-q0131",
+ "topic": "Left ventricular aneurysm",
+ "source": "Shahzad · Q131",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. A sixty-two year old man has a left ventricular aneurysm. Which statement about left ventricular aneurysm is correct?",
+   "text": "Which is correct about a **left ventricular aneurysm?**"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}D. {state}Dyskinesia is associated with an adverse outcome.",
+   "options": [
+    "Extensive collaterals are a prerequisite",
+    "Aneurysms expand indefinitely",
+    "RV function is preserved",
+    "Dyskinesia is associated with adverse outcome",
+    "Aneurysm size does not affect survival"
+   ],
+   "correct": 3,
+   "statement": "**Dyskinesia** carries the worse outcome."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "A scar that bulges the wrong way",
+   "say": "{o}When an artery closes completely and there are no collaterals, the infarct is transmural. {a}The thin scar bulges into an aneurysm, which usually stops growing after about six months. {d}In systole, the rest of the ventricle squeezes in, but the scar bulges outward. That paradoxical movement is dyskinesia, and it carries the adverse outcome. A scar that simply does not move, akinesia, does not.",
+   "svg": "<svg viewBox=\"100 40 1200 1000\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs>\n  <path id=\"law\" class=\"wall\" d=\"M170 300 L212 164 C240 54 660 54 688 164 L730 300 Z\"/><path id=\"la\" class=\"cavity\" d=\"M208 300 L250 170 C270 96 630 96 650 170 L692 300 Z\"/>\n  <path id=\"lw\" class=\"muscle\" d=\"M176 300 C160 596 318 800 450 810 C582 800 740 596 724 300 Z\"/><path id=\"lc\" class=\"cavity\" d=\"M208 300 C196 566 330 766 450 774 C570 766 704 566 692 300 Z\"/>\n  <g id=\"pa\"><path class=\"muscle-dark\" d=\"M346 690 L360 596 L386 600 L392 706 Z\"/></g><g id=\"pp\"><path class=\"muscle-dark\" d=\"M554 690 L540 596 L514 600 L508 706 Z\"/></g>\n  <path id=\"ca\" class=\"chord\" d=\"M398 404 L302 620\"/><path id=\"cp\" class=\"chord\" d=\"M502 404 L598 620\"/>\n  <path id=\"ant\" class=\"leaflet\" d=\"M208 300 L398 404\"/><path id=\"post\" class=\"leaflet\" d=\"M692 300 L502 404\"/>\n\n  <path id=\"scar\" class=\"neutral\" d=\"M262 610 C320 720 400 772 450 774 C500 772 580 720 638 610 C690 640 560 808 450 810 C340 808 210 640 262 610 Z\"/>\n  <g id=\"arrs\" fill=\"#C0392B\" stroke=\"#C0392B\" stroke-width=\"8\" stroke-linecap=\"round\"><path d=\"M450 924 L450 966\"/><path d=\"M430 960 L450 990 L470 960 Z\"/><path d=\"M310 880 L284 912\"/><path d=\"M268 902 L264 936 L294 922 Z\"/><path d=\"M590 880 L616 912\"/><path d=\"M632 902 L636 936 L606 922 Z\"/></g>\n  <g id=\"l-o\"><text class=\"bad\" x=\"840\" y=\"300\" text-anchor=\"start\">the artery closes,</text><text class=\"bad\" x=\"840\" y=\"336\" text-anchor=\"start\">with no collaterals:</text><text class=\"bad\" x=\"840\" y=\"372\" text-anchor=\"start\">a transmural scar</text></g>\n  <g id=\"l-a\"><text class=\"hl\" x=\"840\" y=\"300\" text-anchor=\"start\">the thin scar bulges:</text><text class=\"hl\" x=\"840\" y=\"336\" text-anchor=\"start\">an aneurysm. It stops</text><text class=\"hl\" x=\"840\" y=\"372\" text-anchor=\"start\">growing by ~6 months</text></g>\n  <g id=\"l-d\"><text class=\"bad\" x=\"840\" y=\"300\" text-anchor=\"start\">in systole the scar</text><text class=\"bad\" x=\"840\" y=\"336\" text-anchor=\"start\">bulges OUT while the</text><text class=\"bad\" x=\"840\" y=\"372\" text-anchor=\"start\">rest squeezes in:</text><text class=\"bad\" x=\"840\" y=\"408\" text-anchor=\"start\">dyskinesia, a worse</text><text class=\"bad\" x=\"840\" y=\"444\" text-anchor=\"start\">outcome</text></g>\n</svg>\n",
+   "hidden": [
+    "#scar",
+    "#arrs",
+    "#l-o",
+    "#l-a",
+    "#l-d"
+   ],
+   "steps": [
+    {
+     "cue": "o",
+     "do": "show",
+     "target": "#scar",
+     "note": "Total occlusion without collaterals: transmural infarct."
+    },
+    {
+     "do": "show",
+     "target": "#l-o",
+     "at": 0.3
+    },
+    {
+     "cue": "a",
+     "do": "to",
+     "target": "#lw",
+     "dur": 1.6,
+     "ease": "power2.inOut",
+     "note": "Aneurysm: enlargement stops after about 6 months.",
+     "to": {
+      "attr": {
+       "d": "M176 300 C160 596 300 884 450 904 C600 884 740 596 724 300 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#lc",
+     "dur": 1.6,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M208 300 C196 566 318 850 450 866 C582 850 704 566 692 300 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#la",
+     "dur": 1.6,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M208 300 L250 170 C270 96 630 96 650 170 L692 300 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#law",
+     "dur": 1.6,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M170 300 L212 164 C240 54 660 54 688 164 L730 300 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#ant",
+     "dur": 1.6,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M208 300 L398 404"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#post",
+     "dur": 1.6,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M692 300 L502 404"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#ca",
+     "dur": 1.6,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M398 404 L302 620"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#cp",
+     "dur": 1.6,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M502 404 L598 620"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#pa",
+     "dur": 1.6,
+     "ease": "power2.inOut",
+     "to": {
+      "x": -70,
+      "y": 20
+     }
+    },
+    {
+     "do": "to",
+     "target": "#pp",
+     "dur": 1.6,
+     "ease": "power2.inOut",
+     "to": {
+      "x": 70,
+      "y": 20
+     }
+    },
+    {
+     "cue": "a",
+     "do": "to",
+     "target": "#scar",
+     "dur": 1.6,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M262 610 C320 760 400 862 450 866 C500 862 580 760 638 610 C690 640 584 900 450 904 C316 900 210 640 262 610 Z"
+      }
+     }
+    },
+    {
+     "do": "hide",
+     "target": "#l-o",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#l-a",
+     "at": 0.4
+    },
+    {
+     "cue": "d",
+     "do": "hide",
+     "target": "#l-a",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#l-d",
+     "at": 0.3,
+     "note": "Dyskinesia: paradoxical systolic bulging, adverse outcome."
+    },
+    {
+     "do": "show",
+     "target": "#arrs",
+     "at": 0.5
+    },
+    {
+     "do": "pulse",
+     "target": "#scar",
+     "at": 0.6,
+     "times": 4,
+     "scale": 1.05
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{a}Collaterals protect; they are not needed. {b}Growth stops by about six months. {c}The right ventricle is usually impaired. {e}And a larger aneurysm means more deaths without surgery.",
+   "items": [
+    {
+     "cue": "a",
+     "option": "Collaterals needed",
+     "why": "Aneurysms form when collaterals are **absent.**"
+    },
+    {
+     "cue": "b",
+     "option": "Grows forever",
+     "why": "Usually stops by about **6 months.**"
+    },
+    {
+     "cue": "c",
+     "option": "RV preserved",
+     "why": "The RV is usually **impaired.**"
+    },
+    {
+     "cue": "e",
+     "option": "Size irrelevant",
+     "why": "Larger size: **higher risk** of death."
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}No collaterals, a transmural scar, an aneurysm that stops growing at six months. {answer}When it bulges out in systole, the outlook is worse.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Akinesia: still · Dyskinesia: **bulges out**"
+    }
+   ],
+   "answer": "D · **Dyskinesia:** adverse outcome"
+  }
+ ],
+ "look": "plate"
+}

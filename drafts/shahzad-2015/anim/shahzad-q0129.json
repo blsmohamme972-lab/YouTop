@@ -1,0 +1,150 @@
+{
+ "id": "shahzad-q0129",
+ "topic": "Aortic stenosis: natural history",
+ "source": "Shahzad · Q129",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which statement about the natural history of aortic stenosis is correct?",
+   "text": "The **natural history** of aortic stenosis: which is correct?"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}B. {state}Sudden cardiac death occurs in less than one percent of patients without symptoms each year.",
+   "options": [
+    "Average survival after symptoms is 5 years",
+    "Sudden death: under 1% a year without symptoms",
+    "LV systolic dysfunction is severe above 150 g/m²",
+    "Heart failure is mostly from coronary disease",
+    "Aortic regurgitation behaves the same"
+   ],
+   "correct": 1,
+   "statement": "Without symptoms, **sudden death < 1% a year.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Quiet, then a cliff",
+   "say": "{l}Aortic stenosis narrows slowly. Without symptoms, patients live through a long latent period, and sudden death is under one percent a year. {s}Then symptoms begin: angina, fainting, or heart failure. {f}From that moment, without a new valve, average survival is only about two to three years.",
+   "svg": "<svg viewBox=\"0 40 1200 860\" xmlns=\"http://www.w3.org/2000/svg\">\n<g id=\"ax\"><path d=\"M140 160 L140 760 L1120 760\" fill=\"none\" stroke=\"#8F8A80\" stroke-width=\"4\" stroke-linecap=\"round\"/><text class=\"s\" x=\"630.0\" y=\"804\" text-anchor=\"middle\">time</text><text class=\"s\" x=\"118\" y=\"460.0\" text-anchor=\"middle\" transform=\"rotate(-90 118 460.0)\">survival</text></g>\n  <path id=\"lat\" d=\"M140 220 C340 224 540 232 700 240\" fill=\"none\" stroke=\"#2F7D5B\" stroke-width=\"9\" stroke-linecap=\"round\"/>\n  <path id=\"sym\" d=\"M700 120 L700 780\" fill=\"none\" stroke=\"#8F8A80\" stroke-width=\"4\" stroke-dasharray=\"14 12\"/>\n  <text id=\"t-s\" x=\"700\" y=\"104\" text-anchor=\"middle\" style=\"font-size:30px;font-weight:700;fill:#C0392B\">symptoms begin</text>\n  <path id=\"fall\" d=\"M700 240 C780 300 840 460 880 600 C900 680 930 720 990 740\" fill=\"none\" stroke=\"#C0392B\" stroke-width=\"9\" stroke-linecap=\"round\"/>\n  <g id=\"br\"><path d=\"M700 820 L700 840 L990 840 L990 820\" fill=\"none\" stroke=\"#C0392B\" stroke-width=\"5\"/><text x=\"845\" y=\"880\" text-anchor=\"middle\" style=\"font-size:30px;font-weight:700;fill:#C0392B\">about 2-3 years</text></g>\n  <g id=\"b-l\"><rect x=\"200\" y=\"290\" width=\"466\" height=\"46\" rx=\"23\" fill=\"#2F7D5B\"/><text x=\"433.0\" y=\"322\" text-anchor=\"middle\" style=\"fill:#FBF9F4;font-size:26px;font-weight:600\">sudden death &lt; 1% a year</text></g>\n  <g id=\"l-l\"><text class=\"good\" x=\"200\" y=\"420\" text-anchor=\"start\">No symptoms: a long, quiet</text><text class=\"good\" x=\"200\" y=\"456\" text-anchor=\"start\">latent period. Careful</text><text class=\"good\" x=\"200\" y=\"492\" text-anchor=\"start\">follow-up is reasonable</text></g>\n  <g id=\"l-f\"><text class=\"bad\" x=\"930\" y=\"330\" text-anchor=\"start\">angina, syncope,</text><text class=\"bad\" x=\"930\" y=\"366\" text-anchor=\"start\">heart failure</text></g>\n</svg>\n",
+   "hidden": [
+    "#t-s",
+    "#br",
+    "#b-l",
+    "#l-l",
+    "#l-f"
+   ],
+   "steps": [
+    {
+     "cue": "l",
+     "do": "draw",
+     "target": "#lat",
+     "dur": 2.0,
+     "note": "Asymptomatic: long latent period; sudden death < 1%/year."
+    },
+    {
+     "do": "show",
+     "target": "#b-l",
+     "at": 1.0,
+     "pop": true
+    },
+    {
+     "do": "show",
+     "target": "#l-l",
+     "at": 1.6
+    },
+    {
+     "cue": "s",
+     "do": "draw",
+     "target": "#sym",
+     "dur": 0.8
+    },
+    {
+     "do": "show",
+     "target": "#t-s",
+     "at": 0.6
+    },
+    {
+     "do": "show",
+     "target": "#l-f",
+     "at": 1.0
+    },
+    {
+     "cue": "f",
+     "do": "draw",
+     "target": "#fall",
+     "dur": 2.0,
+     "note": "After symptoms: average survival 2-3 years without replacement."
+    },
+    {
+     "do": "show",
+     "target": "#br",
+     "at": 1.8
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "say": "{a}Systolic dysfunction of the left ventricle begins at a mass of about two hundred grams per square metre, {b}and it can be severe above three hundred. {c}The failure comes from the ventricle's own falling contractility, not mainly from coronary disease.",
+   "title": "When the muscle fails",
+   "head": [
+    "LV mass",
+    "Systolic function"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "≈ **200 g/m²**",
+      "dysfunction begins"
+     ],
+     "cue": "a"
+    },
+    {
+     "cells": [
+      "> **300 g/m²**",
+      "can be severe"
+     ],
+     "cue": "b"
+    },
+    {
+     "cells": [
+      "Cause of failure",
+      "the ventricle's own **contractility**"
+     ],
+     "cue": "c"
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{a}Survival after symptoms is two to three years, not five. {e}And aortic regurgitation is different: a long latent period, and patients with few symptoms can be followed safely.",
+   "items": [
+    {
+     "cue": "a",
+     "option": "Survival 5 years after symptoms",
+     "why": "Only about **2-3 years.**"
+    },
+    {
+     "cue": "e",
+     "option": "AR is the same",
+     "why": "AR has a long latent period; it **behaves differently.**"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Once symptoms begin, survival is about two to three years. {answer}Before them, sudden death is under one percent a year.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "After symptoms: **2-3 years**"
+    }
+   ],
+   "answer": "B · Sudden death **< 1%/year** if asymptomatic"
+  }
+ ],
+ "look": "plate"
+}
