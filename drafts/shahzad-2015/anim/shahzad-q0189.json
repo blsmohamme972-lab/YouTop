@@ -1,0 +1,145 @@
+{
+ "id": "shahzad-q0189",
+ "topic": "Tidal volume after CABG",
+ "source": "Shahzad · Q189",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. After uncomplicated bypass surgery, a seventy kilogram man is ventilated with a tidal volume of one thousand millilitres. Peak pressure is forty-five, and the p H is 7.49. What is the most important first change?",
+   "text": "70 kg, tidal volume **1000 mL,** peak pressure **45,** pH **7.49.** First change?",
+   "facts": [
+    "70 kg, after CABG",
+    "TV 1000 mL, rate 12, FiO₂ 0.8, PEEP 8",
+    "pH 7.49, pO₂ 160, pCO₂ 35"
+   ]
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}E. {state}Decrease the tidal volume to seven hundred millilitres.",
+   "options": [
+    "FiO₂ to 0.6",
+    "Inspiratory time",
+    "PEEP to 5",
+    "Rate to 10",
+    "Tidal volume to 700 mL"
+   ],
+   "correct": 4,
+   "statement": "Tidal volume to **700 mL.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Breaths too big",
+   "say": "{t}One thousand millilitres is far too large a breath. It over-stretches the lungs, and the peak pressure climbs to forty-five. {p}The p H of 7.49 shows an alkalosis from over-ventilation. {k}At about ten millilitres per kilogram, his breath should be about seven hundred.",
+   "svg": "<svg viewBox=\"120 20 1100 900\" xmlns=\"http://www.w3.org/2000/svg\">\n<g><path d=\"M500 40 L500 220\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#8F8A80\" stroke-width=\"40\"/><mask id=\"s3k1\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M500 40 L500 220\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"34\"/></mask><g mask=\"url(#s3k1)\"><path class=\"dk\" d=\"M500 40 L500 220\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#BBB5A9\" stroke-width=\"34\"/><path class=\"body\" d=\"M500 40 L500 220\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#DDD8CF\" stroke-width=\"27.2\" transform=\"translate(-2.4 -2.7)\"/><path class=\"hi\" d=\"M500 40 L500 220\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#F2EFE9\" stroke-width=\"10.2\" transform=\"translate(-5.1 -5.8)\" opacity=\".85\"/></g></g><g><path d=\"M500 220 C480 240 462 250 440 270\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8F8A80\" stroke-width=\"30\"/><mask id=\"s3k2\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M500 220 C480 240 462 250 440 270\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"24\"/></mask><g mask=\"url(#s3k2)\"><path class=\"dk\" d=\"M500 220 C480 240 462 250 440 270\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#BBB5A9\" stroke-width=\"24\"/><path class=\"body\" d=\"M500 220 C480 240 462 250 440 270\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#DDD8CF\" stroke-width=\"19.2\" transform=\"translate(-1.7 -1.9)\"/><path class=\"hi\" d=\"M500 220 C480 240 462 250 440 270\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F2EFE9\" stroke-width=\"7.2\" transform=\"translate(-3.6 -4.1)\" opacity=\".85\"/></g></g><g><path d=\"M500 220 C520 240 538 250 560 270\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8F8A80\" stroke-width=\"30\"/><mask id=\"s3k3\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M500 220 C520 240 538 250 560 270\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"24\"/></mask><g mask=\"url(#s3k3)\"><path class=\"dk\" d=\"M500 220 C520 240 538 250 560 270\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#BBB5A9\" stroke-width=\"24\"/><path class=\"body\" d=\"M500 220 C520 240 538 250 560 270\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#DDD8CF\" stroke-width=\"19.2\" transform=\"translate(-1.7 -1.9)\"/><path class=\"hi\" d=\"M500 220 C520 240 538 250 560 270\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F2EFE9\" stroke-width=\"7.2\" transform=\"translate(-3.6 -4.1)\" opacity=\".85\"/></g></g>\n  <g id=\"lungs\"><g id=\"rl\"><defs><radialGradient id=\"s3k4\" cx=\"0.3\" cy=\"0.25\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#F1CEC6\"/><stop offset=\".5\" stop-color=\"#DFAEA4\"/><stop offset=\"1\" stop-color=\"#C08A7F\"/></radialGradient></defs><path class=\"body\" d=\"M452 250 C390 250 300 300 260 420 C226 530 220 650 246 730 C320 760 400 742 452 700 Z\" fill=\"url(#s3k4)\" stroke=\"#96584E\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/></g><g id=\"ll\"><defs><radialGradient id=\"s3k5\" cx=\"0.3\" cy=\"0.25\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#F1CEC6\"/><stop offset=\".5\" stop-color=\"#DFAEA4\"/><stop offset=\"1\" stop-color=\"#C08A7F\"/></radialGradient></defs><path class=\"body\" d=\"M548 250 C610 250 700 300 740 420 C774 530 780 650 754 730 C680 760 600 742 548 700 Z\" fill=\"url(#s3k5)\" stroke=\"#96584E\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/></g></g>\n  <rect x=\"900\" y=\"300\" width=\"100\" height=\"420\" rx=\"10\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"3\"/><rect id=\"ppf\" x=\"906\" y=\"408\" width=\"88\" height=\"306\" rx=\"6\" fill=\"#C0392B\"/><text class=\"s\" x=\"950.0\" y=\"754\" text-anchor=\"middle\">peak pressure</text>\n  <text id=\"t45\" x=\"950\" y=\"280\" text-anchor=\"middle\" style=\"font-size:34px;font-weight:700;fill:#C0392B\">45 cm H₂O</text>\n  <g id=\"b-1\"><rect x=\"160\" y=\"800\" width=\"290\" height=\"46\" rx=\"23\" fill=\"#C0392B\"/><text x=\"305.0\" y=\"832\" text-anchor=\"middle\" style=\"fill:#FBF9F4;font-size:26px;font-weight:600\">1000 mL a breath</text></g>\n  <g id=\"b-7\"><rect x=\"160\" y=\"800\" width=\"370\" height=\"46\" rx=\"23\" fill=\"#2F7D5B\"/><text x=\"345.0\" y=\"832\" text-anchor=\"middle\" style=\"fill:#FBF9F4;font-size:26px;font-weight:600\">700 mL: 10 mL × 70 kg</text></g>\n  <g id=\"b-ph\"><rect x=\"640\" y=\"800\" width=\"418\" height=\"46\" rx=\"23\" fill=\"#C0392B\"/><text x=\"849.0\" y=\"832\" text-anchor=\"middle\" style=\"fill:#FBF9F4;font-size:26px;font-weight:600\">pH 7.49: over-ventilated</text></g>\n</svg>\n",
+   "hidden": [
+    "#t45",
+    "#b-1",
+    "#b-7",
+    "#b-ph"
+   ],
+   "steps": [
+    {
+     "cue": "t",
+     "do": "show",
+     "target": "#b-1",
+     "pop": true
+    },
+    {
+     "do": "to",
+     "target": "#lungs",
+     "at": 0.3,
+     "dur": 1.2,
+     "repeat": 3,
+     "yoyo": true,
+     "note": "1000 mL: oversized breaths, peak pressure 45.",
+     "to": {
+      "scale": 1.12,
+      "svgOrigin": "500 480"
+     }
+    },
+    {
+     "do": "show",
+     "target": "#t45",
+     "at": 1.0
+    },
+    {
+     "cue": "p",
+     "do": "show",
+     "target": "#b-ph",
+     "pop": true,
+     "note": "pH 7.49: respiratory alkalosis from over-ventilation."
+    },
+    {
+     "cue": "k",
+     "do": "hide",
+     "target": "#b-1",
+     "dur": 0.3
+    },
+    {
+     "do": "show",
+     "target": "#b-7",
+     "at": 0.3,
+     "pop": true,
+     "note": "About 10 mL/kg: 700 mL."
+    },
+    {
+     "do": "to",
+     "target": "#ppf",
+     "at": 0.6,
+     "dur": 1.4,
+     "to": {
+      "attr": {
+       "y": 551,
+       "height": 163
+      }
+     }
+    },
+    {
+     "do": "hide",
+     "target": "#t45",
+     "at": 0.6,
+     "dur": 0.4
+    },
+    {
+     "do": "to",
+     "target": "#lungs",
+     "at": 0.6,
+     "dur": 1.0,
+     "repeat": 3,
+     "yoyo": true,
+     "to": {
+      "scale": 1.03,
+      "svgOrigin": "500 480"
+     }
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{a}Lowering the oxygen to sixty percent is reasonable later, since a p O 2 of one hundred and sixty is generous, but it does not fix the oversized breaths. Today, lung-protective ventilation uses six to eight millilitres per kilogram: one thousand is too much by either measure.",
+   "items": [
+    {
+     "cue": "a",
+     "option": "FiO₂ to 0.6",
+     "why": "Reasonable **later;** the breath size comes first."
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Seventy kilograms at ten millilitres each. {answer}Cut the tidal volume to seven hundred.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "**10 mL/kg** × 70 kg = 700 mL"
+    }
+   ],
+   "answer": "E · Tidal volume **700 mL**"
+  }
+ ],
+ "look": "plate"
+}
