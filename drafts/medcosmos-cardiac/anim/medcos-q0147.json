@@ -1,0 +1,137 @@
+{
+ "id": "medcos-q0147",
+ "topic": "A fast rhythm after surgery",
+ "source": "MedCosmos · Q147",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. After an operation, a fifty-two-year-old has a supraventricular tachycardia of one hundred and eighty, with hypotension. Which statements are true?",
+   "text": "Post-op **SVT 180** with hypotension: which are true?"
+  },
+  {
+   "type": "answer",
+   "say": "The answers are {reveal}C and D. {state}Try atrial overdrive pacing for paroxysmal atrial tachycardia, and intravenous verapamil for the rate.",
+   "options": [
+    "180 is tolerated: look elsewhere",
+    "Vagal break: atrial flutter",
+    "Overdrive pacing for PAT",
+    "IV verapamil for rate",
+    "Cardioversion preferred on digoxin"
+   ],
+   "correct": [
+    2,
+    3
+   ],
+   "statement": "**C** and **D.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Too fast to fill",
+   "say": "{s}At one hundred and eighty a minute, the ventricles have too little time to fill, and the pressure falls. {p}Pacing the atrium a little faster than the tachycardia, then stopping, can break paroxysmal atrial tachycardia. {v}Intravenous verapamil slows conduction through the AV node, and the rate.",
+   "svg": "<svg viewBox=\"60 100 1180 800\" xmlns=\"http://www.w3.org/2000/svg\">\n  <path id=\"svt\" d=\"M100 260 l10.0 0 l3.3 -60 l3.3 60 l16.7 0 l10.0 0 l3.3 -60 l3.3 60 l16.7 0 l10.0 0 l3.3 -60 l3.3 60 l16.7 0 l10.0 0 l3.3 -60 l3.3 60 l16.7 0 l10.0 0 l3.3 -60 l3.3 60 l16.7 0 l10.0 0 l3.3 -60 l3.3 60 l16.7 0 l10.0 0 l3.3 -60 l3.3 60 l16.7 0 l10.0 0 l3.3 -60 l3.3 60 l16.7 0 l10.0 0 l3.3 -60 l3.3 60 l16.7 0 l10.0 0 l3.3 -60 l3.3 60 l16.7 0 l10.0 0 l3.3 -60 l3.3 60 l16.7 0 l10.0 0 l3.3 -60 l3.3 60 l16.7 0 l10.0 0 l3.3 -60 l3.3 60 l16.7 0 l10.0 0 l3.3 -60 l3.3 60 l16.7 0 l10.0 0 l3.3 -60 l3.3 60 l16.7 0 l10.0 0 l3.3 -60 l3.3 60 l16.7 0 l10.0 0 l3.3 -60 l3.3 60 l16.7 0 l10.0 0 l3.3 -60 l3.3 60 l16.7 0\" fill=\"none\" stroke=\"#C0392B\" stroke-width=\"4\"/>\n  <text id=\"t180\" class=\"bad\" x=\"720\" y=\"250\">180 / min</text>\n  <g id=\"g1\"><rect x=\"1000\" y=\"200\" width=\"90\" height=\"360\" rx=\"10\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"3\"/><rect id=\"bpf\" x=\"1006\" y=\"293\" width=\"78\" height=\"261\" rx=\"6\" fill=\"#C0392B\"/><text class=\"s\" x=\"1045.0\" y=\"594\" text-anchor=\"middle\">BP</text></g>\n  <g id=\"pace\"><path d=\"M120 420 L120 500\" stroke=\"#2D6CB0\" stroke-width=\"4\"/><path d=\"M144 420 L144 500\" stroke=\"#2D6CB0\" stroke-width=\"4\"/><path d=\"M168 420 L168 500\" stroke=\"#2D6CB0\" stroke-width=\"4\"/><path d=\"M192 420 L192 500\" stroke=\"#2D6CB0\" stroke-width=\"4\"/><path d=\"M216 420 L216 500\" stroke=\"#2D6CB0\" stroke-width=\"4\"/><path d=\"M240 420 L240 500\" stroke=\"#2D6CB0\" stroke-width=\"4\"/><path d=\"M264 420 L264 500\" stroke=\"#2D6CB0\" stroke-width=\"4\"/><path d=\"M288 420 L288 500\" stroke=\"#2D6CB0\" stroke-width=\"4\"/><path d=\"M312 420 L312 500\" stroke=\"#2D6CB0\" stroke-width=\"4\"/><path d=\"M336 420 L336 500\" stroke=\"#2D6CB0\" stroke-width=\"4\"/><text class=\"s\" x=\"120\" y=\"400\">atrial overdrive pacing</text></g>\n  <path id=\"sin\" d=\"M380 470 l20.0 0 q5.0 -14 10.0 0 l7.5 0 l2.5 8 l3.8 -78 l3.8 88 l2.5 -18 l12.5 0 q8.8 -24 17.5 0 l45.0 0 l20.0 0 q5.0 -14 10.0 0 l7.5 0 l2.5 8 l3.8 -78 l3.8 88 l2.5 -18 l12.5 0 q8.8 -24 17.5 0 l45.0 0 l20.0 0 q5.0 -14 10.0 0 l7.5 0 l2.5 8 l3.8 -78 l3.8 88 l2.5 -18 l12.5 0 q8.8 -24 17.5 0 l45.0 0 l20.0 0 q5.0 -14 10.0 0 l7.5 0 l2.5 8 l3.8 -78 l3.8 88 l2.5 -18 l12.5 0 q8.8 -24 17.5 0 l45.0 0\" fill=\"none\" stroke=\"#2F7D5B\" stroke-width=\"4\"/>\n  <g id=\"ver\"><rect x=\"120\" y=\"620\" width=\"320\" height=\"70\" rx=\"35\" fill=\"#2D6CB0\"/><text x=\"280\" y=\"666\" text-anchor=\"middle\" style=\"fill:#FBF9F4;font-size:28px;font-weight:700\">IV verapamil</text></g>\n  <text id=\"tv\" class=\"good\" x=\"480\" y=\"666\">slows the AV node</text>\n</svg>\n",
+   "hidden": [
+    "#svt",
+    "#t180",
+    "#g1",
+    "#pace",
+    "#sin",
+    "#ver",
+    "#tv"
+   ],
+   "steps": [
+    {
+     "cue": "s",
+     "do": "draw",
+     "target": "#svt",
+     "dur": 1.2
+    },
+    {
+     "do": "show",
+     "target": "#t180",
+     "at": 0.8
+    },
+    {
+     "do": "show",
+     "target": "#g1",
+     "at": 0.4,
+     "dur": 0.3
+    },
+    {
+     "do": "to",
+     "target": "#bpf",
+     "at": 0.8,
+     "dur": 1.2,
+     "note": "Short diastole: hypotension.",
+     "to": {
+      "attr": {
+       "y": 450,
+       "height": 104
+      }
+     }
+    },
+    {
+     "cue": "p",
+     "do": "show",
+     "target": "#pace",
+     "dur": 0.6,
+     "note": "Overdrive pacing ends PAT."
+    },
+    {
+     "do": "draw",
+     "target": "#sin",
+     "at": 0.8,
+     "dur": 1.4
+    },
+    {
+     "cue": "v",
+     "do": "show",
+     "target": "#ver",
+     "pop": true,
+     "note": "Verapamil for rate control."
+    },
+    {
+     "do": "show",
+     "target": "#tv",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{a}A rate of one eighty can itself cause the hypotension. {b}A vagal manoeuvre that breaks it points to re-entry, not flutter. {e}Cardioversion on digoxin risks dangerous arrhythmias.",
+   "items": [
+    {
+     "cue": "a",
+     "option": "180 is tolerated",
+     "why": "It **causes** the hypotension."
+    },
+    {
+     "cue": "b",
+     "option": "Vagal break: flutter",
+     "why": "Points to **re-entry.**"
+    },
+    {
+     "cue": "e",
+     "option": "Cardiovert on digoxin",
+     "why": "**Risky.**"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Pace it out, or slow the node. {answer}C and D.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "SVT: **overdrive pacing,** **verapamil**"
+    }
+   ],
+   "answer": "C, D"
+  }
+ ],
+ "look": "plate"
+}

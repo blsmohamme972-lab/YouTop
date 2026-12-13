@@ -1,0 +1,211 @@
+{
+ "id": "medcos-q0146",
+ "topic": "Silent ischaemia",
+ "source": "MedCosmos · Q146",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. A forty-two-year-old without symptoms has a positive exercise test for ischaemia. Which statements are true?",
+   "text": "**Silent ischaemia:** which are true?"
+  },
+  {
+   "type": "answer",
+   "say": "The answers are {reveal}B, C and D. {state}It can lead to heart failure, typical angina is relieved by rest, and breathlessness can be an angina equivalent.",
+   "options": [
+    "Rare: under 5% are silent",
+    "Can progress to heart failure",
+    "Typical angina: relieved by rest",
+    "Exertional dyspnoea: an angina equivalent"
+   ],
+   "correct": [
+    1,
+    2,
+    3
+   ],
+   "statement": "**B, C, D.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "No pain, still damage",
+   "say": "{s}Silent ischaemia is common: the test is positive, but there is no pain. {f}Over years, repeated ischaemia can scar and dilate the ventricle, and the patient can reach heart failure from an ischaemic cardiomyopathy.",
+   "svg": "<svg viewBox=\"100 40 1240 960\" xmlns=\"http://www.w3.org/2000/svg\">\n  <path id=\"law\" class=\"wall\" d=\"M262 300 L262 164 C262 54 638 54 638 164 L638 300 Z\"/><path id=\"la\" class=\"cavity\" d=\"M300 300 L300 170 C300 96 600 96 600 170 L600 300 Z\"/>\n  <path id=\"lw\" class=\"muscle\" d=\"M250 300 C250 560 350 780 450 824 C550 780 650 560 650 300 Z\"/><path id=\"lc\" class=\"cavity\" d=\"M300 300 C300 520 380 720 450 762 C520 720 600 520 600 300 Z\"/>\n  <g id=\"pa\"><path class=\"muscle-dark\" d=\"M346 690 L360 596 L386 600 L392 706 Z\"/></g><g id=\"pp\"><path class=\"muscle-dark\" d=\"M554 690 L540 596 L514 600 L508 706 Z\"/></g>\n  <path id=\"ca\" class=\"chord\" d=\"M454 332 L372 600\"/><path id=\"cp\" class=\"chord\" d=\"M446 332 L528 600\"/>\n  <path id=\"ant\" class=\"leaflet\" d=\"M300 300 L454 332\"/><path id=\"post\" class=\"leaflet\" d=\"M600 300 L446 332\"/>\n\n  <g id=\"l-s\"><text class=\"hl\" x=\"760\" y=\"220\" text-anchor=\"start\">silent ischaemia: a positive</text><text class=\"hl\" x=\"760\" y=\"256\" text-anchor=\"start\">test, but no pain</text></g>\n  <g id=\"l-f\"><text class=\"bad\" x=\"760\" y=\"520\" text-anchor=\"start\">years of it can scar and</text><text class=\"bad\" x=\"760\" y=\"556\" text-anchor=\"start\">dilate the ventricle:</text><text class=\"bad\" x=\"760\" y=\"592\" text-anchor=\"start\">ischaemic cardiomyopathy</text></g>\n</svg>\n",
+   "hidden": [
+    "#l-s",
+    "#l-f"
+   ],
+   "steps": [
+    {
+     "cue": "s",
+     "do": "show",
+     "target": "#l-s",
+     "at": 0.2,
+     "note": "Silent ischaemia is common."
+    },
+    {
+     "do": "pulse",
+     "target": "#lc",
+     "at": 0.6,
+     "times": 2,
+     "scale": 1.02
+    },
+    {
+     "cue": "f",
+     "do": "to",
+     "target": "#lw",
+     "dur": 1.8,
+     "ease": "power2.inOut",
+     "note": "Ischaemic cardiomyopathy.",
+     "to": {
+      "attr": {
+       "d": "M176 300 C160 596 318 800 450 810 C582 800 740 596 724 300 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#lc",
+     "dur": 1.8,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M208 300 C196 566 330 766 450 774 C570 766 704 566 692 300 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#la",
+     "dur": 1.8,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M208 300 L250 170 C270 96 630 96 650 170 L692 300 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#law",
+     "dur": 1.8,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M170 300 L212 164 C240 54 660 54 688 164 L730 300 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#ant",
+     "dur": 1.8,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M208 300 L398 404"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#post",
+     "dur": 1.8,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M692 300 L502 404"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#ca",
+     "dur": 1.8,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M398 404 L302 620"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#cp",
+     "dur": 1.8,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M502 404 L598 620"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#pa",
+     "dur": 1.8,
+     "ease": "power2.inOut",
+     "to": {
+      "x": -70,
+      "y": 20
+     }
+    },
+    {
+     "do": "to",
+     "target": "#pp",
+     "dur": 1.8,
+     "ease": "power2.inOut",
+     "to": {
+      "x": 70,
+      "y": 20
+     }
+    },
+    {
+     "cue": "f",
+     "do": "show",
+     "target": "#l-f",
+     "at": 0.8
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "say": "{r}Typical angina is relieved promptly by rest or relaxation. {d}And breathlessness on exertion can be an angina equivalent, without chest pain. {a}Silent coronary disease is common, not rare.",
+   "title": "How angina shows",
+   "items": [
+    {
+     "cue": "r",
+     "text": "Relieved by rest",
+     "sub": "typical angina",
+     "tone": "good"
+    },
+    {
+     "cue": "d",
+     "text": "Exertional dyspnoea",
+     "sub": "an angina equivalent",
+     "tone": "good"
+    },
+    {
+     "cue": "a",
+     "text": "Silent CAD rare?",
+     "sub": "no: common",
+     "tone": "bad"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}No pain does not mean no disease. {answer}B, C and D.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Silent ischaemia: **common,** can cause failure"
+    }
+   ],
+   "answer": "B, C, D"
+  }
+ ],
+ "look": "plate"
+}
