@@ -1,0 +1,196 @@
+{
+ "id": "medcos-q0001",
+ "topic": "Open or closed massage",
+ "source": "MedCosmos · Q1",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which statement about cardiopulmonary resuscitation is not true?",
+   "text": "Which is **not true** of **CPR?**"
+  },
+  {
+   "type": "answer",
+   "say": "The answer is {reveal}A. {state}Closed-chest massage is not as effective as open-chest massage.",
+   "options": [
+    "Closed chest massage is as effective as open",
+    "Out-of-hospital success may reach 30-60%",
+    "Sudden death: most often ischaemic heart disease",
+    "Standard massage gives < 15% of normal flow"
+   ],
+   "correct": 0,
+   "statement": "Closed massage is **not** as effective."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Squeeze from outside, or inside",
+   "say": "{c}Closed-chest compression presses the sternum down, squeezing the heart against the spine. It is weak: less than fifteen percent of normal coronary and brain flow. {o}Open-chest massage squeezes the heart directly by hand, and gives far more flow and pressure.",
+   "svg": "<svg viewBox=\"60 100 1200 760\" xmlns=\"http://www.w3.org/2000/svg\">\n  <ellipse cx=\"500\" cy=\"470\" rx=\"400\" ry=\"290\" fill=\"#F4E1D2\" stroke=\"#C08A7F\" stroke-width=\"5\"/>\n  <g id=\"lgl\"><defs><radialGradient id=\"s3k1\" cx=\"0.3\" cy=\"0.25\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#F1CEC6\"/><stop offset=\".5\" stop-color=\"#DFAEA4\"/><stop offset=\"1\" stop-color=\"#C08A7F\"/></radialGradient></defs><path class=\"body\" d=\"M150 470 C150 330 250 260 360 300 C400 380 400 560 360 640 C250 680 150 610 150 470 Z\" fill=\"url(#s3k1)\" stroke=\"#96584E\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/></g>\n  <g id=\"lgr\"><defs><radialGradient id=\"s3k2\" cx=\"0.3\" cy=\"0.25\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#F1CEC6\"/><stop offset=\".5\" stop-color=\"#DFAEA4\"/><stop offset=\"1\" stop-color=\"#C08A7F\"/></radialGradient></defs><path class=\"body\" d=\"M850 470 C850 330 750 260 640 300 C600 380 600 560 640 640 C750 680 850 610 850 470 Z\" fill=\"url(#s3k2)\" stroke=\"#96584E\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/></g>\n  <circle cx=\"500\" cy=\"700\" r=\"52\" fill=\"#EDE6D6\" stroke=\"#A8935F\" stroke-width=\"5\"/>\n  <g id=\"hrt\"><g id=\"hb\"><defs><radialGradient id=\"s3k3\" cx=\"0.3\" cy=\"0.25\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#F4C6BA\"/><stop offset=\".5\" stop-color=\"#E7A193\"/><stop offset=\"1\" stop-color=\"#C97868\"/></radialGradient></defs><path class=\"body\" d=\"M430 400 C470 360 560 370 600 420 C640 470 620 560 560 590 C510 612 450 590 420 540 C396 500 400 440 430 400 Z\" fill=\"url(#s3k3)\" stroke=\"#A9574A\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/></g></g>\n  <rect id=\"stern\" x=\"440\" y=\"196\" width=\"120\" height=\"40\" rx=\"14\" fill=\"#EDE6D6\" stroke=\"#A8935F\" stroke-width=\"5\"/>\n  <g id=\"hands\"><ellipse id=\"hl\" cx=\"360\" cy=\"490\" rx=\"44\" ry=\"80\" fill=\"#E9B89C\" stroke=\"#A9574A\" stroke-width=\"4\"/><ellipse id=\"hr\" cx=\"670\" cy=\"490\" rx=\"44\" ry=\"80\" fill=\"#E9B89C\" stroke=\"#A9574A\" stroke-width=\"4\"/></g>\n  <rect x=\"980\" y=\"240\" width=\"110\" height=\"440\" rx=\"10\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"3\"/><rect id=\"flf\" x=\"986\" y=\"665\" width=\"98\" height=\"9\" rx=\"6\" fill=\"#C0392B\"/><text class=\"s\" x=\"1035.0\" y=\"714\" text-anchor=\"middle\">coronary + brain flow</text>\n  <text id=\"t15\" x=\"1035\" y=\"226\" text-anchor=\"middle\" style=\"font-size:32px;font-weight:700;fill:#C0392B\">&lt; 15%</text>\n  <g id=\"l-c\"><text class=\"bad\" x=\"120\" y=\"860\" text-anchor=\"start\">closed chest: the sternum squeezes the heart against the spine</text></g>\n  <g id=\"l-o\"><text class=\"good\" x=\"120\" y=\"860\" text-anchor=\"start\">open chest: a hand squeezes the heart itself</text></g>\n</svg>\n",
+   "hidden": [
+    "#hands",
+    "#t15",
+    "#l-c",
+    "#l-o"
+   ],
+   "steps": [
+    {
+     "cue": "c",
+     "do": "show",
+     "target": "#l-c",
+     "note": "Closed-chest compression: < 15% of normal coronary and cerebral flow."
+    },
+    {
+     "do": "to",
+     "target": "#stern",
+     "at": 0.2,
+     "dur": 0.35,
+     "repeat": 7,
+     "yoyo": true,
+     "to": {
+      "y": 90
+     }
+    },
+    {
+     "do": "to",
+     "target": "#hrt",
+     "at": 0.2,
+     "dur": 0.35,
+     "repeat": 7,
+     "yoyo": true,
+     "to": {
+      "scale": 0.92,
+      "svgOrigin": "510 600"
+     }
+    },
+    {
+     "do": "to",
+     "target": "#flf",
+     "at": 0.6,
+     "dur": 1.0,
+     "to": {
+      "attr": {
+       "y": 610,
+       "height": 64
+      }
+     }
+    },
+    {
+     "do": "show",
+     "target": "#t15",
+     "at": 1.4
+    },
+    {
+     "cue": "o",
+     "do": "hide",
+     "target": "#stern",
+     "dur": 0.4
+    },
+    {
+     "do": "hide",
+     "target": "#l-c",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#l-o",
+     "at": 0.3,
+     "note": "Open-chest massage: far more flow and pressure."
+    },
+    {
+     "do": "show",
+     "target": "#hands",
+     "at": 0.4,
+     "dur": 0.4
+    },
+    {
+     "do": "to",
+     "target": "#hl",
+     "at": 0.8,
+     "dur": 0.35,
+     "repeat": 7,
+     "yoyo": true,
+     "to": {
+      "x": 40
+     }
+    },
+    {
+     "do": "to",
+     "target": "#hr",
+     "at": 0.8,
+     "dur": 0.35,
+     "repeat": 7,
+     "yoyo": true,
+     "to": {
+      "x": -40
+     }
+    },
+    {
+     "do": "to",
+     "target": "#hrt",
+     "at": 0.8,
+     "dur": 0.35,
+     "repeat": 7,
+     "yoyo": true,
+     "to": {
+      "scale": 0.85,
+      "svgOrigin": "510 490"
+     }
+    },
+    {
+     "do": "hide",
+     "target": "#t15",
+     "at": 1.0,
+     "dur": 0.3
+    },
+    {
+     "do": "to",
+     "target": "#flf",
+     "at": 1.0,
+     "dur": 1.4,
+     "to": {
+      "attr": {
+       "y": 417,
+       "height": 257
+      }
+     }
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "say": "{c}Sudden death is most often from ischaemic heart disease. {b}In the best conditions, a witnessed collapse with early defibrillation, out-of-hospital resuscitation may succeed in thirty to sixty percent. {d}Open massage is used today mainly after heart surgery or chest trauma.",
+   "title": "The true statements",
+   "items": [
+    {
+     "cue": "c",
+     "text": "Sudden death: **ischaemic heart disease**",
+     "tone": "good"
+    },
+    {
+     "cue": "b",
+     "text": "Out of hospital: up to **30-60%**",
+     "tone": "good"
+    },
+    {
+     "cue": "d",
+     "text": "Open massage now: **after cardiac surgery, chest trauma**"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Closed compression gives less than fifteen percent of normal flow. {answer}So it is not as effective as open massage.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Closed: **< 15%** of normal flow"
+    }
+   ],
+   "answer": "A · Closed is **not** as effective"
+  }
+ ],
+ "look": "plate"
+}

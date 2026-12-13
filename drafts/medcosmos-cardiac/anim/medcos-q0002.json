@@ -1,0 +1,159 @@
+{
+ "id": "medcos-q0002",
+ "topic": "Basic life support",
+ "source": "MedCosmos · Q2",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. In basic life support outside hospital, which manoeuvre is generally not performed early, before chest compression?",
+   "text": "Basic life support outside hospital: which is **not** done before compressions?"
+  },
+  {
+   "type": "answer",
+   "say": "The answer is {reveal}C. {state}Electrical cardioversion.",
+   "options": [
+    "Call for help",
+    "Obtain airway",
+    "Electrical cardioversion",
+    "Ventilation"
+   ],
+   "correct": 2,
+   "statement": "**Cardioversion** is not an early step."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Steps with bare hands",
+   "say": "{a}Basic life support starts with steps that need no equipment, done in a fixed order. Check that the victim does not respond, and call for help, so a defibrillator is on its way. {b}Open the airway, {c}give breaths, {d}then compress the chest without stopping. {e}A shock needs a defibrillator and a shockable rhythm, so it is not an early step.",
+   "svg": "<svg viewBox=\"60 140 1160 760\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect x=\"120\" y=\"560\" width=\"760\" height=\"22\" rx=\"10\" fill=\"#DDD8CF\"/>\n  <g transform=\"rotate(-90 600 500)\"><g id=\"pt\"><g transform=\"translate(600 600) scale(2.039)\"><path d=\"M-13 -92 L-17 -8 M13 -92 L19 -8\" stroke=\"#2A2F3A\" stroke-width=\"26\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-13 -92 L-17 -8 M13 -92 L19 -8\" stroke=\"#4A5266\" stroke-width=\"20\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-32 -4 L-10 -4 M12 -4 L36 -4\" stroke=\"#25282D\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M-34 -148 L-44 -92 M34 -148 L46 -96\" stroke=\"#3F4D94\" stroke-width=\"20\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-34 -148 L-44 -92 M34 -148 L46 -96\" stroke=\"#7F92D6\" stroke-width=\"14\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-32 -152 C-32 -170 32 -170 32 -152 L27 -84 C27 -74 -27 -74 -27 -84 Z\" fill=\"#7F92D6\" stroke=\"#3F4D94\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><path d=\"M-20 -156 C-22 -130 -20 -104 -16 -86\" fill=\"none\" stroke=\"#AEBBEC\" stroke-width=\"8\" stroke-linecap=\"round\" opacity=\".8\"/><circle cx=\"0\" cy=\"-186\" r=\"23\" fill=\"#EBC9A8\" stroke=\"#A8805A\" stroke-width=\"3.5\"/><circle cx=\"-7\" cy=\"-193\" r=\"7\" fill=\"#fff\" opacity=\".4\"/></g></g></g>\n  <g id=\"ph\"><rect x=\"150\" y=\"250\" width=\"70\" height=\"120\" rx=\"14\" fill=\"#4E545B\"/><rect x=\"160\" y=\"266\" width=\"50\" height=\"80\" rx=\"6\" fill=\"#AEC8EC\"/><text x=\"240\" y=\"300\" style=\"font-size:30px;font-weight:700;fill:#2D6CB0\">help!</text></g>\n  <g id=\"tilt\"><path d=\"M330 400 C290 360 240 360 210 400\" fill=\"none\" stroke=\"#2D6CB0\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M200 384 L206 414 L232 400 Z\" fill=\"#2D6CB0\"/></g>\n  <path id=\"br\" d=\"M120 470 C160 470 200 478 236 486\" fill=\"none\" stroke=\"none\"/>\n  <g id=\"hn\"><ellipse cx=\"440\" cy=\"440\" rx=\"54\" ry=\"26\" fill=\"#E9B89C\" stroke=\"#A9574A\" stroke-width=\"4\"/><ellipse cx=\"440\" cy=\"414\" rx=\"54\" ry=\"26\" fill=\"#E9B89C\" stroke=\"#A9574A\" stroke-width=\"4\"/><path d=\"M440 388 L440 300\" stroke=\"#E9B89C\" stroke-width=\"40\" stroke-linecap=\"round\"/></g>\n  <g id=\"n1\"><circle cx=\"120\" cy=\"220\" r=\"30\" fill=\"#2D6CB0\"/><text x=\"120\" y=\"232\" text-anchor=\"middle\" style=\"font-size:34px;font-weight:700;fill:#FBF9F4\">1</text></g><g id=\"n2\"><circle cx=\"300\" cy=\"330\" r=\"30\" fill=\"#2D6CB0\"/><text x=\"300\" y=\"342\" text-anchor=\"middle\" style=\"font-size:34px;font-weight:700;fill:#FBF9F4\">2</text></g><g id=\"n3\"><circle cx=\"110\" cy=\"420\" r=\"30\" fill=\"#2D6CB0\"/><text x=\"110\" y=\"432\" text-anchor=\"middle\" style=\"font-size:34px;font-weight:700;fill:#FBF9F4\">3</text></g><g id=\"n4\"><circle cx=\"520\" cy=\"300\" r=\"30\" fill=\"#2F7D5B\"/><text x=\"520\" y=\"312\" text-anchor=\"middle\" style=\"font-size:34px;font-weight:700;fill:#FBF9F4\">4</text></g>\n  <g id=\"aed\"><rect x=\"940\" y=\"330\" width=\"170\" height=\"190\" rx=\"22\" fill=\"#E6B94F\" stroke=\"#7A6520\" stroke-width=\"5\"/><path d=\"M1025 360 L995 430 L1030 430 L1005 490\" fill=\"none\" stroke=\"#C0392B\" stroke-width=\"10\" stroke-linejoin=\"round\"/>\n    <path d=\"M940 470 C780 540 560 540 470 480\" fill=\"none\" stroke=\"#4E545B\" stroke-width=\"5\"/>\n    <text class=\"s\" x=\"1025\" y=\"560\" text-anchor=\"middle\">a shock: only</text><text class=\"s\" x=\"1025\" y=\"596\" text-anchor=\"middle\">with a machine</text></g>\n  <path id=\"vf\" d=\"M940 700 q15.0 20 30.0 3 q15.0 47 30.0 5 q15.0 38 30.0 5 q15.0 -75 30.0 -0 q15.0 71 30.0 2 q15.0 64 30.0 -5\" fill=\"none\" stroke=\"#C0392B\" stroke-width=\"5\"/>\n  <text id=\"t-v\" class=\"s\" x=\"1030\" y=\"770\" text-anchor=\"middle\">and a shockable rhythm</text>\n</svg>\n",
+   "hidden": [
+    "#ph",
+    "#tilt",
+    "#hn",
+    "#n1",
+    "#n2",
+    "#n3",
+    "#n4",
+    "#aed",
+    "#t-v"
+   ],
+   "steps": [
+    {
+     "cue": "a",
+     "do": "show",
+     "target": "#ph",
+     "pop": true,
+     "note": "No equipment: unresponsive? call for help."
+    },
+    {
+     "do": "show",
+     "target": "#n1",
+     "at": 0.3,
+     "pop": true
+    },
+    {
+     "cue": "b",
+     "do": "show",
+     "target": "#tilt",
+     "dur": 0.5,
+     "note": "Airway: head tilt."
+    },
+    {
+     "do": "show",
+     "target": "#n2",
+     "at": 0.3,
+     "pop": true
+    },
+    {
+     "cue": "c",
+     "do": "flow",
+     "path": "#br",
+     "count": 4,
+     "dur": 1.0,
+     "color": "#AEC8EC",
+     "r": 12,
+     "note": "Breathing (the book's A-B-C order)."
+    },
+    {
+     "do": "show",
+     "target": "#n3",
+     "at": 0.3,
+     "pop": true
+    },
+    {
+     "cue": "d",
+     "do": "show",
+     "target": "#hn",
+     "dur": 0.4,
+     "note": "Compressions, uninterrupted."
+    },
+    {
+     "do": "to",
+     "target": "#hn",
+     "at": 0.4,
+     "dur": 0.3,
+     "repeat": 9,
+     "yoyo": true,
+     "to": {
+      "y": 24
+     }
+    },
+    {
+     "do": "show",
+     "target": "#n4",
+     "at": 0.3,
+     "pop": true
+    },
+    {
+     "cue": "e",
+     "do": "show",
+     "target": "#aed",
+     "pop": true,
+     "note": "Defibrillation needs a machine and a shockable rhythm."
+    },
+    {
+     "do": "draw",
+     "target": "#vf",
+     "at": 0.6,
+     "dur": 1.0
+    },
+    {
+     "do": "show",
+     "target": "#t-v",
+     "at": 1.2
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "say": "{a}Current guidelines start compressions even earlier, before airway and breathing: C A B. {b}And they give a shock as soon as a defibrillator arrives.",
+   "title": "Today's order",
+   "items": [
+    {
+     "cue": "a",
+     "text": "Now **C-A-B:** compressions first",
+     "tone": "hl"
+    },
+    {
+     "cue": "b",
+     "text": "Shock **as soon as** the defibrillator arrives"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}The first steps need only hands. {answer}Electrical cardioversion is not one of them.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Call, airway, breaths, **compressions**"
+    }
+   ],
+   "answer": "C · **Cardioversion** is not early"
+  }
+ ],
+ "look": "plate"
+}
