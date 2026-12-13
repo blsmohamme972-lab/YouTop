@@ -1,0 +1,160 @@
+{
+ "id": "jh-q0133",
+ "topic": "Results of coronary bypass",
+ "source": "Johns Hopkins · Q27.3",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which of the following is true regarding the results of coronary artery bypass?",
+   "text": "Which is true regarding the **results** of coronary artery bypass?"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}A. {state}Average 10 year survival is about 75 percent.",
+   "options": [
+    "Average 10-year survival is about 75 percent",
+    "The third rising phase of hazard of death is not affected by IMA grafting",
+    "Cardiopulmonary bypass time is not a procedural risk factor for death",
+    "Risk of death is strongly increased by increasing number of stenosed vessels",
+    "CABG should ideally be performed within one week of acute MI"
+   ],
+   "correct": 0,
+   "statement": "About **75%** are alive **10 years** after coronary bypass."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Survival after bypass",
+   "say": "{c}Follow a large group of patients after coronary bypass. Survival falls slowly at first, then faster. {m}Ten years after the operation, {n}about 75 percent are still alive.",
+   "svg": "<svg viewBox=\"0 60 1000 860\" xmlns=\"http://www.w3.org/2000/svg\">\n  <defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><path class=\"axis\" d=\"M140 180 L140 760 L920 760\"/><text class=\"s\" x=\"140\" y=\"800\" text-anchor=\"middle\">0</text><text class=\"s\" x=\"330\" y=\"800\" text-anchor=\"middle\">5</text><text class=\"s\" x=\"520\" y=\"800\" text-anchor=\"middle\">10</text><text class=\"s\" x=\"710\" y=\"800\" text-anchor=\"middle\">15</text><text class=\"s\" x=\"900\" y=\"800\" text-anchor=\"middle\">20</text>\n  <text class=\"s\" x=\"156\" y=\"170\">survival</text><text class=\"s\" x=\"920\" y=\"840\" text-anchor=\"end\">years after coronary bypass</text><text class=\"s\" x=\"126\" y=\"208\" text-anchor=\"end\">100%</text>\n  <path id=\"sv\" class=\"curve\" style=\"stroke-width:9\" d=\"M140 200 C200 214 300 240 330 256 C420 290 480 320 520 340 C640 400 780 480 900 536\"/>\n  <g id=\"mk\"><path class=\"guide\" d=\"M520 760 L520 340 L140 340\"/><circle cx=\"520\" cy=\"340\" r=\"17\" fill=\"#E8472A\" stroke=\"#8E2B1A\" stroke-width=\"4\"/></g>\n  <g id=\"big\"><text x=\"560\" y=\"300\" style=\"font-size:96px;font-weight:700;fill:#C4412A\">75%</text><text class=\"s\" x=\"566\" y=\"336\" > </text></g>\n  <g id=\"l-t\"><text x=\"560\" y=\"150\" text-anchor=\"start\">alive at 10 years</text></g>\n</svg>\n",
+   "hidden": [
+    "#mk",
+    "#big",
+    "#l-t"
+   ],
+   "steps": [
+    {
+     "cue": "c",
+     "do": "draw",
+     "target": "#sv",
+     "dur": 3.0,
+     "note": "Survival after coronary artery bypass grafting."
+    },
+    {
+     "cue": "m",
+     "do": "show",
+     "target": "#mk",
+     "note": "Ten years after the operation."
+    },
+    {
+     "cue": "n",
+     "do": "show",
+     "target": "#big",
+     "pop": true,
+     "note": "Average 10-year survival is about 75 percent."
+    },
+    {
+     "do": "show",
+     "target": "#l-t",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "type": "draw",
+   "title": "Three phases of risk",
+   "say": "{e}The hazard of death has three phases. It is high early after the operation and falls quickly. {k}Then it stays low and constant. {l}Years later it rises again, as grafts and native vessels fail. {i}An internal mammary artery graft lowers that late rise.",
+   "svg": "<svg viewBox=\"0 60 1000 860\" xmlns=\"http://www.w3.org/2000/svg\">\n  <defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><path class=\"axis\" d=\"M140 180 L140 760 L920 760\"/>\n  <text class=\"s\" x=\"156\" y=\"170\">hazard of death</text><text class=\"s\" x=\"920\" y=\"806\" text-anchor=\"end\">time after operation</text>\n  <path id=\"hz\" class=\"curve\" style=\"stroke-width:9\" d=\"M140 300 C170 560 220 660 300 680 L520 690 C640 690 780 560 900 380\"/>\n  <g id=\"l-1\"><text class=\"s\" x=\"200\" y=\"300\" text-anchor=\"start\">1. early:</text><text class=\"s\" x=\"200\" y=\"330\" text-anchor=\"start\">high, falling</text></g><g id=\"l-2\"><text class=\"s\" x=\"330\" y=\"640\" text-anchor=\"start\">2. low, constant</text></g><g id=\"l-3\"><text class=\"bad s\" x=\"640\" y=\"380\" text-anchor=\"start\">3. late:</text><text class=\"bad s\" x=\"640\" y=\"410\" text-anchor=\"start\">rising again</text></g>\n  <g id=\"l-i\"><path class=\"lead\" d=\"M700 690 L800 632\"/><circle class=\"dot\" cx=\"800\" cy=\"632\" r=\"6\"/><text class=\"good\" x=\"560\" y=\"700\" text-anchor=\"start\">with an IMA graft</text></g>\n</svg>\n",
+   "hidden": [
+    "#l-1",
+    "#l-2",
+    "#l-3",
+    "#l-i"
+   ],
+   "steps": [
+    {
+     "cue": "e",
+     "do": "draw",
+     "target": "#hz",
+     "dur": 3.4,
+     "note": "The hazard of death after bypass has three phases."
+    },
+    {
+     "do": "show",
+     "target": "#l-1",
+     "at": 0.4
+    },
+    {
+     "cue": "k",
+     "do": "show",
+     "target": "#l-2",
+     "note": "A low, constant phase follows the early risk."
+    },
+    {
+     "cue": "l",
+     "do": "show",
+     "target": "#l-3",
+     "note": "A third, late rising phase."
+    },
+    {
+     "cue": "i",
+     "do": "to",
+     "target": "#hz",
+     "dur": 1.4,
+     "note": "Internal mammary artery grafting reduces the late phase of hazard.",
+     "to": {
+      "attr": {
+       "d": "M140 300 C170 560 220 660 300 680 L520 690 C640 692 780 650 900 580"
+      }
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-i",
+     "at": 0.8
+    },
+    {
+     "do": "hide",
+     "target": "#l-3",
+     "dur": 0.3
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{c}A long bypass time is a procedural risk factor for death. {d}The number of stenosed vessels affects the risk only weakly. {e}And operating within days of an acute infarction raises the risk.",
+   "items": [
+    {
+     "cue": "c",
+     "option": 2,
+     "why": "Long bypass time **is** a risk factor"
+    },
+    {
+     "cue": "d",
+     "option": 3,
+     "why": "Only a **weak** effect"
+    },
+    {
+     "cue": "e",
+     "option": 4,
+     "why": "Early after MI: **higher** risk"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}The hazard is early, then constant, then rising late, and the mammary artery lowers the late rise. {answer}Ten year survival is about 75 percent.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "**IMA graft** lowers the late hazard"
+    }
+   ],
+   "answer": "A · 10-year survival about **75%**"
+  }
+ ],
+ "look": "plate"
+}

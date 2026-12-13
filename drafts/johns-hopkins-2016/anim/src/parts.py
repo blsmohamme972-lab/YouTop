@@ -153,3 +153,12 @@ def flows():
 def badge(ident, x, y, text, fill="#2F7D5B", w=None):
     w = w or 34 + 16 * len(text)
     return f'<g id="{ident}"><rect x="{x}" y="{y}" width="{w}" height="46" rx="23" fill="{fill}"/><text x="{x + w / 2}" y="{y + 32}" text-anchor="middle" style="fill:#FBF9F4;font-size:26px;font-weight:600">{text}</text></g>'
+
+def af(x0, y, w, n, h=70, seed=3):
+    """Atrial fibrillation: no P waves, a wavy baseline, narrow complexes at irregular intervals."""
+    rnd = random.Random(seed); gaps = [rnd.uniform(.55, 1.6) for _ in range(n)]; k = w / sum(gaps); d = f"M{x0} {y}"
+    for g in gaps:
+        L = g * k - 14; m = max(2, int(L / 9))
+        for i in range(m): d += f" q{L / m / 2:.1f} {(-1) ** i * h * .1:.0f} {L / m:.1f} 0"
+        d += f" l3 {h * .12:.0f} l4 {-h * 1.1:.0f} l4 {h * 1.2:.0f} l3 {-h * .22:.0f}"
+    return d

@@ -1,0 +1,175 @@
+{
+ "id": "jh-q0131",
+ "topic": "Coronary anatomy",
+ "source": "Johns Hopkins · Q27.1",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which of the following is true regarding coronary artery anatomy?",
+   "text": "Which is true regarding **coronary artery anatomy?**"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}E. {state}Congenital aortic stenosis has a higher incidence of left coronary dominance.",
+   "options": [
+    "Ninety percent of people have a right dominant coronary system",
+    "The coronary ostia are rarely located outside their respective sinuses",
+    "The most frequent anomaly is origin from the noncoronary sinus",
+    "An aberrant circumflex is typically large and supplies most of the inferior wall",
+    "Congenital aortic stenosis has a higher incidence of left coronary dominance"
+   ],
+   "correct": 4,
+   "statement": "**Congenital aortic stenosis:** more often **left dominant.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Who gives the posterior descending artery",
+   "say": "Look at the heart from above. {r}Dominance is decided at the back: the dominant artery is the one that gives the posterior descending artery. In most people, that is the right coronary artery. {l}In left dominance, the right coronary is short, and the circumflex runs round to supply it instead. {v}That left dominant pattern is found more often with congenital aortic stenosis, as with a bicuspid valve.",
+   "svg": "<svg viewBox=\"0 60 1000 880\" xmlns=\"http://www.w3.org/2000/svg\">\n  <defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><ellipse cx=\"500\" cy=\"880\" rx=\"320\" ry=\"26\" fill=\"#25282D\" opacity=\".16\" filter=\"url(#soft)\"/><ellipse cx=\"500\" cy=\"520\" rx=\"330\" ry=\"300\" fill=\"#F4C6BA\" stroke=\"#A9574A\" stroke-width=\"4\" opacity=\".55\"/>\n  <path d=\"M500 230 L500 820\" stroke=\"#A9574A\" stroke-width=\"3\" stroke-dasharray=\"4 12\" opacity=\".6\"/>\n  <g id=\"pda\"><path d=\"M500 750 L500 868\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"24\"/><mask id=\"s3k1\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M500 750 L500 868\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"18\"/></mask><g mask=\"url(#s3k1)\"><path class=\"dk\" d=\"M500 750 L500 868\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"18\"/><path class=\"body\" d=\"M500 750 L500 868\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"14.4\" transform=\"translate(-1.3 -1.4)\"/><path class=\"hi\" d=\"M500 750 L500 868\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"5.4\" transform=\"translate(-2.7 -3.1)\" opacity=\".85\"/></g></g>\n  <g id=\"rca\"><path d=\"M470 322 C330 280 180 360 180 500 C180 640 330 750 500 750\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"28\"/><mask id=\"s3k2\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M470 322 C330 280 180 360 180 500 C180 640 330 750 500 750\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"22\"/></mask><g mask=\"url(#s3k2)\"><path class=\"dk\" d=\"M470 322 C330 280 180 360 180 500 C180 640 330 750 500 750\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"22\"/><path class=\"body\" d=\"M470 322 C330 280 180 360 180 500 C180 640 330 750 500 750\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"17.6\" transform=\"translate(-1.5 -1.8)\"/><path class=\"hi\" d=\"M470 322 C330 280 180 360 180 500 C180 640 330 750 500 750\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"6.6\" transform=\"translate(-3.3 -3.7)\" opacity=\".85\"/></g></g><g id=\"lm\"><path d=\"M613 471 L690 470\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"32\"/><mask id=\"s3k3\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M613 471 L690 470\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"26\"/></mask><g mask=\"url(#s3k3)\"><path class=\"dk\" d=\"M613 471 L690 470\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"26\"/><path class=\"body\" d=\"M613 471 L690 470\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"20.8\" transform=\"translate(-1.8 -2.1)\"/><path class=\"hi\" d=\"M613 471 L690 470\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"7.8\" transform=\"translate(-3.9 -4.4)\" opacity=\".85\"/></g></g><g id=\"lad\"><path d=\"M690 470 C750 400 740 260 660 150\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"28\"/><mask id=\"s3k4\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M690 470 C750 400 740 260 660 150\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"22\"/></mask><g mask=\"url(#s3k4)\"><path class=\"dk\" d=\"M690 470 C750 400 740 260 660 150\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"22\"/><path class=\"body\" d=\"M690 470 C750 400 740 260 660 150\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"17.6\" transform=\"translate(-1.5 -1.8)\"/><path class=\"hi\" d=\"M690 470 C750 400 740 260 660 150\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"6.6\" transform=\"translate(-3.3 -3.7)\" opacity=\".85\"/></g></g><g id=\"cx\"><path d=\"M690 470 C780 480 820 540 810 620\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"28\"/><mask id=\"s3k5\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M690 470 C780 480 820 540 810 620\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"22\"/></mask><g mask=\"url(#s3k5)\"><path class=\"dk\" d=\"M690 470 C780 480 820 540 810 620\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"22\"/><path class=\"body\" d=\"M690 470 C780 480 820 540 810 620\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"17.6\" transform=\"translate(-1.5 -1.8)\"/><path class=\"hi\" d=\"M690 470 C780 480 820 540 810 620\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"6.6\" transform=\"translate(-3.3 -3.7)\" opacity=\".85\"/></g></g>\n  <g id=\"rt\"><path d=\"M413 380 A89 89 0 0 1 587 380 A89 89 0 0 1 500 531 A89 89 0 0 1 413 380 Z\" fill=\"#F1E6CB\" stroke=\"#8C2B21\" stroke-width=\"31\" stroke-linejoin=\"round\"/><path d=\"M413 380 A89 89 0 0 1 587 380 A89 89 0 0 1 500 531 A89 89 0 0 1 413 380 Z\" fill=\"#F1E6CB\" stroke=\"#D9584A\" stroke-width=\"24\" stroke-linejoin=\"round\"/><path d=\"M413 380 A89 89 0 0 1 587 380 A89 89 0 0 1 500 531 A89 89 0 0 1 413 380 Z\" fill=\"#F1E6CB\" stroke=\"#F08A7B\" stroke-width=\"6.7\" stroke-linejoin=\"round\" transform=\"translate(-3.8 -2.4)\"/></g><g id=\"rtc\"><path d=\"M500 430 Q453 416 417 382 M500 430 Q536 396 583 382 M500 430 Q512 478 500 526 \" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M500 430 Q453 416 417 382 M500 430 Q536 396 583 382 M500 430 Q512 478 500 526 \" fill=\"none\" stroke=\"#C9B67E\" stroke-width=\"2\"/><circle cx=\"500\" cy=\"430\" r=\"9\" fill=\"#C9B67E\" stroke=\"#8C7A46\" stroke-width=\"3\"/></g>\n  <text class=\"mono\" x=\"500\" y=\"110\" text-anchor=\"middle\">FRONT</text><text class=\"mono\" x=\"500\" y=\"930\" text-anchor=\"middle\">BACK</text>\n  <g id=\"l-pda\"><text class=\"s\" x=\"560\" y=\"850\" text-anchor=\"start\">posterior descending artery</text></g>\n  <g id=\"l-r\"><path class=\"lead\" d=\"M120 230 L184 470\"/><circle class=\"dot\" cx=\"184\" cy=\"470\" r=\"6\"/><text x=\"40\" y=\"180\" text-anchor=\"start\">Right dominant:</text><text x=\"40\" y=\"216\" text-anchor=\"start\">the usual pattern</text></g>\n  <g id=\"l-l\"><text class=\"hl s\" x=\"560\" y=\"620\" text-anchor=\"start\">Left dominant:</text><text class=\"hl s\" x=\"560\" y=\"650\" text-anchor=\"start\">from the circumflex</text></g>\n  <g id=\"l-v\"><path class=\"lead\" d=\"M150 230 L470 420\"/><circle class=\"dot\" cx=\"470\" cy=\"420\" r=\"6\"/><text class=\"bad\" x=\"40\" y=\"180\" text-anchor=\"start\">Congenital aortic</text><text class=\"bad\" x=\"40\" y=\"216\" text-anchor=\"start\">stenosis</text></g>\n  <text class=\"s\" x=\"120\" y=\"700\" text-anchor=\"middle\">RCA</text><text class=\"s\" x=\"770\" y=\"250\" text-anchor=\"middle\">LAD</text><text class=\"s\" x=\"880\" y=\"560\" text-anchor=\"middle\">circumflex</text>\n</svg>\n",
+   "hidden": [
+    "#l-r",
+    "#l-l",
+    "#l-v",
+    "#l-pda"
+   ],
+   "steps": [
+    {
+     "cue": "r",
+     "do": "pulse",
+     "target": "#pda",
+     "times": 2,
+     "note": "Right dominance: the right coronary artery gives the posterior descending artery."
+    },
+    {
+     "do": "show",
+     "target": "#l-r"
+    },
+    {
+     "do": "show",
+     "target": "#l-pda"
+    },
+    {
+     "do": "to",
+     "target": "#rca .body, #pda .body",
+     "at": 0.3,
+     "dur": 0.6,
+     "to": {
+      "stroke": "#E6B94F"
+     }
+    },
+    {
+     "cue": "l",
+     "do": "to",
+     "target": "#rca path",
+     "dur": 1.4,
+     "note": "Left dominance: the circumflex reaches the back and gives the posterior descending artery.",
+     "to": {
+      "attr": {
+       "d": "M470 322 C330 280 180 360 180 500 C180 560 200 610 236 650"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#rca .body",
+     "dur": 0.5,
+     "to": {
+      "stroke": "#D9584A"
+     }
+    },
+    {
+     "do": "to",
+     "target": "#cx path",
+     "at": 0.5,
+     "dur": 1.4,
+     "to": {
+      "attr": {
+       "d": "M690 470 C830 480 860 700 500 750"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#cx .body",
+     "at": 0.5,
+     "dur": 0.6,
+     "to": {
+      "stroke": "#E6B94F"
+     }
+    },
+    {
+     "do": "hide",
+     "target": "#l-r",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#l-l",
+     "at": 0.8
+    },
+    {
+     "cue": "v",
+     "do": "show",
+     "target": "#l-v",
+     "note": "Congenital aortic stenosis and bicuspid valves: left dominance is more frequent."
+    },
+    {
+     "do": "to",
+     "target": "#rtc path",
+     "dur": 0.6,
+     "to": {
+      "stroke": "#E8472A"
+     }
+    },
+    {
+     "do": "pulse",
+     "target": "#rtc",
+     "at": 0.3,
+     "times": 2
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{a}Right dominance is about 70 to 80 percent, not 90. {b}Ostia outside their sinuses are not rare. {c}The commonest anomaly is a circumflex from the right sinus or the right coronary artery. {d}And that aberrant circumflex is usually small.",
+   "items": [
+    {
+     "cue": "a",
+     "option": 0,
+     "why": "About **70 to 80%**"
+    },
+    {
+     "cue": "b",
+     "option": 1,
+     "why": "Not rare: **high take-off**"
+    },
+    {
+     "cue": "c",
+     "option": 2,
+     "why": "Circumflex from the **right** side"
+    },
+    {
+     "cue": "d",
+     "option": 3,
+     "why": "Usually **small**"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Dominance means supplying the posterior descending artery. {answer}Congenital aortic stenosis has a higher incidence of left coronary dominance.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Dominant: gives the **posterior descending artery**"
+    }
+   ],
+   "answer": "E · Congenital AS: more **left dominance**"
+  }
+ ],
+ "look": "plate"
+}

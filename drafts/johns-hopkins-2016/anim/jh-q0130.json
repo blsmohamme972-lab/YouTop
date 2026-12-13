@@ -1,0 +1,164 @@
+{
+ "id": "jh-q0130",
+ "topic": "Preventing hospital infection",
+ "source": "Johns Hopkins · Q26.5",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Efforts to reduce nosocomial infections in patients after open heart surgery should include which of the following?",
+   "text": "Efforts to reduce **nosocomial infections** after open heart surgery should include:"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}C. {state}Remove the urinary catheter as soon as the patient is extubated, stable and mobile.",
+   "options": [
+    "Routine central venous catheter changes every 72 h",
+    "Continue antibiotics as long as the patient is ventilated",
+    "Remove the urinary catheter once extubated, stable and mobile",
+    "Avoid enteral or parenteral nutrition for critical patients beyond 5 days",
+    "Insulin sliding scale only after extubation and a regular diet"
+   ],
+   "correct": 2,
+   "statement": "Remove the **urinary catheter** once extubated, stable and mobile."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Every day of a catheter",
+   "say": "{c}A urinary catheter is a road into the bladder. {g}Each day it stays, bacteria climb along it, and the risk of a urinary infection grows. {r}So once the patient is extubated, stable and walking, {o}the catheter comes out.",
+   "svg": "<svg viewBox=\"0 60 1000 860\" xmlns=\"http://www.w3.org/2000/svg\">\n  <defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><g id=\"d0\"><rect x=\"60\" y=\"120\" width=\"52\" height=\"56\" rx=\"10\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"3\"/><text x=\"86\" y=\"160\" text-anchor=\"middle\">1</text></g><g id=\"d1\"><rect x=\"122\" y=\"120\" width=\"52\" height=\"56\" rx=\"10\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"3\"/><text x=\"148\" y=\"160\" text-anchor=\"middle\">2</text></g><g id=\"d2\"><rect x=\"184\" y=\"120\" width=\"52\" height=\"56\" rx=\"10\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"3\"/><text x=\"210\" y=\"160\" text-anchor=\"middle\">3</text></g><g id=\"d3\"><rect x=\"246\" y=\"120\" width=\"52\" height=\"56\" rx=\"10\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"3\"/><text x=\"272\" y=\"160\" text-anchor=\"middle\">4</text></g><g id=\"d4\"><rect x=\"308\" y=\"120\" width=\"52\" height=\"56\" rx=\"10\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"3\"/><text x=\"334\" y=\"160\" text-anchor=\"middle\">5</text></g><text class=\"s\" x=\"60\" y=\"104\">days with a catheter</text>\n  <g id=\"bl\"><defs><radialGradient id=\"s3k1\" cx=\"0.35\" cy=\"0.25\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#F6DC93\"/><stop offset=\".5\" stop-color=\"#E6B94F\"/><stop offset=\"1\" stop-color=\"#C3952E\"/></radialGradient></defs><path class=\"body\" d=\"M360 260 C250 260 190 340 200 440 C210 540 300 600 400 600 C500 600 590 540 600 440 C610 340 550 260 440 260 Z\" fill=\"url(#s3k1)\" stroke=\"#9A7420\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/></g><text class=\"mono\" x=\"400\" y=\"330\" text-anchor=\"middle\">BLADDER</text>\n  <g id=\"ur\"><path d=\"M400 600 L400 700\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#A8935F\" stroke-width=\"60\"/><mask id=\"s3k2\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M400 600 L400 700\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"54\"/></mask><g mask=\"url(#s3k2)\"><path class=\"dk\" d=\"M400 600 L400 700\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D5C49B\" stroke-width=\"54\"/><path class=\"body\" d=\"M400 600 L400 700\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#EDE1C6\" stroke-width=\"43.2\" transform=\"translate(-3.8 -4.3)\"/><path class=\"hi\" d=\"M400 600 L400 700\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F8F0DC\" stroke-width=\"16.2\" transform=\"translate(-8.1 -9.2)\" opacity=\".85\"/></g></g>\n  <g id=\"cath\"><g><path d=\"M400 440 C400 560 400 640 400 720 C400 800 520 820 640 800 C700 790 740 760 760 720\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#A88C2E\" stroke-width=\"26\"/><mask id=\"s3k3\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M400 440 C400 560 400 640 400 720 C400 800 520 820 640 800 C700 790 740 760 760 720\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"20\"/></mask><g mask=\"url(#s3k3)\"><path class=\"dk\" d=\"M400 440 C400 560 400 640 400 720 C400 800 520 820 640 800 C700 790 740 760 760 720\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#D8BA52\" stroke-width=\"20\"/><path class=\"body\" d=\"M400 440 C400 560 400 640 400 720 C400 800 520 820 640 800 C700 790 740 760 760 720\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#F2D97E\" stroke-width=\"16.0\" transform=\"translate(-1.4 -1.6)\"/><path class=\"hi\" d=\"M400 440 C400 560 400 640 400 720 C400 800 520 820 640 800 C700 790 740 760 760 720\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#FBEDB5\" stroke-width=\"6.0\" transform=\"translate(-3.0 -3.4)\" opacity=\".85\"/></g></g><circle cx=\"400\" cy=\"470\" r=\"34\" fill=\"#FBF9F4\" stroke=\"#A88C2E\" stroke-width=\"4\" opacity=\".9\"/>\n    <rect x=\"720\" y=\"700\" width=\"150\" height=\"170\" rx=\"26\" fill=\"#FBF3C9\" stroke=\"#A88C2E\" stroke-width=\"4\"/><text class=\"s\" x=\"795\" y=\"800\" text-anchor=\"middle\">bag</text></g>\n  <path id=\"fg\" d=\"M760 720 C740 760 700 790 640 800 C520 820 400 800 400 720 C400 640 400 560 400 500\" fill=\"none\" stroke=\"none\"/>\n  <g id=\"germs\"><g><circle cx=\"330\" cy=\"400\" r=\"13\" fill=\"#7FB069\" stroke=\"#3F6B2E\" stroke-width=\"3\"/><path d=\"M312 400 L306 400 M348 400 L354 400 M330 382 L330 376 M330 418 L330 424\" stroke=\"#3F6B2E\" stroke-width=\"3\" stroke-linecap=\"round\"/></g><g><circle cx=\"450\" cy=\"380\" r=\"13\" fill=\"#7FB069\" stroke=\"#3F6B2E\" stroke-width=\"3\"/><path d=\"M432 380 L426 380 M468 380 L474 380 M450 362 L450 356 M450 398 L450 404\" stroke=\"#3F6B2E\" stroke-width=\"3\" stroke-linecap=\"round\"/></g><g><circle cx=\"300\" cy=\"500\" r=\"13\" fill=\"#7FB069\" stroke=\"#3F6B2E\" stroke-width=\"3\"/><path d=\"M282 500 L276 500 M318 500 L324 500 M300 482 L300 476 M300 518 L300 524\" stroke=\"#3F6B2E\" stroke-width=\"3\" stroke-linecap=\"round\"/></g><g><circle cx=\"480\" cy=\"500\" r=\"13\" fill=\"#7FB069\" stroke=\"#3F6B2E\" stroke-width=\"3\"/><path d=\"M462 500 L456 500 M498 500 L504 500 M480 482 L480 476 M480 518 L480 524\" stroke=\"#3F6B2E\" stroke-width=\"3\" stroke-linecap=\"round\"/></g><g><circle cx=\"400\" cy=\"380\" r=\"13\" fill=\"#7FB069\" stroke=\"#3F6B2E\" stroke-width=\"3\"/><path d=\"M382 380 L376 380 M418 380 L424 380 M400 362 L400 356 M400 398 L400 404\" stroke=\"#3F6B2E\" stroke-width=\"3\" stroke-linecap=\"round\"/></g></g>\n  <g id=\"walker\"><g transform=\"translate(880 640) scale(1.117)\"><path d=\"M-13 -92 L-17 -8 M13 -92 L19 -8\" stroke=\"#2A2F3A\" stroke-width=\"26\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-13 -92 L-17 -8 M13 -92 L19 -8\" stroke=\"#4A5266\" stroke-width=\"20\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-32 -4 L-10 -4 M12 -4 L36 -4\" stroke=\"#25282D\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M-34 -148 L-44 -92 M34 -148 L46 -96\" stroke=\"#3F4D94\" stroke-width=\"20\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-34 -148 L-44 -92 M34 -148 L46 -96\" stroke=\"#7F92D6\" stroke-width=\"14\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-32 -152 C-32 -170 32 -170 32 -152 L27 -84 C27 -74 -27 -74 -27 -84 Z\" fill=\"#7F92D6\" stroke=\"#3F4D94\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><path d=\"M-20 -156 C-22 -130 -20 -104 -16 -86\" fill=\"none\" stroke=\"#AEBBEC\" stroke-width=\"8\" stroke-linecap=\"round\" opacity=\".8\"/><circle cx=\"0\" cy=\"-186\" r=\"23\" fill=\"#EBC9A8\" stroke=\"#A8805A\" stroke-width=\"3.5\"/><circle cx=\"-7\" cy=\"-193\" r=\"7\" fill=\"#fff\" opacity=\".4\"/></g></g>\n  <g id=\"l-g\"><path class=\"lead\" d=\"M700 340 L640 792\"/><circle class=\"dot\" cx=\"640\" cy=\"792\" r=\"6\"/><text class=\"bad\" x=\"600\" y=\"300\" text-anchor=\"start\">bacteria climb</text><text class=\"bad\" x=\"600\" y=\"336\" text-anchor=\"start\">the catheter</text></g>\n  <g id=\"l-r\"><text class=\"good\" x=\"560\" y=\"240\" text-anchor=\"start\">Extubated, stable,</text><text class=\"good\" x=\"560\" y=\"276\" text-anchor=\"start\">mobile: take it out</text></g>\n</svg>\n",
+   "hidden": [
+    "#d0",
+    "#d1",
+    "#d2",
+    "#d3",
+    "#d4",
+    "#germs",
+    "#walker",
+    "#l-g",
+    "#l-r"
+   ],
+   "steps": [
+    {
+     "cue": "c",
+     "do": "pulse",
+     "target": "#cath",
+     "note": "A urinary catheter: a direct path from outside into the bladder."
+    },
+    {
+     "do": "show",
+     "target": "#d0",
+     "pop": true
+    },
+    {
+     "cue": "g",
+     "do": "flow",
+     "path": "#fg",
+     "until": "o",
+     "count": 5,
+     "dur": 3.0,
+     "color": "#7FB069",
+     "r": 9,
+     "note": "The risk of urinary infection rises with every catheter day."
+    },
+    {
+     "do": "show",
+     "target": "#d1, #d2, #d3, #d4",
+     "stagger": 0.6,
+     "pop": true
+    },
+    {
+     "do": "show",
+     "target": "#germs",
+     "at": 1.6,
+     "stagger": 0.4
+    },
+    {
+     "do": "show",
+     "target": "#l-g",
+     "at": 0.4
+    },
+    {
+     "cue": "r",
+     "do": "show",
+     "target": "#walker",
+     "note": "Extubated, haemodynamically stable and mobile."
+    },
+    {
+     "do": "to",
+     "target": "#walker",
+     "at": 0.2,
+     "dur": 2.0,
+     "ease": "none",
+     "to": {
+      "x": -70
+     }
+    },
+    {
+     "do": "hide",
+     "target": "#l-g",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#l-r",
+     "at": 0.3
+    },
+    {
+     "cue": "o",
+     "do": "hide",
+     "target": "#cath",
+     "dur": 0.9,
+     "note": "Remove the catheter as soon as it is no longer needed."
+    },
+    {
+     "do": "hide",
+     "target": "#germs",
+     "at": 0.5,
+     "dur": 0.8
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{a}Central lines are not changed on a schedule. {b}Prophylactic antibiotics are stopped early, not continued for as long as the patient is ventilated. {d}Nutrition is started early. {e}And glucose is controlled with insulin from the start.",
+   "items": [
+    {
+     "cue": "a",
+     "option": 0,
+     "why": "**No** routine line changes"
+    },
+    {
+     "cue": "b",
+     "option": 1,
+     "why": "Antibiotics are **stopped early**"
+    },
+    {
+     "cue": "d",
+     "option": 3,
+     "why": "Feed **early**"
+    },
+    {
+     "cue": "e",
+     "option": 4,
+     "why": "Control glucose **from the start**"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Every device is a portal for infection: remove each one as soon as it is not needed. {answer}Remove the urinary catheter once the patient is extubated, stable and mobile.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Fewer **device days,** fewer infections"
+    }
+   ],
+   "answer": "C · **Remove the urinary catheter** early"
+  }
+ ],
+ "look": "plate"
+}
