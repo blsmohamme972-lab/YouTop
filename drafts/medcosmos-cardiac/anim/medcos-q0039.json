@@ -1,0 +1,118 @@
+{
+ "id": "medcos-q0039",
+ "topic": "When a one-stage switch is ruled out",
+ "source": "MedCosmos · Q39",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which factors preclude a single-stage arterial switch for transposition?",
+   "text": "What rules out a **one-stage arterial switch?**"
+  },
+  {
+   "type": "answer",
+   "say": "The answers are {reveal}A and D. {state}Age over six weeks with a left ventricular pressure under half systemic, and valvar pulmonary stenosis.",
+   "options": [
+    "Over 6 weeks, LV pressure under 50% systemic",
+    "Dynamic LVOT obstruction",
+    "Intramural coronary",
+    "Valvar pulmonary stenosis",
+    "Subpulmonary VSD"
+   ],
+   "correct": [
+    0,
+    3
+   ],
+   "statement": "**A** and **D.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "A ventricle out of training",
+   "say": "{w}After birth, the left ventricle pumps only into the low-pressure lungs, and within weeks it loses muscle. {p}After about six weeks, with a pressure under half of systemic, it may fail after a switch. It is first retrained with a band and a shunt.",
+   "svg": "<svg viewBox=\"100 40 1160 940\" xmlns=\"http://www.w3.org/2000/svg\">\n  <path id=\"law\" class=\"wall\" d=\"M262 300 L262 164 C262 54 638 54 638 164 L638 300 Z\"/><path id=\"la\" class=\"cavity\" d=\"M300 300 L300 170 C300 96 600 96 600 170 L600 300 Z\"/>\n  <path id=\"lw\" class=\"muscle\" d=\"M250 300 C250 560 350 780 450 824 C550 780 650 560 650 300 Z\"/><path id=\"lc\" class=\"cavity\" d=\"M300 300 C300 520 380 720 450 762 C520 720 600 520 600 300 Z\"/>\n  <g id=\"pa\"><path class=\"muscle-dark\" d=\"M346 690 L360 596 L386 600 L392 706 Z\"/></g><g id=\"pp\"><path class=\"muscle-dark\" d=\"M554 690 L540 596 L514 600 L508 706 Z\"/></g>\n  <path id=\"ca\" class=\"chord\" d=\"M454 332 L372 600\"/><path id=\"cp\" class=\"chord\" d=\"M446 332 L528 600\"/>\n  <path id=\"ant\" class=\"leaflet\" d=\"M300 300 L454 332\"/><path id=\"post\" class=\"leaflet\" d=\"M600 300 L446 332\"/>\n\n  <g id=\"gl\"><rect x=\"860\" y=\"240\" width=\"90\" height=\"420\" rx=\"10\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"3\"/><rect id=\"gf\" x=\"866\" y=\"287\" width=\"78\" height=\"367\" rx=\"6\" fill=\"#2D6CB0\"/><text class=\"s\" x=\"905.0\" y=\"694\" text-anchor=\"middle\">LV / systemic</text></g>\n  <text id=\"t50\" x=\"905\" y=\"220\" text-anchor=\"middle\" style=\"font-size:30px;font-weight:700;fill:#C0392B\">&lt; 50%</text>\n  <g id=\"l-w\"><text class=\"bad\" x=\"760\" y=\"760\" text-anchor=\"start\">after 6 weeks against low</text><text class=\"bad\" x=\"760\" y=\"796\" text-anchor=\"start\">pressure, the left ventricle</text><text class=\"bad\" x=\"760\" y=\"832\" text-anchor=\"start\">loses muscle</text></g>\n</svg>\n",
+   "hidden": [
+    "#t50",
+    "#l-w"
+   ],
+   "steps": [
+    {
+     "cue": "w",
+     "do": "to",
+     "target": "#lw",
+     "dur": 1.8,
+     "note": "Deconditioning of the LV against low pulmonary pressure.",
+     "to": {
+      "attr": {
+       "d": "M282 300 C284 540 370 750 450 790 C530 750 616 540 618 300 Z"
+      }
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-w",
+     "at": 0.8
+    },
+    {
+     "cue": "p",
+     "do": "to",
+     "target": "#gf",
+     "dur": 1.2,
+     "note": "LV pressure under 50% of systemic: two-stage approach.",
+     "to": {
+      "attr": {
+       "y": 491,
+       "height": 163
+      }
+     }
+    },
+    {
+     "do": "show",
+     "target": "#t50",
+     "at": 0.8,
+     "pop": true
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "say": "{v}In a switch, the pulmonary valve becomes the new aortic valve. {n}So a stenotic pulmonary valve rules the switch out. Dynamic outflow obstruction, intramural coronaries and a subpulmonary defect can all be dealt with.",
+   "title": "The valve that becomes aortic",
+   "sides": [
+    {
+     "cue": "v",
+     "title": "Valvar pulmonary stenosis",
+     "tone": "bad",
+     "lines": [
+      "Becomes the **neo-aortic** valve",
+      "**Rules out** the switch"
+     ]
+    },
+    {
+     "cue": "n",
+     "title": "Can be managed",
+     "tone": "good",
+     "lines": [
+      "Dynamic LVOT obstruction",
+      "Intramural coronary",
+      "Subpulmonary VSD"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}A detrained ventricle, or a bad future aortic valve. {answer}A and D.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "**Detrained LV,** stenotic pulmonary valve"
+    }
+   ],
+   "answer": "A, D"
+  }
+ ],
+ "look": "plate"
+}
