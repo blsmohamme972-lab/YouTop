@@ -1,0 +1,203 @@
+{
+ "id": "shahzad-q0080",
+ "topic": "Cardioplegia solutions",
+ "source": "Shahzad · Q80",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which ion, if absent from the induction cardioplegia solution, can worsen myocardial injury after induction?",
+   "text": "Which ion, if **absent** from **induction** cardioplegia, worsens injury?"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}A. {state}Calcium.",
+   "options": [
+    "Ca",
+    "Mg",
+    "Mn",
+    "K",
+    "Na"
+   ],
+   "correct": 0,
+   "statement": "Induction needs a little **calcium.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "What each ion does",
+   "say": "{k}Potassium in the solution stops the heart. {m}Magnesium decreases the action potentials. {c}And calcium stabilises the cell membrane. {x}Without calcium, the membrane is thought to become unstable, and the cells lyse. So the induction solution must contain some calcium.",
+   "svg": "<svg viewBox=\"-190 60 1120 900\" xmlns=\"http://www.w3.org/2000/svg\">\n  <circle id=\"cyt\" cx=\"450\" cy=\"470\" r=\"230\" fill=\"#F3D3C7\"/>\n  <circle id=\"mem\" cx=\"450\" cy=\"470\" r=\"230\" fill=\"none\" stroke=\"#B0584C\" stroke-width=\"22\"/>\n  <circle cx=\"450\" cy=\"470\" r=\"230\" fill=\"none\" stroke=\"#F8E9E2\" stroke-width=\"6\" stroke-dasharray=\"4 10\"/>\n  <text x=\"450\" y=\"480\" text-anchor=\"middle\" class=\"mono\">HEART MUSCLE CELL</text>\n  <g id=\"g0\"><circle cx=\"750\" cy=\"470\" r=\"22\" fill=\"#2D6CB0\"/><text x=\"750\" y=\"478\" text-anchor=\"middle\" style=\"font-size:20px;font-weight:700;fill:#FBF9F4\">K</text><circle cx=\"600\" cy=\"730\" r=\"22\" fill=\"#2D6CB0\"/><text x=\"600\" y=\"738\" text-anchor=\"middle\" style=\"font-size:20px;font-weight:700;fill:#FBF9F4\">K</text><circle cx=\"300\" cy=\"730\" r=\"22\" fill=\"#2D6CB0\"/><text x=\"300\" y=\"738\" text-anchor=\"middle\" style=\"font-size:20px;font-weight:700;fill:#FBF9F4\">K</text><circle cx=\"150\" cy=\"470\" r=\"22\" fill=\"#2D6CB0\"/><text x=\"150\" y=\"478\" text-anchor=\"middle\" style=\"font-size:20px;font-weight:700;fill:#FBF9F4\">K</text><circle cx=\"300\" cy=\"210\" r=\"22\" fill=\"#2D6CB0\"/><text x=\"300\" y=\"218\" text-anchor=\"middle\" style=\"font-size:20px;font-weight:700;fill:#FBF9F4\">K</text><circle cx=\"600\" cy=\"210\" r=\"22\" fill=\"#2D6CB0\"/><text x=\"600\" y=\"218\" text-anchor=\"middle\" style=\"font-size:20px;font-weight:700;fill:#FBF9F4\">K</text></g>\n  <g id=\"g1\"><circle cx=\"698\" cy=\"639\" r=\"22\" fill=\"#2F7D5B\"/><text x=\"698\" y=\"647\" text-anchor=\"middle\" style=\"font-size:20px;font-weight:700;fill:#FBF9F4\">Mg</text><circle cx=\"365\" cy=\"758\" r=\"22\" fill=\"#2F7D5B\"/><text x=\"365\" y=\"766\" text-anchor=\"middle\" style=\"font-size:20px;font-weight:700;fill:#FBF9F4\">Mg</text><circle cx=\"150\" cy=\"478\" r=\"22\" fill=\"#2F7D5B\"/><text x=\"150\" y=\"486\" text-anchor=\"middle\" style=\"font-size:20px;font-weight:700;fill:#FBF9F4\">Mg</text><circle cx=\"349\" cy=\"187\" r=\"22\" fill=\"#2F7D5B\"/><text x=\"349\" y=\"195\" text-anchor=\"middle\" style=\"font-size:20px;font-weight:700;fill:#FBF9F4\">Mg</text><circle cx=\"688\" cy=\"287\" r=\"22\" fill=\"#2F7D5B\"/><text x=\"688\" y=\"295\" text-anchor=\"middle\" style=\"font-size:20px;font-weight:700;fill:#FBF9F4\">Mg</text></g>\n  <g id=\"g2\"><circle cx=\"675\" cy=\"516\" r=\"22\" fill=\"#8E5C80\"/><text x=\"675\" y=\"524\" text-anchor=\"middle\" style=\"font-size:20px;font-weight:700;fill:#FBF9F4\">Ca</text><circle cx=\"577\" cy=\"662\" r=\"22\" fill=\"#8E5C80\"/><text x=\"577\" y=\"670\" text-anchor=\"middle\" style=\"font-size:20px;font-weight:700;fill:#FBF9F4\">Ca</text><circle cx=\"404\" cy=\"695\" r=\"22\" fill=\"#8E5C80\"/><text x=\"404\" y=\"703\" text-anchor=\"middle\" style=\"font-size:20px;font-weight:700;fill:#FBF9F4\">Ca</text><circle cx=\"258\" cy=\"597\" r=\"22\" fill=\"#8E5C80\"/><text x=\"258\" y=\"605\" text-anchor=\"middle\" style=\"font-size:20px;font-weight:700;fill:#FBF9F4\">Ca</text><circle cx=\"225\" cy=\"424\" r=\"22\" fill=\"#8E5C80\"/><text x=\"225\" y=\"432\" text-anchor=\"middle\" style=\"font-size:20px;font-weight:700;fill:#FBF9F4\">Ca</text><circle cx=\"323\" cy=\"278\" r=\"22\" fill=\"#8E5C80\"/><text x=\"323\" y=\"286\" text-anchor=\"middle\" style=\"font-size:20px;font-weight:700;fill:#FBF9F4\">Ca</text><circle cx=\"496\" cy=\"245\" r=\"22\" fill=\"#8E5C80\"/><text x=\"496\" y=\"253\" text-anchor=\"middle\" style=\"font-size:20px;font-weight:700;fill:#FBF9F4\">Ca</text><circle cx=\"642\" cy=\"343\" r=\"22\" fill=\"#8E5C80\"/><text x=\"642\" y=\"351\" text-anchor=\"middle\" style=\"font-size:20px;font-weight:700;fill:#FBF9F4\">Ca</text></g>\n  <path id=\"lk0\" d=\"M593 514 L794 576\" fill=\"none\" stroke=\"none\"/><path id=\"lk1\" d=\"M446 620 L439 830\" fill=\"none\" stroke=\"none\"/><path id=\"lk2\" d=\"M304 506 L100 556\" fill=\"none\" stroke=\"none\"/><path id=\"lk3\" d=\"M376 339 L274 156\" fill=\"none\" stroke=\"none\"/><path id=\"lk4\" d=\"M545 354 L678 192\" fill=\"none\" stroke=\"none\"/>\n  <g id=\"l-k\"><text x=\"-170\" y=\"120\" text-anchor=\"start\">potassium:</text><text x=\"-170\" y=\"156\" text-anchor=\"start\">the heart stops</text></g>\n  <g id=\"l-m\"><text x=\"-170\" y=\"120\" text-anchor=\"start\">magnesium: fewer</text><text x=\"-170\" y=\"156\" text-anchor=\"start\">action potentials</text></g>\n  <g id=\"l-c\"><text class=\"good\" x=\"-170\" y=\"120\" text-anchor=\"start\">calcium: holds</text><text class=\"good\" x=\"-170\" y=\"156\" text-anchor=\"start\">the membrane stable</text></g>\n  <g id=\"l-x\"><text class=\"bad\" x=\"-170\" y=\"120\" text-anchor=\"start\">no calcium: the</text><text class=\"bad\" x=\"-170\" y=\"156\" text-anchor=\"start\">membrane fails,</text><text class=\"bad\" x=\"-170\" y=\"192\" text-anchor=\"start\">cells break up</text></g>\n</svg>\n",
+   "hidden": [
+    "#g0",
+    "#g1",
+    "#g2",
+    "#l-k",
+    "#l-m",
+    "#l-c",
+    "#l-x"
+   ],
+   "steps": [
+    {
+     "cue": "k",
+     "do": "show",
+     "target": "#g0",
+     "stagger": 0.1,
+     "note": "Potassium: depolarised arrest."
+    },
+    {
+     "do": "show",
+     "target": "#l-k",
+     "at": 0.3
+    },
+    {
+     "cue": "m",
+     "do": "show",
+     "target": "#g1",
+     "stagger": 0.1,
+     "note": "Magnesium: decreases action potentials."
+    },
+    {
+     "do": "hide",
+     "target": "#l-k",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#l-m",
+     "at": 0.3
+    },
+    {
+     "cue": "c",
+     "do": "show",
+     "target": "#g2",
+     "pop": true,
+     "note": "Calcium: membrane stability."
+    },
+    {
+     "do": "hide",
+     "target": "#l-m",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#l-c",
+     "at": 0.3
+    },
+    {
+     "cue": "x",
+     "do": "hide",
+     "target": "#g2",
+     "dur": 0.6,
+     "note": "Calcium-free induction: membrane instability and cell lysis."
+    },
+    {
+     "do": "hide",
+     "target": "#l-c",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#l-x",
+     "at": 0.3
+    },
+    {
+     "do": "to",
+     "target": "#mem",
+     "at": 0.8,
+     "dur": 1.2,
+     "to": {
+      "attr": {
+       "stroke-dasharray": "60 40"
+      }
+     }
+    },
+    {
+     "do": "flow",
+     "path": "#lk0",
+     "at": 1.4,
+     "count": 2,
+     "dur": 1.4,
+     "color": "#B0584C",
+     "r": 10
+    },
+    {
+     "do": "flow",
+     "path": "#lk1",
+     "at": 1.5,
+     "count": 2,
+     "dur": 1.4,
+     "color": "#B0584C",
+     "r": 10
+    },
+    {
+     "do": "flow",
+     "path": "#lk2",
+     "at": 1.6,
+     "count": 2,
+     "dur": 1.4,
+     "color": "#B0584C",
+     "r": 10
+    },
+    {
+     "do": "flow",
+     "path": "#lk3",
+     "at": 1.7,
+     "count": 2,
+     "dur": 1.4,
+     "color": "#B0584C",
+     "r": 10
+    },
+    {
+     "do": "flow",
+     "path": "#lk4",
+     "at": 1.8,
+     "count": 2,
+     "dur": 1.4,
+     "color": "#B0584C",
+     "r": 10
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "say": "{a}The induction solution is given cold, with potassium, magnesium, procaine, steroids, oxygen, glucose, and calcium. {b}In the reperfusate, calcium is left out, to prevent reperfusion injury.",
+   "title": "Calcium: in, then out",
+   "sides": [
+    {
+     "cue": "a",
+     "title": "Induction",
+     "tone": "good",
+     "lines": [
+      "**calcium present**",
+      "potassium, magnesium",
+      "cold"
+     ]
+    },
+    {
+     "cue": "b",
+     "title": "Reperfusate",
+     "tone": "bad",
+     "lines": [
+      "**calcium left out**",
+      "prevents reperfusion injury"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}The arrest needs potassium; the membrane needs calcium. {answer}Calcium must not be absent at induction.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Induction: **some calcium;** reperfusion: **none**"
+    }
+   ],
+   "answer": "A · **Calcium**"
+  }
+ ],
+ "look": "plate"
+}
