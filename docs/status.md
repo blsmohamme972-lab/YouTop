@@ -95,6 +95,30 @@ stands), works through them in this order; this section is rewritten as each par
    - **GOOD: MedCosmos 15** (`medcos-q0015`). The owner likes that lesson as it is: look at its picture and story
      before writing the redone MedCosmos lessons, and make them like it.
 
+## ANIMATIONS FOR ALL CARDIAC LESSONS (the owner, 2026-12-13: «الانميسن شنو وضعة ؟ اكملة لدروس جراحة القلب»); in progress, start here for that work
+
+The owner asked where the Animation stands and to complete it for the heart-surgery lessons. One agent, alone, one
+film at a time (the economy rule stands), the plate look and the volume drawing kit, as in the last thirty.
+
+- **Counted on 2026-12-13** (published lessons tagged cardiac, without an Animation): Johns Hopkins 72, Shahzad 116,
+  MedCosmos 151, SESAT 13 195, SESATS 12 68. That is about 600 films: many sessions of work. Order chosen: Johns
+  Hopkins first, in book order (`jh-q0111` on), then its late lessons (344, 346, 353, 359, 362, 365, 368, 374, 379-382,
+  392), then the other books.
+- **Done and published: see the list at the end of this section.** `sb.save()` writes only Johns Hopkins ids: for
+  another book, give `save()` the book (add a parameter) before starting it.
+- New in the kit (`anim/src`): `atlas.lab()` (a label with its leader and dot), `atlas.gauge()` + `gset()` (a bar that
+  fills), `parts.sarcomere()`, `parts.af()` (an ECG in atrial fibrillation), and the arrested heart for cardioplegia
+  films: `parts.clamp()`, `cannula()`, `cool()`, `flows()`, `badge()`.
+- **A translucent overlay must be shown with `show(..., opacity=0.4)`**: a plain `show` makes it fully opaque, whatever
+  the `opacity` attribute says. **Never put a drawn tube (`drw("#x path")`) in `hidden`**: its parent then stays hidden.
+- Book pictures used: Cohn (Cardiac Surgery in the Adult) fig 1.4 (cross-circulation), Sabiston fig 65.9 (pumps). A wide,
+  low picture (under about 280 px high on the phone) is refused by `anim.py`: choose a taller one.
+- Checked for each film: `anim.py preview` gives `RESULT: ok`, the answer equals the published answer, every stage of
+  every drawing was looked at on its sheet. Not done: a second agent's check of the medicine (economy rule), listening
+  to the voice, a run on a phone.
+- **Published so far (21): `jh-q0111`, 112, 113, 115-123, 125-133.** Johns Hopkins now has 151 lessons with an
+  Animation. Next: `jh-q0134` on.
+
 ## BRANCH JOINED (2026-12-13): `sesats-12-second-hundred` (work of 2026-11-26/29 that was never merged)
 
 A session of 2026-11-26/29 left 14 commits on the branch `sesats-12-second-hundred` and never merged them. They are
