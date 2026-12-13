@@ -162,3 +162,21 @@ def af(x0, y, w, n, h=70, seed=3):
         for i in range(m): d += f" q{L / m / 2:.1f} {(-1) ** i * h * .1:.0f} {L / m:.1f} 0"
         d += f" l3 {h * .12:.0f} l4 {-h * 1.1:.0f} l4 {h * 1.2:.0f} l3 {-h * .22:.0f}"
     return d
+
+LIMA = "M700 110 C770 300 730 520 668 640"            # over atlas.ext(): left internal mammary artery to the LAD
+SVG_RCA = "M420 340 C320 400 290 560 340 690"         # a vein graft from the ascending aorta to the distal right coronary artery
+def plaque(ident, x, y, r=12):
+    return f'<ellipse id="{ident}" cx="{x}" cy="{y}" rx="{r}" ry="{r}" fill="#F2D97E" stroke="#7A6520" stroke-width="3.5"/>'
+def clock(cx, cy, r=96, label="", arc=120, ident="clock"):
+    """A clock face with a hand (#<ident>h: rotate it about "cx cy") and a red arc (#<ident>a, draw it) of `arc` degrees from 12 o'clock."""
+    a = math.radians(arc); x, y = cx + (r - 22) * math.sin(a), cy - (r - 22) * math.cos(a)
+    o = f'<g id="{ident}"><circle cx="{cx}" cy="{cy}" r="{r}" fill="#FBF9F4" stroke="#4E545B" stroke-width="7"/>'
+    o += "".join(f'<path d="M{cx + (r - 16) * math.sin(i * math.pi / 6):.0f} {cy - (r - 16) * math.cos(i * math.pi / 6):.0f} L{cx + (r - 4) * math.sin(i * math.pi / 6):.0f} {cy - (r - 4) * math.cos(i * math.pi / 6):.0f}" stroke="#4E545B" stroke-width="5"/>' for i in range(12))
+    o += f'<path id="{ident}a" d="M{cx} {cy - r + 22} A{r - 22} {r - 22} 0 {1 if arc > 180 else 0} 1 {x:.1f} {y:.1f}" fill="none" stroke="#E8472A" stroke-width="14" stroke-linecap="round"/>'
+    o += f'<g id="{ident}h"><path d="M{cx} {cy} L{cx} {cy - r + 26}" stroke="#25282D" stroke-width="8" stroke-linecap="round"/></g><circle cx="{cx}" cy="{cy}" r="10" fill="#25282D"/>'
+    if label: o += f'<text class="s" x="{cx}" y="{cy + r + 36}" text-anchor="middle">{label}</text>'
+    return o + '</g>'
+def stabilizer(ident="stab"):
+    s = 'fill="none" stroke-linecap="round" stroke-linejoin="round"'
+    d = "M634 740 L634 652 C634 620 698 620 698 652 L698 740 M666 628 C740 580 860 548 960 530"
+    return f'<g id="{ident}"><path d="{d}" {s} stroke="#4E545B" stroke-width="17"/><path d="{d}" {s} stroke="#CBD0D5" stroke-width="9"/></g>'
