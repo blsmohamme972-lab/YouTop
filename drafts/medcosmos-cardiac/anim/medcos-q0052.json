@@ -1,0 +1,110 @@
+{
+ "id": "medcos-q0052",
+ "topic": "Mediastinitis",
+ "source": "MedCosmos · Q52",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Sternal wound infections spreading to the mediastinum carry what mortality?",
+   "text": "**Mediastinitis** after sternotomy: mortality?"
+  },
+  {
+   "type": "answer",
+   "say": "The answer is {reveal}D. {state}Less than fifteen percent.",
+   "options": [
+    "60%",
+    "30%",
+    "25%",
+    "Less than 15%"
+   ],
+   "correct": 3,
+   "statement": "**Less than 15%.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Behind the sternum",
+   "say": "{i}In about one or two patients in a hundred, infection spreads from the sternal wound into the mediastinum. {t}With early debridement, drainage, and a muscle flap to close it, most survive. {r}Diabetes, obesity, harvesting both mammary arteries, and reoperation for bleeding raise the risk.",
+   "svg": "<svg viewBox=\"120 60 1160 880\" xmlns=\"http://www.w3.org/2000/svg\">\n  <path d=\"M330 120 C270 200 236 360 246 560 C256 720 300 840 340 900 L660 900 C700 840 744 720 754 560 C764 360 730 200 670 120 Z\" fill=\"#F4E1D2\" stroke=\"#C08A7F\" stroke-width=\"5\"/>\n  <path d=\"M440 120 C430 90 430 70 440 60 L560 60 C570 70 570 90 560 120\" fill=\"#F4E1D2\" stroke=\"#C08A7F\" stroke-width=\"5\"/>\n  <path d=\"M500 210 L500 600\" stroke=\"#8C7A46\" stroke-width=\"10\" stroke-dasharray=\"4 12\" stroke-linecap=\"round\"/>\n  <g id=\"inf\"><ellipse cx=\"500\" cy=\"420\" rx=\"70\" ry=\"210\" fill=\"#C0392B\" opacity=\".25\"/><ellipse cx=\"500\" cy=\"420\" rx=\"40\" ry=\"170\" fill=\"#C0392B\" opacity=\".25\"/></g>\n  <g id=\"fl\"><path d=\"M500 220 C420 300 420 540 500 600 C580 540 580 300 500 220 Z\" fill=\"#E7A193\" stroke=\"#A9574A\" stroke-width=\"4\"/><path d=\"M430 280 C460 380 460 480 430 560\" fill=\"none\" stroke=\"#A9574A\" stroke-width=\"3\"/></g>\n  <g id=\"l-i\"><path class=\"lead\" d=\"M780 188 L540 420\"/><circle class=\"dot\" cx=\"540\" cy=\"420\" r=\"6\"/><text class=\"bad\" x=\"790\" y=\"200\" text-anchor=\"start\">infection spreads</text><text class=\"bad\" x=\"790\" y=\"236\" text-anchor=\"start\">behind the sternum:</text><text class=\"bad\" x=\"790\" y=\"272\" text-anchor=\"start\">mediastinitis</text></g>\n  <g id=\"l-t\"><path class=\"lead\" d=\"M780 508 L520 420\"/><circle class=\"dot\" cx=\"520\" cy=\"420\" r=\"6\"/><text class=\"good\" x=\"790\" y=\"520\" text-anchor=\"start\">debride, drain,</text><text class=\"good\" x=\"790\" y=\"556\" text-anchor=\"start\">close with a muscle</text><text class=\"good\" x=\"790\" y=\"592\" text-anchor=\"start\">flap</text></g>\n  <g id=\"b-r\"><text class=\"hl\" x=\"790\" y=\"740\" text-anchor=\"start\">risk: diabetes, obesity,</text><text class=\"hl\" x=\"790\" y=\"776\" text-anchor=\"start\">both mammaries, re-</text><text class=\"hl\" x=\"790\" y=\"812\" text-anchor=\"start\">operation for bleeding</text></g>\n</svg>\n",
+   "hidden": [
+    "#inf",
+    "#fl",
+    "#l-i",
+    "#l-t",
+    "#b-r"
+   ],
+   "steps": [
+    {
+     "cue": "i",
+     "do": "show",
+     "target": "#inf",
+     "dur": 1.0,
+     "note": "Deep sternal wound infection: mediastinitis."
+    },
+    {
+     "do": "pulse",
+     "target": "#inf",
+     "at": 1.0,
+     "times": 2,
+     "scale": 1.04
+    },
+    {
+     "do": "show",
+     "target": "#l-i",
+     "at": 0.5
+    },
+    {
+     "cue": "t",
+     "do": "hide",
+     "target": "#inf",
+     "dur": 0.8
+    },
+    {
+     "do": "show",
+     "target": "#fl",
+     "at": 0.5,
+     "dur": 1.0,
+     "note": "Debridement, drainage, flap closure."
+    },
+    {
+     "do": "show",
+     "target": "#l-t",
+     "at": 0.8
+    },
+    {
+     "cue": "r",
+     "do": "show",
+     "target": "#b-r",
+     "pop": true,
+     "note": "Risk factors."
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "say": "{n}In the series this book relies on, the mortality of mediastinitis was under fifteen percent. It remains a serious complication, with a long stay in hospital, so prevention matters: careful sterile technique, good glucose control, and a well-closed sternum.",
+   "title": "Most survive",
+   "cue": "n",
+   "value": "15",
+   "unit": "%",
+   "prefix": "<",
+   "caption": "mortality of mediastinitis",
+   "sub": "with early, aggressive treatment"
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Debride, drain, and cover. {answer}Mortality under fifteen percent.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Rare, serious, **mostly survived**"
+    }
+   ],
+   "answer": "D · **< 15%**"
+  }
+ ],
+ "look": "plate"
+}

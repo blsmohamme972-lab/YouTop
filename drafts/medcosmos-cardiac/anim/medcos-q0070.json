@@ -1,0 +1,114 @@
+{
+ "id": "medcos-q0070",
+ "topic": "When to replace a stenotic aortic valve",
+ "source": "MedCosmos · Q70",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which are indications for aortic valve replacement in aortic stenosis?",
+   "text": "**Aortic stenosis:** indications for AVR?"
+  },
+  {
+   "type": "answer",
+   "say": "The answers are {reveal}A, B and C. {state}Syncope, congestive heart failure and angina.",
+   "options": [
+    "Syncope",
+    "Congestive heart failure",
+    "Angina",
+    "Gradient 35 mm Hg, no symptoms"
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "statement": "**Syncope, failure, angina.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "The turning point",
+   "say": "{q}A narrowed aortic valve can be tolerated for years with no symptoms. {s}But once symptoms begin, survival falls fast. {a}With angina, the average survival is about five years; with syncope, about three; and with heart failure, about two. So any of these is a reason to replace the valve.",
+   "svg": "<svg viewBox=\"60 80 1180 860\" xmlns=\"http://www.w3.org/2000/svg\">\n<g id=\"ax\"><path d=\"M160 160 L160 760 L1020 760\" fill=\"none\" stroke=\"#8F8A80\" stroke-width=\"4\" stroke-linecap=\"round\"/><text class=\"s\" x=\"590.0\" y=\"804\" text-anchor=\"middle\">years</text><text class=\"s\" x=\"138\" y=\"460.0\" text-anchor=\"middle\" transform=\"rotate(-90 138 460.0)\">survival</text></g>\n  <path id=\"cur\" d=\"M180 220 L560 220 C600 222 620 240 640 300 C680 420 740 600 860 700\" fill=\"none\" stroke=\"#C0392B\" stroke-width=\"8\" stroke-linecap=\"round\"/>\n  <path id=\"sym\" d=\"M580 180 L580 760\" fill=\"none\" stroke=\"#8F8A80\" stroke-width=\"4\" stroke-dasharray=\"12 10\"/>\n  <text id=\"tsym\" class=\"s\" x=\"590\" y=\"170\">symptoms begin</text>\n  <g id=\"b-a\"><rect x=\"640\" y=\"360\" width=\"306\" height=\"46\" rx=\"23\" fill=\"#C3952E\"/><text x=\"793.0\" y=\"392\" text-anchor=\"middle\" style=\"fill:#FBF9F4;font-size:26px;font-weight:600\">angina: about 5 y</text></g>\n  <g id=\"b-s\"><rect x=\"700\" y=\"450\" width=\"322\" height=\"46\" rx=\"23\" fill=\"#D9733B\"/><text x=\"861.0\" y=\"482\" text-anchor=\"middle\" style=\"fill:#FBF9F4;font-size:26px;font-weight:600\">syncope: about 3 y</text></g>\n  <g id=\"b-f\"><rect x=\"760\" y=\"540\" width=\"322\" height=\"46\" rx=\"23\" fill=\"#C0392B\"/><text x=\"921.0\" y=\"572\" text-anchor=\"middle\" style=\"fill:#FBF9F4;font-size:26px;font-weight:600\">failure: about 2 y</text></g>\n  <g id=\"l-q\"><text class=\"good\" x=\"200\" y=\"300\" text-anchor=\"start\">years of a narrow valve,</text><text class=\"good\" x=\"200\" y=\"336\" text-anchor=\"start\">with no symptoms</text></g>\n</svg>\n",
+   "hidden": [
+    "#cur",
+    "#sym",
+    "#tsym",
+    "#b-a",
+    "#b-s",
+    "#b-f",
+    "#l-q"
+   ],
+   "steps": [
+    {
+     "cue": "q",
+     "do": "draw",
+     "target": "#cur",
+     "dur": 1.2
+    },
+    {
+     "do": "show",
+     "target": "#l-q",
+     "at": 0.4
+    },
+    {
+     "cue": "s",
+     "do": "show",
+     "target": "#sym",
+     "dur": 0.4
+    },
+    {
+     "do": "show",
+     "target": "#tsym",
+     "at": 0.2,
+     "note": "Symptoms are the turning point."
+    },
+    {
+     "cue": "a",
+     "do": "show",
+     "target": "#b-a",
+     "pop": true,
+     "note": "Average survival after symptoms begin."
+    },
+    {
+     "do": "show",
+     "target": "#b-s",
+     "at": 0.8,
+     "pop": true
+    },
+    {
+     "do": "show",
+     "target": "#b-f",
+     "at": 1.6,
+     "pop": true
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{d}A gradient of thirty-five millimetres of mercury, without symptoms, is mild stenosis. It is followed, not operated on.",
+   "items": [
+    {
+     "cue": "d",
+     "option": "Gradient 35 mm Hg, no symptoms",
+     "why": "**Mild:** follow it."
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Angina, syncope, failure: replace the valve. {answer}A, B and C.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "**Symptoms** mean surgery"
+    }
+   ],
+   "answer": "A, B, C"
+  }
+ ],
+ "look": "plate"
+}

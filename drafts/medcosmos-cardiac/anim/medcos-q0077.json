@@ -1,0 +1,127 @@
+{
+ "id": "medcos-q0077",
+ "topic": "Who gets a mechanical valve",
+ "source": "MedCosmos · Q77",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which is a relative indication for a mechanical rather than a tissue valve?",
+   "text": "**Mechanical** rather than **tissue** valve?"
+  },
+  {
+   "type": "answer",
+   "say": "The answer is {reveal}A. {state}A patient younger than thirty.",
+   "options": [
+    "Patient younger than 30",
+    "Young woman wanting children",
+    "Elderly patient",
+    "Tricuspid replacement"
+   ],
+   "correct": 0,
+   "statement": "**Younger than 30.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Age decides the wear",
+   "say": "{c}A tissue valve wears out, and it wears out faster the younger the patient. {y}So in a patient younger than thirty, a mechanical valve, which lasts for decades, is the usual choice, with lifelong warfarin. {o}In the elderly, a tissue valve outlasts the patient.",
+   "svg": "<svg viewBox=\"60 100 1180 820\" xmlns=\"http://www.w3.org/2000/svg\">\n<g id=\"ax\"><path d=\"M200 180 L200 760 L1040 760\" fill=\"none\" stroke=\"#8F8A80\" stroke-width=\"4\" stroke-linecap=\"round\"/><text class=\"s\" x=\"620.0\" y=\"804\" text-anchor=\"middle\">age at operation</text><text class=\"s\" x=\"178\" y=\"470.0\" text-anchor=\"middle\" transform=\"rotate(-90 178 470.0)\">years a tissue valve lasts</text></g>\n  <path id=\"cur\" d=\"M220 700 C300 640 420 520 560 420 C700 330 860 280 1000 260\" fill=\"none\" stroke=\"#2F7D5B\" stroke-width=\"8\" stroke-linecap=\"round\"/>\n  <rect id=\"yz\" x=\"200\" y=\"180\" width=\"200\" height=\"580\" fill=\"#C0392B\" fill-opacity=\".12\"/>\n  <g id=\"b-y\"><rect x=\"220\" y=\"200\" width=\"354\" height=\"46\" rx=\"23\" fill=\"#C0392B\"/><text x=\"397.0\" y=\"232\" text-anchor=\"middle\" style=\"fill:#FBF9F4;font-size:26px;font-weight:600\">under 30: mechanical</text></g>\n  <g id=\"b-o\"><rect x=\"720\" y=\"200\" width=\"274\" height=\"46\" rx=\"23\" fill=\"#2F7D5B\"/><text x=\"857.0\" y=\"232\" text-anchor=\"middle\" style=\"fill:#FBF9F4;font-size:26px;font-weight:600\">elderly: tissue</text></g>\n  <g id=\"l-y\"><path class=\"lead\" d=\"M410 628 L300 650\"/><circle class=\"dot\" cx=\"300\" cy=\"650\" r=\"6\"/><text class=\"bad\" x=\"420\" y=\"640\" text-anchor=\"start\">in the young, a tissue</text><text class=\"bad\" x=\"420\" y=\"676\" text-anchor=\"start\">valve wears out fast</text></g>\n</svg>\n",
+   "hidden": [
+    "#cur",
+    "#yz",
+    "#b-y",
+    "#b-o",
+    "#l-y"
+   ],
+   "steps": [
+    {
+     "cue": "c",
+     "do": "draw",
+     "target": "#cur",
+     "dur": 1.6,
+     "note": "Tissue valve durability rises with age."
+    },
+    {
+     "cue": "y",
+     "do": "show",
+     "target": "#yz",
+     "dur": 0.6
+    },
+    {
+     "do": "show",
+     "target": "#b-y",
+     "at": 0.3,
+     "pop": true,
+     "note": "Young: mechanical, lasts decades."
+    },
+    {
+     "do": "show",
+     "target": "#l-y",
+     "at": 0.6
+    },
+    {
+     "cue": "o",
+     "do": "show",
+     "target": "#b-o",
+     "pop": true,
+     "note": "Elderly: tissue valve."
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "say": "{w}A young woman who wants children: tissue, because warfarin harms the foetus. {e}An elderly patient: tissue. {t}Tricuspid replacement: tissue. {y}Under thirty: mechanical.",
+   "title": "Which valve",
+   "head": [
+    "Patient",
+    "Valve"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "Wants children",
+      "Tissue: warfarin harms the foetus"
+     ],
+     "cue": "w"
+    },
+    {
+     "cells": [
+      "Elderly",
+      "Tissue"
+     ],
+     "cue": "e"
+    },
+    {
+     "cells": [
+      "Tricuspid position",
+      "Tissue"
+     ],
+     "cue": "t"
+    },
+    {
+     "cells": [
+      "Younger than 30",
+      "Mechanical"
+     ],
+     "cue": "y",
+     "hi": true
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Young patients wear tissue valves out. {answer}Younger than thirty.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "**Under 30:** mechanical"
+    }
+   ],
+   "answer": "A · **Under 30**"
+  }
+ ],
+ "look": "plate"
+}

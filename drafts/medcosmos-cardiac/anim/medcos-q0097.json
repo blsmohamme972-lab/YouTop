@@ -1,0 +1,171 @@
+{
+ "id": "medcos-q0097",
+ "topic": "Inotropes in the elderly after surgery",
+ "source": "MedCosmos · Q97",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which inotropes are safe for elderly patients with mild congestive heart failure after an operation?",
+   "text": "Elderly, mild **postoperative heart failure:** safe inotropes?"
+  },
+  {
+   "type": "answer",
+   "say": "The answers are {reveal}B, C, D and E. {state}Dopamine, amrinone, milrinone and dobutamine.",
+   "options": [
+    "Digitalis compounds",
+    "Dopamine",
+    "Amrinone",
+    "Milrinone",
+    "Dobutamine"
+   ],
+   "correct": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "statement": "All but **digitalis.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "A narrow margin",
+   "say": "{a}After an operation, an elderly patient's kidney function, potassium and magnesium all shift. {t}Digitalis has a narrow margin of safety: it builds up, and low potassium and magnesium make the heart more sensitive to it. Toxicity is common.",
+   "svg": "<svg viewBox=\"60 100 1180 820\" xmlns=\"http://www.w3.org/2000/svg\">\n  <g id=\"g1\"><rect x=\"160\" y=\"240\" width=\"90\" height=\"420\" rx=\"10\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"3\"/><rect id=\"gkf\" x=\"166\" y=\"328\" width=\"78\" height=\"326\" rx=\"6\" fill=\"#2D6CB0\"/><text class=\"s\" x=\"205.0\" y=\"694\" text-anchor=\"middle\">kidney</text></g>\n  <g id=\"g2\"><rect x=\"320\" y=\"240\" width=\"90\" height=\"420\" rx=\"10\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"3\"/><rect id=\"gpf\" x=\"326\" y=\"328\" width=\"78\" height=\"326\" rx=\"6\" fill=\"#2F7D5B\"/><text class=\"s\" x=\"365.0\" y=\"694\" text-anchor=\"middle\">K+</text></g>\n  <g id=\"g3\"><rect x=\"480\" y=\"240\" width=\"90\" height=\"420\" rx=\"10\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"3\"/><rect id=\"gmf\" x=\"486\" y=\"328\" width=\"78\" height=\"326\" rx=\"6\" fill=\"#C3952E\"/><text class=\"s\" x=\"525.0\" y=\"694\" text-anchor=\"middle\">Mg++</text></g>\n  <g id=\"g4\"><rect x=\"680\" y=\"240\" width=\"90\" height=\"420\" rx=\"10\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"3\"/><rect id=\"gdf\" x=\"686\" y=\"532\" width=\"78\" height=\"122\" rx=\"6\" fill=\"#C0392B\"/><text class=\"s\" x=\"725.0\" y=\"694\" text-anchor=\"middle\">digoxin</text></g>\n  <g id=\"l-a\"><text x=\"840\" y=\"300\" text-anchor=\"start\">after surgery, the</text><text x=\"840\" y=\"336\" text-anchor=\"start\">kidneys, potassium and</text><text x=\"840\" y=\"372\" text-anchor=\"start\">magnesium shift</text></g>\n  <g id=\"l-t\"><text class=\"bad\" x=\"840\" y=\"560\" text-anchor=\"start\">digoxin builds up:</text><text class=\"bad\" x=\"840\" y=\"596\" text-anchor=\"start\">toxicity is common</text><text class=\"bad\" x=\"840\" y=\"632\" text-anchor=\"start\">in the elderly</text></g>\n</svg>\n",
+   "hidden": [
+    "#g1",
+    "#g2",
+    "#g3",
+    "#g4",
+    "#l-a",
+    "#l-t"
+   ],
+   "steps": [
+    {
+     "cue": "a",
+     "do": "show",
+     "target": "#g1",
+     "dur": 0.3
+    },
+    {
+     "do": "show",
+     "target": "#g2",
+     "at": 0.2,
+     "dur": 0.3
+    },
+    {
+     "do": "show",
+     "target": "#g3",
+     "at": 0.4,
+     "dur": 0.3
+    },
+    {
+     "do": "to",
+     "target": "#gkf",
+     "at": 0.8,
+     "dur": 1.0,
+     "to": {
+      "attr": {
+       "y": 470,
+       "height": 184
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#gpf",
+     "at": 1.0,
+     "dur": 1.0,
+     "to": {
+      "attr": {
+       "y": 491,
+       "height": 163
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#gmf",
+     "at": 1.2,
+     "dur": 1.0,
+     "note": "Renal function, K+ and Mg++ fall.",
+     "to": {
+      "attr": {
+       "y": 491,
+       "height": 163
+      }
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-a",
+     "at": 1.0
+    },
+    {
+     "cue": "t",
+     "do": "show",
+     "target": "#g4",
+     "dur": 0.3
+    },
+    {
+     "do": "to",
+     "target": "#gdf",
+     "at": 0.4,
+     "dur": 1.6,
+     "note": "Digoxin accumulates: toxicity.",
+     "to": {
+      "attr": {
+       "y": 266,
+       "height": 388
+      }
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-t",
+     "at": 1.0
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "say": "{s}Dopamine, dobutamine, and the phosphodiesterase inhibitors amrinone and milrinone can be used safely, at the lowest effective dose, with monitoring. {d}Digitalis compounds are best avoided.",
+   "title": "Which to use",
+   "sides": [
+    {
+     "cue": "s",
+     "title": "Safe, monitored",
+     "tone": "good",
+     "lines": [
+      "Dopamine",
+      "Dobutamine",
+      "Amrinone, milrinone"
+     ]
+    },
+    {
+     "cue": "d",
+     "title": "Avoid",
+     "tone": "bad",
+     "lines": [
+      "Digitalis: narrow margin"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}The elderly kidney and shifting salts make digoxin dangerous. {answer}B, C, D and E.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Avoid **digitalis** post-op in the elderly"
+    }
+   ],
+   "answer": "B, C, D, E"
+  }
+ ],
+ "look": "plate"
+}

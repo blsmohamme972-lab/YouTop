@@ -1,0 +1,120 @@
+{
+ "id": "medcos-q0106",
+ "topic": "The balloon pump's commonest complication",
+ "source": "MedCosmos · Q106",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. What is the most frequent complication of intra-aortic balloon counterpulsation?",
+   "text": "Commonest **IABP** complication?"
+  },
+  {
+   "type": "answer",
+   "say": "The answer is {reveal}B. {state}Limb ischaemia.",
+   "options": [
+    "Stroke",
+    "Limb ischaemia",
+    "Arrhythmias",
+    "Aortic thrombosis"
+   ],
+   "correct": 1,
+   "statement": "**Limb ischaemia.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "The leg pays",
+   "say": "{c}The balloon catheter is passed up through the femoral artery. It can obstruct the femoral or iliac artery, {p}and the leg below becomes ischaemic: pale, cold and pulseless. {r}The risk is higher in women, in diabetics, and in patients with peripheral vascular disease.",
+   "svg": "<svg viewBox=\"60 80 1220 860\" xmlns=\"http://www.w3.org/2000/svg\">\n  <path d=\"M300 160 C420 140 580 140 700 160 L720 300 C700 330 640 330 620 300 L600 880 L520 880 L500 330 L480 880 L400 880 L380 300 C360 330 300 330 280 300 Z\" fill=\"#F0C9B0\" stroke=\"#B0805E\" stroke-width=\"5\"/>\n  <g id=\"art\"><path d=\"M440 120 L440 300 C436 500 440 700 440 870\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"28\"/><mask id=\"s3k1\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M440 120 L440 300 C436 500 440 700 440 870\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"22\"/></mask><g mask=\"url(#s3k1)\"><path class=\"dk\" d=\"M440 120 L440 300 C436 500 440 700 440 870\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"22\"/><path class=\"body\" d=\"M440 120 L440 300 C436 500 440 700 440 870\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"17.6\" transform=\"translate(-1.5 -1.8)\"/><path class=\"hi\" d=\"M440 120 L440 300 C436 500 440 700 440 870\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"6.6\" transform=\"translate(-3.3 -3.7)\" opacity=\".85\"/></g></g>\n  <path id=\"cath\" d=\"M300 330 C360 320 420 310 440 300 L440 60\" fill=\"none\" stroke=\"#565A61\" stroke-width=\"9\" stroke-linecap=\"round\"/>\n  <path id=\"pale\" d=\"M402 400 L480 400 L480 880 L400 880 Z\" fill=\"#C9D3EC\" opacity=\"0\"/>\n  <g id=\"l-c\"><path class=\"lead\" d=\"M750 248 L440 320\"/><circle class=\"dot\" cx=\"440\" cy=\"320\" r=\"6\"/><text class=\"bad\" x=\"760\" y=\"260\" text-anchor=\"start\">the catheter in the femoral</text><text class=\"bad\" x=\"760\" y=\"296\" text-anchor=\"start\">or iliac artery narrows</text><text class=\"bad\" x=\"760\" y=\"332\" text-anchor=\"start\">the flow to the leg</text></g>\n  <g id=\"l-p\"><path class=\"lead\" d=\"M750 508 L460 700\"/><circle class=\"dot\" cx=\"460\" cy=\"700\" r=\"6\"/><text class=\"bad\" x=\"760\" y=\"520\" text-anchor=\"start\">the leg below turns</text><text class=\"bad\" x=\"760\" y=\"556\" text-anchor=\"start\">pale, cold, pulseless</text></g>\n  <g id=\"l-r\"><text x=\"760\" y=\"760\" text-anchor=\"start\">more often in women,</text><text x=\"760\" y=\"796\" text-anchor=\"start\">diabetics, and vascular</text><text x=\"760\" y=\"832\" text-anchor=\"start\">disease</text></g>\n</svg>\n",
+   "hidden": [
+    "#cath",
+    "#l-c",
+    "#l-p",
+    "#l-r"
+   ],
+   "steps": [
+    {
+     "cue": "c",
+     "do": "draw",
+     "target": "#cath",
+     "dur": 1.2,
+     "note": "Femoral insertion of the balloon catheter."
+    },
+    {
+     "do": "show",
+     "target": "#l-c",
+     "at": 0.6
+    },
+    {
+     "cue": "p",
+     "do": "to",
+     "target": "#pale",
+     "dur": 1.4,
+     "note": "Ischaemia of the cannulated limb.",
+     "to": {
+      "attr": {
+       "opacity": 0.85
+      }
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-p",
+     "at": 0.6
+    },
+    {
+     "cue": "r",
+     "do": "show",
+     "target": "#l-r",
+     "at": 0.2,
+     "note": "Higher risk: women, diabetes, PVD."
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "say": "{p}After insertion, the pulses and the colour of the leg are checked often. {r}If the leg becomes ischaemic, the balloon is moved to the other side, or removed, and the artery repaired if needed.",
+   "title": "Watch and act",
+   "items": [
+    {
+     "cue": "p",
+     "text": "Check pulses and colour",
+     "sub": "every hour",
+     "tone": "good"
+    },
+    {
+     "cue": "r",
+     "text": "Ischaemic leg",
+     "sub": "move or remove the balloon",
+     "tone": "bad"
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{a}Stroke, arrhythmias and aortic thrombosis are much less common than leg ischaemia.",
+   "items": [
+    {
+     "cue": "a",
+     "option": "Stroke, arrhythmia, aortic thrombosis",
+     "why": "Much **less** common."
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Check the leg below the catheter. {answer}Limb ischaemia.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "IABP: watch the **leg**"
+    }
+   ],
+   "answer": "B · **Limb ischaemia**"
+  }
+ ],
+ "look": "plate"
+}

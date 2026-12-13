@@ -1,0 +1,124 @@
+{
+ "id": "medcos-q0087",
+ "topic": "Why adults get heart block",
+ "source": "MedCosmos · Q87",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. In adults, what is the most common cause of acquired complete heart block?",
+   "text": "Adults: commonest cause of **acquired complete heart block?**"
+  },
+  {
+   "type": "answer",
+   "say": "The answer is {reveal}B. {state}Sclerodegenerative disease.",
+   "options": [
+    "Ischaemic heart disease",
+    "Sclerodegenerative disease",
+    "Trauma",
+    "Cardiomegaly"
+   ],
+   "correct": 1,
+   "statement": "**Sclerodegenerative disease.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Wiring that wears out",
+   "say": "{a}With age, the conduction system can scar and degenerate, the disease described by Lenegre and Lev. {b}When both bundles fail, the block is complete. This is the commonest cause in adults. {i}Ischaemic heart disease is less common, and after an inferior infarction the block is often temporary.",
+   "svg": "<svg viewBox=\"-440 40 1600 1010\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><ellipse cx=\"470\" cy=\"922\" rx=\"290\" ry=\"26\" fill=\"#25282D\" opacity=\".16\" filter=\"url(#soft)\"/><g id=\"rpa\"><path d=\"M186 264 C300 248 430 252 566 268\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#3F4D94\" stroke-width=\"52\"/><mask id=\"s3k1\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M186 264 C300 248 430 252 566 268\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"46\"/></mask><g mask=\"url(#s3k1)\"><path class=\"dk\" d=\"M186 264 C300 248 430 252 566 268\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#5B6EBA\" stroke-width=\"46\"/><path class=\"body\" d=\"M186 264 C300 248 430 252 566 268\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#7F92D6\" stroke-width=\"36.8\" transform=\"translate(-3.2 -3.7)\"/><path class=\"hi\" d=\"M186 264 C300 248 430 252 566 268\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#AEBBEC\" stroke-width=\"13.8\" transform=\"translate(-6.9 -7.8)\" opacity=\".85\"/></g></g><g id=\"ao\"><path d=\"M742 396 C750 300 722 190 612 160 C520 136 438 196 432 296 C430 350 476 410 552 456\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"78\"/><mask id=\"s3k2\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M742 396 C750 300 722 190 612 160 C520 136 438 196 432 296 C430 350 476 410 552 456\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"72\"/></mask><g mask=\"url(#s3k2)\"><path class=\"dk\" d=\"M742 396 C750 300 722 190 612 160 C520 136 438 196 432 296 C430 350 476 410 552 456\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"72\"/><path class=\"body\" d=\"M742 396 C750 300 722 190 612 160 C520 136 438 196 432 296 C430 350 476 410 552 456\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"57.6\" transform=\"translate(-5.0 -5.8)\"/><path class=\"hi\" d=\"M742 396 C750 300 722 190 612 160 C520 136 438 196 432 296 C430 350 476 410 552 456\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"21.6\" transform=\"translate(-10.8 -12.2)\" opacity=\".85\"/></g></g><g id=\"neck\"><path d=\"M520 150 L512 84 M590 140 L592 74 M654 168 L674 104\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"32\"/><mask id=\"s3k3\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M520 150 L512 84 M590 140 L592 74 M654 168 L674 104\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"26\"/></mask><g mask=\"url(#s3k3)\"><path class=\"dk\" d=\"M520 150 L512 84 M590 140 L592 74 M654 168 L674 104\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"26\"/><path class=\"body\" d=\"M520 150 L512 84 M590 140 L592 74 M654 168 L674 104\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"20.8\" transform=\"translate(-1.8 -2.1)\"/><path class=\"hi\" d=\"M520 150 L512 84 M590 140 L592 74 M654 168 L674 104\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"7.8\" transform=\"translate(-3.9 -4.4)\" opacity=\".85\"/></g></g><g id=\"svc\"><path d=\"M282 92 L282 320\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#3F4D94\" stroke-width=\"66\"/><mask id=\"s3k4\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M282 92 L282 320\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"60\"/></mask><g mask=\"url(#s3k4)\"><path class=\"dk\" d=\"M282 92 L282 320\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#5B6EBA\" stroke-width=\"60\"/><path class=\"body\" d=\"M282 92 L282 320\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#7F92D6\" stroke-width=\"48.0\" transform=\"translate(-4.2 -4.8)\"/><path class=\"hi\" d=\"M282 92 L282 320\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#AEBBEC\" stroke-width=\"18.0\" transform=\"translate(-9.0 -10.2)\" opacity=\".85\"/></g></g><g id=\"ivc\"><path d=\"M222 700 L222 500\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#3F4D94\" stroke-width=\"62\"/><mask id=\"s3k5\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M222 700 L222 500\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"56\"/></mask><g mask=\"url(#s3k5)\"><path class=\"dk\" d=\"M222 700 L222 500\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#5B6EBA\" stroke-width=\"56\"/><path class=\"body\" d=\"M222 700 L222 500\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#7F92D6\" stroke-width=\"44.8\" transform=\"translate(-3.9 -4.5)\"/><path class=\"hi\" d=\"M222 700 L222 500\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#AEBBEC\" stroke-width=\"16.8\" transform=\"translate(-8.4 -9.5)\" opacity=\".85\"/></g></g><g id=\"lpa\"><path d=\"M560 268 C640 262 720 254 796 244\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#3F4D94\" stroke-width=\"52\"/><mask id=\"s3k6\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M560 268 C640 262 720 254 796 244\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"46\"/></mask><g mask=\"url(#s3k6)\"><path class=\"dk\" d=\"M560 268 C640 262 720 254 796 244\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#5B6EBA\" stroke-width=\"46\"/><path class=\"body\" d=\"M560 268 C640 262 720 254 796 244\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#7F92D6\" stroke-width=\"36.8\" transform=\"translate(-3.2 -3.7)\"/><path class=\"hi\" d=\"M560 268 C640 262 720 254 796 244\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#AEBBEC\" stroke-width=\"13.8\" transform=\"translate(-6.9 -7.8)\" opacity=\".85\"/></g></g><g id=\"pvs\"><path d=\"M770 344 L852 326 M776 404 L854 412\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"36\"/><mask id=\"s3k7\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M770 344 L852 326 M776 404 L854 412\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"30\"/></mask><g mask=\"url(#s3k7)\"><path class=\"dk\" d=\"M770 344 L852 326 M776 404 L854 412\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"30\"/><path class=\"body\" d=\"M770 344 L852 326 M776 404 L854 412\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"24.0\" transform=\"translate(-2.1 -2.4)\"/><path class=\"hi\" d=\"M770 344 L852 326 M776 404 L854 412\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"9.0\" transform=\"translate(-4.5 -5.1)\" opacity=\".85\"/></g></g><g id=\"la\"><path class=\"wall\" d=\"M566 318 C628 280 744 292 776 356 C796 408 764 440 700 442 L588 450 C560 420 548 366 566 318 Z\"/><mask id=\"s3k8\"><path d=\"M566 318 C628 280 744 292 776 356 C796 408 764 440 700 442 L588 450 C560 420 548 366 566 318 Z\" fill=\"#fff\"/><path d=\"M566 318 C628 280 744 292 776 356 C796 408 764 440 700 442 L588 450 C560 420 548 366 566 318 Z\" fill=\"#000\" transform=\"translate(-9 -11)\"/></mask><path class=\"shade\" d=\"M566 318 C628 280 744 292 776 356 C796 408 764 440 700 442 L588 450 C560 420 548 366 566 318 Z\" mask=\"url(#s3k8)\"/></g><path d=\"M580 330 C636 300 730 308 758 360 C772 400 750 424 700 426 L598 432 C576 410 568 368 580 330 Z\" id=\"lac\" fill=\"#F7DAD3\"/><g id=\"ra\"><path class=\"wall\" d=\"M236 292 C176 322 150 424 170 500 C180 540 222 532 262 524 L398 496 C412 430 396 350 352 306 C322 282 266 278 236 292 Z\"/><mask id=\"s3k9\"><path d=\"M236 292 C176 322 150 424 170 500 C180 540 222 532 262 524 L398 496 C412 430 396 350 352 306 C322 282 266 278 236 292 Z\" fill=\"#fff\"/><path d=\"M236 292 C176 322 150 424 170 500 C180 540 222 532 262 524 L398 496 C412 430 396 350 352 306 C322 282 266 278 236 292 Z\" fill=\"#000\" transform=\"translate(-9 -11)\"/></mask><path class=\"shade\" d=\"M236 292 C176 322 150 424 170 500 C180 540 222 532 262 524 L398 496 C412 430 396 350 352 306 C322 282 266 278 236 292 Z\" mask=\"url(#s3k9)\"/></g><path d=\"M244 308 C194 336 170 424 186 492 C194 520 224 514 258 508 L384 482 C394 426 380 358 342 320 C316 300 270 296 244 308 Z\" id=\"rac\" fill=\"#DDE2F4\"/><g id=\"vent\"><path class=\"muscle\" d=\"M246 520 C226 600 268 748 420 872 C470 912 540 916 584 880 C700 792 780 660 764 520 C758 468 730 440 696 432 L572 440 L548 396 C520 372 470 366 440 378 L402 470 Z\"/><path d=\"M246 520 C226 600 268 748 420 872 C470 912 540 916 584 880 C700 792 780 660 764 520 C758 468 730 440 696 432 L572 440 L548 396 C520 372 470 366 440 378 L402 470 Z\" fill=\"url(#hatch)\" stroke=\"none\" opacity=\".55\"/><mask id=\"s3k10\"><path d=\"M246 520 C226 600 268 748 420 872 C470 912 540 916 584 880 C700 792 780 660 764 520 C758 468 730 440 696 432 L572 440 L548 396 C520 372 470 366 440 378 L402 470 Z\" fill=\"#fff\"/><path d=\"M246 520 C226 600 268 748 420 872 C470 912 540 916 584 880 C700 792 780 660 764 520 C758 468 730 440 696 432 L572 440 L548 396 C520 372 470 366 440 378 L402 470 Z\" fill=\"#000\" transform=\"translate(-9 -11)\"/></mask><path class=\"shade\" d=\"M246 520 C226 600 268 748 420 872 C470 912 540 916 584 880 C700 792 780 660 764 520 C758 468 730 440 696 432 L572 440 L548 396 C520 372 470 366 440 378 L402 470 Z\" mask=\"url(#s3k10)\"/></g><g id=\"root\"><path d=\"M578 488 C556 456 530 430 506 406\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"62\"/><mask id=\"s3k11\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M578 488 C556 456 530 430 506 406\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"56\"/></mask><g mask=\"url(#s3k11)\"><path class=\"dk\" d=\"M578 488 C556 456 530 430 506 406\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"56\"/><path class=\"body\" d=\"M578 488 C556 456 530 430 506 406\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"44.8\" transform=\"translate(-3.9 -4.5)\"/><path class=\"hi\" d=\"M578 488 C556 456 530 430 506 406\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"16.8\" transform=\"translate(-8.4 -9.5)\" opacity=\".85\"/></g></g><path id=\"lv\" d=\"M688 462 C716 540 706 650 654 740 C624 798 584 846 552 858 C522 800 508 700 510 610 C511 550 520 500 540 462 Z\" fill=\"#F7DAD3\" stroke=\"#A9574A\" stroke-width=\"2.5\"/><path id=\"rv\" d=\"M288 532 C280 628 330 752 446 848 C470 858 478 832 470 792 C456 700 452 610 458 530 C462 478 474 432 492 404 L446 398 C434 436 414 472 392 506 Z\" fill=\"#DDE2F4\" stroke=\"#A9574A\" stroke-width=\"2.5\"/><path d=\"M602 418 L684 416 L686 468 L600 468 Z\" fill=\"#F7DAD3\"/><path d=\"M290 496 L392 472 L400 508 L292 540 Z\" fill=\"#DDE2F4\"/><path d=\"M543 462 C549 441 566 441 569 460 C574 441 591 441 597 462\" fill=\"none\" stroke=\"#F4E9D2\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"566\" cy=\"270\" r=\"31\" fill=\"#7F92D6\" stroke=\"#3F4D94\" stroke-width=\"3.5\"/><g id=\"pa\"><path d=\"M468 404 C480 350 516 308 566 270\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#3F4D94\" stroke-width=\"68\"/><mask id=\"s3k12\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M468 404 C480 350 516 308 566 270\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"62\"/></mask><g mask=\"url(#s3k12)\"><path class=\"dk\" d=\"M468 404 C480 350 516 308 566 270\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#5B6EBA\" stroke-width=\"62\"/><path class=\"body\" d=\"M468 404 C480 350 516 308 566 270\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#7F92D6\" stroke-width=\"49.6\" transform=\"translate(-4.3 -5.0)\"/><path class=\"hi\" d=\"M468 404 C480 350 516 308 566 270\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#AEBBEC\" stroke-width=\"18.6\" transform=\"translate(-9.3 -10.5)\" opacity=\".85\"/></g></g><path d=\"M520 262 L622 262\" stroke=\"#7F92D6\" stroke-width=\"38\" fill=\"none\"/><path d=\"M441 398 C448 420 466 422 470 400 C476 422 494 420 500 402\" fill=\"none\" stroke=\"#F4E9D2\" stroke-width=\"4\" stroke-linecap=\"round\"/><g id=\"pm\"><path class=\"muscle-dark\" d=\"M690 668 C672 650 650 632 640 612 C640 660 644 706 656 744 Z\"/><path class=\"muscle-dark\" d=\"M618 806 C610 776 600 744 594 716 C584 750 578 800 578 842 Z\"/><path class=\"chord\" fill=\"none\" d=\"M640 614 L666 532 M640 614 L634 550 M594 718 L632 552 M594 718 L662 534\"/><path class=\"muscle-dark\" d=\"M338 690 C352 670 362 650 366 630 C374 660 372 700 356 730 Z\"/><path class=\"chord\" fill=\"none\" d=\"M366 632 L310 586 M366 632 L362 574\"/></g><path id=\"band\" d=\"M462 700 C436 716 398 720 362 712\" fill=\"none\" stroke=\"#CF8274\" stroke-width=\"9\" stroke-linecap=\"round\"/><g id=\"mv\"><path id=\"mva\" class=\"tissue\" style=\"stroke-width:2.5\" d=\"M592 448 C600 490 612 524 634 552 C628 520 618 486 608 448 Z\"/><path id=\"mvp\" class=\"tissue\" style=\"stroke-width:2.5\" d=\"M694 448 C690 490 680 514 664 534 C676 506 682 480 680 448 Z\"/></g><g id=\"tv\"><path class=\"tissue\" style=\"stroke-width:2.5\" d=\"M394 500 C392 532 380 554 362 574 C372 548 378 528 380 502 Z\"/><path class=\"tissue\" style=\"stroke-width:2.5\" d=\"M284 528 C288 552 296 570 310 588 C304 566 298 548 298 524 Z\"/></g><path d=\"M286 326 C320 384 392 440 498 458\" fill=\"none\" stroke=\"#7A5A12\" stroke-width=\"8\" stroke-linecap=\"round\"/><path id=\"c-inter\" d=\"M286 326 C320 384 392 440 498 458\" fill=\"none\" stroke=\"#F2CB5C\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M494 502 C474 560 462 640 464 700 C440 716 400 720 364 712\" fill=\"none\" stroke=\"#7A5A12\" stroke-width=\"10\" stroke-linecap=\"round\"/><path id=\"c-rbb\" d=\"M494 502 C474 560 462 640 464 700 C440 716 400 720 364 712\" fill=\"none\" stroke=\"#F2CB5C\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M494 502 C506 540 514 600 516 660 C520 740 534 800 548 842\" fill=\"none\" stroke=\"#7A5A12\" stroke-width=\"10\" stroke-linecap=\"round\"/><path id=\"c-lbb\" d=\"M494 502 C506 540 514 600 516 660 C520 740 534 800 548 842\" fill=\"none\" stroke=\"#F2CB5C\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M514 620 C560 690 596 740 618 780\" fill=\"none\" stroke=\"#7A5A12\" stroke-width=\"9\" stroke-linecap=\"round\"/><path id=\"c-lf\" d=\"M514 620 C560 690 596 740 618 780\" fill=\"none\" stroke=\"#F2CB5C\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M498 458 C500 474 498 488 494 502\" fill=\"none\" stroke=\"#7A5A12\" stroke-width=\"12\" stroke-linecap=\"round\"/><path id=\"c-his\" d=\"M498 458 C500 474 498 488 494 502\" fill=\"none\" stroke=\"#F2CB5C\" stroke-width=\"8\" stroke-linecap=\"round\"/><ellipse id=\"sa\" cx=\"286\" cy=\"326\" rx=\"19\" ry=\"12\" fill=\"#F2CB5C\" stroke=\"#7A5A12\" stroke-width=\"3\"/><circle id=\"av\" cx=\"498\" cy=\"458\" r=\"15\" fill=\"#F2CB5C\" stroke=\"#7A5A12\" stroke-width=\"3\"/>\n  <g id=\"fib\"><path d=\"M470 500 l18 -10 l-6 22 l18 -8\" fill=\"none\" stroke=\"#6F6A60\" stroke-width=\"4\"/><path d=\"M500 600 l18 -10 l-6 22 l18 -8\" fill=\"none\" stroke=\"#6F6A60\" stroke-width=\"4\"/><path d=\"M470 690 l18 -10 l-6 22 l18 -8\" fill=\"none\" stroke=\"#6F6A60\" stroke-width=\"4\"/><path d=\"M520 760 l18 -10 l-6 22 l18 -8\" fill=\"none\" stroke=\"#6F6A60\" stroke-width=\"4\"/><path d=\"M420 640 l18 -10 l-6 22 l18 -8\" fill=\"none\" stroke=\"#6F6A60\" stroke-width=\"4\"/></g>\n  <path id=\"blk\" d=\"M470 480 L526 520 M526 480 L470 520\" stroke=\"#C0392B\" stroke-width=\"10\" stroke-linecap=\"round\"/>\n  <g id=\"l-a\"><path class=\"lead\" d=\"M-430 288 L500 600\"/><circle class=\"dot\" cx=\"500\" cy=\"600\" r=\"6\"/><text class=\"bad\" x=\"-420\" y=\"300\" text-anchor=\"start\">with age, the conduction</text><text class=\"bad\" x=\"-420\" y=\"336\" text-anchor=\"start\">system scars and</text><text class=\"bad\" x=\"-420\" y=\"372\" text-anchor=\"start\">degenerates (Lenegre, Lev)</text></g>\n  <g id=\"l-b\"><path class=\"lead\" d=\"M-430 548 L498 500\"/><circle class=\"dot\" cx=\"498\" cy=\"500\" r=\"6\"/><text class=\"bad\" x=\"-420\" y=\"560\" text-anchor=\"start\">complete heart block</text></g>\n  <g id=\"l-i\"><text x=\"-420\" y=\"760\" text-anchor=\"start\">after inferior infarction:</text><text x=\"-420\" y=\"796\" text-anchor=\"start\">less common, often</text><text x=\"-420\" y=\"832\" text-anchor=\"start\">temporary</text></g>\n</svg>\n",
+   "hidden": [
+    "#fib",
+    "#blk",
+    "#l-a",
+    "#l-b",
+    "#l-i"
+   ],
+   "steps": [
+    {
+     "cue": "a",
+     "do": "show",
+     "target": "#fib",
+     "dur": 1.0,
+     "note": "Idiopathic sclerosis and degeneration."
+    },
+    {
+     "do": "to",
+     "target": "#c-lbb",
+     "at": 0.6,
+     "dur": 1.0,
+     "to": {
+      "attr": {
+       "stroke": "#B9B2A6"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#c-rbb",
+     "at": 0.6,
+     "dur": 1.0,
+     "to": {
+      "attr": {
+       "stroke": "#B9B2A6"
+      }
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-a",
+     "at": 0.6
+    },
+    {
+     "cue": "b",
+     "do": "show",
+     "target": "#blk",
+     "pop": true,
+     "note": "Complete heart block."
+    },
+    {
+     "do": "show",
+     "target": "#l-b",
+     "at": 0.4
+    },
+    {
+     "cue": "i",
+     "do": "show",
+     "target": "#l-i",
+     "at": 0.2,
+     "note": "Ischaemic block: less common, often transient."
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{a}Ischaemic disease causes fewer cases. {c}Trauma and cardiac enlargement are rare causes. In children, by contrast, complete block is usually congenital, or follows heart surgery.",
+   "items": [
+    {
+     "cue": "a",
+     "option": "Ischaemic heart disease",
+     "why": "**Less** common."
+    },
+    {
+     "cue": "c",
+     "option": "Trauma, cardiomegaly",
+     "why": "**Rare.**"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}In adults, the wiring wears out with age. {answer}Sclerodegenerative disease.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "**Lenegre-Lev** degeneration"
+    }
+   ],
+   "answer": "B · **Sclerodegenerative**"
+  }
+ ],
+ "look": "plate"
+}

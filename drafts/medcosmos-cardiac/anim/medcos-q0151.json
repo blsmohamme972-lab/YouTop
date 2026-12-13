@@ -1,0 +1,174 @@
+{
+ "id": "medcos-q0151",
+ "topic": "The ions of a heartbeat",
+ "source": "MedCosmos · Q151",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which statements about the physiology of arrhythmias are true?",
+   "text": "**Arrhythmia physiology:** which are true?"
+  },
+  {
+   "type": "answer",
+   "say": "The answers are {reveal}A, C and D. {state}A stimulus opens fast sodium and slow calcium channels; potassium leaving repolarizes the cell; and, in the book, low potassium outside raises automaticity.",
+   "options": [
+    "Stimulus opens Na fast and Ca slow channels",
+    "Refractory: only Ca channels closed",
+    "K egress: rapid repolarization",
+    "Hypokalaemia raises automaticity",
+    "Catecholamines raise K outflow"
+   ],
+   "correct": [
+    0,
+    2,
+    3
+   ],
+   "statement": "**A, C, D.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "One action potential",
+   "say": "{r}At rest the cell is at about minus ninety. {n}A stimulus opens the fast sodium channels, sodium rushes in, and the voltage shoots up. {c}Then slow calcium channels open, and calcium coming in holds a plateau. {k}Finally potassium leaves the cell, and that outflow brings the rapid repolarization.",
+   "svg": "<svg viewBox=\"60 160 1180 800\" xmlns=\"http://www.w3.org/2000/svg\">\n<g id=\"ax\"><path d=\"M120 200 L120 640 L900 640\" fill=\"none\" stroke=\"#8F8A80\" stroke-width=\"4\" stroke-linecap=\"round\"/><text class=\"s\" x=\"510.0\" y=\"684\" text-anchor=\"middle\">time</text><text class=\"s\" x=\"98\" y=\"420.0\" text-anchor=\"middle\" transform=\"rotate(-90 98 420.0)\">mV</text></g><path id=\"p4\" d=\"M140 600 L300 600\" fill=\"none\" stroke=\"#565A61\" stroke-width=\"6\"/><path id=\"p0\" d=\"M300 600 L318 250\" fill=\"none\" stroke=\"#C0392B\" stroke-width=\"6\"/><path id=\"p2\" d=\"M318 250 L350 290 C420 300 500 310 560 340\" fill=\"none\" stroke=\"#2D6CB0\" stroke-width=\"6\"/><path id=\"p3\" d=\"M560 340 C610 420 640 560 690 600 L860 600\" fill=\"none\" stroke=\"#2F7D5B\" stroke-width=\"6\"/><g id=\"memb\"><rect x=\"140\" y=\"790\" width=\"760\" height=\"40\" rx=\"8\" fill=\"#F2D7C4\" stroke=\"#C99A7C\" stroke-width=\"3\"/><text class=\"s\" x=\"920\" y=\"776\">outside</text><text class=\"s\" x=\"920\" y=\"870\">inside</text></g>\n  <g id=\"na\"><path d=\"M300 730 L300 860\" stroke=\"#C0392B\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M286 842 L300 860 L314 842\" fill=\"none\" stroke=\"#C0392B\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"324\" y=\"786\" style=\"fill:#C0392B;font-size:30px;font-weight:700\">Na+</text></g>\n  <g id=\"ca\"><path d=\"M450 730 L450 860\" stroke=\"#2D6CB0\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M436 842 L450 860 L464 842\" fill=\"none\" stroke=\"#2D6CB0\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"474\" y=\"786\" style=\"fill:#2D6CB0;font-size:30px;font-weight:700\">Ca++</text></g>\n  <g id=\"k\"><path d=\"M640 860 L640 730\" stroke=\"#2F7D5B\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M626 748 L640 730 L654 748\" fill=\"none\" stroke=\"#2F7D5B\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"664\" y=\"786\" style=\"fill:#2F7D5B;font-size:30px;font-weight:700\">K+</text></g>\n  <g id=\"l-0\"><path class=\"lead\" d=\"M370 208 L312 270\"/><circle class=\"dot\" cx=\"312\" cy=\"270\" r=\"6\"/><text class=\"bad\" x=\"380\" y=\"220\" text-anchor=\"start\">fast sodium channels open:</text><text class=\"bad\" x=\"380\" y=\"256\" text-anchor=\"start\">the upstroke</text></g>\n  <g id=\"l-2\"><path class=\"lead\" d=\"M610 278 L500 312\"/><circle class=\"dot\" cx=\"500\" cy=\"312\" r=\"6\"/><text x=\"620\" y=\"290\" text-anchor=\"start\">slow calcium channels:</text><text x=\"620\" y=\"326\" text-anchor=\"start\">the plateau</text></g>\n  <g id=\"l-3\"><path class=\"lead\" d=\"M690 428 L630 470\"/><circle class=\"dot\" cx=\"630\" cy=\"470\" r=\"6\"/><text class=\"good\" x=\"700\" y=\"440\" text-anchor=\"start\">potassium leaves:</text><text class=\"good\" x=\"700\" y=\"476\" text-anchor=\"start\">rapid repolarization</text></g>\n</svg>\n",
+   "hidden": [
+    "#ax",
+    "#memb",
+    "#p4",
+    "#p0",
+    "#p2",
+    "#p3",
+    "#na",
+    "#ca",
+    "#k",
+    "#l-0",
+    "#l-2",
+    "#l-3"
+   ],
+   "steps": [
+    {
+     "cue": "r",
+     "do": "show",
+     "target": "#ax",
+     "dur": 0.4
+    },
+    {
+     "do": "show",
+     "target": "#memb",
+     "at": 0.2,
+     "dur": 0.4
+    },
+    {
+     "do": "draw",
+     "target": "#p4",
+     "at": 0.4,
+     "dur": 0.8
+    },
+    {
+     "cue": "n",
+     "do": "draw",
+     "target": "#p0",
+     "dur": 0.5,
+     "note": "Sodium in: the upstroke."
+    },
+    {
+     "do": "show",
+     "target": "#na",
+     "at": 0.3,
+     "pop": true
+    },
+    {
+     "do": "show",
+     "target": "#l-0",
+     "at": 0.6
+    },
+    {
+     "cue": "c",
+     "do": "draw",
+     "target": "#p2",
+     "dur": 1.4,
+     "note": "Calcium in: the plateau."
+    },
+    {
+     "do": "show",
+     "target": "#ca",
+     "at": 0.3,
+     "pop": true
+    },
+    {
+     "do": "show",
+     "target": "#l-2",
+     "at": 0.8
+    },
+    {
+     "cue": "k",
+     "do": "draw",
+     "target": "#p3",
+     "dur": 1.4,
+     "note": "Potassium out: repolarization."
+    },
+    {
+     "do": "show",
+     "target": "#k",
+     "at": 0.3,
+     "pop": true
+    },
+    {
+     "do": "show",
+     "target": "#l-3",
+     "at": 0.8
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "say": "{h}In the book, low potassium outside the cell makes it more excitable, and so raises automaticity. {c}So after heart surgery, potassium is kept up.",
+   "title": "Potassium and automaticity",
+   "items": [
+    {
+     "cue": "h",
+     "text": "Hypokalaemia",
+     "sub": "more automaticity",
+     "tone": "bad"
+    },
+    {
+     "cue": "c",
+     "text": "After surgery",
+     "sub": "keep potassium up",
+     "tone": "good"
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{b}In the effective refractory period, the fast sodium channels are inactivated, not only the calcium channels. {e}And catecholamines do not act by pushing potassium out of the cell.",
+   "items": [
+    {
+     "cue": "b",
+     "option": "Only Ca channels closed",
+     "why": "The **sodium** channels are inactivated."
+    },
+    {
+     "cue": "e",
+     "option": "Catecholamines raise K outflow",
+     "why": "**Not** their action."
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Sodium in, calcium holds, potassium out. {answer}A, C and D.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "**Na** in, **Ca** plateau, **K** out"
+    }
+   ],
+   "answer": "A, C, D"
+  }
+ ],
+ "look": "plate"
+}

@@ -1,0 +1,115 @@
+{
+ "id": "medcos-q0101",
+ "topic": "What bypass sets off",
+ "source": "MedCosmos · Q101",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. The humoral amplification system activated by cardiopulmonary bypass includes which of these?",
+   "text": "Bypass: the **humoral amplification system** includes?"
+  },
+  {
+   "type": "answer",
+   "say": "The answer is {reveal}E. {state}The coagulation cascade, the fibrinolytic cascade and complement, all three.",
+   "options": [
+    "Coagulation cascade",
+    "Fibrinolytic cascade",
+    "Complement activation",
+    "A and C",
+    "A, B and C"
+   ],
+   "correct": 4,
+   "statement": "**All three.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Three cascades at once",
+   "say": "{s}On bypass, blood meets foreign surfaces and shear. {a}The coagulation cascade is activated, {b}and the fibrinolytic cascade, {c}and complement, with the kallikrein-kinin system. Together they drive the bleeding, the capillary leak and the inflammation seen after bypass.",
+   "svg": "<svg viewBox=\"60 140 1220 760\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect x=\"100\" y=\"620\" width=\"1140\" height=\"90\" rx=\"20\" fill=\"#CBD0D5\" stroke=\"#767D86\" stroke-width=\"4\"/><text class=\"s\" x=\"670\" y=\"676\" text-anchor=\"middle\">blood on the bypass circuit: a foreign surface, and shear</text>\n  <g id=\"c1\"><path d=\"M330 600 L330 330\" stroke=\"#C0392B\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M330 470 L270 400 M330 470 L390 400 M330 380 L280 320 M330 380 L380 320\" stroke=\"#C0392B\" stroke-width=\"7\" stroke-linecap=\"round\"/><text class=\"s\" x=\"330\" y=\"270\" text-anchor=\"middle\">coagulation</text><text class=\"bad\" x=\"330\" y=\"230\" text-anchor=\"middle\">bleeding</text></g>\n  <g id=\"c2\"><path d=\"M670 600 L670 330\" stroke=\"#C3952E\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M670 470 L610 400 M670 470 L730 400 M670 380 L620 320 M670 380 L720 320\" stroke=\"#C3952E\" stroke-width=\"7\" stroke-linecap=\"round\"/><text class=\"s\" x=\"670\" y=\"270\" text-anchor=\"middle\">fibrinolysis</text><text class=\"bad\" x=\"670\" y=\"230\" text-anchor=\"middle\">bleeding</text></g>\n  <g id=\"c3\"><path d=\"M1010 600 L1010 330\" stroke=\"#6B4160\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M1010 470 L950 400 M1010 470 L1070 400 M1010 380 L960 320 M1010 380 L1060 320\" stroke=\"#6B4160\" stroke-width=\"7\" stroke-linecap=\"round\"/><text class=\"s\" x=\"1010\" y=\"270\" text-anchor=\"middle\">complement</text><text class=\"bad\" x=\"1010\" y=\"230\" text-anchor=\"middle\">leak, inflammation</text></g>\n</svg>\n",
+   "hidden": [
+    "#c1",
+    "#c2",
+    "#c3"
+   ],
+   "steps": [
+    {
+     "cue": "a",
+     "do": "show",
+     "target": "#c1",
+     "dur": 0.4
+    },
+    {
+     "do": "draw",
+     "target": "#c1 path",
+     "at": 0.2,
+     "dur": 1.0,
+     "note": "Coagulation cascade."
+    },
+    {
+     "cue": "b",
+     "do": "show",
+     "target": "#c2",
+     "dur": 0.4
+    },
+    {
+     "do": "draw",
+     "target": "#c2 path",
+     "at": 0.2,
+     "dur": 1.0,
+     "note": "Fibrinolytic cascade."
+    },
+    {
+     "cue": "c",
+     "do": "show",
+     "target": "#c3",
+     "dur": 0.4
+    },
+    {
+     "do": "draw",
+     "target": "#c3 path",
+     "at": 0.2,
+     "dur": 1.0,
+     "note": "Complement activation."
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "say": "{b}Bleeding, from consumed clotting factors and fibrinolysis. {l}A capillary leak. {i}And a whole-body inflammatory response.",
+   "title": "What they cause",
+   "items": [
+    {
+     "cue": "b",
+     "text": "Bleeding",
+     "tone": "bad"
+    },
+    {
+     "cue": "l",
+     "text": "Capillary leak",
+     "tone": "bad"
+    },
+    {
+     "cue": "i",
+     "text": "Inflammatory response",
+     "tone": "bad"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Coagulation, fibrinolysis, complement. {answer}A, B and C.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "**Three** cascades on bypass"
+    }
+   ],
+   "answer": "E · **A, B and C**"
+  }
+ ],
+ "look": "plate"
+}

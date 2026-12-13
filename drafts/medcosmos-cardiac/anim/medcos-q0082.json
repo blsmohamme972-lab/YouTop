@@ -1,0 +1,149 @@
+{
+ "id": "medcos-q0082",
+ "topic": "Four operations for atrial fibrillation",
+ "source": "MedCosmos · Q82",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which harms of atrial fibrillation does His bundle ablation, with a pacemaker, correct?",
+   "text": "**His bundle ablation** + pacemaker corrects which harms of AF?"
+  },
+  {
+   "type": "answer",
+   "say": "The answer is {reveal}A. {state}Only the sensation of an irregular rhythm.",
+   "options": [
+    "Sensation of an irregular rhythm",
+    "Loss of AV synchrony",
+    "Thromboembolism"
+   ],
+   "correct": 0,
+   "statement": "Only the **irregular sensation.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Regular ventricles, fibrillating atria",
+   "say": "{x}His bundle ablation cuts the path from the atria to the ventricles, and a pacemaker drives the ventricles at a regular rate. So the patient no longer feels an irregular heartbeat. {a}But the atria still fibrillate: atrial and ventricular beats are not in step, and clots can still form.",
+   "svg": "<svg viewBox=\"-200 30 1480 900\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><ellipse cx=\"500\" cy=\"900\" rx=\"300\" ry=\"26\" fill=\"#25282D\" opacity=\".16\" filter=\"url(#soft)\"/><g id=\"svc\"><path d=\"M330 40 L330 262\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#3F4D94\" stroke-width=\"82\"/><mask id=\"s3k1\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M330 40 L330 262\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"76\"/></mask><g mask=\"url(#s3k1)\"><path class=\"dk\" d=\"M330 40 L330 262\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#5B6EBA\" stroke-width=\"76\"/><path class=\"body\" d=\"M330 40 L330 262\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#7F92D6\" stroke-width=\"60.8\" transform=\"translate(-5.3 -6.1)\"/><path class=\"hi\" d=\"M330 40 L330 262\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#AEBBEC\" stroke-width=\"22.8\" transform=\"translate(-11.4 -12.9)\" opacity=\".85\"/></g></g><g id=\"pvs\"><path d=\"M960 300 L796 318 M960 404 L796 392\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"40\"/><mask id=\"s3k2\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M960 300 L796 318 M960 404 L796 392\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"34\"/></mask><g mask=\"url(#s3k2)\"><path class=\"dk\" d=\"M960 300 L796 318 M960 404 L796 392\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"34\"/><path class=\"body\" d=\"M960 300 L796 318 M960 404 L796 392\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"27.2\" transform=\"translate(-2.4 -2.7)\"/><path class=\"hi\" d=\"M960 300 L796 318 M960 404 L796 392\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"10.2\" transform=\"translate(-5.1 -5.8)\" opacity=\".85\"/></g></g><g id=\"body\"><path class=\"wall\" d=\"M300 196 C186 220 146 320 152 430 C160 610 330 790 520 884 C706 790 850 610 856 430 C862 318 820 214 704 196 C628 184 566 196 506 214 C442 196 372 184 300 196 Z\"/><mask id=\"s3k3\"><path d=\"M300 196 C186 220 146 320 152 430 C160 610 330 790 520 884 C706 790 850 610 856 430 C862 318 820 214 704 196 C628 184 566 196 506 214 C442 196 372 184 300 196 Z\" fill=\"#fff\"/><path d=\"M300 196 C186 220 146 320 152 430 C160 610 330 790 520 884 C706 790 850 610 856 430 C862 318 820 214 704 196 C628 184 566 196 506 214 C442 196 372 184 300 196 Z\" fill=\"#000\" transform=\"translate(-9 -11)\"/></mask><path class=\"shade\" d=\"M300 196 C186 220 146 320 152 430 C160 610 330 790 520 884 C706 790 850 610 856 430 C862 318 820 214 704 196 C628 184 566 196 506 214 C442 196 372 184 300 196 Z\" mask=\"url(#s3k3)\"/></g><path id=\"ra\" d=\"M206 300 C210 246 300 236 410 244 L490 254 L490 448 L214 448 C204 402 202 348 206 300 Z\" fill=\"#DDE2F4\" stroke=\"#A9574A\" stroke-width=\"2.5\"/><path id=\"la\" d=\"M510 254 L600 244 C706 236 790 250 798 306 C804 352 800 404 790 448 L510 448 Z\" fill=\"#F7DAD3\" stroke=\"#A9574A\" stroke-width=\"2.5\"/><path id=\"rv\" d=\"M204 496 L466 496 L482 806 C380 766 250 650 204 496 Z\" fill=\"#DDE2F4\" stroke=\"#A9574A\" stroke-width=\"2.5\"/><path id=\"lv\" d=\"M536 496 L786 496 C774 646 664 800 528 852 C518 724 524 600 536 496 Z\" fill=\"#F7DAD3\" stroke=\"#A9574A\" stroke-width=\"2.5\"/><g id=\"tv\"><path class=\"tissue\" style=\"stroke-width:2.5\" d=\"M214 470 C236 520 270 560 300 584 C290 548 270 508 262 470 Z\"/><path class=\"tissue\" style=\"stroke-width:2.5\" d=\"M466 470 C452 520 430 560 404 586 C410 548 420 508 418 470 Z\"/></g><g id=\"mv\"><path id=\"mva1\" class=\"tissue\" style=\"stroke-width:2.5\" d=\"M538 470 C548 520 566 556 596 584 C600 548 606 508 610 470 Z\"/><path id=\"mva2\" class=\"tissue\" style=\"stroke-width:2.5\" d=\"M610 470 C610 508 612 548 616 586 C652 560 660 520 664 470 Z\"/><path class=\"tissue\" style=\"stroke-width:2.5\" d=\"M786 470 C772 520 746 560 716 586 C722 548 734 508 734 470 Z\"/></g><g id=\"h-sv\"><path d=\"M484 258 C496 252 504 252 516 258 L516 300 C504 306 496 306 484 300 Z\" fill=\"#C9B6DA\"/><path d=\"M484 258 C496 252 504 252 516 258 M484 300 C496 306 504 306 516 300\" fill=\"none\" stroke=\"#8C3B30\" stroke-width=\"7\" stroke-linecap=\"round\"/></g><g id=\"h-sec\"><path d=\"M484 320 C496 314 504 314 516 320 L516 392 C504 398 496 398 484 392 Z\" fill=\"#C9B6DA\"/><path d=\"M484 320 C496 314 504 314 516 320 M484 392 C496 398 504 398 516 392\" fill=\"none\" stroke=\"#8C3B30\" stroke-width=\"7\" stroke-linecap=\"round\"/></g><g id=\"h-pri\"><path d=\"M484 408 C496 402 504 402 516 408 L516 448 C504 454 496 454 484 448 Z\" fill=\"#C9B6DA\"/><path d=\"M484 408 C496 402 504 402 516 408 M484 448 C496 454 504 454 516 448\" fill=\"none\" stroke=\"#8C3B30\" stroke-width=\"7\" stroke-linecap=\"round\"/></g><path id=\"h-vsd\" d=\"M462 530 L540 530 L540 586 L462 586 Z\" fill=\"#C9B6DA\"/><path id=\"f-lr\" d=\"M700 330 C620 340 560 356 500 356 C420 356 360 380 330 450 C310 520 320 600 360 680\" fill=\"none\" stroke=\"none\"/><path id=\"f-rl\" d=\"M300 330 C380 340 440 356 500 356 C580 356 640 370 680 400\" fill=\"none\" stroke=\"none\"/><path id=\"f-mr\" d=\"M650 720 C630 640 616 560 614 490 C612 430 640 380 690 330\" fill=\"none\" stroke=\"none\"/><path id=\"f-pri\" d=\"M700 390 C620 410 560 428 500 428 C430 428 380 440 340 470\" fill=\"none\" stroke=\"none\"/>\n  <path id=\"x\" d=\"M478 436 L522 480 M522 436 L478 480\" stroke=\"#C0392B\" stroke-width=\"12\" stroke-linecap=\"round\"/>\n  <g id=\"pm\"><rect x=\"-120\" y=\"120\" width=\"150\" height=\"100\" rx=\"30\" fill=\"#B9BEC6\" stroke=\"#565A61\" stroke-width=\"4\"/><path d=\"M30 170 C150 170 260 120 330 200 C380 300 380 520 380 700\" fill=\"none\" stroke=\"#565A61\" stroke-width=\"6\"/></g>\n  <path id=\"afr\" d=\"M-180 820 q2.8 7 5.7 0 q2.8 -7 5.7 0 l3 8 l4 -77 l4 84 l3 -15 q5.4 7 10.7 0 q5.4 -7 10.7 0 l3 8 l4 -77 l4 84 l3 -15 q3.9 7 7.8 0 q3.9 -7 7.8 0 l3 8 l4 -77 l4 84 l3 -15 q5.9 7 11.7 0 q5.9 -7 11.7 0 l3 8 l4 -77 l4 84 l3 -15 q6.0 7 12.1 0 q6.0 -7 12.1 0 l3 8 l4 -77 l4 84 l3 -15 q1.4 7 2.8 0 q1.4 -7 2.8 0 l3 8 l4 -77 l4 84 l3 -15 q1.0 7 1.9 0 q1.0 -7 1.9 0 l3 8 l4 -77 l4 84 l3 -15 q5.2 7 10.4 0 q5.2 -7 10.4 0 q5.2 7 10.4 0 l3 8 l4 -77 l4 84 l3 -15 q3.0 7 6.0 0 q3.0 -7 6.0 0 l3 8 l4 -77 l4 84 l3 -15 q2.8 7 5.6 0 q2.8 -7 5.6 0 l3 8 l4 -77 l4 84 l3 -15\" fill=\"none\" stroke=\"#C0392B\" stroke-width=\"4\"/>\n  <path id=\"reg\" d=\"M880 820 l11.5 0 q2.9 -14 5.8 0 l4.3 0 l1.4 8 l2.2 -78 l2.2 88 l1.4 -18 l7.2 0 q5.0 -24 10.1 0 l25.9 0 l11.5 0 q2.9 -14 5.8 0 l4.3 0 l1.4 8 l2.2 -78 l2.2 88 l1.4 -18 l7.2 0 q5.0 -24 10.1 0 l25.9 0 l11.5 0 q2.9 -14 5.8 0 l4.3 0 l1.4 8 l2.2 -78 l2.2 88 l1.4 -18 l7.2 0 q5.0 -24 10.1 0 l25.9 0 l11.5 0 q2.9 -14 5.8 0 l4.3 0 l1.4 8 l2.2 -78 l2.2 88 l1.4 -18 l7.2 0 q5.0 -24 10.1 0 l25.9 0 l11.5 0 q2.9 -14 5.8 0 l4.3 0 l1.4 8 l2.2 -78 l2.2 88 l1.4 -18 l7.2 0 q5.0 -24 10.1 0 l25.9 0\" fill=\"none\" stroke=\"#2F7D5B\" stroke-width=\"4\"/>\n  <g id=\"l-x\"><path class=\"lead\" d=\"M860 548 L500 458\"/><circle class=\"dot\" cx=\"500\" cy=\"458\" r=\"6\"/><text class=\"good\" x=\"870\" y=\"560\" text-anchor=\"start\">the His bundle is</text><text class=\"good\" x=\"870\" y=\"596\" text-anchor=\"start\">ablated; a pacemaker</text><text class=\"good\" x=\"870\" y=\"632\" text-anchor=\"start\">drives the ventricles</text></g>\n  <g id=\"l-a\"><path class=\"lead\" d=\"M140 628 L330 360\"/><circle class=\"dot\" cx=\"330\" cy=\"360\" r=\"6\"/><text class=\"bad\" x=\"130\" y=\"640\" text-anchor=\"end\">the atria still</text><text class=\"bad\" x=\"130\" y=\"676\" text-anchor=\"end\">fibrillate: no AV</text><text class=\"bad\" x=\"130\" y=\"712\" text-anchor=\"end\">synchrony, clots</text></g>\n</svg>\n",
+   "hidden": [
+    "#h-sv",
+    "#h-sec",
+    "#h-pri",
+    "#h-vsd",
+    "#x",
+    "#pm",
+    "#afr",
+    "#reg",
+    "#l-x",
+    "#l-a"
+   ],
+   "steps": [
+    {
+     "cue": "x",
+     "do": "show",
+     "target": "#x",
+     "pop": true,
+     "note": "His bundle ablation."
+    },
+    {
+     "do": "show",
+     "target": "#pm",
+     "at": 0.4,
+     "dur": 0.8
+    },
+    {
+     "do": "draw",
+     "target": "#reg",
+     "at": 1.0,
+     "dur": 1.4,
+     "note": "Paced: a regular ventricular rhythm."
+    },
+    {
+     "do": "show",
+     "target": "#l-x",
+     "at": 0.8
+    },
+    {
+     "cue": "a",
+     "do": "draw",
+     "target": "#afr",
+     "dur": 1.4,
+     "note": "The atria still fibrillate."
+    },
+    {
+     "do": "pulse",
+     "target": "#ra",
+     "at": 0.2,
+     "times": 4,
+     "scale": 1.02
+    },
+    {
+     "do": "pulse",
+     "target": "#la",
+     "at": 0.2,
+     "times": 4,
+     "scale": 1.02
+    },
+    {
+     "do": "show",
+     "target": "#l-a",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "say": "{h}His ablation and the corridor operation fix only the irregular feeling. {l}Left atrial isolation also restores AV synchrony. {m}Only the maze fixes all three, clots included.",
+   "title": "What each operation fixes",
+   "head": [
+    "Operation",
+    "Irregular feel · AV synchrony · Clots"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "His ablation + pacer",
+      "✓ · ✗ · ✗"
+     ],
+     "cue": "h",
+     "hi": true
+    },
+    {
+     "cells": [
+      "Corridor",
+      "✓ · ✗ · ✗"
+     ]
+    },
+    {
+     "cells": [
+      "Left atrial isolation",
+      "✓ · ✓ · ✗"
+     ],
+     "cue": "l"
+    },
+    {
+     "cells": [
+      "Maze",
+      "✓ · ✓ · ✓"
+     ],
+     "cue": "m"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}A regular pulse, but the atria still fibrillate. {answer}Only the irregular sensation.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "His ablation: **regular pulse only**"
+    }
+   ],
+   "answer": "A · **Irregular sensation**"
+  }
+ ],
+ "look": "plate"
+}

@@ -1,0 +1,238 @@
+{
+ "id": "medcos-q0071",
+ "topic": "Aortic regurgitation: when to wait",
+ "source": "MedCosmos · Q71",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. In which situation is medical management of aortic insufficiency logical?",
+   "text": "**Aortic insufficiency:** when is medical management logical?"
+  },
+  {
+   "type": "answer",
+   "say": "The answer is {reveal}A. {state}Moderate insufficiency with a normal end-systolic dimension.",
+   "options": [
+    "Moderate AI, normal end-systolic dimension",
+    "Moderate-severe AI with cardiomegaly",
+    "Moderate AI with heart failure",
+    "Moderate AI, end-systolic 70 mm"
+   ],
+   "correct": 0,
+   "statement": "**Normal end-systolic dimension.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Watch the ventricle",
+   "say": "{j}In chronic aortic insufficiency, blood leaks back into the ventricle with every beat. {n}While its end-systolic size is normal, medicines and follow-up with echocardiography are enough. {d}When the end-systolic dimension grows past about fifty to fifty-five millimetres, the ventricle is starting to fail, and the valve should be replaced before the damage is permanent.",
+   "svg": "<svg viewBox=\"100 40 1200 960\" xmlns=\"http://www.w3.org/2000/svg\">\n  <path id=\"law\" class=\"wall\" d=\"M262 300 L262 164 C262 54 638 54 638 164 L638 300 Z\"/><path id=\"la\" class=\"cavity\" d=\"M300 300 L300 170 C300 96 600 96 600 170 L600 300 Z\"/>\n  <path id=\"lw\" class=\"muscle\" d=\"M250 300 C250 560 350 780 450 824 C550 780 650 560 650 300 Z\"/><path id=\"lc\" class=\"cavity\" d=\"M300 300 C300 520 380 720 450 762 C520 720 600 520 600 300 Z\"/>\n  <g id=\"pa\"><path class=\"muscle-dark\" d=\"M346 690 L360 596 L386 600 L392 706 Z\"/></g><g id=\"pp\"><path class=\"muscle-dark\" d=\"M554 690 L540 596 L514 600 L508 706 Z\"/></g>\n  <path id=\"ca\" class=\"chord\" d=\"M454 332 L372 600\"/><path id=\"cp\" class=\"chord\" d=\"M446 332 L528 600\"/>\n  <path id=\"ant\" class=\"leaflet\" d=\"M300 300 L454 332\"/><path id=\"post\" class=\"leaflet\" d=\"M600 300 L446 332\"/>\n\n  <path id=\"jet\" d=\"M450 300 C440 420 436 560 450 700\" fill=\"none\" stroke=\"none\"/>\n  <g id=\"rN\"><path d=\"M322 520 L578 520\" stroke=\"#2F7D5B\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M322 500 L322 540 M578 500 L578 540\" stroke=\"#2F7D5B\" stroke-width=\"6\"/></g>\n  <g id=\"rD\"><path d=\"M214 520 L686 520\" stroke=\"#C0392B\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M214 500 L214 540 M686 500 L686 540\" stroke=\"#C0392B\" stroke-width=\"6\"/></g>\n  <g id=\"l-j\"><path class=\"lead\" d=\"M790 188 L450 360\"/><circle class=\"dot\" cx=\"450\" cy=\"360\" r=\"6\"/><text x=\"800\" y=\"200\" text-anchor=\"start\">moderate aortic leak</text><text x=\"800\" y=\"236\" text-anchor=\"start\">back into the ventricle</text></g>\n  <g id=\"l-n\"><path class=\"lead\" d=\"M790 428 L578 520\"/><circle class=\"dot\" cx=\"578\" cy=\"520\" r=\"6\"/><text class=\"good\" x=\"800\" y=\"440\" text-anchor=\"start\">end-systolic size normal:</text><text class=\"good\" x=\"800\" y=\"476\" text-anchor=\"start\">medicines, and echo</text><text class=\"good\" x=\"800\" y=\"512\" text-anchor=\"start\">follow-up</text></g>\n  <g id=\"l-d\"><path class=\"lead\" d=\"M790 668 L686 520\"/><circle class=\"dot\" cx=\"686\" cy=\"520\" r=\"6\"/><text class=\"bad\" x=\"800\" y=\"680\" text-anchor=\"start\">end-systolic size above</text><text class=\"bad\" x=\"800\" y=\"716\" text-anchor=\"start\">about 50 to 55 mm: the</text><text class=\"bad\" x=\"800\" y=\"752\" text-anchor=\"start\">ventricle starts to fail</text></g>\n</svg>\n",
+   "hidden": [
+    "#rN",
+    "#rD",
+    "#l-j",
+    "#l-n",
+    "#l-d"
+   ],
+   "steps": [
+    {
+     "cue": "j",
+     "do": "flow",
+     "path": "#jet",
+     "count": 7,
+     "dur": 1.6,
+     "color": "#C0392B",
+     "r": 8,
+     "note": "Chronic aortic regurgitation."
+    },
+    {
+     "do": "show",
+     "target": "#l-j",
+     "at": 0.4
+    },
+    {
+     "cue": "n",
+     "do": "show",
+     "target": "#rN",
+     "dur": 0.5,
+     "note": "Normal end-systolic dimension: medical follow-up."
+    },
+    {
+     "do": "show",
+     "target": "#l-n",
+     "at": 0.4
+    },
+    {
+     "cue": "d",
+     "do": "hide",
+     "target": "#rN",
+     "dur": 0.3
+    },
+    {
+     "do": "to",
+     "target": "#lw",
+     "dur": 1.6,
+     "ease": "power2.inOut",
+     "at": 0.0,
+     "to": {
+      "attr": {
+       "d": "M176 300 C160 596 318 800 450 810 C582 800 740 596 724 300 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#lc",
+     "dur": 1.6,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M208 300 C196 566 330 766 450 774 C570 766 704 566 692 300 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#la",
+     "dur": 1.6,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M208 300 L250 170 C270 96 630 96 650 170 L692 300 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#law",
+     "dur": 1.6,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M170 300 L212 164 C240 54 660 54 688 164 L730 300 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#ant",
+     "dur": 1.6,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M208 300 L398 404"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#post",
+     "dur": 1.6,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M692 300 L502 404"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#ca",
+     "dur": 1.6,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M398 404 L302 620"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#cp",
+     "dur": 1.6,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M502 404 L598 620"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#pa",
+     "dur": 1.6,
+     "ease": "power2.inOut",
+     "to": {
+      "x": -70,
+      "y": 20
+     }
+    },
+    {
+     "do": "to",
+     "target": "#pp",
+     "dur": 1.6,
+     "ease": "power2.inOut",
+     "to": {
+      "x": 70,
+      "y": 20
+     }
+    },
+    {
+     "cue": "d",
+     "do": "show",
+     "target": "#rD",
+     "at": 1.2,
+     "dur": 0.5,
+     "note": "ESD > 50-55 mm: operate."
+    },
+    {
+     "cue": "d",
+     "do": "show",
+     "target": "#l-d",
+     "at": 1.4
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "say": "{m}Moderate insufficiency with a normal end-systolic size: wait and watch. {o}Cardiomegaly on the chest film, heart failure, or an end-systolic dimension of seventy millimetres: operate.",
+   "title": "Wait, or operate",
+   "sides": [
+    {
+     "cue": "m",
+     "title": "Medical",
+     "tone": "good",
+     "lines": [
+      "Moderate AI",
+      "Normal end-systolic size",
+      "Echo follow-up"
+     ]
+    },
+    {
+     "cue": "o",
+     "title": "Operate",
+     "tone": "bad",
+     "lines": [
+      "Cardiomegaly",
+      "Heart failure",
+      "End-systolic 70 mm"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Watch the end-systolic size. {answer}Moderate insufficiency with a normal ventricle.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Normal **ESD:** medical management"
+    }
+   ],
+   "answer": "A · **Normal ESD**"
+  }
+ ],
+ "look": "plate"
+}

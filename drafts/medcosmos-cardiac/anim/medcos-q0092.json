@@ -1,0 +1,122 @@
+{
+ "id": "medcos-q0092",
+ "topic": "What drives a rate-responsive pacemaker",
+ "source": "MedCosmos · Q92",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which physiologic parameter do rate-modulated pacemakers use most often?",
+   "text": "**Rate-modulated pacing:** commonest sensor?"
+  },
+  {
+   "type": "answer",
+   "say": "The answer is {reveal}D. {state}Body motion.",
+   "options": [
+    "QT interval",
+    "Venous blood temperature",
+    "Mixed venous oxygen saturation",
+    "Body motion"
+   ],
+   "correct": 3,
+   "statement": "**Body motion.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Move, and the rate rises",
+   "say": "{s}When the sinus node cannot speed up, a rate-modulated pacemaker uses a sensor instead. {m}The most common senses body motion, with a piezoelectric crystal or an accelerometer in the generator. {r}As the patient walks, the pacing rate rises.",
+   "svg": "<svg viewBox=\"60 80 1220 860\" xmlns=\"http://www.w3.org/2000/svg\">\n<g id=\"walker\"><g transform=\"translate(330 760) scale(2.039)\"><path d=\"M-13 -92 L-17 -8 M13 -92 L19 -8\" stroke=\"#2A2F3A\" stroke-width=\"26\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-13 -92 L-17 -8 M13 -92 L19 -8\" stroke=\"#4A5266\" stroke-width=\"20\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-32 -4 L-10 -4 M12 -4 L36 -4\" stroke=\"#25282D\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M-34 -148 L-44 -92 M34 -148 L46 -96\" stroke=\"#3F4D94\" stroke-width=\"20\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-34 -148 L-44 -92 M34 -148 L46 -96\" stroke=\"#7F92D6\" stroke-width=\"14\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-32 -152 C-32 -170 32 -170 32 -152 L27 -84 C27 -74 -27 -74 -27 -84 Z\" fill=\"#7F92D6\" stroke=\"#3F4D94\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><path d=\"M-20 -156 C-22 -130 -20 -104 -16 -86\" fill=\"none\" stroke=\"#AEBBEC\" stroke-width=\"8\" stroke-linecap=\"round\" opacity=\".8\"/><circle cx=\"0\" cy=\"-186\" r=\"23\" fill=\"#EBC9A8\" stroke=\"#A8805A\" stroke-width=\"3.5\"/><circle cx=\"-7\" cy=\"-193\" r=\"7\" fill=\"#fff\" opacity=\".4\"/></g></g>\n  <g id=\"gen\"><rect x=\"300\" y=\"430\" width=\"70\" height=\"46\" rx=\"14\" fill=\"#B9BEC6\" stroke=\"#565A61\" stroke-width=\"3\"/></g>\n  <g id=\"acc\"><rect x=\"700\" y=\"240\" width=\"300\" height=\"200\" rx=\"26\" fill=\"#B9BEC6\" stroke=\"#565A61\" stroke-width=\"5\"/>\n   <rect x=\"780\" y=\"300\" width=\"140\" height=\"80\" rx=\"10\" fill=\"#E3D0B0\" stroke=\"#7A5418\" stroke-width=\"3\"/><text class=\"s\" x=\"850\" y=\"350\" text-anchor=\"middle\">crystal</text></g>\n  <g id=\"g1\"><rect x=\"1080\" y=\"240\" width=\"80\" height=\"420\" rx=\"10\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"3\"/><rect id=\"rtf\" x=\"1086\" y=\"532\" width=\"68\" height=\"122\" rx=\"6\" fill=\"#C0392B\"/><text class=\"s\" x=\"1120.0\" y=\"694\" text-anchor=\"middle\">rate</text></g>\n  <g id=\"l-m\"><path class=\"lead\" d=\"M690 548 L850 380\"/><circle class=\"dot\" cx=\"850\" cy=\"380\" r=\"6\"/><text class=\"good\" x=\"700\" y=\"560\" text-anchor=\"start\">it senses body motion:</text><text class=\"good\" x=\"700\" y=\"596\" text-anchor=\"start\">a piezoelectric crystal</text><text class=\"good\" x=\"700\" y=\"632\" text-anchor=\"start\">or an accelerometer</text></g>\n</svg>\n",
+   "hidden": [
+    "#gen",
+    "#acc",
+    "#g1",
+    "#l-m"
+   ],
+   "steps": [
+    {
+     "cue": "s",
+     "do": "show",
+     "target": "#gen",
+     "pop": true,
+     "note": "Generator in the chest."
+    },
+    {
+     "do": "show",
+     "target": "#acc",
+     "at": 0.4,
+     "dur": 0.6
+    },
+    {
+     "cue": "m",
+     "do": "pulse",
+     "target": "#acc",
+     "times": 3,
+     "scale": 1.03,
+     "note": "Activity sensor: crystal or accelerometer."
+    },
+    {
+     "do": "show",
+     "target": "#l-m",
+     "at": 0.6
+    },
+    {
+     "cue": "r",
+     "do": "to",
+     "target": "#walker",
+     "dur": 0.6,
+     "repeat": 3,
+     "yoyo": true,
+     "to": {
+      "x": 60
+     }
+    },
+    {
+     "do": "show",
+     "target": "#g1",
+     "at": 0.2,
+     "dur": 0.4
+    },
+    {
+     "do": "to",
+     "target": "#rtf",
+     "at": 0.6,
+     "dur": 1.6,
+     "note": "The pacing rate rises with activity.",
+     "to": {
+      "attr": {
+       "y": 307,
+       "height": 347
+      }
+     }
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "say": "{a}The QT interval, the temperature of venous blood, the mixed venous oxygen saturation and the minute ventilation have all been used, but less often than motion. Some devices combine two sensors, so that the rate follows effort more closely.",
+   "title": "Other sensors",
+   "items": [
+    {
+     "cue": "a",
+     "text": "QT, temperature, SvO2, ventilation",
+     "sub": "used less often"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Simple, sturdy, and in the generator. {answer}Body motion.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Rate response: **motion sensor**"
+    }
+   ],
+   "answer": "D · **Body motion**"
+  }
+ ],
+ "look": "plate"
+}

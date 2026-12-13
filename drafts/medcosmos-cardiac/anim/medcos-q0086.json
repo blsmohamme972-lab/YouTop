@@ -1,0 +1,130 @@
+{
+ "id": "medcos-q0086",
+ "topic": "Pacing through the skin",
+ "source": "MedCosmos · Q86",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Disadvantages of temporary pacing through chest skin electrodes include all of these except which?",
+   "text": "**Transcutaneous pacing:** which is **not** a drawback?"
+  },
+  {
+   "type": "answer",
+   "say": "The answer is {reveal}C. {state}Ventricular fibrillation.",
+   "options": [
+    "Skin burns",
+    "Painful muscle contractions",
+    "Ventricular fibrillation",
+    "Inability to pace"
+   ],
+   "correct": 2,
+   "statement": "**Ventricular fibrillation.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Current through the chest",
+   "say": "{p}Transcutaneous pacing sends current between two large pads on the chest. It is a quick emergency bridge. {b}But it can burn the skin, {m}make the chest muscles twitch painfully, {f}and sometimes fail to capture the heart. {n}It does not cause ventricular fibrillation.",
+   "svg": "<svg viewBox=\"60 80 1220 860\" xmlns=\"http://www.w3.org/2000/svg\">\n  <path d=\"M300 140 C380 110 620 110 700 140 C760 170 790 260 790 360 L780 860 L220 860 L210 360 C210 260 240 170 300 140 Z\" fill=\"#F0C9B0\" stroke=\"#B0805E\" stroke-width=\"5\"/>\n  <path d=\"M440 300 C470 420 530 420 560 300\" fill=\"none\" stroke=\"#D9A98C\" stroke-width=\"5\"/>\n  <g id=\"pads\"><rect x=\"360\" y=\"330\" width=\"120\" height=\"150\" rx=\"22\" fill=\"#E9E4DA\" stroke=\"#565A61\" stroke-width=\"5\"/><rect x=\"560\" y=\"430\" width=\"120\" height=\"150\" rx=\"22\" fill=\"#E9E4DA\" stroke=\"#565A61\" stroke-width=\"5\"/></g>\n  <path id=\"cur\" d=\"M420 410 C460 470 540 480 620 500\" fill=\"none\" stroke=\"none\"/>\n  <g id=\"burn\"><ellipse cx=\"420\" cy=\"405\" rx=\"72\" ry=\"88\" fill=\"none\" stroke=\"#C0392B\" stroke-width=\"6\" stroke-dasharray=\"10 8\"/></g>\n  <g id=\"mus\"><path d=\"M260 300 L330 330 M250 380 L320 400 M760 380 L700 410\" stroke=\"#C3952E\" stroke-width=\"7\" stroke-linecap=\"round\"/></g>\n  <g id=\"l-b\"><path class=\"lead\" d=\"M830 168 L480 380\"/><circle class=\"dot\" cx=\"480\" cy=\"380\" r=\"6\"/><text class=\"bad\" x=\"840\" y=\"180\" text-anchor=\"start\">skin burns under</text><text class=\"bad\" x=\"840\" y=\"216\" text-anchor=\"start\">the pads</text></g>\n  <g id=\"l-m\"><path class=\"lead\" d=\"M830 368 L760 380\"/><circle class=\"dot\" cx=\"760\" cy=\"380\" r=\"6\"/><text class=\"bad\" x=\"840\" y=\"380\" text-anchor=\"start\">painful twitching of</text><text class=\"bad\" x=\"840\" y=\"416\" text-anchor=\"start\">the chest muscles</text></g>\n  <g id=\"l-f\"><path class=\"lead\" d=\"M830 568 L620 500\"/><circle class=\"dot\" cx=\"620\" cy=\"500\" r=\"6\"/><text class=\"bad\" x=\"840\" y=\"580\" text-anchor=\"start\">it may fail to</text><text class=\"bad\" x=\"840\" y=\"616\" text-anchor=\"start\">capture the heart</text></g>\n  <g id=\"l-n\"><text class=\"good\" x=\"840\" y=\"760\" text-anchor=\"start\">it does not cause</text><text class=\"good\" x=\"840\" y=\"796\" text-anchor=\"start\">ventricular fibrillation</text></g>\n</svg>\n",
+   "hidden": [
+    "#pads",
+    "#burn",
+    "#mus",
+    "#l-b",
+    "#l-m",
+    "#l-f",
+    "#l-n"
+   ],
+   "steps": [
+    {
+     "cue": "p",
+     "do": "show",
+     "target": "#pads",
+     "dur": 0.6
+    },
+    {
+     "do": "flow",
+     "path": "#cur",
+     "at": 0.4,
+     "count": 6,
+     "dur": 1.4,
+     "color": "#E3A33B",
+     "r": 9,
+     "note": "Current between anterior chest pads."
+    },
+    {
+     "cue": "b",
+     "do": "show",
+     "target": "#burn",
+     "dur": 0.5,
+     "note": "Skin burns."
+    },
+    {
+     "do": "show",
+     "target": "#l-b",
+     "at": 0.3
+    },
+    {
+     "cue": "m",
+     "do": "show",
+     "target": "#mus",
+     "dur": 0.3
+    },
+    {
+     "do": "pulse",
+     "target": "#mus",
+     "at": 0.3,
+     "times": 4,
+     "scale": 1.06,
+     "note": "Painful muscle contractions."
+    },
+    {
+     "do": "show",
+     "target": "#l-m",
+     "at": 0.3
+    },
+    {
+     "cue": "f",
+     "do": "show",
+     "target": "#l-f",
+     "at": 0.2,
+     "note": "Failure to capture."
+    },
+    {
+     "cue": "n",
+     "do": "show",
+     "target": "#l-n",
+     "at": 0.2,
+     "note": "Not a cause of VF."
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "say": "{t}Skin pacing is used in an emergency, when the heart is too slow and there is no time for a wire. It holds the rhythm only until a transvenous or a permanent pacemaker can be placed.",
+   "title": "A bridge, not a destination",
+   "items": [
+    {
+     "cue": "t",
+     "text": "Bridge to transvenous or permanent pacing",
+     "tone": "good"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Burns, pain, failed capture, but no fibrillation. {answer}Ventricular fibrillation is not a drawback.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Skin pacing does **not** cause VF"
+    }
+   ],
+   "answer": "C · **Ventricular fibrillation**"
+  }
+ ],
+ "look": "plate"
+}

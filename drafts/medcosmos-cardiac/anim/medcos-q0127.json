@@ -1,0 +1,128 @@
+{
+ "id": "medcos-q0127",
+ "topic": "Facts about valve disease",
+ "source": "MedCosmos · Q127",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which statements about valvular heart disease are true?",
+   "text": "**Valve disease:** which are true?"
+  },
+  {
+   "type": "answer",
+   "say": "The answers are {reveal}C and D. {state}Stenosis is the commonest aortic lesion, and rheumatic disease the commonest cause of valve dysfunction.",
+   "options": [
+    "Mitral stenosis is the commonest lesion",
+    "The aortic valve is the most anterior",
+    "Stenosis: commonest aortic lesion",
+    "Rheumatic disease: commonest cause"
+   ],
+   "correct": [
+    2,
+    3
+   ],
+   "statement": "**C** and **D.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "The four valves from above",
+   "say": "{p}Seen from above, with the atria removed, the pulmonary valve sits most anterior, in front of and a little to the left of the aortic valve. {a}The commonest lesion of the aortic valve is stenosis, often from calcification of a bicuspid or an ageing valve.",
+   "svg": "<svg viewBox=\"60 80 1220 820\" xmlns=\"http://www.w3.org/2000/svg\">\n<g id=\"pv\"><circle cx=\"520\" cy=\"230\" r=\"80\" fill=\"#FBF9F4\" stroke=\"#2D6CB0\" stroke-width=\"9\"/><text class=\"s\" x=\"520\" y=\"240\" text-anchor=\"middle\">pulmonary</text></g><g id=\"av\"><circle cx=\"490\" cy=\"440\" r=\"90\" fill=\"#FBF9F4\" stroke=\"#C0392B\" stroke-width=\"9\"/><text class=\"s\" x=\"490\" y=\"450\" text-anchor=\"middle\">aortic</text></g><g id=\"mv\"><circle cx=\"680\" cy=\"620\" r=\"110\" fill=\"#FBF9F4\" stroke=\"#C0392B\" stroke-width=\"9\"/><text class=\"s\" x=\"680\" y=\"630\" text-anchor=\"middle\">mitral</text></g><g id=\"tv\"><circle cx=\"320\" cy=\"620\" r=\"110\" fill=\"#FBF9F4\" stroke=\"#2D6CB0\" stroke-width=\"9\"/><text class=\"s\" x=\"320\" y=\"630\" text-anchor=\"middle\">tricuspid</text></g>\n  <g id=\"cal\"><circle cx=\"480\" cy=\"420\" r=\"14\" fill=\"#F4EFD9\" stroke=\"#9A8F6A\" stroke-width=\"3\"/><circle cx=\"520\" cy=\"450\" r=\"12\" fill=\"#F4EFD9\" stroke=\"#9A8F6A\" stroke-width=\"3\"/><circle cx=\"450\" cy=\"470\" r=\"12\" fill=\"#F4EFD9\" stroke=\"#9A8F6A\" stroke-width=\"3\"/></g>\n  <text class=\"s\" x=\"120\" y=\"140\">front</text><path d=\"M140 160 L140 260\" stroke=\"#8F8A80\" stroke-width=\"5\" marker-end=\"\"/>\n  <g id=\"l-p\"><path class=\"lead\" d=\"M750 188 L600 230\"/><circle class=\"dot\" cx=\"600\" cy=\"230\" r=\"6\"/><text class=\"good\" x=\"760\" y=\"200\" text-anchor=\"start\">the pulmonary valve is</text><text class=\"good\" x=\"760\" y=\"236\" text-anchor=\"start\">the most anterior</text></g>\n  <g id=\"l-a\"><path class=\"lead\" d=\"M810 408 L580 440\"/><circle class=\"dot\" cx=\"580\" cy=\"440\" r=\"6\"/><text class=\"good\" x=\"820\" y=\"420\" text-anchor=\"start\">the aortic valve: stenosis</text><text class=\"good\" x=\"820\" y=\"456\" text-anchor=\"start\">is its commonest lesion</text></g>\n</svg>\n",
+   "hidden": [
+    "#pv",
+    "#av",
+    "#mv",
+    "#tv",
+    "#cal",
+    "#l-p",
+    "#l-a"
+   ],
+   "steps": [
+    {
+     "cue": "p",
+     "do": "show",
+     "target": "#pv",
+     "pop": true
+    },
+    {
+     "do": "show",
+     "target": "#av",
+     "at": 0.2,
+     "pop": true
+    },
+    {
+     "do": "show",
+     "target": "#mv",
+     "at": 0.4,
+     "pop": true
+    },
+    {
+     "do": "show",
+     "target": "#tv",
+     "at": 0.6,
+     "pop": true
+    },
+    {
+     "do": "pulse",
+     "target": "#pv",
+     "at": 1.0,
+     "times": 2,
+     "scale": 1.06,
+     "note": "The pulmonary valve is the most anterior."
+    },
+    {
+     "do": "show",
+     "target": "#l-p",
+     "at": 1.0
+    },
+    {
+     "cue": "a",
+     "do": "show",
+     "target": "#cal",
+     "dur": 0.8,
+     "note": "Aortic stenosis: the commonest aortic lesion."
+    },
+    {
+     "do": "show",
+     "target": "#l-a",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "say": "{r}In the book, rheumatic heart disease is the commonest cause of valve dysfunction, and it still is worldwide. {m}But mitral stenosis is not the commonest valve lesion overall.",
+   "title": "The commonest cause",
+   "items": [
+    {
+     "cue": "r",
+     "text": "Rheumatic heart disease",
+     "sub": "commonest cause",
+     "tone": "good"
+    },
+    {
+     "cue": "m",
+     "text": "Mitral stenosis",
+     "sub": "not the commonest lesion",
+     "tone": "bad"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Aortic stenosis is the aortic lesion; rheumatic disease, the cause. {answer}C and D.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "**Rheumatic;** aortic **stenosis**"
+    }
+   ],
+   "answer": "C, D"
+  }
+ ],
+ "look": "plate"
+}

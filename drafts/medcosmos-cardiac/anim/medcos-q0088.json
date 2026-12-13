@@ -1,0 +1,111 @@
+{
+ "id": "medcos-q0088",
+ "topic": "The commonest reason for a pacemaker",
+ "source": "MedCosmos · Q88",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. What is the most common indication for permanent pacing?",
+   "text": "Commonest indication for **permanent pacing?**"
+  },
+  {
+   "type": "answer",
+   "say": "The answer is {reveal}D. {state}Sick sinus syndrome.",
+   "options": [
+    "Complete heart block",
+    "Second-degree AV block",
+    "Chronic bifascicular block",
+    "Sick sinus syndrome"
+   ],
+   "correct": 3,
+   "statement": "**Sick sinus syndrome.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "A sinus node that stalls",
+   "say": "{s}In sick sinus syndrome, the sinus node fires too slowly, stops for long pauses, or alternates between fast and slow rhythms. {p}A pacemaker fills the pauses. It is the most common reason for permanent pacing.",
+   "svg": "<svg viewBox=\"60 120 1200 760\" xmlns=\"http://www.w3.org/2000/svg\">\n  <path id=\"ss\" d=\"M80 360 L120 360 l8 -14 l8 14 l10 0 l4 8 l6 -78 l6 84 l4 -14 l20 0 q14 -24 28 0 L260 360 l8 -14 l8 14 l10 0 l4 8 l6 -78 l6 84 l4 -14 l20 0 q14 -24 28 0 L400 360 l8 -14 l8 14 l10 0 l4 8 l6 -78 l6 84 l4 -14 l20 0 q14 -24 28 0 L840 360 l8 -14 l8 14 l10 0 l4 8 l6 -78 l6 84 l4 -14 l20 0 q14 -24 28 0 L980 360 l8 -14 l8 14 l10 0 l4 8 l6 -78 l6 84 l4 -14 l20 0 q14 -24 28 0 L1134 360\" fill=\"none\" stroke=\"#25282D\" stroke-width=\"5\"/>\n  <path id=\"ps\" d=\"M520 300 L820 300\" stroke=\"#C0392B\" stroke-width=\"6\" stroke-dasharray=\"14 10\"/>\n  <text id=\"tp\" class=\"bad\" x=\"670\" y=\"280\" text-anchor=\"middle\">sinus arrest</text>\n  <path id=\"pc\" d=\"M80 640 L120 640 l8 -14 l8 14 l10 0 l4 8 l6 -78 l6 84 l4 -14 l20 0 q14 -24 28 0 L260 640 l8 -14 l8 14 l10 0 l4 8 l6 -78 l6 84 l4 -14 l20 0 q14 -24 28 0 L400 640 l8 -14 l8 14 l10 0 l4 8 l6 -78 l6 84 l4 -14 l20 0 q14 -24 28 0 L540 640 l8 -14 l8 14 l10 0 l4 8 l6 -78 l6 84 l4 -14 l20 0 q14 -24 28 0 L680 640 l8 -14 l8 14 l10 0 l4 8 l6 -78 l6 84 l4 -14 l20 0 q14 -24 28 0 L820 640 l8 -14 l8 14 l10 0 l4 8 l6 -78 l6 84 l4 -14 l20 0 q14 -24 28 0 L960 640 l8 -14 l8 14 l10 0 l4 8 l6 -78 l6 84 l4 -14 l20 0 q14 -24 28 0 L1114 640\" fill=\"none\" stroke=\"#2F7D5B\" stroke-width=\"5\"/>\n  <path class=\"spk\" d=\"M540 580 L540 660\" stroke=\"#2D6CB0\" stroke-width=\"4\"/><path class=\"spk\" d=\"M680 580 L680 660\" stroke=\"#2D6CB0\" stroke-width=\"4\"/>\n  <g id=\"b-p\"><rect x=\"980\" y=\"540\" width=\"114\" height=\"46\" rx=\"23\" fill=\"#2D6CB0\"/><text x=\"1037.0\" y=\"572\" text-anchor=\"middle\" style=\"fill:#FBF9F4;font-size:26px;font-weight:600\">paced</text></g>\n</svg>\n",
+   "hidden": [
+    "#ss",
+    "#ps",
+    "#tp",
+    "#pc",
+    ".spk",
+    "#b-p"
+   ],
+   "steps": [
+    {
+     "cue": "s",
+     "do": "draw",
+     "target": "#ss",
+     "dur": 2.0,
+     "note": "Sinus bradycardia and arrest."
+    },
+    {
+     "do": "show",
+     "target": "#ps",
+     "at": 1.2,
+     "dur": 0.4
+    },
+    {
+     "do": "show",
+     "target": "#tp",
+     "at": 1.4
+    },
+    {
+     "cue": "p",
+     "do": "draw",
+     "target": "#pc",
+     "dur": 2.0,
+     "note": "Pacing fills the pauses."
+    },
+    {
+     "do": "show",
+     "target": ".spk",
+     "at": 1.0,
+     "dur": 0.3
+    },
+    {
+     "do": "show",
+     "target": "#b-p",
+     "at": 1.2,
+     "pop": true
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "say": "{c}Complete heart block is the other major indication, and the most dangerous one if left untreated. {b}Second-degree block depends on its type and level. And chronic bifascicular block without symptoms seldom needs a pacemaker.",
+   "title": "The other indications",
+   "items": [
+    {
+     "cue": "c",
+     "text": "Complete heart block",
+     "sub": "major, most dangerous",
+     "tone": "bad"
+    },
+    {
+     "cue": "b",
+     "text": "Second-degree, bifascicular",
+     "sub": "depends; seldom if no symptoms"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}A stalling sinus node is the commonest reason. {answer}Sick sinus syndrome.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "**Sick sinus:** most pacemakers"
+    }
+   ],
+   "answer": "D · **Sick sinus syndrome**"
+  }
+ ],
+ "look": "plate"
+}

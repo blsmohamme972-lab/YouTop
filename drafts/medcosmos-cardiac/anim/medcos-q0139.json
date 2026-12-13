@@ -1,0 +1,106 @@
+{
+ "id": "medcos-q0139",
+ "topic": "The risk of bypass surgery",
+ "source": "MedCosmos · Q139",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. A seventy-eight-year-old asks about the risks of coronary bypass. Which statements are true?",
+   "text": "**CABG risk** in the elderly: which are true?"
+  },
+  {
+   "type": "answer",
+   "say": "The answers are {reveal}A and B. {state}Over seventy, mortality more than doubles, and it is higher in women.",
+   "options": [
+    "Over 70: mortality more than double",
+    "Women: higher risk",
+    "Redo CABG: mortality unchanged",
+    "Ischaemic cardiomyopathy does better than hibernation"
+   ],
+   "correct": [
+    0,
+    1
+   ],
+   "statement": "**A** and **B.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Age and sex",
+   "say": "{o}Operative mortality in patients over seventy is more than double that in younger patients. {w}And women carry a higher operative risk than men, partly from smaller arteries and later presentation.",
+   "svg": "<svg viewBox=\"60 100 1180 800\" xmlns=\"http://www.w3.org/2000/svg\">\n  <path d=\"M120 700 L1120 700\" stroke=\"#8F8A80\" stroke-width=\"4\"/>\n  <text class=\"s\" x=\"140\" y=\"160\">operative mortality of CABG</text>\n  <g id=\"y\"><rect x=\"200\" y=\"540\" width=\"140\" height=\"160\" rx=\"10\" fill=\"#2F7D5B\"/><text class=\"s\" x=\"270\" y=\"740\" text-anchor=\"middle\">under 70</text></g><g id=\"o\"><rect x=\"400\" y=\"340\" width=\"140\" height=\"360\" rx=\"10\" fill=\"#C0392B\"/><text class=\"s\" x=\"470\" y=\"740\" text-anchor=\"middle\">over 70</text></g>\n  <g id=\"m\"><rect x=\"700\" y=\"520\" width=\"140\" height=\"180\" rx=\"10\" fill=\"#2D6CB0\"/><text class=\"s\" x=\"770\" y=\"740\" text-anchor=\"middle\">men</text></g><g id=\"w\"><rect x=\"900\" y=\"420\" width=\"140\" height=\"280\" rx=\"10\" fill=\"#C0392B\"/><text class=\"s\" x=\"970\" y=\"740\" text-anchor=\"middle\">women</text></g>\n  <text id=\"t2\" x=\"470\" y=\"320\" text-anchor=\"middle\" style=\"font-size:40px;font-weight:700;fill:#C0392B\">× 2+</text>\n</svg>\n",
+   "hidden": [
+    "#y",
+    "#o",
+    "#m",
+    "#w",
+    "#t2"
+   ],
+   "steps": [
+    {
+     "cue": "o",
+     "do": "show",
+     "target": "#y",
+     "dur": 0.5
+    },
+    {
+     "do": "show",
+     "target": "#o",
+     "at": 0.4,
+     "dur": 0.8,
+     "note": "Over 70: more than double."
+    },
+    {
+     "do": "show",
+     "target": "#t2",
+     "at": 1.0,
+     "pop": true
+    },
+    {
+     "cue": "w",
+     "do": "show",
+     "target": "#m",
+     "dur": 0.5
+    },
+    {
+     "do": "show",
+     "target": "#w",
+     "at": 0.4,
+     "dur": 0.8,
+     "note": "Women: higher risk."
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{c}A previous bypass raises mortality, not only complexity and complications. {d}Results are better when hibernating muscle, alive but not contracting, can recover after grafting, than in a fixed ischaemic cardiomyopathy.",
+   "items": [
+    {
+     "cue": "c",
+     "option": "Redo: mortality unchanged",
+     "why": "Mortality **rises.**"
+    },
+    {
+     "cue": "d",
+     "option": "Cardiomyopathy better",
+     "why": "**Hibernation** does better."
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Older and female mean higher risk. {answer}A and B.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "CABG risk: **age > 70,** **female**"
+    }
+   ],
+   "answer": "A, B"
+  }
+ ],
+ "look": "plate"
+}

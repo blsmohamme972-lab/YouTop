@@ -1,0 +1,132 @@
+{
+ "id": "medcos-q0078",
+ "topic": "Four false statements",
+ "source": "MedCosmos · Q78",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which statements about prosthetic valves are not true?",
+   "text": "Prosthetic valves: which are **not** true?"
+  },
+  {
+   "type": "answer",
+   "say": "The answers are {reveal}A, B, C and D. {state}All four statements are false.",
+   "options": [
+    "Bioprostheses: high haemolysis",
+    "Bioprostheses: less endocarditis",
+    "Mechanical valves fail at 7 to 10 years",
+    "Warfarin deaths near 5% a year"
+   ],
+   "correct": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "statement": "**All four** are false."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "How long each lasts",
+   "say": "{m}Modern mechanical valves rarely fail structurally, even after decades. {t}It is tissue valves that wear out, after about ten to fifteen years. {w}And fatal bleeding on warfarin occurs in well under one percent of patients a year, nowhere near five.",
+   "svg": "<svg viewBox=\"60 120 1200 760\" xmlns=\"http://www.w3.org/2000/svg\">\n<g id=\"mv1\"><circle cx=\"280\" cy=\"330\" r=\"110\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"14\"/><circle cx=\"280\" cy=\"330\" r=\"94\" fill=\"#E9E4DA\" stroke=\"#565A61\" stroke-width=\"6\"/><path d=\"M192 322 A88 88 0 0 1 368 322 Z\" fill=\"#6A6E76\" stroke=\"#2C2F34\" stroke-width=\"4\" opacity=\".92\"/><path d=\"M192 338 A88 88 0 0 0 368 338 Z\" fill=\"#6A6E76\" stroke=\"#2C2F34\" stroke-width=\"4\" opacity=\".92\"/><text class=\"s\" x=\"280\" y=\"496\" text-anchor=\"middle\">mechanical</text></g><g id=\"tv1\"><circle cx=\"280\" cy=\"650\" r=\"110\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"14\"/><circle cx=\"280\" cy=\"650\" r=\"94\" fill=\"#F3DDC8\" stroke=\"#B08A64\" stroke-width=\"4\"/><path d=\"M280 650 L280 556\" stroke=\"#8C6A48\" stroke-width=\"5\"/><path d=\"M280 650 L361 697\" stroke=\"#8C6A48\" stroke-width=\"5\"/><path d=\"M280 650 L199 697\" stroke=\"#8C6A48\" stroke-width=\"5\"/><text class=\"s\" x=\"280\" y=\"816\" text-anchor=\"middle\">tissue</text></g><g id=\"bm\"><rect x=\"460\" y=\"300\" width=\"700\" height=\"56\" rx=\"28\" fill=\"#2F7D5B\"/><text x=\"480\" y=\"338\" style=\"fill:#FBF9F4;font-size:28px;font-weight:700\">decades: rarely fails</text></g><g id=\"bt\"><rect x=\"460\" y=\"620\" width=\"360\" height=\"56\" rx=\"28\" fill=\"#C3952E\"/><text x=\"480\" y=\"658\" style=\"fill:#FBF9F4;font-size:28px;font-weight:700\">10 to 15 years</text></g>\n  <g id=\"l-w\"><text class=\"good\" x=\"470\" y=\"820\" text-anchor=\"start\">fatal warfarin bleeding: well under 1% a year</text></g>\n</svg>\n",
+   "hidden": [
+    "#mv1",
+    "#tv1",
+    "#bm",
+    "#bt",
+    "#l-w"
+   ],
+   "steps": [
+    {
+     "cue": "m",
+     "do": "show",
+     "target": "#mv1",
+     "pop": true
+    },
+    {
+     "do": "show",
+     "target": "#bm",
+     "at": 0.4,
+     "dur": 1.0,
+     "note": "Mechanical valves rarely fail structurally."
+    },
+    {
+     "cue": "t",
+     "do": "show",
+     "target": "#tv1",
+     "pop": true
+    },
+    {
+     "do": "show",
+     "target": "#bt",
+     "at": 0.4,
+     "dur": 0.8,
+     "note": "Tissue valves wear out after 10-15 years."
+    },
+    {
+     "cue": "w",
+     "do": "show",
+     "target": "#l-w",
+     "at": 0.2,
+     "note": "Warfarin mortality is well below 1% a year."
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "say": "{a}Haemolysis is not a typical problem of tissue valves. {b}Endocarditis is about as common with both kinds. {c}Mechanical valves do not fail at seven to ten years. {d}Warfarin deaths are far below five percent.",
+   "title": "Claim and truth",
+   "head": [
+    "Claim",
+    "Truth"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "Tissue: high haemolysis",
+      "Not typical"
+     ],
+     "cue": "a"
+    },
+    {
+     "cells": [
+      "Tissue: less endocarditis",
+      "Similar risk"
+     ],
+     "cue": "b"
+    },
+    {
+     "cells": [
+      "Mechanical fails at 7-10 y",
+      "Rarely fails"
+     ],
+     "cue": "c"
+    },
+    {
+     "cells": [
+      "Warfarin deaths ~5%/y",
+      "Well under 1%"
+     ],
+     "cue": "d"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Mechanical lasts, tissue wears, warfarin rarely kills. {answer}All four are false.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "**All four** statements are false"
+    }
+   ],
+   "answer": "A, B, C, D"
+  }
+ ],
+ "look": "plate"
+}

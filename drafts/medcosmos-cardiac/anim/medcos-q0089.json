@@ -1,0 +1,131 @@
+{
+ "id": "medcos-q0089",
+ "topic": "Smaller tip, lower threshold",
+ "source": "MedCosmos · Q89",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. What does decreasing the pacemaker electrode tip size do?",
+   "text": "Smaller **electrode tip** results in?"
+  },
+  {
+   "type": "answer",
+   "say": "The answer is {reveal}A. {state}Lower pacing thresholds.",
+   "options": [
+    "Lower pacing thresholds",
+    "Better sensing",
+    "Shorter battery life",
+    "Less discomfort"
+   ],
+   "correct": 0,
+   "statement": "**Lower thresholds.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Current density",
+   "say": "{b}A large tip spreads the current over a wide surface, so the density at the tissue is low. {s}A small tip concentrates the same current over a small surface. The density is higher, so the heart is captured at a lower output: a lower pacing threshold. {l}A lower threshold lets the device use less energy, and the battery lasts longer.",
+   "svg": "<svg viewBox=\"60 120 1200 760\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect x=\"80\" y=\"500\" width=\"1140\" height=\"200\" rx=\"20\" fill=\"#F0C9B0\" opacity=\".7\"/><text class=\"s\" x=\"650\" y=\"680\" text-anchor=\"middle\">myocardium</text>\n  <g id=\"big\"><path d=\"M340 180 L340 380\" stroke=\"#565A61\" stroke-width=\"14\"/><circle cx=\"340\" cy=\"440\" r=\"60\" fill=\"#8F949B\" stroke=\"#2C2F34\" stroke-width=\"4\"/><circle class=\"bigf\" cx=\"340\" cy=\"440\" r=\"86\" fill=\"none\" stroke=\"#E3A33B\" stroke-width=\"3\" opacity=\"0.4\"/><circle class=\"bigf\" cx=\"340\" cy=\"440\" r=\"112\" fill=\"none\" stroke=\"#E3A33B\" stroke-width=\"3\" opacity=\"0.3\"/><circle class=\"bigf\" cx=\"340\" cy=\"440\" r=\"138\" fill=\"none\" stroke=\"#E3A33B\" stroke-width=\"2\" opacity=\"0.2\"/></g>\n  <g id=\"sm\"><path d=\"M900 180 L900 420\" stroke=\"#565A61\" stroke-width=\"14\"/><circle cx=\"900\" cy=\"440\" r=\"20\" fill=\"#8F949B\" stroke=\"#2C2F34\" stroke-width=\"4\"/><circle class=\"smf\" cx=\"900\" cy=\"440\" r=\"34\" fill=\"none\" stroke=\"#E3A33B\" stroke-width=\"6\" opacity=\"0.95\"/><circle class=\"smf\" cx=\"900\" cy=\"440\" r=\"48\" fill=\"none\" stroke=\"#E3A33B\" stroke-width=\"5\" opacity=\"0.8\"/><circle class=\"smf\" cx=\"900\" cy=\"440\" r=\"62\" fill=\"none\" stroke=\"#E3A33B\" stroke-width=\"4\" opacity=\"0.6\"/><circle class=\"smf\" cx=\"900\" cy=\"440\" r=\"76\" fill=\"none\" stroke=\"#E3A33B\" stroke-width=\"3\" opacity=\"0.4\"/></g>\n  <text class=\"s\" x=\"340\" y=\"160\" text-anchor=\"middle\">large tip</text><text class=\"s\" x=\"900\" y=\"160\" text-anchor=\"middle\">small tip</text>\n  <g id=\"l-b\"><text x=\"120\" y=\"780\" text-anchor=\"start\">current spread out:</text><text x=\"120\" y=\"816\" text-anchor=\"start\">low density</text></g>\n  <g id=\"l-s\"><text class=\"good\" x=\"760\" y=\"780\" text-anchor=\"start\">current concentrated:</text><text class=\"good\" x=\"760\" y=\"816\" text-anchor=\"start\">captures at lower output</text></g>\n</svg>\n",
+   "hidden": [
+    "#big",
+    "#sm",
+    "#l-b",
+    "#l-s"
+   ],
+   "steps": [
+    {
+     "cue": "b",
+     "do": "show",
+     "target": "#big",
+     "dur": 0.6
+    },
+    {
+     "do": "to",
+     "target": ".bigf",
+     "at": 0.6,
+     "dur": 0.8,
+     "repeat": 2,
+     "yoyo": true,
+     "note": "Large tip: low current density.",
+     "to": {
+      "scale": 1.1,
+      "svgOrigin": "340 440"
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-b",
+     "at": 0.6
+    },
+    {
+     "cue": "s",
+     "do": "show",
+     "target": "#sm",
+     "dur": 0.6
+    },
+    {
+     "do": "to",
+     "target": ".smf",
+     "at": 0.6,
+     "dur": 0.6,
+     "repeat": 3,
+     "yoyo": true,
+     "note": "Small tip: high current density.",
+     "to": {
+      "scale": 1.15,
+      "svgOrigin": "900 440"
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-s",
+     "at": 0.8
+    },
+    {
+     "cue": "l",
+     "do": "pulse",
+     "target": "#sm",
+     "times": 2,
+     "scale": 1.04,
+     "note": "Lower threshold, longer battery life."
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{b}A small tip does not improve sensing. {c}It lengthens battery life, not shortens it. {d}And the patient feels no difference.",
+   "items": [
+    {
+     "cue": "b",
+     "option": "Better sensing",
+     "why": "**No** improvement."
+    },
+    {
+     "cue": "c",
+     "option": "Shorter battery life",
+     "why": "**Longer,** if anything."
+    },
+    {
+     "cue": "d",
+     "option": "Less discomfort",
+     "why": "No **difference.**"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Concentrate the current, capture more easily. {answer}Lower pacing thresholds.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Small tip: **lower threshold**"
+    }
+   ],
+   "answer": "A · **Lower threshold**"
+  }
+ ],
+ "look": "plate"
+}

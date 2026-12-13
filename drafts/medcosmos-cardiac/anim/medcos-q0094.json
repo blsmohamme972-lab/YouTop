@@ -1,0 +1,105 @@
+{
+ "id": "medcos-q0094",
+ "topic": "Where the pacemaker pocket goes",
+ "source": "MedCosmos · Q94",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Where should a transvenous pacemaker pocket be placed, on the non-dominant side?",
+   "text": "Pacemaker **pocket** goes over the?"
+  },
+  {
+   "type": "answer",
+   "say": "The answer is {reveal}A. {state}The anteromedial chest wall.",
+   "options": [
+    "Anteromedial chest wall",
+    "Anterolateral chest wall",
+    "Inferomedial chest wall",
+    "Inferolateral chest wall"
+   ],
+   "correct": 0,
+   "statement": "**Anteromedial.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "A quiet spot",
+   "say": "{p}The pocket is made on the non-dominant side, so the arm used most does not disturb the generator. It lies anteromedially, below the clavicle, on the pectoral fascia. {l}A lateral pocket, towards the armpit, is uncomfortable, lets the generator migrate, and pulls on the leads with shoulder movement. {i}An inferior pocket has the same problems, and needs longer leads.",
+   "svg": "<svg viewBox=\"60 80 1220 860\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M300 140 C380 110 620 110 700 140 C760 170 790 260 790 360 L780 860 L220 860 L210 360 C210 260 240 170 300 140 Z\" fill=\"#F0C9B0\" stroke=\"#B0805E\" stroke-width=\"5\"/><path d=\"M260 210 C340 236 420 236 480 222 M520 222 C580 236 660 236 740 210\" fill=\"none\" stroke=\"#C99A7C\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M440 300 C470 420 530 420 560 300\" fill=\"none\" stroke=\"#D9A98C\" stroke-width=\"5\"/>\n  <g id=\"pk\"><rect x=\"560\" y=\"270\" width=\"130\" height=\"90\" rx=\"30\" fill=\"#B9BEC6\" stroke=\"#565A61\" stroke-width=\"4\"/><path d=\"M600 270 C580 240 540 236 520 230\" fill=\"none\" stroke=\"#565A61\" stroke-width=\"5\"/></g>\n  <path id=\"x1\" d=\"M730 390 L780 440 M780 390 L730 440\" stroke=\"#C0392B\" stroke-width=\"9\" stroke-linecap=\"round\"/>\n  <path id=\"x2\" d=\"M560 620 L610 670 M610 620 L560 670\" stroke=\"#C0392B\" stroke-width=\"9\" stroke-linecap=\"round\"/>\n  <g id=\"l-p\"><path class=\"lead\" d=\"M830 188 L630 300\"/><circle class=\"dot\" cx=\"630\" cy=\"300\" r=\"6\"/><text class=\"good\" x=\"840\" y=\"200\" text-anchor=\"start\">below the clavicle,</text><text class=\"good\" x=\"840\" y=\"236\" text-anchor=\"start\">anteromedial, on the</text><text class=\"good\" x=\"840\" y=\"272\" text-anchor=\"start\">non-dominant side</text></g>\n  <g id=\"l-l\"><path class=\"lead\" d=\"M830 428 L760 420\"/><circle class=\"dot\" cx=\"760\" cy=\"420\" r=\"6\"/><text class=\"bad\" x=\"840\" y=\"440\" text-anchor=\"start\">lateral, towards the</text><text class=\"bad\" x=\"840\" y=\"476\" text-anchor=\"start\">axilla: pain, migration,</text><text class=\"bad\" x=\"840\" y=\"512\" text-anchor=\"start\">pull on the leads</text></g>\n  <g id=\"l-i\"><path class=\"lead\" d=\"M830 648 L590 650\"/><circle class=\"dot\" cx=\"590\" cy=\"650\" r=\"6\"/><text class=\"bad\" x=\"840\" y=\"660\" text-anchor=\"start\">inferior: the same,</text><text class=\"bad\" x=\"840\" y=\"696\" text-anchor=\"start\">and longer leads</text></g>\n</svg>\n",
+   "hidden": [
+    "#pk",
+    "#x1",
+    "#x2",
+    "#l-p",
+    "#l-l",
+    "#l-i"
+   ],
+   "steps": [
+    {
+     "cue": "p",
+     "do": "show",
+     "target": "#pk",
+     "dur": 0.8,
+     "note": "Anteromedial pocket below the clavicle."
+    },
+    {
+     "do": "show",
+     "target": "#l-p",
+     "at": 0.6
+    },
+    {
+     "cue": "l",
+     "do": "show",
+     "target": "#x1",
+     "pop": true,
+     "note": "Not lateral."
+    },
+    {
+     "do": "show",
+     "target": "#l-l",
+     "at": 0.4
+    },
+    {
+     "cue": "i",
+     "do": "show",
+     "target": "#x2",
+     "pop": true,
+     "note": "Not inferior."
+    },
+    {
+     "do": "show",
+     "target": "#l-i",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "say": "{d}The arm used most moves the shoulder most. On the other side, the leads are pulled less, and the generator is disturbed less.",
+   "title": "Why the non-dominant side",
+   "items": [
+    {
+     "cue": "d",
+     "text": "Less lead traction",
+     "sub": "less generator movement",
+     "tone": "good"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}High, inside, and on the quiet side. {answer}The anteromedial chest wall.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Pocket: **anteromedial,** under the clavicle"
+    }
+   ],
+   "answer": "A · **Anteromedial**"
+  }
+ ],
+ "look": "plate"
+}

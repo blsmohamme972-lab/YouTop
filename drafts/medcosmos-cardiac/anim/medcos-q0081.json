@@ -1,0 +1,123 @@
+{
+ "id": "medcos-q0081",
+ "topic": "AV node re-entry",
+ "source": "MedCosmos · Q81",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. AV node re-entry tachycardia is most likely with which electrophysiologic aberration?",
+   "text": "**AVNRT** starts with which block?"
+  },
+  {
+   "type": "answer",
+   "say": "The answer is {reveal}C. {state}Proximal antegrade block in the fast pathway.",
+   "options": [
+    "Antegrade block, slow pathway",
+    "Retrograde block, slow pathway",
+    "Antegrade block, fast pathway",
+    "Retrograde block, fast pathway"
+   ],
+   "correct": 2,
+   "statement": "**Antegrade block in the fast pathway.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "A circle in the node",
+   "say": "{p}The AV node has two pathways: a fast one, with a long refractory period, and a slow one, with a short one. {b}An early atrial beat finds the fast pathway still refractory, and is blocked going forward. {l}It travels down the slow pathway instead. By the time it reaches the bottom, the fast pathway has recovered, so the impulse returns up it, and circles again and again.",
+   "svg": "<svg viewBox=\"60 120 1200 760\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect x=\"300\" y=\"160\" width=\"400\" height=\"90\" rx=\"22\" fill=\"#F3D3C4\" stroke=\"#A9574A\" stroke-width=\"4\"/><text class=\"s\" x=\"500\" y=\"215\" text-anchor=\"middle\">atrium</text>\n  <rect x=\"380\" y=\"640\" width=\"240\" height=\"90\" rx=\"22\" fill=\"#E3D0B0\" stroke=\"#7A5418\" stroke-width=\"4\"/><text class=\"s\" x=\"500\" y=\"695\" text-anchor=\"middle\">His bundle</text>\n  <path id=\"fp\" d=\"M500 260 C380 320 360 520 500 640\" fill=\"none\" stroke=\"#2D6CB0\" stroke-width=\"12\" stroke-linecap=\"round\"/>\n  <path id=\"sp\" d=\"M500 260 C640 320 660 520 500 640\" fill=\"none\" stroke=\"#C3952E\" stroke-width=\"12\" stroke-linecap=\"round\" stroke-dasharray=\"4 14\"/>\n  <text class=\"s\" x=\"300\" y=\"460\" text-anchor=\"end\">fast</text><text class=\"s\" x=\"700\" y=\"460\">slow</text>\n  <path id=\"blk\" d=\"M380 330 L440 390 M440 330 L380 390\" stroke=\"#C0392B\" stroke-width=\"12\" stroke-linecap=\"round\"/>\n  <path id=\"down\" d=\"M500 260 C640 320 660 520 500 640\" fill=\"none\" stroke=\"none\"/>\n  <path id=\"up\" d=\"M500 640 C360 520 380 320 500 260\" fill=\"none\" stroke=\"none\"/>\n  <path id=\"loop\" d=\"M500 260 C640 320 660 520 500 640 C360 520 380 320 500 260\" fill=\"none\" stroke=\"none\"/>\n  <g id=\"l-p\"><path class=\"lead\" d=\"M750 208 L390 360\"/><circle class=\"dot\" cx=\"390\" cy=\"360\" r=\"6\"/><text x=\"760\" y=\"220\" text-anchor=\"start\">fast pathway: long</text><text x=\"760\" y=\"256\" text-anchor=\"start\">refractory period</text></g>\n  <g id=\"l-b\"><path class=\"lead\" d=\"M750 328 L410 360\"/><circle class=\"dot\" cx=\"410\" cy=\"360\" r=\"6\"/><text class=\"bad\" x=\"760\" y=\"340\" text-anchor=\"start\">an early beat is</text><text class=\"bad\" x=\"760\" y=\"376\" text-anchor=\"start\">blocked going down</text><text class=\"bad\" x=\"760\" y=\"412\" text-anchor=\"start\">the fast pathway</text></g>\n  <g id=\"l-l\"><path class=\"lead\" d=\"M750 548 L640 460\"/><circle class=\"dot\" cx=\"640\" cy=\"460\" r=\"6\"/><text class=\"bad\" x=\"760\" y=\"560\" text-anchor=\"start\">it goes down the slow</text><text class=\"bad\" x=\"760\" y=\"596\" text-anchor=\"start\">one, comes back up the</text><text class=\"bad\" x=\"760\" y=\"632\" text-anchor=\"start\">fast one, and circles</text></g>\n</svg>\n",
+   "hidden": [
+    "#blk",
+    "#l-p",
+    "#l-b",
+    "#l-l"
+   ],
+   "steps": [
+    {
+     "cue": "p",
+     "do": "show",
+     "target": "#l-p",
+     "at": 0.2,
+     "note": "Dual AV nodal pathways."
+    },
+    {
+     "cue": "b",
+     "do": "show",
+     "target": "#blk",
+     "pop": true,
+     "note": "Premature beat: antegrade block in the fast pathway."
+    },
+    {
+     "do": "show",
+     "target": "#l-b",
+     "at": 0.4
+    },
+    {
+     "cue": "l",
+     "do": "flow",
+     "path": "#down",
+     "count": 3,
+     "dur": 1.4,
+     "color": "#C3952E",
+     "r": 11
+    },
+    {
+     "do": "flow",
+     "path": "#up",
+     "at": 1.4,
+     "count": 3,
+     "dur": 1.0,
+     "color": "#2D6CB0",
+     "r": 11,
+     "note": "Down the slow pathway, back up the fast one."
+    },
+    {
+     "do": "flow",
+     "path": "#loop",
+     "at": 2.6,
+     "count": 4,
+     "dur": 1.6,
+     "color": "#C0392B",
+     "r": 11,
+     "note": "A re-entry circuit: AVNRT."
+    },
+    {
+     "do": "show",
+     "target": "#l-l",
+     "at": 1.2
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{a}A block in the slow pathway would leave the fast one to conduct normally. {d}A retrograde block in the fast pathway would stop the impulse coming back, so no circuit forms.",
+   "items": [
+    {
+     "cue": "a",
+     "option": "Block in the slow pathway",
+     "why": "Normal **fast** conduction."
+    },
+    {
+     "cue": "d",
+     "option": "Retrograde fast block",
+     "why": "**No return:** no circuit."
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Blocked down the fast, down the slow, back up the fast. {answer}Antegrade block in the fast pathway.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Early beat **blocked in the fast** pathway"
+    }
+   ],
+   "answer": "C · **Antegrade fast block**"
+  }
+ ],
+ "look": "plate"
+}

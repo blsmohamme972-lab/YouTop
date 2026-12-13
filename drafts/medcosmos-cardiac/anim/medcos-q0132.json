@@ -1,0 +1,113 @@
+{
+ "id": "medcos-q0132",
+ "topic": "How the coronary flow is regulated",
+ "source": "MedCosmos · Q132",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which statements about the physiology of the coronary circulation are true?",
+   "text": "**Coronary physiology:** which are true?"
+  },
+  {
+   "type": "answer",
+   "say": "The answers are {reveal}C and D. {state}Adenosine is the chief metabolic regulator, and sympathetic stimulation constricts the coronaries.",
+   "options": [
+    "Extraction can rise with demand",
+    "Flow is maximal in systole",
+    "Adenosine: chief metabolic regulator",
+    "Sympathetic stimulation constricts"
+   ],
+   "correct": [
+    2,
+    3
+   ],
+   "statement": "**C** and **D.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Flow, not extraction",
+   "say": "{s}In systole the contracting muscle squeezes its own vessels, so left coronary flow is greatest in diastole. {e}And the heart already extracts most of the oxygen from its blood at rest. So when demand rises, it needs more flow, not more extraction.",
+   "svg": "<svg viewBox=\"60 100 1220 800\" xmlns=\"http://www.w3.org/2000/svg\">\n<g id=\"ax\"><path d=\"M160 200 L160 760 L1060 760\" fill=\"none\" stroke=\"#8F8A80\" stroke-width=\"4\" stroke-linecap=\"round\"/><text class=\"s\" x=\"610.0\" y=\"804\" text-anchor=\"middle\">one beat</text><text class=\"s\" x=\"138\" y=\"480.0\" text-anchor=\"middle\" transform=\"rotate(-90 138 480.0)\">left coronary flow</text></g>\n  <rect id=\"sys\" x=\"280\" y=\"200\" width=\"180\" height=\"560\" fill=\"#C0392B\" fill-opacity=\".08\"/><text id=\"tsy\" class=\"s\" x=\"370\" y=\"230\" text-anchor=\"middle\">systole</text>\n  <path id=\"fl\" d=\"M180 620 L280 620 C300 690 340 700 380 690 C420 680 440 640 460 600 C500 380 560 340 640 360 C720 380 780 460 820 540 L880 620 C900 690 940 700 980 690\" fill=\"none\" stroke=\"#C0392B\" stroke-width=\"7\" stroke-linecap=\"round\"/>\n  <text id=\"tdi\" class=\"good\" x=\"640\" y=\"320\" text-anchor=\"middle\">most flow in diastole</text>\n  <g id=\"g1\"><rect x=\"1120\" y=\"240\" width=\"80\" height=\"420\" rx=\"10\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"3\"/><rect id=\"exf\" x=\"1126\" y=\"348\" width=\"68\" height=\"306\" rx=\"6\" fill=\"#2D6CB0\"/><text class=\"s\" x=\"1160.0\" y=\"694\" text-anchor=\"middle\">O2 extraction</text></g>\n  <g id=\"l-e\"><text x=\"760\" y=\"820\" text-anchor=\"start\">extraction is already near</text><text x=\"760\" y=\"856\" text-anchor=\"start\">maximal at rest: more need</text><text x=\"760\" y=\"892\" text-anchor=\"start\">means more flow</text></g>\n</svg>\n",
+   "hidden": [
+    "#sys",
+    "#tsy",
+    "#fl",
+    "#tdi",
+    "#g1",
+    "#l-e"
+   ],
+   "steps": [
+    {
+     "cue": "s",
+     "do": "show",
+     "target": "#sys",
+     "dur": 0.4
+    },
+    {
+     "do": "show",
+     "target": "#tsy",
+     "at": 0.2
+    },
+    {
+     "do": "draw",
+     "target": "#fl",
+     "at": 0.4,
+     "dur": 2.0,
+     "note": "Left coronary flow peaks in diastole."
+    },
+    {
+     "do": "show",
+     "target": "#tdi",
+     "at": 1.6
+    },
+    {
+     "cue": "e",
+     "do": "show",
+     "target": "#g1",
+     "dur": 0.4,
+     "note": "Extraction near maximal at rest."
+    },
+    {
+     "do": "show",
+     "target": "#l-e",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "say": "{a}When demand outstrips supply, the muscle releases adenosine, which dilates the coronaries: the most important metabolic regulator. {n}Sympathetic stimulation, through alpha receptors, constricts them, even when the output must rise.",
+   "title": "Who sets the flow",
+   "items": [
+    {
+     "cue": "a",
+     "text": "Adenosine",
+     "sub": "dilates: chief metabolic regulator",
+     "tone": "good"
+    },
+    {
+     "cue": "n",
+     "text": "Sympathetic, alpha",
+     "sub": "constricts the coronaries",
+     "tone": "bad"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Adenosine opens, alpha tone closes, diastole fills. {answer}C and D.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "**Adenosine;** flow in **diastole**"
+    }
+   ],
+   "answer": "C, D"
+  }
+ ],
+ "look": "plate"
+}

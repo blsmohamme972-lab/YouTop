@@ -1,0 +1,125 @@
+{
+ "id": "medcos-q0152",
+ "topic": "Starting the tachycardia on purpose",
+ "source": "MedCosmos · Q152",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. A seventy-two-year-old with episodes of ventricular tachycardia is to have an electrophysiological study. Which statements are true?",
+   "text": "**EP study** for VT: which are true?"
+  },
+  {
+   "type": "answer",
+   "say": "The answers are {reveal}A and B. {state}The goal is to induce the tachycardia, sustained or not; and fewer than five repetitive beats counts as non-inducible.",
+   "options": [
+    "Goal: sustained or non-sustained VT",
+    "Under 5 repetitive beats: non-inducible",
+    "Induced re-entry may be normal",
+    "Micro-reentry typical after MI",
+    "Macro-reentry typical of ischaemia"
+   ],
+   "correct": [
+    0,
+    1
+   ],
+   "statement": "**A** and **B.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Provoke it, then watch",
+   "say": "{s}A catheter in the right ventricle delivers a train of timed stimuli, and then one or more early extra beats. {o}If the heart answers with only a few repetitive beats, fewer than five, and returns to sinus rhythm, the patient is called non-inducible. {i}The goal of the study is to bring out the patient's own tachycardia, sustained or non-sustained, so that it can be studied and treated.",
+   "svg": "<svg viewBox=\"60 140 1400 640\" xmlns=\"http://www.w3.org/2000/svg\">\n  <g id=\"s1\"><path d=\"M120 260 L120 340\" stroke=\"#2D6CB0\" stroke-width=\"5\"/><path d=\"M150 260 L150 340\" stroke=\"#2D6CB0\" stroke-width=\"5\"/><path d=\"M180 260 L180 340\" stroke=\"#2D6CB0\" stroke-width=\"5\"/><path d=\"M210 260 L210 340\" stroke=\"#2D6CB0\" stroke-width=\"5\"/><path d=\"M240 260 L240 340\" stroke=\"#2D6CB0\" stroke-width=\"5\"/><path d=\"M270 260 L270 340\" stroke=\"#2D6CB0\" stroke-width=\"5\"/><text class=\"s\" x=\"120\" y=\"230\">programmed stimulation</text></g>\n  <path id=\"r1\" d=\"M300 330 q15.0 -124 30.0 0 q15.0 124 30.0 0 q15.0 -124 30.0 0 q15.0 124 30.0 0 q15.0 -124 30.0 0 q15.0 124 30.0 0\" fill=\"none\" stroke=\"#C0392B\" stroke-width=\"5\"/>\n  <path id=\"n1\" d=\"M480 330 l21.3 0 q5.3 -14 10.7 0 l8.0 0 l2.7 8 l4.0 -78 l4.0 88 l2.7 -18 l13.3 0 q9.3 -24 18.7 0 l48.0 0 l21.3 0 q5.3 -14 10.7 0 l8.0 0 l2.7 8 l4.0 -78 l4.0 88 l2.7 -18 l13.3 0 q9.3 -24 18.7 0 l48.0 0 l21.3 0 q5.3 -14 10.7 0 l8.0 0 l2.7 8 l4.0 -78 l4.0 88 l2.7 -18 l13.3 0 q9.3 -24 18.7 0 l48.0 0\" fill=\"none\" stroke=\"#2F7D5B\" stroke-width=\"4\"/>\n  <g id=\"s2\"><path d=\"M120 550 L120 630\" stroke=\"#2D6CB0\" stroke-width=\"5\"/><path d=\"M150 550 L150 630\" stroke=\"#2D6CB0\" stroke-width=\"5\"/><path d=\"M180 550 L180 630\" stroke=\"#2D6CB0\" stroke-width=\"5\"/><path d=\"M210 550 L210 630\" stroke=\"#2D6CB0\" stroke-width=\"5\"/><path d=\"M240 550 L240 630\" stroke=\"#2D6CB0\" stroke-width=\"5\"/><path d=\"M270 550 L270 630\" stroke=\"#2D6CB0\" stroke-width=\"5\"/></g>\n  <path id=\"r2\" d=\"M300 620 q14.5 -124 29.1 0 q14.5 124 29.1 0 q14.5 -124 29.1 0 q14.5 124 29.1 0 q14.5 -124 29.1 0 q14.5 124 29.1 0 q14.5 -124 29.1 0 q14.5 124 29.1 0 q14.5 -124 29.1 0 q14.5 124 29.1 0 q14.5 -124 29.1 0 q14.5 124 29.1 0 q14.5 -124 29.1 0 q14.5 124 29.1 0 q14.5 -124 29.1 0 q14.5 124 29.1 0 q14.5 -124 29.1 0 q14.5 124 29.1 0 q14.5 -124 29.1 0 q14.5 124 29.1 0 q14.5 -124 29.1 0 q14.5 124 29.1 0\" fill=\"none\" stroke=\"#C0392B\" stroke-width=\"5\"/>\n  <g id=\"l-1\"><text class=\"good\" x=\"960\" y=\"320\" text-anchor=\"start\">fewer than five beats:</text><text class=\"good\" x=\"960\" y=\"356\" text-anchor=\"start\">non-inducible</text></g>\n  <g id=\"l-2\"><text class=\"bad\" x=\"980\" y=\"610\" text-anchor=\"start\">the patient's own VT:</text><text class=\"bad\" x=\"980\" y=\"646\" text-anchor=\"start\">inducible, the goal</text></g>\n</svg>\n",
+   "hidden": [
+    "#s1",
+    "#r1",
+    "#n1",
+    "#s2",
+    "#r2",
+    "#l-1",
+    "#l-2"
+   ],
+   "steps": [
+    {
+     "cue": "s",
+     "do": "show",
+     "target": "#s1",
+     "dur": 0.6,
+     "note": "A train of stimuli."
+    },
+    {
+     "cue": "o",
+     "do": "draw",
+     "target": "#r1",
+     "dur": 0.8
+    },
+    {
+     "do": "draw",
+     "target": "#n1",
+     "at": 0.8,
+     "dur": 1.2,
+     "note": "Fewer than five: non-inducible."
+    },
+    {
+     "do": "show",
+     "target": "#l-1",
+     "at": 1.2
+    },
+    {
+     "cue": "i",
+     "do": "show",
+     "target": "#s2",
+     "dur": 0.5
+    },
+    {
+     "do": "draw",
+     "target": "#r2",
+     "at": 0.5,
+     "dur": 2.0,
+     "note": "The tachycardia induced."
+    },
+    {
+     "do": "show",
+     "target": "#l-2",
+     "at": 1.4
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{c}A re-entrant tachycardia induced from the ventricle is generally pathological, not normal. {d}And the book does not call tachycardia after infarction micro-reentry, {e}nor ischaemic tachycardia macro-reentry.",
+   "items": [
+    {
+     "cue": "c",
+     "option": "Induced re-entry may be normal",
+     "why": "It is **pathological.**"
+    },
+    {
+     "cue": "d",
+     "option": "Micro-reentry after MI",
+     "why": "**Not** as the book has it."
+    },
+    {
+     "cue": "e",
+     "option": "Macro-reentry in ischaemia",
+     "why": "**Not** as the book has it."
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Induce it to treat it; under five beats is non-inducible. {answer}A and B.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "EP study: **induce** VT; <5 beats = non-inducible"
+    }
+   ],
+   "answer": "A, B"
+  }
+ ],
+ "look": "plate"
+}

@@ -1,0 +1,154 @@
+{
+ "id": "medcos-q0154",
+ "topic": "The implantable defibrillator",
+ "source": "MedCosmos · Q154",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. A sixty-two-year-old woman, non-inducible at EP study, has poor left ventricular function without an aneurysm. Which statements about the implantable defibrillator are true?",
+   "text": "**AICD:** which are true?"
+  },
+  {
+   "type": "answer",
+   "say": "The answers are {reveal}B and E. {state}In the book, it halves mortality compared with drugs, and it can pace a tachycardia away as well as shock.",
+   "options": [
+    "Only recognizes VF, not VT",
+    "50% better mortality than drugs",
+    "Poor LV function: contraindication",
+    "Not for transplant candidates",
+    "Antitachycardia pacing and shocks"
+   ],
+   "correct": [
+    1,
+    4
+   ],
+   "statement": "**B** and **E.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "A guard in the chest",
+   "say": "{i}The device sits under the skin of the chest, with a lead in the right ventricle. {v}When it sees ventricular tachycardia, it can first try a quick burst of pacing, which often ends it, painlessly. {f}When it sees fibrillation, it delivers a shock.",
+   "svg": "<svg viewBox=\"160 80 1440 860\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M300 140 C380 110 620 110 700 140 C760 170 790 260 790 360 L780 860 L220 860 L210 360 C210 260 240 170 300 140 Z\" fill=\"#F0C9B0\" stroke=\"#B0805E\" stroke-width=\"5\"/><path d=\"M260 210 C340 236 420 236 480 222 M520 222 C580 236 660 236 740 210\" fill=\"none\" stroke=\"#C99A7C\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M440 300 C470 420 530 420 560 300\" fill=\"none\" stroke=\"#D9A98C\" stroke-width=\"5\"/>\n  <path id=\"hrt\" d=\"M500 470 C440 420 380 470 410 540 C430 590 480 630 500 660 C520 630 580 590 600 540 C620 470 560 420 500 470 Z\" fill=\"#E8A598\" stroke=\"#B4544A\" stroke-width=\"5\"/>\n  <g id=\"icd\"><rect x=\"560\" y=\"250\" width=\"140\" height=\"100\" rx=\"30\" fill=\"#B9BEC6\" stroke=\"#565A61\" stroke-width=\"4\"/><path d=\"M600 340 C560 400 520 470 500 600\" fill=\"none\" stroke=\"#565A61\" stroke-width=\"7\" stroke-linecap=\"round\"/><circle cx=\"500\" cy=\"600\" r=\"10\" fill=\"#2C2F34\"/></g>\n  <path id=\"t-vt\" d=\"M860 300 q13.0 -124 26.0 0 q13.0 124 26.0 0 q13.0 -124 26.0 0 q13.0 124 26.0 0 q13.0 -124 26.0 0 q13.0 124 26.0 0 q13.0 -124 26.0 0 q13.0 124 26.0 0 q13.0 -124 26.0 0 q13.0 124 26.0 0\" fill=\"none\" stroke=\"#C0392B\" stroke-width=\"5\"/>\n  <g id=\"atp\"><path d=\"M1130 230 L1130 310\" stroke=\"#2D6CB0\" stroke-width=\"5\"/><path d=\"M1152 230 L1152 310\" stroke=\"#2D6CB0\" stroke-width=\"5\"/><path d=\"M1174 230 L1174 310\" stroke=\"#2D6CB0\" stroke-width=\"5\"/><path d=\"M1196 230 L1196 310\" stroke=\"#2D6CB0\" stroke-width=\"5\"/><path d=\"M1218 230 L1218 310\" stroke=\"#2D6CB0\" stroke-width=\"5\"/><path d=\"M1240 230 L1240 310\" stroke=\"#2D6CB0\" stroke-width=\"5\"/></g>\n  <path id=\"t-s1\" d=\"M1260 300 l24.0 0 q6.0 -14 12.0 0 l9.0 0 l3.0 8 l4.5 -78 l4.5 88 l3.0 -18 l15.0 0 q10.5 -24 21.0 0 l54.0 0 l24.0 0 q6.0 -14 12.0 0 l9.0 0 l3.0 8 l4.5 -78 l4.5 88 l3.0 -18 l15.0 0 q10.5 -24 21.0 0 l54.0 0\" fill=\"none\" stroke=\"#2F7D5B\" stroke-width=\"4\"/>\n  <path id=\"t-vf\" d=\"M860 620 q9.4 20 18.8 3 q9.4 47 18.8 5 q9.4 38 18.8 5 q9.4 -75 18.8 -0 q9.4 71 18.8 2 q9.4 64 18.8 -5 q9.4 -5 18.8 -3 q9.4 7 18.8 1 q9.4 -78 18.8 -3 q9.4 -35 18.8 5 q9.4 43 18.8 -4 q9.4 48 18.8 -4 q9.4 19 18.8 -4 q9.4 -80 18.8 4 q9.4 -46 18.8 -3 q9.4 77 18.8 4\" fill=\"none\" stroke=\"#C0392B\" stroke-width=\"4\"/>\n  <path id=\"zap\" d=\"M1200 520 L1170 610 L1210 610 L1180 700\" fill=\"none\" stroke=\"#E3A33B\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>\n  <path id=\"t-s2\" d=\"M1260 620 l24.0 0 q6.0 -14 12.0 0 l9.0 0 l3.0 8 l4.5 -78 l4.5 88 l3.0 -18 l15.0 0 q10.5 -24 21.0 0 l54.0 0 l24.0 0 q6.0 -14 12.0 0 l9.0 0 l3.0 8 l4.5 -78 l4.5 88 l3.0 -18 l15.0 0 q10.5 -24 21.0 0 l54.0 0\" fill=\"none\" stroke=\"#2F7D5B\" stroke-width=\"4\"/>\n  <g id=\"l-a\"><text class=\"good\" x=\"860\" y=\"200\" text-anchor=\"start\">VT: antitachycardia pacing</text></g>\n  <g id=\"l-f\"><text class=\"good\" x=\"860\" y=\"760\" text-anchor=\"start\">VF: a shock</text></g>\n</svg>\n",
+   "hidden": [
+    "#hrt",
+    "#icd",
+    "#t-vt",
+    "#atp",
+    "#t-s1",
+    "#t-vf",
+    "#zap",
+    "#t-s2",
+    "#l-a",
+    "#l-f"
+   ],
+   "steps": [
+    {
+     "cue": "i",
+     "do": "show",
+     "target": "#hrt",
+     "dur": 0.4
+    },
+    {
+     "do": "show",
+     "target": "#icd",
+     "at": 0.4,
+     "dur": 0.8
+    },
+    {
+     "cue": "v",
+     "do": "draw",
+     "target": "#t-vt",
+     "dur": 1.0
+    },
+    {
+     "do": "show",
+     "target": "#atp",
+     "at": 1.0,
+     "dur": 0.4
+    },
+    {
+     "do": "draw",
+     "target": "#t-s1",
+     "at": 1.4,
+     "dur": 0.8,
+     "note": "Antitachycardia pacing."
+    },
+    {
+     "do": "show",
+     "target": "#l-a",
+     "at": 0.6
+    },
+    {
+     "cue": "f",
+     "do": "draw",
+     "target": "#t-vf",
+     "dur": 1.2
+    },
+    {
+     "do": "show",
+     "target": "#zap",
+     "at": 1.2,
+     "pop": true
+    },
+    {
+     "do": "draw",
+     "target": "#t-s2",
+     "at": 1.5,
+     "dur": 0.8,
+     "note": "A shock for fibrillation."
+    },
+    {
+     "do": "show",
+     "target": "#l-f",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "say": "{n}In the book, when a defibrillator is appropriate, it improves mortality by about half compared with drug therapy.",
+   "title": "Against drugs",
+   "cue": "n",
+   "value": "50",
+   "unit": "%",
+   "caption": "better mortality than drug therapy"
+  },
+  {
+   "type": "whynot",
+   "say": "{a}It recognises tachycardia, not only fibrillation. {c}Poor ventricular function is a reason to fit one, not a contraindication. {d}And it is often used as a bridge while patients wait for a transplant.",
+   "items": [
+    {
+     "cue": "a",
+     "option": "Only recognizes VF",
+     "why": "It treats **VT** too."
+    },
+    {
+     "cue": "c",
+     "option": "Poor LV: contraindication",
+     "why": "**Not** a contraindication."
+    },
+    {
+     "cue": "d",
+     "option": "Not for transplant waiting",
+     "why": "Often a **bridge.**"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Pace the tachycardia, shock the fibrillation. {answer}B and E.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "AICD: **pacing** for VT, **shock** for VF"
+    }
+   ],
+   "answer": "B, E"
+  }
+ ],
+ "look": "plate"
+}

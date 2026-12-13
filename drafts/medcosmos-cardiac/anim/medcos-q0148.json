@@ -1,0 +1,127 @@
+{
+ "id": "medcos-q0148",
+ "topic": "Surgery for ventricular tachycardia",
+ "source": "MedCosmos · Q148",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. A seventy-seven-year-old with a healed infarction has a ventricular arrhythmia that drugs cannot control. Which statements are true?",
+   "text": "Refractory **VT** after an old MI: which are true?"
+  },
+  {
+   "type": "answer",
+   "say": "The answers are {reveal}B, C and D. {state}Inducible at study: operate; but not after a recent infarction, nor with ventricular failure.",
+   "options": [
+    "Catheter DC ablation likely succeeds",
+    "Inducible at EP study: operate",
+    "Recent MI: contraindication",
+    "Ventricular failure: contraindication",
+    "Monomorphic VT least resectable"
+   ],
+   "correct": [
+    1,
+    2,
+    3
+   ],
+   "statement": "**B, C, D.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "A circuit at the scar",
+   "say": "{s}After a healed infarction, the tachycardia circles around the border of the scar. {i}If it can be started at an electrophysiological study, it can be mapped, and the book holds that this is an indication to operate.",
+   "svg": "<svg viewBox=\"100 40 1240 960\" xmlns=\"http://www.w3.org/2000/svg\">\n  <path id=\"law\" class=\"wall\" d=\"M262 300 L262 164 C262 54 638 54 638 164 L638 300 Z\"/><path id=\"la\" class=\"cavity\" d=\"M300 300 L300 170 C300 96 600 96 600 170 L600 300 Z\"/>\n  <path id=\"lw\" class=\"muscle\" d=\"M250 300 C250 560 350 780 450 824 C550 780 650 560 650 300 Z\"/><path id=\"lc\" class=\"cavity\" d=\"M300 300 C300 520 380 720 450 762 C520 720 600 520 600 300 Z\"/>\n  <g id=\"pa\"><path class=\"muscle-dark\" d=\"M346 690 L360 596 L386 600 L392 706 Z\"/></g><g id=\"pp\"><path class=\"muscle-dark\" d=\"M554 690 L540 596 L514 600 L508 706 Z\"/></g>\n  <path id=\"ca\" class=\"chord\" d=\"M454 332 L372 600\"/><path id=\"cp\" class=\"chord\" d=\"M446 332 L528 600\"/>\n  <path id=\"ant\" class=\"leaflet\" d=\"M300 300 L454 332\"/><path id=\"post\" class=\"leaflet\" d=\"M600 300 L446 332\"/>\n\n  <path id=\"scar\" class=\"neutral\" d=\"M262 610 C320 720 400 772 450 774 C500 772 580 720 638 610 C690 640 560 808 450 810 C340 808 210 640 262 610 Z\"/>\n  <path id=\"loop\" d=\"M300 660 C340 600 420 620 420 680 C420 740 340 760 300 720 C280 700 280 680 300 660\" fill=\"none\" stroke=\"#C0392B\" stroke-width=\"6\" stroke-dasharray=\"10 8\"/>\n  <path id=\"cath\" d=\"M1100 160 C900 200 700 260 560 400 C480 480 420 560 400 640\" fill=\"none\" stroke=\"#565A61\" stroke-width=\"7\" stroke-linecap=\"round\"/>\n  <g id=\"l-s\"><path class=\"lead\" d=\"M770 548 L360 690\"/><circle class=\"dot\" cx=\"360\" cy=\"690\" r=\"6\"/><text class=\"bad\" x=\"780\" y=\"560\" text-anchor=\"start\">a healed scar: tachycardia</text><text class=\"bad\" x=\"780\" y=\"596\" text-anchor=\"start\">circles at its border</text></g>\n  <g id=\"l-i\"><text class=\"good\" x=\"780\" y=\"760\" text-anchor=\"start\">inducible at EP study:</text><text class=\"good\" x=\"780\" y=\"796\" text-anchor=\"start\">an indication to operate</text></g>\n</svg>\n",
+   "hidden": [
+    "#scar",
+    "#loop",
+    "#cath",
+    "#l-s",
+    "#l-i"
+   ],
+   "steps": [
+    {
+     "cue": "s",
+     "do": "show",
+     "target": "#scar",
+     "dur": 0.6
+    },
+    {
+     "do": "draw",
+     "target": "#loop",
+     "at": 0.4,
+     "dur": 1.0
+    },
+    {
+     "do": "to",
+     "target": "#loop",
+     "at": 1.4,
+     "dur": 1.2,
+     "repeat": 2,
+     "note": "Re-entry at the scar border.",
+     "to": {
+      "attr": {
+       "stroke-dashoffset": -72
+      }
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-s",
+     "at": 0.6
+    },
+    {
+     "cue": "i",
+     "do": "draw",
+     "target": "#cath",
+     "dur": 1.2,
+     "note": "Inducible at EP study."
+    },
+    {
+     "do": "show",
+     "target": "#l-i",
+     "at": 0.8
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "say": "{r}A recent infarction is a contraindication. {f}So is severe ventricular failure. {m}And monomorphic tachycardia is the form most suited to resection, while catheter shock ablation had a low success rate.",
+   "title": "When not to operate",
+   "items": [
+    {
+     "cue": "r",
+     "text": "Recent MI",
+     "sub": "contraindication",
+     "tone": "bad"
+    },
+    {
+     "cue": "f",
+     "text": "Ventricular failure",
+     "sub": "contraindication",
+     "tone": "bad"
+    },
+    {
+     "cue": "m",
+     "text": "Monomorphic VT",
+     "sub": "most resectable",
+     "tone": "good"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Inducible, healed, and a working ventricle. {answer}B, C and D.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "VT surgery: **inducible,** not recent MI or failure"
+    }
+   ],
+   "answer": "B, C, D"
+  }
+ ],
+ "look": "plate"
+}

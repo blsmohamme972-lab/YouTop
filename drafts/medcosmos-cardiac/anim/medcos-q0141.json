@@ -1,0 +1,101 @@
+{
+ "id": "medcos-q0141",
+ "topic": "Who needs coronary arteriography",
+ "source": "MedCosmos · Q141",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. A fifty-two-year-old woman with chest pain is considered for coronary arteriography. Which statement is true?",
+   "text": "**Coronary arteriography:** which is true?"
+  },
+  {
+   "type": "answer",
+   "say": "The answer is {reveal}B. {state}An atypical patient with a borderline positive stress test should have arteriography.",
+   "options": [
+    "Every typical angina: arteriography",
+    "Atypical, borderline stress test: arteriography",
+    "Valve patients need none",
+    "Transplant candidates need it"
+   ],
+   "correct": 1,
+   "statement": "**B.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Settle the doubt",
+   "say": "{r}Arteriography is chosen by what it will change. {e}When the symptoms are atypical and the stress test is only borderline positive, the doubt remains. {a}Arteriography settles whether coronary disease is there.",
+   "svg": "<svg viewBox=\"60 100 1180 800\" xmlns=\"http://www.w3.org/2000/svg\">\n  <text class=\"s\" x=\"120\" y=\"200\">rest</text><path id=\"r\" d=\"M120 300 L150 300 q8 -12 16 0 L180 300 l4 8 l8 -70 l8 70 L230 300 q12 -14 24 0 L260 300 L290 300 q8 -12 16 0 L320 300 l4 8 l8 -70 l8 70 L370 300 q12 -14 24 0 L400 300 L430 300 q8 -12 16 0 L460 300 l4 8 l8 -70 l8 70 L510 300 q12 -14 24 0 L540 300 L570 300 q8 -12 16 0 L600 300 l4 8 l8 -70 l8 70 L650 300 q12 -14 24 0 L680 300 L710 300 q8 -12 16 0 L740 300 l4 8 l8 -70 l8 70 L790 300 q12 -14 24 0 L820 300 L850 300 q8 -12 16 0 L880 300 l4 8 l8 -70 l8 70 L930 300 q12 -14 24 0 L960 300\" fill=\"none\" stroke=\"#25282D\" stroke-width=\"4\"/>\n  <text class=\"s\" x=\"120\" y=\"460\">exercise</text><path id=\"e\" d=\"M120 560 L150 560 q8 -12 16 0 L180 560 l4 8 l8 -70 l8 84 L230 574 q12 -14 24 0 L260 560 L290 560 q8 -12 16 0 L320 560 l4 8 l8 -70 l8 84 L370 574 q12 -14 24 0 L400 560 L430 560 q8 -12 16 0 L460 560 l4 8 l8 -70 l8 84 L510 574 q12 -14 24 0 L540 560 L570 560 q8 -12 16 0 L600 560 l4 8 l8 -70 l8 84 L650 574 q12 -14 24 0 L680 560 L710 560 q8 -12 16 0 L740 560 l4 8 l8 -70 l8 84 L790 574 q12 -14 24 0 L820 560 L850 560 q8 -12 16 0 L880 560 l4 8 l8 -70 l8 84 L930 574 q12 -14 24 0 L960 560\" fill=\"none\" stroke=\"#C3952E\" stroke-width=\"5\"/>\n  <text id=\"tb\" class=\"hl\" x=\"1000\" y=\"520\">borderline</text>\n  <g id=\"ang\"><rect x=\"420\" y=\"660\" width=\"420\" height=\"80\" rx=\"40\" fill=\"#2D6CB0\"/><text x=\"630\" y=\"712\" text-anchor=\"middle\" style=\"fill:#FBF9F4;font-size:30px;font-weight:700\">coronary arteriography</text></g>\n</svg>\n",
+   "hidden": [
+    "#r",
+    "#e",
+    "#tb",
+    "#ang"
+   ],
+   "steps": [
+    {
+     "cue": "r",
+     "do": "draw",
+     "target": "#r",
+     "dur": 1.2,
+     "note": "Rest ECG."
+    },
+    {
+     "cue": "e",
+     "do": "draw",
+     "target": "#e",
+     "dur": 1.4,
+     "note": "Borderline ST depression on exercise."
+    },
+    {
+     "do": "show",
+     "target": "#tb",
+     "at": 1.2
+    },
+    {
+     "cue": "a",
+     "do": "show",
+     "target": "#ang",
+     "pop": true,
+     "note": "Arteriography settles it."
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{a}Not every patient with typical angina needs it; many do well on medicines. {c}Adults having valve surgery usually do have arteriography first. {d}In the book, refractory failure awaiting a transplant is not by itself an indication.",
+   "items": [
+    {
+     "cue": "a",
+     "option": "All typical angina",
+     "why": "**Not** all."
+    },
+    {
+     "cue": "c",
+     "option": "Valve patients: none",
+     "why": "They usually **do.**"
+    },
+    {
+     "cue": "d",
+     "option": "Transplant candidates",
+     "why": "**Not** by itself."
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}When the tests leave doubt, look at the arteries. {answer}B.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Borderline test: **arteriography**"
+    }
+   ],
+   "answer": "B · **Arteriography**"
+  }
+ ],
+ "look": "plate"
+}

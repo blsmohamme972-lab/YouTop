@@ -1,0 +1,116 @@
+{
+ "id": "medcos-q0076",
+ "topic": "Warfarin and valve type",
+ "source": "MedCosmos · Q76",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which statement is not true?",
+   "text": "Which is **not** true?"
+  },
+  {
+   "type": "answer",
+   "say": "The answer is {reveal}B. {state}A bioprosthetic mitral valve does not need lifelong warfarin.",
+   "options": [
+    "Annular TR alone: no replacement",
+    "Every mitral prosthesis needs warfarin",
+    "Tricuspid replacement: tissue valve",
+    "Renal failure: relative indication for tissue"
+   ],
+   "correct": 1,
+   "statement": "**B** is not true."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Two kinds of valve",
+   "say": "{m}A mechanical mitral valve needs warfarin for life. {t}A tissue valve, in a patient in sinus rhythm, needs it only for the first few months, while the sewing ring heals over. So it is not true that every mitral prosthesis needs warfarin.",
+   "svg": "<svg viewBox=\"60 120 1200 760\" xmlns=\"http://www.w3.org/2000/svg\">\n<g id=\"mv1\"><circle cx=\"280\" cy=\"330\" r=\"110\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"14\"/><circle cx=\"280\" cy=\"330\" r=\"94\" fill=\"#E9E4DA\" stroke=\"#565A61\" stroke-width=\"6\"/><path d=\"M192 322 A88 88 0 0 1 368 322 Z\" fill=\"#6A6E76\" stroke=\"#2C2F34\" stroke-width=\"4\" opacity=\".92\"/><path d=\"M192 338 A88 88 0 0 0 368 338 Z\" fill=\"#6A6E76\" stroke=\"#2C2F34\" stroke-width=\"4\" opacity=\".92\"/><text class=\"s\" x=\"280\" y=\"496\" text-anchor=\"middle\">mechanical</text></g><g id=\"tv1\"><circle cx=\"280\" cy=\"650\" r=\"110\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"14\"/><circle cx=\"280\" cy=\"650\" r=\"94\" fill=\"#F3DDC8\" stroke=\"#B08A64\" stroke-width=\"4\"/><path d=\"M280 650 L280 556\" stroke=\"#8C6A48\" stroke-width=\"5\"/><path d=\"M280 650 L361 697\" stroke=\"#8C6A48\" stroke-width=\"5\"/><path d=\"M280 650 L199 697\" stroke=\"#8C6A48\" stroke-width=\"5\"/><text class=\"s\" x=\"280\" y=\"816\" text-anchor=\"middle\">tissue</text></g>\n  <g id=\"wm\"><rect x=\"460\" y=\"300\" width=\"700\" height=\"56\" rx=\"28\" fill=\"#C0392B\"/><text x=\"480\" y=\"338\" style=\"fill:#FBF9F4;font-size:28px;font-weight:700\">warfarin for life</text></g>\n  <g id=\"wt\"><rect x=\"460\" y=\"620\" width=\"160\" height=\"56\" rx=\"28\" fill=\"#2F7D5B\"/><text x=\"480\" y=\"658\" style=\"fill:#FBF9F4;font-size:28px;font-weight:700\">~3 mo</text></g>\n  <text id=\"tt\" class=\"s\" x=\"640\" y=\"660\">then none, in sinus rhythm</text>\n</svg>\n",
+   "hidden": [
+    "#mv1",
+    "#tv1",
+    "#wm",
+    "#wt",
+    "#tt"
+   ],
+   "steps": [
+    {
+     "cue": "m",
+     "do": "show",
+     "target": "#mv1",
+     "pop": true
+    },
+    {
+     "do": "draw",
+     "target": "#wm rect",
+     "at": 0.4,
+     "dur": 1.2
+    },
+    {
+     "do": "show",
+     "target": "#wm",
+     "at": 0.3,
+     "dur": 0.3,
+     "note": "Mechanical: lifelong warfarin."
+    },
+    {
+     "cue": "t",
+     "do": "show",
+     "target": "#tv1",
+     "pop": true
+    },
+    {
+     "do": "show",
+     "target": "#wt",
+     "at": 0.4,
+     "dur": 0.6,
+     "note": "Tissue, sinus rhythm: a few months only."
+    },
+    {
+     "do": "show",
+     "target": "#tt",
+     "at": 0.9
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "say": "{a}Tricuspid regurgitation from a dilated annulus alone is repaired with an annuloplasty, not a new valve. {c}When the tricuspid valve must be replaced, a tissue valve is preferred. {d}The book also counts chronic renal failure as a reason for a tissue valve, though this is debated.",
+   "title": "The true ones",
+   "items": [
+    {
+     "cue": "a",
+     "text": "Annular TR: annuloplasty",
+     "sub": "true",
+     "tone": "good"
+    },
+    {
+     "cue": "c",
+     "text": "Tricuspid: tissue valve",
+     "sub": "true",
+     "tone": "good"
+    },
+    {
+     "cue": "d",
+     "text": "Renal failure: tissue",
+     "sub": "the book: true; debated"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Mechanical for life; tissue only for months. {answer}B is not true.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Tissue in sinus rhythm: **no lifelong warfarin**"
+    }
+   ],
+   "answer": "B · **not true**"
+  }
+ ],
+ "look": "plate"
+}
