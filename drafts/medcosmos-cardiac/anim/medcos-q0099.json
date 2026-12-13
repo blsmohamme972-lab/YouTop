@@ -1,0 +1,244 @@
+{
+ "id": "medcos-q0099",
+ "topic": "Heart failure after major surgery",
+ "source": "MedCosmos · Q99",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which plans suit a sixty-eight-year-old with moderate to severe heart failure after major abdominal surgery?",
+   "text": "Severe **post-op heart failure:** appropriate plans?"
+  },
+  {
+   "type": "answer",
+   "say": "The answers are {reveal}C and D. {state}Nitroprusside with dopamine, or close monitoring with milrinone.",
+   "options": [
+    "Aggressive epinephrine",
+    "Aggressive furosemide + dopamine",
+    "Nitroprusside + dopamine",
+    "Close monitoring + milrinone",
+    "IV digitalis + furosemide"
+   ],
+   "correct": [
+    2,
+    3
+   ],
+   "statement": "**C** and **D.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Unload and support",
+   "say": "{a}A failing ventricle struggles against a high afterload, and its output is low. {n}Nitroprusside lowers the afterload, and dopamine strengthens the contraction. {m}Milrinone does both at once: it is an inotrope that also dilates the vessels. The output rises, under close monitoring.",
+   "svg": "<svg viewBox=\"100 40 1200 960\" xmlns=\"http://www.w3.org/2000/svg\">\n  <path id=\"law\" class=\"wall\" d=\"M170 300 L212 164 C240 54 660 54 688 164 L730 300 Z\"/><path id=\"la\" class=\"cavity\" d=\"M208 300 L250 170 C270 96 630 96 650 170 L692 300 Z\"/>\n  <path id=\"lw\" class=\"muscle\" d=\"M176 300 C160 596 318 800 450 810 C582 800 740 596 724 300 Z\"/><path id=\"lc\" class=\"cavity\" d=\"M208 300 C196 566 330 766 450 774 C570 766 704 566 692 300 Z\"/>\n  <g id=\"pa\"><path class=\"muscle-dark\" d=\"M346 690 L360 596 L386 600 L392 706 Z\"/></g><g id=\"pp\"><path class=\"muscle-dark\" d=\"M554 690 L540 596 L514 600 L508 706 Z\"/></g>\n  <path id=\"ca\" class=\"chord\" d=\"M398 404 L302 620\"/><path id=\"cp\" class=\"chord\" d=\"M502 404 L598 620\"/>\n  <path id=\"ant\" class=\"leaflet\" d=\"M208 300 L398 404\"/><path id=\"post\" class=\"leaflet\" d=\"M692 300 L502 404\"/>\n\n  <g id=\"g1\"><rect x=\"820\" y=\"240\" width=\"90\" height=\"420\" rx=\"10\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"3\"/><rect id=\"gaf\" x=\"826\" y=\"307\" width=\"78\" height=\"347\" rx=\"6\" fill=\"#C0392B\"/><text class=\"s\" x=\"865.0\" y=\"694\" text-anchor=\"middle\">afterload</text></g>\n  <g id=\"g2\"><rect x=\"980\" y=\"240\" width=\"90\" height=\"420\" rx=\"10\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"3\"/><rect id=\"gcf\" x=\"986\" y=\"532\" width=\"78\" height=\"122\" rx=\"6\" fill=\"#2F7D5B\"/><text class=\"s\" x=\"1025.0\" y=\"694\" text-anchor=\"middle\">output</text></g>\n  <g id=\"l-n\"><text class=\"good\" x=\"760\" y=\"780\" text-anchor=\"start\">nitroprusside unloads;</text><text class=\"good\" x=\"760\" y=\"816\" text-anchor=\"start\">dopamine or milrinone</text><text class=\"good\" x=\"760\" y=\"852\" text-anchor=\"start\">strengthens the squeeze</text></g>\n</svg>\n",
+   "hidden": [
+    "#g1",
+    "#g2",
+    "#l-n"
+   ],
+   "steps": [
+    {
+     "cue": "a",
+     "do": "show",
+     "target": "#g1",
+     "dur": 0.3
+    },
+    {
+     "do": "show",
+     "target": "#g2",
+     "at": 0.2,
+     "dur": 0.3,
+     "note": "High afterload, low output."
+    },
+    {
+     "cue": "n",
+     "do": "to",
+     "target": "#gaf",
+     "dur": 1.2,
+     "note": "Nitroprusside: afterload reduction.",
+     "to": {
+      "attr": {
+       "y": 491,
+       "height": 163
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#gcf",
+     "at": 0.6,
+     "dur": 1.2,
+     "to": {
+      "attr": {
+       "y": 368,
+       "height": 286
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#lw",
+     "dur": 1.4,
+     "ease": "power2.inOut",
+     "at": 0.6,
+     "to": {
+      "attr": {
+       "d": "M250 300 C250 560 350 780 450 824 C550 780 650 560 650 300 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#lc",
+     "dur": 1.4,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M300 300 C300 520 380 720 450 762 C520 720 600 520 600 300 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#la",
+     "dur": 1.4,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M300 300 L300 170 C300 96 600 96 600 170 L600 300 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#law",
+     "dur": 1.4,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M262 300 L262 164 C262 54 638 54 638 164 L638 300 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#ant",
+     "dur": 1.4,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M300 300 L454 332"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#post",
+     "dur": 1.4,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M600 300 L446 332"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#ca",
+     "dur": 1.4,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M454 332 L372 600"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#cp",
+     "dur": 1.4,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M446 332 L528 600"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#pa",
+     "dur": 1.4,
+     "ease": "power2.inOut",
+     "to": {
+      "x": 0,
+      "y": 0
+     }
+    },
+    {
+     "do": "to",
+     "target": "#pp",
+     "dur": 1.4,
+     "ease": "power2.inOut",
+     "to": {
+      "x": 0,
+      "y": 0
+     }
+    },
+    {
+     "cue": "m",
+     "do": "show",
+     "target": "#l-n",
+     "at": 0.2,
+     "note": "Milrinone: inotrope and vasodilator."
+    },
+    {
+     "do": "pulse",
+     "target": "#g2",
+     "at": 0.6,
+     "times": 2,
+     "scale": 1.04
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "say": "{y}Nitroprusside with dopamine, or milrinone, with close monitoring. {x}Epinephrine alone raises afterload and oxygen demand; aggressive diuresis can drop the output; intravenous digitalis is weak and risky after surgery.",
+   "title": "Appropriate or not",
+   "sides": [
+    {
+     "cue": "y",
+     "title": "Appropriate",
+     "tone": "good",
+     "lines": [
+      "Nitroprusside + dopamine",
+      "Milrinone, monitored"
+     ]
+    },
+    {
+     "cue": "x",
+     "title": "Not",
+     "tone": "bad",
+     "lines": [
+      "Epinephrine alone",
+      "Aggressive diuresis",
+      "IV digitalis"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Lower the load, support the pump, watch closely. {answer}C and D.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "**Unload** and **support**"
+    }
+   ],
+   "answer": "C, D"
+  }
+ ],
+ "look": "plate"
+}

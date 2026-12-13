@@ -1,0 +1,131 @@
+{
+ "id": "medcos-q0102",
+ "topic": "Is the bypass flow enough",
+ "source": "MedCosmos · Q102",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. What best indicates adequate flow during cardiopulmonary bypass?",
+   "text": "Best sign of **adequate bypass flow?**"
+  },
+  {
+   "type": "answer",
+   "say": "The answer is {reveal}C. {state}A mixed venous haemoglobin saturation of seventy-eight percent.",
+   "options": [
+    "BP 90/50",
+    "Arterial PO2 230",
+    "Mixed venous saturation 78%",
+    "CVP 1 mm Hg",
+    "Lactate 6 mg/dl"
+   ],
+   "correct": 2,
+   "statement": "**SvO2 78%.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "What comes back",
+   "say": "{o}The pump sends oxygenated blood to the tissues. {t}They take what they need. {v}If the blood returning to the pump is still about seventy-five to eighty percent saturated, the tissues received enough: the flow is adequate.",
+   "svg": "<svg viewBox=\"60 100 1220 800\" xmlns=\"http://www.w3.org/2000/svg\">\n  <g id=\"pump\"><rect x=\"100\" y=\"320\" width=\"200\" height=\"200\" rx=\"30\" fill=\"#CBD0D5\" stroke=\"#767D86\" stroke-width=\"4\"/><text class=\"s\" x=\"200\" y=\"430\" text-anchor=\"middle\">pump</text></g>\n  <g id=\"art\"><path d=\"M300 380 C420 300 560 300 640 360\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"36\"/><mask id=\"s3k1\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M300 380 C420 300 560 300 640 360\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"30\"/></mask><g mask=\"url(#s3k1)\"><path class=\"dk\" d=\"M300 380 C420 300 560 300 640 360\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"30\"/><path class=\"body\" d=\"M300 380 C420 300 560 300 640 360\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"24.0\" transform=\"translate(-2.1 -2.4)\"/><path class=\"hi\" d=\"M300 380 C420 300 560 300 640 360\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"9.0\" transform=\"translate(-4.5 -5.1)\" opacity=\".85\"/></g></g>\n  <g id=\"tis\"><ellipse cx=\"760\" cy=\"420\" rx=\"140\" ry=\"110\" fill=\"#F0C9B0\" stroke=\"#B0805E\" stroke-width=\"4\"/><text class=\"s\" x=\"760\" y=\"430\" text-anchor=\"middle\">tissues</text></g>\n  <g id=\"ven\"><path d=\"M640 480 C560 560 420 560 300 470\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#3F4D94\" stroke-width=\"36\"/><mask id=\"s3k2\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M640 480 C560 560 420 560 300 470\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"30\"/></mask><g mask=\"url(#s3k2)\"><path class=\"dk\" d=\"M640 480 C560 560 420 560 300 470\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#5B6EBA\" stroke-width=\"30\"/><path class=\"body\" d=\"M640 480 C560 560 420 560 300 470\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#7F92D6\" stroke-width=\"24.0\" transform=\"translate(-2.1 -2.4)\"/><path class=\"hi\" d=\"M640 480 C560 560 420 560 300 470\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#AEBBEC\" stroke-width=\"9.0\" transform=\"translate(-4.5 -5.1)\" opacity=\".85\"/></g></g>\n  <path id=\"fo\" d=\"M300 380 C420 300 560 300 640 360\" fill=\"none\" stroke=\"none\"/><path id=\"fv\" d=\"M640 480 C560 560 420 560 300 470\" fill=\"none\" stroke=\"none\"/>\n  <g id=\"g1\"><rect x=\"1000\" y=\"260\" width=\"100\" height=\"420\" rx=\"10\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"3\"/><rect id=\"svf\" x=\"1006\" y=\"356\" width=\"88\" height=\"318\" rx=\"6\" fill=\"#2D6CB0\"/><text class=\"s\" x=\"1050.0\" y=\"714\" text-anchor=\"middle\">SvO2</text></g>\n  <text id=\"t78\" x=\"1050\" y=\"240\" text-anchor=\"middle\" style=\"font-size:36px;font-weight:700;fill:#2D6CB0\">78%</text>\n  <g id=\"l-s\"><text class=\"good\" x=\"380\" y=\"680\" text-anchor=\"start\">venous blood still 75-80% saturated:</text><text class=\"good\" x=\"380\" y=\"716\" text-anchor=\"start\">the tissues got all they needed</text></g>\n</svg>\n",
+   "hidden": [
+    "#g1",
+    "#t78",
+    "#l-s"
+   ],
+   "steps": [
+    {
+     "cue": "o",
+     "do": "show",
+     "target": "#pump",
+     "dur": 0.4
+    },
+    {
+     "do": "flow",
+     "path": "#fo",
+     "at": 0.3,
+     "count": 5,
+     "dur": 1.4,
+     "color": "#C0392B",
+     "r": 9,
+     "note": "Arterial flow from the pump."
+    },
+    {
+     "cue": "t",
+     "do": "pulse",
+     "target": "#tis",
+     "times": 2,
+     "scale": 1.03,
+     "note": "Tissues extract oxygen."
+    },
+    {
+     "cue": "v",
+     "do": "flow",
+     "path": "#fv",
+     "count": 5,
+     "dur": 1.4,
+     "color": "#2D6CB0",
+     "r": 9
+    },
+    {
+     "do": "show",
+     "target": "#g1",
+     "at": 0.4,
+     "dur": 0.4
+    },
+    {
+     "do": "show",
+     "target": "#t78",
+     "at": 0.8,
+     "pop": true,
+     "note": "SvO2 75-80%: adequate perfusion."
+    },
+    {
+     "do": "show",
+     "target": "#l-s",
+     "at": 1.0
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{a}Blood pressure depends on resistance as much as on flow. {b}A high arterial oxygen says nothing about delivery to the tissues. {d}A low venous pressure only shows good drainage, {e}and lactate rises late.",
+   "items": [
+    {
+     "cue": "a",
+     "option": "Blood pressure",
+     "why": "Depends on **resistance.**"
+    },
+    {
+     "cue": "b",
+     "option": "Arterial PO2",
+     "why": "Not **delivery.**"
+    },
+    {
+     "cue": "d",
+     "option": "CVP 1",
+     "why": "Only **drainage.**"
+    },
+    {
+     "cue": "e",
+     "option": "Lactate",
+     "why": "Rises **late.**"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Read what returns from the tissues. {answer}Mixed venous saturation of seventy-eight percent.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "**SvO2** shows adequate flow"
+    }
+   ],
+   "answer": "C · **SvO2 78%**"
+  }
+ ],
+ "look": "plate"
+}

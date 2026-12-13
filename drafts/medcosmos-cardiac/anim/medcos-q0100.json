@@ -1,0 +1,146 @@
+{
+ "id": "medcos-q0100",
+ "topic": "Atrial fibrillation after abdominal surgery",
+ "source": "MedCosmos · Q100",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. A sixty-five-year-old develops atrial fibrillation with a fast rate and mild hypotension after a partial gastrectomy. Which steps are appropriate?",
+   "text": "**New AF** after gastric surgery: appropriate steps?"
+  },
+  {
+   "type": "answer",
+   "say": "The answers are {reveal}A, B and D. {state}Correct electrolytes, look for infarction, and slow the rate with digitalis.",
+   "options": [
+    "Correct electrolytes and chemistry",
+    "Evaluate for myocardial infarction",
+    "IV lidocaine",
+    "Limit the rate with digitalis",
+    "Immediate cardioversion"
+   ],
+   "correct": [
+    0,
+    1,
+    3
+   ],
+   "statement": "**A, B, D.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Find the cause, slow the rate",
+   "say": "{f}New atrial fibrillation after an abdominal operation is often provoked. {e}Low potassium or magnesium, hypoxia, or ischaemia can set it off, so the electrolytes are corrected first. {m}A myocardial infarction must be looked for, because it can present this way. {d}Then the fast ventricular rate is slowed, for example with digitalis.",
+   "svg": "<svg viewBox=\"60 100 1220 780\" xmlns=\"http://www.w3.org/2000/svg\">\n  <path id=\"fast\" d=\"M100 260 q5.5 7 11.0 0 q5.5 -7 11.0 0 l3 8 l4 -77 l4 84 l3 -15 q4.6 7 9.1 0 q4.6 -7 9.1 0 q4.6 7 9.1 0 q4.6 -7 9.1 0 l3 8 l4 -77 l4 84 l3 -15 q4.7 7 9.4 0 q4.7 -7 9.4 0 q4.7 7 9.4 0 l3 8 l4 -77 l4 84 l3 -15 q4.9 7 9.8 0 q4.9 -7 9.8 0 q4.9 7 9.8 0 q4.9 -7 9.8 0 l3 8 l4 -77 l4 84 l3 -15 q5.1 7 10.1 0 q5.1 -7 10.1 0 q5.1 7 10.1 0 q5.1 -7 10.1 0 l3 8 l4 -77 l4 84 l3 -15 q3.5 7 7.0 0 q3.5 -7 7.0 0 l3 8 l4 -77 l4 84 l3 -15 q2.9 7 5.7 0 q2.9 -7 5.7 0 l3 8 l4 -77 l4 84 l3 -15 q5.0 7 10.1 0 q5.0 -7 10.1 0 q5.0 7 10.1 0 q5.0 -7 10.1 0 q5.0 7 10.1 0 l3 8 l4 -77 l4 84 l3 -15 q5.8 7 11.5 0 q5.8 -7 11.5 0 l3 8 l4 -77 l4 84 l3 -15 q5.5 7 10.9 0 q5.5 -7 10.9 0 l3 8 l4 -77 l4 84 l3 -15 q4.8 7 9.7 0 q4.8 -7 9.7 0 q4.8 7 9.7 0 q4.8 -7 9.7 0 q4.8 7 9.7 0 q4.8 -7 9.7 0 l3 8 l4 -77 l4 84 l3 -15 q5.5 7 11.0 0 q5.5 -7 11.0 0 q5.5 7 11.0 0 l3 8 l4 -77 l4 84 l3 -15 q5.0 7 10.1 0 q5.0 -7 10.1 0 q5.0 7 10.1 0 q5.0 -7 10.1 0 q5.0 7 10.1 0 l3 8 l4 -77 l4 84 l3 -15 q5.6 7 11.1 0 q5.6 -7 11.1 0 q5.6 7 11.1 0 l3 8 l4 -77 l4 84 l3 -15 q5.1 7 10.3 0 q5.1 -7 10.3 0 q5.1 7 10.3 0 q5.1 -7 10.3 0 l3 8 l4 -77 l4 84 l3 -15 q4.5 7 9.0 0 q4.5 -7 9.0 0 l3 8 l4 -77 l4 84 l3 -15 q5.1 7 10.2 0 q5.1 -7 10.2 0 q5.1 7 10.2 0 q5.1 -7 10.2 0 l3 8 l4 -77 l4 84 l3 -15 q5.2 7 10.4 0 q5.2 -7 10.4 0 q5.2 7 10.4 0 q5.2 -7 10.4 0 q5.2 7 10.4 0 l3 8 l4 -77 l4 84 l3 -15 q5.9 7 11.9 0 q5.9 -7 11.9 0 q5.9 7 11.9 0 l3 8 l4 -77 l4 84 l3 -15 q4.6 7 9.2 0 q4.6 -7 9.2 0 q4.6 7 9.2 0 q4.6 -7 9.2 0 q4.6 7 9.2 0 l3 8 l4 -77 l4 84 l3 -15 q5.3 7 10.6 0 q5.3 -7 10.6 0 q5.3 7 10.6 0 q5.3 -7 10.6 0 l3 8 l4 -77 l4 84 l3 -15 q3.5 7 6.9 0 q3.5 -7 6.9 0 l3 8 l4 -77 l4 84 l3 -15\" fill=\"none\" stroke=\"#C0392B\" stroke-width=\"4\"/>\n  <g id=\"g1\"><rect x=\"140\" y=\"380\" width=\"80\" height=\"300\" rx=\"10\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"3\"/><rect id=\"gkf\" x=\"146\" y=\"573\" width=\"68\" height=\"101\" rx=\"6\" fill=\"#2F7D5B\"/><text class=\"s\" x=\"180.0\" y=\"714\" text-anchor=\"middle\">K+</text></g>\n  <g id=\"g2\"><rect x=\"260\" y=\"380\" width=\"80\" height=\"300\" rx=\"10\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"3\"/><rect id=\"gmf\" x=\"266\" y=\"573\" width=\"68\" height=\"101\" rx=\"6\" fill=\"#C3952E\"/><text class=\"s\" x=\"300.0\" y=\"714\" text-anchor=\"middle\">Mg++</text></g>\n  <g id=\"st\"><path d=\"M440 560 L457 560 Q462 548 466 560 L474 560 L476 570 L481 470 L486 526 C498 520 507 498 517 510 C524 520 529 554 536 560 L560 560 L577 560 Q582 548 586 560 L594 560 L596 570 L601 470 L606 526 C618 520 627 498 637 510 C644 520 649 554 656 560 L680 560 L697 560 Q702 548 706 560 L714 560 L716 570 L721 470 L726 526 C738 520 747 498 757 510 C764 520 769 554 776 560 L800 560\" fill=\"none\" stroke=\"#25282D\" stroke-width=\"5\"/><text class=\"s\" x=\"440\" y=\"460\">look for infarction</text></g>\n  <path id=\"slow\" d=\"M100 260 q4.6 7 9.3 0 q4.6 -7 9.3 0 q4.6 7 9.3 0 q4.6 -7 9.3 0 q4.6 7 9.3 0 q4.6 -7 9.3 0 q4.6 7 9.3 0 q4.6 -7 9.3 0 q4.6 7 9.3 0 l3 8 l4 -77 l4 84 l3 -15 q4.7 7 9.5 0 q4.7 -7 9.5 0 q4.7 7 9.5 0 q4.7 -7 9.5 0 q4.7 7 9.5 0 q4.7 -7 9.5 0 q4.7 7 9.5 0 q4.7 -7 9.5 0 q4.7 7 9.5 0 q4.7 -7 9.5 0 q4.7 7 9.5 0 q4.7 -7 9.5 0 q4.7 7 9.5 0 l3 8 l4 -77 l4 84 l3 -15 q4.6 7 9.1 0 q4.6 -7 9.1 0 q4.6 7 9.1 0 q4.6 -7 9.1 0 q4.6 7 9.1 0 q4.6 -7 9.1 0 q4.6 7 9.1 0 q4.6 -7 9.1 0 q4.6 7 9.1 0 q4.6 -7 9.1 0 q4.6 7 9.1 0 l3 8 l4 -77 l4 84 l3 -15 q4.7 7 9.3 0 q4.7 -7 9.3 0 q4.7 7 9.3 0 q4.7 -7 9.3 0 q4.7 7 9.3 0 q4.7 -7 9.3 0 q4.7 7 9.3 0 q4.7 -7 9.3 0 q4.7 7 9.3 0 q4.7 -7 9.3 0 q4.7 7 9.3 0 q4.7 -7 9.3 0 q4.7 7 9.3 0 q4.7 -7 9.3 0 l3 8 l4 -77 l4 84 l3 -15 q4.8 7 9.5 0 q4.8 -7 9.5 0 q4.8 7 9.5 0 q4.8 -7 9.5 0 q4.8 7 9.5 0 q4.8 -7 9.5 0 q4.8 7 9.5 0 q4.8 -7 9.5 0 q4.8 7 9.5 0 q4.8 -7 9.5 0 q4.8 7 9.5 0 q4.8 -7 9.5 0 q4.8 7 9.5 0 q4.8 -7 9.5 0 l3 8 l4 -77 l4 84 l3 -15 q5.1 7 10.3 0 q5.1 -7 10.3 0 q5.1 7 10.3 0 q5.1 -7 10.3 0 q5.1 7 10.3 0 q5.1 -7 10.3 0 l3 8 l4 -77 l4 84 l3 -15 q4.6 7 9.1 0 q4.6 -7 9.1 0 q4.6 7 9.1 0 q4.6 -7 9.1 0 q4.6 7 9.1 0 q4.6 -7 9.1 0 l3 8 l4 -77 l4 84 l3 -15 q4.7 7 9.4 0 q4.7 -7 9.4 0 q4.7 7 9.4 0 q4.7 -7 9.4 0 q4.7 7 9.4 0 q4.7 -7 9.4 0 q4.7 7 9.4 0 q4.7 -7 9.4 0 q4.7 7 9.4 0 q4.7 -7 9.4 0 q4.7 7 9.4 0 q4.7 -7 9.4 0 q4.7 7 9.4 0 q4.7 -7 9.4 0 q4.7 7 9.4 0 q4.7 -7 9.4 0 q4.7 7 9.4 0 l3 8 l4 -77 l4 84 l3 -15 q4.8 7 9.6 0 q4.8 -7 9.6 0 q4.8 7 9.6 0 q4.8 -7 9.6 0 q4.8 7 9.6 0 q4.8 -7 9.6 0 q4.8 7 9.6 0 q4.8 -7 9.6 0 q4.8 7 9.6 0 l3 8 l4 -77 l4 84 l3 -15\" fill=\"none\" stroke=\"#2F7D5B\" stroke-width=\"4\"/>\n  <g id=\"l-d\"><text class=\"good\" x=\"880\" y=\"460\" text-anchor=\"start\">digitalis slows the</text><text class=\"good\" x=\"880\" y=\"496\" text-anchor=\"start\">ventricular rate</text></g>\n</svg>\n",
+   "hidden": [
+    "#fast",
+    "#g1",
+    "#g2",
+    "#st",
+    "#slow",
+    "#l-d"
+   ],
+   "steps": [
+    {
+     "cue": "f",
+     "do": "draw",
+     "target": "#fast",
+     "dur": 1.6,
+     "note": "AF with a rapid ventricular response."
+    },
+    {
+     "cue": "e",
+     "do": "show",
+     "target": "#g1",
+     "dur": 0.3
+    },
+    {
+     "do": "show",
+     "target": "#g2",
+     "at": 0.2,
+     "dur": 0.3
+    },
+    {
+     "do": "to",
+     "target": "#gkf",
+     "at": 0.6,
+     "dur": 1.0,
+     "to": {
+      "attr": {
+       "y": 444,
+       "height": 230
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#gmf",
+     "at": 0.8,
+     "dur": 1.0,
+     "note": "Correct electrolytes.",
+     "to": {
+      "attr": {
+       "y": 444,
+       "height": 230
+      }
+     }
+    },
+    {
+     "cue": "m",
+     "do": "show",
+     "target": "#st",
+     "dur": 0.6,
+     "note": "Evaluate for myocardial infarction."
+    },
+    {
+     "cue": "d",
+     "do": "hide",
+     "target": "#fast",
+     "dur": 0.4
+    },
+    {
+     "do": "draw",
+     "target": "#slow",
+     "at": 0.4,
+     "dur": 1.6,
+     "note": "Rate control with digitalis."
+    },
+    {
+     "do": "show",
+     "target": "#l-d",
+     "at": 0.8
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{c}Lidocaine has no role in atrial fibrillation. {e}With only mild hypotension, immediate cardioversion is not needed; it is kept for an unstable patient.",
+   "items": [
+    {
+     "cue": "c",
+     "option": "IV lidocaine",
+     "why": "**No** role in AF."
+    },
+    {
+     "cue": "e",
+     "option": "Immediate cardioversion",
+     "why": "Only if **unstable.**"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Correct, investigate, then control the rate. {answer}A, B and D.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Electrolytes, **MI,** rate control"
+    }
+   ],
+   "answer": "A, B, D"
+  }
+ ],
+ "look": "plate"
+}
