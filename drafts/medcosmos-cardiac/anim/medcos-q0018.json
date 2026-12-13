@@ -1,0 +1,166 @@
+{
+ "id": "medcos-q0018",
+ "topic": "Obstructed pulmonary venous return",
+ "source": "MedCosmos · Q18",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Obstruction to pulmonary venous return goes with which of these anomalies?",
+   "text": "Which anomalies **obstruct pulmonary venous return?**"
+  },
+  {
+   "type": "answer",
+   "say": "The answers are {reveal}B, C, D and E. {state}Infracardiac and supracardiac total anomalous connection, pulmonary vein stenosis, and cor triatriatum.",
+   "options": [
+    "PAPVC to the SVC",
+    "Infracardiac (type III) TAPVC",
+    "Pulmonary vein stenosis",
+    "Cor triatriatum",
+    "Supracardiac (type I) TAPVC"
+   ],
+   "correct": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "statement": "**B, C, D, E.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Obstructed on the way",
+   "say": "{c}In total anomalous connection, the pulmonary veins join a confluence behind the heart. {u}In type one, a vertical vein rises to the innominate vein, and can be squeezed between the left pulmonary artery and the bronchus. {d}In type three, the vein runs down through the diaphragm to the portal system: almost always obstructed.",
+   "svg": "<svg viewBox=\"-200 60 1540 880\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><g id=\"inn\"><path d=\"M780 130 C660 118 520 118 400 128\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#3F4D94\" stroke-width=\"50\"/><mask id=\"s3k1\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M780 130 C660 118 520 118 400 128\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"44\"/></mask><g mask=\"url(#s3k1)\"><path class=\"dk\" d=\"M780 130 C660 118 520 118 400 128\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#5B6EBA\" stroke-width=\"44\"/><path class=\"body\" d=\"M780 130 C660 118 520 118 400 128\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#7F92D6\" stroke-width=\"35.2\" transform=\"translate(-3.1 -3.5)\"/><path class=\"hi\" d=\"M780 130 C660 118 520 118 400 128\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#AEBBEC\" stroke-width=\"13.2\" transform=\"translate(-6.6 -7.5)\" opacity=\".85\"/></g></g><g id=\"svc\"><path d=\"M400 110 L400 470\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#3F4D94\" stroke-width=\"66\"/><mask id=\"s3k2\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M400 110 L400 470\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"60\"/></mask><g mask=\"url(#s3k2)\"><path class=\"dk\" d=\"M400 110 L400 470\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#5B6EBA\" stroke-width=\"60\"/><path class=\"body\" d=\"M400 110 L400 470\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#7F92D6\" stroke-width=\"48.0\" transform=\"translate(-4.2 -4.8)\"/><path class=\"hi\" d=\"M400 110 L400 470\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#AEBBEC\" stroke-width=\"18.0\" transform=\"translate(-9.0 -10.2)\" opacity=\".85\"/></g></g><g id=\"ra\"><defs><radialGradient id=\"s3k3\" cx=\"0.3\" cy=\"0.25\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#AEBBEC\"/><stop offset=\".5\" stop-color=\"#7F92D6\"/><stop offset=\"1\" stop-color=\"#5B6EBA\"/></radialGradient></defs><path class=\"body\" d=\"M492 560 C492 509 451 468 400 468 C349 468 308 509 308 560 C308 611 349 652 400 652 C451 652 492 611 492 560 Z\" fill=\"url(#s3k3)\" stroke=\"#3F4D94\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/></g><g id=\"lpa\"><path d=\"M690 330 L930 330\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#3F4D94\" stroke-width=\"46\"/><mask id=\"s3k4\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M690 330 L930 330\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"40\"/></mask><g mask=\"url(#s3k4)\"><path class=\"dk\" d=\"M690 330 L930 330\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#5B6EBA\" stroke-width=\"40\"/><path class=\"body\" d=\"M690 330 L930 330\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#7F92D6\" stroke-width=\"32.0\" transform=\"translate(-2.8 -3.2)\"/><path class=\"hi\" d=\"M690 330 L930 330\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#AEBBEC\" stroke-width=\"12.0\" transform=\"translate(-6.0 -6.8)\" opacity=\".85\"/></g></g><g id=\"br\"><path d=\"M690 400 L930 400\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8F8A80\" stroke-width=\"46\"/><mask id=\"s3k5\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M690 400 L930 400\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"40\"/></mask><g mask=\"url(#s3k5)\"><path class=\"dk\" d=\"M690 400 L930 400\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#BBB5A9\" stroke-width=\"40\"/><path class=\"body\" d=\"M690 400 L930 400\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#DDD8CF\" stroke-width=\"32.0\" transform=\"translate(-2.8 -3.2)\"/><path class=\"hi\" d=\"M690 400 L930 400\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F2EFE9\" stroke-width=\"12.0\" transform=\"translate(-6.0 -6.8)\" opacity=\".85\"/></g></g><g id=\"vv\"><path d=\"M790 520 C840 420 836 250 780 132\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"42\"/><mask id=\"s3k6\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M790 520 C840 420 836 250 780 132\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"36\"/></mask><g mask=\"url(#s3k6)\"><path class=\"dk\" d=\"M790 520 C840 420 836 250 780 132\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"36\"/><path class=\"body\" d=\"M790 520 C840 420 836 250 780 132\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"28.8\" transform=\"translate(-2.5 -2.9)\"/><path class=\"hi\" d=\"M790 520 C840 420 836 250 780 132\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"10.8\" transform=\"translate(-5.4 -6.1)\" opacity=\".85\"/></g></g><g id=\"pv1\"><path d=\"M786.0 344 L812.0 366 L786.0 388 Z\" fill=\"#F3F0EA\"/><path d=\"M850.0 344 L824.0 366 L850.0 388 Z\" fill=\"#F3F0EA\"/></g><g id=\"dv\"><path d=\"M650 540 L650 780\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"42\"/><mask id=\"s3k7\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M650 540 L650 780\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"36\"/></mask><g mask=\"url(#s3k7)\"><path class=\"dk\" d=\"M650 540 L650 780\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"36\"/><path class=\"body\" d=\"M650 540 L650 780\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"28.8\" transform=\"translate(-2.5 -2.9)\"/><path class=\"hi\" d=\"M650 540 L650 780\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"10.8\" transform=\"translate(-5.4 -6.1)\" opacity=\".85\"/></g></g><g id=\"pv3\"><path d=\"M618.0 628 L644.0 650 L618.0 672 Z\" fill=\"#F3F0EA\"/><path d=\"M682.0 628 L656.0 650 L682.0 672 Z\" fill=\"#F3F0EA\"/></g><path id=\"dia\" d=\"M300 690 C500 610 800 610 1000 690\" fill=\"none\" stroke=\"#C97868\" stroke-width=\"18\" stroke-linecap=\"round\"/><g id=\"liver\"><defs><radialGradient id=\"s3k8\" cx=\"0.3\" cy=\"0.25\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#F4C6BA\"/><stop offset=\".5\" stop-color=\"#E7A193\"/><stop offset=\"1\" stop-color=\"#C97868\"/></radialGradient></defs><path class=\"body\" d=\"M810 830 C810 742 738 760 650 760 C562 760 490 742 490 830 C490 918 562 990 650 990 C738 990 810 918 810 830 Z\" fill=\"url(#s3k8)\" stroke=\"#A9574A\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/></g><g id=\"conf\"><path d=\"M540 520 L800 520\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"60\"/><mask id=\"s3k9\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M540 520 L800 520\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"54\"/></mask><g mask=\"url(#s3k9)\"><path class=\"dk\" d=\"M540 520 L800 520\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"54\"/><path class=\"body\" d=\"M540 520 L800 520\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"43.2\" transform=\"translate(-3.8 -4.3)\"/><path class=\"hi\" d=\"M540 520 L800 520\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"16.2\" transform=\"translate(-8.1 -9.2)\" opacity=\".85\"/></g></g><g id=\"pvs\"><path d=\"M480 470 L560 508 M480 580 L560 532 M860 470 L780 508 M860 580 L780 532\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"36\"/><mask id=\"s3k10\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M480 470 L560 508 M480 580 L560 532 M860 470 L780 508 M860 580 L780 532\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"30\"/></mask><g mask=\"url(#s3k10)\"><path class=\"dk\" d=\"M480 470 L560 508 M480 580 L560 532 M860 470 L780 508 M860 580 L780 532\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"30\"/><path class=\"body\" d=\"M480 470 L560 508 M480 580 L560 532 M860 470 L780 508 M860 580 L780 532\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"24.0\" transform=\"translate(-2.1 -2.4)\"/><path class=\"hi\" d=\"M480 470 L560 508 M480 580 L560 532 M860 470 L780 508 M860 580 L780 532\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"9.0\" transform=\"translate(-4.5 -5.1)\" opacity=\".85\"/></g></g>\n  <text class=\"s\" x=\"560\" y=\"470\">confluence</text><text class=\"s\" x=\"960\" y=\"336\">left pulmonary artery</text><text class=\"s\" x=\"960\" y=\"406\">left bronchus</text>\n  <text class=\"s\" x=\"830\" y=\"850\">to the portal system</text>\n  <g id=\"l-1\"><path class=\"lead\" d=\"M990 188 L836 366\"/><circle class=\"dot\" cx=\"836\" cy=\"366\" r=\"6\"/><text class=\"bad\" x=\"1000\" y=\"200\" text-anchor=\"start\">type I, supracardiac:</text><text class=\"bad\" x=\"1000\" y=\"236\" text-anchor=\"start\">the vertical vein</text><text class=\"bad\" x=\"1000\" y=\"272\" text-anchor=\"start\">can be squeezed</text></g>\n  <g id=\"l-3\"><path class=\"lead\" d=\"M300 628 L630 650\"/><circle class=\"dot\" cx=\"630\" cy=\"650\" r=\"6\"/><text class=\"bad\" x=\"290\" y=\"640\" text-anchor=\"end\">type III, infracardiac:</text><text class=\"bad\" x=\"290\" y=\"676\" text-anchor=\"end\">through the diaphragm,</text><text class=\"bad\" x=\"290\" y=\"712\" text-anchor=\"end\">almost always</text><text class=\"bad\" x=\"290\" y=\"748\" text-anchor=\"end\">obstructed</text></g>\n</svg>\n",
+   "hidden": [
+    "#conf",
+    "#pvs",
+    "#vv",
+    "#pv1",
+    "#dv",
+    "#pv3",
+    "#l-1",
+    "#l-3"
+   ],
+   "steps": [
+    {
+     "cue": "c",
+     "do": "show",
+     "target": "#conf",
+     "dur": 0.6
+    },
+    {
+     "do": "show",
+     "target": "#pvs",
+     "at": 0.2,
+     "dur": 0.6,
+     "note": "TAPVC: the pulmonary veins drain to a confluence."
+    },
+    {
+     "cue": "u",
+     "do": "show",
+     "target": "#vv",
+     "dur": 0.8,
+     "note": "Type I: a vertical vein to the innominate vein."
+    },
+    {
+     "do": "show",
+     "target": "#pv1",
+     "at": 1.0,
+     "pop": true
+    },
+    {
+     "do": "show",
+     "target": "#l-1",
+     "at": 1.2
+    },
+    {
+     "cue": "d",
+     "do": "show",
+     "target": "#dv",
+     "dur": 0.8,
+     "note": "Type III: down through the diaphragm, almost always obstructed."
+    },
+    {
+     "do": "show",
+     "target": "#pv3",
+     "at": 1.0,
+     "pop": true
+    },
+    {
+     "do": "show",
+     "target": "#l-3",
+     "at": 1.2
+    }
+   ]
+  },
+  {
+   "type": "draw",
+   "title": "Obstructed at the heart",
+   "say": "{s}The veins themselves can be narrowed: pulmonary vein stenosis. {m}In cor triatriatum, a membrane with a small hole divides the left atrium in two, and holds back the flow from the veins.",
+   "svg": "<svg viewBox=\"-200 30 1480 900\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><ellipse cx=\"500\" cy=\"900\" rx=\"300\" ry=\"26\" fill=\"#25282D\" opacity=\".16\" filter=\"url(#soft)\"/><g id=\"svc\"><path d=\"M330 40 L330 262\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#3F4D94\" stroke-width=\"82\"/><mask id=\"s4k11\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M330 40 L330 262\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"76\"/></mask><g mask=\"url(#s4k11)\"><path class=\"dk\" d=\"M330 40 L330 262\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#5B6EBA\" stroke-width=\"76\"/><path class=\"body\" d=\"M330 40 L330 262\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#7F92D6\" stroke-width=\"60.8\" transform=\"translate(-5.3 -6.1)\"/><path class=\"hi\" d=\"M330 40 L330 262\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#AEBBEC\" stroke-width=\"22.8\" transform=\"translate(-11.4 -12.9)\" opacity=\".85\"/></g></g><g id=\"pvs\"><path d=\"M960 300 L796 318 M960 404 L796 392\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"40\"/><mask id=\"s4k12\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M960 300 L796 318 M960 404 L796 392\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"34\"/></mask><g mask=\"url(#s4k12)\"><path class=\"dk\" d=\"M960 300 L796 318 M960 404 L796 392\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"34\"/><path class=\"body\" d=\"M960 300 L796 318 M960 404 L796 392\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"27.2\" transform=\"translate(-2.4 -2.7)\"/><path class=\"hi\" d=\"M960 300 L796 318 M960 404 L796 392\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"10.2\" transform=\"translate(-5.1 -5.8)\" opacity=\".85\"/></g></g><g id=\"body\"><path class=\"wall\" d=\"M300 196 C186 220 146 320 152 430 C160 610 330 790 520 884 C706 790 850 610 856 430 C862 318 820 214 704 196 C628 184 566 196 506 214 C442 196 372 184 300 196 Z\"/><mask id=\"s4k13\"><path d=\"M300 196 C186 220 146 320 152 430 C160 610 330 790 520 884 C706 790 850 610 856 430 C862 318 820 214 704 196 C628 184 566 196 506 214 C442 196 372 184 300 196 Z\" fill=\"#fff\"/><path d=\"M300 196 C186 220 146 320 152 430 C160 610 330 790 520 884 C706 790 850 610 856 430 C862 318 820 214 704 196 C628 184 566 196 506 214 C442 196 372 184 300 196 Z\" fill=\"#000\" transform=\"translate(-9 -11)\"/></mask><path class=\"shade\" d=\"M300 196 C186 220 146 320 152 430 C160 610 330 790 520 884 C706 790 850 610 856 430 C862 318 820 214 704 196 C628 184 566 196 506 214 C442 196 372 184 300 196 Z\" mask=\"url(#s4k13)\"/></g><path id=\"ra\" d=\"M206 300 C210 246 300 236 410 244 L490 254 L490 448 L214 448 C204 402 202 348 206 300 Z\" fill=\"#DDE2F4\" stroke=\"#A9574A\" stroke-width=\"2.5\"/><path id=\"la\" d=\"M510 254 L600 244 C706 236 790 250 798 306 C804 352 800 404 790 448 L510 448 Z\" fill=\"#F7DAD3\" stroke=\"#A9574A\" stroke-width=\"2.5\"/><path id=\"rv\" d=\"M204 496 L466 496 L482 806 C380 766 250 650 204 496 Z\" fill=\"#DDE2F4\" stroke=\"#A9574A\" stroke-width=\"2.5\"/><path id=\"lv\" d=\"M536 496 L786 496 C774 646 664 800 528 852 C518 724 524 600 536 496 Z\" fill=\"#F7DAD3\" stroke=\"#A9574A\" stroke-width=\"2.5\"/><g id=\"tv\"><path class=\"tissue\" style=\"stroke-width:2.5\" d=\"M214 470 C236 520 270 560 300 584 C290 548 270 508 262 470 Z\"/><path class=\"tissue\" style=\"stroke-width:2.5\" d=\"M466 470 C452 520 430 560 404 586 C410 548 420 508 418 470 Z\"/></g><g id=\"mv\"><path id=\"mva1\" class=\"tissue\" style=\"stroke-width:2.5\" d=\"M538 470 C548 520 566 556 596 584 C600 548 606 508 610 470 Z\"/><path id=\"mva2\" class=\"tissue\" style=\"stroke-width:2.5\" d=\"M610 470 C610 508 612 548 616 586 C652 560 660 520 664 470 Z\"/><path class=\"tissue\" style=\"stroke-width:2.5\" d=\"M786 470 C772 520 746 560 716 586 C722 548 734 508 734 470 Z\"/></g><g id=\"h-sv\"><path d=\"M484 258 C496 252 504 252 516 258 L516 300 C504 306 496 306 484 300 Z\" fill=\"#C9B6DA\"/><path d=\"M484 258 C496 252 504 252 516 258 M484 300 C496 306 504 306 516 300\" fill=\"none\" stroke=\"#8C3B30\" stroke-width=\"7\" stroke-linecap=\"round\"/></g><g id=\"h-sec\"><path d=\"M484 320 C496 314 504 314 516 320 L516 392 C504 398 496 398 484 392 Z\" fill=\"#C9B6DA\"/><path d=\"M484 320 C496 314 504 314 516 320 M484 392 C496 398 504 398 516 392\" fill=\"none\" stroke=\"#8C3B30\" stroke-width=\"7\" stroke-linecap=\"round\"/></g><g id=\"h-pri\"><path d=\"M484 408 C496 402 504 402 516 408 L516 448 C504 454 496 454 484 448 Z\" fill=\"#C9B6DA\"/><path d=\"M484 408 C496 402 504 402 516 408 M484 448 C496 454 504 454 516 448\" fill=\"none\" stroke=\"#8C3B30\" stroke-width=\"7\" stroke-linecap=\"round\"/></g><path id=\"h-vsd\" d=\"M462 530 L540 530 L540 586 L462 586 Z\" fill=\"#C9B6DA\"/><path id=\"f-lr\" d=\"M700 330 C620 340 560 356 500 356 C420 356 360 380 330 450 C310 520 320 600 360 680\" fill=\"none\" stroke=\"none\"/><path id=\"f-rl\" d=\"M300 330 C380 340 440 356 500 356 C580 356 640 370 680 400\" fill=\"none\" stroke=\"none\"/><path id=\"f-mr\" d=\"M650 720 C630 640 616 560 614 490 C612 430 640 380 690 330\" fill=\"none\" stroke=\"none\"/><path id=\"f-pri\" d=\"M700 390 C620 410 560 428 500 428 C430 428 380 440 340 470\" fill=\"none\" stroke=\"none\"/><g id=\"ps\"><path d=\"M849.0 296 L875.0 318 L849.0 340 Z\" fill=\"#F3F0EA\"/><path d=\"M911.0 296 L885.0 318 L911.0 340 Z\" fill=\"#F3F0EA\"/></g>\n  <g id=\"mem\"><path d=\"M540 380 C600 300 700 300 770 350\" fill=\"none\" stroke=\"#7C3A30\" stroke-width=\"16\" stroke-linecap=\"round\" stroke-dasharray=\"120 30 400\"/></g>\n  <g id=\"l-s\"><path class=\"lead\" d=\"M860 138 L880 318\"/><circle class=\"dot\" cx=\"880\" cy=\"318\" r=\"6\"/><text class=\"bad\" x=\"870\" y=\"150\" text-anchor=\"start\">pulmonary vein</text><text class=\"bad\" x=\"870\" y=\"186\" text-anchor=\"start\">stenosis</text></g>\n  <g id=\"l-m\"><path class=\"lead\" d=\"M860 548 L700 318\"/><circle class=\"dot\" cx=\"700\" cy=\"318\" r=\"6\"/><text class=\"bad\" x=\"870\" y=\"560\" text-anchor=\"start\">cor triatriatum: a</text><text class=\"bad\" x=\"870\" y=\"596\" text-anchor=\"start\">membrane with a small</text><text class=\"bad\" x=\"870\" y=\"632\" text-anchor=\"start\">hole divides the left</text><text class=\"bad\" x=\"870\" y=\"668\" text-anchor=\"start\">atrium</text></g>\n</svg>\n",
+   "hidden": [
+    "#h-sv",
+    "#h-sec",
+    "#h-pri",
+    "#h-vsd",
+    "#ps",
+    "#mem",
+    "#l-s",
+    "#l-m"
+   ],
+   "steps": [
+    {
+     "cue": "s",
+     "do": "show",
+     "target": "#ps",
+     "pop": true,
+     "note": "Congenital pulmonary vein stenosis."
+    },
+    {
+     "do": "show",
+     "target": "#l-s",
+     "at": 0.3
+    },
+    {
+     "cue": "m",
+     "do": "draw",
+     "target": "#mem path",
+     "dur": 1.2,
+     "note": "Cor triatriatum: an obstructing membrane in the left atrium."
+    },
+    {
+     "do": "show",
+     "target": "#l-m",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{a}A partial anomalous connection of one or two veins to the superior vena cava is usually not obstructed.",
+   "items": [
+    {
+     "cue": "a",
+     "option": "PAPVC to the SVC",
+     "why": "Usually **not obstructed.**"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Squeezed, through the diaphragm, narrow, or behind a membrane. {answer}B, C, D and E.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Squeezed, **through the diaphragm,** narrow, membrane"
+    }
+   ],
+   "answer": "B, C, D, E"
+  }
+ ],
+ "look": "plate"
+}
