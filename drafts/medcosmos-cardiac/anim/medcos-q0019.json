@@ -1,0 +1,150 @@
+{
+ "id": "medcos-q0019",
+ "topic": "After TAPVC repair",
+ "source": "MedCosmos · Q19",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which complications follow repair of total anomalous pulmonary venous connection?",
+   "text": "Complications after **TAPVC repair?**"
+  },
+  {
+   "type": "answer",
+   "say": "The answers are {reveal}B and D. {state}An acute pulmonary hypertensive crisis, and pulmonary venous obstruction.",
+   "options": [
+    "Complete heart block",
+    "Acute pulmonary hypertensive crisis",
+    "Pleural effusions",
+    "Pulmonary venous obstruction"
+   ],
+   "correct": [
+    1,
+    3
+   ],
+   "statement": "**Crisis** and **venous obstruction.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "The new connection",
+   "say": "{j}At repair, the confluence behind the heart is joined to the left atrium. {c}Early on, the small muscular pulmonary arteries of these infants react violently: a pulmonary hypertensive crisis. It is treated with sedation, ventilation and nitric oxide. {o}Later, the anastomosis or the veins themselves can narrow, in about one patient in ten.",
+   "svg": "<svg viewBox=\"60 40 1120 900\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><g id=\"pa\"><path d=\"M150 360 C300 340 420 330 520 320\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#3F4D94\" stroke-width=\"52\"/><mask id=\"s3k1\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M150 360 C300 340 420 330 520 320\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"46\"/></mask><g mask=\"url(#s3k1)\"><path class=\"dk\" d=\"M150 360 C300 340 420 330 520 320\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#5B6EBA\" stroke-width=\"46\"/><path class=\"body\" d=\"M150 360 C300 340 420 330 520 320\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#7F92D6\" stroke-width=\"36.8\" transform=\"translate(-3.2 -3.7)\"/><path class=\"hi\" d=\"M150 360 C300 340 420 330 520 320\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#AEBBEC\" stroke-width=\"13.8\" transform=\"translate(-6.9 -7.8)\" opacity=\".85\"/></g></g><g id=\"la\"><defs><radialGradient id=\"s3k2\" cx=\"0.3\" cy=\"0.25\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#F08A7B\"/><stop offset=\".5\" stop-color=\"#D9584A\"/><stop offset=\"1\" stop-color=\"#B03D31\"/></radialGradient></defs><path class=\"body\" d=\"M790 330 C790 247 723 210 640 210 C557 210 490 247 490 330 C490 413 557 480 640 480 C723 480 790 413 790 330 Z\" fill=\"url(#s3k2)\" stroke=\"#8C2B21\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/></g><g id=\"conf\"><path d=\"M490 560 L790 560\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"66\"/><mask id=\"s3k3\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M490 560 L790 560\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"60\"/></mask><g mask=\"url(#s3k3)\"><path class=\"dk\" d=\"M490 560 L790 560\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"60\"/><path class=\"body\" d=\"M490 560 L790 560\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"48.0\" transform=\"translate(-4.2 -4.8)\"/><path class=\"hi\" d=\"M490 560 L790 560\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"18.0\" transform=\"translate(-9.0 -10.2)\" opacity=\".85\"/></g></g><g id=\"pvs\"><path d=\"M420 500 L500 545 M420 620 L500 575 M860 500 L780 545 M860 620 L780 575\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"36\"/><mask id=\"s3k4\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M420 500 L500 545 M420 620 L500 575 M860 500 L780 545 M860 620 L780 575\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"30\"/></mask><g mask=\"url(#s3k4)\"><path class=\"dk\" d=\"M420 500 L500 545 M420 620 L500 575 M860 500 L780 545 M860 620 L780 575\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"30\"/><path class=\"body\" d=\"M420 500 L500 545 M420 620 L500 575 M860 500 L780 545 M860 620 L780 575\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"24.0\" transform=\"translate(-2.1 -2.4)\"/><path class=\"hi\" d=\"M420 500 L500 545 M420 620 L500 575 M860 500 L780 545 M860 620 L780 575\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"9.0\" transform=\"translate(-4.5 -5.1)\" opacity=\".85\"/></g></g>\n  <path id=\"anas\" d=\"M560 452 C600 440 680 440 720 452 L720 530 L560 530 Z\" fill=\"#E7A193\"/><path d=\"M560 458 C600 446 680 446 720 458\" fill=\"none\" stroke=\"#25282D\" stroke-width=\"3\" stroke-dasharray=\"3 8\"/><path d=\"M560 528 L720 528\" fill=\"none\" stroke=\"#25282D\" stroke-width=\"3\" stroke-dasharray=\"3 8\"/>\n  <g id=\"nar\"><path d=\"M540 470 L590 492 L540 514 Z\" fill=\"#F3F0EA\"/><path d=\"M740 470 L690 492 L740 514 Z\" fill=\"#F3F0EA\"/></g>\n  <rect x=\"980\" y=\"200\" width=\"90\" height=\"420\" rx=\"10\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"3\"/><rect id=\"pgf\" x=\"986\" y=\"492\" width=\"78\" height=\"122\" rx=\"6\" fill=\"#C0392B\"/><text class=\"s\" x=\"1025.0\" y=\"654\" text-anchor=\"middle\">PA pressure</text>\n  <text class=\"s\" x=\"200\" y=\"300\">pulmonary artery</text><text class=\"s\" x=\"580\" y=\"190\">left atrium</text><text class=\"s\" x=\"560\" y=\"660\">confluence</text>\n  <g id=\"b-c\"><rect x=\"120\" y=\"760\" width=\"610\" height=\"46\" rx=\"23\" fill=\"#C0392B\"/><text x=\"425.0\" y=\"792\" text-anchor=\"middle\" style=\"fill:#FBF9F4;font-size:26px;font-weight:600\">early: pulmonary hypertensive crisis</text></g>\n  <g id=\"b-t\"><rect x=\"120\" y=\"820\" width=\"626\" height=\"46\" rx=\"23\" fill=\"#2F7D5B\"/><text x=\"433.0\" y=\"852\" text-anchor=\"middle\" style=\"fill:#FBF9F4;font-size:26px;font-weight:600\">sedation · ventilation · nitric oxide</text></g>\n  <g id=\"b-o\"><rect x=\"120\" y=\"760\" width=\"738\" height=\"46\" rx=\"23\" fill=\"#C0392B\"/><text x=\"489.0\" y=\"792\" text-anchor=\"middle\" style=\"fill:#FBF9F4;font-size:26px;font-weight:600\">late: pulmonary venous obstruction, ~1 in 10</text></g>\n</svg>\n",
+   "hidden": [
+    "#anas",
+    "#nar",
+    "#b-c",
+    "#b-t",
+    "#b-o"
+   ],
+   "steps": [
+    {
+     "cue": "j",
+     "do": "show",
+     "target": "#anas",
+     "dur": 0.8,
+     "note": "The confluence anastomosed to the left atrium."
+    },
+    {
+     "cue": "c",
+     "do": "to",
+     "target": "#pgf",
+     "dur": 1.0,
+     "note": "Acute pulmonary hypertensive crisis.",
+     "to": {
+      "attr": {
+       "y": 206,
+       "height": 408
+      }
+     }
+    },
+    {
+     "do": "pulse",
+     "target": "#pa",
+     "at": 0.3,
+     "times": 3,
+     "scale": 1.04
+    },
+    {
+     "do": "show",
+     "target": "#b-c",
+     "at": 0.4,
+     "pop": true
+    },
+    {
+     "do": "show",
+     "target": "#b-t",
+     "at": 1.6,
+     "pop": true
+    },
+    {
+     "cue": "o",
+     "do": "to",
+     "target": "#pgf",
+     "dur": 0.6,
+     "to": {
+      "attr": {
+       "y": 492,
+       "height": 122
+      }
+     }
+    },
+    {
+     "do": "hide",
+     "target": "#b-c",
+     "at": 0.0,
+     "dur": 0.2
+    },
+    {
+     "do": "hide",
+     "target": "#b-t",
+     "at": 0.0,
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#nar",
+     "at": 0.4,
+     "pop": true,
+     "note": "Late pulmonary venous obstruction."
+    },
+    {
+     "do": "show",
+     "target": "#b-o",
+     "at": 0.6,
+     "pop": true
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{a}Complete heart block is not typical: the repair is away from the conduction tissue. {c}Pleural effusions are not a characteristic complication of this repair.",
+   "items": [
+    {
+     "cue": "a",
+     "option": "Complete heart block",
+     "why": "Repair is **away** from the conduction tissue."
+    },
+    {
+     "cue": "c",
+     "option": "Pleural effusions",
+     "why": "**Not characteristic.**"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Reactive lung arteries early, a narrowing late. {answer}A hypertensive crisis, and venous obstruction.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Early **crisis,** late **obstruction**"
+    }
+   ],
+   "answer": "B, D"
+  }
+ ],
+ "look": "plate"
+}

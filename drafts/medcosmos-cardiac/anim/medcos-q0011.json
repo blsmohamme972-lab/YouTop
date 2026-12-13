@@ -1,0 +1,121 @@
+{
+ "id": "medcos-q0011",
+ "topic": "Confirming a PDA",
+ "source": "MedCosmos · Q11",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. In an infant with a suspected patent ductus, what is the optimal way to confirm the diagnosis?",
+   "text": "Suspected **PDA** in an infant: the **optimal** confirming test?"
+  },
+  {
+   "type": "answer",
+   "say": "The answer is {reveal}D. {state}Two-dimensional echocardiography with continuous-wave and colour-flow Doppler.",
+   "options": [
+    "Chest film",
+    "Cardiac catheterization",
+    "Retrograde aortography via an umbilical artery catheter",
+    "2D echo with continuous-wave and colour-flow Doppler"
+   ],
+   "correct": 3,
+   "statement": "**2D echo with Doppler.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Seeing the duct",
+   "say": "{i}The probe sits on the chest. Two-dimensional echo shows the pulmonary artery, the aorta, and the duct between them. {c}Colour-flow Doppler paints the jet running from the aorta into the pulmonary artery. {d}Continuous-wave Doppler shows flow all through the cardiac cycle. Echo also sizes the shunt and excludes other lesions, without harm.",
+   "svg": "<svg viewBox=\"-220 20 1440 940\" xmlns=\"http://www.w3.org/2000/svg\">\n  <path d=\"M244 628 A620 620 0 0 0 956 628 L623 153 A40 40 0 0 1 577 153 Z\" fill=\"#25282D\"/>\n  <rect x=\"560\" y=\"70\" width=\"80\" height=\"60\" rx=\"16\" fill=\"#8F8A80\" stroke=\"#5E5A53\" stroke-width=\"3\"/>\n  <text class=\"s\" x=\"680\" y=\"100\">probe</text>\n  <g id=\"img\" opacity=\".9\">\n    <path d=\"M380 420 C480 380 640 380 760 440\" fill=\"none\" stroke=\"#B7B2AA\" stroke-width=\"64\" stroke-linecap=\"round\"/>\n    <circle cx=\"600\" cy=\"620\" r=\"70\" fill=\"none\" stroke=\"#B7B2AA\" stroke-width=\"14\"/>\n    <path d=\"M560 470 C570 520 585 550 592 560\" fill=\"none\" stroke=\"#B7B2AA\" stroke-width=\"28\" stroke-linecap=\"round\"/>\n  </g>\n  <g id=\"jet\"><path d=\"M592 560 C580 520 566 480 548 440 C590 450 630 460 660 440 C640 480 610 520 600 560 Z\" fill=\"#E8762A\" opacity=\".9\"/><path d=\"M590 540 C584 510 576 486 566 462 C590 470 612 472 630 462 C618 490 604 514 598 540 Z\" fill=\"#F2CB5C\"/></g>\n  <text class=\"s\" x=\"300\" y=\"330\" style=\"fill:#5E5A53\" text-anchor=\"end\">pulmonary artery</text><text class=\"s\" x=\"700\" y=\"720\" style=\"fill:#5E5A53\">aorta</text>\n  <g id=\"dop\"><rect x=\"160\" y=\"780\" width=\"880\" height=\"160\" rx=\"10\" fill=\"#25282D\"/><path d=\"M180 880 L1020 880\" stroke=\"#8F8A80\" stroke-width=\"3\"/>\n    <path id=\"env\" d=\"M190 880 C220 860 240 810 270 812 C300 816 330 850 380 856 C430 860 450 830 470 812 C500 812 520 850 570 856 C620 860 640 830 660 812 C690 812 710 850 760 856 C810 860 830 830 850 812 C880 812 900 850 960 860 L1010 862\" fill=\"none\" stroke=\"#F2EFE9\" stroke-width=\"5\"/></g>\n  <g id=\"l-2\"><path class=\"lead\" d=\"M210 508 L570 510\"/><circle class=\"dot\" cx=\"570\" cy=\"510\" r=\"6\"/><text x=\"200\" y=\"520\" text-anchor=\"end\">2D echo:</text><text x=\"200\" y=\"556\" text-anchor=\"end\">the duct itself</text></g>\n  <g id=\"l-c\"><path class=\"lead\" d=\"M990 408 L630 470\"/><circle class=\"dot\" cx=\"630\" cy=\"470\" r=\"6\"/><text class=\"bad\" x=\"1000\" y=\"420\" text-anchor=\"start\">colour flow:</text><text class=\"bad\" x=\"1000\" y=\"456\" text-anchor=\"start\">aorta → pulmonary</text><text class=\"bad\" x=\"1000\" y=\"492\" text-anchor=\"start\">artery</text></g>\n  <g id=\"l-d\"><text class=\"hl\" x=\"150\" y=\"840\" text-anchor=\"end\">Doppler: flow all</text><text class=\"hl\" x=\"150\" y=\"876\" text-anchor=\"end\">through the cycle</text></g>\n</svg>\n",
+   "hidden": [
+    "#img",
+    "#jet",
+    "#dop",
+    "#l-2",
+    "#l-c",
+    "#l-d"
+   ],
+   "steps": [
+    {
+     "cue": "i",
+     "do": "show",
+     "target": "#img",
+     "dur": 0.8,
+     "note": "2D echo: the duct between the aorta and pulmonary artery."
+    },
+    {
+     "do": "show",
+     "target": "#l-2",
+     "at": 0.4
+    },
+    {
+     "cue": "c",
+     "do": "show",
+     "target": "#jet",
+     "pop": true,
+     "note": "Colour flow: left-to-right ductal jet."
+    },
+    {
+     "do": "pulse",
+     "target": "#jet",
+     "at": 0.4,
+     "times": 3,
+     "scale": 1.06
+    },
+    {
+     "do": "show",
+     "target": "#l-c",
+     "at": 0.3
+    },
+    {
+     "cue": "d",
+     "do": "show",
+     "target": "#dop",
+     "dur": 0.4
+    },
+    {
+     "do": "draw",
+     "target": "#env",
+     "at": 0.3,
+     "dur": 2.0,
+     "note": "Continuous-wave Doppler: continuous flow."
+    },
+    {
+     "do": "show",
+     "target": "#l-d",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{a}A chest film shows only indirect signs: a big heart and full lung vessels. {b}Catheterisation and aortography can show the duct, but they are invasive, and no longer needed.",
+   "items": [
+    {
+     "cue": "a",
+     "option": "Chest film",
+     "why": "Only **indirect** signs."
+    },
+    {
+     "cue": "b",
+     "option": "Catheterization, aortography",
+     "why": "**Invasive,** not needed."
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Echo shows the duct and the flow through it, safely. {answer}Two-dimensional echo with Doppler.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "See the duct, **see the flow,** no harm"
+    }
+   ],
+   "answer": "D · **2D echo + Doppler**"
+  }
+ ],
+ "look": "plate"
+}

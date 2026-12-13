@@ -1,0 +1,117 @@
+{
+ "id": "medcos-q0043",
+ "topic": "Subaortic stenosis",
+ "source": "MedCosmos · Q43",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which statements about subvalvular aortic stenosis are true?",
+   "text": "**Subaortic stenosis:** which are true?"
+  },
+  {
+   "type": "answer",
+   "say": "The answers are {reveal}C and D. {state}The membrane is reached through the aorta and the aortic valve, and a myectomy lowers recurrence.",
+   "options": [
+    "Most present in early infancy with failure",
+    "An ejection click is specific",
+    "Approached via the aorta and aortic valve",
+    "Septal myectomy decreases recurrence"
+   ],
+   "correct": [
+    2,
+    3
+   ],
+   "statement": "**C** and **D.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "A shelf below the valve",
+   "say": "{m}Discrete subaortic stenosis is usually a fibromuscular membrane, just below the aortic valve. {a}The surgeon reaches it through the aorta, working through the valve, and cuts it out. {y}Adding a septal myectomy lowers the rate of recurrence.",
+   "svg": "<svg viewBox=\"60 60 1180 900\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><g id=\"roots\"><path class=\"muscle\" d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\"/><path d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" fill=\"url(#hatch)\" stroke=\"none\" opacity=\".55\"/><mask id=\"s3k1\"><path d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" fill=\"#fff\"/><path d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" fill=\"#000\" transform=\"translate(-9 -11)\"/></mask><path class=\"shade\" d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" mask=\"url(#s3k1)\"/></g><path id=\"rooto\" d=\"M376 634 L524 634 L548 890 L378 890 Z\" fill=\"#F7DAD3\"/><g id=\"rootm\"><path d=\"M528 640 C534 720 542 800 550 880\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"16\" stroke-linecap=\"round\"/><path d=\"M528 640 C534 720 542 800 550 880\" fill=\"none\" stroke=\"#F1E6CB\" stroke-width=\"10\" stroke-linecap=\"round\"/></g><g id=\"rootlc\"><path d=\"M572 510 C628 500 668 530 698 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"20\"/><path class=\"body\" d=\"M572 510 C628 500 668 530 698 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"16\"/><path d=\"M572 510 C628 500 668 530 698 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"4.8\" transform=\"translate(-2.2 -2.6)\"/></g><g id=\"rootrc\"><path d=\"M328 510 C272 500 232 530 202 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"20\"/><path class=\"body\" d=\"M328 510 C272 500 232 530 202 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"16\"/><path d=\"M328 510 C272 500 232 530 202 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"4.8\" transform=\"translate(-2.2 -2.6)\"/></g><g id=\"root\"><path d=\"M372 640 C342 610 322 570 322 520 C322 470 360 440 366 410 L366 120 L534 120 L534 410 C540 440 578 470 578 520 C578 570 558 610 528 640 Z\" fill=\"#F7DAD3\" stroke=\"#8C2B21\" stroke-width=\"26\" stroke-linejoin=\"round\"/><path d=\"M372 640 C342 610 322 570 322 520 C322 470 360 440 366 410 L366 120 L534 120 L534 410 C540 440 578 470 578 520 C578 570 558 610 528 640 Z\" fill=\"#F7DAD3\" stroke=\"#D9584A\" stroke-width=\"19\" stroke-linejoin=\"round\"/><path d=\"M372 640 C342 610 322 570 322 520 C322 470 360 440 366 410 L366 120 L534 120 L534 410 C540 440 578 470 578 520 C578 570 558 610 528 640 Z\" fill=\"#F7DAD3\" stroke=\"#F08A7B\" stroke-width=\"5.3\" stroke-linejoin=\"round\" transform=\"translate(-3.0 -1.9)\"/></g><rect class=\"cap\" x=\"326\" y=\"98\" width=\"248\" height=\"24\" fill=\"#F3F0EA\"/><path d=\"M386 641 L514 641\" stroke=\"#F7DAD3\" stroke-width=\"30\"/><g id=\"rootL\"><path d=\"M372 640 C380 564 420 540 446 580\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"15\" stroke-linecap=\"round\"/><path d=\"M372 640 C380 564 420 540 446 580\" fill=\"none\" stroke=\"#F1E6CB\" stroke-width=\"9\" stroke-linecap=\"round\"/></g><g id=\"rootR\"><path d=\"M528 640 C520 564 480 540 454 580\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"15\" stroke-linecap=\"round\"/><path d=\"M528 640 C520 564 480 540 454 580\" fill=\"none\" stroke=\"#F1E6CB\" stroke-width=\"9\" stroke-linecap=\"round\"/></g>\n  <g id=\"mem\"><path d=\"M372 720 L470 712\" stroke=\"#8C7A46\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M372 720 L470 712\" stroke=\"#F1E6CB\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M536 724 L500 722\" stroke=\"#8C7A46\" stroke-width=\"12\" stroke-linecap=\"round\"/></g>\n  <path id=\"ap\" d=\"M450 160 L450 600 L452 690\" fill=\"none\" stroke=\"#2F7D5B\" stroke-width=\"8\" stroke-dasharray=\"18 14\" stroke-linecap=\"round\"/>\n  <path id=\"my\" d=\"M372 740 L330 760 L330 840 L374 860 Z\" fill=\"#F7DAD3\"/>\n  <g id=\"l-m\"><path class=\"lead\" d=\"M750 548 L420 716\"/><circle class=\"dot\" cx=\"420\" cy=\"716\" r=\"6\"/><text class=\"bad\" x=\"760\" y=\"560\" text-anchor=\"start\">a fibromuscular</text><text class=\"bad\" x=\"760\" y=\"596\" text-anchor=\"start\">membrane just below</text><text class=\"bad\" x=\"760\" y=\"632\" text-anchor=\"start\">the aortic valve</text></g>\n  <g id=\"l-a\"><path class=\"lead\" d=\"M750 148 L450 300\"/><circle class=\"dot\" cx=\"450\" cy=\"300\" r=\"6\"/><text class=\"good\" x=\"760\" y=\"160\" text-anchor=\"start\">reached through the</text><text class=\"good\" x=\"760\" y=\"196\" text-anchor=\"start\">aorta and the valve</text></g>\n  <g id=\"l-y\"><path class=\"lead\" d=\"M750 788 L346 800\"/><circle class=\"dot\" cx=\"346\" cy=\"800\" r=\"6\"/><text class=\"good\" x=\"760\" y=\"800\" text-anchor=\"start\">add a septal myectomy:</text><text class=\"good\" x=\"760\" y=\"836\" text-anchor=\"start\">fewer recurrences</text></g>\n</svg>\n",
+   "hidden": [
+    "#mem",
+    "#ap",
+    "#my",
+    "#l-m",
+    "#l-a",
+    "#l-y"
+   ],
+   "steps": [
+    {
+     "cue": "m",
+     "do": "show",
+     "target": "#mem",
+     "dur": 0.6,
+     "note": "A discrete subaortic membrane."
+    },
+    {
+     "do": "show",
+     "target": "#l-m",
+     "at": 0.4
+    },
+    {
+     "cue": "a",
+     "do": "draw",
+     "target": "#ap",
+     "dur": 1.2,
+     "note": "Transaortic approach through the valve."
+    },
+    {
+     "do": "show",
+     "target": "#l-a",
+     "at": 0.6
+    },
+    {
+     "do": "hide",
+     "target": "#mem",
+     "at": 1.6,
+     "dur": 0.6
+    },
+    {
+     "cue": "y",
+     "do": "show",
+     "target": "#my",
+     "dur": 0.8,
+     "note": "Septal myectomy reduces recurrence."
+    },
+    {
+     "do": "show",
+     "target": "#l-y",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{a}It seldom presents in infancy; it appears later in childhood and progresses. {b}An ejection click belongs to valvar stenosis, not subaortic.",
+   "items": [
+    {
+     "cue": "a",
+     "option": "Early infancy, failure",
+     "why": "Usually **later childhood.**"
+    },
+    {
+     "cue": "b",
+     "option": "Ejection click",
+     "why": "A sign of **valvar** stenosis."
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Through the valve to the shelf, and trim the septum too. {answer}C and D.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Resect via the aorta, **add a myectomy**"
+    }
+   ],
+   "answer": "C, D"
+  }
+ ],
+ "look": "plate"
+}
