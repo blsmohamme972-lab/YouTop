@@ -1,0 +1,151 @@
+{
+ "id": "shahzad-q0101",
+ "topic": "Weaning from an LVAD",
+ "source": "Shahzad · Q101",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. After a mechanical aortic valve replacement, a patient needed a balloon pump and then a left ventricular assist device. Five days later he cannot be weaned. What is the next step?",
+   "text": "Mechanical **AVR,** then **IABP** and **LVAD;** cannot wean at day 5. Next step?"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}C. {state}Transoesophageal echocardiography.",
+   "options": [
+    "Cardiac transplant",
+    "Place an RVAD",
+    "TOE",
+    "Catheterization for coronary disease",
+    "Consider ECMO"
+   ],
+   "correct": 2,
+   "statement": "**TOE:** look at the new valve."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "A valve that stopped moving",
+   "say": "{d}While the device carries the circulation, very little blood passes through the ventricle, and across the new valve. {c}A mechanical valve can therefore thrombose, in spite of anticoagulation. {w}So a patient who fails to wean after a valve replacement must be suspected of it. The next step is a transoesophageal echo, to look at the valve.",
+   "svg": "<svg viewBox=\"-60 30 1200 960\" xmlns=\"http://www.w3.org/2000/svg\">\n  \n  <path id=\"ao\" class=\"artery\" style=\"stroke-width:50\" d=\"M456 214 C452 150 440 110 400 70\"/>\n  <path class=\"vein\" style=\"stroke-width:44\" d=\"M520 210 C540 150 600 110 660 100\"/>\n  <path id=\"hbody\" class=\"muscle\" d=\"M450 170 C330 150 190 200 180 350 C170 520 300 700 520 800 C640 720 760 560 750 380 C745 230 600 150 450 170 Z\"/>\n  <path id=\"ra\" class=\"cavity\" style=\"fill:#DCE4F4\" d=\"M212 340 C212 252 330 224 408 250 L408 400 L226 400 C216 380 212 360 212 340 Z\"/>\n  <path id=\"la\" class=\"cavity\" d=\"M494 240 C590 212 714 262 718 360 L714 400 L494 400 Z\"/>\n  <path id=\"rv\" class=\"cavity\" style=\"fill:#DCE4F4\" d=\"M236 440 L408 440 L430 698 C340 650 262 560 236 440 Z\"/>\n  <path id=\"lv\" class=\"cavity\" d=\"M494 440 L714 440 C700 580 622 700 526 762 C502 700 494 560 494 440 Z\"/>\n  <path id=\"lvot\" class=\"cavity\" d=\"M436 214 L476 214 L494 440 L462 440 Z\"/>\n  <g id=\"av\"><path class=\"leaflet\" style=\"stroke-width:7\" d=\"M436 222 L454 244 M476 222 L458 244\"/></g>\n  <g id=\"tv\"><path class=\"leaflet\" style=\"stroke-width:7\" d=\"M236 420 L300 432 M408 420 L344 432\"/></g>\n  <g id=\"mv\"><path class=\"leaflet\" style=\"stroke-width:7\" d=\"M508 420 L574 434 M714 420 L640 434\"/></g>\n\n  <path id=\"graft\" class=\"graft\" d=\"M452 846 C250 830 96 620 116 380 C128 240 250 130 400 112\"/>\n  <path id=\"inflow\" class=\"metal\" d=\"M500 742 L556 742 L548 812 L508 812 Z\"/>\n  <g id=\"pump\"><circle class=\"metal\" cx=\"520\" cy=\"846\" r=\"56\"/><path class=\"line\" d=\"M520 808 L520 884 M482 846 L558 846\"/></g>\n  <path id=\"lvadpath\" fill=\"none\" stroke=\"none\" d=\"M600 560 C580 660 540 720 528 760 L520 846 L452 846 C250 830 96 620 116 380 C128 240 250 130 400 112 L420 70\"/>\n\n  <g id=\"mvv\"><ellipse cx=\"456\" cy=\"232\" rx=\"34\" ry=\"10\" fill=\"#9AA0A8\" stroke=\"#4E545B\" stroke-width=\"5\"/></g>\n  <ellipse id=\"clot\" cx=\"456\" cy=\"244\" rx=\"30\" ry=\"18\" fill=\"#6E1E1E\"/>\n  <path id=\"thin\" fill=\"none\" stroke=\"none\" d=\"M600 560 C560 480 500 400 470 300 L456 230 L420 120\"/>\n  <g id=\"b-e\"><rect x=\"560\" y=\"880\" width=\"386\" height=\"46\" rx=\"23\" fill=\"#2F7D5B\"/><text x=\"753.0\" y=\"912\" text-anchor=\"middle\" style=\"fill:#FBF9F4;font-size:26px;font-weight:600\">TOE: look at the valve</text></g>\n  <g id=\"l-d\"><path class=\"lead\" d=\"M780 410 L520 846\"/><circle class=\"dot\" cx=\"520\" cy=\"846\" r=\"6\"/><text x=\"790\" y=\"420\" text-anchor=\"start\">The pump carries the</text><text x=\"790\" y=\"456\" text-anchor=\"start\">circulation: little blood</text><text x=\"790\" y=\"492\" text-anchor=\"start\">crosses the new valve</text></g>\n  <g id=\"l-c\"><path class=\"lead\" d=\"M780 410 L456 244\"/><circle class=\"dot\" cx=\"456\" cy=\"244\" r=\"6\"/><text class=\"bad\" x=\"790\" y=\"420\" text-anchor=\"start\">a still valve can clot,</text><text class=\"bad\" x=\"790\" y=\"456\" text-anchor=\"start\">despite anticoagulation</text></g>\n  <g id=\"l-w\"><text class=\"hl\" x=\"790\" y=\"420\" text-anchor=\"start\">Failure to wean after</text><text class=\"hl\" x=\"790\" y=\"456\" text-anchor=\"start\">a valve replacement:</text><text class=\"hl\" x=\"790\" y=\"492\" text-anchor=\"start\">suspect the valve</text></g>\n</svg>\n",
+   "hidden": [
+    "#mvv",
+    "#clot",
+    "#b-e",
+    "#l-d",
+    "#l-c",
+    "#l-w"
+   ],
+   "steps": [
+    {
+     "cue": "d",
+     "do": "flow",
+     "path": "#lvadpath",
+     "until": "w",
+     "count": 7,
+     "dur": 2.6,
+     "color": "#C0392B",
+     "r": 9,
+     "note": "LVAD support: little transvalvular flow."
+    },
+    {
+     "do": "show",
+     "target": "#mvv",
+     "at": 0.2,
+     "pop": true
+    },
+    {
+     "do": "show",
+     "target": "#l-d",
+     "at": 0.3
+    },
+    {
+     "cue": "c",
+     "do": "show",
+     "target": "#clot",
+     "dur": 0.4,
+     "note": "Prosthetic valve thrombosis despite anticoagulation."
+    },
+    {
+     "do": "to",
+     "target": "#clot",
+     "at": 0.4,
+     "dur": 1.6,
+     "to": {
+      "attr": {
+       "rx": 44,
+       "ry": 26
+      }
+     }
+    },
+    {
+     "do": "hide",
+     "target": "#l-d",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#l-c",
+     "at": 0.3
+    },
+    {
+     "cue": "w",
+     "do": "show",
+     "target": "#b-e",
+     "pop": true,
+     "note": "TOE before escalating support."
+    },
+    {
+     "do": "hide",
+     "target": "#l-c",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#l-w",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "Why not the others? {b}A right-sided device, {e}ECMO {a}or a transplant are the tempting escalations, but a correctable cause must be excluded first. {d}Catheterization looks for coronary disease, which is not the likely problem.",
+   "items": [
+    {
+     "cue": "b",
+     "option": "B · RVAD",
+     "why": "exclude a **correctable** cause first"
+    },
+    {
+     "cue": "e",
+     "option": "E · ECMO",
+     "why": "escalation, not **diagnosis**"
+    },
+    {
+     "cue": "a",
+     "option": "A · transplant",
+     "why": "too early"
+    },
+    {
+     "cue": "d",
+     "option": "D · catheterization",
+     "why": "coronaries **unlikely**"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Little flow across a new valve can let it clot. {answer}Get a TOE before escalating.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Can't wean after AVR: **check the valve**"
+    }
+   ],
+   "answer": "C · **TOE**"
+  }
+ ],
+ "look": "plate"
+}
