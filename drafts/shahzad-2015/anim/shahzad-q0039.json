@@ -1,0 +1,208 @@
+{
+ "id": "shahzad-q0039",
+ "topic": "Intra-aortic balloon pump",
+ "source": "Shahzad · Q39",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which statement about the physiological effects of intra-aortic balloon pump therapy is correct?",
+   "text": "Which is correct about the **physiology of the IABP?**"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}E. {state}The endocardial viability ratio should increase if the balloon pump is working optimally.",
+   "options": [
+    "Inflation during diastole decreases the DPTI",
+    "Deflation during systole increases the TTI",
+    "Coronary sinus lactate rises if the IABP works optimally",
+    "A shorter diastole gives greater augmentation per unit time",
+    "The endocardial viability ratio (EVR) should increase if the IABP works optimally"
+   ],
+   "correct": 4,
+   "statement": "Supply up, demand down: the **EVR rises.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Supply and demand",
+   "say": "{t}The area under the left ventricular pressure in systole is the tension time index: oxygen demand. {d}The area between aortic and ventricular pressure in diastole is the diastolic pressure time index: the supply to the heart muscle. {i}The balloon inflates at the start of diastole. Diastolic pressure rises, and so does the supply. {f}It deflates just before systole. Afterload falls, and so does the demand. {e}Their ratio, supply over demand, is the endocardial viability ratio. With a working pump, it rises.",
+   "svg": "<svg viewBox=\"-40 140 1000 820\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><g id=\"aor\"><path d=\"M120 200 L120 860\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"96\"/><mask id=\"s3k1\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M120 200 L120 860\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"90\"/></mask><g mask=\"url(#s3k1)\"><path class=\"dk\" d=\"M120 200 L120 860\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"90\"/><path class=\"body\" d=\"M120 200 L120 860\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"72.0\" transform=\"translate(-6.3 -7.2)\"/><path class=\"hi\" d=\"M120 200 L120 860\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"27.0\" transform=\"translate(-13.5 -15.3)\" opacity=\".85\"/></g></g>\n  <ellipse id=\"bal\" cx=\"120\" cy=\"560\" rx=\"10\" ry=\"210\" fill=\"#EEF1F4\" stroke=\"#767D86\" stroke-width=\"4\"/>\n  <path id=\"tti\" d=\"M340 760 C350 600 360 380 400 360 C460 350 520 380 560 600 C570 720 576 760 584 760 Z\" fill=\"#C0392B\" opacity=\".25\"/><path id=\"dp1\" d=\"M584 760 L584 540 C660 560 800 590 920 610 L920 760 Z\" fill=\"#2F7D5B\" opacity=\".25\"/><path id=\"dp2\" d=\"M584 760 L584 540 C604 380 660 366 710 396 C790 446 860 560 920 640 L920 760 Z\" fill=\"#2F7D5B\" opacity=\".3\"/>\n  <path id=\"lv\" d=\"M300 760 L340 760 C350 600 360 380 400 360 C460 350 520 380 560 600 C570 720 576 760 584 760 L920 760\" fill=\"none\" stroke=\"#C0392B\" stroke-width=\"6\"/><path id=\"ao\" d=\"M300 600 L344 600 C380 420 420 372 460 372 C520 380 552 450 572 530 L584 540 C660 560 800 590 920 610\" fill=\"none\" stroke=\"#25282D\" stroke-width=\"6\"/>\n  <path id=\"aob\" d=\"M300 640 L344 640 C380 450 420 410 460 410 C520 416 552 470 572 530 L584 540 C604 380 660 366 710 396 C790 446 860 560 920 640\" fill=\"none\" stroke=\"#25282D\" stroke-width=\"6\"/>\n  <path d=\"M300 800 L920 800\" stroke=\"#8F8A80\" stroke-width=\"4\"/><text class=\"s\" x=\"610\" y=\"842\" text-anchor=\"middle\">one beat</text>\n  <g id=\"l-t\"><text class=\"bad\" x=\"360\" y=\"230\" text-anchor=\"start\">TTI: demand</text></g><g id=\"l-d\"><text class=\"good\" x=\"680\" y=\"230\" text-anchor=\"start\">DPTI: supply</text></g>\n  <g id=\"l-i\"><text class=\"good\" x=\"720\" y=\"300\" text-anchor=\"start\">inflates in</text><text class=\"good\" x=\"720\" y=\"330\" text-anchor=\"start\">diastole</text></g><g id=\"l-f\"><text class=\"bad\" x=\"420\" y=\"300\" text-anchor=\"start\">deflates before</text><text class=\"bad\" x=\"420\" y=\"330\" text-anchor=\"start\">systole</text></g>\n  <g id=\"l-e\"><text class=\"good\" x=\"300\" y=\"920\" text-anchor=\"start\">EVR = DPTI / TTI: it rises</text></g>\n</svg>\n",
+   "hidden": [
+    "#lv",
+    "#ao",
+    "#aob",
+    "#tti",
+    "#dp1",
+    "#dp2",
+    "#l-t",
+    "#l-d",
+    "#l-i",
+    "#l-f",
+    "#l-e"
+   ],
+   "steps": [
+    {
+     "cue": "t",
+     "do": "draw",
+     "target": "#lv",
+     "dur": 1.4,
+     "note": "TTI: area under the LV systolic pressure curve, a measure of O₂ demand."
+    },
+    {
+     "do": "draw",
+     "target": "#ao",
+     "at": 0.6,
+     "dur": 1.6
+    },
+    {
+     "do": "show",
+     "target": "#tti",
+     "at": 1.2,
+     "opacity": 0.25,
+     "dur": 0.6
+    },
+    {
+     "do": "show",
+     "target": "#l-t",
+     "at": 1.2
+    },
+    {
+     "cue": "d",
+     "do": "show",
+     "target": "#dp1",
+     "opacity": 0.25,
+     "dur": 0.6,
+     "note": "DPTI: aortic minus LV diastolic pressure over time, a measure of O₂ supply."
+    },
+    {
+     "do": "show",
+     "target": "#l-d",
+     "at": 0.3
+    },
+    {
+     "cue": "i",
+     "do": "to",
+     "target": "#bal",
+     "dur": 0.6,
+     "note": "Inflation at the dicrotic notch: diastolic augmentation.",
+     "to": {
+      "attr": {
+       "rx": 34
+      }
+     }
+    },
+    {
+     "do": "hide",
+     "target": "#ao, #dp1",
+     "at": 0.4,
+     "dur": 0.4
+    },
+    {
+     "do": "show",
+     "target": "#aob",
+     "at": 0.6,
+     "dur": 0.6
+    },
+    {
+     "do": "show",
+     "target": "#dp2",
+     "at": 0.8,
+     "opacity": 0.3,
+     "dur": 0.6
+    },
+    {
+     "do": "show",
+     "target": "#l-i",
+     "at": 0.6
+    },
+    {
+     "cue": "f",
+     "do": "to",
+     "target": "#bal",
+     "dur": 0.4,
+     "note": "Deflation before systole: lower afterload, lower TTI.",
+     "to": {
+      "attr": {
+       "rx": 10
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#tti",
+     "at": 0.5,
+     "dur": 1.2,
+     "to": {
+      "attr": {
+       "d": "M340 760 C350 620 362 420 400 400 C460 392 520 420 560 620 C570 720 576 760 584 760 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#lv",
+     "at": 0.5,
+     "dur": 1.2,
+     "to": {
+      "attr": {
+       "d": "M300 760 L340 760 C350 620 360 420 400 400 C460 392 520 420 560 600 C570 720 576 760 584 760 L920 760"
+      }
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-f",
+     "at": 0.6
+    },
+    {
+     "cue": "e",
+     "do": "show",
+     "target": "#l-e",
+     "pop": true,
+     "note": "EVR = DPTI / TTI; coronary sinus lactate should fall."
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "Why not the others? {a}Inflation raises the supply index. {b}Deflation lowers the demand index. {c}Lactate in the coronary sinus should fall. {d}And a shorter diastole gives less augmentation.",
+   "items": [
+    {
+     "cue": "a",
+     "option": "A · inflation lowers DPTI",
+     "why": "it **raises** it"
+    },
+    {
+     "cue": "b",
+     "option": "B · deflation raises TTI",
+     "why": "it **lowers** it"
+    },
+    {
+     "cue": "c",
+     "option": "C · lactate rises",
+     "why": "it **falls**"
+    },
+    {
+     "cue": "d",
+     "option": "D · short diastole helps",
+     "why": "**less** augmentation"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}More supply, less demand. {answer}The endocardial viability ratio should increase.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "EVR = **DPTI ÷ TTI,** up"
+    }
+   ],
+   "answer": "E · **EVR increases**"
+  }
+ ],
+ "look": "plate"
+}

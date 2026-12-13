@@ -1,0 +1,161 @@
+{
+ "id": "shahzad-q0041",
+ "topic": "Cardiac cycle",
+ "source": "Shahzad · Q41",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. When does the mitral valve close during the cardiac cycle?",
+   "text": "When does the **mitral valve close** in the cardiac cycle?"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}B. {state}In the isovolumetric contraction phase.",
+   "options": [
+    "Atrial contraction phase",
+    "Isovolumetric contraction phase",
+    "Rapid ejection phase",
+    "Isovolumetric relaxation phase",
+    "Reduced filling phase"
+   ],
+   "correct": 1,
+   "statement": "The mitral valve closes at the start of **isovolumetric contraction.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "The moment it shuts",
+   "say": "{q}The Q R S complex starts ventricular contraction. {m}Within moments, left ventricular pressure rises above left atrial pressure, and the mitral valve closes. That is the first heart sound. {i}The aortic valve is still shut, so every valve is closed: pressure climbs fast while the volume stays the same. This is isovolumetric contraction. {a}It ends when ventricular pressure passes aortic pressure, and the aortic valve opens.",
+   "svg": "<svg viewBox=\"40 80 960 860\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs>\n  <rect id=\"ivc\" x=\"318\" y=\"140\" width=\"62\" height=\"640\" fill=\"#E6B94F\" opacity=\".3\"/>\n  <path id=\"ek\" d=\"M100 200 L180 200 Q200 180 220 200 L270 200 L280 214 L292 120 L304 230 L312 200 L420 200 Q460 160 500 200 L940 200\" fill=\"none\" stroke=\"#25282D\" stroke-width=\"5\"/>\n  <path id=\"ao\" d=\"M100 460 C200 480 300 490 380 495 C420 380 470 330 520 340 C560 356 580 410 600 440 L608 424 C660 444 800 470 940 480\" fill=\"none\" stroke=\"#25282D\" stroke-width=\"6\"/><path id=\"lv\" d=\"M100 720 L300 720 C330 718 350 600 380 495 C400 380 460 300 520 310 C560 330 580 450 600 520 C620 620 640 712 660 720 L940 720\" fill=\"none\" stroke=\"#C0392B\" stroke-width=\"7\"/><path id=\"la\" d=\"M100 690 C150 690 190 650 230 680 C260 700 300 700 330 698 C450 690 560 660 650 694 C700 704 800 700 940 700\" fill=\"none\" stroke=\"#5B6EBA\" stroke-width=\"6\"/>\n  <text class=\"s\" x=\"950\" y=\"486\" text-anchor=\"end\">aorta</text><text class=\"s\" x=\"950\" y=\"760\" text-anchor=\"end\">left ventricle · left atrium</text>\n  <circle id=\"mc\" cx=\"318\" cy=\"702\" r=\"16\" fill=\"#C0392B\" stroke=\"#FBF9F4\" stroke-width=\"4\"/><circle id=\"ao1\" cx=\"380\" cy=\"495\" r=\"16\" fill=\"#25282D\" stroke=\"#FBF9F4\" stroke-width=\"4\"/>\n  <g id=\"l-q\"><text class=\"s\" x=\"330\" y=\"120\" text-anchor=\"start\">QRS</text></g>\n  <g id=\"l-m\"><path class=\"lead\" d=\"M200 800 L318 702\"/><circle class=\"dot\" cx=\"318\" cy=\"702\" r=\"6\"/><text class=\"bad\" x=\"60\" y=\"820\" text-anchor=\"start\">LV above LA: the mitral valve closes (S1)</text></g>\n  <g id=\"l-i\"><text class=\"hl\" x=\"660\" y=\"580\" text-anchor=\"start\">all valves shut:</text><text class=\"hl\" x=\"660\" y=\"614\" text-anchor=\"start\">pressure rises,</text><text class=\"hl\" x=\"660\" y=\"648\" text-anchor=\"start\">volume fixed</text></g>\n  <g id=\"l-a\"><path class=\"lead\" d=\"M416 270 L380 495\"/><circle class=\"dot\" cx=\"380\" cy=\"495\" r=\"6\"/><text x=\"420\" y=\"260\" text-anchor=\"start\">LV above aorta:</text><text x=\"420\" y=\"294\" text-anchor=\"start\">the aortic valve opens</text></g>\n</svg>\n",
+   "hidden": [
+    "#ek",
+    "#la",
+    "#ao",
+    "#lv",
+    "#mc",
+    "#ao1",
+    "#ivc",
+    "#l-q",
+    "#l-m",
+    "#l-i",
+    "#l-a"
+   ],
+   "steps": [
+    {
+     "cue": "q",
+     "do": "draw",
+     "target": "#ek",
+     "dur": 1.4,
+     "ease": "none",
+     "note": "Ventricular depolarisation begins contraction."
+    },
+    {
+     "do": "show",
+     "target": "#l-q",
+     "at": 1.0
+    },
+    {
+     "do": "draw",
+     "target": "#la",
+     "at": 0.4,
+     "dur": 1.4
+    },
+    {
+     "do": "draw",
+     "target": "#ao",
+     "at": 0.6,
+     "dur": 1.4
+    },
+    {
+     "do": "draw",
+     "target": "#lv",
+     "at": 0.8,
+     "dur": 1.6
+    },
+    {
+     "cue": "m",
+     "do": "show",
+     "target": "#mc",
+     "pop": true,
+     "note": "LV pressure exceeds LA pressure: the mitral valve closes; S1."
+    },
+    {
+     "do": "show",
+     "target": "#l-m",
+     "at": 0.3
+    },
+    {
+     "do": "pulse",
+     "target": "#mc",
+     "at": 0.8,
+     "times": 2,
+     "scale": 1.4
+    },
+    {
+     "cue": "i",
+     "do": "show",
+     "target": "#ivc",
+     "opacity": 0.3,
+     "dur": 0.6,
+     "note": "Isovolumetric contraction: all valves closed, maximal dP/dt."
+    },
+    {
+     "do": "show",
+     "target": "#l-i",
+     "at": 0.4
+    },
+    {
+     "cue": "a",
+     "do": "show",
+     "target": "#ao1",
+     "pop": true,
+     "note": "LV pressure exceeds aortic pressure: ejection begins."
+    },
+    {
+     "do": "show",
+     "target": "#l-a",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "say": "{a}Mitral closes: isovolumetric contraction begins. {b}Aortic opens: ejection. {c}Aortic closes: isovolumetric relaxation. {d}Mitral opens: filling, ended by atrial contraction.",
+   "title": "Valve by valve",
+   "items": [
+    {
+     "cue": "a",
+     "text": "Mitral **closes** · isovolumetric contraction",
+     "tone": "good"
+    },
+    {
+     "cue": "b",
+     "text": "Aortic **opens** · ejection"
+    },
+    {
+     "cue": "c",
+     "text": "Aortic **closes** · isovolumetric relaxation"
+    },
+    {
+     "cue": "d",
+     "text": "Mitral **opens** · filling"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}The first heart sound is the mitral closing. {answer}The mitral valve closes in the isovolumetric contraction phase.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "S1 = **AV valves close**"
+    }
+   ],
+   "answer": "B · **Isovolumetric contraction**"
+  }
+ ],
+ "look": "plate"
+}

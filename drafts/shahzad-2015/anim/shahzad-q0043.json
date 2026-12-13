@@ -1,0 +1,154 @@
+{
+ "id": "shahzad-q0043",
+ "topic": "Marfan syndrome",
+ "source": "Shahzad · Q43",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which statement about Marfan syndrome is correct?",
+   "text": "Which statement about **Marfan syndrome** is correct?"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}D. {state}Marfan syndrome is fully penetrant.",
+   "options": [
+    "It is transmitted as an autosomal recessive trait",
+    "It results from mutations in the fibrillin-2 gene",
+    "The mutated gene is on chromosome 13",
+    "Marfan syndrome is fully penetrant",
+    "VEGF signalling may be the final common pathway"
+   ],
+   "correct": 3,
+   "statement": "Marfan syndrome is **fully penetrant.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "One parent is enough",
+   "say": "{d}Marfan syndrome is autosomal dominant. One affected parent is enough, and each child has a one in two chance. {p}It is fully penetrant: everyone who carries the mutation has the disease, though its features vary, even within a family. {g}The gene, F B N 1, lies on chromosome fifteen. It makes fibrillin-1, which holds the lens in place and forms the scaffold for elastin in the aorta.",
+   "svg": "<svg viewBox=\"0 60 1000 990\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><g id=\"fa\"><g transform=\"translate(330 520) scale(1.262)\"><path d=\"M-13 -92 L-17 -8 M13 -92 L19 -8\" stroke=\"#2A2F3A\" stroke-width=\"26\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-13 -92 L-17 -8 M13 -92 L19 -8\" stroke=\"#4A5266\" stroke-width=\"20\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-32 -4 L-10 -4 M12 -4 L36 -4\" stroke=\"#25282D\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M-34 -148 L-44 -92 M34 -148 L46 -96\" stroke=\"#6B4160\" stroke-width=\"20\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-34 -148 L-44 -92 M34 -148 L46 -96\" stroke=\"#B07A9E\" stroke-width=\"14\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-32 -152 C-32 -170 32 -170 32 -152 L27 -84 C27 -74 -27 -74 -27 -84 Z\" fill=\"#B07A9E\" stroke=\"#6B4160\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><path d=\"M-20 -156 C-22 -130 -20 -104 -16 -86\" fill=\"none\" stroke=\"#C9A0C4\" stroke-width=\"8\" stroke-linecap=\"round\" opacity=\".8\"/><circle cx=\"0\" cy=\"-186\" r=\"23\" fill=\"#EBC9A8\" stroke=\"#A8805A\" stroke-width=\"3.5\"/><circle cx=\"-7\" cy=\"-193\" r=\"7\" fill=\"#fff\" opacity=\".4\"/></g></g><g id=\"mo\"><g transform=\"translate(560 520) scale(0.971)\"><path d=\"M-13 -92 L-17 -8 M13 -92 L19 -8\" stroke=\"#2A2F3A\" stroke-width=\"26\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-13 -92 L-17 -8 M13 -92 L19 -8\" stroke=\"#4A5266\" stroke-width=\"20\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-32 -4 L-10 -4 M12 -4 L36 -4\" stroke=\"#25282D\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M-34 -148 L-44 -92 M34 -148 L46 -96\" stroke=\"#8F8A80\" stroke-width=\"20\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-34 -148 L-44 -92 M34 -148 L46 -96\" stroke=\"#DDD8CF\" stroke-width=\"14\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-32 -152 C-32 -170 32 -170 32 -152 L27 -84 C27 -74 -27 -74 -27 -84 Z\" fill=\"#DDD8CF\" stroke=\"#8F8A80\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><path d=\"M-20 -156 C-22 -130 -20 -104 -16 -86\" fill=\"none\" stroke=\"#F2EFE9\" stroke-width=\"8\" stroke-linecap=\"round\" opacity=\".8\"/><circle cx=\"0\" cy=\"-186\" r=\"23\" fill=\"#EBC9A8\" stroke=\"#A8805A\" stroke-width=\"3.5\"/><circle cx=\"-7\" cy=\"-193\" r=\"7\" fill=\"#fff\" opacity=\".4\"/></g></g>\n  <path id=\"lines\" d=\"M330 560 L560 560 M445 560 L445 610 M180 610 L740 610 M180 610 L180 640 M360 610 L360 640 M540 610 L540 640 M720 610 L720 640\" fill=\"none\" stroke=\"#8F8A80\" stroke-width=\"5\"/>\n  <g id=\"kids\"><g id=\"c1\"><g transform=\"translate(180 900) scale(1.214)\"><path d=\"M-13 -92 L-17 -8 M13 -92 L19 -8\" stroke=\"#2A2F3A\" stroke-width=\"26\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-13 -92 L-17 -8 M13 -92 L19 -8\" stroke=\"#4A5266\" stroke-width=\"20\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-32 -4 L-10 -4 M12 -4 L36 -4\" stroke=\"#25282D\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M-34 -148 L-44 -92 M34 -148 L46 -96\" stroke=\"#6B4160\" stroke-width=\"20\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-34 -148 L-44 -92 M34 -148 L46 -96\" stroke=\"#B07A9E\" stroke-width=\"14\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-32 -152 C-32 -170 32 -170 32 -152 L27 -84 C27 -74 -27 -74 -27 -84 Z\" fill=\"#B07A9E\" stroke=\"#6B4160\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><path d=\"M-20 -156 C-22 -130 -20 -104 -16 -86\" fill=\"none\" stroke=\"#C9A0C4\" stroke-width=\"8\" stroke-linecap=\"round\" opacity=\".8\"/><circle cx=\"0\" cy=\"-186\" r=\"23\" fill=\"#EBC9A8\" stroke=\"#A8805A\" stroke-width=\"3.5\"/><circle cx=\"-7\" cy=\"-193\" r=\"7\" fill=\"#fff\" opacity=\".4\"/></g></g><g id=\"c2\"><g transform=\"translate(360 900) scale(0.922)\"><path d=\"M-13 -92 L-17 -8 M13 -92 L19 -8\" stroke=\"#2A2F3A\" stroke-width=\"26\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-13 -92 L-17 -8 M13 -92 L19 -8\" stroke=\"#4A5266\" stroke-width=\"20\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-32 -4 L-10 -4 M12 -4 L36 -4\" stroke=\"#25282D\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M-34 -148 L-44 -92 M34 -148 L46 -96\" stroke=\"#8F8A80\" stroke-width=\"20\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-34 -148 L-44 -92 M34 -148 L46 -96\" stroke=\"#DDD8CF\" stroke-width=\"14\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-32 -152 C-32 -170 32 -170 32 -152 L27 -84 C27 -74 -27 -74 -27 -84 Z\" fill=\"#DDD8CF\" stroke=\"#8F8A80\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><path d=\"M-20 -156 C-22 -130 -20 -104 -16 -86\" fill=\"none\" stroke=\"#F2EFE9\" stroke-width=\"8\" stroke-linecap=\"round\" opacity=\".8\"/><circle cx=\"0\" cy=\"-186\" r=\"23\" fill=\"#EBC9A8\" stroke=\"#A8805A\" stroke-width=\"3.5\"/><circle cx=\"-7\" cy=\"-193\" r=\"7\" fill=\"#fff\" opacity=\".4\"/></g></g><g id=\"c3\"><g transform=\"translate(540 900) scale(1.214)\"><path d=\"M-13 -92 L-17 -8 M13 -92 L19 -8\" stroke=\"#2A2F3A\" stroke-width=\"26\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-13 -92 L-17 -8 M13 -92 L19 -8\" stroke=\"#4A5266\" stroke-width=\"20\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-32 -4 L-10 -4 M12 -4 L36 -4\" stroke=\"#25282D\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M-34 -148 L-44 -92 M34 -148 L46 -96\" stroke=\"#6B4160\" stroke-width=\"20\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-34 -148 L-44 -92 M34 -148 L46 -96\" stroke=\"#B07A9E\" stroke-width=\"14\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-32 -152 C-32 -170 32 -170 32 -152 L27 -84 C27 -74 -27 -74 -27 -84 Z\" fill=\"#B07A9E\" stroke=\"#6B4160\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><path d=\"M-20 -156 C-22 -130 -20 -104 -16 -86\" fill=\"none\" stroke=\"#C9A0C4\" stroke-width=\"8\" stroke-linecap=\"round\" opacity=\".8\"/><circle cx=\"0\" cy=\"-186\" r=\"23\" fill=\"#EBC9A8\" stroke=\"#A8805A\" stroke-width=\"3.5\"/><circle cx=\"-7\" cy=\"-193\" r=\"7\" fill=\"#fff\" opacity=\".4\"/></g></g><g id=\"c4\"><g transform=\"translate(720 900) scale(0.922)\"><path d=\"M-13 -92 L-17 -8 M13 -92 L19 -8\" stroke=\"#2A2F3A\" stroke-width=\"26\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-13 -92 L-17 -8 M13 -92 L19 -8\" stroke=\"#4A5266\" stroke-width=\"20\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-32 -4 L-10 -4 M12 -4 L36 -4\" stroke=\"#25282D\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M-34 -148 L-44 -92 M34 -148 L46 -96\" stroke=\"#8F8A80\" stroke-width=\"20\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-34 -148 L-44 -92 M34 -148 L46 -96\" stroke=\"#DDD8CF\" stroke-width=\"14\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-32 -152 C-32 -170 32 -170 32 -152 L27 -84 C27 -74 -27 -74 -27 -84 Z\" fill=\"#DDD8CF\" stroke=\"#8F8A80\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><path d=\"M-20 -156 C-22 -130 -20 -104 -16 -86\" fill=\"none\" stroke=\"#F2EFE9\" stroke-width=\"8\" stroke-linecap=\"round\" opacity=\".8\"/><circle cx=\"0\" cy=\"-186\" r=\"23\" fill=\"#EBC9A8\" stroke=\"#A8805A\" stroke-width=\"3.5\"/><circle cx=\"-7\" cy=\"-193\" r=\"7\" fill=\"#fff\" opacity=\".4\"/></g></g></g>\n  <g id=\"chr\"><rect x=\"840\" y=\"160\" width=\"56\" height=\"400\" rx=\"28\" fill=\"#DDD8CF\" stroke=\"#8F8A80\" stroke-width=\"4\"/><rect x=\"840\" y=\"300\" width=\"56\" height=\"20\" fill=\"#8F8A80\"/><rect x=\"840\" y=\"400\" width=\"56\" height=\"34\" fill=\"#C0392B\"/>\n   <text class=\"s\" x=\"868\" y=\"600\" text-anchor=\"middle\">chromosome 15</text><text class=\"bad\" x=\"910\" y=\"424\">FBN1</text></g>\n  <g id=\"l-d\"><text class=\"hl\" x=\"40\" y=\"120\" text-anchor=\"start\">Autosomal dominant:</text><text class=\"hl\" x=\"40\" y=\"156\" text-anchor=\"start\">one parent is enough,</text><text class=\"hl\" x=\"40\" y=\"192\" text-anchor=\"start\">1 in 2 children</text></g>\n  <g id=\"l-p\"><text class=\"good\" x=\"40\" y=\"120\" text-anchor=\"start\">Fully penetrant:</text><text class=\"good\" x=\"40\" y=\"156\" text-anchor=\"start\">every carrier</text><text class=\"good\" x=\"40\" y=\"192\" text-anchor=\"start\">has the disease</text></g>\n  <g id=\"l-g\"><text x=\"40\" y=\"1000\" text-anchor=\"start\">fibrillin-1 holds the lens and scaffolds the aortic elastin</text></g>\n</svg>\n",
+   "hidden": [
+    "#fa",
+    "#mo",
+    "#lines",
+    "#kids",
+    "#chr",
+    "#l-d",
+    "#l-p",
+    "#l-g"
+   ],
+   "steps": [
+    {
+     "cue": "d",
+     "do": "show",
+     "target": "#fa, #mo",
+     "dur": 0.6,
+     "note": "Autosomal dominant: 50% risk for each child."
+    },
+    {
+     "do": "show",
+     "target": "#lines",
+     "at": 0.4,
+     "dur": 0.4
+    },
+    {
+     "do": "show",
+     "target": "#kids",
+     "at": 0.8,
+     "dur": 0.6
+    },
+    {
+     "do": "pulse",
+     "target": "#c1, #c3",
+     "at": 1.6,
+     "times": 2,
+     "scale": 1.03
+    },
+    {
+     "do": "show",
+     "target": "#l-d",
+     "at": 0.4
+    },
+    {
+     "cue": "p",
+     "do": "hide",
+     "target": "#l-d",
+     "dur": 0.2,
+     "note": "Full penetrance; variable expression."
+    },
+    {
+     "do": "show",
+     "target": "#l-p",
+     "at": 0.3
+    },
+    {
+     "do": "pulse",
+     "target": "#fa, #c1, #c3",
+     "at": 0.6,
+     "times": 2,
+     "scale": 1.03
+    },
+    {
+     "cue": "g",
+     "do": "show",
+     "target": "#chr",
+     "dur": 0.6,
+     "note": "FBN1 on chromosome 15: fibrillin-1, microfibrils."
+    },
+    {
+     "do": "pulse",
+     "target": "#chr",
+     "at": 1.0,
+     "times": 2,
+     "scale": 1.03
+    },
+    {
+     "do": "show",
+     "target": "#l-g",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "Why not the others? {a}It is dominant, not recessive. {b}The gene is fibrillin-1. {c}It lies on chromosome fifteen. {e}And the common pathway is T G F beta, not V E G F.",
+   "items": [
+    {
+     "cue": "a",
+     "option": "A · recessive",
+     "why": "**dominant**"
+    },
+    {
+     "cue": "b",
+     "option": "B · fibrillin-2",
+     "why": "**fibrillin-1**"
+    },
+    {
+     "cue": "c",
+     "option": "C · chromosome 13",
+     "why": "chromosome **15**"
+    },
+    {
+     "cue": "e",
+     "option": "E · VEGF",
+     "why": "**TGF-β**"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Dominant, fibrillin-1, chromosome fifteen, T G F beta. {answer}Marfan syndrome is fully penetrant.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "**FBN1,** chromosome **15,** TGF-β"
+    }
+   ],
+   "answer": "D · **Fully penetrant**"
+  }
+ ],
+ "look": "plate"
+}
