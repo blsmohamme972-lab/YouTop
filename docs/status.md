@@ -116,8 +116,8 @@ film at a time (the economy rule stands), the plate look and the volume drawing 
 - Checked for each film: `anim.py preview` gives `RESULT: ok`, the answer equals the published answer, every stage of
   every drawing was looked at on its sheet. Not done: a second agent's check of the medicine (economy rule), listening
   to the voice, a run on a phone.
-- **Published so far (21): `jh-q0111`, 112, 113, 115-123, 125-133.** Johns Hopkins now has 151 lessons with an
-  Animation. Next: `jh-q0134` on.
+- **Published so far (40): `jh-q0111`, 112, 113, 115-123, 125-148, 152-155.** Johns Hopkins now has 170 lessons with an
+  Animation. Next: `jh-q0156` on.
 
 ## BRANCH JOINED (2026-12-13): `sesats-12-second-hundred` (work of 2026-11-26/29 that was never merged)
 

@@ -180,3 +180,22 @@ def stabilizer(ident="stab"):
     s = 'fill="none" stroke-linecap="round" stroke-linejoin="round"'
     d = "M634 740 L634 652 C634 620 698 620 698 652 L698 740 M666 628 C740 580 860 548 960 530"
     return f'<g id="{ident}"><path d="{d}" {s} stroke="#4E545B" stroke-width="17"/><path d="{d}" {s} stroke="#CBD0D5" stroke-width="9"/></g>'
+
+BRAIN = "M250 400 C240 280 340 190 500 190 C660 190 780 270 780 390 C780 460 740 510 680 520 C660 570 600 590 560 570 L548 640 L470 640 L478 552 C400 560 290 520 250 400 Z"
+def brain_small(emboli=True):
+    """A brain above atlas.ext() (use viewBox "-130 -210 1090 1140"); emboli: dots of class em inside it (#emb)."""
+    from atlas import vol
+    gy = "".join(f'<path d="{d}" fill="none" stroke="#A8935F" stroke-width="7" stroke-linecap="round" opacity=".7"/>' for d in ("M320 330 C360 290 400 330 440 290 C470 260 520 300 560 260", "M300 420 C350 390 380 440 430 400 C480 360 520 420 580 370 C620 340 680 380 720 340", "M380 500 C420 470 470 520 520 480 C570 440 620 500 680 450"))
+    emb = "".join(f'<circle class="em" cx="{x}" cy="{y}" r="16" fill="#25282D"/>' for x, y in ((360, 360), (470, 300), (590, 330), (520, 430), (660, 420))) if emboli else ""
+    return f'<g transform="translate(335 -290) scale(.5)">{vol(BRAIN, "tis", "br", lx=.35, ly=.25)}{gy}<g id="emb">{emb}</g></g>'
+
+def staged(o1, o2):
+    """Brain, carotid plaque (#cp), heart, coronary plaque (#lp), a mammary graft (#lima), gauges #gs (stroke) and #gm (infarction),
+    order badges #b1 #b2, rings #pb (brain protected) and #ph (heart protected)."""
+    from atlas import ext, tube, gauge, VENT_X
+    D = 'fill="none" stroke="#2F7D5B" stroke-width="8" stroke-dasharray="10 12"'
+    return (brain_small() + ext() + plaque("cp", 590, 96, 15) + plaque("lp", 664, 566, 12) + '<g id="lima">' + tube(LIMA, 12, "art", cap="round") + '</g>'
+            + f'<ellipse id="pb" cx="592" cy="-90" rx="160" ry="120" {D}/><path id="ph" d="{VENT_X}" {D}/>'
+            + gauge("gs", -112, 560, 96, 300, "#8E5C80", "stroke", .5) + gauge("gm", 4, 560, 96, 300, "#C97868", "infarction", .5)
+            + badge("b1", 770, -160, "1 · " + o1, "#2D6CB0") + badge("b2", 770, -96, "2 · " + o2, "#2D6CB0"))
+STAGED_TABLE = [("CEA, then CABG", "lowest", "highest"), ("CABG, then CEA", "highest", "lowest"), ("Synchronous", "in between", "in between")]
