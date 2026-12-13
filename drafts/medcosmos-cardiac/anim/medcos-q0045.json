@@ -1,0 +1,119 @@
+{
+ "id": "medcos-q0045",
+ "topic": "Supravalvular aortic stenosis",
+ "source": "MedCosmos · Q45",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which statements about supravalvular aortic stenosis are true?",
+   "text": "**Supravalvular AS:** which are true?"
+  },
+  {
+   "type": "answer",
+   "say": "The answers are {reveal}C and D. {state}The diffuse form can narrow the arch branches, and after a discrete repair, reoperation is rare unless the valve is abnormal.",
+   "options": [
+    "Repair only above 75 mmHg",
+    "Simple membrane excision suffices",
+    "Diffuse form can obstruct arch branches",
+    "Reoperation rare unless the valve is abnormal"
+   ],
+   "correct": [
+    2,
+    3
+   ],
+   "statement": "**C** and **D.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "A waist above the sinuses",
+   "say": "{n}Supravalvular stenosis narrows the aorta just above the sinuses, often in Williams syndrome. It is a thickening of the wall, not a membrane. {p}So it is repaired by patch enlargement of the aorta, not by simple excision. After a discrete repair, reoperation is rare, unless the valve itself is abnormal.",
+   "svg": "<svg viewBox=\"60 60 1180 900\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><g id=\"roots\"><path class=\"muscle\" d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\"/><path d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" fill=\"url(#hatch)\" stroke=\"none\" opacity=\".55\"/><mask id=\"s3k1\"><path d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" fill=\"#fff\"/><path d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" fill=\"#000\" transform=\"translate(-9 -11)\"/></mask><path class=\"shade\" d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" mask=\"url(#s3k1)\"/></g><path id=\"rooto\" d=\"M376 634 L524 634 L548 890 L378 890 Z\" fill=\"#F7DAD3\"/><g id=\"rootm\"><path d=\"M528 640 C534 720 542 800 550 880\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"16\" stroke-linecap=\"round\"/><path d=\"M528 640 C534 720 542 800 550 880\" fill=\"none\" stroke=\"#F1E6CB\" stroke-width=\"10\" stroke-linecap=\"round\"/></g><g id=\"rootlc\"><path d=\"M572 510 C628 500 668 530 698 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"20\"/><path class=\"body\" d=\"M572 510 C628 500 668 530 698 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"16\"/><path d=\"M572 510 C628 500 668 530 698 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"4.8\" transform=\"translate(-2.2 -2.6)\"/></g><g id=\"rootrc\"><path d=\"M328 510 C272 500 232 530 202 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"20\"/><path class=\"body\" d=\"M328 510 C272 500 232 530 202 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"16\"/><path d=\"M328 510 C272 500 232 530 202 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"4.8\" transform=\"translate(-2.2 -2.6)\"/></g><g id=\"root\"><path d=\"M372 640 C342 610 322 570 322 520 C322 470 394 440 400 410 L400 120 L500 120 L500 410 C506 440 578 470 578 520 C578 570 558 610 528 640 Z\" fill=\"#F7DAD3\" stroke=\"#8C2B21\" stroke-width=\"26\" stroke-linejoin=\"round\"/><path d=\"M372 640 C342 610 322 570 322 520 C322 470 394 440 400 410 L400 120 L500 120 L500 410 C506 440 578 470 578 520 C578 570 558 610 528 640 Z\" fill=\"#F7DAD3\" stroke=\"#D9584A\" stroke-width=\"19\" stroke-linejoin=\"round\"/><path d=\"M372 640 C342 610 322 570 322 520 C322 470 394 440 400 410 L400 120 L500 120 L500 410 C506 440 578 470 578 520 C578 570 558 610 528 640 Z\" fill=\"#F7DAD3\" stroke=\"#F08A7B\" stroke-width=\"5.3\" stroke-linejoin=\"round\" transform=\"translate(-3.0 -1.9)\"/></g><rect class=\"cap\" x=\"360\" y=\"98\" width=\"180\" height=\"24\" fill=\"#F3F0EA\"/><path d=\"M386 641 L514 641\" stroke=\"#F7DAD3\" stroke-width=\"30\"/><g id=\"rootL\"><path d=\"M372 640 C380 564 420 540 446 580\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"15\" stroke-linecap=\"round\"/><path d=\"M372 640 C380 564 420 540 446 580\" fill=\"none\" stroke=\"#F1E6CB\" stroke-width=\"9\" stroke-linecap=\"round\"/></g><g id=\"rootR\"><path d=\"M528 640 C520 564 480 540 454 580\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"15\" stroke-linecap=\"round\"/><path d=\"M528 640 C520 564 480 540 454 580\" fill=\"none\" stroke=\"#F1E6CB\" stroke-width=\"9\" stroke-linecap=\"round\"/></g>\n  <g id=\"yp\"><path fill=\"#FBF9F4\" stroke=\"#6F6A60\" stroke-width=\"3\" d=\"M398 300 L430 300 L440 520 L410 560 L398 470 Z\"/><path fill=\"#FBF9F4\" stroke=\"#6F6A60\" stroke-width=\"3\" d=\"M470 300 L502 300 L502 470 L490 560 L462 520 Z\"/></g>\n  <g id=\"l-n\"><path class=\"lead\" d=\"M750 368 L502 410\"/><circle class=\"dot\" cx=\"502\" cy=\"410\" r=\"6\"/><text class=\"bad\" x=\"760\" y=\"380\" text-anchor=\"start\">a thick ridge at the</text><text class=\"bad\" x=\"760\" y=\"416\" text-anchor=\"start\">sinotubular junction,</text><text class=\"bad\" x=\"760\" y=\"452\" text-anchor=\"start\">not a membrane</text></g>\n  <g id=\"l-p\"><path class=\"lead\" d=\"M750 608 L480 460\"/><circle class=\"dot\" cx=\"480\" cy=\"460\" r=\"6\"/><text class=\"good\" x=\"760\" y=\"620\" text-anchor=\"start\">patch enlargement,</text><text class=\"good\" x=\"760\" y=\"656\" text-anchor=\"start\">into the sinuses</text></g>\n</svg>\n",
+   "hidden": [
+    "#yp",
+    "#l-n",
+    "#l-p"
+   ],
+   "steps": [
+    {
+     "cue": "n",
+     "do": "show",
+     "target": "#l-n",
+     "at": 0.2,
+     "note": "Hourglass narrowing at the sinotubular junction."
+    },
+    {
+     "do": "pulse",
+     "target": "#root",
+     "at": 0.4,
+     "times": 2,
+     "scale": 1.02
+    },
+    {
+     "cue": "p",
+     "do": "show",
+     "target": "#yp",
+     "dur": 0.8,
+     "note": "Patch aortoplasty into the sinuses."
+    },
+    {
+     "do": "show",
+     "target": "#l-p",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "say": "{d}The discrete form is a short waist. {f}The diffuse form involves the whole ascending aorta and arch, and can narrow the arch branches.",
+   "title": "Discrete or diffuse",
+   "sides": [
+    {
+     "cue": "d",
+     "title": "Discrete",
+     "tone": "good",
+     "lines": [
+      "A short waist",
+      "Patch repair",
+      "Reoperation **rare**"
+     ]
+    },
+    {
+     "cue": "f",
+     "title": "Diffuse",
+     "tone": "bad",
+     "lines": [
+      "Whole ascending aorta and arch",
+      "Can narrow **arch branches**"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{a}Repair is advised well below seventy-five: about fifty, or with symptoms.",
+   "items": [
+    {
+     "cue": "a",
+     "option": "Only above 75 mmHg",
+     "why": "About **50,** or symptoms."
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}A thick waist, widened with a patch; the diffuse form reaches the branches. {answer}C and D.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Patch it; **diffuse form** hits the branches"
+    }
+   ],
+   "answer": "C, D"
+  }
+ ],
+ "look": "plate"
+}

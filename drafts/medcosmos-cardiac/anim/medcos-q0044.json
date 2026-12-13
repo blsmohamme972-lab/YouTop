@@ -1,0 +1,128 @@
+{
+ "id": "medcos-q0044",
+ "topic": "Treating obstructive HCM",
+ "source": "MedCosmos · Q44",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Management of hypertrophic obstructive cardiomyopathy may include which?",
+   "text": "**HOCM:** which treatments?"
+  },
+  {
+   "type": "answer",
+   "say": "The answers are {reveal}A, C and D. {state}Propranolol and verapamil, dual-chamber pacing, and myectomy with mitral plication.",
+   "options": [
+    "Propranolol and verapamil",
+    "Aortic valve replacement",
+    "Dual-chamber sequential pacing",
+    "Septal myectomy with mitral plication"
+   ],
+   "correct": [
+    0,
+    2,
+    3
+   ],
+   "statement": "**A, C, D.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Relieve the outflow",
+   "say": "{s}The thick septum narrows the left ventricular outflow, and the anterior mitral leaflet is drawn into it in systole. {d}Beta-blockers and verapamil reduce contraction and improve filling: the first treatment. {p}Dual-chamber pacing changes the order of septal contraction, and can lower the gradient. {m}Surgery cuts away the bulging septum, sometimes with mitral plication.",
+   "svg": "<svg viewBox=\"60 60 1200 900\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><g id=\"roots\"><path class=\"muscle\" d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\"/><path d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" fill=\"url(#hatch)\" stroke=\"none\" opacity=\".55\"/><mask id=\"s3k1\"><path d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" fill=\"#fff\"/><path d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" fill=\"#000\" transform=\"translate(-9 -11)\"/></mask><path class=\"shade\" d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" mask=\"url(#s3k1)\"/></g><path id=\"rooto\" d=\"M376 634 L524 634 L548 890 L378 890 Z\" fill=\"#F7DAD3\"/><g id=\"rootm\"><path d=\"M528 640 C534 720 542 800 550 880\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"16\" stroke-linecap=\"round\"/><path d=\"M528 640 C534 720 542 800 550 880\" fill=\"none\" stroke=\"#F1E6CB\" stroke-width=\"10\" stroke-linecap=\"round\"/></g><g id=\"rootlc\"><path d=\"M572 510 C628 500 668 530 698 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"20\"/><path class=\"body\" d=\"M572 510 C628 500 668 530 698 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"16\"/><path d=\"M572 510 C628 500 668 530 698 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"4.8\" transform=\"translate(-2.2 -2.6)\"/></g><g id=\"rootrc\"><path d=\"M328 510 C272 500 232 530 202 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"20\"/><path class=\"body\" d=\"M328 510 C272 500 232 530 202 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"16\"/><path d=\"M328 510 C272 500 232 530 202 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"4.8\" transform=\"translate(-2.2 -2.6)\"/></g><g id=\"root\"><path d=\"M372 640 C342 610 322 570 322 520 C322 470 360 440 366 410 L366 120 L534 120 L534 410 C540 440 578 470 578 520 C578 570 558 610 528 640 Z\" fill=\"#F7DAD3\" stroke=\"#8C2B21\" stroke-width=\"26\" stroke-linejoin=\"round\"/><path d=\"M372 640 C342 610 322 570 322 520 C322 470 360 440 366 410 L366 120 L534 120 L534 410 C540 440 578 470 578 520 C578 570 558 610 528 640 Z\" fill=\"#F7DAD3\" stroke=\"#D9584A\" stroke-width=\"19\" stroke-linejoin=\"round\"/><path d=\"M372 640 C342 610 322 570 322 520 C322 470 360 440 366 410 L366 120 L534 120 L534 410 C540 440 578 470 578 520 C578 570 558 610 528 640 Z\" fill=\"#F7DAD3\" stroke=\"#F08A7B\" stroke-width=\"5.3\" stroke-linejoin=\"round\" transform=\"translate(-3.0 -1.9)\"/></g><rect class=\"cap\" x=\"326\" y=\"98\" width=\"248\" height=\"24\" fill=\"#F3F0EA\"/><path d=\"M386 641 L514 641\" stroke=\"#F7DAD3\" stroke-width=\"30\"/><g id=\"rootL\"><path d=\"M372 640 C380 564 420 540 446 580\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"15\" stroke-linecap=\"round\"/><path d=\"M372 640 C380 564 420 540 446 580\" fill=\"none\" stroke=\"#F1E6CB\" stroke-width=\"9\" stroke-linecap=\"round\"/></g><g id=\"rootR\"><path d=\"M528 640 C520 564 480 540 454 580\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"15\" stroke-linecap=\"round\"/><path d=\"M528 640 C520 564 480 540 454 580\" fill=\"none\" stroke=\"#F1E6CB\" stroke-width=\"9\" stroke-linecap=\"round\"/></g>\n  <g id=\"bul\"><g><path class=\"muscle\" d=\"M372 690 C440 700 470 760 448 850 L372 880 Z\"/><path d=\"M372 690 C440 700 470 760 448 850 L372 880 Z\" fill=\"url(#hatch)\" stroke=\"none\" opacity=\".55\"/><mask id=\"s3k2\"><path d=\"M372 690 C440 700 470 760 448 850 L372 880 Z\" fill=\"#fff\"/><path d=\"M372 690 C440 700 470 760 448 850 L372 880 Z\" fill=\"#000\" transform=\"translate(-9 -11)\"/></mask><path class=\"shade\" d=\"M372 690 C440 700 470 760 448 850 L372 880 Z\" mask=\"url(#s3k2)\"/></g></g>\n  <path id=\"cutm\" d=\"M372 700 C420 712 440 760 426 840 L372 860 Z\" fill=\"#F7DAD3\"/>\n  <g id=\"pace\"><rect x=\"140\" y=\"160\" width=\"110\" height=\"80\" rx=\"18\" fill=\"#CBD0D5\" stroke=\"#767D86\" stroke-width=\"4\"/><path d=\"M250 200 C300 220 320 320 330 420\" fill=\"none\" stroke=\"#767D86\" stroke-width=\"5\"/></g>\n  <g id=\"l-s\"><path class=\"lead\" d=\"M750 588 L450 780\"/><circle class=\"dot\" cx=\"450\" cy=\"780\" r=\"6\"/><text class=\"bad\" x=\"760\" y=\"600\" text-anchor=\"start\">a thick septum narrows</text><text class=\"bad\" x=\"760\" y=\"636\" text-anchor=\"start\">the outflow; the mitral</text><text class=\"bad\" x=\"760\" y=\"672\" text-anchor=\"start\">leaflet is drawn into it</text></g>\n  <g id=\"b-1\"><rect x=\"740\" y=\"120\" width=\"466\" height=\"46\" rx=\"23\" fill=\"#2F7D5B\"/><text x=\"973.0\" y=\"152\" text-anchor=\"middle\" style=\"fill:#FBF9F4;font-size:26px;font-weight:600\">1 · beta-blocker, verapamil</text></g>\n  <g id=\"b-2\"><rect x=\"740\" y=\"190\" width=\"402\" height=\"46\" rx=\"23\" fill=\"#2F7D5B\"/><text x=\"941.0\" y=\"222\" text-anchor=\"middle\" style=\"fill:#FBF9F4;font-size:26px;font-weight:600\">2 · dual-chamber pacing</text></g>\n  <g id=\"b-3\"><rect x=\"740\" y=\"260\" width=\"530\" height=\"46\" rx=\"23\" fill=\"#2F7D5B\"/><text x=\"1005.0\" y=\"292\" text-anchor=\"middle\" style=\"fill:#FBF9F4;font-size:26px;font-weight:600\">3 · myectomy ± mitral plication</text></g>\n</svg>\n",
+   "hidden": [
+    "#bul",
+    "#cutm",
+    "#pace",
+    "#l-s",
+    "#b-1",
+    "#b-2",
+    "#b-3"
+   ],
+   "steps": [
+    {
+     "cue": "s",
+     "do": "show",
+     "target": "#bul",
+     "dur": 0.6,
+     "note": "Septal hypertrophy with systolic anterior motion."
+    },
+    {
+     "do": "to",
+     "target": "#rootm",
+     "at": 0.5,
+     "dur": 0.6,
+     "repeat": 3,
+     "yoyo": true,
+     "to": {
+      "x": -50
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-s",
+     "at": 0.4
+    },
+    {
+     "cue": "d",
+     "do": "show",
+     "target": "#b-1",
+     "pop": true,
+     "note": "Negative inotropes: first line."
+    },
+    {
+     "cue": "p",
+     "do": "show",
+     "target": "#b-2",
+     "pop": true,
+     "note": "DDD pacing in selected patients."
+    },
+    {
+     "do": "show",
+     "target": "#pace",
+     "at": 0.3,
+     "dur": 0.6
+    },
+    {
+     "cue": "m",
+     "do": "show",
+     "target": "#b-3",
+     "pop": true,
+     "note": "Septal myectomy, with mitral plication if needed."
+    },
+    {
+     "do": "show",
+     "target": "#cutm",
+     "at": 0.4,
+     "dur": 0.8
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{b}The aortic valve is normal; replacing it does nothing for the obstruction below it.",
+   "items": [
+    {
+     "cue": "b",
+     "option": "Aortic valve replacement",
+     "why": "The valve is **normal.**"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Drugs first, pacing for some, myectomy for the rest. {answer}A, C and D.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Drugs, **pacing,** myectomy"
+    }
+   ],
+   "answer": "A, C, D"
+  }
+ ],
+ "look": "plate"
+}
