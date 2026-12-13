@@ -1,0 +1,178 @@
+{
+ "id": "shahzad-q0036",
+ "topic": "Bleeding after surgery",
+ "source": "Shahzad · Q36",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. After aortic valve replacement, chest drain losses are high. The thromboelastogram shows: R six minutes, K two minutes, alpha fifty-eight degrees, M A sixty millimetres, L Y thirty five percent. Which is correct?",
+   "text": "Bleeding after AVR. TEG: R 6 min, K 2 min, α 58°, MA 60 mm, LY30 5%. Which is correct?",
+   "facts": [
+    "R 6 min",
+    "K 2 min",
+    "α 58°",
+    "MA 60 mm",
+    "LY30 5%"
+   ]
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}D. {state}This patient has normal coagulation.",
+   "options": [
+    "This patient is deficient in clotting factors",
+    "This patient has low levels of fibrinogen",
+    "The bleeding will be best treated by cryoprecipitate",
+    "This patient has normal coagulation",
+    "This patient has excessive fibrinolysis"
+   ],
+   "correct": 3,
+   "statement": "Every TEG value is **normal:** **normal coagulation.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Reading the tracing",
+   "say": "{r}R is the time to the first fibrin: six minutes, normal is five to ten. {a}K and the alpha angle show how fast the clot builds: two minutes and fifty-eight degrees, both normal. {m}The maximum amplitude is the clot's strength, from platelets and fibrin: sixty, normal. {l}L Y thirty measures lysis: five percent, normal. {n}So clotting is normal, and continued bleeding points to a surgical source.",
+   "svg": "<svg viewBox=\"60 160 940 760\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs>\n  <path id=\"up\" d=\"M120 500 L300 500 C380 490 460 380 560 330 C640 300 720 290 800 290 C860 290 900 300 940 306\" fill=\"none\" stroke=\"#25282D\" stroke-width=\"7\"/><path id=\"lo\" d=\"M120 500 L300 500 C380 510 460 620 560 670 C640 700 720 710 800 710 C860 710 900 700 940 694\" fill=\"none\" stroke=\"#25282D\" stroke-width=\"7\"/>\n  <g id=\"r\"><path d=\"M120 560 L300 560 M120 546 L120 574 M300 546 L300 574\" stroke=\"#5B6EBA\" stroke-width=\"5\"/><text class=\"s\" x=\"210\" y=\"604\" text-anchor=\"middle\">R 6 min</text><text class=\"s\" x=\"210\" y=\"636\" text-anchor=\"middle\">(5-10)</text></g>\n  <g id=\"al\"><path d=\"M300 500 L540 360\" stroke=\"#C3952E\" stroke-width=\"5\" stroke-dasharray=\"10 8\"/><path d=\"M380 500 A80 80 0 0 0 370 460\" fill=\"none\" stroke=\"#C3952E\" stroke-width=\"5\"/><text class=\"s\" x=\"440\" y=\"262\">α 58° (53-72), K 2 min</text></g>\n  <g id=\"ma\"><path d=\"M820 290 L820 710 M806 290 L834 290 M806 710 L834 710\" stroke=\"#8E5C80\" stroke-width=\"5\"/><text class=\"s\" x=\"844\" y=\"490\">MA</text><text class=\"s\" x=\"844\" y=\"522\">60 mm</text><text class=\"s\" x=\"844\" y=\"554\">(50-70)</text></g>\n  <g id=\"ly\"><text class=\"s\" x=\"700\" y=\"780\">LY30 5% (0-8)</text></g>\n  <g id=\"t1\"><circle cx=\"210\" cy=\"680\" r=\"20\" fill=\"#2F7D5B\"/><path d=\"M201 680 L208 688 L220 672\" stroke=\"#FBF9F4\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\"/></g><g id=\"t2\"><circle cx=\"410\" cy=\"252\" r=\"20\" fill=\"#2F7D5B\"/><path d=\"M401 252 L408 260 L420 244\" stroke=\"#FBF9F4\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\"/></g><g id=\"t3\"><circle cx=\"900\" cy=\"600\" r=\"20\" fill=\"#2F7D5B\"/><path d=\"M891 600 L898 608 L910 592\" stroke=\"#FBF9F4\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\"/></g><g id=\"t4\"><circle cx=\"670\" cy=\"770\" r=\"20\" fill=\"#2F7D5B\"/><path d=\"M661 770 L668 778 L680 762\" stroke=\"#FBF9F4\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\"/></g>\n  <g id=\"l-n\"><text class=\"good\" x=\"80\" y=\"860\" text-anchor=\"start\">All normal: look for a surgical cause of the bleeding</text></g>\n</svg>\n",
+   "hidden": [
+    "#up",
+    "#lo",
+    "#r",
+    "#al",
+    "#ma",
+    "#ly",
+    "#t1",
+    "#t2",
+    "#t3",
+    "#t4",
+    "#l-n"
+   ],
+   "steps": [
+    {
+     "do": "draw",
+     "target": "#up, #lo",
+     "at": 0.0,
+     "dur": 2.4,
+     "ease": "none",
+     "note": "Thromboelastography: the whole of clotting, from first fibrin to lysis."
+    },
+    {
+     "cue": "r",
+     "do": "show",
+     "target": "#r",
+     "dur": 0.5
+    },
+    {
+     "do": "show",
+     "target": "#t1",
+     "at": 0.8,
+     "pop": true
+    },
+    {
+     "cue": "a",
+     "do": "show",
+     "target": "#al",
+     "dur": 0.6,
+     "note": "K and alpha: speed of clot formation (fibrinogen, platelets)."
+    },
+    {
+     "do": "show",
+     "target": "#t2",
+     "at": 1.0,
+     "pop": true
+    },
+    {
+     "cue": "m",
+     "do": "show",
+     "target": "#ma",
+     "dur": 0.6,
+     "note": "MA: ultimate clot strength (platelets and fibrin)."
+    },
+    {
+     "do": "show",
+     "target": "#t3",
+     "at": 1.0,
+     "pop": true
+    },
+    {
+     "cue": "l",
+     "do": "show",
+     "target": "#ly",
+     "dur": 0.5,
+     "note": "LY30: fibrinolysis."
+    },
+    {
+     "do": "show",
+     "target": "#t4",
+     "at": 0.8,
+     "pop": true
+    },
+    {
+     "cue": "n",
+     "do": "show",
+     "target": "#l-n",
+     "note": "Normal coagulation with ongoing losses: a surgical source."
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "say": "{a}A long R means factors are missing. {b}A low angle, fibrinogen. {c}A low M A, platelets. {d}A high L Y thirty, fibrinolysis.",
+   "title": "If it were abnormal",
+   "head": [
+    "Abnormal",
+    "Means",
+    "Give"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "Long R",
+      "factor deficiency",
+      "plasma"
+     ],
+     "cue": "a"
+    },
+    {
+     "cells": [
+      "Low α, long K",
+      "low fibrinogen",
+      "cryoprecipitate"
+     ],
+     "cue": "b"
+    },
+    {
+     "cells": [
+      "Low MA",
+      "platelets",
+      "platelets"
+     ],
+     "cue": "c"
+    },
+    {
+     "cells": [
+      "High LY30",
+      "fibrinolysis",
+      "antifibrinolytic"
+     ],
+     "cue": "d"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}A normal tracing in a bleeding patient sends him back to theatre. {answer}This patient has normal coagulation.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Normal TEG + bleeding: think **surgical**"
+    }
+   ],
+   "answer": "D · **Normal coagulation**"
+  }
+ ],
+ "look": "plate"
+}

@@ -1,0 +1,277 @@
+{
+ "id": "shahzad-q0067",
+ "topic": "Hibernating myocardium",
+ "source": "Shahzad · Q67",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which myocardium has the best ability to return to normal after successful revascularization?",
+   "text": "Which myocardium best **returns to normal** after revascularization?"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}B. {state}Hibernating myocardium.",
+   "options": [
+    "Aneurysmal myocardium",
+    "Hibernating myocardium",
+    "Infarcted myocardium",
+    "Ischaemic myocardium",
+    "Akinetic myocardium"
+   ],
+   "correct": 1,
+   "statement": "**Hibernating** muscle wakes when flow returns."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Asleep, not dead",
+   "say": "{h}Hibernating muscle has too little blood flow, so it stops contracting to save itself. But it is alive. {r}A bypass graft restores the flow, and the muscle contracts again. {i}Infarcted muscle is different: it has become scar, and no new flow can bring it back.",
+   "svg": "<svg viewBox=\"40 120 920 760\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><g id=\"art1\"><path d=\"M100 260 L900 260\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"46\"/><mask id=\"s3k1\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M100 260 L900 260\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"40\"/></mask><g mask=\"url(#s3k1)\"><path class=\"dk\" d=\"M100 260 L900 260\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"40\"/><path class=\"body\" d=\"M100 260 L900 260\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"32.0\" transform=\"translate(-2.8 -3.2)\"/><path class=\"hi\" d=\"M100 260 L900 260\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"12.0\" transform=\"translate(-6.0 -6.8)\" opacity=\".85\"/></g></g>\n  <g id=\"nar\"><path d=\"M400 238 C440 252 480 252 520 238 L520 282 C480 268 440 268 400 282 Z\" fill=\"#F2D97E\" stroke=\"#7A6520\" stroke-width=\"3\"/></g>\n  <g id=\"h0\"><rect x=\"120\" y=\"340\" width=\"110\" height=\"64\" rx=\"18\" fill=\"#E9C0B6\" stroke=\"#A9574A\" stroke-width=\"3\"/><ellipse cx=\"175\" cy=\"372\" rx=\"12\" ry=\"8\" fill=\"#7C3A30\" opacity=\".6\"/></g><g id=\"h1\"><rect x=\"250\" y=\"340\" width=\"110\" height=\"64\" rx=\"18\" fill=\"#E9C0B6\" stroke=\"#A9574A\" stroke-width=\"3\"/><ellipse cx=\"305\" cy=\"372\" rx=\"12\" ry=\"8\" fill=\"#7C3A30\" opacity=\".6\"/></g><g id=\"h2\"><rect x=\"380\" y=\"340\" width=\"110\" height=\"64\" rx=\"18\" fill=\"#E9C0B6\" stroke=\"#A9574A\" stroke-width=\"3\"/><ellipse cx=\"435\" cy=\"372\" rx=\"12\" ry=\"8\" fill=\"#7C3A30\" opacity=\".6\"/></g><g id=\"h3\"><rect x=\"510\" y=\"340\" width=\"110\" height=\"64\" rx=\"18\" fill=\"#E9C0B6\" stroke=\"#A9574A\" stroke-width=\"3\"/><ellipse cx=\"565\" cy=\"372\" rx=\"12\" ry=\"8\" fill=\"#7C3A30\" opacity=\".6\"/></g><g id=\"h4\"><rect x=\"640\" y=\"340\" width=\"110\" height=\"64\" rx=\"18\" fill=\"#E9C0B6\" stroke=\"#A9574A\" stroke-width=\"3\"/><ellipse cx=\"695\" cy=\"372\" rx=\"12\" ry=\"8\" fill=\"#7C3A30\" opacity=\".6\"/></g><g id=\"h5\"><rect x=\"770\" y=\"340\" width=\"110\" height=\"64\" rx=\"18\" fill=\"#E9C0B6\" stroke=\"#A9574A\" stroke-width=\"3\"/><ellipse cx=\"825\" cy=\"372\" rx=\"12\" ry=\"8\" fill=\"#7C3A30\" opacity=\".6\"/></g>\n  <path id=\"graft\" d=\"M200 160 C300 100 600 100 640 240\" fill=\"none\" stroke=\"#5B6EBA\" stroke-width=\"22\" stroke-linecap=\"round\"/>\n  <path id=\"fl\" d=\"M100 260 L400 260\" fill=\"none\" stroke=\"none\"/><path id=\"fl2\" d=\"M640 260 L900 260 M200 160\" fill=\"none\" stroke=\"none\"/>\n  <g id=\"sc\"><rect x=\"120\" y=\"640\" width=\"110\" height=\"64\" rx=\"10\" fill=\"#D8D2C6\" stroke=\"#A39679\" stroke-width=\"3\"/><rect x=\"250\" y=\"640\" width=\"110\" height=\"64\" rx=\"10\" fill=\"#D8D2C6\" stroke=\"#A39679\" stroke-width=\"3\"/><rect x=\"380\" y=\"640\" width=\"110\" height=\"64\" rx=\"10\" fill=\"#D8D2C6\" stroke=\"#A39679\" stroke-width=\"3\"/><rect x=\"510\" y=\"640\" width=\"110\" height=\"64\" rx=\"10\" fill=\"#D8D2C6\" stroke=\"#A39679\" stroke-width=\"3\"/><rect x=\"640\" y=\"640\" width=\"110\" height=\"64\" rx=\"10\" fill=\"#D8D2C6\" stroke=\"#A39679\" stroke-width=\"3\"/><rect x=\"770\" y=\"640\" width=\"110\" height=\"64\" rx=\"10\" fill=\"#D8D2C6\" stroke=\"#A39679\" stroke-width=\"3\"/></g>\n  <g id=\"l-h\"><text class=\"hl\" x=\"120\" y=\"470\" text-anchor=\"start\">Hibernating: too little flow, so it rests. But it is alive.</text></g>\n  <g id=\"l-r\"><text class=\"good\" x=\"120\" y=\"470\" text-anchor=\"start\">Bypass restores the flow: it contracts again</text></g>\n  <g id=\"l-i\"><text class=\"bad\" x=\"120\" y=\"770\" text-anchor=\"start\">Infarcted: scar. New flow cannot bring it back.</text></g>\n</svg>\n",
+   "hidden": [
+    "#graft",
+    "#sc",
+    "#l-h",
+    "#l-r",
+    "#l-i"
+   ],
+   "steps": [
+    {
+     "cue": "h",
+     "do": "pulse",
+     "target": "#nar",
+     "times": 2,
+     "scale": 1.1,
+     "note": "Hibernation: chronic reduced flow, viable but not contracting."
+    },
+    {
+     "do": "flow",
+     "path": "#fl",
+     "at": 0.4,
+     "until": "r",
+     "count": 3,
+     "dur": 2.0,
+     "color": "#6E1D16",
+     "r": 6
+    },
+    {
+     "do": "show",
+     "target": "#l-h",
+     "at": 0.4
+    },
+    {
+     "cue": "r",
+     "do": "draw",
+     "target": "#graft",
+     "dur": 1.0,
+     "note": "Revascularization restores contraction."
+    },
+    {
+     "do": "flow",
+     "path": "#graft",
+     "at": 1.0,
+     "count": 5,
+     "dur": 1.4,
+     "color": "#3F4D94",
+     "r": 7
+    },
+    {
+     "do": "to",
+     "target": "#h0, #h1, #h2, #h3, #h4, #h5",
+     "at": 1.0,
+     "dur": 0.2,
+     "to": {
+      "opacity": 1
+     }
+    },
+    {
+     "do": "to",
+     "target": "#h0 rect",
+     "at": 1.0,
+     "dur": 0.8,
+     "to": {
+      "fill": "#E07A68"
+     }
+    },
+    {
+     "do": "to",
+     "target": "#h1 rect",
+     "at": 1.0,
+     "dur": 0.8,
+     "to": {
+      "fill": "#E07A68"
+     }
+    },
+    {
+     "do": "to",
+     "target": "#h2 rect",
+     "at": 1.0,
+     "dur": 0.8,
+     "to": {
+      "fill": "#E07A68"
+     }
+    },
+    {
+     "do": "to",
+     "target": "#h3 rect",
+     "at": 1.0,
+     "dur": 0.8,
+     "to": {
+      "fill": "#E07A68"
+     }
+    },
+    {
+     "do": "to",
+     "target": "#h4 rect",
+     "at": 1.0,
+     "dur": 0.8,
+     "to": {
+      "fill": "#E07A68"
+     }
+    },
+    {
+     "do": "to",
+     "target": "#h5 rect",
+     "at": 1.0,
+     "dur": 0.8,
+     "to": {
+      "fill": "#E07A68"
+     }
+    },
+    {
+     "do": "to",
+     "target": "#h0",
+     "at": 1.4,
+     "dur": 0.35,
+     "repeat": 5,
+     "yoyo": true,
+     "to": {
+      "scaleX": 0.88,
+      "svgOrigin": "175 372"
+     }
+    },
+    {
+     "do": "to",
+     "target": "#h1",
+     "at": 1.4,
+     "dur": 0.35,
+     "repeat": 5,
+     "yoyo": true,
+     "to": {
+      "scaleX": 0.88,
+      "svgOrigin": "305 372"
+     }
+    },
+    {
+     "do": "to",
+     "target": "#h2",
+     "at": 1.4,
+     "dur": 0.35,
+     "repeat": 5,
+     "yoyo": true,
+     "to": {
+      "scaleX": 0.88,
+      "svgOrigin": "435 372"
+     }
+    },
+    {
+     "do": "to",
+     "target": "#h3",
+     "at": 1.4,
+     "dur": 0.35,
+     "repeat": 5,
+     "yoyo": true,
+     "to": {
+      "scaleX": 0.88,
+      "svgOrigin": "565 372"
+     }
+    },
+    {
+     "do": "to",
+     "target": "#h4",
+     "at": 1.4,
+     "dur": 0.35,
+     "repeat": 5,
+     "yoyo": true,
+     "to": {
+      "scaleX": 0.88,
+      "svgOrigin": "695 372"
+     }
+    },
+    {
+     "do": "to",
+     "target": "#h5",
+     "at": 1.4,
+     "dur": 0.35,
+     "repeat": 5,
+     "yoyo": true,
+     "to": {
+      "scaleX": 0.88,
+      "svgOrigin": "825 372"
+     }
+    },
+    {
+     "do": "hide",
+     "target": "#l-h",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#l-r",
+     "at": 0.6
+    },
+    {
+     "cue": "i",
+     "do": "show",
+     "target": "#sc",
+     "dur": 0.8,
+     "note": "Infarcted: irreversible; aneurysm: thinned scar."
+    },
+    {
+     "do": "show",
+     "target": "#l-i",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "say": "{a}Hibernating muscle needs the flow back. {b}Stunned muscle already has its flow back, after ischaemia, and recovers with time and support.",
+   "title": "Two kinds of sleeping muscle",
+   "sides": [
+    {
+     "cue": "a",
+     "title": "Hibernating",
+     "tone": "good",
+     "lines": [
+      "Flow still **reduced**",
+      "Recovers after **revascularization**"
+     ]
+    },
+    {
+     "cue": "b",
+     "title": "Stunned",
+     "tone": "sky",
+     "lines": [
+      "Flow **already restored**",
+      "Recovers with **time;** support it"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Alive but idle, until the blood comes back. {answer}Hibernating myocardium best returns to normal.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Hibernating: **viable,** wakes with flow"
+    }
+   ],
+   "answer": "B · **Hibernating myocardium**"
+  }
+ ],
+ "look": "plate"
+}

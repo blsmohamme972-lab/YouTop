@@ -1,0 +1,148 @@
+{
+ "id": "shahzad-q0073",
+ "topic": "Iatrogenic dissection",
+ "source": "Shahzad · Q73",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. During an elective catheterization, the femoral guide wire raises a two-millimetre flap just past the left subclavian artery. The patient is stable, with no symptoms. What is best now?",
+   "text": "A **2-mm wire flap** past the left subclavian; stable, no symptoms. Best now?",
+   "facts": [
+    "Elective catheterization",
+    "0.2 cm flap distal to the left subclavian",
+    "Stable, asymptomatic"
+   ]
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}D. {state}Observe the patient.",
+   "options": [
+    "Continue the catheterization",
+    "Left thoracotomy",
+    "CT scan to size the tear",
+    "Observe patient",
+    "Emergency TEVAR"
+   ],
+   "correct": 3,
+   "statement": "A small wire flap in a well patient: **observe.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "The flow closes it",
+   "say": "{w}The wire comes up from the femoral artery, against the flow, and lifts a tiny flap. {f}But blood in the aorta flows downward, so it pushes the flap back against the wall, and it closes. Most such tears seal by themselves. {o}So the catheterization is stopped and repeated later, and the patient is watched.",
+   "svg": "<svg viewBox=\"-60 40 1160 900\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><g id=\"neck\"><path d=\"M430 262 L410 110 M540 236 L540 90 M650 262 L676 116\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"46\"/><mask id=\"s3k1\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M430 262 L410 110 M540 236 L540 90 M650 262 L676 116\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"40\"/></mask><g mask=\"url(#s3k1)\"><path class=\"dk\" d=\"M430 262 L410 110 M540 236 L540 90 M650 262 L676 116\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"40\"/><path class=\"body\" d=\"M430 262 L410 110 M540 236 L540 90 M650 262 L676 116\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"32.0\" transform=\"translate(-2.8 -3.2)\"/><path class=\"hi\" d=\"M430 262 L410 110 M540 236 L540 90 M650 262 L676 116\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"12.0\" transform=\"translate(-6.0 -6.8)\" opacity=\".85\"/></g></g><g transform=\"rotate(82 410 110)\"><ellipse cx=\"410\" cy=\"110\" rx=\"8.0\" ry=\"21.5\" fill=\"#F08A7B\" stroke=\"#8C2B21\" stroke-width=\"3\"/><ellipse cx=\"410\" cy=\"110\" rx=\"5.2\" ry=\"14.4\" fill=\"#6E1D16\"/></g><g transform=\"rotate(90 540 90)\"><ellipse cx=\"540\" cy=\"90\" rx=\"8.0\" ry=\"21.5\" fill=\"#F08A7B\" stroke=\"#8C2B21\" stroke-width=\"3\"/><ellipse cx=\"540\" cy=\"90\" rx=\"5.2\" ry=\"14.4\" fill=\"#6E1D16\"/></g><g transform=\"rotate(100 676 116)\"><ellipse cx=\"676\" cy=\"116\" rx=\"8.0\" ry=\"21.5\" fill=\"#F08A7B\" stroke=\"#8C2B21\" stroke-width=\"3\"/><ellipse cx=\"676\" cy=\"116\" rx=\"5.2\" ry=\"14.4\" fill=\"#6E1D16\"/></g><g id=\"ao\"><path d=\"M300 900 C290 640 300 400 420 300 C520 230 660 250 710 340 C750 420 740 600 740 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"98\"/><mask id=\"s3k2\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M300 900 C290 640 300 400 420 300 C520 230 660 250 710 340 C750 420 740 600 740 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"92\"/></mask><g mask=\"url(#s3k2)\"><path class=\"dk\" d=\"M300 900 C290 640 300 400 420 300 C520 230 660 250 710 340 C750 420 740 600 740 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"92\"/><path class=\"body\" d=\"M300 900 C290 640 300 400 420 300 C520 230 660 250 710 340 C750 420 740 600 740 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"73.6\" transform=\"translate(-6.4 -7.4)\"/><path class=\"hi\" d=\"M300 900 C290 640 300 400 420 300 C520 230 660 250 710 340 C750 420 740 600 740 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"27.6\" transform=\"translate(-13.8 -15.6)\" opacity=\".85\"/></g></g><g id=\"co\"><path d=\"M799 392 L777 392 C756 438 750 460 750 480 C750 500 762 522 789 568 L799 568 Z\" fill=\"#F3F0EA\"/><path d=\"M777 392 C756 438 750 460 750 480 C750 500 762 522 789 568\" fill=\"none\" stroke=\"#8C2B21\" stroke-width=\"4\"/><path d=\"M679 416 L682 416 C704 448 714 464 714 480 C714 496 708 512 691 544 L679 544 Z\" fill=\"#F3F0EA\"/><path d=\"M682 416 C704 448 714 464 714 480 C714 496 708 512 691 544\" fill=\"none\" stroke=\"#8C2B21\" stroke-width=\"4\"/></g><g id=\"duct\"><path d=\"M616 606 C650 574 688 534 714 494\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#6B4160\" stroke-width=\"36\"/><mask id=\"s3k3\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M616 606 C650 574 688 534 714 494\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"30\"/></mask><g mask=\"url(#s3k3)\"><path class=\"dk\" d=\"M616 606 C650 574 688 534 714 494\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8E5C80\" stroke-width=\"30\"/><path class=\"body\" d=\"M616 606 C650 574 688 534 714 494\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B07A9E\" stroke-width=\"24.0\" transform=\"translate(-2.1 -2.4)\"/><path class=\"hi\" d=\"M616 606 C650 574 688 534 714 494\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#C9A0C4\" stroke-width=\"9.0\" transform=\"translate(-4.5 -5.1)\" opacity=\".85\"/></g></g><g transform=\"rotate(-44 616 606)\"><ellipse cx=\"616\" cy=\"606\" rx=\"6.0\" ry=\"16.5\" fill=\"#C9A0C4\" stroke=\"#6B4160\" stroke-width=\"3\"/><ellipse cx=\"616\" cy=\"606\" rx=\"3.9\" ry=\"10.8\" fill=\"#4C2C44\"/></g>\n  <path id=\"wire\" d=\"M760 940 L760 520 C756 440 730 380 690 330\" fill=\"none\" stroke=\"#4E545B\" stroke-width=\"7\" stroke-linecap=\"round\"/>\n  <g id=\"flap\"><path d=\"M698 486 L736 456\" stroke=\"#25282D\" stroke-width=\"8\" stroke-linecap=\"round\"/></g>\n  <path id=\"fd\" d=\"M760 300 C770 380 776 440 760 500 L740 900\" fill=\"none\" stroke=\"none\"/>\n  <g id=\"l-w\"><path class=\"lead\" d=\"M816 310 L720 468\"/><circle class=\"dot\" cx=\"720\" cy=\"468\" r=\"6\"/><text class=\"bad\" x=\"820\" y=\"300\" text-anchor=\"start\">the wire lifts</text><text class=\"bad\" x=\"820\" y=\"336\" text-anchor=\"start\">a 2-mm flap</text></g>\n  <g id=\"l-f\"><text class=\"good\" x=\"820\" y=\"300\" text-anchor=\"start\">flow pushes</text><text class=\"good\" x=\"820\" y=\"336\" text-anchor=\"start\">the flap back:</text><text class=\"good\" x=\"820\" y=\"372\" text-anchor=\"start\">it closes</text></g>\n  <g id=\"l-o\"><text class=\"good\" x=\"-40\" y=\"120\" text-anchor=\"start\">stable, no symptoms:</text><text class=\"good\" x=\"-40\" y=\"156\" text-anchor=\"start\">stop the study,</text><text class=\"good\" x=\"-40\" y=\"192\" text-anchor=\"start\">observe, follow up</text></g>\n</svg>\n",
+   "hidden": [
+    "#wire",
+    "#flap",
+    "#l-w",
+    "#l-f",
+    "#l-o"
+   ],
+   "steps": [
+    {
+     "do": "hide",
+     "target": "#co",
+     "at": 0.0,
+     "dur": 0.1
+    },
+    {
+     "cue": "w",
+     "do": "draw",
+     "target": "#wire",
+     "dur": 1.4,
+     "note": "Retrograde wire from the femoral artery."
+    },
+    {
+     "do": "show",
+     "target": "#flap",
+     "at": 1.2,
+     "pop": true
+    },
+    {
+     "do": "show",
+     "target": "#l-w",
+     "at": 1.4
+    },
+    {
+     "cue": "f",
+     "do": "hide",
+     "target": "#wire",
+     "dur": 0.4,
+     "note": "Antegrade flow folds the flap back: most iatrogenic flaps seal."
+    },
+    {
+     "do": "flow",
+     "path": "#fd",
+     "at": 0.3,
+     "count": 6,
+     "dur": 1.4,
+     "color": "#C0392B",
+     "r": 8
+    },
+    {
+     "do": "to",
+     "target": "#flap",
+     "at": 0.8,
+     "dur": 1.4,
+     "to": {
+      "rotation": 40,
+      "svgOrigin": "698 486"
+     }
+    },
+    {
+     "do": "hide",
+     "target": "#l-w",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#l-f",
+     "at": 0.4
+    },
+    {
+     "cue": "o",
+     "do": "show",
+     "target": "#l-o",
+     "note": "Abandon and reschedule the study; observe and follow up."
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "Why not the others? {a}Going on risks enlarging the tear. {b}Surgery, {e}or an emergency stent, are not needed for a small, stable flap. {c}And the patient is well: observation is enough for now.",
+   "items": [
+    {
+     "cue": "a",
+     "option": "A · continue",
+     "why": "**stop,** repeat later"
+    },
+    {
+     "cue": "b",
+     "option": "B · thoracotomy",
+     "why": "**not** needed"
+    },
+    {
+     "cue": "e",
+     "option": "E · emergency TEVAR",
+     "why": "**not** needed"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Retrograde flap, antegrade flow: it seals. {answer}Observe the patient.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Small wire flap, stable: **watch**"
+    }
+   ],
+   "answer": "D · **Observe**"
+  }
+ ],
+ "look": "plate"
+}

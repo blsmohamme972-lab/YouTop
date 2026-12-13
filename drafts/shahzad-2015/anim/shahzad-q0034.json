@@ -1,0 +1,189 @@
+{
+ "id": "shahzad-q0034",
+ "topic": "Antiplatelet drugs",
+ "source": "Shahzad · Q34",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which statement about the glycoprotein two B three A inhibitors is correct?",
+   "text": "Which statement about the **GP IIb/IIIa inhibitors** is correct?"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}C. {state}Tirofiban binds to the receptor in a rapidly reversible manner.",
+   "options": [
+    "Tirofiban is a large mouse-human antibody fragment",
+    "Abciximab binding is specific",
+    "Tirofiban binds to the GP IIb/IIIa receptors in a rapidly reversible manner",
+    "Abciximab has an elimination half-life of 7 days",
+    "Eptifibatide and tirofiban act longer than abciximab"
+   ],
+   "correct": 2,
+   "statement": "**Tirofiban:** rapidly **reversible** binding."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Holding platelets apart",
+   "say": "{f}Platelets stick together when fibrinogen bridges their glycoprotein two B three A receptors. {s}Tirofiban and eptifibatide are small, specific molecules. They take the receptor and let it go quickly, so their effect fades in hours. {b}Abciximab is a large antibody fragment. It binds tightly and less specifically, and platelets stay inhibited for one to two days, although its half-life in the blood is only thirty minutes.",
+   "svg": "<svg viewBox=\"0 160 1000 640\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><g id=\"p1\"><ellipse cx=\"230\" cy=\"420\" rx=\"170\" ry=\"120\" fill=\"#EBD3DF\" stroke=\"#8E5C80\" stroke-width=\"4\"/><ellipse cx=\"190\" cy=\"400\" rx=\"30\" ry=\"22\" fill=\"#B07A9E\" opacity=\".5\"/><ellipse cx=\"270\" cy=\"450\" rx=\"22\" ry=\"16\" fill=\"#B07A9E\" opacity=\".5\"/></g><g id=\"p2\"><ellipse cx=\"770\" cy=\"420\" rx=\"170\" ry=\"120\" fill=\"#EBD3DF\" stroke=\"#8E5C80\" stroke-width=\"4\"/><ellipse cx=\"730\" cy=\"400\" rx=\"30\" ry=\"22\" fill=\"#B07A9E\" opacity=\".5\"/><ellipse cx=\"810\" cy=\"450\" rx=\"22\" ry=\"16\" fill=\"#B07A9E\" opacity=\".5\"/></g><g id=\"r1\" transform=\"rotate(90 398 420)\"><path d=\"M398 420 L398 386 M398 386 L382 362 M398 386 L414 362\" stroke=\"#2F7D5B\" stroke-width=\"8\" stroke-linecap=\"round\" fill=\"none\"/></g><g id=\"r2\" transform=\"rotate(-90 602 420)\"><path d=\"M602 420 L602 386 M602 386 L586 362 M602 386 L618 362\" stroke=\"#2F7D5B\" stroke-width=\"8\" stroke-linecap=\"round\" fill=\"none\"/></g><g id=\"r3\" transform=\"rotate(0 230 300)\"><path d=\"M230 300 L230 266 M230 266 L214 242 M230 266 L246 242\" stroke=\"#2F7D5B\" stroke-width=\"8\" stroke-linecap=\"round\" fill=\"none\"/></g><g id=\"r4\" transform=\"rotate(0 770 300)\"><path d=\"M770 300 L770 266 M770 266 L754 242 M770 266 L786 242\" stroke=\"#2F7D5B\" stroke-width=\"8\" stroke-linecap=\"round\" fill=\"none\"/></g>\n  <g id=\"fib\"><path d=\"M456 420 L544 420\" stroke=\"#C3952E\" stroke-width=\"16\" stroke-linecap=\"round\"/><circle cx=\"456\" cy=\"420\" r=\"14\" fill=\"#E6B94F\"/><circle cx=\"544\" cy=\"420\" r=\"14\" fill=\"#E6B94F\"/></g>\n  <g id=\"small\"><circle cx=\"230\" cy=\"230\" r=\"15\" fill=\"#5B6EBA\" stroke=\"#3F4D94\" stroke-width=\"3\"/><circle cx=\"770\" cy=\"230\" r=\"15\" fill=\"#5B6EBA\" stroke=\"#3F4D94\" stroke-width=\"3\"/></g>\n  <g id=\"big\"><path d=\"M500 300 L500 360 M500 300 L456 240 M500 300 L544 240\" stroke=\"#9A7420\" stroke-width=\"26\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M500 300 L500 360 M500 300 L456 240 M500 300 L544 240\" stroke=\"#E6B94F\" stroke-width=\"16\" stroke-linecap=\"round\" fill=\"none\"/></g>\n  <g id=\"l-f\"><text x=\"380\" y=\"560\" text-anchor=\"start\">fibrinogen bridges</text><text x=\"380\" y=\"594\" text-anchor=\"start\">two platelets</text></g>\n  <g id=\"l-s\"><text class=\"good\" x=\"40\" y=\"760\" text-anchor=\"start\">tirofiban, eptifibatide: small, specific, on and off in hours</text></g>\n  <g id=\"l-b\"><text class=\"hl\" x=\"40\" y=\"760\" text-anchor=\"start\">abciximab: a big antibody, sticks for 1 to 2 days</text></g>\n</svg>\n",
+   "hidden": [
+    "#p1",
+    "#p2",
+    "#r1",
+    "#r2",
+    "#r3",
+    "#r4",
+    "#fib",
+    "#small",
+    "#big",
+    "#l-f",
+    "#l-s",
+    "#l-b"
+   ],
+   "steps": [
+    {
+     "cue": "f",
+     "do": "show",
+     "target": "#p1, #p2",
+     "dur": 0.6,
+     "note": "GP IIb/IIIa: the final common pathway of platelet aggregation."
+    },
+    {
+     "do": "show",
+     "target": "#r1, #r2, #r3, #r4",
+     "at": 0.4,
+     "pop": true,
+     "stagger": 0.15
+    },
+    {
+     "do": "show",
+     "target": "#fib",
+     "at": 1.2,
+     "pop": true
+    },
+    {
+     "do": "show",
+     "target": "#l-f",
+     "at": 1.2
+    },
+    {
+     "cue": "s",
+     "do": "hide",
+     "target": "#fib",
+     "dur": 0.4,
+     "note": "Low affinity, highly specific, rapidly reversible."
+    },
+    {
+     "do": "show",
+     "target": "#small",
+     "at": 0.3,
+     "pop": true
+    },
+    {
+     "do": "to",
+     "target": "#small",
+     "at": 0.9,
+     "dur": 0.6,
+     "repeat": 3,
+     "yoyo": true,
+     "to": {
+      "y": 50
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-s",
+     "at": 0.4
+    },
+    {
+     "do": "hide",
+     "target": "#l-f",
+     "dur": 0.2
+    },
+    {
+     "cue": "b",
+     "do": "hide",
+     "target": "#small",
+     "dur": 0.3,
+     "note": "High affinity, nonspecific, slowly reversible: 24 to 48 hours."
+    },
+    {
+     "do": "show",
+     "target": "#big",
+     "at": 0.3,
+     "pop": true
+    },
+    {
+     "do": "pulse",
+     "target": "#big",
+     "at": 1.2,
+     "times": 2,
+     "scale": 1.05
+    },
+    {
+     "do": "hide",
+     "target": "#l-s",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#l-b",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "say": "{a}Abciximab: one to two days. {b}Tirofiban: four to eight hours. {c}Eptifibatide: two to four hours.",
+   "title": "Three drugs",
+   "head": [
+    "Drug",
+    "Binding",
+    "Effect lasts"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "Abciximab",
+      "nonspecific, slowly reversible",
+      "24-48 h"
+     ],
+     "cue": "a"
+    },
+    {
+     "cells": [
+      "Tirofiban",
+      "specific, **rapidly reversible**",
+      "4-8 h"
+     ],
+     "cue": "b",
+     "hi": true
+    },
+    {
+     "cells": [
+      "Eptifibatide",
+      "specific, rapidly reversible",
+      "2-4 h"
+     ],
+     "cue": "c"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Small molecules come off fast. {answer}Tirofiban binds to the receptors in a rapidly reversible manner.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Abciximab lasts; the small ones **wear off**"
+    }
+   ],
+   "answer": "C · **Tirofiban:** rapidly reversible"
+  }
+ ],
+ "look": "plate"
+}

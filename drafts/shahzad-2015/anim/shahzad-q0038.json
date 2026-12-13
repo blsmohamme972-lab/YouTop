@@ -1,0 +1,141 @@
+{
+ "id": "shahzad-q0038",
+ "topic": "Statistics",
+ "source": "Shahzad · Q38",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. How much of the data in a normal distribution lies within two standard deviations of the mean?",
+   "text": "How much of a **normal distribution** lies within **two standard deviations** of the mean?"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}D. {state}Ninety-five point four five percent.",
+   "options": [
+    "34.1%",
+    "68.27%",
+    "75.3%",
+    "95.45%",
+    "99.73%"
+   ],
+   "correct": 3,
+   "statement": "Within 2 SD: **95.45%.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Sixty-eight, ninety-five, ninety-nine point seven",
+   "say": "{c}A normal distribution is a symmetrical bell around the mean. {a}Within one standard deviation on each side lie sixty-eight percent of the values. {b}Within two, ninety-five point four five percent. {d}Within three, ninety-nine point seven: nearly all. {h}Thirty-four percent is only the slice between the mean and one standard deviation on one side.",
+   "svg": "<svg viewBox=\"60 70 880 830\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><path id=\"b3\" d=\"M140.0 754.7 L152.0 752.8 L164.0 750.5 L176.0 747.5 L188.0 743.7 L200.0 738.9 L212.0 733.1 L224.0 725.9 L236.0 717.3 L248.0 707.1 L260.0 695.0 L272.0 681.1 L284.0 665.0 L296.0 646.8 L308.0 626.5 L320.0 604.2 L332.0 579.9 L344.0 553.8 L356.0 526.4 L368.0 497.9 L380.0 468.9 L392.0 439.9 L404.0 411.4 L416.0 384.3 L428.0 359.1 L440.0 336.4 L452.0 316.9 L464.0 301.1 L476.0 289.5 L488.0 282.4 L500.0 280.0 L512.0 282.4 L524.0 289.5 L536.0 301.1 L548.0 316.9 L560.0 336.4 L572.0 359.1 L584.0 384.3 L596.0 411.4 L608.0 439.9 L620.0 468.9 L632.0 497.9 L644.0 526.4 L656.0 553.8 L668.0 579.9 L680.0 604.2 L692.0 626.5 L704.0 646.8 L716.0 665.0 L728.0 681.1 L740.0 695.0 L752.0 707.1 L764.0 717.3 L776.0 725.9 L788.0 733.1 L800.0 738.9 L812.0 743.7 L824.0 747.5 L836.0 750.5 L848.0 752.8 L860.0 754.7 L860.0 760 L140.0 760 Z\" fill=\"#F1E6CB\"/><path id=\"b2\" d=\"M260.0 695.0 L268.0 685.9 L276.0 675.9 L284.0 665.0 L292.0 653.1 L300.0 640.3 L308.0 626.5 L316.0 611.8 L324.0 596.3 L332.0 579.9 L340.0 562.7 L348.0 544.8 L356.0 526.4 L364.0 507.5 L372.0 488.2 L380.0 468.9 L388.0 449.5 L396.0 430.3 L404.0 411.4 L412.0 393.2 L420.0 375.6 L428.0 359.1 L436.0 343.6 L444.0 329.5 L452.0 316.9 L460.0 305.9 L468.0 296.8 L476.0 289.5 L484.0 284.2 L492.0 281.1 L500.0 280.0 L508.0 281.1 L516.0 284.2 L524.0 289.5 L532.0 296.8 L540.0 305.9 L548.0 316.9 L556.0 329.5 L564.0 343.6 L572.0 359.1 L580.0 375.6 L588.0 393.2 L596.0 411.4 L604.0 430.3 L612.0 449.5 L620.0 468.9 L628.0 488.2 L636.0 507.5 L644.0 526.4 L652.0 544.8 L660.0 562.7 L668.0 579.9 L676.0 596.3 L684.0 611.8 L692.0 626.5 L700.0 640.3 L708.0 653.1 L716.0 665.0 L724.0 675.9 L732.0 685.9 L740.0 695.0 L740.0 760 L260.0 760 Z\" fill=\"#F6DC93\"/><path id=\"b1\" d=\"M380.0 468.9 L384.0 459.2 L388.0 449.5 L392.0 439.9 L396.0 430.3 L400.0 420.8 L404.0 411.4 L408.0 402.2 L412.0 393.2 L416.0 384.3 L420.0 375.6 L424.0 367.2 L428.0 359.1 L432.0 351.2 L436.0 343.6 L440.0 336.4 L444.0 329.5 L448.0 323.0 L452.0 316.9 L456.0 311.2 L460.0 305.9 L464.0 301.1 L468.0 296.8 L472.0 292.9 L476.0 289.5 L480.0 286.6 L484.0 284.2 L488.0 282.4 L492.0 281.1 L496.0 280.3 L500.0 280.0 L504.0 280.3 L508.0 281.1 L512.0 282.4 L516.0 284.2 L520.0 286.6 L524.0 289.5 L528.0 292.9 L532.0 296.8 L536.0 301.1 L540.0 305.9 L544.0 311.2 L548.0 316.9 L552.0 323.0 L556.0 329.5 L560.0 336.4 L564.0 343.6 L568.0 351.2 L572.0 359.1 L576.0 367.2 L580.0 375.6 L584.0 384.3 L588.0 393.2 L592.0 402.2 L596.0 411.4 L600.0 420.8 L604.0 430.3 L608.0 439.9 L612.0 449.5 L616.0 459.2 L620.0 468.9 L620.0 760 L380.0 760 Z\" fill=\"#E6B94F\"/><path id=\"bh\" d=\"M500.0 280.0 L502.0 280.1 L504.0 280.3 L506.0 280.6 L508.0 281.1 L510.0 281.7 L512.0 282.4 L514.0 283.3 L516.0 284.2 L518.0 285.4 L520.0 286.6 L522.0 288.0 L524.0 289.5 L526.0 291.1 L528.0 292.9 L530.0 294.8 L532.0 296.8 L534.0 298.9 L536.0 301.1 L538.0 303.5 L540.0 305.9 L542.0 308.5 L544.0 311.2 L546.0 314.0 L548.0 316.9 L550.0 319.9 L552.0 323.0 L554.0 326.2 L556.0 329.5 L558.0 332.9 L560.0 336.4 L562.0 340.0 L564.0 343.6 L566.0 347.4 L568.0 351.2 L570.0 355.1 L572.0 359.1 L574.0 363.1 L576.0 367.2 L578.0 371.4 L580.0 375.6 L582.0 379.9 L584.0 384.3 L586.0 388.7 L588.0 393.2 L590.0 397.7 L592.0 402.2 L594.0 406.8 L596.0 411.4 L598.0 416.1 L600.0 420.8 L602.0 425.5 L604.0 430.3 L606.0 435.1 L608.0 439.9 L610.0 444.7 L612.0 449.5 L614.0 454.3 L616.0 459.2 L618.0 464.0 L620.0 468.9 L620.0 760 L500.0 760 Z\" fill=\"#C3952E\"/>\n  <path id=\"cv\" d=\"M68.0 759.3 L82.4 758.9 L96.8 758.3 L111.2 757.5 L125.6 756.3 L140.0 754.7 L154.4 752.4 L168.8 749.4 L183.2 745.3 L197.6 739.9 L212.0 733.1 L226.4 724.3 L240.8 713.4 L255.2 700.1 L269.6 684.0 L284.0 665.0 L298.4 643.0 L312.8 617.8 L327.2 589.8 L341.6 559.1 L356.0 526.4 L370.4 492.1 L384.8 457.2 L399.2 422.7 L413.6 389.6 L428.0 359.1 L442.4 332.2 L456.8 310.1 L471.2 293.6 L485.6 283.4 L500.0 280.0 L514.4 283.4 L528.8 293.6 L543.2 310.1 L557.6 332.2 L572.0 359.1 L586.4 389.6 L600.8 422.7 L615.2 457.2 L629.6 492.1 L644.0 526.4 L658.4 559.1 L672.8 589.8 L687.2 617.8 L701.6 643.0 L716.0 665.0 L730.4 684.0 L744.8 700.1 L759.2 713.4 L773.6 724.3 L788.0 733.1 L802.4 739.9 L816.8 745.3 L831.2 749.4 L845.6 752.4 L860.0 754.7 L874.4 756.3 L888.8 757.5 L903.2 758.3 L917.6 758.9 L932.0 759.3\" fill=\"none\" stroke=\"#25282D\" stroke-width=\"6\"/><path d=\"M68.0 760 L932.0 760\" stroke=\"#8F8A80\" stroke-width=\"4\"/><path d=\"M140 760 L140 776\" stroke=\"#8F8A80\" stroke-width=\"4\"/><text class=\"s\" x=\"140\" y=\"812\" text-anchor=\"middle\">-3σ</text><path d=\"M260 760 L260 776\" stroke=\"#8F8A80\" stroke-width=\"4\"/><text class=\"s\" x=\"260\" y=\"812\" text-anchor=\"middle\">-2σ</text><path d=\"M380 760 L380 776\" stroke=\"#8F8A80\" stroke-width=\"4\"/><text class=\"s\" x=\"380\" y=\"812\" text-anchor=\"middle\">-1σ</text><path d=\"M500 760 L500 776\" stroke=\"#8F8A80\" stroke-width=\"4\"/><text class=\"s\" x=\"500\" y=\"812\" text-anchor=\"middle\">μ</text><path d=\"M620 760 L620 776\" stroke=\"#8F8A80\" stroke-width=\"4\"/><text class=\"s\" x=\"620\" y=\"812\" text-anchor=\"middle\">+1σ</text><path d=\"M740 760 L740 776\" stroke=\"#8F8A80\" stroke-width=\"4\"/><text class=\"s\" x=\"740\" y=\"812\" text-anchor=\"middle\">+2σ</text><path d=\"M860 760 L860 776\" stroke=\"#8F8A80\" stroke-width=\"4\"/><text class=\"s\" x=\"860\" y=\"812\" text-anchor=\"middle\">+3σ</text>\n  <g id=\"br1\"><path d=\"M380 250 L620 250 M380 238 L380 262 M620 238 L620 262\" stroke=\"#9A7420\" stroke-width=\"5\"/><text x=\"500\" y=\"234\" text-anchor=\"middle\" style=\"font-size:34px;font-weight:700;fill:#9A7420\">68.27%</text></g><g id=\"br2\"><path d=\"M260 190 L740 190 M260 178 L260 202 M740 178 L740 202\" stroke=\"#C0392B\" stroke-width=\"5\"/><text x=\"500\" y=\"174\" text-anchor=\"middle\" style=\"font-size:34px;font-weight:700;fill:#C0392B\">95.45%</text></g><g id=\"br3\"><path d=\"M140 130 L860 130 M140 118 L140 142 M860 118 L860 142\" stroke=\"#25282D\" stroke-width=\"5\"/><text x=\"500\" y=\"114\" text-anchor=\"middle\" style=\"font-size:34px;font-weight:700;fill:#25282D\">99.73%</text></g>\n  <text id=\"th\" x=\"560.0\" y=\"620\" text-anchor=\"middle\" style=\"font-size:30px;font-weight:700;fill:#FBF9F4\">34.1%</text>\n</svg>\n",
+   "hidden": [
+    "#b1",
+    "#b2",
+    "#b3",
+    "#bh",
+    "#br1",
+    "#br2",
+    "#br3",
+    "#th"
+   ],
+   "steps": [
+    {
+     "cue": "c",
+     "do": "draw",
+     "target": "#cv",
+     "dur": 1.8,
+     "note": "The normal (Gaussian) distribution: mean μ, standard deviation σ."
+    },
+    {
+     "cue": "a",
+     "do": "show",
+     "target": "#b1",
+     "dur": 0.8,
+     "note": "±1 SD: 68.27%."
+    },
+    {
+     "do": "show",
+     "target": "#br1",
+     "at": 0.4
+    },
+    {
+     "cue": "b",
+     "do": "show",
+     "target": "#b2",
+     "dur": 0.8,
+     "note": "±2 SD: 95.45%."
+    },
+    {
+     "do": "show",
+     "target": "#br2",
+     "at": 0.4
+    },
+    {
+     "do": "pulse",
+     "target": "#br2",
+     "at": 1.2,
+     "times": 2,
+     "scale": 1.04
+    },
+    {
+     "cue": "d",
+     "do": "show",
+     "target": "#b3",
+     "dur": 0.8,
+     "note": "±3 SD: 99.73%."
+    },
+    {
+     "do": "show",
+     "target": "#br3",
+     "at": 0.4
+    },
+    {
+     "cue": "h",
+     "do": "show",
+     "target": "#bh",
+     "dur": 0.6,
+     "note": "Mean to +1 SD alone: 34.1%."
+    },
+    {
+     "do": "show",
+     "target": "#th",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "say": "{a}One standard deviation: sixty-eight. {b}Two: ninety-five. {c}Three: ninety-nine point seven.",
+   "title": "Three numbers",
+   "items": [
+    {
+     "cue": "a",
+     "text": "±1 SD · **68.27%**"
+    },
+    {
+     "cue": "b",
+     "text": "±2 SD · **95.45%**",
+     "tone": "good"
+    },
+    {
+     "cue": "c",
+     "text": "±3 SD · **99.73%**"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}The empirical rule: sixty-eight, ninety-five, ninety-nine point seven. {answer}Ninety-five point four five percent lies within two standard deviations.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "**68 · 95 · 99.7**"
+    }
+   ],
+   "answer": "D · **95.45%**"
+  }
+ ],
+ "look": "plate"
+}

@@ -1,0 +1,141 @@
+{
+ "id": "shahzad-q0068",
+ "topic": "Coronary dominance",
+ "source": "Shahzad · Q68",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. What does right-sided coronary dominance mean?",
+   "text": "**Right coronary dominance** means"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}B. {state}The R C A supplies the posterior descending artery, which in turn supplies the A V node.",
+   "options": [
+    "The RCA supplies the conus branch",
+    "The RCA supplies the PDA, which in turn supplies the AV node",
+    "The RCA supplies the posterior septum",
+    "The RCA supplies the SA node",
+    "The RCA supplies > 75% of the right ventricle"
+   ],
+   "correct": 1,
+   "statement": "Dominance = who gives the **PDA.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Decided at the back",
+   "say": "{a}Seen from behind, the right coronary and the circumflex both run in the atrioventricular groove towards the crux. {p}Whichever gives the posterior descending artery is dominant. In eighty-five percent, it is the right. {n}Near the crux, the dominant artery also supplies the A V node. {l}In the other fifteen percent, the circumflex gives it.",
+   "svg": "<svg viewBox=\"40 100 920 800\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs>\n  <path d=\"M120 300 C110 560 300 800 500 840 C700 800 890 560 880 300 Z\" fill=\"#E7A193\" stroke=\"#A9574A\" stroke-width=\"4\"/>\n  <path d=\"M140 300 C150 200 300 150 480 170 L480 300 Z\" fill=\"#F1CEC6\" stroke=\"#96584E\" stroke-width=\"4\"/><path d=\"M520 170 C700 150 850 200 860 300 L520 300 Z\" fill=\"#F1CEC6\" stroke=\"#96584E\" stroke-width=\"4\"/>\n  <text class=\"s\" x=\"300\" y=\"250\" text-anchor=\"middle\">left atrium</text><text class=\"s\" x=\"700\" y=\"250\" text-anchor=\"middle\">right atrium</text>\n  <text class=\"s\" x=\"300\" y=\"600\" text-anchor=\"middle\">left ventricle</text><text class=\"s\" x=\"700\" y=\"600\" text-anchor=\"middle\">right ventricle</text>\n  <g id=\"cx\"><path d=\"M100 300 C220 300 360 300 480 300\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"16\"/><path class=\"body\" d=\"M100 300 C220 300 360 300 480 300\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"12\"/><path d=\"M100 300 C220 300 360 300 480 300\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"3.6\" transform=\"translate(-1.7 -1.9)\"/></g><g id=\"rca\"><path d=\"M900 300 C800 300 650 300 520 300\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"16\"/><path class=\"body\" d=\"M900 300 C800 300 650 300 520 300\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"12\"/><path d=\"M900 300 C800 300 650 300 520 300\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"3.6\" transform=\"translate(-1.7 -1.9)\"/></g><g id=\"pda\"><path d=\"M520 300 C510 420 500 560 500 780\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"15\"/><path class=\"body\" d=\"M520 300 C510 420 500 560 500 780\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"11\"/><path d=\"M520 300 C510 420 500 560 500 780\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"3.3\" transform=\"translate(-1.5 -1.8)\"/></g>\n  <path id=\"pdal\" d=\"M480 300 C490 420 500 560 500 780\" fill=\"none\" stroke=\"#C0392B\" stroke-width=\"10\" stroke-dasharray=\"12 10\"/>\n  <circle id=\"avn\" cx=\"500\" cy=\"320\" r=\"18\" fill=\"#E6B94F\" stroke=\"#9A7420\" stroke-width=\"4\"/>\n  <text x=\"500\" y=\"130\" text-anchor=\"middle\" class=\"s\">the heart from behind</text>\n  <g id=\"l-r\"><text x=\"620\" y=\"380\" text-anchor=\"start\">right coronary</text></g><g id=\"l-c\"><text x=\"160\" y=\"380\" text-anchor=\"start\">circumflex</text></g>\n  <g id=\"l-p\"><text class=\"good\" x=\"540\" y=\"700\" text-anchor=\"start\">posterior descending:</text><text class=\"good\" x=\"540\" y=\"734\" text-anchor=\"start\">in 85%, from the right</text></g>\n  <g id=\"l-a\"><path class=\"lead\" d=\"M536 462 L500 320\"/><circle class=\"dot\" cx=\"500\" cy=\"320\" r=\"6\"/><text class=\"hl\" x=\"540\" y=\"470\" text-anchor=\"start\">AV node branch</text></g>\n  <g id=\"l-l\"><text x=\"60\" y=\"700\" text-anchor=\"start\">15%: from the</text><text x=\"60\" y=\"734\" text-anchor=\"start\">circumflex</text></g>\n</svg>\n",
+   "hidden": [
+    "#pdal",
+    "#avn",
+    "#l-r",
+    "#l-c",
+    "#l-p",
+    "#l-a",
+    "#l-l"
+   ],
+   "steps": [
+    {
+     "cue": "a",
+     "do": "draw",
+     "target": "#rca path",
+     "dur": 1.4,
+     "note": "Posterior view: RCA and circumflex in the AV groove."
+    },
+    {
+     "do": "draw",
+     "target": "#cx path",
+     "at": 0.4,
+     "dur": 1.4
+    },
+    {
+     "do": "show",
+     "target": "#l-r",
+     "at": 0.6
+    },
+    {
+     "do": "show",
+     "target": "#l-c",
+     "at": 1.0
+    },
+    {
+     "cue": "p",
+     "do": "draw",
+     "target": "#pda path",
+     "dur": 1.4,
+     "note": "Dominance: the artery that gives the PDA. Right in 85%."
+    },
+    {
+     "do": "show",
+     "target": "#l-p",
+     "at": 0.8
+    },
+    {
+     "cue": "n",
+     "do": "show",
+     "target": "#avn",
+     "pop": true,
+     "note": "The AV nodal artery arises from the dominant artery."
+    },
+    {
+     "do": "show",
+     "target": "#l-a",
+     "at": 0.3
+    },
+    {
+     "cue": "l",
+     "do": "hide",
+     "target": "#pda",
+     "dur": 0.5,
+     "note": "Left dominance (about 15%): the circumflex gives the PDA."
+    },
+    {
+     "do": "show",
+     "target": "#pdal",
+     "at": 0.4,
+     "dur": 0.6
+    },
+    {
+     "do": "hide",
+     "target": "#l-p",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#l-l",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "say": "{a}The conus branch, the sinus node branch, and most of the right ventricle come from the right coronary whatever the dominance. So they do not define it.",
+   "title": "Not what decides it",
+   "items": [
+    {
+     "cue": "a",
+     "text": "Conus, SA node, most of the RV: **not** dominance",
+     "tone": "bad",
+     "icon": "cross"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Follow the posterior descending artery to its origin. {answer}Right dominance means the R C A gives the P D A, which supplies the A V node.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Dominant = gives the **PDA**"
+    }
+   ],
+   "answer": "B · **RCA → PDA → AV node**"
+  }
+ ],
+ "look": "plate"
+}

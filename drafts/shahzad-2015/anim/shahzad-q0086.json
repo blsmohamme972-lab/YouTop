@@ -1,0 +1,119 @@
+{
+ "id": "shahzad-q0086",
+ "topic": "Vein graft failure",
+ "source": "Shahzad · Q86",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. What is the most common cause of narrowing of a vein graft during the first 12 months after coronary bypass?",
+   "text": "Vein graft narrowing in the **first 12 months:** the commonest cause?"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}B. {state}Intimal hyperplasia.",
+   "options": [
+    "Atherosclerosis",
+    "Intimal hyperplasia",
+    "Technical error",
+    "Persistent spasm",
+    "Progressing proximal coronary stenosis"
+   ],
+   "correct": 1,
+   "statement": "In the first year: **intimal hyperplasia.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "The vein remodels",
+   "say": "{m}A saphenous vein is sewn to a coronary artery much narrower than itself. {h}Over the first year its inner layer thickens, smoothly and evenly. This is intimal hyperplasia, found in practically every vein graft by one year. {n}It is not progressive: it is a remodelling that matches the vein to its artery, and it is less where the flow in the graft is high.",
+   "svg": "<svg viewBox=\"-190 120 1120 720\" xmlns=\"http://www.w3.org/2000/svg\">\n  <path d=\"M60 372 L690 372 C730 372 744 412 770 414 L900 414 L900 486 L770 486 C744 488 730 528 690 528 L60 528 Z\" fill=\"#B98E86\" stroke=\"#7E544C\" stroke-width=\"4\"/>\n  <path d=\"M60 392 L690 392 C724 392 736 428 770 432 L900 432 L900 468 L770 468 C736 472 724 508 690 508 L60 508 Z\" fill=\"#F0D88E\"/>\n  <path id=\"lum\" d=\"M60 392 L690 392 C724 392 736 428 770 432 L900 432 L900 468 L770 468 C736 472 724 508 690 508 L60 508 Z\" fill=\"#D9584A\"/>\n  <path d=\"M40 360 L40 540\" stroke=\"#7E544C\" stroke-width=\"8\" stroke-dasharray=\"10 8\"/>\n  <text class=\"mono\" x=\"70\" y=\"350\">SAPHENOUS VEIN GRAFT</text><text class=\"mono\" x=\"770\" y=\"400\">CORONARY</text>\n  <path id=\"fl\" d=\"M70 450 L900 450\" fill=\"none\" stroke=\"none\"/>\n  <g id=\"l-m\"><text x=\"-170\" y=\"640\" text-anchor=\"start\">a wide vein sewn to</text><text x=\"-170\" y=\"676\" text-anchor=\"start\">a narrow artery</text></g>\n  <g id=\"l-h\"><path class=\"lead\" d=\"M120 640 L300 410\"/><circle class=\"dot\" cx=\"300\" cy=\"410\" r=\"6\"/><text class=\"hl\" x=\"-170\" y=\"640\" text-anchor=\"start\">the intima thickens,</text><text class=\"hl\" x=\"-170\" y=\"676\" text-anchor=\"start\">smooth and even,</text><text class=\"hl\" x=\"-170\" y=\"712\" text-anchor=\"start\">to match the artery</text></g>\n  <g id=\"l-n\"><text class=\"s\" x=\"-170\" y=\"780\" text-anchor=\"start\">not progressive; less where the flow is high</text></g>\n</svg>\n",
+   "hidden": [
+    "#l-m",
+    "#l-h",
+    "#l-n"
+   ],
+   "steps": [
+    {
+     "cue": "m",
+     "do": "show",
+     "target": "#l-m",
+     "note": "Size mismatch: vein graft versus coronary artery."
+    },
+    {
+     "do": "flow",
+     "path": "#fl",
+     "at": 0.3,
+     "until": "h",
+     "count": 6,
+     "dur": 1.6,
+     "color": "#F4C7BE",
+     "r": 9
+    },
+    {
+     "cue": "h",
+     "do": "to",
+     "target": "#lum",
+     "dur": 2.4,
+     "note": "Diffuse intimal hyperplasia: present in virtually all vein grafts by one year.",
+     "to": {
+      "attr": {
+       "d": "M60 424 L690 424 C724 424 740 432 770 432 L900 432 L900 468 L770 468 C740 468 724 476 690 476 L60 476 Z"
+      }
+     }
+    },
+    {
+     "do": "hide",
+     "target": "#l-m",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#l-h",
+     "at": 0.3
+    },
+    {
+     "cue": "n",
+     "do": "show",
+     "target": "#l-n",
+     "note": "Non-progressive, smooth, diffuse; inversely related to graft flow."
+    }
+   ]
+  },
+  {
+   "type": "chain",
+   "say": "{a}In the first weeks, a technical error. {b}In the first year, intimal hyperplasia. {c}Years later, atherosclerosis.",
+   "title": "What narrows a vein graft, and when",
+   "steps": [
+    {
+     "cue": "a",
+     "text": "**Weeks:** technical error"
+    },
+    {
+     "cue": "b",
+     "text": "**First year:** intimal hyperplasia",
+     "tone": "good",
+     "icon": "check"
+    },
+    {
+     "cue": "c",
+     "text": "**Years:** atherosclerosis"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Every vein graft thickens its intima in the first year. {answer}Intimal hyperplasia is the commonest cause of early narrowing.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Weeks: technique · year: **hyperplasia** · later: atheroma"
+    }
+   ],
+   "answer": "B · **Intimal hyperplasia**"
+  }
+ ],
+ "look": "plate"
+}

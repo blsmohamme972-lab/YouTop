@@ -225,3 +225,20 @@ def cor_tri():
     s += MEMB("M574 396 L646 408 M676 413 L742 424", "mem")
     s += '<path id="way" d="M330 420 C384 408 520 376 600 372" fill="none" stroke="#25282D" stroke-width="6" stroke-dasharray="4 13" stroke-linecap="round"/>'
     return s
+
+def axes(x0, y0, x1, y1, xl, yl, ident="ax"):
+    """Two axes meeting at (x0, y0), the y axis up to y1, the x axis out to x1, with their names."""
+    return (f'<g id="{ident}"><path d="M{x0} {y1} L{x0} {y0} L{x1} {y0}" fill="none" stroke="#8F8A80" stroke-width="4" stroke-linecap="round"/>'
+            f'<text class="s" x="{(x0 + x1) / 2}" y="{y0 + 44}" text-anchor="middle">{xl}</text>'
+            f'<text class="s" x="{x0 - 22}" y="{(y0 + y1) / 2}" text-anchor="middle" transform="rotate(-90 {x0 - 22} {(y0 + y1) / 2})">{yl}</text></g>')
+def torsade(x0, y, w, n, h=110):
+    """Torsade de pointes: fast, wide complexes whose height swells and shrinks and whose polarity turns over."""
+    a = w / n / 2; d = f"M{x0} {y}"
+    for i in range(n):
+        amp = h * math.sin(math.pi * (i + .5) / (n / 2)); d += f" q{a / 2:.1f} {-amp * 2:.0f} {a:.1f} 0 q{a / 2:.1f} {amp * 1.2:.0f} {a:.1f} 0"
+    return d
+def vf(x0, y, w, n, h=40, seed=5):
+    """Ventricular fibrillation: a chaotic baseline."""
+    rnd = random.Random(seed); a = w / n; d = f"M{x0} {y}"
+    for _ in range(n): d += f" q{a / 2:.1f} {rnd.uniform(-h, h) * 2:.0f} {a:.1f} {rnd.uniform(-6, 6):.0f}"
+    return d

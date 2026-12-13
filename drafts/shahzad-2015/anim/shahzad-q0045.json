@@ -1,0 +1,242 @@
+{
+ "id": "shahzad-q0045",
+ "topic": "Electrolytes",
+ "source": "Shahzad · Q45",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which statement about the syndrome of inappropriate antidiuretic hormone secretion is correct?",
+   "text": "Which is correct about **SIADH?**"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}C. {state}Serum potassium concentration remains unchanged.",
+   "options": [
+    "Serum sodium is consistently > 135 mmol/L",
+    "Serum bicarbonate levels are low",
+    "Serum potassium concentration remains unchanged",
+    "The anion gap is increased",
+    "Urinary osmolality is usually < 100 mOsm/kg"
+   ],
+   "correct": 2,
+   "statement": "In SIADH, **potassium is unchanged.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Too much water",
+   "say": "{a}In this syndrome, antidiuretic hormone keeps acting when it should stop. {w}The kidney keeps water, and the serum is diluted. {n}Sodium falls below one hundred and thirty-five. {u}Yet the urine is inappropriately concentrated, above one hundred. {k}Potassium, though, stays the same.",
+   "svg": "<svg viewBox=\"40 120 960 820\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs>\n  <rect x=\"90\" y=\"300\" width=\"320\" height=\"500\" rx=\"20\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"5\"/>\n  <rect id=\"wat\" x=\"98\" y=\"640\" width=\"304\" height=\"152\" rx=\"14\" fill=\"#C9D4F0\"/><g id=\"n0\"><circle cx=\"140\" cy=\"730\" r=\"20\" fill=\"#E6B94F\" stroke=\"#9A7420\" stroke-width=\"3\"/><text x=\"140\" y=\"738\" text-anchor=\"middle\" style=\"font-size:20px;font-weight:700;fill:#6E5212\">Na</text></g><g id=\"n1\"><circle cx=\"210\" cy=\"730\" r=\"20\" fill=\"#E6B94F\" stroke=\"#9A7420\" stroke-width=\"3\"/><text x=\"210\" y=\"738\" text-anchor=\"middle\" style=\"font-size:20px;font-weight:700;fill:#6E5212\">Na</text></g><g id=\"n2\"><circle cx=\"280\" cy=\"730\" r=\"20\" fill=\"#E6B94F\" stroke=\"#9A7420\" stroke-width=\"3\"/><text x=\"280\" y=\"738\" text-anchor=\"middle\" style=\"font-size:20px;font-weight:700;fill:#6E5212\">Na</text></g><g id=\"n3\"><circle cx=\"350\" cy=\"730\" r=\"20\" fill=\"#E6B94F\" stroke=\"#9A7420\" stroke-width=\"3\"/><text x=\"350\" y=\"738\" text-anchor=\"middle\" style=\"font-size:20px;font-weight:700;fill:#6E5212\">Na</text></g><g id=\"n4\"><circle cx=\"140\" cy=\"670\" r=\"20\" fill=\"#E6B94F\" stroke=\"#9A7420\" stroke-width=\"3\"/><text x=\"140\" y=\"678\" text-anchor=\"middle\" style=\"font-size:20px;font-weight:700;fill:#6E5212\">Na</text></g><g id=\"n5\"><circle cx=\"210\" cy=\"670\" r=\"20\" fill=\"#E6B94F\" stroke=\"#9A7420\" stroke-width=\"3\"/><text x=\"210\" y=\"678\" text-anchor=\"middle\" style=\"font-size:20px;font-weight:700;fill:#6E5212\">Na</text></g><g id=\"n6\"><circle cx=\"280\" cy=\"670\" r=\"20\" fill=\"#E6B94F\" stroke=\"#9A7420\" stroke-width=\"3\"/><text x=\"280\" y=\"678\" text-anchor=\"middle\" style=\"font-size:20px;font-weight:700;fill:#6E5212\">Na</text></g><g id=\"n7\"><circle cx=\"350\" cy=\"670\" r=\"20\" fill=\"#E6B94F\" stroke=\"#9A7420\" stroke-width=\"3\"/><text x=\"350\" y=\"678\" text-anchor=\"middle\" style=\"font-size:20px;font-weight:700;fill:#6E5212\">Na</text></g>\n  <g id=\"b-adh\"><rect x=\"110\" y=\"200\" width=\"290\" height=\"46\" rx=\"23\" fill=\"#8E5C80\"/><text x=\"255.0\" y=\"232\" text-anchor=\"middle\" style=\"fill:#FBF9F4;font-size:26px;font-weight:600\">ADH keeps acting</text></g>\n  <rect x=\"520\" y=\"330\" width=\"80\" height=\"330\" rx=\"10\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"3\"/><rect id=\"g1f\" x=\"526\" y=\"463\" width=\"68\" height=\"191\" rx=\"6\" fill=\"#E6B94F\"/><text class=\"s\" x=\"560.0\" y=\"694\" text-anchor=\"middle\">Na⁺</text><rect x=\"660\" y=\"330\" width=\"80\" height=\"330\" rx=\"10\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"3\"/><rect id=\"g2f\" x=\"666\" y=\"495\" width=\"68\" height=\"159\" rx=\"6\" fill=\"#8E5C80\"/><text class=\"s\" x=\"700.0\" y=\"694\" text-anchor=\"middle\">K⁺</text><rect x=\"800\" y=\"330\" width=\"80\" height=\"330\" rx=\"10\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"3\"/><rect id=\"g3f\" x=\"806\" y=\"559\" width=\"68\" height=\"95\" rx=\"6\" fill=\"#C3952E\"/><text class=\"s\" x=\"840.0\" y=\"694\" text-anchor=\"middle\">urine osm</text>\n  <path id=\"line\" d=\"M510 479 L610 479\" stroke=\"#C0392B\" stroke-width=\"4\" stroke-dasharray=\"8 6\"/>\n  <g id=\"l-w\"><text class=\"hl\" x=\"90\" y=\"880\" text-anchor=\"start\">water is kept: the serum is diluted</text></g>\n  <g id=\"l-n\"><text class=\"bad\" x=\"500\" y=\"280\" text-anchor=\"start\">Na⁺ below 135</text></g>\n  <g id=\"l-k\"><text class=\"good\" x=\"640\" y=\"780\" text-anchor=\"start\">K⁺: unchanged</text></g>\n  <g id=\"l-u\"><text class=\"hl\" x=\"760\" y=\"280\" text-anchor=\"start\">urine > 100</text></g>\n</svg>\n",
+   "hidden": [
+    "#b-adh",
+    "#line",
+    "#l-w",
+    "#l-n",
+    "#l-k",
+    "#l-u"
+   ],
+   "steps": [
+    {
+     "cue": "a",
+     "do": "show",
+     "target": "#b-adh",
+     "pop": true,
+     "note": "Continued ADH secretion or action."
+    },
+    {
+     "cue": "w",
+     "do": "to",
+     "target": "#wat",
+     "dur": 2.0,
+     "note": "Water retention: dilutional hyponatraemia.",
+     "to": {
+      "attr": {
+       "y": 340,
+       "height": 452
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#n0",
+     "at": 0.6,
+     "dur": 1.6,
+     "to": {
+      "x": 0,
+      "y": -330
+     }
+    },
+    {
+     "do": "to",
+     "target": "#n1",
+     "at": 0.6,
+     "dur": 1.6,
+     "to": {
+      "x": 5,
+      "y": -240
+     }
+    },
+    {
+     "do": "to",
+     "target": "#n2",
+     "at": 0.6,
+     "dur": 1.6,
+     "to": {
+      "x": 10,
+      "y": -330
+     }
+    },
+    {
+     "do": "to",
+     "target": "#n3",
+     "at": 0.6,
+     "dur": 1.6,
+     "to": {
+      "x": 15,
+      "y": -240
+     }
+    },
+    {
+     "do": "to",
+     "target": "#n4",
+     "at": 0.6,
+     "dur": 1.6,
+     "to": {
+      "x": 0,
+      "y": -50
+     }
+    },
+    {
+     "do": "to",
+     "target": "#n5",
+     "at": 0.6,
+     "dur": 1.6,
+     "to": {
+      "x": 5,
+      "y": 40
+     }
+    },
+    {
+     "do": "to",
+     "target": "#n6",
+     "at": 0.6,
+     "dur": 1.6,
+     "to": {
+      "x": 10,
+      "y": -50
+     }
+    },
+    {
+     "do": "to",
+     "target": "#n7",
+     "at": 0.6,
+     "dur": 1.6,
+     "to": {
+      "x": 15,
+      "y": 40
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-w",
+     "at": 0.6
+    },
+    {
+     "cue": "n",
+     "do": "to",
+     "target": "#g1f",
+     "dur": 1.2,
+     "note": "Serum sodium below 135 mmol/L, osmolality below 280.",
+     "to": {
+      "attr": {
+       "y": 559,
+       "height": 95
+      }
+     }
+    },
+    {
+     "do": "show",
+     "target": "#line",
+     "at": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#l-n",
+     "at": 0.6
+    },
+    {
+     "cue": "u",
+     "do": "to",
+     "target": "#g3f",
+     "dur": 1.2,
+     "note": "Inappropriately concentrated urine, above 100 mOsm/kg.",
+     "to": {
+      "attr": {
+       "y": 416,
+       "height": 238
+      }
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-u",
+     "at": 0.6
+    },
+    {
+     "cue": "k",
+     "do": "pulse",
+     "target": "#g2f",
+     "times": 2,
+     "scale": 1.02,
+     "note": "Potassium generally remains unchanged."
+    },
+    {
+     "do": "show",
+     "target": "#l-k",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "Why not the others? {a}Sodium is low, not high. {b}Bicarbonate stays normal. {d}The anion gap falls, because sodium and chloride are diluted together. {e}And the urine is concentrated.",
+   "items": [
+    {
+     "cue": "a",
+     "option": "A · Na > 135",
+     "why": "it is **below** 135"
+    },
+    {
+     "cue": "b",
+     "option": "B · low bicarbonate",
+     "why": "**normal**"
+    },
+    {
+     "cue": "d",
+     "option": "D · high anion gap",
+     "why": "**reduced**"
+    },
+    {
+     "cue": "e",
+     "option": "E · urine < 100",
+     "why": "**above** 100"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Dilute blood, concentrated urine. {answer}Serum potassium concentration remains unchanged.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "SIADH: **low Na⁺,** K⁺ unchanged"
+    }
+   ],
+   "answer": "C · **Potassium unchanged**"
+  }
+ ],
+ "look": "plate"
+}

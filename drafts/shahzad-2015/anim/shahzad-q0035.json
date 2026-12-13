@@ -1,0 +1,182 @@
+{
+ "id": "shahzad-q0035",
+ "topic": "Mitral valve",
+ "source": "Shahzad · Q35",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which statement about the mitral valve is correct?",
+   "text": "Which statement about the **mitral valve** is correct?"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}E. {state}The straight border of the annulus is posterior to the aortic valve.",
+   "options": [
+    "The mitral valve lies obliquely anterior to the aortic valve",
+    "Left atrial myocardium extends over the anterior leaflet",
+    "The mitral annulus is a continuous ring",
+    "The mitral annulus is a fibromuscular ring",
+    "The straight border of the annulus is posterior to the aortic valve"
+   ],
+   "correct": 4,
+   "statement": "The **straight border** of the D lies **behind the aortic valve.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "A D behind the aorta",
+   "say": "{a}Seen from above, the aortic valve is in front. {m}The mitral valve lies obliquely behind it. Its annulus is a fibrous ring, not continuous, and shaped like a D, not a circle. {s}The straight border of the D lies behind the aortic valve: the anterior leaflet hangs from the aortic root. {l}Left atrial muscle reaches over the posterior leaflet only. {d}When the annulus dilates, the leaflets no longer meet, and the valve leaks.",
+   "svg": "<svg viewBox=\"60 100 840 840\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs>\n  <g id=\"ao\"><g id=\"rtrc\"><path d=\"M424 192 C364 142 274 152 214 222\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"24\"/><path class=\"body\" d=\"M424 192 C364 142 274 152 214 222\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"20\"/><path d=\"M424 192 C364 142 274 152 214 222\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"6.0\" transform=\"translate(-2.8 -3.2)\"/></g><g id=\"rtlc\"><path d=\"M591 391 C661 381 721 401 771 461\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"24\"/><path class=\"body\" d=\"M591 391 C661 381 721 401 771 461\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"20\"/><path d=\"M591 391 C661 381 721 401 771 461\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"6.0\" transform=\"translate(-2.8 -3.2)\"/></g><g id=\"rt\"><path d=\"M341 277 A111 111 0 0 1 559 277 A111 111 0 0 1 450 466 A111 111 0 0 1 341 277 Z\" fill=\"#F1E6CB\" stroke=\"#8C2B21\" stroke-width=\"31\" stroke-linejoin=\"round\"/><path d=\"M341 277 A111 111 0 0 1 559 277 A111 111 0 0 1 450 466 A111 111 0 0 1 341 277 Z\" fill=\"#F1E6CB\" stroke=\"#D9584A\" stroke-width=\"24\" stroke-linejoin=\"round\"/><path d=\"M341 277 A111 111 0 0 1 559 277 A111 111 0 0 1 450 466 A111 111 0 0 1 341 277 Z\" fill=\"#F1E6CB\" stroke=\"#F08A7B\" stroke-width=\"6.7\" stroke-linejoin=\"round\" transform=\"translate(-3.8 -2.4)\"/></g><g id=\"rtc\"><path d=\"M450 340 Q391 322 346 280 M450 340 Q495 298 554 280 M450 340 Q464 400 450 460 \" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M450 340 Q391 322 346 280 M450 340 Q495 298 554 280 M450 340 Q464 400 450 460 \" fill=\"none\" stroke=\"#C9B67E\" stroke-width=\"2\"/><circle cx=\"450\" cy=\"340\" r=\"9\" fill=\"#C9B67E\" stroke=\"#8C7A46\" stroke-width=\"3\"/></g><ellipse cx=\"428\" cy=\"213\" rx=\"15\" ry=\"11\" transform=\"rotate(-10 428 213)\" fill=\"#6E1D16\" stroke=\"#8C2B21\" stroke-width=\"3\"/><ellipse cx=\"571\" cy=\"384\" rx=\"15\" ry=\"11\" transform=\"rotate(110 571 384)\" fill=\"#6E1D16\" stroke=\"#8C2B21\" stroke-width=\"3\"/></g>\n  <path id=\"mv\" d=\"M290 560 L610 560 C660 680 580 800 450 800 C320 800 240 680 290 560 Z\" fill=\"#EDE1C6\" stroke=\"#A8935F\" stroke-width=\"8\"/>\n  <path id=\"coap\" d=\"M330 640 C400 690 500 690 570 640\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n  <path id=\"str\" d=\"M290 560 L610 560\" stroke=\"#C0392B\" stroke-width=\"14\" stroke-linecap=\"round\"/>\n  <path id=\"la\" d=\"M300 600 C270 700 340 790 450 790 C560 790 630 700 600 600\" fill=\"none\" stroke=\"#C97868\" stroke-width=\"16\" stroke-dasharray=\"2 18\" stroke-linecap=\"round\"/>\n  <ellipse id=\"gap\" cx=\"450\" cy=\"690\" rx=\"70\" ry=\"20\" fill=\"#C0392B\" opacity=\".75\"/>\n  <g id=\"l-a\"><text x=\"640\" y=\"220\" text-anchor=\"start\">aortic valve:</text><text x=\"640\" y=\"254\" text-anchor=\"start\">in front</text></g>\n  <g id=\"l-m\"><text x=\"640\" y=\"760\" text-anchor=\"start\">mitral valve:</text><text x=\"640\" y=\"794\" text-anchor=\"start\">behind, D-shaped</text></g>\n  <g id=\"l-s\"><path class=\"lead\" d=\"M630 512 L600 560\"/><circle class=\"dot\" cx=\"600\" cy=\"560\" r=\"6\"/><text class=\"good\" x=\"640\" y=\"520\" text-anchor=\"start\">the straight border</text><text class=\"good\" x=\"640\" y=\"556\" text-anchor=\"start\">lies behind the</text><text class=\"good\" x=\"640\" y=\"592\" text-anchor=\"start\">aortic valve</text></g>\n  <g id=\"l-l\"><text class=\"hl\" x=\"80\" y=\"880\" text-anchor=\"start\">atrial muscle reaches the posterior leaflet</text></g>\n  <g id=\"l-d\"><text class=\"bad\" x=\"80\" y=\"880\" text-anchor=\"start\">a dilated annulus: the leaflets fail to meet</text></g>\n</svg>\n",
+   "hidden": [
+    "#ao",
+    "#mv",
+    "#coap",
+    "#str",
+    "#la",
+    "#gap",
+    "#l-a",
+    "#l-m",
+    "#l-s",
+    "#l-l",
+    "#l-d"
+   ],
+   "steps": [
+    {
+     "cue": "a",
+     "do": "show",
+     "target": "#ao",
+     "dur": 0.6,
+     "note": "Viewed from the atrium: the aortic valve lies anteriorly."
+    },
+    {
+     "do": "show",
+     "target": "#l-a",
+     "at": 0.4
+    },
+    {
+     "cue": "m",
+     "do": "show",
+     "target": "#mv",
+     "dur": 0.8,
+     "note": "The mitral annulus: fibrous, discontinuous, D-shaped."
+    },
+    {
+     "do": "show",
+     "target": "#coap",
+     "at": 0.6
+    },
+    {
+     "do": "show",
+     "target": "#l-m",
+     "at": 0.6
+    },
+    {
+     "cue": "s",
+     "do": "show",
+     "target": "#str",
+     "dur": 0.5,
+     "note": "The straight border of the D is posterior to the aortic valve."
+    },
+    {
+     "do": "pulse",
+     "target": "#str",
+     "at": 0.6,
+     "times": 2,
+     "scale": 1.02
+    },
+    {
+     "do": "show",
+     "target": "#l-s",
+     "at": 0.4
+    },
+    {
+     "cue": "l",
+     "do": "show",
+     "target": "#la",
+     "dur": 0.8,
+     "note": "Left atrial myocardium extends over the posterior leaflet."
+    },
+    {
+     "do": "show",
+     "target": "#l-l",
+     "at": 0.4
+    },
+    {
+     "cue": "d",
+     "do": "to",
+     "target": "#mv",
+     "dur": 1.6,
+     "ease": "power2.inOut",
+     "note": "Annular dilatation: poor apposition, mitral regurgitation.",
+     "to": {
+      "attr": {
+       "d": "M250 560 L650 560 C710 700 610 850 450 850 C290 850 190 700 250 560 Z"
+      }
+     }
+    },
+    {
+     "do": "hide",
+     "target": "#la, #coap",
+     "dur": 0.4
+    },
+    {
+     "do": "show",
+     "target": "#gap",
+     "at": 1.4,
+     "pop": true
+    },
+    {
+     "do": "hide",
+     "target": "#l-l",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#l-d",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "Why not the others? {a}The mitral valve is behind the aortic valve. {b}Atrial muscle covers the posterior leaflet. {c}The annulus is not a continuous ring. {d}And it is fibrous, not fibromuscular.",
+   "items": [
+    {
+     "cue": "a",
+     "option": "A · anterior to the aorta",
+     "why": "it is **behind**"
+    },
+    {
+     "cue": "b",
+     "option": "B · over the anterior leaflet",
+     "why": "the **posterior** one"
+    },
+    {
+     "cue": "c",
+     "option": "C · continuous ring",
+     "why": "**discontinuous,** a D"
+    },
+    {
+     "cue": "d",
+     "option": "D · fibromuscular",
+     "why": "**fibrous**"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}A D-shaped valve, its flat side against the aorta. {answer}The straight border of the annulus is posterior to the aortic valve.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Mitral annulus: a **D,** behind the aorta"
+    }
+   ],
+   "answer": "E · **Straight border behind the aortic valve**"
+  }
+ ],
+ "look": "plate"
+}

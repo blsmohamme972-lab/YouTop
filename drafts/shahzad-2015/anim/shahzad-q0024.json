@@ -1,0 +1,190 @@
+{
+ "id": "shahzad-q0024",
+ "topic": "Cardiac physiology",
+ "source": "Shahzad · Q24",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. In the left ventricular pressure-volume loop, point A corresponds to which part of the cycle?",
+   "text": "In the LV **pressure-volume loop,** point **A** corresponds to"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}A. {state}The end-diastolic point.",
+   "options": [
+    "End-diastolic point",
+    "Ejection",
+    "End-systolic point",
+    "Ventricular filling",
+    "Diastolic filling phase"
+   ],
+   "correct": 0,
+   "statement": "Point A: the **end-diastolic** point."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Once round the loop",
+   "say": "{a}Point A: filling is complete, the ventricle is at its largest, and the mitral valve closes. This is end-diastole. {ab}From A to B the ventricle contracts with both valves shut, so pressure rises and volume stays the same. {b}At B the aortic valve opens, and the ventricle ejects, from B to C. {c}At C the aortic valve closes: end-systole. {cd}Pressure falls at constant volume, {da}until the mitral valve opens at D and the ventricle fills back to A. {s}The width of the loop is the stroke volume.",
+   "svg": "<svg viewBox=\"120 160 860 800\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><g id=\"ax\"><path d=\"M260 200 L260 880 L900 880\" fill=\"none\" stroke=\"#8F8A80\" stroke-width=\"4\" stroke-linecap=\"round\"/><text class=\"s\" x=\"580.0\" y=\"924\" text-anchor=\"middle\">volume</text><text class=\"s\" x=\"238\" y=\"540.0\" text-anchor=\"middle\" transform=\"rotate(-90 238 540.0)\">pressure</text></g><path id=\"ab\" d=\"M700 760 L700 420\" fill=\"none\" stroke=\"#C0392B\" stroke-width=\"9\" stroke-linecap=\"round\"/><path id=\"bc\" d=\"M700 420 C640 300 470 290 380 340\" fill=\"none\" stroke=\"#C0392B\" stroke-width=\"9\" stroke-linecap=\"round\"/><path id=\"cd\" d=\"M380 340 L380 790\" fill=\"none\" stroke=\"#5B6EBA\" stroke-width=\"9\" stroke-linecap=\"round\"/><path id=\"da\" d=\"M380 790 C500 806 620 800 700 760\" fill=\"none\" stroke=\"#5B6EBA\" stroke-width=\"9\" stroke-linecap=\"round\"/>\n  <g id=\"pa\"><circle cx=\"700\" cy=\"760\" r=\"15\" fill=\"#25282D\"/><text x=\"656\" y=\"746\" style=\"font-size:40px;font-weight:700;fill:#25282D\" text-anchor=\"middle\">A</text></g><g id=\"pb\"><circle cx=\"700\" cy=\"420\" r=\"15\" fill=\"#25282D\"/><text x=\"656\" y=\"478\" style=\"font-size:40px;font-weight:700;fill:#25282D\" text-anchor=\"middle\">B</text></g><g id=\"pc\"><circle cx=\"380\" cy=\"340\" r=\"15\" fill=\"#25282D\"/><text x=\"424\" y=\"398\" style=\"font-size:40px;font-weight:700;fill:#25282D\" text-anchor=\"middle\">C</text></g><g id=\"pd\"><circle cx=\"380\" cy=\"790\" r=\"15\" fill=\"#25282D\"/><text x=\"424\" y=\"776\" style=\"font-size:40px;font-weight:700;fill:#25282D\" text-anchor=\"middle\">D</text></g>\n  <path id=\"loop\" d=\"M700 760 L700 420 C640 300 470 290 380 340 L380 790 C500 806 620 800 700 760\" fill=\"none\" stroke=\"none\"/>\n  <g id=\"sv\"><path d=\"M380 236 L700 236 M380 222 L380 250 M700 222 L700 250\" stroke=\"#2F7D5B\" stroke-width=\"5\" fill=\"none\"/><text class=\"good\" x=\"540\" y=\"214\" text-anchor=\"middle\">stroke volume</text></g>\n  <g id=\"l-a\"><text class=\"hl\" x=\"730\" y=\"830\" text-anchor=\"start\">end of filling:</text><text class=\"hl\" x=\"730\" y=\"864\" text-anchor=\"start\">mitral valve closes</text></g>\n  <g id=\"l-ab\"><text x=\"730\" y=\"590\" text-anchor=\"start\">isovolumic</text><text x=\"730\" y=\"624\" text-anchor=\"start\">contraction</text></g>\n  <g id=\"l-b\"><text x=\"730\" y=\"420\" text-anchor=\"start\">aortic valve</text><text x=\"730\" y=\"454\" text-anchor=\"start\">opens</text></g>\n  <g id=\"l-c\"><text x=\"140\" y=\"300\" text-anchor=\"start\">aortic valve</text><text x=\"140\" y=\"334\" text-anchor=\"start\">closes</text></g>\n  <g id=\"l-cd\"><text x=\"410\" y=\"560\" text-anchor=\"start\">isovolumic</text><text x=\"410\" y=\"594\" text-anchor=\"start\">relaxation</text></g>\n  <g id=\"l-da\"><text x=\"430\" y=\"860\" text-anchor=\"start\">filling</text></g>\n</svg>\n",
+   "hidden": [
+    "#ab",
+    "#bc",
+    "#cd",
+    "#da",
+    "#pa",
+    "#pb",
+    "#pc",
+    "#pd",
+    "#sv",
+    "#l-a",
+    "#l-ab",
+    "#l-b",
+    "#l-c",
+    "#l-cd",
+    "#l-da"
+   ],
+   "steps": [
+    {
+     "cue": "a",
+     "do": "show",
+     "target": "#pa",
+     "pop": true,
+     "note": "A: end-diastole. The mitral valve closes."
+    },
+    {
+     "do": "show",
+     "target": "#l-a",
+     "at": 0.3
+    },
+    {
+     "cue": "ab",
+     "do": "draw",
+     "target": "#ab",
+     "dur": 1.4,
+     "note": "A to B: isovolumic contraction."
+    },
+    {
+     "do": "show",
+     "target": "#l-ab",
+     "at": 0.4
+    },
+    {
+     "cue": "b",
+     "do": "show",
+     "target": "#pb",
+     "pop": true,
+     "note": "B: the aortic valve opens; ejection, B to C."
+    },
+    {
+     "do": "show",
+     "target": "#l-b",
+     "at": 0.3
+    },
+    {
+     "do": "draw",
+     "target": "#bc",
+     "at": 0.8,
+     "dur": 1.6
+    },
+    {
+     "cue": "c",
+     "do": "show",
+     "target": "#pc",
+     "pop": true,
+     "note": "C: end-systole. The aortic valve closes."
+    },
+    {
+     "do": "show",
+     "target": "#l-c",
+     "at": 0.3
+    },
+    {
+     "cue": "cd",
+     "do": "draw",
+     "target": "#cd",
+     "dur": 1.4,
+     "note": "C to D: isovolumic relaxation."
+    },
+    {
+     "do": "show",
+     "target": "#l-cd",
+     "at": 0.4
+    },
+    {
+     "cue": "da",
+     "do": "show",
+     "target": "#pd",
+     "pop": true,
+     "note": "D: the mitral valve opens; filling, D to A."
+    },
+    {
+     "do": "draw",
+     "target": "#da",
+     "at": 0.4,
+     "dur": 1.6
+    },
+    {
+     "do": "show",
+     "target": "#l-da",
+     "at": 0.8
+    },
+    {
+     "cue": "s",
+     "do": "show",
+     "target": "#sv",
+     "dur": 0.6,
+     "note": "Width of the loop = stroke volume. The loop runs anticlockwise."
+    },
+    {
+     "do": "flow",
+     "path": "#loop",
+     "at": 0.6,
+     "count": 1,
+     "dur": 4.0,
+     "color": "#25282D",
+     "r": 12
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "say": "{a}A, end-diastole: the mitral valve closes. {b}B: the aortic valve opens. {c}C, end-systole: the aortic valve closes. {d}D: the mitral valve opens.",
+   "title": "The four corners",
+   "items": [
+    {
+     "cue": "a",
+     "text": "**A** · end-diastole: mitral closes",
+     "tone": "good"
+    },
+    {
+     "cue": "b",
+     "text": "**B** · aortic opens"
+    },
+    {
+     "cue": "c",
+     "text": "**C** · end-systole: aortic closes"
+    },
+    {
+     "cue": "d",
+     "text": "**D** · mitral opens"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Each corner is a valve opening or closing. {answer}Point A is the end-diastolic point.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Corners = **valves;** width = **stroke volume**"
+    }
+   ],
+   "answer": "A · **End-diastolic point**"
+  }
+ ],
+ "look": "plate"
+}

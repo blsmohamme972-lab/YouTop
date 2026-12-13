@@ -1,0 +1,121 @@
+{
+ "id": "shahzad-q0066",
+ "topic": "Myocardial protection",
+ "source": "Shahzad · Q66",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which leads to the greatest reduction in myocardial oxygen demand?",
+   "text": "Which gives the **greatest fall in myocardial O₂ demand?**"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}C. {state}Hyperkalaemic cardiac arrest.",
+   "options": [
+    "Empty beating heart",
+    "Fibrillating heart",
+    "Hyperkalaemic cardiac arrest",
+    "Hypothermic arrest",
+    "Normothermic arrest"
+   ],
+   "correct": 2,
+   "statement": "**Potassium arrest** needs the least oxygen."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "How much oxygen each heart needs",
+   "say": "{a}An empty beating heart still needs a lot of oxygen, {b}and a fibrillating heart about as much. {c}Stopping the heart lowers the need, {d}and cooling lowers it further. {k}But the least of all is the heart arrested with potassium: this is why cardioplegia is used.",
+   "svg": "<svg viewBox=\"40 120 920 760\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs>\n  <text class=\"s\" x=\"400\" y=\"170\">myocardial oxygen demand</text><text class=\"s\" x=\"380\" y=\"250\" text-anchor=\"end\">empty, beating</text><rect id=\"r0\" x=\"400\" y=\"208\" width=\"520\" height=\"64\" rx=\"12\" fill=\"#C97868\"/><text class=\"s\" x=\"380\" y=\"360\" text-anchor=\"end\">fibrillating</text><rect id=\"r1\" x=\"400\" y=\"318\" width=\"447\" height=\"64\" rx=\"12\" fill=\"#C97868\"/><text class=\"s\" x=\"380\" y=\"470\" text-anchor=\"end\">arrested, warm</text><rect id=\"r2\" x=\"400\" y=\"428\" width=\"270\" height=\"64\" rx=\"12\" fill=\"#C97868\"/><text class=\"s\" x=\"380\" y=\"580\" text-anchor=\"end\">arrested, cold</text><rect id=\"r3\" x=\"400\" y=\"538\" width=\"177\" height=\"64\" rx=\"12\" fill=\"#C97868\"/><text class=\"s\" x=\"380\" y=\"690\" text-anchor=\"end\">potassium arrest</text><rect id=\"r4\" x=\"400\" y=\"648\" width=\"83\" height=\"64\" rx=\"12\" fill=\"#2F7D5B\"/>\n  <g id=\"l-k\"><text class=\"good\" x=\"400\" y=\"830\" text-anchor=\"start\">the least: arrested with potassium</text></g>\n</svg>\n",
+   "hidden": [
+    "#r0",
+    "#r1",
+    "#r2",
+    "#r3",
+    "#r4",
+    "#l-k"
+   ],
+   "steps": [
+    {
+     "cue": "a",
+     "do": "show",
+     "target": "#r0",
+     "dur": 0.8,
+     "note": "The empty beating heart: high demand."
+    },
+    {
+     "cue": "b",
+     "do": "show",
+     "target": "#r1",
+     "dur": 0.8,
+     "note": "Ventricular fibrillation: also high."
+    },
+    {
+     "cue": "c",
+     "do": "show",
+     "target": "#r2",
+     "dur": 0.8,
+     "note": "Arrest lowers demand."
+    },
+    {
+     "cue": "d",
+     "do": "show",
+     "target": "#r3",
+     "dur": 0.8,
+     "note": "Hypothermia lowers it further."
+    },
+    {
+     "cue": "k",
+     "do": "show",
+     "target": "#r4",
+     "dur": 0.8,
+     "note": "Hyperkalaemic (cardioplegic) arrest: the lowest demand."
+    },
+    {
+     "do": "pulse",
+     "target": "#r4",
+     "at": 0.8,
+     "times": 2,
+     "scale": 1.03
+    },
+    {
+     "do": "show",
+     "target": "#l-k",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "say": "{a}The inner layer of the left ventricle, the subendocardium, is fed only in diastole. {b}So it is the first to suffer if the heart is short of oxygen during the operation, and function is depressed afterwards.",
+   "title": "The weak layer",
+   "items": [
+    {
+     "cue": "a",
+     "text": "LV **subendocardium:** fed only in diastole"
+    },
+    {
+     "cue": "b",
+     "text": "Too little O₂: subendocardial **injury**",
+     "tone": "bad",
+     "icon": "alert"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Stop it with potassium, and it barely needs oxygen. {answer}Hyperkalaemic cardiac arrest gives the greatest reduction.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Cardioplegia = **least demand**"
+    }
+   ],
+   "answer": "C · **Hyperkalaemic arrest**"
+  }
+ ],
+ "look": "plate"
+}

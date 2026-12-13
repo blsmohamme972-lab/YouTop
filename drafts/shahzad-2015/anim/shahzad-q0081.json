@@ -1,0 +1,134 @@
+{
+ "id": "shahzad-q0081",
+ "topic": "Phrenic nerve injury after PDA ligation",
+ "source": "Shahzad · Q81",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. A three-year-old boy has a patent ductus ligated. He is extubated, but his chest X-ray shows a raised left hemidiaphragm. What is the best treatment?",
+   "text": "After **PDA ligation,** an **extubated** child with a **raised left hemidiaphragm.** Best treatment?"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}D. {state}Observation.",
+   "options": [
+    "Diaphragmatic plication",
+    "Intubation",
+    "Phrenic nerve stimulator",
+    "Observation",
+    "Phrenic nerve grafting"
+   ],
+   "correct": 3,
+   "statement": "He breathes on his own: **observe.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "A nerve beside the duct",
+   "say": "{d}The left phrenic nerve runs down close to the ductus. Ligating the duct can injure it, though rarely. {p}The paralysed left diaphragm then rises, and the X-ray shows it. {f}Fluoroscopy can confirm it if there is doubt.",
+   "svg": "<svg viewBox=\"-190 40 1120 940\" xmlns=\"http://www.w3.org/2000/svg\">\n  <path d=\"M120 120 C60 300 50 560 70 900 L880 900 C900 560 890 300 830 120 C700 80 250 80 120 120 Z\" fill=\"#2A2E35\"/>\n  <g id=\"rl\"><defs><radialGradient id=\"s3k1\" cx=\"0.3\" cy=\"0.2\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#F8F0DC\"/><stop offset=\".5\" stop-color=\"#EDE1C6\"/><stop offset=\"1\" stop-color=\"#D5C49B\"/></radialGradient></defs><path class=\"body\" d=\"M150 200 C120 360 110 560 150 740 C260 700 360 720 430 760 L430 220 C350 170 230 160 150 200 Z\" fill=\"url(#s3k1)\" stroke=\"#A8935F\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/></g>\n  <g id=\"ll\"><defs><radialGradient id=\"s3k2\" cx=\"0.3\" cy=\"0.2\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#F8F0DC\"/><stop offset=\".5\" stop-color=\"#EDE1C6\"/><stop offset=\"1\" stop-color=\"#D5C49B\"/></radialGradient></defs><path class=\"body\" d=\"M520 220 C600 170 720 160 800 200 C830 360 840 560 800 740 C700 700 600 700 520 760 Z\" fill=\"url(#s3k2)\" stroke=\"#A8935F\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/></g>\n  <path d=\"M80 770 C160 690 260 680 340 700 C380 710 410 735 430 760 L430 900 L80 900 Z\" fill=\"#6B6F76\" stroke=\"#E8DDC6\" stroke-width=\"8\"/>\n  <path id=\"dia\" d=\"M520 760 C600 690 700 670 790 700 C830 714 850 740 860 770 L860 900 L520 900 Z\" fill=\"#6B6F76\" stroke=\"#E8DDC6\" stroke-width=\"8\"/><text class=\"mono\" x=\"650\" y=\"860\" style=\"fill:#E8DDC6\">LEFT DOME</text>\n  <path d=\"M430 220 C460 200 500 200 520 220 L520 900 L430 900 Z\" fill=\"#C4867A\"/>\n  <path id=\"phr\" d=\"M560 150 C560 300 560 420 580 520 C600 600 630 650 660 690\" fill=\"none\" stroke=\"#E0B83A\" stroke-width=\"7\"/>\n  <g id=\"duct\"><circle cx=\"560\" cy=\"260\" r=\"26\" fill=\"none\" stroke=\"#E8472A\" stroke-width=\"6\"/><path d=\"M536 254 L584 268\" stroke=\"#4E545B\" stroke-width=\"8\" stroke-linecap=\"round\"/></g>\n  <g id=\"hurt\"><path d=\"M540 300 L580 330 M580 300 L540 330\" stroke=\"#E8472A\" stroke-width=\"8\" stroke-linecap=\"round\"/></g>\n  <g id=\"l-d\"><path class=\"lead\" d=\"M60 200 L560 260\"/><circle class=\"dot\" cx=\"560\" cy=\"260\" r=\"6\"/><text x=\"-170\" y=\"130\" text-anchor=\"start\">The duct is tied,</text><text x=\"-170\" y=\"166\" text-anchor=\"start\">beside the phrenic</text><text x=\"-170\" y=\"202\" text-anchor=\"start\">nerve</text></g>\n  <g id=\"l-p\"><text class=\"bad\" x=\"-170\" y=\"130\" text-anchor=\"start\">The nerve is</text><text class=\"bad\" x=\"-170\" y=\"166\" text-anchor=\"start\">injured: the left</text><text class=\"bad\" x=\"-170\" y=\"202\" text-anchor=\"start\">diaphragm rises</text></g>\n  <g id=\"l-f\"><text class=\"s\" x=\"-170\" y=\"950\" text-anchor=\"start\">fluoroscopy confirms it if in doubt</text></g>\n</svg>\n",
+   "hidden": [
+    "#duct",
+    "#hurt",
+    "#l-d",
+    "#l-p",
+    "#l-f"
+   ],
+   "steps": [
+    {
+     "cue": "d",
+     "do": "show",
+     "target": "#duct",
+     "pop": true,
+     "note": "PDA ligation near the left phrenic nerve."
+    },
+    {
+     "do": "pulse",
+     "target": "#phr",
+     "at": 0.4,
+     "times": 2
+    },
+    {
+     "do": "show",
+     "target": "#l-d",
+     "at": 0.3
+    },
+    {
+     "cue": "p",
+     "do": "show",
+     "target": "#hurt",
+     "pop": true,
+     "note": "Phrenic nerve injury: a rare complication."
+    },
+    {
+     "do": "to",
+     "target": "#dia",
+     "at": 0.4,
+     "dur": 1.6,
+     "note": "Elevated left hemidiaphragm on the chest X-ray.",
+     "to": {
+      "attr": {
+       "d": "M520 760 C590 560 690 500 780 530 C830 550 850 660 860 770 L860 900 L520 900 Z"
+      }
+     }
+    },
+    {
+     "do": "hide",
+     "target": "#l-d",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#l-p",
+     "at": 0.3
+    },
+    {
+     "cue": "f",
+     "do": "show",
+     "target": "#l-f",
+     "note": "Fluoroscopy (sniff test) confirms paradoxical movement."
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "say": "{a}If the child is already extubated and breathing, support is all that is needed: watch and wait. {b}If the child is still on the ventilator and cannot be weaned, the diaphragm may need plication.",
+   "title": "It depends on the breathing",
+   "sides": [
+    {
+     "cue": "a",
+     "title": "Extubated",
+     "tone": "good",
+     "lines": [
+      "**observation**",
+      "supportive care"
+     ]
+    },
+    {
+     "cue": "b",
+     "title": "Still intubated",
+     "tone": "bad",
+     "lines": [
+      "cannot wean",
+      "**plication** may help"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}A raised hemidiaphragm in a child who breathes on his own. {answer}Observation is the best treatment.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Phrenic palsy, extubated: **observe**"
+    }
+   ],
+   "answer": "D · **Observation**"
+  }
+ ],
+ "look": "plate"
+}

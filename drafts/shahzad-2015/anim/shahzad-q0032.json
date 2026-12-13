@@ -1,0 +1,189 @@
+{
+ "id": "shahzad-q0032",
+ "topic": "Antiarrhythmic drugs",
+ "source": "Shahzad · Q32",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which phase of the cardiac action potential is affected by class one antiarrhythmic drugs?",
+   "text": "Which phase of the cardiac action potential do **class I** drugs affect?"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}A. {state}Phase zero.",
+   "options": [
+    "Phase 0",
+    "Phase 1",
+    "Phase 2",
+    "Phase 3",
+    "Phase 4"
+   ],
+   "correct": 0,
+   "statement": "Class I acts on **phase 0,** the upstroke."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "The upstroke",
+   "say": "{p}This is the action potential of a ventricular cell, in five phases: zero to four. {z}Phase zero is the rapid upstroke, when fast sodium channels open and sodium rushes in. {b}Class one drugs block those channels. The upstroke becomes slower, and its height falls. {n}In the sinus and A V nodes, phase zero is carried by calcium, so these drugs have no direct effect there.",
+   "svg": "<svg viewBox=\"40 140 960 780\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><g id=\"ax\"><path d=\"M110 180 L110 760 L960 760\" fill=\"none\" stroke=\"#8F8A80\" stroke-width=\"4\" stroke-linecap=\"round\"/><text class=\"s\" x=\"535.0\" y=\"804\" text-anchor=\"middle\">time</text><text class=\"s\" x=\"88\" y=\"470.0\" text-anchor=\"middle\" transform=\"rotate(-90 88 470.0)\">membrane potential</text></g>\n  <path id=\"ap\" d=\"M120 700 L300 700 C306 700 314 300 324 250 C334 236 346 290 380 310 C460 322 560 332 620 410 C660 500 690 700 760 700 L940 700\" fill=\"none\" stroke=\"#25282D\" stroke-width=\"7\" stroke-linejoin=\"round\"/>\n  <path id=\"node\" d=\"M120 700 C200 690 260 660 300 640 C340 560 370 420 400 400 C450 410 520 520 560 640 C600 700 640 700 700 690 L940 690\" fill=\"none\" stroke=\"#8E5C80\" stroke-width=\"6\" stroke-dasharray=\"14 10\"/>\n  <path id=\"up\" d=\"M300 700 C306 700 314 300 324 250\" fill=\"none\" stroke=\"#C0392B\" stroke-width=\"13\" stroke-linecap=\"round\"/>\n  <g id=\"n0\"><circle cx=\"360\" cy=\"560\" r=\"24\" fill=\"#25282D\"/><text x=\"360\" y=\"570\" text-anchor=\"middle\" style=\"font-size:30px;font-weight:700;fill:#FBF9F4\">0</text></g><g id=\"n1\"><circle cx=\"362\" cy=\"232\" r=\"24\" fill=\"#25282D\"/><text x=\"362\" y=\"242\" text-anchor=\"middle\" style=\"font-size:30px;font-weight:700;fill:#FBF9F4\">1</text></g><g id=\"n2\"><circle cx=\"500\" cy=\"280\" r=\"24\" fill=\"#25282D\"/><text x=\"500\" y=\"290\" text-anchor=\"middle\" style=\"font-size:30px;font-weight:700;fill:#FBF9F4\">2</text></g><g id=\"n3\"><circle cx=\"690\" cy=\"520\" r=\"24\" fill=\"#25282D\"/><text x=\"690\" y=\"530\" text-anchor=\"middle\" style=\"font-size:30px;font-weight:700;fill:#FBF9F4\">3</text></g><g id=\"n4\"><circle cx=\"200\" cy=\"660\" r=\"24\" fill=\"#25282D\"/><text x=\"200\" y=\"670\" text-anchor=\"middle\" style=\"font-size:30px;font-weight:700;fill:#FBF9F4\">4</text></g>\n  <g id=\"na\"><text x=\"180\" y=\"420\" style=\"font-size:30px;font-weight:700;fill:#C0392B\">Na⁺</text><text x=\"200\" y=\"520\" style=\"font-size:30px;font-weight:700;fill:#C0392B\">Na⁺</text><text x=\"170\" y=\"610\" style=\"font-size:30px;font-weight:700;fill:#C0392B\">Na⁺</text><path d=\"M250 420 L292 440 M268 520 L300 520 M240 600 L296 590\" stroke=\"#C0392B\" stroke-width=\"5\"/></g>\n  <g id=\"blk\"><circle cx=\"240\" cy=\"515\" r=\"70\" fill=\"none\" stroke=\"#25282D\" stroke-width=\"7\"/><path d=\"M190 465 L290 565\" stroke=\"#25282D\" stroke-width=\"7\"/></g>\n  <g id=\"l-0\"><text class=\"hl\" x=\"560\" y=\"190\" text-anchor=\"start\">Phase 0: fast sodium</text><text class=\"hl\" x=\"560\" y=\"224\" text-anchor=\"start\">entry, the upstroke</text></g>\n  <g id=\"l-b\"><text class=\"bad\" x=\"560\" y=\"190\" text-anchor=\"start\">Class I blocks the</text><text class=\"bad\" x=\"560\" y=\"224\" text-anchor=\"start\">sodium channels: a</text><text class=\"bad\" x=\"560\" y=\"258\" text-anchor=\"start\">slower, lower upstroke</text></g>\n  <g id=\"l-n\"><text x=\"560\" y=\"190\" text-anchor=\"start\">nodal cells: phase 0</text><text x=\"560\" y=\"224\" text-anchor=\"start\">is calcium, not sodium</text></g>\n</svg>\n",
+   "hidden": [
+    "#ap",
+    "#node",
+    "#up",
+    "#n0",
+    "#n1",
+    "#n2",
+    "#n3",
+    "#n4",
+    "#na",
+    "#blk",
+    "#l-0",
+    "#l-b",
+    "#l-n"
+   ],
+   "steps": [
+    {
+     "cue": "p",
+     "do": "draw",
+     "target": "#ap",
+     "dur": 2.4,
+     "ease": "none",
+     "note": "Fast-response action potential: atrial and ventricular muscle, Purkinje fibres."
+    },
+    {
+     "do": "show",
+     "target": "#n0, #n1, #n2, #n3, #n4",
+     "at": 1.6,
+     "stagger": 0.25,
+     "pop": true
+    },
+    {
+     "cue": "z",
+     "do": "show",
+     "target": "#up",
+     "dur": 0.5,
+     "note": "Phase 0: rapid depolarisation through fast sodium channels."
+    },
+    {
+     "do": "show",
+     "target": "#na",
+     "at": 0.4
+    },
+    {
+     "do": "show",
+     "target": "#l-0",
+     "at": 0.4
+    },
+    {
+     "do": "pulse",
+     "target": "#n0",
+     "at": 0.6,
+     "times": 2,
+     "scale": 1.3
+    },
+    {
+     "cue": "b",
+     "do": "show",
+     "target": "#blk",
+     "pop": true,
+     "note": "Sodium-channel block: lower slope and amplitude of phase 0."
+    },
+    {
+     "do": "hide",
+     "target": "#up",
+     "at": 0.4,
+     "dur": 0.3
+    },
+    {
+     "do": "to",
+     "target": "#ap",
+     "at": 0.6,
+     "dur": 1.6,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M120 700 L300 700 C328 700 350 380 372 346 C380 336 390 356 412 364 C480 374 570 384 630 450 C670 540 700 700 770 700 L940 700"
+      }
+     }
+    },
+    {
+     "do": "hide",
+     "target": "#n1, #n2, #n3",
+     "at": 0.4,
+     "dur": 0.3
+    },
+    {
+     "do": "hide",
+     "target": "#l-0",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#l-b",
+     "at": 0.4
+    },
+    {
+     "cue": "n",
+     "do": "show",
+     "target": "#node",
+     "dur": 1.0,
+     "note": "Nodal tissue: phase 0 is a calcium current."
+    },
+    {
+     "do": "hide",
+     "target": "#l-b",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#l-n",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "say": "{a}Zero, the sodium upstroke. {b}One, early repolarisation. {c}Two, the plateau. {d}Three, repolarisation. {e}Four, rest.",
+   "title": "The five phases",
+   "items": [
+    {
+     "cue": "a",
+     "text": "**0** · sodium upstroke: **class I**",
+     "tone": "good"
+    },
+    {
+     "cue": "b",
+     "text": "**1** · early repolarisation"
+    },
+    {
+     "cue": "c",
+     "text": "**2** · plateau"
+    },
+    {
+     "cue": "d",
+     "text": "**3** · repolarisation"
+    },
+    {
+     "cue": "e",
+     "text": "**4** · rest"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Block sodium, and the upstroke slows. {answer}Class one drugs affect phase zero.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Class I: **sodium,** **phase 0**"
+    }
+   ],
+   "answer": "A · **Phase 0**"
+  }
+ ],
+ "look": "plate"
+}

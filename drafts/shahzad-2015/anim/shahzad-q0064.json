@@ -1,0 +1,156 @@
+{
+ "id": "shahzad-q0064",
+ "topic": "Cardiopulmonary bypass",
+ "source": "Shahzad · Q64",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Of all the plasma proteins, which is the first to be adsorbed onto the cardiopulmonary bypass circuit?",
+   "text": "Which plasma protein is **first adsorbed** onto the bypass circuit?"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}C. {state}Fibrinogen.",
+   "options": [
+    "Albumin",
+    "Factor 8",
+    "Fibrinogen",
+    "Plasmin",
+    "Protein C"
+   ],
+   "correct": 2,
+   "statement": "**Fibrinogen** sticks first."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "The first layer",
+   "say": "{b}When blood meets a surface that is not endothelium, such as bypass tubing, plasma proteins cover it at once. {f}Fibrinogen is the first to stick, and it rapidly changes shape on the surface. {o}Other proteins, albumin among them, follow, depending on their concentration and on the material. With time, the first ones are replaced.",
+   "svg": "<svg viewBox=\"40 140 920 720\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs>\n  <rect x=\"60\" y=\"200\" width=\"880\" height=\"420\" fill=\"#F7DAD3\" opacity=\".6\"/>\n  <rect x=\"60\" y=\"620\" width=\"880\" height=\"80\" fill=\"#CBD0D5\" stroke=\"#767D86\" stroke-width=\"4\"/><text class=\"s\" x=\"500\" y=\"672\" text-anchor=\"middle\">bypass tubing: not endothelium</text>\n  <g id=\"f0\"><g transform=\"rotate(30 200 300)\"><path d=\"M150 300 L250 300\" stroke=\"#C3952E\" stroke-width=\"16\" stroke-linecap=\"round\"/><circle cx=\"150\" cy=\"300\" r=\"14\" fill=\"#E6B94F\" stroke=\"#9A7420\" stroke-width=\"3\"/><circle cx=\"250\" cy=\"300\" r=\"14\" fill=\"#E6B94F\" stroke=\"#9A7420\" stroke-width=\"3\"/><circle cx=\"200\" cy=\"300\" r=\"12\" fill=\"#E6B94F\" stroke=\"#9A7420\" stroke-width=\"3\"/></g></g><g id=\"f1\"><g transform=\"rotate(-50 420 260)\"><path d=\"M370 260 L470 260\" stroke=\"#C3952E\" stroke-width=\"16\" stroke-linecap=\"round\"/><circle cx=\"370\" cy=\"260\" r=\"14\" fill=\"#E6B94F\" stroke=\"#9A7420\" stroke-width=\"3\"/><circle cx=\"470\" cy=\"260\" r=\"14\" fill=\"#E6B94F\" stroke=\"#9A7420\" stroke-width=\"3\"/><circle cx=\"420\" cy=\"260\" r=\"12\" fill=\"#E6B94F\" stroke=\"#9A7420\" stroke-width=\"3\"/></g></g><g id=\"f2\"><g transform=\"rotate(70 640 330)\"><path d=\"M590 330 L690 330\" stroke=\"#C3952E\" stroke-width=\"16\" stroke-linecap=\"round\"/><circle cx=\"590\" cy=\"330\" r=\"14\" fill=\"#E6B94F\" stroke=\"#9A7420\" stroke-width=\"3\"/><circle cx=\"690\" cy=\"330\" r=\"14\" fill=\"#E6B94F\" stroke=\"#9A7420\" stroke-width=\"3\"/><circle cx=\"640\" cy=\"330\" r=\"12\" fill=\"#E6B94F\" stroke=\"#9A7420\" stroke-width=\"3\"/></g></g><g id=\"f3\"><g transform=\"rotate(-20 820 280)\"><path d=\"M770 280 L870 280\" stroke=\"#C3952E\" stroke-width=\"16\" stroke-linecap=\"round\"/><circle cx=\"770\" cy=\"280\" r=\"14\" fill=\"#E6B94F\" stroke=\"#9A7420\" stroke-width=\"3\"/><circle cx=\"870\" cy=\"280\" r=\"14\" fill=\"#E6B94F\" stroke=\"#9A7420\" stroke-width=\"3\"/><circle cx=\"820\" cy=\"280\" r=\"12\" fill=\"#E6B94F\" stroke=\"#9A7420\" stroke-width=\"3\"/></g></g><circle id=\"a0\" cx=\"300\" cy=\"420\" r=\"18\" fill=\"#AEBBEC\" stroke=\"#3F4D94\" stroke-width=\"3\"/><circle id=\"a1\" cx=\"520\" cy=\"400\" r=\"18\" fill=\"#AEBBEC\" stroke=\"#3F4D94\" stroke-width=\"3\"/><circle id=\"a2\" cx=\"720\" cy=\"450\" r=\"18\" fill=\"#AEBBEC\" stroke=\"#3F4D94\" stroke-width=\"3\"/><circle id=\"a3\" cx=\"880\" cy=\"400\" r=\"18\" fill=\"#AEBBEC\" stroke=\"#3F4D94\" stroke-width=\"3\"/><circle id=\"a4\" cx=\"140\" cy=\"470\" r=\"18\" fill=\"#AEBBEC\" stroke=\"#3F4D94\" stroke-width=\"3\"/>\n  <g id=\"l-f\"><text class=\"hl\" x=\"60\" y=\"790\" text-anchor=\"start\">fibrinogen sticks first, and changes shape</text></g>\n  <g id=\"l-a\"><text class=\"s\" x=\"60\" y=\"830\" text-anchor=\"start\">others follow, albumin among them; in time they are replaced</text></g>\n</svg>\n",
+   "hidden": [
+    "#l-f",
+    "#l-a"
+   ],
+   "steps": [
+    {
+     "cue": "b",
+     "do": "pulse",
+     "target": "#f0, #f1, #f2, #f3",
+     "times": 2,
+     "scale": 1.05,
+     "note": "Blood contact with a foreign surface: instant protein adsorption."
+    },
+    {
+     "cue": "f",
+     "do": "to",
+     "target": "#f0",
+     "at": null,
+     "dur": 1.2,
+     "ease": "power2.in",
+     "to": {
+      "y": 290,
+      "rotation": -30,
+      "svgOrigin": "200 300"
+     }
+    },
+    {
+     "do": "to",
+     "target": "#f1",
+     "at": 0.45,
+     "dur": 1.2,
+     "ease": "power2.in",
+     "to": {
+      "y": 330,
+      "rotation": 50,
+      "svgOrigin": "420 260"
+     }
+    },
+    {
+     "do": "to",
+     "target": "#f2",
+     "at": 0.7,
+     "dur": 1.2,
+     "ease": "power2.in",
+     "to": {
+      "y": 260,
+      "rotation": -70,
+      "svgOrigin": "640 330"
+     }
+    },
+    {
+     "do": "to",
+     "target": "#f3",
+     "at": 0.95,
+     "dur": 1.2,
+     "ease": "power2.in",
+     "to": {
+      "y": 310,
+      "rotation": 20,
+      "svgOrigin": "820 280"
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-f",
+     "at": 1.2
+    },
+    {
+     "do": "pulse",
+     "target": "#f0, #f1, #f2, #f3",
+     "at": 1.8,
+     "times": 2,
+     "scale": 1.08
+    },
+    {
+     "cue": "o",
+     "do": "to",
+     "target": "#a0, #a1, #a2, #a3, #a4",
+     "dur": 1.4,
+     "ease": "power2.in",
+     "stagger": 0.15,
+     "note": "Adsorption depends on plasma concentration and surface activity.",
+     "to": {
+      "y": 150
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-a",
+     "at": 0.8
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "say": "{a}The protein layer, not the plastic, is what blood then meets. {b}Changed fibrinogen draws platelets, and starts the inflammatory and clotting response to bypass.",
+   "title": "Why it matters",
+   "items": [
+    {
+     "cue": "a",
+     "text": "Blood meets a **protein layer**"
+    },
+    {
+     "cue": "b",
+     "text": "Altered fibrinogen → **platelets,** inflammation",
+     "tone": "bad",
+     "icon": "alert"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}The circuit is coated within seconds. {answer}Fibrinogen is the first protein adsorbed.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "First on the plastic: **fibrinogen**"
+    }
+   ],
+   "answer": "C · **Fibrinogen**"
+  }
+ ],
+ "look": "plate"
+}

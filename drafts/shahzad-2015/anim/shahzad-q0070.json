@@ -1,0 +1,151 @@
+{
+ "id": "shahzad-q0070",
+ "topic": "Aortic dissection",
+ "source": "Shahzad · Q70",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which is a negative prognostic predictor after repair of a thoracic aortic dissection?",
+   "text": "After repair, which is a **negative prognostic** sign?"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}B. {state}Persistence of the false lumen.",
+   "options": [
+    "Elevated blood pressure",
+    "Persistence of false lumen",
+    "Thinning of aneurysmal wall",
+    "Thrombosis of false lumen",
+    "Early discharge"
+   ],
+   "correct": 1,
+   "statement": "A **patent false lumen** bodes ill."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Beyond the graft",
+   "say": "{r}After the proximal aorta is replaced with a graft, the dissection often continues beyond it. {o}If blood keeps flowing in the false lumen, the aorta dilates over the years, and may rupture or need another operation: about thirty percent in five years. It stays open in half or more of patients. {t}If the false lumen clots, that is the favourable outcome. Strict blood pressure control helps.",
+   "svg": "<svg viewBox=\"40 100 920 860\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><g id=\"a1\"><path id=\"a1w\" d=\"M190 300 L190 860 L370 860 L370 300 Z\" fill=\"#F08A7B\" stroke=\"#8C2B21\" stroke-width=\"5\"/><path id=\"a1f\" d=\"M280 300 L280 860 L360 860 L360 300 Z\" fill=\"#F7DAD3\"/><path d=\"M200 300 L200 860 L274 860 L274 300 Z\" fill=\"#F7DAD3\"/><path d=\"M277 300 L277 860\" stroke=\"#8C2B21\" stroke-width=\"6\"/><rect x=\"184\" y=\"160\" width=\"192\" height=\"150\" rx=\"14\" fill=\"#F4F1EA\" stroke=\"#8F8A80\" stroke-width=\"4\"/><path d=\"M190 300 L370 300\" fill=\"none\" stroke=\"#25282D\" stroke-width=\"3\" stroke-dasharray=\"3 8\"/></g><g id=\"a2\"><path id=\"a2w\" d=\"M630 300 L630 860 L810 860 L810 300 Z\" fill=\"#F08A7B\" stroke=\"#8C2B21\" stroke-width=\"5\"/><path id=\"a2f\" d=\"M720 300 L720 860 L800 860 L800 300 Z\" fill=\"#F7DAD3\"/><path d=\"M640 300 L640 860 L714 860 L714 300 Z\" fill=\"#F7DAD3\"/><path d=\"M717 300 L717 860\" stroke=\"#8C2B21\" stroke-width=\"6\"/><rect x=\"624\" y=\"160\" width=\"192\" height=\"150\" rx=\"14\" fill=\"#F4F1EA\" stroke=\"#8F8A80\" stroke-width=\"4\"/><path d=\"M630 300 L810 300\" fill=\"none\" stroke=\"#25282D\" stroke-width=\"3\" stroke-dasharray=\"3 8\"/></g>\n  <path id=\"ff1\" d=\"M320 320 L320 850\" fill=\"none\" stroke=\"none\"/><path id=\"tf1\" d=\"M240 320 L240 850\" fill=\"none\" stroke=\"none\"/><path id=\"tf2\" d=\"M680 320 L680 850\" fill=\"none\" stroke=\"none\"/>\n  <path id=\"clot\" d=\"M720 300 L720 860 L800 860 L800 300 Z\" fill=\"#7C3A30\"/>\n  <text class=\"s\" x=\"280\" y=\"140\" text-anchor=\"middle\">graft</text><text class=\"s\" x=\"720\" y=\"140\" text-anchor=\"middle\">graft</text>\n  <g id=\"l-o\"><text class=\"bad\" x=\"60\" y=\"920\" text-anchor=\"start\">false lumen open:</text><text class=\"bad\" x=\"60\" y=\"954\" text-anchor=\"start\">it grows, ruptures</text></g>\n  <g id=\"l-t\"><text class=\"good\" x=\"560\" y=\"920\" text-anchor=\"start\">false lumen clotted:</text><text class=\"good\" x=\"560\" y=\"954\" text-anchor=\"start\">the good outcome</text></g>\n</svg>\n",
+   "hidden": [
+    "#a1",
+    "#a2",
+    "#clot",
+    "#l-o",
+    "#l-t"
+   ],
+   "steps": [
+    {
+     "cue": "r",
+     "do": "show",
+     "target": "#a1, #a2",
+     "dur": 0.6,
+     "note": "Residual distal dissection after proximal repair."
+    },
+    {
+     "do": "flow",
+     "path": "#tf1",
+     "at": 0.6,
+     "count": 4,
+     "dur": 1.6,
+     "color": "#C0392B",
+     "r": 8
+    },
+    {
+     "do": "flow",
+     "path": "#tf2",
+     "at": 0.6,
+     "count": 4,
+     "dur": 1.6,
+     "color": "#C0392B",
+     "r": 8
+    },
+    {
+     "cue": "o",
+     "do": "flow",
+     "path": "#ff1",
+     "count": 5,
+     "dur": 1.6,
+     "color": "#C0392B",
+     "r": 8,
+     "note": "Patent false lumen: dilatation, rupture, reoperation (~30% at 5 years)."
+    },
+    {
+     "do": "to",
+     "target": "#a1w",
+     "at": 0.8,
+     "dur": 2.0,
+     "to": {
+      "attr": {
+       "d": "M190 300 L190 860 L420 860 L420 300 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#a1f",
+     "at": 0.8,
+     "dur": 2.0,
+     "to": {
+      "attr": {
+       "d": "M280 300 L280 860 L410 860 L410 300 Z"
+      }
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-o",
+     "at": 0.8
+    },
+    {
+     "cue": "t",
+     "do": "show",
+     "target": "#clot",
+     "dur": 1.0,
+     "note": "False lumen thrombosis: favourable. Anti-impulse therapy."
+    },
+    {
+     "do": "show",
+     "target": "#l-t",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "Why not the others? {a}High blood pressure is to be controlled, but the question asks for the predictor. {d}A clotted false lumen is the good sign. {e}And early discharge after a smooth repair is safe.",
+   "items": [
+    {
+     "cue": "a",
+     "option": "A · raised BP",
+     "why": "treated with **anti-impulse** therapy"
+    },
+    {
+     "cue": "d",
+     "option": "D · thrombosed false lumen",
+     "why": "the **good** sign"
+    },
+    {
+     "cue": "e",
+     "option": "E · early discharge",
+     "why": "**safe**"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Open false lumen, growing aorta. {answer}Persistence of the false lumen is a negative predictor.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Patent false lumen: **follow it up**"
+    }
+   ],
+   "answer": "B · **Persistent false lumen**"
+  }
+ ],
+ "look": "plate"
+}

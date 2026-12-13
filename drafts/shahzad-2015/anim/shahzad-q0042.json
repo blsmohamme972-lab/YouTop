@@ -1,0 +1,151 @@
+{
+ "id": "shahzad-q0042",
+ "topic": "Ventricular septal defect",
+ "source": "Shahzad · Q42",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which statement about the supracristal, or doubly committed, ventricular septal defect is correct?",
+   "text": "Which is correct about the **supracristal (doubly committed) VSD?**"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}A. {state}It is the least common type of V S D in the Western Hemisphere.",
+   "options": [
+    "It is the least common type of VSD in the Western Hemisphere",
+    "The left coronary cusp usually prolapses",
+    "It is best approached through a right atriotomy",
+    "The tricuspid valve is involved in partial closure",
+    "Conduction tissue lies superior to the defect"
+   ],
+   "correct": 0,
+   "statement": "Supracristal VSD: the **least common** type in the West."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Under both valves",
+   "say": "{d}A supracristal defect sits high in the outlet septum, just beneath both the aortic and the pulmonary valves. It is the rarest type in the West, about five to seven percent. {v}Blood rushing left to right through it pulls the neighbouring aortic cusp, usually the right coronary cusp, down into the hole: a Venturi effect, and aortic regurgitation follows. {p}It is closed through the pulmonary artery, not the tricuspid valve. {c}And the conduction tissue lies well below it.",
+   "svg": "<svg viewBox=\"60 60 900 900\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><g id=\"ao\"><path d=\"M380 380 L380 120\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"156\"/><mask id=\"s3k1\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M380 380 L380 120\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"150\"/></mask><g mask=\"url(#s3k1)\"><path class=\"dk\" d=\"M380 380 L380 120\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"150\"/><path class=\"body\" d=\"M380 380 L380 120\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"120.0\" transform=\"translate(-10.5 -12.0)\"/><path class=\"hi\" d=\"M380 380 L380 120\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"45.0\" transform=\"translate(-22.5 -25.5)\" opacity=\".85\"/></g></g><g id=\"pa\"><path d=\"M630 380 L630 120\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#3F4D94\" stroke-width=\"156\"/><mask id=\"s3k2\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M630 380 L630 120\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"150\"/></mask><g mask=\"url(#s3k2)\"><path class=\"dk\" d=\"M630 380 L630 120\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#5B6EBA\" stroke-width=\"150\"/><path class=\"body\" d=\"M630 380 L630 120\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#7F92D6\" stroke-width=\"120.0\" transform=\"translate(-10.5 -12.0)\"/><path class=\"hi\" d=\"M630 380 L630 120\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#AEBBEC\" stroke-width=\"45.0\" transform=\"translate(-22.5 -25.5)\" opacity=\".85\"/></g></g>\n  <path id=\"lv\" d=\"M230 380 L480 380 L480 860 C380 880 260 820 230 700 Z\" fill=\"#F7DAD3\" stroke=\"#A9574A\" stroke-width=\"4\"/>\n  <path id=\"rv\" d=\"M520 380 L780 380 L780 700 C760 820 640 880 520 860 Z\" fill=\"#DDE2F4\" stroke=\"#A9574A\" stroke-width=\"4\"/>\n  <path id=\"sep\" d=\"M476 470 L524 470 L524 870 L476 870 Z\" fill=\"#E7A193\" stroke=\"#A9574A\" stroke-width=\"4\"/>\n  <path d=\"M310 392 C340 400 370 400 400 394\" stroke=\"#C9B67E\" stroke-width=\"8\" fill=\"none\" stroke-linecap=\"round\"/>\n  <path id=\"rcc\" d=\"M420 392 C436 396 452 400 470 398\" stroke=\"#C0392B\" stroke-width=\"9\" fill=\"none\" stroke-linecap=\"round\"/>\n  <path d=\"M556 392 C590 400 630 400 660 394 M670 394 C690 398 710 398 730 392\" stroke=\"#C9B67E\" stroke-width=\"8\" fill=\"none\" stroke-linecap=\"round\"/>\n  <path id=\"jet\" d=\"M330 640 C380 560 440 470 500 430 C560 420 620 460 660 520\" fill=\"none\" stroke=\"none\"/>\n  <path id=\"inc\" d=\"M600 220 L660 220\" stroke=\"#25282D\" stroke-width=\"6\" stroke-dasharray=\"10 8\"/>\n  <path id=\"cond\" d=\"M440 820 L560 820\" stroke=\"#C3952E\" stroke-width=\"10\" stroke-dasharray=\"4 10\" stroke-linecap=\"round\"/>\n  <g id=\"l-d\"><text class=\"hl\" x=\"80\" y=\"960\" text-anchor=\"start\">just under both valves: the rarest type, 5-7%</text></g>\n  <g id=\"l-v\"><text class=\"bad\" x=\"80\" y=\"960\" text-anchor=\"start\">the jet pulls the right coronary cusp into the hole</text></g>\n  <g id=\"l-p\"><text class=\"good\" x=\"720\" y=\"200\" text-anchor=\"start\">approach:</text><text class=\"good\" x=\"720\" y=\"234\" text-anchor=\"start\">through the</text><text class=\"good\" x=\"720\" y=\"268\" text-anchor=\"start\">pulmonary artery</text></g>\n  <g id=\"l-c\"><path class=\"lead\" d=\"M596 822 L540 820\"/><circle class=\"dot\" cx=\"540\" cy=\"820\" r=\"6\"/><text x=\"600\" y=\"830\" text-anchor=\"start\">conduction tissue: below</text></g>\n  <text class=\"s\" x=\"310\" y=\"640\">LV</text><text class=\"s\" x=\"690\" y=\"640\">RV</text>\n</svg>\n",
+   "hidden": [
+    "#inc",
+    "#cond",
+    "#l-d",
+    "#l-v",
+    "#l-p",
+    "#l-c"
+   ],
+   "steps": [
+    {
+     "cue": "d",
+     "do": "show",
+     "target": "#l-d",
+     "note": "Doubly committed, juxta-arterial: about 5-7% of VSDs in the West."
+    },
+    {
+     "do": "pulse",
+     "target": "#sep",
+     "at": 0.4,
+     "times": 2,
+     "scale": 1.01
+    },
+    {
+     "cue": "v",
+     "do": "flow",
+     "path": "#jet",
+     "count": 6,
+     "dur": 1.6,
+     "color": "#8E5C80",
+     "r": 9,
+     "note": "Venturi effect: the right coronary cusp prolapses into the defect."
+    },
+    {
+     "do": "to",
+     "target": "#rcc",
+     "at": 1.0,
+     "dur": 1.6,
+     "to": {
+      "attr": {
+       "d": "M420 392 C440 420 470 450 486 436"
+      }
+     }
+    },
+    {
+     "do": "hide",
+     "target": "#l-d",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#l-v",
+     "at": 0.4
+    },
+    {
+     "cue": "p",
+     "do": "show",
+     "target": "#inc",
+     "dur": 0.5,
+     "note": "Usually closed through the pulmonary artery."
+    },
+    {
+     "do": "show",
+     "target": "#l-p",
+     "at": 0.3
+    },
+    {
+     "cue": "c",
+     "do": "show",
+     "target": "#cond",
+     "dur": 0.6,
+     "note": "The conduction system lies inferior, away from the sutures."
+    },
+    {
+     "do": "show",
+     "target": "#l-c",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "Why not the others? {b}The right coronary cusp prolapses, not the left. {c}It is hard to see through the tricuspid valve. {d}The tricuspid takes no part in closing it. {e}And conduction tissue lies below.",
+   "items": [
+    {
+     "cue": "b",
+     "option": "B · left coronary cusp",
+     "why": "the **right** one"
+    },
+    {
+     "cue": "c",
+     "option": "C · right atriotomy",
+     "why": "through the **pulmonary artery**"
+    },
+    {
+     "cue": "d",
+     "option": "D · tricuspid involved",
+     "why": "**not** near it"
+    },
+    {
+     "cue": "e",
+     "option": "E · conduction superior",
+     "why": "**inferior**"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}High, rare, and it steals an aortic cusp. {answer}The supracristal V S D is the least common type in the Western Hemisphere.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Watch the **right coronary cusp**"
+    }
+   ],
+   "answer": "A · **Least common type**"
+  }
+ ],
+ "look": "plate"
+}
