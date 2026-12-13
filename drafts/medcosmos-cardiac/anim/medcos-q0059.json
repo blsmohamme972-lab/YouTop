@@ -1,0 +1,101 @@
+{
+ "id": "medcos-q0059",
+ "topic": "First-pass versus gated scans",
+ "source": "MedCosmos · Q59",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Comparing gated equilibrium and first-pass radionuclide studies of the left ventricle, which statement is correct?",
+   "text": "**Gated equilibrium** vs **first pass:** which is correct?"
+  },
+  {
+   "type": "answer",
+   "say": "The answer is {reveal}B. {state}A gated equilibrium study takes at least ten times as long.",
+   "options": [
+    "Gated is more accurate for EF",
+    "Gated imaging time is at least 10 times longer",
+    "Both use the same tracers",
+    "Both need a bolus"
+   ],
+   "correct": 1,
+   "statement": "**At least 10 × longer.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Seconds or minutes",
+   "say": "{f}A first-pass study follows a single bolus on its first passage through the heart, in a few seconds. {g}A gated equilibrium study waits until the tracer is mixed in the blood, then adds up hundreds of beats. Its imaging time is at least ten times longer.",
+   "svg": "<svg viewBox=\"60 80 1180 860\" xmlns=\"http://www.w3.org/2000/svg\">\n<g id=\"ax\"><path d=\"M140 160 L140 440 L820 440\" fill=\"none\" stroke=\"#8F8A80\" stroke-width=\"4\" stroke-linecap=\"round\"/><text class=\"s\" x=\"480.0\" y=\"484\" text-anchor=\"middle\">seconds</text><text class=\"s\" x=\"118\" y=\"300.0\" text-anchor=\"middle\" transform=\"rotate(-90 118 300.0)\">counts</text></g>\n  <path id=\"fp\" d=\"M160 420 C220 420 240 200 300 200 C360 200 380 330 440 340 C500 350 520 260 580 270 C640 280 680 380 760 400\" fill=\"none\" stroke=\"#C0392B\" stroke-width=\"7\" stroke-linecap=\"round\"/>\n  <text class=\"s\" x=\"180\" y=\"150\">first pass: one bolus, one passage</text>\n  <path id=\"ec\" d=\"M160 760 L180 760 L186 720 L192 790 L198 760 L220 760 M220 760 L240 760 L246 720 L252 790 L258 760 L280 760 M280 760 L300 760 L306 720 L312 790 L318 760 L340 760 M340 760 L360 760 L366 720 L372 790 L378 760 L400 760 M400 760 L420 760 L426 720 L432 790 L438 760 L460 760 M460 760 L480 760 L486 720 L492 790 L498 760 L520 760 M520 760 L540 760 L546 720 L552 790 L558 760 L580 760 M580 760 L600 760 L606 720 L612 790 L618 760 L640 760 M640 760 L660 760 L666 720 L672 790 L678 760 L700 760 M700 760 L720 760 L726 720 L732 790 L738 760 L760 760 M760 760 L780 760 L786 720 L792 790 L798 760 L820 760 M820 760 L840 760 L846 720 L852 790 L858 760 L880 760 M880 760 L900 760 L906 720 L912 790 L918 760 L940 760 M940 760 L960 760 L966 720 L972 790 L978 760 L1000 760 M1000 760 L1020 760 L1026 720 L1032 790 L1038 760 L1060 760 M1060 760 L1080 760 L1086 720 L1092 790 L1098 760 L1120 760\" fill=\"none\" stroke=\"#25282D\" stroke-width=\"4\"/>\n  <text class=\"s\" x=\"160\" y=\"660\">gated equilibrium: hundreds of beats added up</text>\n  <g id=\"b-f\"><rect x=\"860\" y=\"260\" width=\"242\" height=\"46\" rx=\"23\" fill=\"#2F7D5B\"/><text x=\"981.0\" y=\"292\" text-anchor=\"middle\" style=\"fill:#FBF9F4;font-size:26px;font-weight:600\">a few seconds</text></g>\n  <g id=\"b-g\"><rect x=\"860\" y=\"720\" width=\"242\" height=\"46\" rx=\"23\" fill=\"#C0392B\"/><text x=\"981.0\" y=\"752\" text-anchor=\"middle\" style=\"fill:#FBF9F4;font-size:26px;font-weight:600\">≥ 10 × longer</text></g>\n</svg>\n",
+   "hidden": [
+    "#fp",
+    "#ec",
+    "#b-f",
+    "#b-g"
+   ],
+   "steps": [
+    {
+     "cue": "f",
+     "do": "draw",
+     "target": "#fp",
+     "dur": 1.6,
+     "note": "First pass: a single bolus, a few seconds."
+    },
+    {
+     "do": "show",
+     "target": "#b-f",
+     "at": 1.2,
+     "pop": true
+    },
+    {
+     "cue": "g",
+     "do": "draw",
+     "target": "#ec",
+     "dur": 2.4,
+     "note": "Gated equilibrium (MUGA): hundreds of beats summed."
+    },
+    {
+     "do": "show",
+     "target": "#b-g",
+     "at": 2.0,
+     "pop": true
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{a}They give similar ejection fractions. {c}They can use different tracers. {d}Only the first-pass study needs a bolus.",
+   "items": [
+    {
+     "cue": "a",
+     "option": "Gated more accurate",
+     "why": "**Similar** ejection fractions."
+    },
+    {
+     "cue": "c",
+     "option": "Same tracers",
+     "why": "Can **differ.**"
+    },
+    {
+     "cue": "d",
+     "option": "Both need a bolus",
+     "why": "Only **first pass.**"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}One passage in seconds, or hundreds of beats in minutes. {answer}Gated imaging takes at least ten times as long.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Gated: **≥ 10 ×** the imaging time"
+    }
+   ],
+   "answer": "B · **≥ 10 × longer**"
+  }
+ ],
+ "look": "plate"
+}

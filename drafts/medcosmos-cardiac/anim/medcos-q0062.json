@@ -1,0 +1,128 @@
+{
+ "id": "medcos-q0062",
+ "topic": "Risk in aneurysm repair",
+ "source": "MedCosmos · Q62",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which factors do not increase early mortality after repair of a left ventricular aneurysm?",
+   "text": "Aneurysm repair: which do **not** raise early mortality?"
+  },
+  {
+   "type": "answer",
+   "say": "The answers are {reveal}B and E. {state}The size of the aneurysm, and its location.",
+   "options": [
+    "Class IV status",
+    "Size of the aneurysm",
+    "Left main disease",
+    "Emergency operation",
+    "Location of the aneurysm"
+   ],
+   "correct": [
+    1,
+    4
+   ],
+   "statement": "**Size** and **location.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "The ventricle left behind",
+   "say": "{p}At repair, the thin scar is excluded, and the ventricle is closed, often with a patch. {r}Early risk depends on what is left behind: the function of the remaining ventricle, and how completely the heart can be revascularized.",
+   "svg": "<svg viewBox=\"100 40 1240 1000\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs>\n  <path id=\"law\" class=\"wall\" d=\"M170 300 L212 164 C240 54 660 54 688 164 L730 300 Z\"/><path id=\"la\" class=\"cavity\" d=\"M208 300 L250 170 C270 96 630 96 650 170 L692 300 Z\"/>\n  <path id=\"lw\" class=\"muscle\" d=\"M176 300 C160 596 318 800 450 810 C582 800 740 596 724 300 Z\"/><path id=\"lc\" class=\"cavity\" d=\"M208 300 C196 566 330 766 450 774 C570 766 704 566 692 300 Z\"/>\n  <g id=\"pa\"><path class=\"muscle-dark\" d=\"M346 690 L360 596 L386 600 L392 706 Z\"/></g><g id=\"pp\"><path class=\"muscle-dark\" d=\"M554 690 L540 596 L514 600 L508 706 Z\"/></g>\n  <path id=\"ca\" class=\"chord\" d=\"M398 404 L302 620\"/><path id=\"cp\" class=\"chord\" d=\"M502 404 L598 620\"/>\n  <path id=\"ant\" class=\"leaflet\" d=\"M208 300 L398 404\"/><path id=\"post\" class=\"leaflet\" d=\"M692 300 L502 404\"/>\n\n  <path id=\"scar\" class=\"neutral\" d=\"M262 610 C320 760 400 862 450 866 C500 862 580 760 638 610 C690 640 584 900 450 904 C316 900 210 640 262 610 Z\"/>\n  <g id=\"pt\"><path fill=\"#FBF9F4\" stroke=\"#6F6A60\" stroke-width=\"3\" d=\"M300 640 C360 700 540 700 600 640 L600 670 C540 730 360 730 300 670 Z\"/><path fill=\"none\" stroke=\"#25282D\" stroke-width=\"3\" stroke-dasharray=\"3 8\" d=\"M304 650 C360 708 540 708 596 650\"/></g>\n  <g id=\"l-r\"><path class=\"lead\" d=\"M810 188 L450 500\"/><circle class=\"dot\" cx=\"450\" cy=\"500\" r=\"6\"/><text class=\"good\" x=\"820\" y=\"200\" text-anchor=\"start\">what matters: the</text><text class=\"good\" x=\"820\" y=\"236\" text-anchor=\"start\">remaining ventricle,</text><text class=\"good\" x=\"820\" y=\"272\" text-anchor=\"start\">and full revascularization</text></g>\n</svg>\n",
+   "hidden": [
+    "#pt",
+    "#l-r"
+   ],
+   "steps": [
+    {
+     "cue": "p",
+     "do": "pulse",
+     "target": "#scar",
+     "times": 2,
+     "scale": 1.04
+    },
+    {
+     "do": "show",
+     "target": "#pt",
+     "at": 0.6,
+     "dur": 0.8,
+     "note": "Aneurysm resection and patch repair."
+    },
+    {
+     "do": "hide",
+     "target": "#scar",
+     "at": 1.2,
+     "dur": 0.6
+    },
+    {
+     "cue": "r",
+     "do": "show",
+     "target": "#l-r",
+     "at": 0.2,
+     "note": "Residual LV function and revascularization decide the risk."
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "say": "{a}Class four heart failure, left main disease, and an emergency operation all raise early mortality. {b}The size and the location of the aneurysm do not.",
+   "title": "What raises the risk",
+   "head": [
+    "Factor",
+    "Early mortality"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "Class IV failure",
+      "Raised"
+     ],
+     "cue": "a"
+    },
+    {
+     "cells": [
+      "Left main disease",
+      "Raised"
+     ]
+    },
+    {
+     "cells": [
+      "Emergency operation",
+      "Raised"
+     ]
+    },
+    {
+     "cells": [
+      "Size of the aneurysm",
+      "Not raised"
+     ],
+     "cue": "b",
+     "hi": true
+    },
+    {
+     "cells": [
+      "Location",
+      "Not raised"
+     ],
+     "hi": true
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}The patient, not the aneurysm. {answer}Size and location do not raise it.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Risk lies in the **patient,** not the bulge"
+    }
+   ],
+   "answer": "B, E"
+  }
+ ],
+ "look": "plate"
+}

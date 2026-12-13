@@ -1,0 +1,123 @@
+{
+ "id": "medcos-q0060",
+ "topic": "The number that predicts",
+ "source": "MedCosmos · Q60",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which radionuclide variable carries the most prognostic information in coronary artery disease?",
+   "text": "Most **prognostic** radionuclide variable in CAD?"
+  },
+  {
+   "type": "answer",
+   "say": "The answer is {reveal}A. {state}The exercise ejection fraction.",
+   "options": [
+    "Exercise ejection fraction",
+    "Change in regional wall motion",
+    "Maximal exercise cardiac output",
+    "Change in heart rate"
+   ],
+   "correct": 0,
+   "statement": "**Exercise ejection fraction.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Under stress",
+   "say": "{r}At rest, the ventricle may look normal. {e}During exercise, an ischaemic ventricle fails to rise, and its ejection fraction falls. {f}The exercise ejection fraction reflects both the ischaemia and the underlying function. A fall marks much muscle at risk, and a worse outlook.",
+   "svg": "<svg viewBox=\"100 40 1160 940\" xmlns=\"http://www.w3.org/2000/svg\">\n  <path id=\"law\" class=\"wall\" d=\"M262 300 L262 164 C262 54 638 54 638 164 L638 300 Z\"/><path id=\"la\" class=\"cavity\" d=\"M300 300 L300 170 C300 96 600 96 600 170 L600 300 Z\"/>\n  <path id=\"lw\" class=\"muscle\" d=\"M250 300 C250 560 350 780 450 824 C550 780 650 560 650 300 Z\"/><path id=\"lc\" class=\"cavity\" d=\"M300 300 C300 520 380 720 450 762 C520 720 600 520 600 300 Z\"/>\n  <g id=\"pa\"><path class=\"muscle-dark\" d=\"M346 690 L360 596 L386 600 L392 706 Z\"/></g><g id=\"pp\"><path class=\"muscle-dark\" d=\"M554 690 L540 596 L514 600 L508 706 Z\"/></g>\n  <path id=\"ca\" class=\"chord\" d=\"M454 332 L372 600\"/><path id=\"cp\" class=\"chord\" d=\"M446 332 L528 600\"/>\n  <path id=\"ant\" class=\"leaflet\" d=\"M300 300 L454 332\"/><path id=\"post\" class=\"leaflet\" d=\"M600 300 L446 332\"/>\n\n  <g id=\"g1\"><rect x=\"820\" y=\"240\" width=\"90\" height=\"420\" rx=\"10\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"3\"/><rect id=\"grf\" x=\"826\" y=\"430\" width=\"78\" height=\"224\" rx=\"6\" fill=\"#2F7D5B\"/><text class=\"s\" x=\"865.0\" y=\"694\" text-anchor=\"middle\">rest</text></g>\n  <g id=\"g2\"><rect x=\"980\" y=\"240\" width=\"90\" height=\"420\" rx=\"10\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"3\"/><rect id=\"gef\" x=\"986\" y=\"430\" width=\"78\" height=\"224\" rx=\"6\" fill=\"#C0392B\"/><text class=\"s\" x=\"1025.0\" y=\"694\" text-anchor=\"middle\">exercise</text></g>\n  <text id=\"tr\" x=\"865\" y=\"220\" text-anchor=\"middle\" style=\"font-size:30px;font-weight:700;fill:#2F7D5B\">EF 55%</text>\n  <text id=\"te\" x=\"1025\" y=\"220\" text-anchor=\"middle\" style=\"font-size:30px;font-weight:700;fill:#C0392B\">EF 40%</text>\n  <g id=\"l-f\"><text class=\"bad\" x=\"760\" y=\"790\" text-anchor=\"start\">a fall with exercise: much</text><text class=\"bad\" x=\"760\" y=\"826\" text-anchor=\"start\">muscle at risk, a worse outlook</text></g>\n</svg>\n",
+   "hidden": [
+    "#g1",
+    "#g2",
+    "#tr",
+    "#te",
+    "#l-f"
+   ],
+   "steps": [
+    {
+     "cue": "r",
+     "do": "show",
+     "target": "#g1",
+     "pop": true
+    },
+    {
+     "do": "show",
+     "target": "#tr",
+     "at": 0.3,
+     "pop": true
+    },
+    {
+     "do": "to",
+     "target": "#lc",
+     "at": 0.4,
+     "dur": 0.6,
+     "repeat": 3,
+     "yoyo": true,
+     "note": "Rest: normal function.",
+     "to": {
+      "scale": 0.9,
+      "svgOrigin": "450 500"
+     }
+    },
+    {
+     "cue": "e",
+     "do": "show",
+     "target": "#g2",
+     "pop": true
+    },
+    {
+     "do": "to",
+     "target": "#gef",
+     "at": 0.3,
+     "dur": 1.2,
+     "note": "Exercise: the EF falls with ischaemia.",
+     "to": {
+      "attr": {
+       "y": 491,
+       "height": 163
+      }
+     }
+    },
+    {
+     "do": "show",
+     "target": "#te",
+     "at": 1.2,
+     "pop": true
+    },
+    {
+     "cue": "f",
+     "do": "show",
+     "target": "#l-f",
+     "at": 0.2,
+     "note": "The strongest radionuclide predictor of outcome."
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{b}Changes in regional wall motion, the maximal cardiac output and the heart rate all add information, but each predicts the outcome less well than the exercise ejection fraction.",
+   "items": [
+    {
+     "cue": "b",
+     "option": "Wall motion, output, heart rate",
+     "why": "Less **prognostic** than exercise EF."
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}How the ventricle does under stress. {answer}The exercise ejection fraction.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "**Exercise EF** predicts best"
+    }
+   ],
+   "answer": "A · **Exercise EF**"
+  }
+ ],
+ "look": "plate"
+}
