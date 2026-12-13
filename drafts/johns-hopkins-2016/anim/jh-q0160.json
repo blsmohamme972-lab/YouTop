@@ -1,0 +1,199 @@
+{
+ "id": "jh-q0160",
+ "topic": "Aortic valve disease",
+ "source": "Johns Hopkins · Q32.5",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which is true regarding aortic valve replacement?",
+   "text": "Which is true regarding **aortic valve replacement?**"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}B. {state}Full root replacement with a Freestyle bioprosthesis has nearly 100 percent freedom from aortic insufficiency and reoperation at 8 years.",
+   "options": [
+    "Posterior annular enlargement treats patient-prosthesis mismatch",
+    "Freestyle full root: nearly 100% freedom from AI and reoperation at 8 years",
+    "Everting annular sutures allow the largest prosthesis",
+    "Mismatch significantly reduces short and long-term survival",
+    "Homografts calcify early and rapidly"
+   ],
+   "correct": 1,
+   "statement": "**Freestyle full root:** nearly 100% free of AI and reoperation at 8 years."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "A whole root, with no frame",
+   "say": "{o}In a full root replacement, the patient's valve and sinuses are removed together. {f}The Freestyle is a pig's aortic root: its own valve, in its own sinuses, with no stent frame. {s}It is sewn in below and above, and the coronary arteries are joined to it as buttons. {w}With no frame, the valve opens wide, and closes without a leak.",
+   "svg": "<svg viewBox=\"60 80 800 860\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><g id=\"roots\"><path class=\"muscle\" d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\"/><path d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" fill=\"url(#hatch)\" stroke=\"none\" opacity=\".55\"/><mask id=\"s3k1\"><path d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" fill=\"#fff\"/><path d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" fill=\"#000\" transform=\"translate(-9 -11)\"/></mask><path class=\"shade\" d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" mask=\"url(#s3k1)\"/></g><path id=\"rooto\" d=\"M376 634 L524 634 L548 890 L378 890 Z\" fill=\"#F7DAD3\"/><g id=\"rootm\"><path d=\"M528 640 C534 720 542 800 550 880\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"16\" stroke-linecap=\"round\"/><path d=\"M528 640 C534 720 542 800 550 880\" fill=\"none\" stroke=\"#F1E6CB\" stroke-width=\"10\" stroke-linecap=\"round\"/></g><g id=\"rootlc\"><path d=\"M572 510 C628 500 668 530 698 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"20\"/><path class=\"body\" d=\"M572 510 C628 500 668 530 698 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"16\"/><path d=\"M572 510 C628 500 668 530 698 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"4.8\" transform=\"translate(-2.2 -2.6)\"/></g><g id=\"rootrc\"><path d=\"M328 510 C272 500 232 530 202 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"20\"/><path class=\"body\" d=\"M328 510 C272 500 232 530 202 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"16\"/><path d=\"M328 510 C272 500 232 530 202 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"4.8\" transform=\"translate(-2.2 -2.6)\"/></g><g id=\"root\"><path d=\"M372 640 C342 610 322 570 322 520 C322 470 360 440 366 410 L366 120 L534 120 L534 410 C540 440 578 470 578 520 C578 570 558 610 528 640 Z\" fill=\"#F7DAD3\" stroke=\"#8C2B21\" stroke-width=\"26\" stroke-linejoin=\"round\"/><path d=\"M372 640 C342 610 322 570 322 520 C322 470 360 440 366 410 L366 120 L534 120 L534 410 C540 440 578 470 578 520 C578 570 558 610 528 640 Z\" fill=\"#F7DAD3\" stroke=\"#D9584A\" stroke-width=\"19\" stroke-linejoin=\"round\"/><path d=\"M372 640 C342 610 322 570 322 520 C322 470 360 440 366 410 L366 120 L534 120 L534 410 C540 440 578 470 578 520 C578 570 558 610 528 640 Z\" fill=\"#F7DAD3\" stroke=\"#F08A7B\" stroke-width=\"5.3\" stroke-linejoin=\"round\" transform=\"translate(-3.0 -1.9)\"/></g><rect class=\"cap\" x=\"326\" y=\"98\" width=\"248\" height=\"24\" fill=\"#F3F0EA\"/><path d=\"M386 641 L514 641\" stroke=\"#F7DAD3\" stroke-width=\"30\"/><g id=\"rootL\"><path d=\"M372 640 C380 564 420 540 446 580\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"15\" stroke-linecap=\"round\"/><path d=\"M372 640 C380 564 420 540 446 580\" fill=\"none\" stroke=\"#F1E6CB\" stroke-width=\"9\" stroke-linecap=\"round\"/></g><g id=\"rootR\"><path d=\"M528 640 C520 564 480 540 454 580\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"15\" stroke-linecap=\"round\"/><path d=\"M528 640 C520 564 480 540 454 580\" fill=\"none\" stroke=\"#F1E6CB\" stroke-width=\"9\" stroke-linecap=\"round\"/></g>\n  <g id=\"pig\"><g id=\"pw\"><path d=\"M372 640 C342 610 322 570 322 520 C322 470 360 440 366 410 L366 300 L534 300 L534 410 C540 440 578 470 578 520 C578 570 558 610 528 640 Z\" fill=\"#F7DAD3\" stroke=\"#8F8A80\" stroke-width=\"26\" stroke-linejoin=\"round\"/><path d=\"M372 640 C342 610 322 570 322 520 C322 470 360 440 366 410 L366 300 L534 300 L534 410 C540 440 578 470 578 520 C578 570 558 610 528 640 Z\" fill=\"#F7DAD3\" stroke=\"#DDD8CF\" stroke-width=\"19\" stroke-linejoin=\"round\"/><path d=\"M372 640 C342 610 322 570 322 520 C322 470 360 440 366 410 L366 300 L534 300 L534 410 C540 440 578 470 578 520 C578 570 558 610 528 640 Z\" fill=\"#F7DAD3\" stroke=\"#F2EFE9\" stroke-width=\"5.3\" stroke-linejoin=\"round\" transform=\"translate(-3.0 -1.9)\"/></g><g id=\"pL\"><path d=\"M372 640 C380 564 420 540 446 580\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"15\" stroke-linecap=\"round\"/><path d=\"M372 640 C380 564 420 540 446 580\" fill=\"none\" stroke=\"#F1E6CB\" stroke-width=\"9\" stroke-linecap=\"round\"/></g><g id=\"pR\"><path d=\"M528 640 C520 564 480 540 454 580\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"15\" stroke-linecap=\"round\"/><path d=\"M528 640 C520 564 480 540 454 580\" fill=\"none\" stroke=\"#F1E6CB\" stroke-width=\"9\" stroke-linecap=\"round\"/></g></g>\n  <path id=\"s1\" d=\"M366 650 L534 650\" fill=\"none\" stroke=\"#25282D\" stroke-width=\"3\" stroke-dasharray=\"3 8\"/><path id=\"s2\" d=\"M360 300 L540 300\" fill=\"none\" stroke=\"#25282D\" stroke-width=\"3\" stroke-dasharray=\"3 8\"/><g id=\"b1\"><circle cx=\"326\" cy=\"512\" r=\"26\" fill=\"none\" stroke=\"#25282D\" stroke-width=\"4\" stroke-dasharray=\"4 7\"/></g><g id=\"b2\"><circle cx=\"574\" cy=\"512\" r=\"26\" fill=\"none\" stroke=\"#25282D\" stroke-width=\"4\" stroke-dasharray=\"4 7\"/></g>\n  <path id=\"fw\" d=\"M450 860 L450 180\" fill=\"none\" stroke=\"none\"/>\n  <g id=\"l-o\"><text x=\"80\" y=\"200\" text-anchor=\"start\">The diseased</text><text x=\"80\" y=\"236\" text-anchor=\"start\">root is removed</text></g>\n  <g id=\"l-f\"><text class=\"hl\" x=\"80\" y=\"200\" text-anchor=\"start\">Freestyle:</text><text class=\"hl\" x=\"80\" y=\"236\" text-anchor=\"start\">a pig's root,</text><text class=\"hl\" x=\"80\" y=\"272\" text-anchor=\"start\">no stent</text></g>\n  <g id=\"l-b\"><path class=\"lead\" d=\"M616 470 L598 512\"/><circle class=\"dot\" cx=\"598\" cy=\"512\" r=\"6\"/><text class=\"s\" x=\"620\" y=\"470\" text-anchor=\"start\">coronary</text><text class=\"s\" x=\"620\" y=\"500\" text-anchor=\"start\">buttons</text></g>\n  <g id=\"l-w\"><text class=\"good\" x=\"600\" y=\"800\" text-anchor=\"start\">wide opening,</text><text class=\"good\" x=\"600\" y=\"836\" text-anchor=\"start\">no leak</text></g>\n</svg>\n",
+   "hidden": [
+    "#pig",
+    "#b1",
+    "#b2",
+    "#l-o",
+    "#l-f",
+    "#l-b",
+    "#l-w"
+   ],
+   "steps": [
+    {
+     "cue": "o",
+     "do": "to",
+     "target": "#root, #rootL, #rootR",
+     "dur": 0.8,
+     "note": "Full root replacement: valve and sinuses are excised.",
+     "to": {
+      "opacity": 0.25
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-o",
+     "at": 0.2
+    },
+    {
+     "cue": "f",
+     "do": "show",
+     "target": "#pig",
+     "dur": 1.0,
+     "note": "The Freestyle bioprosthesis: a stentless porcine aortic root."
+    },
+    {
+     "do": "hide",
+     "target": "#l-o",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#l-f",
+     "at": 0.4
+    },
+    {
+     "cue": "s",
+     "do": "draw",
+     "target": "#s1",
+     "dur": 0.8,
+     "note": "Sewn at the annulus and the aorta; the coronary arteries are reimplanted."
+    },
+    {
+     "do": "draw",
+     "target": "#s2",
+     "at": 0.6,
+     "dur": 0.8
+    },
+    {
+     "do": "show",
+     "target": "#b1, #b2",
+     "at": 1.4,
+     "pop": true
+    },
+    {
+     "do": "show",
+     "target": "#l-b",
+     "at": 1.6
+    },
+    {
+     "cue": "w",
+     "do": "to",
+     "target": "#pL path",
+     "dur": 0.6,
+     "note": "No stent: a wide orifice, and a competent valve.",
+     "to": {
+      "attr": {
+       "d": "M372 640 C366 590 374 540 392 490"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#pR path",
+     "dur": 0.6,
+     "to": {
+      "attr": {
+       "d": "M528 640 C534 590 526 540 508 490"
+      }
+     }
+    },
+    {
+     "do": "flow",
+     "path": "#fw",
+     "at": 0.3,
+     "count": 6,
+     "dur": 1.2,
+     "color": "#C0392B",
+     "r": 9
+    },
+    {
+     "do": "to",
+     "target": "#pL path",
+     "at": 3.0,
+     "dur": 0.5,
+     "to": {
+      "attr": {
+       "d": "M372 640 C380 564 420 540 446 580"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#pR path",
+     "at": 3.0,
+     "dur": 0.5,
+     "to": {
+      "attr": {
+       "d": "M528 640 C520 564 480 540 454 580"
+      }
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-w",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "say": "{n}Freedom from aortic insufficiency, and from reoperation: nearly 100 percent.",
+   "title": "At 8 years",
+   "cue": "n",
+   "value": "≈100",
+   "unit": "%",
+   "caption": "free of AI and of reoperation",
+   "sub": "Freestyle full root, 8 years"
+  },
+  {
+   "type": "points",
+   "say": "{a}Everting sutures mean a smaller prosthesis, not a larger one. {b}Homografts fail late, by degeneration, not by early calcification.",
+   "title": "The other options",
+   "items": [
+    {
+     "cue": "a",
+     "text": "Everting sutures: a **smaller** prosthesis",
+     "icon": "cross"
+    },
+    {
+     "cue": "b",
+     "text": "Homografts: **late** degeneration, not early calcification",
+     "icon": "cross"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}A stentless root keeps the whole opening. {answer}Full root replacement with a Freestyle bioprosthesis: nearly 100 percent freedom from insufficiency and reoperation at 8 years.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "No stent: **the whole opening**"
+    }
+   ],
+   "answer": "B · **Freestyle full root: ≈100% at 8 years**"
+  }
+ ],
+ "look": "plate"
+}

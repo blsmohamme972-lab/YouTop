@@ -1,0 +1,326 @@
+{
+ "id": "jh-q0164",
+ "topic": "Aortic root surgery",
+ "source": "Johns Hopkins · Q33.4",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which dimension is correct for consideration of surgery to replace the ascending aorta?",
+   "text": "Which dimension is correct for **replacing the ascending aorta?**"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}E. {state}All of the above.",
+   "options": [
+    "No connective tissue disorder: 5.5 cm",
+    "Marfan syndrome: 5.0 cm",
+    "Bicuspid aortic valve: 4.5 cm",
+    "Loeys-Dietz syndrome: 4.0 cm",
+    "All of the above"
+   ],
+   "correct": 4,
+   "statement": "Four patients, four thresholds: **all correct.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "The weaker the wall, the smaller the number",
+   "say": "{a}The ascending aorta is replaced when its diameter passes a threshold, and the threshold depends on the wall. {l}In Loeys-Dietz syndrome, the aorta dissects while still small: 4 centimetres. {b}With a bicuspid aortic valve: 4.5, above all when the valve is being operated on. {m}In Marfan syndrome: 5 centimetres. {n}With no connective tissue disorder: 5.5.",
+   "svg": "<svg viewBox=\"-60 80 960 860\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><g id=\"roots\"><path class=\"muscle\" d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\"/><path d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" fill=\"url(#hatch)\" stroke=\"none\" opacity=\".55\"/><mask id=\"s3k1\"><path d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" fill=\"#fff\"/><path d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" fill=\"#000\" transform=\"translate(-9 -11)\"/></mask><path class=\"shade\" d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" mask=\"url(#s3k1)\"/></g><path id=\"rooto\" d=\"M376 634 L524 634 L548 890 L378 890 Z\" fill=\"#F7DAD3\"/><g id=\"rootm\"><path d=\"M528 640 C534 720 542 800 550 880\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"16\" stroke-linecap=\"round\"/><path d=\"M528 640 C534 720 542 800 550 880\" fill=\"none\" stroke=\"#F1E6CB\" stroke-width=\"10\" stroke-linecap=\"round\"/></g><g id=\"rootlc\"><path d=\"M572 510 C628 500 668 530 698 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"20\"/><path class=\"body\" d=\"M572 510 C628 500 668 530 698 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"16\"/><path d=\"M572 510 C628 500 668 530 698 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"4.8\" transform=\"translate(-2.2 -2.6)\"/></g><g id=\"rootrc\"><path d=\"M328 510 C272 500 232 530 202 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"20\"/><path class=\"body\" d=\"M328 510 C272 500 232 530 202 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"16\"/><path d=\"M328 510 C272 500 232 530 202 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"4.8\" transform=\"translate(-2.2 -2.6)\"/></g><g id=\"root\"><path d=\"M372 640 C342 610 322 570 322 520 C322 470 360 440 366 410 L366 120 L534 120 L534 410 C540 440 578 470 578 520 C578 570 558 610 528 640 Z\" fill=\"#F7DAD3\" stroke=\"#8C2B21\" stroke-width=\"26\" stroke-linejoin=\"round\"/><path d=\"M372 640 C342 610 322 570 322 520 C322 470 360 440 366 410 L366 120 L534 120 L534 410 C540 440 578 470 578 520 C578 570 558 610 528 640 Z\" fill=\"#F7DAD3\" stroke=\"#D9584A\" stroke-width=\"19\" stroke-linejoin=\"round\"/><path d=\"M372 640 C342 610 322 570 322 520 C322 470 360 440 366 410 L366 120 L534 120 L534 410 C540 440 578 470 578 520 C578 570 558 610 528 640 Z\" fill=\"#F7DAD3\" stroke=\"#F08A7B\" stroke-width=\"5.3\" stroke-linejoin=\"round\" transform=\"translate(-3.0 -1.9)\"/></g><rect class=\"cap\" x=\"326\" y=\"98\" width=\"248\" height=\"24\" fill=\"#F3F0EA\"/><path d=\"M386 641 L514 641\" stroke=\"#F7DAD3\" stroke-width=\"30\"/><g id=\"rootL\"><path d=\"M372 640 C380 564 420 540 446 580\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"15\" stroke-linecap=\"round\"/><path d=\"M372 640 C380 564 420 540 446 580\" fill=\"none\" stroke=\"#F1E6CB\" stroke-width=\"9\" stroke-linecap=\"round\"/></g><g id=\"rootR\"><path d=\"M528 640 C520 564 480 540 454 580\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"15\" stroke-linecap=\"round\"/><path d=\"M528 640 C520 564 480 540 454 580\" fill=\"none\" stroke=\"#F1E6CB\" stroke-width=\"9\" stroke-linecap=\"round\"/></g>\n  <g id=\"cal\"><path d=\"M366 330 L534 330 M366 310 L366 350 M534 310 L534 350\" stroke=\"#25282D\" stroke-width=\"6\" fill=\"none\"/></g><text id=\"n40\" x=\"450\" y=\"292\" text-anchor=\"middle\" style=\"font-size:52px;font-weight:700;fill:#25282D\">4.0 cm</text><text id=\"n45\" x=\"450\" y=\"292\" text-anchor=\"middle\" style=\"font-size:52px;font-weight:700;fill:#25282D\">4.5 cm</text><text id=\"n50\" x=\"450\" y=\"292\" text-anchor=\"middle\" style=\"font-size:52px;font-weight:700;fill:#25282D\">5.0 cm</text><text id=\"n55\" x=\"450\" y=\"292\" text-anchor=\"middle\" style=\"font-size:52px;font-weight:700;fill:#25282D\">5.5 cm</text>\n  <g id=\"b40\"><rect x=\"-40\" y=\"200\" width=\"306\" height=\"46\" rx=\"23\" fill=\"#8E5C80\"/><text x=\"113.0\" y=\"232\" text-anchor=\"middle\" style=\"fill:#FBF9F4;font-size:26px;font-weight:600\">Loeys-Dietz · 4.0</text></g><g id=\"b45\"><rect x=\"-40\" y=\"270\" width=\"354\" height=\"46\" rx=\"23\" fill=\"#2D6CB0\"/><text x=\"137.0\" y=\"302\" text-anchor=\"middle\" style=\"fill:#FBF9F4;font-size:26px;font-weight:600\">bicuspid valve · 4.5</text></g><g id=\"b50\"><rect x=\"-40\" y=\"340\" width=\"226\" height=\"46\" rx=\"23\" fill=\"#C98A1B\"/><text x=\"73.0\" y=\"372\" text-anchor=\"middle\" style=\"fill:#FBF9F4;font-size:26px;font-weight:600\">Marfan · 5.0</text></g><g id=\"b55\"><rect x=\"-40\" y=\"410\" width=\"306\" height=\"46\" rx=\"23\" fill=\"#2F7D5B\"/><text x=\"113.0\" y=\"442\" text-anchor=\"middle\" style=\"fill:#FBF9F4;font-size:26px;font-weight:600\">no disorder · 5.5</text></g>\n  <g id=\"l-a\"><text x=\"620\" y=\"200\" text-anchor=\"start\">ascending aorta:</text><text x=\"620\" y=\"236\" text-anchor=\"start\">its diameter</text></g>\n</svg>\n",
+   "hidden": [
+    "#cal",
+    "#n40",
+    "#n45",
+    "#n50",
+    "#n55",
+    "#b40",
+    "#b45",
+    "#b50",
+    "#b55",
+    "#l-a"
+   ],
+   "steps": [
+    {
+     "cue": "a",
+     "do": "show",
+     "target": "#cal",
+     "note": "Surgery is considered at a diameter that depends on the patient."
+    },
+    {
+     "do": "show",
+     "target": "#l-a",
+     "at": 0.2
+    },
+    {
+     "cue": "l",
+     "do": "to",
+     "target": "#root path",
+     "dur": 1.2,
+     "ease": "power1.inOut",
+     "note": "Loeys-Dietz syndrome: about 4.0 cm.",
+     "to": {
+      "attr": {
+       "d": "M372 640 C342 610 322 570 322 520 C322 470 344 440 350 410 L350 120 L550 120 L550 410 C556 440 578 470 578 520 C578 570 558 610 528 640 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#cal",
+     "dur": 1.2,
+     "ease": "power1.inOut",
+     "to": {
+      "scaleX": 1.1904761904761905,
+      "svgOrigin": "450 330"
+     }
+    },
+    {
+     "do": "to",
+     "target": "#rootlc",
+     "dur": 1.2,
+     "to": {
+      "x": 0
+     }
+    },
+    {
+     "do": "to",
+     "target": "#rootrc",
+     "dur": 1.2,
+     "to": {
+      "x": 0
+     }
+    },
+    {
+     "do": "show",
+     "target": "#n40",
+     "at": 0.6
+    },
+    {
+     "do": "show",
+     "target": "#b40",
+     "at": 0.8,
+     "pop": true
+    },
+    {
+     "cue": "b",
+     "do": "to",
+     "target": "#root path",
+     "dur": 1.2,
+     "ease": "power1.inOut",
+     "note": "Bicuspid aortic valve: 4.5 cm.",
+     "to": {
+      "attr": {
+       "d": "M372 640 C342 610 322 570 322 520 C322 470 330 440 336 410 L336 120 L564 120 L564 410 C570 440 578 470 578 520 C578 570 558 610 528 640 Z"
+      }
+     }
+    },
+    {
+     "do": "hide",
+     "target": "#n40",
+     "dur": 0.2
+    },
+    {
+     "do": "to",
+     "target": "#cal",
+     "dur": 1.2,
+     "ease": "power1.inOut",
+     "to": {
+      "scaleX": 1.3571428571428572,
+      "svgOrigin": "450 330"
+     }
+    },
+    {
+     "do": "to",
+     "target": "#rootlc",
+     "dur": 1.2,
+     "to": {
+      "x": 0
+     }
+    },
+    {
+     "do": "to",
+     "target": "#rootrc",
+     "dur": 1.2,
+     "to": {
+      "x": 0
+     }
+    },
+    {
+     "do": "show",
+     "target": "#n45",
+     "at": 0.6
+    },
+    {
+     "do": "show",
+     "target": "#b45",
+     "at": 0.8,
+     "pop": true
+    },
+    {
+     "cue": "m",
+     "do": "to",
+     "target": "#root path",
+     "dur": 1.2,
+     "ease": "power1.inOut",
+     "note": "Marfan syndrome: 5.0 cm.",
+     "to": {
+      "attr": {
+       "d": "M372 640 C342 610 314 570 314 520 C314 470 316 440 322 410 L322 120 L578 120 L578 410 C584 440 586 470 586 520 C586 570 558 610 528 640 Z"
+      }
+     }
+    },
+    {
+     "do": "hide",
+     "target": "#n45",
+     "dur": 0.2
+    },
+    {
+     "do": "to",
+     "target": "#cal",
+     "dur": 1.2,
+     "ease": "power1.inOut",
+     "to": {
+      "scaleX": 1.5238095238095237,
+      "svgOrigin": "450 330"
+     }
+    },
+    {
+     "do": "to",
+     "target": "#rootlc",
+     "dur": 1.2,
+     "to": {
+      "x": 8
+     }
+    },
+    {
+     "do": "to",
+     "target": "#rootrc",
+     "dur": 1.2,
+     "to": {
+      "x": -8
+     }
+    },
+    {
+     "do": "show",
+     "target": "#n50",
+     "at": 0.6
+    },
+    {
+     "do": "show",
+     "target": "#b50",
+     "at": 0.8,
+     "pop": true
+    },
+    {
+     "cue": "n",
+     "do": "to",
+     "target": "#root path",
+     "dur": 1.2,
+     "ease": "power1.inOut",
+     "note": "No connective tissue disorder: 5.5 cm.",
+     "to": {
+      "attr": {
+       "d": "M372 640 C342 610 300 570 300 520 C300 470 302 440 308 410 L308 120 L592 120 L592 410 C598 440 600 470 600 520 C600 570 558 610 528 640 Z"
+      }
+     }
+    },
+    {
+     "do": "hide",
+     "target": "#n50",
+     "dur": 0.2
+    },
+    {
+     "do": "to",
+     "target": "#cal",
+     "dur": 1.2,
+     "ease": "power1.inOut",
+     "to": {
+      "scaleX": 1.6904761904761905,
+      "svgOrigin": "450 330"
+     }
+    },
+    {
+     "do": "to",
+     "target": "#rootlc",
+     "dur": 1.2,
+     "to": {
+      "x": 22
+     }
+    },
+    {
+     "do": "to",
+     "target": "#rootrc",
+     "dur": 1.2,
+     "to": {
+      "x": -22
+     }
+    },
+    {
+     "do": "show",
+     "target": "#n55",
+     "at": 0.6
+    },
+    {
+     "do": "show",
+     "target": "#b55",
+     "at": 0.8,
+     "pop": true
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "say": "{a}Loeys-Dietz: 4. {b}Bicuspid valve: 4.5. {c}Marfan: 5. {d}No disorder: 5.5 centimetres.",
+   "title": "The four thresholds",
+   "head": [
+    "Patient",
+    "Diameter"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "Loeys-Dietz syndrome",
+      "4.0 cm"
+     ],
+     "cue": "a"
+    },
+    {
+     "cells": [
+      "Bicuspid aortic valve",
+      "4.5 cm"
+     ],
+     "cue": "b"
+    },
+    {
+     "cells": [
+      "Marfan syndrome",
+      "5.0 cm"
+     ],
+     "cue": "c"
+    },
+    {
+     "cells": [
+      "No connective tissue disorder",
+      "5.5 cm"
+     ],
+     "cue": "d"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}The weaker the wall, the earlier the operation. {answer}Every threshold listed is correct: all of the above.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Weaker wall: **earlier** surgery"
+    }
+   ],
+   "answer": "E · **All of the above**"
+  }
+ ],
+ "look": "plate"
+}
