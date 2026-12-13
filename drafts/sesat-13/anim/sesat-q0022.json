@@ -1,0 +1,118 @@
+{
+ "id": "sesat-q0022",
+ "topic": "Size by body size",
+ "source": "SESAT 13 · Q22",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. A thirty-five-year-old with Marfan syndrome has a growing aortic root. The root's cross-sectional area divided by her height is twelve. What is the most appropriate management?",
+   "text": "Marfan root, **area/height = 12?**"
+  },
+  {
+   "type": "answer",
+   "say": "The answer is {reveal}B. {state}Aortic root replacement.",
+   "options": [
+    "Angiotensin receptor blocker",
+    "Aortic root replacement",
+    "CT in six months",
+    "Start a beta-blocker"
+   ],
+   "correct": 1,
+   "statement": "**B.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "A ratio that predicts dissection",
+   "say": "{a}In tall Marfan patients, the diameter alone can mislead. {f}So the root's largest cross-sectional area, in square centimetres, is divided by the height in metres. {t}Above ten, prophylactic root replacement is indicated. {s}She is at twelve, and her root is growing: operate.",
+   "svg": "<svg viewBox=\"60 100 1300 760\" xmlns=\"http://www.w3.org/2000/svg\">\n  <circle id=\"cs\" cx=\"330\" cy=\"430\" r=\"120\" fill=\"#E8A598\" stroke=\"#B4544A\" stroke-width=\"8\"/>\n  <text id=\"t-a\" class=\"s\" x=\"330\" y=\"440\" text-anchor=\"middle\">root area</text>\n  <g id=\"fx\"><text x=\"680\" y=\"360\" style=\"font-size:44px;font-weight:700;fill:#2C2F34\">area (cm²)</text><path d=\"M680 384 L960 384\" stroke=\"#2C2F34\" stroke-width=\"5\"/><text x=\"700\" y=\"440\" style=\"font-size:44px;font-weight:700;fill:#2C2F34\">height (m)</text></g>\n  <g id=\"ten\"><text class=\"good\" x=\"680\" y=\"540\" style=\"font-size:40px;font-weight:700\">above 10: operate</text></g>\n  <g id=\"twelve\"><text class=\"bad\" x=\"680\" y=\"620\" style=\"font-size:40px;font-weight:700\">she is at 12</text></g>\n</svg>\n",
+   "hidden": [
+    "#cs",
+    "#t-a",
+    "#fx",
+    "#ten",
+    "#twelve"
+   ],
+   "steps": [
+    {
+     "cue": "a",
+     "do": "show",
+     "target": "#cs",
+     "dur": 0.4
+    },
+    {
+     "do": "show",
+     "target": "#t-a",
+     "at": 0.2
+    },
+    {
+     "do": "to",
+     "target": "#cs",
+     "at": 0.4,
+     "dur": 1.6,
+     "note": "The root grows.",
+     "to": {
+      "scale": 1.35,
+      "svgOrigin": "330 430"
+     }
+    },
+    {
+     "cue": "f",
+     "do": "show",
+     "target": "#fx",
+     "dur": 0.6,
+     "note": "Area divided by height."
+    },
+    {
+     "cue": "t",
+     "do": "show",
+     "target": "#ten",
+     "pop": true,
+     "note": "Above 10: operate."
+    },
+    {
+     "cue": "s",
+     "do": "show",
+     "target": "#twelve",
+     "pop": true
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{a}Beta-blockers {d}and angiotensin receptor blockers slow growth, but do not replace surgery once the threshold is passed. {c}And six more months risks a dissection.",
+   "items": [
+    {
+     "cue": "a",
+     "option": "ARB",
+     "why": "Slows growth; **not enough.**"
+    },
+    {
+     "cue": "d",
+     "option": "Beta-blocker",
+     "why": "Slows growth; **not enough.**"
+    },
+    {
+     "cue": "c",
+     "option": "CT in 6 months",
+     "why": "Risks **dissection.**"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Marfan: root area over height above ten, operate. {answer}B.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Marfan: **area/height > 10** = root replacement"
+    }
+   ],
+   "answer": "B"
+  }
+ ],
+ "look": "plate"
+}

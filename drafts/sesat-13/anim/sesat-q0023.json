@@ -1,0 +1,145 @@
+{
+ "id": "sesat-q0023",
+ "topic": "When the usual route is dissected",
+ "source": "SESAT 13 · Q23",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. A sixty-one-year-old with an acute type A dissection, tamponade and a cool right arm goes to theatre. The innominate artery arises from the false lumen, and the axillary artery is dissected. What is the best management?",
+   "text": "Type A, **axillary and innominate dissected:** cannulation?"
+  },
+  {
+   "type": "answer",
+   "say": "The answer is {reveal}B. {state}Femoral cannulation, deep hypothermic arrest, and retrograde cerebral perfusion.",
+   "options": [
+    "Central cannulation, DHCA, RCP",
+    "Femoral cannulation, DHCA, RCP",
+    "Left axillary, moderate cooling, ACP",
+    "Right axillary, DHCA, RCP"
+   ],
+   "correct": 1,
+   "statement": "**B.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Another way in, another way to the brain",
+   "say": "{x}The usual first choice, the right axillary artery, is dissected, and the innominate artery arises from the false lumen. {f}So arterial inflow comes from the femoral artery, quick to reach in a patient with tamponade. {c}The body is cooled deeply for circulatory arrest. {r}And the brain is protected by retrograde perfusion through the superior vena cava, without touching the dissected head vessels.",
+   "svg": "<svg viewBox=\"0 0 1360 1000\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><g id=\"svc\"><path d=\"M250 700 L250 80\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#3F4D94\" stroke-width=\"76\"/><mask id=\"s3k1\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M250 700 L250 80\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"70\"/></mask><g mask=\"url(#s3k1)\"><path class=\"dk\" d=\"M250 700 L250 80\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#5B6EBA\" stroke-width=\"70\"/><path class=\"body\" d=\"M250 700 L250 80\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#7F92D6\" stroke-width=\"56.0\" transform=\"translate(-4.9 -5.6)\"/><path class=\"hi\" d=\"M250 700 L250 80\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#AEBBEC\" stroke-width=\"21.0\" transform=\"translate(-10.5 -11.9)\" opacity=\".85\"/></g></g><defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><g id=\"br\"><g><path d=\"M420 190 L390 110 C360 70 280 60 160 70\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"40\"/><mask id=\"s3k2\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M420 190 L390 110 C360 70 280 60 160 70\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"34\"/></mask><g mask=\"url(#s3k2)\"><path class=\"dk\" d=\"M420 190 L390 110 C360 70 280 60 160 70\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"34\"/><path class=\"body\" d=\"M420 190 L390 110 C360 70 280 60 160 70\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"27.2\" transform=\"translate(-2.4 -2.7)\"/><path class=\"hi\" d=\"M420 190 L390 110 C360 70 280 60 160 70\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"10.2\" transform=\"translate(-5.1 -5.8)\" opacity=\".85\"/></g></g><g><path d=\"M510 150 L510 40\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"36\"/><mask id=\"s3k3\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M510 150 L510 40\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"30\"/></mask><g mask=\"url(#s3k3)\"><path class=\"dk\" d=\"M510 150 L510 40\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"30\"/><path class=\"body\" d=\"M510 150 L510 40\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"24.0\" transform=\"translate(-2.1 -2.4)\"/><path class=\"hi\" d=\"M510 150 L510 40\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"9.0\" transform=\"translate(-4.5 -5.1)\" opacity=\".85\"/></g></g><g><path d=\"M600 168 L640 100 C680 60 760 50 860 60\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"38\"/><mask id=\"s3k4\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M600 168 L640 100 C680 60 760 50 860 60\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"32\"/></mask><g mask=\"url(#s3k4)\"><path class=\"dk\" d=\"M600 168 L640 100 C680 60 760 50 860 60\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"32\"/><path class=\"body\" d=\"M600 168 L640 100 C680 60 760 50 860 60\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"25.6\" transform=\"translate(-2.2 -2.6)\"/><path class=\"hi\" d=\"M600 168 L640 100 C680 60 760 50 860 60\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"9.6\" transform=\"translate(-4.8 -5.4)\" opacity=\".85\"/></g></g><g><path d=\"M690 860 L800 860\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"32\"/><mask id=\"s3k5\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M690 860 L800 860\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"26\"/></mask><g mask=\"url(#s3k5)\"><path class=\"dk\" d=\"M690 860 L800 860\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"26\"/><path class=\"body\" d=\"M690 860 L800 860\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"20.8\" transform=\"translate(-1.8 -2.1)\"/><path class=\"hi\" d=\"M690 860 L800 860\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"7.8\" transform=\"translate(-3.9 -4.4)\" opacity=\".85\"/></g></g></g><g id=\"ao\"><path d=\"M360 640 L360 300 C360 110 680 110 680 300 L680 950\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"90\"/><mask id=\"s3k6\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M360 640 L360 300 C360 110 680 110 680 300 L680 950\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"84\"/></mask><g mask=\"url(#s3k6)\"><path class=\"dk\" d=\"M360 640 L360 300 C360 110 680 110 680 300 L680 950\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"84\"/><path class=\"body\" d=\"M360 640 L360 300 C360 110 680 110 680 300 L680 950\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"67.2\" transform=\"translate(-5.9 -6.7)\"/><path class=\"hi\" d=\"M360 640 L360 300 C360 110 680 110 680 300 L680 950\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"25.2\" transform=\"translate(-12.6 -14.3)\" opacity=\".85\"/></g></g>\n  <path id=\"flap\" d=\"M374 640 L374 320 C380 150 660 150 666 320 L666 940\" fill=\"none\" stroke=\"#FBF9F4\" stroke-width=\"6\" stroke-dasharray=\"14 8\"/>\n  <path id=\"x1\" d=\"M150 50 L190 90 M190 50 L150 90\" stroke=\"#2C2F34\" stroke-width=\"9\" stroke-linecap=\"round\"/>\n  <path id=\"x2\" d=\"M380 120 L420 160 M420 120 L380 160\" stroke=\"#2C2F34\" stroke-width=\"9\" stroke-linecap=\"round\"/>\n  <g id=\"fem\"><g><path d=\"M760 990 C720 970 700 960 690 945\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#9A7420\" stroke-width=\"20\"/><mask id=\"s3k7\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M760 990 C720 970 700 960 690 945\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"14\"/></mask><g mask=\"url(#s3k7)\"><path class=\"dk\" d=\"M760 990 C720 970 700 960 690 945\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#C3952E\" stroke-width=\"14\"/><path class=\"body\" d=\"M760 990 C720 970 700 960 690 945\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#E6B94F\" stroke-width=\"11.2\" transform=\"translate(-1.0 -1.1)\"/><path class=\"hi\" d=\"M760 990 C720 970 700 960 690 945\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#F6DC93\" stroke-width=\"4.2\" transform=\"translate(-2.1 -2.4)\" opacity=\".85\"/></g></g></g>\n  <path id=\"up\" d=\"M680 940 L680 320 C680 160 380 160 370 320 L366 620\" fill=\"none\" stroke=\"none\"/>\n  <path id=\"rcp\" d=\"M250 700 L250 90\" fill=\"none\" stroke=\"none\"/>\n  <g id=\"dhca\"><rect x=\"900\" y=\"820\" width=\"380\" height=\"46\" rx=\"23\" fill=\"#2D6CB0\"/><text x=\"1090.0\" y=\"852\" text-anchor=\"middle\" style=\"fill:#FBF9F4;font-size:26px;font-weight:600\">deep hypothermic arrest</text></g>\n  <g id=\"l-x\"><path class=\"lead\" d=\"M890 128 L410 140\"/><circle class=\"dot\" cx=\"410\" cy=\"140\" r=\"6\"/><text class=\"bad\" x=\"900\" y=\"140\" text-anchor=\"start\">right axillary dissected,</text><text class=\"bad\" x=\"900\" y=\"176\" text-anchor=\"start\">innominate from the</text><text class=\"bad\" x=\"900\" y=\"212\" text-anchor=\"start\">false lumen</text></g>\n  <g id=\"l-f\"><path class=\"lead\" d=\"M890 608 L720 960\"/><circle class=\"dot\" cx=\"720\" cy=\"960\" r=\"6\"/><text class=\"good\" x=\"900\" y=\"620\" text-anchor=\"start\">femoral artery:</text><text class=\"good\" x=\"900\" y=\"656\" text-anchor=\"start\">quick inflow</text></g>\n  <g id=\"l-r\"><path class=\"lead\" d=\"M890 388 L260 300\"/><circle class=\"dot\" cx=\"260\" cy=\"300\" r=\"6\"/><text class=\"good\" x=\"900\" y=\"400\" text-anchor=\"start\">retrograde cerebral</text><text class=\"good\" x=\"900\" y=\"436\" text-anchor=\"start\">perfusion through the SVC</text></g>\n</svg>\n",
+   "hidden": [
+    "#flap",
+    "#x1",
+    "#x2",
+    "#fem",
+    "#dhca",
+    "#l-x",
+    "#l-f",
+    "#l-r"
+   ],
+   "steps": [
+    {
+     "cue": "x",
+     "do": "draw",
+     "target": "#flap",
+     "dur": 1.2
+    },
+    {
+     "do": "show",
+     "target": "#x1",
+     "at": 0.8,
+     "pop": true
+    },
+    {
+     "do": "show",
+     "target": "#x2",
+     "at": 1.0,
+     "pop": true
+    },
+    {
+     "do": "show",
+     "target": "#l-x",
+     "at": 1.0
+    },
+    {
+     "cue": "f",
+     "do": "show",
+     "target": "#fem",
+     "dur": 0.6
+    },
+    {
+     "do": "flow",
+     "path": "#up",
+     "at": 0.6,
+     "count": 4,
+     "dur": 2.2,
+     "color": "#C0392B",
+     "r": 10
+    },
+    {
+     "do": "show",
+     "target": "#l-f",
+     "at": 0.6,
+     "note": "Femoral inflow."
+    },
+    {
+     "cue": "c",
+     "do": "show",
+     "target": "#dhca",
+     "pop": true,
+     "note": "Deep hypothermic arrest."
+    },
+    {
+     "cue": "r",
+     "do": "flow",
+     "path": "#rcp",
+     "count": 4,
+     "dur": 2.0,
+     "color": "#2D6CB0",
+     "r": 10,
+     "note": "Retrograde cerebral perfusion."
+    },
+    {
+     "do": "show",
+     "target": "#l-r",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{a}Cannulating a leaking, dissected aorta with tamponade is dangerous. {d}The right axillary is itself dissected. {c}And the left axillary would not reliably reach the brain through a dissected innominate.",
+   "items": [
+    {
+     "cue": "a",
+     "option": "Central cannulation",
+     "why": "**Dangerous** here."
+    },
+    {
+     "cue": "d",
+     "option": "Right axillary",
+     "why": "**Dissected.**"
+    },
+    {
+     "cue": "c",
+     "option": "Left axillary, ACP",
+     "why": "Brain **not reliably** reached."
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Axillary dissected: femoral inflow, deep cooling, retrograde brain perfusion. {answer}B.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Axillary dissected: **femoral + DHCA + RCP**"
+    }
+   ],
+   "answer": "B"
+  }
+ ],
+ "look": "plate"
+}

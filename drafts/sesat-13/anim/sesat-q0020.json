@@ -1,0 +1,109 @@
+{
+ "id": "sesat-q0020",
+ "topic": "One fast scan, then the operating room",
+ "source": "SESAT 13 · Q20",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. A thirty-nine-year-old with chest pain, a loud diastolic murmur and pulmonary oedema is intubated on pressors. An acute type A dissection is suspected. What stat study comes next, before operation?",
+   "text": "Suspected **type A dissection:** which stat study?"
+  },
+  {
+   "type": "answer",
+   "say": "The answer is {reveal}B. {state}A CT scan of the chest and abdomen, then operative repair.",
+   "options": [
+    "Aortogram, then surgery",
+    "CT chest and abdomen, then surgery",
+    "MR angiography, then surgery",
+    "Transthoracic echo, then surgery"
+   ],
+   "correct": 1,
+   "statement": "**B.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "See the whole aorta, quickly",
+   "say": "{d}A tear in the ascending aorta can run through the arch and down to the abdomen. {c}A CT of the chest and abdomen is fast and widely available. In one pass it shows the entry tear, the extent of the dissection, the branch vessels, and any malperfusion: everything that guides the operation.",
+   "svg": "<svg viewBox=\"60 0 1300 1000\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><g id=\"br\"><g><path d=\"M420 190 L390 110 C360 70 280 60 160 70\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"40\"/><mask id=\"s3k1\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M420 190 L390 110 C360 70 280 60 160 70\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"34\"/></mask><g mask=\"url(#s3k1)\"><path class=\"dk\" d=\"M420 190 L390 110 C360 70 280 60 160 70\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"34\"/><path class=\"body\" d=\"M420 190 L390 110 C360 70 280 60 160 70\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"27.2\" transform=\"translate(-2.4 -2.7)\"/><path class=\"hi\" d=\"M420 190 L390 110 C360 70 280 60 160 70\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"10.2\" transform=\"translate(-5.1 -5.8)\" opacity=\".85\"/></g></g><g><path d=\"M510 150 L510 40\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"36\"/><mask id=\"s3k2\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M510 150 L510 40\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"30\"/></mask><g mask=\"url(#s3k2)\"><path class=\"dk\" d=\"M510 150 L510 40\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"30\"/><path class=\"body\" d=\"M510 150 L510 40\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"24.0\" transform=\"translate(-2.1 -2.4)\"/><path class=\"hi\" d=\"M510 150 L510 40\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"9.0\" transform=\"translate(-4.5 -5.1)\" opacity=\".85\"/></g></g><g><path d=\"M600 168 L640 100 C680 60 760 50 860 60\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"38\"/><mask id=\"s3k3\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M600 168 L640 100 C680 60 760 50 860 60\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"32\"/></mask><g mask=\"url(#s3k3)\"><path class=\"dk\" d=\"M600 168 L640 100 C680 60 760 50 860 60\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"32\"/><path class=\"body\" d=\"M600 168 L640 100 C680 60 760 50 860 60\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"25.6\" transform=\"translate(-2.2 -2.6)\"/><path class=\"hi\" d=\"M600 168 L640 100 C680 60 760 50 860 60\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"9.6\" transform=\"translate(-4.8 -5.4)\" opacity=\".85\"/></g></g><g><path d=\"M690 860 L800 860\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"32\"/><mask id=\"s3k4\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M690 860 L800 860\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"26\"/></mask><g mask=\"url(#s3k4)\"><path class=\"dk\" d=\"M690 860 L800 860\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"26\"/><path class=\"body\" d=\"M690 860 L800 860\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"20.8\" transform=\"translate(-1.8 -2.1)\"/><path class=\"hi\" d=\"M690 860 L800 860\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"7.8\" transform=\"translate(-3.9 -4.4)\" opacity=\".85\"/></g></g></g><g id=\"ao\"><path d=\"M360 640 L360 300 C360 110 680 110 680 300 L680 950\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"90\"/><mask id=\"s3k5\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M360 640 L360 300 C360 110 680 110 680 300 L680 950\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"84\"/></mask><g mask=\"url(#s3k5)\"><path class=\"dk\" d=\"M360 640 L360 300 C360 110 680 110 680 300 L680 950\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"84\"/><path class=\"body\" d=\"M360 640 L360 300 C360 110 680 110 680 300 L680 950\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"67.2\" transform=\"translate(-5.9 -6.7)\"/><path class=\"hi\" d=\"M360 640 L360 300 C360 110 680 110 680 300 L680 950\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"25.2\" transform=\"translate(-12.6 -14.3)\" opacity=\".85\"/></g></g>\n  <path id=\"flap\" d=\"M374 640 L374 320 C380 150 660 150 666 320 L666 940\" fill=\"none\" stroke=\"#2C2F34\" stroke-width=\"5\" stroke-dasharray=\"14 8\"/>\n  <rect id=\"scan\" x=\"100\" y=\"20\" width=\"840\" height=\"30\" fill=\"#2D6CB0\" fill-opacity=\".3\"/>\n  <g id=\"l-d\"><path class=\"lead\" d=\"M890 308 L380 420\"/><circle class=\"dot\" cx=\"380\" cy=\"420\" r=\"6\"/><text class=\"bad\" x=\"900\" y=\"320\" text-anchor=\"start\">suspected type A</text><text class=\"bad\" x=\"900\" y=\"356\" text-anchor=\"start\">dissection, unstable</text></g>\n  <g id=\"l-c\"><text class=\"good\" x=\"900\" y=\"560\" text-anchor=\"start\">CT chest and abdomen:</text><text class=\"good\" x=\"900\" y=\"596\" text-anchor=\"start\">the tear, the extent,</text><text class=\"good\" x=\"900\" y=\"632\" text-anchor=\"start\">the branches, malperfusion</text></g>\n</svg>\n",
+   "hidden": [
+    "#flap",
+    "#scan",
+    "#l-d",
+    "#l-c"
+   ],
+   "steps": [
+    {
+     "cue": "d",
+     "do": "draw",
+     "target": "#flap",
+     "dur": 2.0,
+     "note": "The flap runs the length of the aorta."
+    },
+    {
+     "do": "show",
+     "target": "#l-d",
+     "at": 0.8
+    },
+    {
+     "cue": "c",
+     "do": "show",
+     "target": "#scan",
+     "dur": 0.3
+    },
+    {
+     "do": "to",
+     "target": "#scan",
+     "at": 0.3,
+     "dur": 3.0,
+     "ease": "none",
+     "note": "One fast CT, chest and abdomen.",
+     "to": {
+      "y": 920
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-c",
+     "at": 1.4
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{a}An aortogram {c}or MR angiography takes too long, and MR is unsafe in an unstable, intubated patient. {d}A transthoracic echo can show the regurgitation and an effusion, but cannot map the dissection.",
+   "items": [
+    {
+     "cue": "a",
+     "option": "Aortogram",
+     "why": "**Too slow.**"
+    },
+    {
+     "cue": "c",
+     "option": "MR angiography",
+     "why": "Slow, **unsafe** here."
+    },
+    {
+     "cue": "d",
+     "option": "Transthoracic echo",
+     "why": "Cannot **map** it."
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Suspected type A: a stat CT of chest and abdomen, then operate. {answer}B.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Type A suspected: **CT,** then OR"
+    }
+   ],
+   "answer": "B"
+  }
+ ],
+ "look": "plate"
+}

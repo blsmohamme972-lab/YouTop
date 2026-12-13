@@ -1,0 +1,227 @@
+{
+ "id": "sesat-q0018",
+ "topic": "Treat the ventricle first",
+ "source": "SESAT 13 · Q18",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. A sixty-five-year-old with ischaemic cardiomyopathy, an ejection fraction of thirty-five percent and one seventy percent in-stent stenosis, has severe functional mitral regurgitation. What is the best initial treatment?",
+   "text": "Severe **functional MR,** EF 35%: first treatment?"
+  },
+  {
+   "type": "answer",
+   "say": "The answer is {reveal}C. {state}Optimal medical therapy, considering cardiac resynchronization.",
+   "options": [
+    "Chordal-sparing MVR and CABG",
+    "Undersized ring and CABG",
+    "Optimal medicines, consider CRT",
+    "PCI, then edge-to-edge repair"
+   ],
+   "correct": 2,
+   "statement": "**C.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "The leak comes from the ventricle",
+   "say": "{f}In functional regurgitation the leaflets are normal. The dilated ventricle pulls them apart, and the valve leaks. {m}Guideline medicines, {c}and resynchronization when the ECG qualifies, remodel the ventricle. {r}As it shrinks, the leaflets meet better, and the regurgitation can fall a good deal.",
+   "svg": "<svg viewBox=\"100 40 1300 880\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs>\n  <path id=\"law\" class=\"wall\" d=\"M170 300 L212 164 C240 54 660 54 688 164 L730 300 Z\"/><path id=\"la\" class=\"cavity\" d=\"M208 300 L250 170 C270 96 630 96 650 170 L692 300 Z\"/>\n  <path id=\"lw\" class=\"muscle\" d=\"M176 300 C160 596 318 800 450 810 C582 800 740 596 724 300 Z\"/><path id=\"lc\" class=\"cavity\" d=\"M208 300 C196 566 330 766 450 774 C570 766 704 566 692 300 Z\"/>\n  <g id=\"pa\"><path class=\"muscle-dark\" d=\"M346 690 L360 596 L386 600 L392 706 Z\"/></g><g id=\"pp\"><path class=\"muscle-dark\" d=\"M554 690 L540 596 L514 600 L508 706 Z\"/></g>\n  <path id=\"ca\" class=\"chord\" d=\"M398 404 L302 620\"/><path id=\"cp\" class=\"chord\" d=\"M502 404 L598 620\"/>\n  <path id=\"ant\" class=\"leaflet\" d=\"M208 300 L398 404\"/><path id=\"post\" class=\"leaflet\" d=\"M692 300 L502 404\"/>\n\n  <path id=\"jet\" d=\"M452 400 C452 320 452 230 452 140\" fill=\"none\" stroke=\"#7F92D6\" stroke-width=\"22\" stroke-linecap=\"round\" opacity=\".8\"/>\n  <g id=\"b-m\"><rect x=\"900\" y=\"300\" width=\"340\" height=\"46\" rx=\"23\" fill=\"#2F7D5B\"/><text x=\"1070.0\" y=\"332\" text-anchor=\"middle\" style=\"fill:#FBF9F4;font-size:26px;font-weight:600\">guideline medicines</text></g>\n  <g id=\"b-c\"><rect x=\"900\" y=\"380\" width=\"380\" height=\"46\" rx=\"23\" fill=\"#2F7D5B\"/><text x=\"1090.0\" y=\"412\" text-anchor=\"middle\" style=\"fill:#FBF9F4;font-size:26px;font-weight:600\">resynchronization (CRT)</text></g>\n  <g id=\"l-f\"><path class=\"lead\" d=\"M890 608 L598 620\"/><circle class=\"dot\" cx=\"598\" cy=\"620\" r=\"6\"/><text class=\"bad\" x=\"900\" y=\"620\" text-anchor=\"start\">the ventricle pulls the</text><text class=\"bad\" x=\"900\" y=\"656\" text-anchor=\"start\">leaflets apart: functional MR</text></g>\n  <g id=\"l-r\"><text class=\"good\" x=\"900\" y=\"500\" text-anchor=\"start\">a smaller ventricle:</text><text class=\"good\" x=\"900\" y=\"536\" text-anchor=\"start\">less regurgitation</text></g>\n</svg>\n",
+   "hidden": [
+    "#jet",
+    "#b-m",
+    "#b-c",
+    "#l-f",
+    "#l-r"
+   ],
+   "steps": [
+    {
+     "cue": "f",
+     "do": "show",
+     "target": "#jet",
+     "dur": 0.6
+    },
+    {
+     "do": "show",
+     "target": "#l-f",
+     "at": 0.6,
+     "note": "Functional MR."
+    },
+    {
+     "cue": "m",
+     "do": "show",
+     "target": "#b-m",
+     "pop": true
+    },
+    {
+     "cue": "c",
+     "do": "show",
+     "target": "#b-c",
+     "pop": true
+    },
+    {
+     "cue": "r",
+     "do": "to",
+     "target": "#lw",
+     "dur": 2.0,
+     "ease": "power2.inOut",
+     "note": "Remodelling: less regurgitation.",
+     "to": {
+      "attr": {
+       "d": "M236 300 C226 520 300 690 450 700 C600 690 674 520 664 300 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#lc",
+     "dur": 2.0,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M276 300 C268 500 330 650 450 656 C570 650 632 500 624 300 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#la",
+     "dur": 2.0,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M276 300 L290 170 C300 96 600 96 610 170 L624 300 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#law",
+     "dur": 2.0,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M238 300 L252 164 C262 54 638 54 648 164 L662 300 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#ant",
+     "dur": 2.0,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M276 300 L452 336"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#post",
+     "dur": 2.0,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M624 300 L448 336"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#ca",
+     "dur": 2.0,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M452 336 L372 560"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#cp",
+     "dur": 2.0,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M448 336 L528 560"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#pa",
+     "dur": 2.0,
+     "ease": "power2.inOut",
+     "to": {
+      "x": 0,
+      "y": -40
+     }
+    },
+    {
+     "do": "to",
+     "target": "#pp",
+     "dur": 2.0,
+     "ease": "power2.inOut",
+     "to": {
+      "x": 0,
+      "y": -40
+     }
+    },
+    {
+     "cue": "r",
+     "do": "to",
+     "target": "#jet",
+     "dur": 2.0,
+     "to": {
+      "attr": {
+       "stroke-width": 6
+      }
+     }
+    },
+    {
+     "cue": "r",
+     "do": "show",
+     "target": "#l-r",
+     "at": 1.2
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{a}Surgery {d}or a transcatheter edge-to-edge repair is considered only if severe regurgitation and symptoms persist despite optimal therapy. {b}And one in-stent stenosis does not by itself call for bypass.",
+   "items": [
+    {
+     "cue": "a",
+     "option": "MVR or ring with CABG",
+     "why": "Only if MR **persists** on therapy."
+    },
+    {
+     "cue": "d",
+     "option": "PCI and edge-to-edge",
+     "why": "**After** optimal therapy."
+    },
+    {
+     "cue": "b",
+     "option": "CABG for one lesion",
+     "why": "**Not** by itself."
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Functional MR: treat the ventricle first. {answer}C.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Functional MR: **GDMT ± CRT** first"
+    }
+   ],
+   "answer": "C"
+  }
+ ],
+ "look": "plate"
+}

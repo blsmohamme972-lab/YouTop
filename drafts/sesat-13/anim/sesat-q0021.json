@@ -1,0 +1,154 @@
+{
+ "id": "sesat-q0021",
+ "topic": "Calm the aorta",
+ "source": "SESAT 13 · Q21",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. A fifty-one-year-old hypertensive has an acute type B dissection from the left subclavian to below the kidneys. He has equal pulses and no malperfusion. What is the best next step?",
+   "text": "**Uncomplicated type B** dissection: next step?"
+  },
+  {
+   "type": "answer",
+   "say": "The answer is {reveal}A. {state}Beta-blockade in the ICU, with blood pressure monitoring and pain control.",
+   "options": [
+    "Beta-blockade in the ICU",
+    "Vasodilators in the ICU",
+    "Endovascular repair",
+    "Open replacement"
+   ],
+   "correct": 0,
+   "statement": "**A.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Slower, softer beats",
+   "say": "{d}The tear starts beyond the left subclavian artery. With equal pulses, no malperfusion, and controllable pain, it is uncomplicated. {b}An intravenous beta-blocker lowers the heart rate {w}and the force of each ejection, so the stress on the torn wall falls.",
+   "svg": "<svg viewBox=\"60 0 1400 1000\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><g id=\"br\"><g><path d=\"M420 190 L390 110 C360 70 280 60 160 70\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"40\"/><mask id=\"s3k1\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M420 190 L390 110 C360 70 280 60 160 70\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"34\"/></mask><g mask=\"url(#s3k1)\"><path class=\"dk\" d=\"M420 190 L390 110 C360 70 280 60 160 70\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"34\"/><path class=\"body\" d=\"M420 190 L390 110 C360 70 280 60 160 70\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"27.2\" transform=\"translate(-2.4 -2.7)\"/><path class=\"hi\" d=\"M420 190 L390 110 C360 70 280 60 160 70\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"10.2\" transform=\"translate(-5.1 -5.8)\" opacity=\".85\"/></g></g><g><path d=\"M510 150 L510 40\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"36\"/><mask id=\"s3k2\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M510 150 L510 40\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"30\"/></mask><g mask=\"url(#s3k2)\"><path class=\"dk\" d=\"M510 150 L510 40\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"30\"/><path class=\"body\" d=\"M510 150 L510 40\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"24.0\" transform=\"translate(-2.1 -2.4)\"/><path class=\"hi\" d=\"M510 150 L510 40\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"9.0\" transform=\"translate(-4.5 -5.1)\" opacity=\".85\"/></g></g><g><path d=\"M600 168 L640 100 C680 60 760 50 860 60\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"38\"/><mask id=\"s3k3\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M600 168 L640 100 C680 60 760 50 860 60\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"32\"/></mask><g mask=\"url(#s3k3)\"><path class=\"dk\" d=\"M600 168 L640 100 C680 60 760 50 860 60\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"32\"/><path class=\"body\" d=\"M600 168 L640 100 C680 60 760 50 860 60\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"25.6\" transform=\"translate(-2.2 -2.6)\"/><path class=\"hi\" d=\"M600 168 L640 100 C680 60 760 50 860 60\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"9.6\" transform=\"translate(-4.8 -5.4)\" opacity=\".85\"/></g></g><g><path d=\"M690 860 L800 860\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"32\"/><mask id=\"s3k4\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M690 860 L800 860\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"26\"/></mask><g mask=\"url(#s3k4)\"><path class=\"dk\" d=\"M690 860 L800 860\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"26\"/><path class=\"body\" d=\"M690 860 L800 860\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"20.8\" transform=\"translate(-1.8 -2.1)\"/><path class=\"hi\" d=\"M690 860 L800 860\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"7.8\" transform=\"translate(-3.9 -4.4)\" opacity=\".85\"/></g></g></g><g id=\"ao\"><path d=\"M360 640 L360 300 C360 110 680 110 680 300 L680 950\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"90\"/><mask id=\"s3k5\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M360 640 L360 300 C360 110 680 110 680 300 L680 950\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"84\"/></mask><g mask=\"url(#s3k5)\"><path class=\"dk\" d=\"M360 640 L360 300 C360 110 680 110 680 300 L680 950\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"84\"/><path class=\"body\" d=\"M360 640 L360 300 C360 110 680 110 680 300 L680 950\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"67.2\" transform=\"translate(-5.9 -6.7)\"/><path class=\"hi\" d=\"M360 640 L360 300 C360 110 680 110 680 300 L680 950\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"25.2\" transform=\"translate(-12.6 -14.3)\" opacity=\".85\"/></g></g>\n  <path id=\"flap\" d=\"M650 190 C668 240 670 280 668 320 L668 940\" fill=\"none\" stroke=\"#2C2F34\" stroke-width=\"5\" stroke-dasharray=\"14 8\"/>\n  <g id=\"g1\"><rect x=\"1080\" y=\"300\" width=\"90\" height=\"360\" rx=\"10\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"3\"/><rect id=\"hrf\" x=\"1086\" y=\"376\" width=\"78\" height=\"278\" rx=\"6\" fill=\"#C0392B\"/><text class=\"s\" x=\"1125.0\" y=\"694\" text-anchor=\"middle\">heart rate</text></g>\n  <g id=\"g2\"><rect x=\"1240\" y=\"300\" width=\"90\" height=\"360\" rx=\"10\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"3\"/><rect id=\"wsf\" x=\"1246\" y=\"376\" width=\"78\" height=\"278\" rx=\"6\" fill=\"#8E5C80\"/><text class=\"s\" x=\"1285.0\" y=\"694\" text-anchor=\"middle\">wall stress</text></g>\n  <g id=\"bb\"><rect x=\"1020\" y=\"200\" width=\"340\" height=\"46\" rx=\"23\" fill=\"#2F7D5B\"/><text x=\"1190.0\" y=\"232\" text-anchor=\"middle\" style=\"fill:#FBF9F4;font-size:26px;font-weight:600\">IV beta-blocker, ICU</text></g>\n  <g id=\"l-d\"><path class=\"lead\" d=\"M760 508 L690 560\"/><circle class=\"dot\" cx=\"690\" cy=\"560\" r=\"6\"/><text class=\"bad\" x=\"770\" y=\"520\" text-anchor=\"start\">uncomplicated</text><text class=\"bad\" x=\"770\" y=\"556\" text-anchor=\"start\">type B: pulses</text><text class=\"bad\" x=\"770\" y=\"592\" text-anchor=\"start\">equal, no</text><text class=\"bad\" x=\"770\" y=\"628\" text-anchor=\"start\">malperfusion</text></g>\n</svg>\n",
+   "hidden": [
+    "#flap",
+    "#g1",
+    "#g2",
+    "#bb",
+    "#l-d"
+   ],
+   "steps": [
+    {
+     "cue": "d",
+     "do": "draw",
+     "target": "#flap",
+     "dur": 1.6,
+     "note": "Type B, uncomplicated."
+    },
+    {
+     "do": "show",
+     "target": "#l-d",
+     "at": 0.8
+    },
+    {
+     "cue": "b",
+     "do": "show",
+     "target": "#bb",
+     "pop": true
+    },
+    {
+     "do": "show",
+     "target": "#g1",
+     "at": 0.3,
+     "dur": 0.4
+    },
+    {
+     "do": "to",
+     "target": "#hrf",
+     "at": 0.6,
+     "dur": 1.4,
+     "note": "The rate falls.",
+     "to": {
+      "attr": {
+       "y": 515,
+       "height": 139
+      }
+     }
+    },
+    {
+     "cue": "w",
+     "do": "show",
+     "target": "#g2",
+     "dur": 0.4
+    },
+    {
+     "do": "to",
+     "target": "#wsf",
+     "at": 0.4,
+     "dur": 1.4,
+     "note": "Wall stress falls.",
+     "to": {
+      "attr": {
+       "y": 532,
+       "height": 122
+      }
+     }
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "say": "{m}Repair is kept for complications: malperfusion, {r}rupture, {p}pain or hypertension that does not respond, or rapid expansion.",
+   "title": "When to repair",
+   "items": [
+    {
+     "cue": "m",
+     "text": "Malperfusion",
+     "tone": "bad"
+    },
+    {
+     "cue": "r",
+     "text": "Rupture",
+     "tone": "bad"
+    },
+    {
+     "cue": "p",
+     "text": "Refractory pain or BP, expansion",
+     "tone": "bad"
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{b}A vasodilator alone causes a reflex tachycardia that raises wall stress; it is added only after beta-blockade. {c}Endovascular {d}or open repair waits for a complication.",
+   "items": [
+    {
+     "cue": "b",
+     "option": "Vasodilator first",
+     "why": "**Reflex tachycardia.**"
+    },
+    {
+     "cue": "c",
+     "option": "TEVAR",
+     "why": "For **complications.**"
+    },
+    {
+     "cue": "d",
+     "option": "Open repair",
+     "why": "For **complications.**"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Uncomplicated type B: beta-blocker first, in the ICU. {answer}A.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Type B uncomplicated: **beta-blockade**"
+    }
+   ],
+   "answer": "A"
+  }
+ ],
+ "look": "plate"
+}
