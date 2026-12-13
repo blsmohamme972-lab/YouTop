@@ -1,0 +1,152 @@
+{
+ "id": "shahzad-q0065",
+ "topic": "Heparin-induced thrombocytopenia",
+ "source": "Shahzad · Q65",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. What is the treatment for bleeding caused by heparin-induced thrombocytopenia?",
+   "text": "The treatment for **HIT-associated bleeding** is"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}C. {state}Platelets.",
+   "options": [
+    "Cryoprecipitate",
+    "FFP",
+    "Platelets",
+    "Vitamin K",
+    "Warfarin"
+   ],
+   "correct": 2,
+   "statement": "Bleeding from HIT: give **platelets.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Platelets used up",
+   "say": "{h}Heparin binds platelet factor four. {a}Some patients make antibodies against that complex. The antibodies activate platelets, which clump and are used up: the count falls. {s}Heparin must stop, and another anticoagulant is used, because H I T is mainly a clotting disorder. {g}But if the patient bleeds because the platelets are too few, the treatment is to give platelets.",
+   "svg": "<svg viewBox=\"40 160 960 720\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><g id=\"p0\"><ellipse cx=\"150\" cy=\"520\" rx=\"46\" ry=\"26\" fill=\"#EBD3DF\" stroke=\"#8E5C80\" stroke-width=\"4\"/><circle cx=\"138\" cy=\"516\" r=\"7\" fill=\"#B07A9E\"/></g><g id=\"p1\"><ellipse cx=\"270\" cy=\"590\" rx=\"46\" ry=\"26\" fill=\"#EBD3DF\" stroke=\"#8E5C80\" stroke-width=\"4\"/><circle cx=\"258\" cy=\"586\" r=\"7\" fill=\"#B07A9E\"/></g><g id=\"p2\"><ellipse cx=\"390\" cy=\"520\" rx=\"46\" ry=\"26\" fill=\"#EBD3DF\" stroke=\"#8E5C80\" stroke-width=\"4\"/><circle cx=\"378\" cy=\"516\" r=\"7\" fill=\"#B07A9E\"/></g><g id=\"p3\"><ellipse cx=\"510\" cy=\"590\" rx=\"46\" ry=\"26\" fill=\"#EBD3DF\" stroke=\"#8E5C80\" stroke-width=\"4\"/><circle cx=\"498\" cy=\"586\" r=\"7\" fill=\"#B07A9E\"/></g><g id=\"p4\"><ellipse cx=\"630\" cy=\"520\" rx=\"46\" ry=\"26\" fill=\"#EBD3DF\" stroke=\"#8E5C80\" stroke-width=\"4\"/><circle cx=\"618\" cy=\"516\" r=\"7\" fill=\"#B07A9E\"/></g><g id=\"p5\"><ellipse cx=\"750\" cy=\"590\" rx=\"46\" ry=\"26\" fill=\"#EBD3DF\" stroke=\"#8E5C80\" stroke-width=\"4\"/><circle cx=\"738\" cy=\"586\" r=\"7\" fill=\"#B07A9E\"/></g><g id=\"c0\"><rect x=\"116\" y=\"416\" width=\"28\" height=\"28\" rx=\"6\" fill=\"#5B6EBA\"/><path d=\"M144 430 C160 414 174 446 190 430\" stroke=\"#2F7D5B\" stroke-width=\"6\" fill=\"none\"/></g><g id=\"c1\"><rect x=\"236\" y=\"486\" width=\"28\" height=\"28\" rx=\"6\" fill=\"#5B6EBA\"/><path d=\"M264 500 C280 484 294 516 310 500\" stroke=\"#2F7D5B\" stroke-width=\"6\" fill=\"none\"/></g><g id=\"c2\"><rect x=\"356\" y=\"416\" width=\"28\" height=\"28\" rx=\"6\" fill=\"#5B6EBA\"/><path d=\"M384 430 C400 414 414 446 430 430\" stroke=\"#2F7D5B\" stroke-width=\"6\" fill=\"none\"/></g><g id=\"c3\"><rect x=\"476\" y=\"486\" width=\"28\" height=\"28\" rx=\"6\" fill=\"#5B6EBA\"/><path d=\"M504 500 C520 484 534 516 550 500\" stroke=\"#2F7D5B\" stroke-width=\"6\" fill=\"none\"/></g><g id=\"b0\"><path d=\"M150 410 L150 376 M150 376 L132 350 M150 376 L168 350\" stroke=\"#C0392B\" stroke-width=\"8\" stroke-linecap=\"round\" fill=\"none\"/></g><g id=\"b1\"><path d=\"M270 480 L270 446 M270 446 L252 420 M270 446 L288 420\" stroke=\"#C0392B\" stroke-width=\"8\" stroke-linecap=\"round\" fill=\"none\"/></g><g id=\"b2\"><path d=\"M390 410 L390 376 M390 376 L372 350 M390 376 L408 350\" stroke=\"#C0392B\" stroke-width=\"8\" stroke-linecap=\"round\" fill=\"none\"/></g><g id=\"b3\"><path d=\"M510 480 L510 446 M510 446 L492 420 M510 446 L528 420\" stroke=\"#C0392B\" stroke-width=\"8\" stroke-linecap=\"round\" fill=\"none\"/></g>\n  <rect x=\"860\" y=\"300\" width=\"80\" height=\"360\" rx=\"10\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"3\"/><rect id=\"gpf\" x=\"866\" y=\"358\" width=\"68\" height=\"296\" rx=\"6\" fill=\"#B07A9E\"/><text class=\"s\" x=\"900.0\" y=\"694\" text-anchor=\"middle\">platelets</text>\n  <g id=\"b-h\"><rect x=\"60\" y=\"220\" width=\"242\" height=\"46\" rx=\"23\" fill=\"#5B6EBA\"/><text x=\"181.0\" y=\"252\" text-anchor=\"middle\" style=\"fill:#FBF9F4;font-size:26px;font-weight:600\">heparin + PF4</text></g><g id=\"b-g\"><rect x=\"540\" y=\"220\" width=\"258\" height=\"46\" rx=\"23\" fill=\"#2F7D5B\"/><text x=\"669.0\" y=\"252\" text-anchor=\"middle\" style=\"fill:#FBF9F4;font-size:26px;font-weight:600\">give platelets</text></g>\n  <g id=\"l-a\"><text class=\"bad\" x=\"60\" y=\"790\" text-anchor=\"start\">antibodies: platelets clump and are used up</text></g>\n  <g id=\"l-s\"><text x=\"60\" y=\"840\" text-anchor=\"start\">stop all heparin; use another anticoagulant</text></g>\n</svg>\n",
+   "hidden": [
+    "#b-h",
+    "#b-g",
+    "#c0",
+    "#c1",
+    "#c2",
+    "#c3",
+    "#b0",
+    "#b1",
+    "#b2",
+    "#b3",
+    "#l-a",
+    "#l-s"
+   ],
+   "steps": [
+    {
+     "cue": "h",
+     "do": "show",
+     "target": "#b-h",
+     "pop": true,
+     "note": "Antigen: the heparin-platelet factor 4 complex."
+    },
+    {
+     "do": "show",
+     "target": "#c0, #c1, #c2, #c3",
+     "at": 0.4,
+     "pop": true,
+     "stagger": 0.2
+    },
+    {
+     "cue": "a",
+     "do": "show",
+     "target": "#b0, #b1, #b2, #b3",
+     "pop": true,
+     "stagger": 0.2,
+     "note": "IgG antibodies activate platelets: consumption, thrombocytopenia."
+    },
+    {
+     "do": "to",
+     "target": "#p0, #p1, #p2, #p3, #c0, #c1, #c2, #c3, #b0, #b1, #b2, #b3",
+     "at": 1.4,
+     "dur": 1.0,
+     "to": {
+      "opacity": 0.15
+     }
+    },
+    {
+     "do": "to",
+     "target": "#gpf",
+     "at": 1.4,
+     "dur": 1.2,
+     "to": {
+      "attr": {
+       "y": 567,
+       "height": 87
+      }
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-a",
+     "at": 0.8
+    },
+    {
+     "cue": "s",
+     "do": "show",
+     "target": "#l-s",
+     "note": "Stop heparin; non-heparin anticoagulant (thrombosis risk)."
+    },
+    {
+     "cue": "g",
+     "do": "show",
+     "target": "#b-g",
+     "pop": true,
+     "note": "Bleeding from thrombocytopenia: platelet transfusion."
+    },
+    {
+     "do": "to",
+     "target": "#gpf",
+     "at": 0.6,
+     "dur": 1.2,
+     "to": {
+      "attr": {
+       "y": 445,
+       "height": 209
+      }
+     }
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "Why not the others? {a}Cryoprecipitate, plasma and vitamin K replace clotting factors, which are not missing. {e}And warfarin is an anticoagulant.",
+   "items": [
+    {
+     "cue": "a",
+     "option": "A, B, D · cryo, FFP, vitamin K",
+     "why": "factors are **not** missing"
+    },
+    {
+     "cue": "e",
+     "option": "E · warfarin",
+     "why": "an **anticoagulant**"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}What is missing is platelets. {answer}H I T-associated bleeding is treated with platelets.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "HIT: **stop heparin;** if bleeding, **platelets**"
+    }
+   ],
+   "answer": "C · **Platelets**"
+  }
+ ],
+ "look": "plate"
+}

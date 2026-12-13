@@ -1,0 +1,252 @@
+{
+ "id": "shahzad-q0069",
+ "topic": "Post-infarction VSD",
+ "source": "Shahzad · Q69",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which statement about ventricular septal rupture after myocardial infarction is correct?",
+   "text": "Which is correct about **post-infarction septal rupture?**"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}C. {state}Ventricular aneurysm forms more often in survivors of septal rupture than after an isolated infarct.",
+   "options": [
+    "Serpiginous rupture is common after LAD occlusion",
+    "The infarct is mainly subendocardial",
+    "Aneurysm forms more often in survivors of septal rupture",
+    "The extent of coronary disease decides early outcome",
+    "Two-thirds have functional mitral insufficiency"
+   ],
+   "correct": 2,
+   "statement": "Survivors of rupture develop **aneurysms** more often."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "A big scar, and a bulge",
+   "say": "{t}The infarct behind a septal rupture is transmural and large: on average a quarter of the left ventricular wall, against fifteen percent in other infarcts. {a}So in the few who survive, the scar thins and bulges into an aneurysm: in thirty-five to sixty-eight percent, against twelve percent after an infarct alone.",
+   "svg": "<svg viewBox=\"100 40 1060 900\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs>\n  <path id=\"law\" class=\"wall\" d=\"M170 300 L212 164 C240 54 660 54 688 164 L730 300 Z\"/><path id=\"la\" class=\"cavity\" d=\"M208 300 L250 170 C270 96 630 96 650 170 L692 300 Z\"/>\n  <path id=\"lw\" class=\"muscle\" d=\"M176 300 C160 596 318 800 450 810 C582 800 740 596 724 300 Z\"/><path id=\"lc\" class=\"cavity\" d=\"M208 300 C196 566 330 766 450 774 C570 766 704 566 692 300 Z\"/>\n  <g id=\"pa\"><path class=\"muscle-dark\" d=\"M346 690 L360 596 L386 600 L392 706 Z\"/></g><g id=\"pp\"><path class=\"muscle-dark\" d=\"M554 690 L540 596 L514 600 L508 706 Z\"/></g>\n  <path id=\"ca\" class=\"chord\" d=\"M398 404 L302 620\"/><path id=\"cp\" class=\"chord\" d=\"M502 404 L598 620\"/>\n  <path id=\"ant\" class=\"leaflet\" d=\"M208 300 L398 404\"/><path id=\"post\" class=\"leaflet\" d=\"M692 300 L502 404\"/>\n\n  <path id=\"scar\" class=\"neutral\" d=\"M262 610 C320 720 400 772 450 774 C500 772 580 720 638 610 C690 640 560 808 450 810 C340 808 210 640 262 610 Z\"/>\n  <rect id=\"b1\" x=\"790\" y=\"360\" width=\"70\" height=\"400\" rx=\"10\" fill=\"#C0392B\"/><rect id=\"b2\" x=\"900\" y=\"680\" width=\"70\" height=\"80\" rx=\"10\" fill=\"#8F8A80\"/>\n  <text class=\"s\" x=\"825\" y=\"800\" text-anchor=\"middle\">after</text><text class=\"s\" x=\"825\" y=\"830\" text-anchor=\"middle\">rupture</text>\n  <text class=\"s\" x=\"935\" y=\"800\" text-anchor=\"middle\">infarct</text><text class=\"s\" x=\"935\" y=\"830\" text-anchor=\"middle\">alone</text>\n  <text id=\"t1\" x=\"825\" y=\"340\" text-anchor=\"middle\" style=\"font-size:34px;font-weight:700;fill:#C0392B\">35-68%</text><text id=\"t2\" x=\"935\" y=\"660\" text-anchor=\"middle\" style=\"font-size:34px;font-weight:700;fill:#6A665E\">12%</text>\n  <g id=\"l-t\"><text class=\"bad\" x=\"780\" y=\"130\" text-anchor=\"start\">a large, transmural</text><text class=\"bad\" x=\"780\" y=\"166\" text-anchor=\"start\">infarct: 26% of</text><text class=\"bad\" x=\"780\" y=\"202\" text-anchor=\"start\">the wall</text></g>\n  <g id=\"l-a\"><text class=\"hl\" x=\"780\" y=\"130\" text-anchor=\"start\">survivors: the scar</text><text class=\"hl\" x=\"780\" y=\"166\" text-anchor=\"start\">bulges into an</text><text class=\"hl\" x=\"780\" y=\"202\" text-anchor=\"start\">aneurysm</text></g>\n</svg>\n",
+   "hidden": [
+    "#b1",
+    "#b2",
+    "#t1",
+    "#t2",
+    "#l-t",
+    "#l-a"
+   ],
+   "steps": [
+    {
+     "cue": "t",
+     "do": "pulse",
+     "target": "#scar",
+     "times": 2,
+     "scale": 1.02,
+     "note": "Transmural, extensive infarction: about 26% of the LV wall."
+    },
+    {
+     "do": "show",
+     "target": "#l-t",
+     "at": 0.3
+    },
+    {
+     "cue": "a",
+     "do": "to",
+     "target": "#lw",
+     "dur": 1.6,
+     "ease": "power2.inOut",
+     "note": "Ventricular aneurysm in 35-68% of survivors, against 12%.",
+     "to": {
+      "attr": {
+       "d": "M176 300 C160 596 300 884 450 904 C600 884 740 596 724 300 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#lc",
+     "dur": 1.6,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M208 300 C196 566 318 850 450 866 C582 850 704 566 692 300 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#la",
+     "dur": 1.6,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M208 300 L250 170 C270 96 630 96 650 170 L692 300 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#law",
+     "dur": 1.6,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M170 300 L212 164 C240 54 660 54 688 164 L730 300 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#ant",
+     "dur": 1.6,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M208 300 L398 404"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#post",
+     "dur": 1.6,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M692 300 L502 404"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#ca",
+     "dur": 1.6,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M398 404 L302 620"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#cp",
+     "dur": 1.6,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M502 404 L598 620"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#pa",
+     "dur": 1.6,
+     "ease": "power2.inOut",
+     "to": {
+      "x": -70,
+      "y": 20
+     }
+    },
+    {
+     "do": "to",
+     "target": "#pp",
+     "dur": 1.6,
+     "ease": "power2.inOut",
+     "to": {
+      "x": 70,
+      "y": 20
+     }
+    },
+    {
+     "cue": "a",
+     "do": "to",
+     "target": "#scar",
+     "dur": 1.6,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M262 610 C320 760 400 862 450 866 C500 862 580 760 638 610 C690 640 584 900 450 904 C316 900 210 640 262 610 Z"
+      }
+     }
+    },
+    {
+     "do": "hide",
+     "target": "#l-t",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#l-a",
+     "at": 0.4
+    },
+    {
+     "do": "show",
+     "target": "#b1",
+     "at": 1.0,
+     "dur": 0.6
+    },
+    {
+     "do": "show",
+     "target": "#t1",
+     "at": 1.4
+    },
+    {
+     "do": "show",
+     "target": "#b2",
+     "at": 1.8,
+     "dur": 0.6
+    },
+    {
+     "do": "show",
+     "target": "#t2",
+     "at": 2.2
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "say": "{a}Sixty percent are antero-apical, after an L A D occlusion, and are simple holes. {b}Twenty to forty percent are posterior, after an inferior infarct, and are complex and serpiginous.",
+   "title": "Where it breaks",
+   "head": [
+    "Site",
+    "Share",
+    "Defect"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "Antero-apical (LAD)",
+      "≈60%",
+      "simple, direct"
+     ],
+     "cue": "a"
+    },
+    {
+     "cells": [
+      "Posterior (inferior MI)",
+      "20-40%",
+      "complex, **serpiginous**"
+     ],
+     "cue": "b"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}A large transmural scar is the setting. {answer}Aneurysms form more often after septal rupture than after an infarct alone.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Survivors: aneurysm **35-68%** vs 12%"
+    }
+   ],
+   "answer": "C · **More aneurysms** after rupture"
+  }
+ ],
+ "look": "plate"
+}
