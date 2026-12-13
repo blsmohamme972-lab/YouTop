@@ -1,0 +1,115 @@
+{
+ "id": "medcos-q0110",
+ "topic": "Coarctation in a child",
+ "source": "MedCosmos · Q110",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. A nine-year-old with hypertension has no femoral pulses; coarctation is suspected. Which statements are true?",
+   "text": "**Coarctation,** 9-year-old: which are true?"
+  },
+  {
+   "type": "answer",
+   "say": "The answers are {reveal}A, B and D. {state}A bicuspid aortic valve is the commonest association, the chest film shows rib notching, and an infant may be pink above and blue below.",
+   "options": [
+    "Commonest association: bicuspid valve",
+    "Rib notching on the chest film",
+    "Caused by inflammatory aortitis",
+    "Infant: pink upper, blue lower body",
+    "Paradoxical hypertension: residual stenosis"
+   ],
+   "correct": [
+    0,
+    1,
+    3
+   ],
+   "statement": "**A, B, D.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Around the narrowing",
+   "say": "{c}Coarctation is a congenital narrowing of the aorta, opposite the duct. Its commonest companion is a bicuspid aortic valve. {r}In an older child, blood bypasses the narrowing through enlarged intercostal arteries, which notch the lower borders of the ribs. {i}In an infant with an open duct, blue blood from the duct feeds the lower body: pink above, blue below.",
+   "svg": "<svg viewBox=\"-420 40 1680 880\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M80 300 C200 270 300 270 380 300\" fill=\"none\" stroke=\"#D8D2C4\" stroke-width=\"16\" stroke-linecap=\"round\"/><path d=\"M80 400 C200 370 300 370 380 400\" fill=\"none\" stroke=\"#D8D2C4\" stroke-width=\"16\" stroke-linecap=\"round\"/><path d=\"M80 500 C200 470 300 470 380 500\" fill=\"none\" stroke=\"#D8D2C4\" stroke-width=\"16\" stroke-linecap=\"round\"/><path d=\"M80 600 C200 570 300 570 380 600\" fill=\"none\" stroke=\"#D8D2C4\" stroke-width=\"16\" stroke-linecap=\"round\"/><path d=\"M80 700 C200 670 300 670 380 700\" fill=\"none\" stroke=\"#D8D2C4\" stroke-width=\"16\" stroke-linecap=\"round\"/><defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><g id=\"neck\"><path d=\"M430 262 L410 110 M540 236 L540 90 M650 262 L676 116\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"46\"/><mask id=\"s3k1\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M430 262 L410 110 M540 236 L540 90 M650 262 L676 116\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"40\"/></mask><g mask=\"url(#s3k1)\"><path class=\"dk\" d=\"M430 262 L410 110 M540 236 L540 90 M650 262 L676 116\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"40\"/><path class=\"body\" d=\"M430 262 L410 110 M540 236 L540 90 M650 262 L676 116\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"32.0\" transform=\"translate(-2.8 -3.2)\"/><path class=\"hi\" d=\"M430 262 L410 110 M540 236 L540 90 M650 262 L676 116\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"12.0\" transform=\"translate(-6.0 -6.8)\" opacity=\".85\"/></g></g><g transform=\"rotate(82 410 110)\"><ellipse cx=\"410\" cy=\"110\" rx=\"8.0\" ry=\"21.5\" fill=\"#F08A7B\" stroke=\"#8C2B21\" stroke-width=\"3\"/><ellipse cx=\"410\" cy=\"110\" rx=\"5.2\" ry=\"14.4\" fill=\"#6E1D16\"/></g><g transform=\"rotate(90 540 90)\"><ellipse cx=\"540\" cy=\"90\" rx=\"8.0\" ry=\"21.5\" fill=\"#F08A7B\" stroke=\"#8C2B21\" stroke-width=\"3\"/><ellipse cx=\"540\" cy=\"90\" rx=\"5.2\" ry=\"14.4\" fill=\"#6E1D16\"/></g><g transform=\"rotate(100 676 116)\"><ellipse cx=\"676\" cy=\"116\" rx=\"8.0\" ry=\"21.5\" fill=\"#F08A7B\" stroke=\"#8C2B21\" stroke-width=\"3\"/><ellipse cx=\"676\" cy=\"116\" rx=\"5.2\" ry=\"14.4\" fill=\"#6E1D16\"/></g><g id=\"ao\"><path d=\"M300 900 C290 640 300 400 420 300 C520 230 660 250 710 340 C750 420 740 600 740 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"98\"/><mask id=\"s3k2\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M300 900 C290 640 300 400 420 300 C520 230 660 250 710 340 C750 420 740 600 740 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"92\"/></mask><g mask=\"url(#s3k2)\"><path class=\"dk\" d=\"M300 900 C290 640 300 400 420 300 C520 230 660 250 710 340 C750 420 740 600 740 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"92\"/><path class=\"body\" d=\"M300 900 C290 640 300 400 420 300 C520 230 660 250 710 340 C750 420 740 600 740 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"73.6\" transform=\"translate(-6.4 -7.4)\"/><path class=\"hi\" d=\"M300 900 C290 640 300 400 420 300 C520 230 660 250 710 340 C750 420 740 600 740 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"27.6\" transform=\"translate(-13.8 -15.6)\" opacity=\".85\"/></g></g><g id=\"co\"><path d=\"M799 392 L777 392 C756 438 750 460 750 480 C750 500 762 522 789 568 L799 568 Z\" fill=\"#F3F0EA\"/><path d=\"M777 392 C756 438 750 460 750 480 C750 500 762 522 789 568\" fill=\"none\" stroke=\"#8C2B21\" stroke-width=\"4\"/><path d=\"M679 416 L682 416 C704 448 714 464 714 480 C714 496 708 512 691 544 L679 544 Z\" fill=\"#F3F0EA\"/><path d=\"M682 416 C704 448 714 464 714 480 C714 496 708 512 691 544\" fill=\"none\" stroke=\"#8C2B21\" stroke-width=\"4\"/></g><g id=\"duct\"><path d=\"M616 606 C650 574 688 534 714 494\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#6B4160\" stroke-width=\"36\"/><mask id=\"s3k3\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M616 606 C650 574 688 534 714 494\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"30\"/></mask><g mask=\"url(#s3k3)\"><path class=\"dk\" d=\"M616 606 C650 574 688 534 714 494\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8E5C80\" stroke-width=\"30\"/><path class=\"body\" d=\"M616 606 C650 574 688 534 714 494\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B07A9E\" stroke-width=\"24.0\" transform=\"translate(-2.1 -2.4)\"/><path class=\"hi\" d=\"M616 606 C650 574 688 534 714 494\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#C9A0C4\" stroke-width=\"9.0\" transform=\"translate(-4.5 -5.1)\" opacity=\".85\"/></g></g><g transform=\"rotate(-44 616 606)\"><ellipse cx=\"616\" cy=\"606\" rx=\"6.0\" ry=\"16.5\" fill=\"#C9A0C4\" stroke=\"#6B4160\" stroke-width=\"3\"/><ellipse cx=\"616\" cy=\"606\" rx=\"3.9\" ry=\"10.8\" fill=\"#4C2C44\"/></g>\n  <g id=\"col\"><path d=\"M380 330 C320 324 220 320 120 326\" fill=\"none\" stroke=\"#C0392B\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M200 332 q12 10 24 0 q12 10 24 0\" fill=\"none\" stroke=\"#8C3B30\" stroke-width=\"4\"/><path d=\"M380 430 C320 424 220 420 120 426\" fill=\"none\" stroke=\"#C0392B\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M200 432 q12 10 24 0 q12 10 24 0\" fill=\"none\" stroke=\"#8C3B30\" stroke-width=\"4\"/><path d=\"M380 530 C320 524 220 520 120 526\" fill=\"none\" stroke=\"#C0392B\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M200 532 q12 10 24 0 q12 10 24 0\" fill=\"none\" stroke=\"#8C3B30\" stroke-width=\"4\"/><path d=\"M380 630 C320 624 220 620 120 626\" fill=\"none\" stroke=\"#C0392B\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M200 632 q12 10 24 0 q12 10 24 0\" fill=\"none\" stroke=\"#8C3B30\" stroke-width=\"4\"/></g>\n  <path id=\"duf\" d=\"M616 606 C650 574 688 534 714 494 C730 580 740 700 740 860\" fill=\"none\" stroke=\"none\"/>\n  <path id=\"up\" d=\"M330 820 C310 600 330 400 430 300 C430 220 420 150 410 110\" fill=\"none\" stroke=\"none\"/>\n  <g id=\"l-c\"><path class=\"lead\" d=\"M850 368 L740 480\"/><circle class=\"dot\" cx=\"740\" cy=\"480\" r=\"6\"/><text class=\"bad\" x=\"860\" y=\"380\" text-anchor=\"start\">the narrowing,</text><text class=\"bad\" x=\"860\" y=\"416\" text-anchor=\"start\">opposite the duct</text></g>\n  <g id=\"l-r\"><path class=\"lead\" d=\"M-410 808 L220 640\"/><circle class=\"dot\" cx=\"220\" cy=\"640\" r=\"6\"/><text class=\"bad\" x=\"-400\" y=\"820\" text-anchor=\"start\">big intercostal collaterals</text><text class=\"bad\" x=\"-400\" y=\"856\" text-anchor=\"start\">notch the lower rib borders</text></g>\n  <g id=\"l-i\"><path class=\"lead\" d=\"M850 628 L740 760\"/><circle class=\"dot\" cx=\"740\" cy=\"760\" r=\"6\"/><text x=\"860\" y=\"640\" text-anchor=\"start\">infant: the duct feeds</text><text x=\"860\" y=\"676\" text-anchor=\"start\">the lower body: pink</text><text x=\"860\" y=\"712\" text-anchor=\"start\">above, blue below</text></g>\n</svg>\n",
+   "hidden": [
+    "#col",
+    "#l-c",
+    "#l-r",
+    "#l-i"
+   ],
+   "steps": [
+    {
+     "cue": "c",
+     "do": "pulse",
+     "target": "#co",
+     "times": 2,
+     "scale": 1.08,
+     "note": "Coarctation; often a bicuspid aortic valve."
+    },
+    {
+     "do": "show",
+     "target": "#l-c",
+     "at": 0.4
+    },
+    {
+     "cue": "r",
+     "do": "show",
+     "target": "#col",
+     "dur": 1.0,
+     "note": "Intercostal collaterals: rib notching."
+    },
+    {
+     "do": "show",
+     "target": "#l-r",
+     "at": 0.6
+    },
+    {
+     "cue": "i",
+     "do": "flow",
+     "path": "#duf",
+     "count": 6,
+     "dur": 1.6,
+     "color": "#2D6CB0",
+     "r": 9,
+     "note": "Ductal flow to the lower body: differential cyanosis."
+    },
+    {
+     "do": "show",
+     "target": "#l-i",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{c}Coarctation is a congenital narrowing, not an inflammatory aortitis. {e}Paradoxical hypertension after repair is a reflex response, not a sign of residual stenosis.",
+   "items": [
+    {
+     "cue": "c",
+     "option": "Inflammatory aortitis",
+     "why": "**Congenital** narrowing."
+    },
+    {
+     "cue": "e",
+     "option": "Paradoxical hypertension",
+     "why": "A **reflex,** not residual stenosis."
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Bicuspid valve, notched ribs, pink above and blue below. {answer}A, B and D.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Coarctation: **rib notching,** **bicuspid** valve"
+    }
+   ],
+   "answer": "A, B, D"
+  }
+ ],
+ "look": "plate"
+}

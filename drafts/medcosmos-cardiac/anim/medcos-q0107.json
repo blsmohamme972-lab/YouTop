@@ -1,0 +1,161 @@
+{
+ "id": "medcos-q0107",
+ "topic": "Power through the skin",
+ "source": "MedCosmos · Q107",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. How is electrical energy sent across the body wall to an implanted artificial heart?",
+   "text": "Powering an implanted heart **without wires** uses?"
+  },
+  {
+   "type": "answer",
+   "say": "The answer is {reveal}B. {state}Inductive coupling.",
+   "options": [
+    "Infrared sensor",
+    "Inductive coupling",
+    "Thermionic coupling",
+    "HPLC",
+    "Infrared spectroscopy"
+   ],
+   "correct": 1,
+   "statement": "**Inductive coupling.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Two coils",
+   "say": "{s}A wire through the skin is a constant path for infection. {o}So an external coil, driven by a battery, makes a changing magnetic field. {i}It induces a current in a coil implanted under the skin, which powers the pump. That is inductive coupling.",
+   "svg": "<svg viewBox=\"60 80 1220 860\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect x=\"80\" y=\"420\" width=\"1140\" height=\"70\" fill=\"#F0C9B0\" stroke=\"#B0805E\" stroke-width=\"4\"/><text class=\"s\" x=\"1200\" y=\"465\" text-anchor=\"end\">intact skin</text>\n  <g id=\"out\"><ellipse cx=\"500\" cy=\"300\" rx=\"110\" ry=\"22\" fill=\"none\" stroke=\"#C3952E\" stroke-width=\"7\"/><ellipse cx=\"500\" cy=\"316\" rx=\"110\" ry=\"22\" fill=\"none\" stroke=\"#C3952E\" stroke-width=\"7\"/><ellipse cx=\"500\" cy=\"332\" rx=\"110\" ry=\"22\" fill=\"none\" stroke=\"#C3952E\" stroke-width=\"7\"/><ellipse cx=\"500\" cy=\"348\" rx=\"110\" ry=\"22\" fill=\"none\" stroke=\"#C3952E\" stroke-width=\"7\"/></g><g id=\"inn\"><ellipse cx=\"500\" cy=\"560\" rx=\"110\" ry=\"22\" fill=\"none\" stroke=\"#C3952E\" stroke-width=\"7\"/><ellipse cx=\"500\" cy=\"576\" rx=\"110\" ry=\"22\" fill=\"none\" stroke=\"#C3952E\" stroke-width=\"7\"/><ellipse cx=\"500\" cy=\"592\" rx=\"110\" ry=\"22\" fill=\"none\" stroke=\"#C3952E\" stroke-width=\"7\"/><ellipse cx=\"500\" cy=\"608\" rx=\"110\" ry=\"22\" fill=\"none\" stroke=\"#C3952E\" stroke-width=\"7\"/></g>\n  <g id=\"fld\"><path d=\"M410 360 C356.0 430 356.0 480 410 550\" fill=\"none\" stroke=\"#2D6CB0\" stroke-width=\"4\" stroke-dasharray=\"10 8\"/><path d=\"M460 360 C436.0 430 436.0 480 460 550\" fill=\"none\" stroke=\"#2D6CB0\" stroke-width=\"4\" stroke-dasharray=\"10 8\"/><path d=\"M540 360 C564.0 430 564.0 480 540 550\" fill=\"none\" stroke=\"#2D6CB0\" stroke-width=\"4\" stroke-dasharray=\"10 8\"/><path d=\"M590 360 C644.0 430 644.0 480 590 550\" fill=\"none\" stroke=\"#2D6CB0\" stroke-width=\"4\" stroke-dasharray=\"10 8\"/></g>\n  <path id=\"w1\" d=\"M390 300 L200 300 L200 200\" fill=\"none\" stroke=\"#25282D\" stroke-width=\"5\"/><text class=\"s\" x=\"200\" y=\"180\" text-anchor=\"middle\">battery outside</text>\n  <path id=\"w2\" d=\"M610 600 L800 600 L800 720\" fill=\"none\" stroke=\"#25282D\" stroke-width=\"5\"/><rect id=\"pumpi\" x=\"740\" y=\"720\" width=\"120\" height=\"100\" rx=\"20\" fill=\"#B9BEC6\" stroke=\"#565A61\" stroke-width=\"4\"/>\n  <path id=\"cur\" d=\"M610 600 L800 600 L800 720\" fill=\"none\" stroke=\"none\"/>\n  <g id=\"l-o\"><path class=\"lead\" d=\"M750 218 L610 300\"/><circle class=\"dot\" cx=\"610\" cy=\"300\" r=\"6\"/><text x=\"760\" y=\"230\" text-anchor=\"start\">an outside coil makes a</text><text x=\"760\" y=\"266\" text-anchor=\"start\">changing magnetic field</text></g>\n  <g id=\"l-i\"><path class=\"lead\" d=\"M890 628 L610 580\"/><circle class=\"dot\" cx=\"610\" cy=\"580\" r=\"6\"/><text class=\"good\" x=\"900\" y=\"640\" text-anchor=\"start\">it induces a current in</text><text class=\"good\" x=\"900\" y=\"676\" text-anchor=\"start\">the implanted coil:</text><text class=\"good\" x=\"900\" y=\"712\" text-anchor=\"start\">no wire through the skin</text></g>\n</svg>\n",
+   "hidden": [
+    "#out",
+    "#inn",
+    "#fld",
+    "#w1",
+    "#w2",
+    "#pumpi",
+    "#l-o",
+    "#l-i"
+   ],
+   "steps": [
+    {
+     "cue": "s",
+     "do": "show",
+     "target": "#w1",
+     "dur": 0.3
+    },
+    {
+     "cue": "o",
+     "do": "show",
+     "target": "#out",
+     "dur": 0.5
+    },
+    {
+     "do": "show",
+     "target": "#l-o",
+     "at": 0.4
+    },
+    {
+     "do": "draw",
+     "target": "#fld path",
+     "at": 0.6,
+     "dur": 1.0
+    },
+    {
+     "do": "show",
+     "target": "#fld",
+     "at": 0.6,
+     "dur": 0.2
+    },
+    {
+     "do": "to",
+     "target": "#fld",
+     "at": 1.6,
+     "dur": 0.5,
+     "repeat": 3,
+     "yoyo": true,
+     "to": {
+      "attr": {
+       "opacity": 0.4
+      }
+     }
+    },
+    {
+     "cue": "i",
+     "do": "show",
+     "target": "#inn",
+     "dur": 0.5
+    },
+    {
+     "do": "show",
+     "target": "#w2",
+     "at": 0.3
+    },
+    {
+     "do": "show",
+     "target": "#pumpi",
+     "at": 0.4
+    },
+    {
+     "do": "flow",
+     "path": "#cur",
+     "at": 0.6,
+     "count": 4,
+     "dur": 1.2,
+     "color": "#E3A33B",
+     "r": 9,
+     "note": "Inductive coupling across intact skin."
+    },
+    {
+     "do": "show",
+     "target": "#l-i",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "say": "{i}A driveline through the skin is the main source of infection in implanted pumps. {t}Sending power by induction, across intact skin, removes that path.",
+   "title": "Why it matters",
+   "items": [
+    {
+     "cue": "i",
+     "text": "Drivelines get infected",
+     "tone": "bad"
+    },
+    {
+     "cue": "t",
+     "text": "Transcutaneous energy transfer",
+     "sub": "skin stays closed",
+     "tone": "good"
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{a}Infrared, thermionic and chromatographic methods play no part in sending power.",
+   "items": [
+    {
+     "cue": "a",
+     "option": "Infrared, thermionic, HPLC",
+     "why": "Not **power transmission.**"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}A field across the skin, not a wire. {answer}Inductive coupling.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "**Induction:** no driveline"
+    }
+   ],
+   "answer": "B · **Inductive coupling**"
+  }
+ ],
+ "look": "plate"
+}

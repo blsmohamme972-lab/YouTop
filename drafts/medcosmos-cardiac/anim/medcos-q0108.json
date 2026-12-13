@@ -1,0 +1,167 @@
+{
+ "id": "medcos-q0108",
+ "topic": "The pneumatic artificial heart",
+ "source": "MedCosmos · Q108",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which statements about the pneumatic artificial heart are correct?",
+   "text": "**Pneumatic artificial heart:** which are correct?"
+  },
+  {
+   "type": "answer",
+   "say": "The answers are {reveal}A, B and E. {state}Over a year of support, infection and embolism, and implantation like a transplant.",
+   "options": [
+    "Can support over 1 year",
+    "Infection or thromboembolism",
+    "Will be an ideal permanent substitute",
+    "An ideal bridge to transplant",
+    "Implanted like a heart transplant"
+   ],
+   "correct": [
+    0,
+    1,
+    4
+   ],
+   "statement": "**A, B, E.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Air through the chest wall",
+   "say": "{i}The pneumatic artificial heart replaces both ventricles, and is sewn in with techniques much like those of a transplant. It has supported patients for more than a year. {d}It is driven by air through lines that cross the chest wall to a console, and those lines can become infected. {c}Clots can form and embolize.",
+   "svg": "<svg viewBox=\"60 80 1220 860\" xmlns=\"http://www.w3.org/2000/svg\">\n  <path d=\"M150 200 C150 120 850 120 850 200 L870 800 L130 800 Z\" fill=\"#F0C9B0\" stroke=\"#B0805E\" stroke-width=\"5\" opacity=\".5\"/>\n  <g id=\"rv\"><path d=\"M380 300 C260 320 240 520 340 640 C380 680 440 660 470 600 C520 480 500 320 380 300 Z\" fill=\"#D7DBE0\" stroke=\"#565A61\" stroke-width=\"5\"/><ellipse cx=\"380\" cy=\"310\" rx=\"60\" ry=\"16\" fill=\"#80858E\"/></g><g id=\"lv\"><path d=\"M600 300 C480 320 460 520 560 640 C600 680 660 660 690 600 C740 480 720 320 600 300 Z\" fill=\"#D7DBE0\" stroke=\"#565A61\" stroke-width=\"5\"/><ellipse cx=\"600\" cy=\"310\" rx=\"60\" ry=\"16\" fill=\"#80858E\"/></g>\n  <path id=\"dl\" d=\"M400 650 C420 760 520 820 700 830 L1100 830\" fill=\"none\" stroke=\"#565A61\" stroke-width=\"10\"/>\n  <g id=\"con\"><rect x=\"1000\" y=\"700\" width=\"200\" height=\"120\" rx=\"16\" fill=\"#B9BEC6\" stroke=\"#565A61\" stroke-width=\"4\"/><text class=\"s\" x=\"1100\" y=\"770\" text-anchor=\"middle\">air console</text></g>\n  <path id=\"air\" d=\"M1100 830 L700 830 C520 820 420 760 400 650\" fill=\"none\" stroke=\"none\"/>\n  <g id=\"inf\"><circle cx=\"840\" cy=\"828\" r=\"30\" fill=\"none\" stroke=\"#C0392B\" stroke-width=\"6\" stroke-dasharray=\"8 6\"/></g>\n  <circle id=\"cl\" cx=\"600\" cy=\"450\" r=\"18\" fill=\"#7B2D26\" stroke=\"#3E1410\" stroke-width=\"3\"/>\n  <g id=\"l-i\"><path class=\"lead\" d=\"M890 188 L600 400\"/><circle class=\"dot\" cx=\"600\" cy=\"400\" r=\"6\"/><text class=\"good\" x=\"900\" y=\"200\" text-anchor=\"start\">implanted in place of</text><text class=\"good\" x=\"900\" y=\"236\" text-anchor=\"start\">the ventricles, much like</text><text class=\"good\" x=\"900\" y=\"272\" text-anchor=\"start\">a transplant</text></g>\n  <g id=\"l-d\"><path class=\"lead\" d=\"M890 438 L840 828\"/><circle class=\"dot\" cx=\"840\" cy=\"828\" r=\"6\"/><text class=\"bad\" x=\"900\" y=\"450\" text-anchor=\"start\">driven by air through</text><text class=\"bad\" x=\"900\" y=\"486\" text-anchor=\"start\">lines across the chest:</text><text class=\"bad\" x=\"900\" y=\"522\" text-anchor=\"start\">infection</text></g>\n  <g id=\"l-c\"><path class=\"lead\" d=\"M890 588 L600 450\"/><circle class=\"dot\" cx=\"600\" cy=\"450\" r=\"6\"/><text class=\"bad\" x=\"900\" y=\"600\" text-anchor=\"start\">and thromboembolism</text></g>\n</svg>\n",
+   "hidden": [
+    "#rv",
+    "#lv",
+    "#dl",
+    "#con",
+    "#inf",
+    "#cl",
+    "#l-i",
+    "#l-d",
+    "#l-c"
+   ],
+   "steps": [
+    {
+     "cue": "i",
+     "do": "show",
+     "target": "#rv",
+     "dur": 0.5
+    },
+    {
+     "do": "show",
+     "target": "#lv",
+     "at": 0.3,
+     "dur": 0.5,
+     "note": "Implanted like a transplant; over a year of support."
+    },
+    {
+     "do": "show",
+     "target": "#l-i",
+     "at": 0.6
+    },
+    {
+     "cue": "d",
+     "do": "show",
+     "target": "#dl",
+     "dur": 0.5
+    },
+    {
+     "do": "show",
+     "target": "#con",
+     "at": 0.3,
+     "dur": 0.4
+    },
+    {
+     "do": "flow",
+     "path": "#air",
+     "at": 0.6,
+     "count": 5,
+     "dur": 1.4,
+     "color": "#2D6CB0",
+     "r": 9
+    },
+    {
+     "do": "to",
+     "target": "#rv",
+     "at": 0.6,
+     "dur": 0.4,
+     "repeat": 3,
+     "yoyo": true,
+     "to": {
+      "scale": 0.95,
+      "svgOrigin": "380 480"
+     }
+    },
+    {
+     "do": "to",
+     "target": "#lv",
+     "at": 0.6,
+     "dur": 0.4,
+     "repeat": 3,
+     "yoyo": true,
+     "to": {
+      "scale": 0.95,
+      "svgOrigin": "600 480"
+     }
+    },
+    {
+     "do": "show",
+     "target": "#inf",
+     "at": 1.4,
+     "pop": true,
+     "note": "Driveline infection."
+    },
+    {
+     "do": "show",
+     "target": "#l-d",
+     "at": 1.4
+    },
+    {
+     "cue": "c",
+     "do": "show",
+     "target": "#cl",
+     "pop": true,
+     "note": "Thromboembolism."
+    },
+    {
+     "do": "show",
+     "target": "#l-c",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{c}Because of infection and clots, it is not an ideal permanent heart. {d}And in the book's view, not an ideal bridge to transplantation either.",
+   "items": [
+    {
+     "cue": "c",
+     "option": "Ideal permanent substitute",
+     "why": "**No:** infection, clots."
+    },
+    {
+     "cue": "d",
+     "option": "Ideal bridge",
+     "why": "**Not** in the book's view."
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Over a year, like a transplant, but lines and clots. {answer}A, B and E.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Pneumatic heart: **drivelines** and **clots**"
+    }
+   ],
+   "answer": "A, B, E"
+  }
+ ],
+ "look": "plate"
+}
