@@ -1,0 +1,127 @@
+{
+ "id": "medcos-q0133",
+ "topic": "The artery to the AV node",
+ "source": "MedCosmos · Q133",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which statement about the heart's vascular anatomy is true?",
+   "text": "Cardiac **vascular anatomy:** which is true?"
+  },
+  {
+   "type": "answer",
+   "say": "The answer is {reveal}B. {state}The posterior descending artery region gives off the AV nodal artery.",
+   "options": [
+    "PDA from the circumflex in 80-85%",
+    "The PDA gives off the AV nodal artery",
+    "Great cardiac vein runs with the RCA",
+    "Thebesian veins: ventricles only"
+   ],
+   "correct": 1,
+   "statement": "**B.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "At the crux",
+   "say": "{r}In eighty to eighty-five percent of hearts, the right coronary runs around the back to the crux: right dominance. {p}There it gives the posterior descending artery. {a}And at the crux, close to that origin, the artery to the atrioventricular node arises, as the book puts it, from the posterior descending artery.",
+   "svg": "<svg viewBox=\"60 100 1220 820\" xmlns=\"http://www.w3.org/2000/svg\">\n  <path d=\"M180 300 C220 200 780 200 820 300 C880 460 760 760 500 860 C240 760 120 460 180 300 Z\" fill=\"#F0B9A8\" stroke=\"#B0584C\" stroke-width=\"5\"/>\n  <path d=\"M160 420 C300 400 700 400 840 420\" fill=\"none\" stroke=\"#E8D2B0\" stroke-width=\"30\" opacity=\".7\"/>\n  <text class=\"s\" x=\"500\" y=\"260\" text-anchor=\"middle\">heart from behind</text>\n  <g id=\"rca\"><g><path d=\"M160 420 C280 410 420 408 500 412\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"20\"/><mask id=\"s3k1\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M160 420 C280 410 420 408 500 412\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"14\"/></mask><g mask=\"url(#s3k1)\"><path class=\"dk\" d=\"M160 420 C280 410 420 408 500 412\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"14\"/><path class=\"body\" d=\"M160 420 C280 410 420 408 500 412\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"11.2\" transform=\"translate(-1.0 -1.1)\"/><path class=\"hi\" d=\"M160 420 C280 410 420 408 500 412\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"4.2\" transform=\"translate(-2.1 -2.4)\" opacity=\".85\"/></g></g></g>\n  <g id=\"cx\"><g><path d=\"M840 420 C740 410 620 408 560 412\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"18\"/><mask id=\"s3k2\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M840 420 C740 410 620 408 560 412\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"12\"/></mask><g mask=\"url(#s3k2)\"><path class=\"dk\" d=\"M840 420 C740 410 620 408 560 412\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"12\"/><path class=\"body\" d=\"M840 420 C740 410 620 408 560 412\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"9.6\" transform=\"translate(-0.8 -1.0)\"/><path class=\"hi\" d=\"M840 420 C740 410 620 408 560 412\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"3.6\" transform=\"translate(-1.8 -2.0)\" opacity=\".85\"/></g></g></g>\n  <g id=\"pda\"><g><path d=\"M500 412 C500 540 510 680 500 820\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"18\"/><mask id=\"s3k3\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M500 412 C500 540 510 680 500 820\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"12\"/></mask><g mask=\"url(#s3k3)\"><path class=\"dk\" d=\"M500 412 C500 540 510 680 500 820\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"12\"/><path class=\"body\" d=\"M500 412 C500 540 510 680 500 820\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"9.6\" transform=\"translate(-0.8 -1.0)\"/><path class=\"hi\" d=\"M500 412 C500 540 510 680 500 820\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"3.6\" transform=\"translate(-1.8 -2.0)\" opacity=\".85\"/></g></g></g>\n  <g id=\"avn\"><g><path d=\"M500 412 C496 370 492 340 488 310\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"13\"/><mask id=\"s3k4\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M500 412 C496 370 492 340 488 310\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"7\"/></mask><g mask=\"url(#s3k4)\"><path class=\"dk\" d=\"M500 412 C496 370 492 340 488 310\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"7\"/><path class=\"body\" d=\"M500 412 C496 370 492 340 488 310\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"5.6\" transform=\"translate(-0.5 -0.6)\"/><path class=\"hi\" d=\"M500 412 C496 370 492 340 488 310\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"2.1\" transform=\"translate(-1.1 -1.2)\" opacity=\".85\"/></g></g><circle cx=\"488\" cy=\"300\" r=\"14\" fill=\"#F2CB5C\" stroke=\"#7A5A12\" stroke-width=\"3\"/></g>\n  <g id=\"l-r\"><path class=\"lead\" d=\"M850 208 L420 410\"/><circle class=\"dot\" cx=\"420\" cy=\"410\" r=\"6\"/><text x=\"860\" y=\"220\" text-anchor=\"start\">in 80-85%, the right</text><text x=\"860\" y=\"256\" text-anchor=\"start\">coronary reaches the crux:</text><text x=\"860\" y=\"292\" text-anchor=\"start\">right dominance</text></g>\n  <g id=\"l-p\"><path class=\"lead\" d=\"M850 508 L505 640\"/><circle class=\"dot\" cx=\"505\" cy=\"640\" r=\"6\"/><text x=\"860\" y=\"520\" text-anchor=\"start\">it gives the posterior</text><text x=\"860\" y=\"556\" text-anchor=\"start\">descending artery</text></g>\n  <g id=\"l-a\"><path class=\"lead\" d=\"M850 708 L490 320\"/><circle class=\"dot\" cx=\"490\" cy=\"320\" r=\"6\"/><text class=\"good\" x=\"860\" y=\"720\" text-anchor=\"start\">and at the crux, the</text><text class=\"good\" x=\"860\" y=\"756\" text-anchor=\"start\">AV nodal artery</text></g>\n</svg>\n",
+   "hidden": [
+    "#rca",
+    "#cx",
+    "#pda",
+    "#avn",
+    "#l-r",
+    "#l-p",
+    "#l-a"
+   ],
+   "steps": [
+    {
+     "cue": "r",
+     "do": "show",
+     "target": "#rca",
+     "dur": 0.8
+    },
+    {
+     "do": "show",
+     "target": "#cx",
+     "at": 0.3,
+     "dur": 0.6,
+     "note": "Right dominance in 80-85%."
+    },
+    {
+     "do": "show",
+     "target": "#l-r",
+     "at": 0.6
+    },
+    {
+     "cue": "p",
+     "do": "show",
+     "target": "#pda",
+     "dur": 0.8,
+     "note": "The posterior descending artery."
+    },
+    {
+     "do": "show",
+     "target": "#l-p",
+     "at": 0.6
+    },
+    {
+     "cue": "a",
+     "do": "show",
+     "target": "#avn",
+     "dur": 0.6,
+     "note": "The AV nodal artery at the crux."
+    },
+    {
+     "do": "pulse",
+     "target": "#avn",
+     "at": 0.6,
+     "times": 2,
+     "scale": 1.08
+    },
+    {
+     "do": "show",
+     "target": "#l-a",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{a}The posterior descending artery comes from the right coronary in most hearts, not the circumflex. {c}The great cardiac vein runs with the left anterior descending. {d}Thebesian veins drain into all four chambers.",
+   "items": [
+    {
+     "cue": "a",
+     "option": "PDA from the circumflex",
+     "why": "From the **right** in most."
+    },
+    {
+     "cue": "c",
+     "option": "Great cardiac vein with the RCA",
+     "why": "With the **LAD.**"
+    },
+    {
+     "cue": "d",
+     "option": "Thebesian: ventricles only",
+     "why": "**All four** chambers."
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}The dominant artery feeds the node at the crux. {answer}B.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "**AV nodal artery** at the crux"
+    }
+   ],
+   "answer": "B · **AV nodal artery**"
+  }
+ ],
+ "look": "plate"
+}
