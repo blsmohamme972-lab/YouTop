@@ -116,3 +116,40 @@ def sector(cx, cy, r1, r2, a1, a2):
     """Part of a ring between two radii and two angles (degrees, counter-clockwise from 3 o'clock)."""
     p = lambda r, a: f"{cx + r * math.cos(math.radians(a)):.0f} {cy - r * math.sin(math.radians(a)):.0f}"
     return f"M{p(r2, a1)} A{r2} {r2} 0 0 0 {p(r2, a2)} L{p(r1, a2)} A{r1} {r1} 0 0 1 {p(r1, a1)} Z"
+
+def sarcomere(cx=500, cy=330, half=300, rows=5, gap=55, ident="sc"):
+    """One sarcomere: Z lines with their thin filaments (#<ident>l, #<ident>r: move them with x to shorten or stretch)
+    and the thick filaments with their heads (#<ident>m) in the middle."""
+    ys = [cy + (i - (rows - 1) / 2) * gap for i in range(rows)]; top, bot = ys[0] - 26, ys[-1] + 26
+    def z(x):
+        pts = " ".join(f"L{x + (10 if i % 2 else -10)} {top + i * (bot - top) / 10:.0f}" for i in range(1, 11))
+        return f'<path d="M{x - 10} {top} {pts}" fill="none" stroke="#3F4D94" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>'
+    thin = lambda x0, x1: "".join(f'<path d="M{x0} {y:.0f} L{x1} {y:.0f}" stroke="#C3952E" stroke-width="7" stroke-linecap="round"/>' for y in ys)
+    thick = ""
+    for y in [(a + b) / 2 for a, b in zip(ys, ys[1:])]:
+        thick += f'<path d="M{cx - half * .53:.0f} {y:.0f} L{cx + half * .53:.0f} {y:.0f}" stroke="#7C3A30" stroke-width="19" stroke-linecap="round"/><path d="M{cx - half * .53:.0f} {y - 3:.0f} L{cx + half * .53:.0f} {y - 3:.0f}" stroke="#C97868" stroke-width="9" stroke-linecap="round"/>'
+        for k in range(4):
+            for s in (-1, 1):
+                x = cx + s * (half * .16 + k * half * .11)
+                thick += f'<path d="M{x:.0f} {y - 9:.0f} L{x + s * 8:.0f} {y - 20:.0f} M{x:.0f} {y + 9:.0f} L{x + s * 8:.0f} {y + 20:.0f}" stroke="#7C3A30" stroke-width="5" stroke-linecap="round"/>'
+    return (f'<g id="{ident}m">{thick}</g><g id="{ident}l">{thin(cx - half, cx - half * .22)}{z(cx - half)}</g><g id="{ident}r">{thin(cx + half * .22, cx + half)}{z(cx + half)}</g>')
+
+# The heart from the front, arrested: a cross-clamp on the ascending aorta and a cardioplegia cannula in the root (over atlas.ext()).
+CPG_R = "M428 352 C440 400 452 450 456 482 C402 484 352 524 330 602 C324 642 332 682 352 712"
+CPG_L = "M428 352 C450 420 540 470 648 492 C672 582 676 722 628 872"
+def clamp(ident="clamp"):
+    s = 'fill="none" stroke-linecap="round" stroke-linejoin="round"'
+    d = "M512 262 L372 256 L250 176 M512 276 L372 270 L236 196"
+    return (f'<g id="{ident}"><path d="{d}" {s} stroke="#4E545B" stroke-width="15"/><path d="{d}" {s} stroke="#CBD0D5" stroke-width="8"/>'
+            '<circle cx="236" cy="162" r="17" fill="none" stroke="#4E545B" stroke-width="8"/><circle cx="216" cy="198" r="17" fill="none" stroke="#4E545B" stroke-width="8"/></g>')
+def cannula(ident="cann", kind="gold"):
+    from atlas import tube
+    return f'<g id="{ident}">' + tube("M110 236 C220 250 330 300 426 350", 13, kind, cap="round") + '</g>'
+def cool(ident="cool", color="#7F92D6", o=.3):
+    from atlas import VENT_X
+    return f'<path id="{ident}" d="{VENT_X}" fill="{color}"/>'
+def flows():
+    return f'<path id="fr" d="{CPG_R}" fill="none" stroke="none"/><path id="fl" d="{CPG_L}" fill="none" stroke="none"/>'
+def badge(ident, x, y, text, fill="#2F7D5B", w=None):
+    w = w or 34 + 16 * len(text)
+    return f'<g id="{ident}"><rect x="{x}" y="{y}" width="{w}" height="46" rx="23" fill="{fill}"/><text x="{x + w / 2}" y="{y + 32}" text-anchor="middle" style="fill:#FBF9F4;font-size:26px;font-weight:600">{text}</text></g>'

@@ -1,0 +1,187 @@
+{
+ "id": "jh-q0119",
+ "topic": "Cell saving",
+ "source": "Johns Hopkins · Q24.4",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which is not an advantage of centrifugal cell saving, compared to cardiotomy suction?",
+   "text": "Which is **not** an advantage of centrifugal **cell saving** over cardiotomy suction?"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}E. {state}Cell saving does not reduce hemodilution.",
+   "options": [
+    "Removal of microparticles",
+    "Reduced inflammatory response",
+    "Lower incidence of neuropsychologic deficits",
+    "Improved field clearance and visualization",
+    "Reduced hemodilution"
+   ],
+   "correct": 4,
+   "statement": "Cell saving does **not** reduce **hemodilution.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Spin, wash, return",
+   "say": "{s}Blood shed into the field carries fat, debris and activated plasma. {c}A cell saver spins it. The heavy red cells pack against the wall of the bowl. {w}Saline washes them, and the plasma, platelets, fat and microparticles go to waste. {r}What returns is clean red cells, but suspended in saline. The plasma is gone, so the blood is no less diluted.",
+   "svg": "<svg viewBox=\"0 60 1000 860\" xmlns=\"http://www.w3.org/2000/svg\">\n  <defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><g><path d=\"M196 262 C260 330 420 290 470 356\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8F8A80\" stroke-width=\"22\"/><mask id=\"s3k1\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M196 262 C260 330 420 290 470 356\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"16\"/></mask><g mask=\"url(#s3k1)\"><path class=\"dk\" d=\"M196 262 C260 330 420 290 470 356\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#BBB5A9\" stroke-width=\"16\"/><path class=\"body\" d=\"M196 262 C260 330 420 290 470 356\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#DDD8CF\" stroke-width=\"12.8\" transform=\"translate(-1.1 -1.3)\"/><path class=\"hi\" d=\"M196 262 C260 330 420 290 470 356\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F2EFE9\" stroke-width=\"4.8\" transform=\"translate(-2.4 -2.7)\" opacity=\".85\"/></g></g><g><path d=\"M790 262 C730 320 590 296 532 356\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8F8A80\" stroke-width=\"22\"/><mask id=\"s3k2\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M790 262 C730 320 590 296 532 356\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"16\"/></mask><g mask=\"url(#s3k2)\"><path class=\"dk\" d=\"M790 262 C730 320 590 296 532 356\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#BBB5A9\" stroke-width=\"16\"/><path class=\"body\" d=\"M790 262 C730 320 590 296 532 356\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#DDD8CF\" stroke-width=\"12.8\" transform=\"translate(-1.1 -1.3)\"/><path class=\"hi\" d=\"M790 262 C730 320 590 296 532 356\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F2EFE9\" stroke-width=\"4.8\" transform=\"translate(-2.4 -2.7)\" opacity=\".85\"/></g></g><g><path d=\"M612 540 C690 540 740 590 800 640\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8F8A80\" stroke-width=\"22\"/><mask id=\"s3k3\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M612 540 C690 540 740 590 800 640\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"16\"/></mask><g mask=\"url(#s3k3)\"><path class=\"dk\" d=\"M612 540 C690 540 740 590 800 640\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#BBB5A9\" stroke-width=\"16\"/><path class=\"body\" d=\"M612 540 C690 540 740 590 800 640\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#DDD8CF\" stroke-width=\"12.8\" transform=\"translate(-1.1 -1.3)\"/><path class=\"hi\" d=\"M612 540 C690 540 740 590 800 640\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F2EFE9\" stroke-width=\"4.8\" transform=\"translate(-2.4 -2.7)\" opacity=\".85\"/></g></g><g><path d=\"M388 560 C320 580 262 640 226 684\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8F8A80\" stroke-width=\"22\"/><mask id=\"s3k4\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M388 560 C320 580 262 640 226 684\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"16\"/></mask><g mask=\"url(#s3k4)\"><path class=\"dk\" d=\"M388 560 C320 580 262 640 226 684\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#BBB5A9\" stroke-width=\"16\"/><path class=\"body\" d=\"M388 560 C320 580 262 640 226 684\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#DDD8CF\" stroke-width=\"12.8\" transform=\"translate(-1.1 -1.3)\"/><path class=\"hi\" d=\"M388 560 C320 580 262 640 226 684\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F2EFE9\" stroke-width=\"4.8\" transform=\"translate(-2.4 -2.7)\" opacity=\".85\"/></g></g>\n  <g id=\"pool\"><defs><radialGradient id=\"s3k5\" cx=\"0.3\" cy=\"0.1\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#F08A7B\"/><stop offset=\".5\" stop-color=\"#D9584A\"/><stop offset=\"1\" stop-color=\"#B03D31\"/></radialGradient></defs><path class=\"body\" d=\"M70 170 C70 290 310 290 310 170 Z\" fill=\"url(#s3k5)\" stroke=\"#8C2B21\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/></g><circle cx=\"130\" cy=\"196\" r=\"11\" fill=\"#F2D97E\" stroke=\"#A88C2E\" stroke-width=\"2.5\"/><circle cx=\"190\" cy=\"214\" r=\"11\" fill=\"#F2D97E\" stroke=\"#A88C2E\" stroke-width=\"2.5\"/><circle cx=\"250\" cy=\"192\" r=\"11\" fill=\"#F2D97E\" stroke=\"#A88C2E\" stroke-width=\"2.5\"/><circle cx=\"160\" cy=\"230\" r=\"5\" fill=\"#4E545B\" stroke=\"#25282D\" stroke-width=\"2.5\"/><circle cx=\"220\" cy=\"236\" r=\"5\" fill=\"#4E545B\" stroke=\"#25282D\" stroke-width=\"2.5\"/><circle cx=\"104\" cy=\"186\" r=\"5\" fill=\"#4E545B\" stroke=\"#25282D\" stroke-width=\"2.5\"/>\n  <text class=\"mono\" x=\"190\" y=\"150\" text-anchor=\"middle\">SHED BLOOD</text>\n  <g id=\"sal\"><rect x=\"720\" y=\"130\" width=\"150\" height=\"130\" rx=\"26\" fill=\"#DCE8F4\" stroke=\"#8F8A80\" stroke-width=\"4\"/><path d=\"M781.0 130 L781.0 108 L809.0 108 L809.0 130\" fill=\"#DDD8CF\" stroke=\"#8F8A80\" stroke-width=\"3\"/></g><text class=\"mono\" x=\"795\" y=\"100\" text-anchor=\"middle\">SALINE</text>\n  <g id=\"bowl\"><defs><radialGradient id=\"s3k6\" cx=\"0.3\" cy=\"0.2\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#EEF1F4\"/><stop offset=\".5\" stop-color=\"#CBD0D5\"/><stop offset=\"1\" stop-color=\"#A2A9B1\"/></radialGradient></defs><path class=\"body\" d=\"M372 640 L398 392 C410 330 590 330 602 392 L628 640 Z\" fill=\"url(#s3k6)\" stroke=\"#767D86\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/></g><clipPath id=\"bc\"><path d=\"M396 626 L416 400 C424 352 576 352 584 400 L604 626 Z\"/></clipPath>\n  <g clip-path=\"url(#bc)\"><rect x=\"380\" y=\"340\" width=\"240\" height=\"300\" fill=\"#C98A7C\"/><g id=\"super\"><rect x=\"380\" y=\"340\" width=\"240\" height=\"300\" fill=\"#F6DC93\"/></g>\n    <g id=\"packed\"><path d=\"M396 626 L416 400 C418 380 430 366 446 360 L440 626 Z\" fill=\"#B03D31\"/><path d=\"M604 626 L584 400 C582 380 570 366 554 360 L560 626 Z\" fill=\"#B03D31\"/></g></g>\n  <g id=\"spin\"><path d=\"M446 690 C470 712 530 712 554 690\" fill=\"none\" stroke=\"#25282D\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M540 676 L556 690 L538 704\" fill=\"none\" stroke=\"#25282D\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g>\n  <g id=\"waste\"><rect x=\"780\" y=\"630\" width=\"170\" height=\"150\" rx=\"26\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"4\"/><path d=\"M851.0 630 L851.0 608 L879.0 608 L879.0 630\" fill=\"#DDD8CF\" stroke=\"#8F8A80\" stroke-width=\"3\"/></g><g id=\"wfill\"><rect x=\"786\" y=\"690\" width=\"158\" height=\"84\" rx=\"20\" fill=\"#F6DC93\"/><circle cx=\"820\" cy=\"730\" r=\"9\" fill=\"#F2D97E\" stroke=\"#A88C2E\" stroke-width=\"2.5\"/><circle cx=\"870\" cy=\"746\" r=\"9\" fill=\"#F2D97E\" stroke=\"#A88C2E\" stroke-width=\"2.5\"/><circle cx=\"910\" cy=\"722\" r=\"9\" fill=\"#F2D97E\" stroke=\"#A88C2E\" stroke-width=\"2.5\"/><circle cx=\"846\" cy=\"712\" r=\"5\" fill=\"#4E545B\" stroke=\"#25282D\" stroke-width=\"2.5\"/><circle cx=\"890\" cy=\"760\" r=\"5\" fill=\"#4E545B\" stroke=\"#25282D\" stroke-width=\"2.5\"/></g>\n  <text class=\"s\" x=\"865\" y=\"816\" text-anchor=\"middle\">waste: plasma, platelets,</text><text class=\"s\" x=\"865\" y=\"846\" text-anchor=\"middle\">fat, debris</text>\n  <g id=\"ret\"><rect x=\"90\" y=\"690\" width=\"170\" height=\"150\" rx=\"26\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"4\"/><path d=\"M161.0 690 L161.0 668 L189.0 668 L189.0 690\" fill=\"#DDD8CF\" stroke=\"#8F8A80\" stroke-width=\"3\"/></g><g id=\"rfill\"><rect x=\"96\" y=\"730\" width=\"158\" height=\"104\" rx=\"20\" fill=\"#F7DAD3\"/><circle cx=\"130\" cy=\"770\" r=\"10\" fill=\"#D9584A\" stroke=\"#8C2B21\" stroke-width=\"2.5\"/><circle cx=\"176\" cy=\"800\" r=\"10\" fill=\"#D9584A\" stroke=\"#8C2B21\" stroke-width=\"2.5\"/><circle cx=\"220\" cy=\"770\" r=\"10\" fill=\"#D9584A\" stroke=\"#8C2B21\" stroke-width=\"2.5\"/><circle cx=\"150\" cy=\"812\" r=\"10\" fill=\"#D9584A\" stroke=\"#8C2B21\" stroke-width=\"2.5\"/><circle cx=\"206\" cy=\"812\" r=\"10\" fill=\"#D9584A\" stroke=\"#8C2B21\" stroke-width=\"2.5\"/></g>\n  <text class=\"s\" x=\"175\" y=\"880\" text-anchor=\"middle\">returned: red cells in saline</text>\n  <path id=\"f1\" d=\"M196 262 C260 330 420 290 470 356\" fill=\"none\" stroke=\"none\"/><path id=\"f2\" d=\"M790 262 C730 320 590 296 532 356\" fill=\"none\" stroke=\"none\"/><path id=\"f3\" d=\"M612 540 C690 540 740 590 800 640\" fill=\"none\" stroke=\"none\"/><path id=\"f4\" d=\"M388 560 C320 580 262 640 226 684\" fill=\"none\" stroke=\"none\"/>\n  <g id=\"l-c\"><text class=\"hl s\" x=\"660\" y=\"440\" text-anchor=\"start\">centrifuge:</text><text class=\"hl s\" x=\"660\" y=\"470\" text-anchor=\"start\">red cells</text><text class=\"hl s\" x=\"660\" y=\"500\" text-anchor=\"start\">to the wall</text></g>\n</svg>\n",
+   "hidden": [
+    "#super",
+    "#packed",
+    "#spin",
+    "#wfill",
+    "#rfill",
+    "#l-c"
+   ],
+   "steps": [
+    {
+     "cue": "s",
+     "do": "flow",
+     "path": "#f1",
+     "until": "w",
+     "count": 4,
+     "dur": 1.8,
+     "color": "#D9584A",
+     "r": 8,
+     "note": "Shed blood: red cells with fat, debris and activated plasma."
+    },
+    {
+     "do": "flow",
+     "path": "#f1",
+     "at": 0.4,
+     "until": "w",
+     "count": 2,
+     "dur": 1.8,
+     "color": "#F2D97E",
+     "r": 7
+    },
+    {
+     "do": "show",
+     "target": "#super",
+     "at": 1.2,
+     "dur": 1.2
+    },
+    {
+     "cue": "c",
+     "do": "show",
+     "target": "#packed",
+     "dur": 1.2,
+     "note": "Centrifugation: red cells are packed against the wall of the bowl."
+    },
+    {
+     "do": "show",
+     "target": "#spin",
+     "pop": true
+    },
+    {
+     "do": "show",
+     "target": "#l-c",
+     "at": 0.3
+    },
+    {
+     "do": "pulse",
+     "target": "#spin",
+     "at": 0.6,
+     "times": 4
+    },
+    {
+     "cue": "w",
+     "do": "flow",
+     "path": "#f2",
+     "until": "r",
+     "count": 4,
+     "dur": 1.6,
+     "color": "#9FC3E6",
+     "r": 8,
+     "note": "Saline wash: plasma, platelets, fat and microparticles are discarded."
+    },
+    {
+     "do": "flow",
+     "path": "#f3",
+     "at": 0.5,
+     "until": "r",
+     "count": 4,
+     "dur": 1.6,
+     "color": "#E6B94F",
+     "r": 8
+    },
+    {
+     "do": "show",
+     "target": "#wfill",
+     "at": 1.0,
+     "dur": 1.0
+    },
+    {
+     "do": "hide",
+     "target": "#super",
+     "at": 1.0,
+     "dur": 1.4
+    },
+    {
+     "do": "hide",
+     "target": "#l-c",
+     "dur": 0.3
+    },
+    {
+     "cue": "r",
+     "do": "flow",
+     "path": "#f4",
+     "count": 5,
+     "dur": 1.8,
+     "color": "#D9584A",
+     "r": 8,
+     "note": "Returned: washed red cells in saline. Hemodilution is not reduced."
+    },
+    {
+     "do": "show",
+     "target": "#rfill",
+     "at": 0.8,
+     "dur": 1.0
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "say": "{a}So against cardiotomy suction, which returns everything, the cell saver removes microparticles, lowers inflammation and neuropsychological deficits, and clears the field. {b}Its price: clotting factors and platelets are lost, and the saline dilutes just the same.",
+   "title": "Washed or returned as it is",
+   "sides": [
+    {
+     "cue": "a",
+     "title": "Cell saver gains",
+     "tone": "good",
+     "lines": [
+      "Removes fat and microparticles",
+      "Less inflammation",
+      "Fewer neuropsychologic deficits"
+     ]
+    },
+    {
+     "cue": "b",
+     "title": "Its price",
+     "tone": "bad",
+     "lines": [
+      "Plasma and platelets lost",
+      "Red cells return in saline"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}A cell saver returns washed red cells in saline. {answer}Reduced hemodilution is not one of its advantages.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Washed red cells, **in saline**"
+    }
+   ],
+   "answer": "E · **Reduced hemodilution**"
+  }
+ ],
+ "look": "plate"
+}

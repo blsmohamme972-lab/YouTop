@@ -426,3 +426,21 @@ def person(x, y, ident="walker", shirt="ven", h=200):
             f'<path d="M-32 -152 C-32 -170 32 -170 32 -152 L27 -84 C27 -74 -27 -74 -27 -84 Z" fill="{ba}" stroke="{ol}" stroke-width="3.5" stroke-linejoin="round"/>'
             f'<path d="M-20 -156 C-22 -130 -20 -104 -16 -86" fill="none" stroke="{li}" stroke-width="8" stroke-linecap="round" opacity=".8"/>'
             '<circle cx="0" cy="-186" r="23" fill="#EBC9A8" stroke="#A8805A" stroke-width="3.5"/><circle cx="-7" cy="-193" r="7" fill="#fff" opacity=".4"/></g></g>')
+
+def lab(ident, x, y, lines, pt=None, cls="", anchor="start", lh=36, frm=None, size=""):
+    """A label: lines of text starting at (x, y), and, with pt, a leader from the text (frm, default just left of its first line) to a dot on the part."""
+    c = (cls + " " + size).strip(); c = f' class="{c}"' if c else ""
+    t = "".join(f'<text{c} x="{x}" y="{y + i * lh}" text-anchor="{anchor}">{s}</text>' for i, s in enumerate([lines] if isinstance(lines, str) else lines))
+    if pt:
+        fx, fy = frm or (x - 10 if anchor == "start" else x + 10 if anchor == "end" else x, y - 12)
+        t = f'<path class="lead" d="M{fx} {fy} L{pt[0]} {pt[1]}"/><circle class="dot" cx="{pt[0]}" cy="{pt[1]}" r="6"/>' + t
+    return f'<g id="{ident}">{t}</g>'
+
+def gauge(ident, x, y, w, h, fill, label, frac=1.0):
+    """A vertical bar that fills from the bottom: morph "#<ident>f" with attr y and height (use gset)."""
+    return (f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="10" fill="#FBF9F4" stroke="#8F8A80" stroke-width="3"/>'
+            f'<rect id="{ident}f" x="{x + 6}" y="{y + 6 + (h - 12) * (1 - frac):.0f}" width="{w - 12}" height="{(h - 12) * frac:.0f}" rx="6" fill="{fill}"/>'
+            f'<text class="s" x="{x + w / 2}" y="{y + h + 34}" text-anchor="middle">{label}</text>')
+def gset(y, h, frac):
+    """attr for a gauge drawn at y with height h, to show frac."""
+    return {"y": round(y + 6 + (h - 12) * (1 - frac)), "height": round((h - 12) * frac)}

@@ -1,0 +1,251 @@
+{
+ "id": "jh-q0115",
+ "topic": "Myocardial energetics",
+ "source": "Johns Hopkins · Q23.5",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which is true for myocardial function?",
+   "text": "Which is true for **myocardial function?**"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}B. {state}Diastole is more energy dependent than systole.",
+   "options": [
+    "The primary energy source for the myocardium is glucose",
+    "Diastole is more energy dependent than systole",
+    "LV hypertrophy compromises perfusion solely by increasing capillary distance",
+    "Increased wall thickness increases wall stress",
+    "Uniform distribution of ion channels stabilizes electrical activity"
+   ],
+   "correct": 1,
+   "statement": "**Diastole** is more energy dependent than systole."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Relaxing costs more",
+   "say": "{s}In systole, calcium pours out of the sarcoplasmic reticulum, down its gradient, and the filaments slide together. {d}To relax, the cell must pump that calcium back, uphill, and every cross-bridge needs ATP to let go. Diastole is the expensive part. {i}So when coronary flow runs short and ATP falls, calcium stays in the filaments, and relaxation fails before contraction does.",
+   "svg": "<svg viewBox=\"0 60 1000 860\" xmlns=\"http://www.w3.org/2000/svg\">\n  <defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><g id=\"sr\"><defs><radialGradient id=\"s3k1\" cx=\"0.3\" cy=\"0.1\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#F8F0DC\"/><stop offset=\".5\" stop-color=\"#EDE1C6\"/><stop offset=\"1\" stop-color=\"#D5C49B\"/></radialGradient></defs><path class=\"body\" d=\"M190 150 L810 150 C860 150 860 236 810 236 L190 236 C140 236 140 150 190 150 Z\" fill=\"url(#s3k1)\" stroke=\"#A8935F\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/></g><text class=\"mono\" x=\"500\" y=\"120\" text-anchor=\"middle\">SARCOPLASMIC RETICULUM</text>\n  <g id=\"store\"><circle cx=\"250\" cy=\"180\" r=\"11\" fill=\"#E6B94F\" stroke=\"#9A7420\" stroke-width=\"3\"/><circle cx=\"310\" cy=\"206\" r=\"11\" fill=\"#E6B94F\" stroke=\"#9A7420\" stroke-width=\"3\"/><circle cx=\"380\" cy=\"178\" r=\"11\" fill=\"#E6B94F\" stroke=\"#9A7420\" stroke-width=\"3\"/><circle cx=\"450\" cy=\"208\" r=\"11\" fill=\"#E6B94F\" stroke=\"#9A7420\" stroke-width=\"3\"/><circle cx=\"520\" cy=\"180\" r=\"11\" fill=\"#E6B94F\" stroke=\"#9A7420\" stroke-width=\"3\"/><circle cx=\"590\" cy=\"206\" r=\"11\" fill=\"#E6B94F\" stroke=\"#9A7420\" stroke-width=\"3\"/><circle cx=\"650\" cy=\"180\" r=\"11\" fill=\"#E6B94F\" stroke=\"#9A7420\" stroke-width=\"3\"/></g>\n  <g id=\"scm\"><path d=\"M341 418 L659 418\" stroke=\"#7C3A30\" stroke-width=\"19\" stroke-linecap=\"round\"/><path d=\"M341 414 L659 414\" stroke=\"#C97868\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M452 408 L444 398 M452 426 L444 438\" stroke=\"#7C3A30\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M548 408 L556 398 M548 426 L556 438\" stroke=\"#7C3A30\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M419 408 L411 398 M419 426 L411 438\" stroke=\"#7C3A30\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M581 408 L589 398 M581 426 L589 438\" stroke=\"#7C3A30\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M386 408 L378 398 M386 426 L378 438\" stroke=\"#7C3A30\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M614 408 L622 398 M614 426 L622 438\" stroke=\"#7C3A30\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M353 408 L345 398 M353 426 L345 438\" stroke=\"#7C3A30\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M647 408 L655 398 M647 426 L655 438\" stroke=\"#7C3A30\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M341 472 L659 472\" stroke=\"#7C3A30\" stroke-width=\"19\" stroke-linecap=\"round\"/><path d=\"M341 470 L659 470\" stroke=\"#C97868\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M452 464 L444 452 M452 482 L444 492\" stroke=\"#7C3A30\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M548 464 L556 452 M548 482 L556 492\" stroke=\"#7C3A30\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M419 464 L411 452 M419 482 L411 492\" stroke=\"#7C3A30\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M581 464 L589 452 M581 482 L589 492\" stroke=\"#7C3A30\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M386 464 L378 452 M386 482 L378 492\" stroke=\"#7C3A30\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M614 464 L622 452 M614 482 L622 492\" stroke=\"#7C3A30\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M353 464 L345 452 M353 482 L345 492\" stroke=\"#7C3A30\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M647 464 L655 452 M647 482 L655 492\" stroke=\"#7C3A30\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M341 528 L659 528\" stroke=\"#7C3A30\" stroke-width=\"19\" stroke-linecap=\"round\"/><path d=\"M341 524 L659 524\" stroke=\"#C97868\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M452 518 L444 508 M452 536 L444 548\" stroke=\"#7C3A30\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M548 518 L556 508 M548 536 L556 548\" stroke=\"#7C3A30\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M419 518 L411 508 M419 536 L411 548\" stroke=\"#7C3A30\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M581 518 L589 508 M581 536 L589 548\" stroke=\"#7C3A30\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M386 518 L378 508 M386 536 L378 548\" stroke=\"#7C3A30\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M614 518 L622 508 M614 536 L622 548\" stroke=\"#7C3A30\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M353 518 L345 508 M353 536 L345 548\" stroke=\"#7C3A30\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M647 518 L655 508 M647 536 L655 548\" stroke=\"#7C3A30\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M341 582 L659 582\" stroke=\"#7C3A30\" stroke-width=\"19\" stroke-linecap=\"round\"/><path d=\"M341 580 L659 580\" stroke=\"#C97868\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M452 574 L444 562 M452 592 L444 602\" stroke=\"#7C3A30\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M548 574 L556 562 M548 592 L556 602\" stroke=\"#7C3A30\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M419 574 L411 562 M419 592 L411 602\" stroke=\"#7C3A30\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M581 574 L589 562 M581 592 L589 602\" stroke=\"#7C3A30\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M386 574 L378 562 M386 592 L378 602\" stroke=\"#7C3A30\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M614 574 L622 562 M614 592 L622 602\" stroke=\"#7C3A30\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M353 574 L345 562 M353 592 L345 602\" stroke=\"#7C3A30\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M647 574 L655 562 M647 592 L655 602\" stroke=\"#7C3A30\" stroke-width=\"5\" stroke-linecap=\"round\"/></g><g id=\"scl\"><path d=\"M200 390 L434.0 390\" stroke=\"#C3952E\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M200 445 L434.0 445\" stroke=\"#C3952E\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M200 500 L434.0 500\" stroke=\"#C3952E\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M200 555 L434.0 555\" stroke=\"#C3952E\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M200 610 L434.0 610\" stroke=\"#C3952E\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M190 364.0 L210 391 L190 418 L210 446 L190 473 L210 500 L190 527 L210 554 L190 582 L210 609 L190 636\" fill=\"none\" stroke=\"#3F4D94\" stroke-width=\"9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g id=\"scr\"><path d=\"M566.0 390 L800 390\" stroke=\"#C3952E\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M566.0 445 L800 445\" stroke=\"#C3952E\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M566.0 500 L800 500\" stroke=\"#C3952E\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M566.0 555 L800 555\" stroke=\"#C3952E\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M566.0 610 L800 610\" stroke=\"#C3952E\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M790 364.0 L810 391 L790 418 L810 446 L790 473 L810 500 L790 527 L810 554 L790 582 L810 609 L790 636\" fill=\"none\" stroke=\"#3F4D94\" stroke-width=\"9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>\n  <g id=\"free\"><circle cx=\"330\" cy=\"420\" r=\"11\" fill=\"#E6B94F\" stroke=\"#9A7420\" stroke-width=\"3\"/><circle cx=\"420\" cy=\"470\" r=\"11\" fill=\"#E6B94F\" stroke=\"#9A7420\" stroke-width=\"3\"/><circle cx=\"520\" cy=\"440\" r=\"11\" fill=\"#E6B94F\" stroke=\"#9A7420\" stroke-width=\"3\"/><circle cx=\"600\" cy=\"500\" r=\"11\" fill=\"#E6B94F\" stroke=\"#9A7420\" stroke-width=\"3\"/><circle cx=\"380\" cy=\"560\" r=\"11\" fill=\"#E6B94F\" stroke=\"#9A7420\" stroke-width=\"3\"/><circle cx=\"560\" cy=\"580\" r=\"11\" fill=\"#E6B94F\" stroke=\"#9A7420\" stroke-width=\"3\"/><circle cx=\"660\" cy=\"430\" r=\"11\" fill=\"#E6B94F\" stroke=\"#9A7420\" stroke-width=\"3\"/><circle cx=\"470\" cy=\"530\" r=\"11\" fill=\"#E6B94F\" stroke=\"#9A7420\" stroke-width=\"3\"/></g>\n  <g id=\"pump\"><circle cx=\"760\" cy=\"238\" r=\"34\" fill=\"#F4F1EA\" stroke=\"#2F7D5B\" stroke-width=\"6\"/><path d=\"M760 258 L760 220 M746 232 L760 216 L774 232\" fill=\"none\" stroke=\"#2F7D5B\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g>\n  <g id=\"a1\"><rect x=\"820\" y=\"262\" width=\"92\" height=\"44\" rx=\"22\" fill=\"#2F7D5B\"/><text x=\"866\" y=\"293\" text-anchor=\"middle\" style=\"fill:#FBF9F4;font-size:26px;font-weight:600\">ATP</text></g><g id=\"a2\"><rect x=\"870\" y=\"316\" width=\"92\" height=\"44\" rx=\"22\" fill=\"#2F7D5B\"/><text x=\"916\" y=\"347\" text-anchor=\"middle\" style=\"fill:#FBF9F4;font-size:26px;font-weight:600\">ATP</text></g><g id=\"a3\"><rect x=\"820\" y=\"370\" width=\"92\" height=\"44\" rx=\"22\" fill=\"#2F7D5B\"/><text x=\"866\" y=\"401\" text-anchor=\"middle\" style=\"fill:#FBF9F4;font-size:26px;font-weight:600\">ATP</text></g>\n  <path id=\"fd\" d=\"M430 236 L430 400\" fill=\"none\" stroke=\"none\"/><path id=\"fu\" d=\"M760 420 L760 250\" fill=\"none\" stroke=\"none\"/>\n  <g id=\"l-s\"><text x=\"60\" y=\"800\" text-anchor=\"start\">Systole: calcium runs out of its store,</text><text x=\"60\" y=\"836\" text-anchor=\"start\">down its gradient</text></g>\n  <g id=\"l-d\"><text class=\"hl\" x=\"60\" y=\"800\" text-anchor=\"start\">Diastole: calcium is pumped back,</text><text class=\"hl\" x=\"60\" y=\"836\" text-anchor=\"start\">uphill, by ATP</text></g>\n  <g id=\"l-i\"><text class=\"bad\" x=\"60\" y=\"800\" text-anchor=\"start\">No ATP: calcium stays,</text><text class=\"bad\" x=\"60\" y=\"836\" text-anchor=\"start\">the muscle cannot relax</text></g>\n</svg>\n",
+   "hidden": [
+    "#free",
+    "#l-s",
+    "#l-d",
+    "#l-i"
+   ],
+   "steps": [
+    {
+     "cue": "s",
+     "do": "flow",
+     "path": "#fd",
+     "until": "d",
+     "count": 5,
+     "dur": 1.0,
+     "color": "#E6B94F",
+     "r": 10,
+     "note": "Systole: calcium leaves the sarcoplasmic reticulum, down its gradient."
+    },
+    {
+     "do": "hide",
+     "target": "#store",
+     "dur": 0.8
+    },
+    {
+     "do": "show",
+     "target": "#free",
+     "at": 0.5,
+     "stagger": 0.06
+    },
+    {
+     "do": "to",
+     "target": "#scl",
+     "at": 0.6,
+     "dur": 0.6,
+     "to": {
+      "x": 62
+     }
+    },
+    {
+     "do": "to",
+     "target": "#scr",
+     "dur": 0.6,
+     "to": {
+      "x": -62
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-s"
+    },
+    {
+     "cue": "d",
+     "do": "hide",
+     "target": "#l-s",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#l-d"
+    },
+    {
+     "do": "pulse",
+     "target": "#pump",
+     "times": 3,
+     "note": "Diastole: an ATP pump returns calcium, and ATP releases the cross-bridges."
+    },
+    {
+     "do": "flow",
+     "path": "#fu",
+     "until": "i",
+     "count": 5,
+     "dur": 1.2,
+     "color": "#E6B94F",
+     "r": 10
+    },
+    {
+     "do": "hide",
+     "target": "#a1",
+     "at": 0.8,
+     "dur": 0.4
+    },
+    {
+     "do": "hide",
+     "target": "#a2",
+     "at": 1.6,
+     "dur": 0.4
+    },
+    {
+     "do": "hide",
+     "target": "#free",
+     "at": 1.2,
+     "dur": 1.2
+    },
+    {
+     "do": "show",
+     "target": "#store",
+     "dur": 1.2
+    },
+    {
+     "do": "to",
+     "target": "#scl",
+     "at": 2.0,
+     "dur": 0.8,
+     "to": {
+      "x": 0
+     }
+    },
+    {
+     "do": "to",
+     "target": "#scr",
+     "dur": 0.8,
+     "to": {
+      "x": 0
+     }
+    },
+    {
+     "cue": "i",
+     "do": "hide",
+     "target": "#l-d",
+     "dur": 0.2
+    },
+    {
+     "do": "hide",
+     "target": "#a3",
+     "dur": 0.4
+    },
+    {
+     "do": "show",
+     "target": "#l-i",
+     "at": 0.3
+    },
+    {
+     "do": "hide",
+     "target": "#store",
+     "at": 0.6,
+     "dur": 0.6
+    },
+    {
+     "do": "show",
+     "target": "#free",
+     "stagger": 0.06,
+     "note": "Ischaemia: without ATP the calcium stays and the muscle stays stiff. Relaxation fails first."
+    },
+    {
+     "do": "to",
+     "target": "#scl",
+     "at": 1.0,
+     "dur": 0.6,
+     "to": {
+      "x": 62
+     }
+    },
+    {
+     "do": "to",
+     "target": "#scr",
+     "dur": 0.6,
+     "to": {
+      "x": -62
+     }
+    },
+    {
+     "do": "to",
+     "target": "#pump circle",
+     "at": 1.4,
+     "dur": 0.5,
+     "to": {
+      "stroke": "#C4412A"
+     }
+    },
+    {
+     "do": "to",
+     "target": "#pump path",
+     "dur": 0.5,
+     "to": {
+      "stroke": "#C4412A"
+     }
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{a}The main fuel of the heart is fatty acids, not glucose. {c}Hypertrophy compromises perfusion in more than one way, not by capillary distance alone. {d}A thicker wall lowers wall stress. {e}And ion channels are not uniformly distributed.",
+   "items": [
+    {
+     "cue": "a",
+     "option": 0,
+     "why": "Main fuel: **fatty acids**"
+    },
+    {
+     "cue": "c",
+     "option": 2,
+     "why": "Not by distance **alone**"
+    },
+    {
+     "cue": "d",
+     "option": 3,
+     "why": "Thicker wall: **lower** wall stress"
+    },
+    {
+     "cue": "e",
+     "option": 4,
+     "why": "Channels are **not uniform**"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Relaxation needs ATP, to pump calcium back and to release the cross-bridges. {answer}Diastole is more energy dependent than systole.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Ischaemia: **relaxation fails first**"
+    }
+   ],
+   "answer": "B · **Diastole** is more energy dependent"
+  }
+ ],
+ "look": "plate"
+}

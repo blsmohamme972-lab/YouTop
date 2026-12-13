@@ -1,0 +1,178 @@
+{
+ "id": "jh-q0112",
+ "topic": "Endothelium",
+ "source": "Johns Hopkins · Q23.2",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which is true regarding the function of the endothelium?",
+   "text": "Which is true regarding the function of the **endothelium?**"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}C. {state}The endothelium limits the initiation of clots by covering tissue factor.",
+   "options": [
+    "Stores protein C and presents tissue factor to circulating blood",
+    "Prevents exposure to thrombomodulin",
+    "Limits initiation of clots by covering tissue factor",
+    "Blocks release of nitric oxide from underlying smooth muscle cells",
+    "Provides fertile surface for initiation of thrombus"
+   ],
+   "correct": 2,
+   "statement": "It limits clotting by **covering tissue factor.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "A lining that hides the trigger",
+   "say": "{i}The endothelium is a single layer of cells that lines every vessel. {t}Beneath it, in the wall, lies tissue factor, the trigger of coagulation. The intact lining covers it, so the blood never meets it. {a}The cells also carry thrombomodulin, and release nitric oxide and prostacyclin: an anticoagulant surface. {d}When the lining is damaged, tissue factor is exposed to the blood, {c}and a clot begins, exactly there.",
+   "svg": "<svg viewBox=\"0 60 1000 860\" xmlns=\"http://www.w3.org/2000/svg\">\n  <defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><rect x=\"24\" y=\"150\" width=\"952\" height=\"330\" fill=\"#F7DAD3\"/><rect x=\"24\" y=\"528\" width=\"952\" height=\"92\" fill=\"#EFE1C6\"/><rect x=\"24\" y=\"620\" width=\"952\" height=\"170\" fill=\"#F4C6BA\" opacity=\".5\"/>\n  <path d=\"M40 590 C120 570 200 606 280 588 S440 572 520 592 S700 604 780 586 S900 580 960 594\" fill=\"none\" stroke=\"#C9B48A\" stroke-width=\"4\"/>\n  <g><defs><radialGradient id=\"s3k7\" cx=\"0.3\" cy=\"0.25\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#F4C6BA\"/><stop offset=\".5\" stop-color=\"#E7A193\"/><stop offset=\"1\" stop-color=\"#C97868\"/></radialGradient></defs><path class=\"body\" d=\"M60 676 C120 650 180 650 240 676 C180 702 120 702 60 676 Z\" fill=\"url(#s3k7)\" stroke=\"#A9574A\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></g><g><defs><radialGradient id=\"s3k8\" cx=\"0.3\" cy=\"0.25\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#F4C6BA\"/><stop offset=\".5\" stop-color=\"#E7A193\"/><stop offset=\"1\" stop-color=\"#C97868\"/></radialGradient></defs><path class=\"body\" d=\"M250 676 C310 650 370 650 430 676 C370 702 310 702 250 676 Z\" fill=\"url(#s3k8)\" stroke=\"#A9574A\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></g><g><defs><radialGradient id=\"s3k9\" cx=\"0.3\" cy=\"0.25\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#F4C6BA\"/><stop offset=\".5\" stop-color=\"#E7A193\"/><stop offset=\"1\" stop-color=\"#C97868\"/></radialGradient></defs><path class=\"body\" d=\"M440 676 C500 650 560 650 620 676 C560 702 500 702 440 676 Z\" fill=\"url(#s3k9)\" stroke=\"#A9574A\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></g><g><defs><radialGradient id=\"s3k10\" cx=\"0.3\" cy=\"0.25\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#F4C6BA\"/><stop offset=\".5\" stop-color=\"#E7A193\"/><stop offset=\"1\" stop-color=\"#C97868\"/></radialGradient></defs><path class=\"body\" d=\"M630 676 C690 650 750 650 810 676 C750 702 690 702 630 676 Z\" fill=\"url(#s3k10)\" stroke=\"#A9574A\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></g><g><defs><radialGradient id=\"s3k11\" cx=\"0.3\" cy=\"0.25\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#F4C6BA\"/><stop offset=\".5\" stop-color=\"#E7A193\"/><stop offset=\"1\" stop-color=\"#C97868\"/></radialGradient></defs><path class=\"body\" d=\"M820 676 C880 650 940 650 1000 676 C940 702 880 702 820 676 Z\" fill=\"url(#s3k11)\" stroke=\"#A9574A\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></g><g><defs><radialGradient id=\"s3k12\" cx=\"0.3\" cy=\"0.25\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#F4C6BA\"/><stop offset=\".5\" stop-color=\"#E7A193\"/><stop offset=\"1\" stop-color=\"#C97868\"/></radialGradient></defs><path class=\"body\" d=\"M150 738 C210 712 270 712 330 738 C270 764 210 764 150 738 Z\" fill=\"url(#s3k12)\" stroke=\"#A9574A\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></g><g><defs><radialGradient id=\"s3k13\" cx=\"0.3\" cy=\"0.25\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#F4C6BA\"/><stop offset=\".5\" stop-color=\"#E7A193\"/><stop offset=\"1\" stop-color=\"#C97868\"/></radialGradient></defs><path class=\"body\" d=\"M340 738 C400 712 460 712 520 738 C460 764 400 764 340 738 Z\" fill=\"url(#s3k13)\" stroke=\"#A9574A\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></g><g><defs><radialGradient id=\"s3k14\" cx=\"0.3\" cy=\"0.25\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#F4C6BA\"/><stop offset=\".5\" stop-color=\"#E7A193\"/><stop offset=\"1\" stop-color=\"#C97868\"/></radialGradient></defs><path class=\"body\" d=\"M530 738 C590 712 650 712 710 738 C650 764 590 764 530 738 Z\" fill=\"url(#s3k14)\" stroke=\"#A9574A\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></g><g><defs><radialGradient id=\"s3k15\" cx=\"0.3\" cy=\"0.25\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#F4C6BA\"/><stop offset=\".5\" stop-color=\"#E7A193\"/><stop offset=\"1\" stop-color=\"#C97868\"/></radialGradient></defs><path class=\"body\" d=\"M720 738 C780 712 840 712 900 738 C840 764 780 764 720 738 Z\" fill=\"url(#s3k15)\" stroke=\"#A9574A\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></g><path class=\"sysC\" style=\"stroke-width:3\" d=\"M90 549 L105 566 L90 583 L75 566 Z\"/><path class=\"sysC\" style=\"stroke-width:3\" d=\"M200 549 L215 566 L200 583 L185 566 Z\"/><path class=\"sysC\" style=\"stroke-width:3\" d=\"M300 549 L315 566 L300 583 L285 566 Z\"/><path class=\"sysC\" style=\"stroke-width:3\" d=\"M690 549 L705 566 L690 583 L675 566 Z\"/><path class=\"sysC\" style=\"stroke-width:3\" d=\"M800 549 L815 566 L800 583 L785 566 Z\"/><path class=\"sysC\" style=\"stroke-width:3\" d=\"M910 549 L925 566 L910 583 L895 566 Z\"/><g id=\"tfx\"><path class=\"sysC x\" style=\"stroke-width:3\" d=\"M400 549 L415 566 L400 583 L385 566 Z\"/><path class=\"sysC x\" style=\"stroke-width:3\" d=\"M500 549 L515 566 L500 583 L485 566 Z\"/><path class=\"sysC x\" style=\"stroke-width:3\" d=\"M590 549 L605 566 L590 583 L575 566 Z\"/></g><g id=\"e0\"><g><defs><radialGradient id=\"s3k1\" cx=\"0.3\" cy=\"0.1\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#F8F0DC\"/><stop offset=\".5\" stop-color=\"#EDE1C6\"/><stop offset=\"1\" stop-color=\"#D5C49B\"/></radialGradient></defs><path class=\"body\" d=\"M70 470 L158 470 C188 470 188 532 158 532 L70 532 C40 532 40 470 70 470 Z\" fill=\"url(#s3k1)\" stroke=\"#A8935F\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/></g><ellipse cx=\"114\" cy=\"502\" rx=\"26\" ry=\"12\" fill=\"#A8935F\"/></g><g id=\"e1\"><g><defs><radialGradient id=\"s3k2\" cx=\"0.3\" cy=\"0.1\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#F8F0DC\"/><stop offset=\".5\" stop-color=\"#EDE1C6\"/><stop offset=\"1\" stop-color=\"#D5C49B\"/></radialGradient></defs><path class=\"body\" d=\"M224 470 L312 470 C342 470 342 532 312 532 L224 532 C194 532 194 470 224 470 Z\" fill=\"url(#s3k2)\" stroke=\"#A8935F\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/></g><ellipse cx=\"268\" cy=\"502\" rx=\"26\" ry=\"12\" fill=\"#A8935F\"/></g><g id=\"e2\"><g><defs><radialGradient id=\"s3k3\" cx=\"0.3\" cy=\"0.1\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#F8F0DC\"/><stop offset=\".5\" stop-color=\"#EDE1C6\"/><stop offset=\"1\" stop-color=\"#D5C49B\"/></radialGradient></defs><path class=\"body\" d=\"M378 470 L466 470 C496 470 496 532 466 532 L378 532 C348 532 348 470 378 470 Z\" fill=\"url(#s3k3)\" stroke=\"#A8935F\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/></g><ellipse cx=\"422\" cy=\"502\" rx=\"26\" ry=\"12\" fill=\"#A8935F\"/></g><g id=\"e3\"><g><defs><radialGradient id=\"s3k4\" cx=\"0.3\" cy=\"0.1\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#F8F0DC\"/><stop offset=\".5\" stop-color=\"#EDE1C6\"/><stop offset=\"1\" stop-color=\"#D5C49B\"/></radialGradient></defs><path class=\"body\" d=\"M532 470 L620 470 C650 470 650 532 620 532 L532 532 C502 532 502 470 532 470 Z\" fill=\"url(#s3k4)\" stroke=\"#A8935F\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/></g><ellipse cx=\"576\" cy=\"502\" rx=\"26\" ry=\"12\" fill=\"#A8935F\"/></g><g id=\"e4\"><g><defs><radialGradient id=\"s3k5\" cx=\"0.3\" cy=\"0.1\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#F8F0DC\"/><stop offset=\".5\" stop-color=\"#EDE1C6\"/><stop offset=\"1\" stop-color=\"#D5C49B\"/></radialGradient></defs><path class=\"body\" d=\"M686 470 L774 470 C804 470 804 532 774 532 L686 532 C656 532 656 470 686 470 Z\" fill=\"url(#s3k5)\" stroke=\"#A8935F\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/></g><ellipse cx=\"730\" cy=\"502\" rx=\"26\" ry=\"12\" fill=\"#A8935F\"/></g><g id=\"e5\"><g><defs><radialGradient id=\"s3k6\" cx=\"0.3\" cy=\"0.1\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#F8F0DC\"/><stop offset=\".5\" stop-color=\"#EDE1C6\"/><stop offset=\"1\" stop-color=\"#D5C49B\"/></radialGradient></defs><path class=\"body\" d=\"M840 470 L928 470 C958 470 958 532 928 532 L840 532 C810 532 810 470 840 470 Z\" fill=\"url(#s3k6)\" stroke=\"#A8935F\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/></g><ellipse cx=\"884\" cy=\"502\" rx=\"26\" ry=\"12\" fill=\"#A8935F\"/></g>\n  <path id=\"f1\" d=\"M30 250 L970 250\" fill=\"none\" stroke=\"none\"/><path id=\"f2\" d=\"M30 360 L970 360\" fill=\"none\" stroke=\"none\"/>\n  <text class=\"mono\" x=\"44\" y=\"196\">BLOOD</text><text class=\"mono\" x=\"44\" y=\"836\">SMOOTH MUSCLE</text>\n  <g id=\"l-e\"><path class=\"lead\" d=\"M110 124 L114 478\"/><circle class=\"dot\" cx=\"114\" cy=\"478\" r=\"6\"/><text x=\"60\" y=\"110\" text-anchor=\"start\">endothelium: one layer of cells</text></g>\n  <g id=\"l-t\"><path class=\"lead\" d=\"M192 124 L196 552\"/><circle class=\"dot\" cx=\"196\" cy=\"552\" r=\"6\"/><text x=\"60\" y=\"110\" text-anchor=\"start\">tissue factor, under the lining</text></g>\n  <g id=\"no\"><path d=\"M150 456 L150 396 M138 412 L150 394 L162 412\" fill=\"none\" stroke=\"#2F7D5B\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M770 456 L770 396 M758 412 L770 394 L782 412\" fill=\"none\" stroke=\"#2F7D5B\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M900 456 L900 396 M888 412 L900 394 L912 412\" fill=\"none\" stroke=\"#2F7D5B\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text class=\"good\" x=\"60\" y=\"110\">nitric oxide, prostacyclin, thrombomodulin</text></g>\n  <g id=\"l-x\"><text class=\"bad\" x=\"60\" y=\"110\" text-anchor=\"start\">Lining lost: tissue factor meets the blood</text></g>\n  <g id=\"clot\"><path d=\"M360 536 L470 380 M430 536 L560 372 M520 536 L610 400 M640 536 L520 372 M580 536 L440 384 M380 470 L640 440 M390 420 L620 500\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><ellipse cx=\"470\" cy=\"470\" rx=\"24\" ry=\"13\" fill=\"#D9584A\" stroke=\"#8C2B21\" stroke-width=\"3\"/><ellipse cx=\"470\" cy=\"470\" rx=\"10\" ry=\"5\" fill=\"#B03D31\"/><ellipse cx=\"560\" cy=\"430\" rx=\"24\" ry=\"13\" fill=\"#D9584A\" stroke=\"#8C2B21\" stroke-width=\"3\"/><ellipse cx=\"560\" cy=\"430\" rx=\"10\" ry=\"5\" fill=\"#B03D31\"/><ellipse cx=\"520\" cy=\"500\" rx=\"24\" ry=\"13\" fill=\"#D9584A\" stroke=\"#8C2B21\" stroke-width=\"3\"/><ellipse cx=\"520\" cy=\"500\" rx=\"10\" ry=\"5\" fill=\"#B03D31\"/><ellipse cx=\"400\" cy=\"520\" rx=\"13\" ry=\"9\" fill=\"#F6DC93\" stroke=\"#9A7420\" stroke-width=\"2.5\"/><ellipse cx=\"450\" cy=\"522\" rx=\"13\" ry=\"9\" fill=\"#F6DC93\" stroke=\"#9A7420\" stroke-width=\"2.5\"/><ellipse cx=\"505\" cy=\"530\" rx=\"13\" ry=\"9\" fill=\"#F6DC93\" stroke=\"#9A7420\" stroke-width=\"2.5\"/><ellipse cx=\"560\" cy=\"520\" rx=\"13\" ry=\"9\" fill=\"#F6DC93\" stroke=\"#9A7420\" stroke-width=\"2.5\"/><ellipse cx=\"610\" cy=\"524\" rx=\"13\" ry=\"9\" fill=\"#F6DC93\" stroke=\"#9A7420\" stroke-width=\"2.5\"/><ellipse cx=\"430\" cy=\"440\" rx=\"13\" ry=\"9\" fill=\"#F6DC93\" stroke=\"#9A7420\" stroke-width=\"2.5\"/><ellipse cx=\"600\" cy=\"470\" rx=\"13\" ry=\"9\" fill=\"#F6DC93\" stroke=\"#9A7420\" stroke-width=\"2.5\"/><ellipse cx=\"510\" cy=\"400\" rx=\"13\" ry=\"9\" fill=\"#F6DC93\" stroke=\"#9A7420\" stroke-width=\"2.5\"/></g>\n  <g id=\"l-c\"><path class=\"lead\" d=\"M656 330 L610 440\"/><circle class=\"dot\" cx=\"610\" cy=\"440\" r=\"6\"/><text class=\"bad\" x=\"660\" y=\"330\" text-anchor=\"start\">a clot</text><text class=\"bad\" x=\"660\" y=\"366\" text-anchor=\"start\">begins</text></g>\n</svg>\n",
+   "hidden": [
+    "#l-e",
+    "#l-t",
+    "#no",
+    "#l-x",
+    "#clot",
+    "#l-c"
+   ],
+   "steps": [
+    {
+     "cue": "i",
+     "do": "flow",
+     "path": "#f1",
+     "until": "d",
+     "count": 5,
+     "dur": 3.0,
+     "color": "#D9584A",
+     "r": 15,
+     "note": "The endothelium: a single layer of cells between blood and wall."
+    },
+    {
+     "do": "flow",
+     "path": "#f2",
+     "at": 0.6,
+     "until": "d",
+     "count": 4,
+     "dur": 3.6,
+     "color": "#D9584A",
+     "r": 15
+    },
+    {
+     "do": "show",
+     "target": "#l-e",
+     "at": 0.3
+    },
+    {
+     "cue": "t",
+     "do": "hide",
+     "target": "#l-e",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#l-t",
+     "note": "Tissue factor lies under the intact lining: blood never meets it."
+    },
+    {
+     "do": "pulse",
+     "target": "#tfx",
+     "at": 0.4,
+     "times": 2,
+     "scale": 1.15
+    },
+    {
+     "cue": "a",
+     "do": "hide",
+     "target": "#l-t",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#no",
+     "note": "Thrombomodulin, nitric oxide and prostacyclin keep the surface anticoagulant."
+    },
+    {
+     "cue": "d",
+     "do": "hide",
+     "target": "#no",
+     "dur": 0.2
+    },
+    {
+     "do": "hide",
+     "target": "#e2, #e3",
+     "dur": 0.7,
+     "note": "Injury strips the lining: tissue factor is exposed to the blood."
+    },
+    {
+     "do": "to",
+     "target": "#tfx .x",
+     "at": 0.5,
+     "dur": 0.6,
+     "to": {
+      "fill": "#E8472A",
+      "stroke": "#8E2B1A"
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-x",
+     "at": 0.3
+    },
+    {
+     "cue": "c",
+     "do": "show",
+     "target": "#clot",
+     "pop": true,
+     "dur": 1.2,
+     "note": "Tissue factor meets factor VII, and clotting begins."
+    },
+    {
+     "do": "show",
+     "target": "#l-c",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{a}The endothelium does not present tissue factor: it hides it. {b}It carries thrombomodulin on its own surface. {d}It makes nitric oxide itself. {e}And a healthy lining resists thrombus.",
+   "items": [
+    {
+     "cue": "a",
+     "option": 0,
+     "why": "It **hides** tissue factor"
+    },
+    {
+     "cue": "b",
+     "option": 1,
+     "why": "It **carries** thrombomodulin"
+    },
+    {
+     "cue": "d",
+     "option": 3,
+     "why": "It **releases** nitric oxide itself"
+    },
+    {
+     "cue": "e",
+     "option": 4,
+     "why": "Healthy lining **resists** thrombus"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Intact endothelium is an anticoagulant cover over a procoagulant wall. {answer}It limits the initiation of clots by covering tissue factor.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Damage exposes **tissue factor:** clotting starts"
+    }
+   ],
+   "answer": "C · **Covers tissue factor,** limiting clot initiation"
+  }
+ ],
+ "look": "plate"
+}

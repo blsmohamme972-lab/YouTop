@@ -1,0 +1,391 @@
+{
+ "id": "jh-q0113",
+ "topic": "Myocardial mechanics",
+ "source": "Johns Hopkins · Q23.3",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which of the following influences the speed of myocardial contraction?",
+   "text": "Which of the following influences the **speed** of myocardial contraction?"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}E. {state}None of the above: resting length, sudden stretch and rapid repeated contraction do not change the speed of contraction.",
+   "options": [
+    "Resting length of the myocyte",
+    "Sudden stretch of the myocyte",
+    "Rapid repeated contraction of the myocyte",
+    "All of the above",
+    "None of the above"
+   ],
+   "correct": 4,
+   "statement": "**None** of these changes the **speed** of contraction."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Force changes, speed does not",
+   "say": "{b}Watch one sarcomere contract. The bar shows its force, the dial its speed. {l}Now start from a longer resting length, or stretch it suddenly. The force rises: that is the Frank-Starling mechanism. The dial reads the same. {r}Stimulate it rapidly, again and again. The force climbs once more, the staircase effect. {s}And the speed, by the book, is still unchanged.",
+   "svg": "<svg viewBox=\"0 60 1000 860\" xmlns=\"http://www.w3.org/2000/svg\">\n  <defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><g id=\"scm\"><path d=\"M341 238 L659 238\" stroke=\"#7C3A30\" stroke-width=\"19\" stroke-linecap=\"round\"/><path d=\"M341 234 L659 234\" stroke=\"#C97868\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M452 228 L444 218 M452 246 L444 258\" stroke=\"#7C3A30\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M548 228 L556 218 M548 246 L556 258\" stroke=\"#7C3A30\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M419 228 L411 218 M419 246 L411 258\" stroke=\"#7C3A30\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M581 228 L589 218 M581 246 L589 258\" stroke=\"#7C3A30\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M386 228 L378 218 M386 246 L378 258\" stroke=\"#7C3A30\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M614 228 L622 218 M614 246 L622 258\" stroke=\"#7C3A30\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M353 228 L345 218 M353 246 L345 258\" stroke=\"#7C3A30\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M647 228 L655 218 M647 246 L655 258\" stroke=\"#7C3A30\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M341 292 L659 292\" stroke=\"#7C3A30\" stroke-width=\"19\" stroke-linecap=\"round\"/><path d=\"M341 290 L659 290\" stroke=\"#C97868\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M452 284 L444 272 M452 302 L444 312\" stroke=\"#7C3A30\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M548 284 L556 272 M548 302 L556 312\" stroke=\"#7C3A30\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M419 284 L411 272 M419 302 L411 312\" stroke=\"#7C3A30\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M581 284 L589 272 M581 302 L589 312\" stroke=\"#7C3A30\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M386 284 L378 272 M386 302 L378 312\" stroke=\"#7C3A30\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M614 284 L622 272 M614 302 L622 312\" stroke=\"#7C3A30\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M353 284 L345 272 M353 302 L345 312\" stroke=\"#7C3A30\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M647 284 L655 272 M647 302 L655 312\" stroke=\"#7C3A30\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M341 348 L659 348\" stroke=\"#7C3A30\" stroke-width=\"19\" stroke-linecap=\"round\"/><path d=\"M341 344 L659 344\" stroke=\"#C97868\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M452 338 L444 328 M452 356 L444 368\" stroke=\"#7C3A30\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M548 338 L556 328 M548 356 L556 368\" stroke=\"#7C3A30\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M419 338 L411 328 M419 356 L411 368\" stroke=\"#7C3A30\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M581 338 L589 328 M581 356 L589 368\" stroke=\"#7C3A30\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M386 338 L378 328 M386 356 L378 368\" stroke=\"#7C3A30\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M614 338 L622 328 M614 356 L622 368\" stroke=\"#7C3A30\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M353 338 L345 328 M353 356 L345 368\" stroke=\"#7C3A30\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M647 338 L655 328 M647 356 L655 368\" stroke=\"#7C3A30\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M341 402 L659 402\" stroke=\"#7C3A30\" stroke-width=\"19\" stroke-linecap=\"round\"/><path d=\"M341 400 L659 400\" stroke=\"#C97868\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M452 394 L444 382 M452 412 L444 422\" stroke=\"#7C3A30\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M548 394 L556 382 M548 412 L556 422\" stroke=\"#7C3A30\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M419 394 L411 382 M419 412 L411 422\" stroke=\"#7C3A30\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M581 394 L589 382 M581 412 L589 422\" stroke=\"#7C3A30\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M386 394 L378 382 M386 412 L378 422\" stroke=\"#7C3A30\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M614 394 L622 382 M614 412 L622 422\" stroke=\"#7C3A30\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M353 394 L345 382 M353 412 L345 422\" stroke=\"#7C3A30\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M647 394 L655 382 M647 412 L655 422\" stroke=\"#7C3A30\" stroke-width=\"5\" stroke-linecap=\"round\"/></g><g id=\"scl\"><path d=\"M200 210 L434.0 210\" stroke=\"#C3952E\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M200 265 L434.0 265\" stroke=\"#C3952E\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M200 320 L434.0 320\" stroke=\"#C3952E\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M200 375 L434.0 375\" stroke=\"#C3952E\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M200 430 L434.0 430\" stroke=\"#C3952E\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M190 184.0 L210 211 L190 238 L210 266 L190 293 L210 320 L190 347 L210 374 L190 402 L210 429 L190 456\" fill=\"none\" stroke=\"#3F4D94\" stroke-width=\"9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g id=\"scr\"><path d=\"M566.0 210 L800 210\" stroke=\"#C3952E\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M566.0 265 L800 265\" stroke=\"#C3952E\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M566.0 320 L800 320\" stroke=\"#C3952E\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M566.0 375 L800 375\" stroke=\"#C3952E\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M566.0 430 L800 430\" stroke=\"#C3952E\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M790 184.0 L810 211 L790 238 L810 266 L790 293 L810 320 L790 347 L810 374 L790 402 L810 429 L790 456\" fill=\"none\" stroke=\"#3F4D94\" stroke-width=\"9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>\n  <rect x=\"150\" y=\"560\" width=\"100\" height=\"270\" rx=\"10\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"3\"/><rect id=\"gff\" x=\"156\" y=\"803\" width=\"88\" height=\"21\" rx=\"6\" fill=\"#C97868\"/><text class=\"s\" x=\"200.0\" y=\"864\" text-anchor=\"middle\">force</text>\n  <path d=\"M560 780 A140 140 0 0 1 840 780\" fill=\"none\" stroke=\"#8F8A80\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M560 780 L578 780\" stroke=\"#8F8A80\" stroke-width=\"5\"/><path d=\"M579 710 L594 719\" stroke=\"#8F8A80\" stroke-width=\"5\"/><path d=\"M630 659 L639 674\" stroke=\"#8F8A80\" stroke-width=\"5\"/><path d=\"M700 640 L700 658\" stroke=\"#8F8A80\" stroke-width=\"5\"/><path d=\"M770 659 L761 674\" stroke=\"#8F8A80\" stroke-width=\"5\"/><path d=\"M821 710 L806 719\" stroke=\"#8F8A80\" stroke-width=\"5\"/><path d=\"M840 780 L822 780\" stroke=\"#8F8A80\" stroke-width=\"5\"/><path id=\"mark\" d=\"M648 637 L660 670\" stroke=\"#E8472A\" stroke-width=\"10\" stroke-linecap=\"round\"/><g id=\"needle\"><path d=\"M700 780 L590 780\" stroke=\"#25282D\" stroke-width=\"9\" stroke-linecap=\"round\"/></g><circle cx=\"700\" cy=\"780\" r=\"15\" fill=\"#25282D\"/><text class=\"s\" x=\"700\" y=\"836\" text-anchor=\"middle\">speed of contraction</text>\n  <g id=\"l-b\"><text x=\"60\" y=\"120\" text-anchor=\"start\">One sarcomere, one twitch</text></g>\n  <g id=\"l-l\"><text class=\"hl\" x=\"60\" y=\"120\" text-anchor=\"start\">Longer resting length, or a sudden stretch: more force</text></g>\n  <g id=\"l-r\"><text class=\"hl\" x=\"60\" y=\"120\" text-anchor=\"start\">Rapid repeated contraction: more force</text></g>\n  <g id=\"l-s\"><path class=\"lead\" d=\"M774 640 L662 648\"/><circle class=\"dot\" cx=\"662\" cy=\"648\" r=\"6\"/><text class=\"bad\" x=\"780\" y=\"640\" text-anchor=\"start\">same</text><text class=\"bad\" x=\"780\" y=\"676\" text-anchor=\"start\">speed</text></g>\n</svg>\n",
+   "hidden": [
+    "#l-b",
+    "#l-l",
+    "#l-r",
+    "#l-s"
+   ],
+   "steps": [
+    {
+     "cue": "b",
+     "do": "to",
+     "target": "#scl",
+     "dur": 0.45,
+     "ease": "power1.in",
+     "note": "A twitch: the thin filaments slide in, and the sarcomere shortens.",
+     "to": {
+      "x": 62
+     }
+    },
+    {
+     "do": "to",
+     "target": "#scr",
+     "dur": 0.45,
+     "ease": "power1.in",
+     "to": {
+      "x": -62
+     }
+    },
+    {
+     "do": "to",
+     "target": "#gff",
+     "dur": 0.45,
+     "to": {
+      "attr": {
+       "y": 708,
+       "height": 116
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#needle",
+     "dur": 0.45,
+     "to": {
+      "rotation": 70,
+      "svgOrigin": "700 780"
+     }
+    },
+    {
+     "do": "to",
+     "target": "#scl",
+     "at": 0.9,
+     "dur": 0.5,
+     "to": {
+      "x": 0
+     }
+    },
+    {
+     "do": "to",
+     "target": "#scr",
+     "dur": 0.5,
+     "to": {
+      "x": 0
+     }
+    },
+    {
+     "do": "to",
+     "target": "#needle",
+     "dur": 0.5,
+     "to": {
+      "rotation": 0,
+      "svgOrigin": "700 780"
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-b"
+    },
+    {
+     "cue": "l",
+     "do": "hide",
+     "target": "#l-b",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#l-l"
+    },
+    {
+     "do": "to",
+     "target": "#scl",
+     "dur": 0.7,
+     "note": "A longer resting length or a sudden stretch raises the force: Frank-Starling.",
+     "to": {
+      "x": -56
+     }
+    },
+    {
+     "do": "to",
+     "target": "#scr",
+     "dur": 0.7,
+     "to": {
+      "x": 56
+     }
+    },
+    {
+     "do": "to",
+     "target": "#scl",
+     "dur": 0.45,
+     "ease": "power1.in",
+     "at": 1.2,
+     "to": {
+      "x": 62
+     }
+    },
+    {
+     "do": "to",
+     "target": "#scr",
+     "dur": 0.45,
+     "ease": "power1.in",
+     "to": {
+      "x": -62
+     }
+    },
+    {
+     "do": "to",
+     "target": "#gff",
+     "dur": 0.45,
+     "to": {
+      "attr": {
+       "y": 618,
+       "height": 206
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#needle",
+     "dur": 0.45,
+     "to": {
+      "rotation": 70,
+      "svgOrigin": "700 780"
+     }
+    },
+    {
+     "do": "to",
+     "target": "#scl",
+     "at": 0.9,
+     "dur": 0.5,
+     "to": {
+      "x": -56
+     }
+    },
+    {
+     "do": "to",
+     "target": "#scr",
+     "dur": 0.5,
+     "to": {
+      "x": 56
+     }
+    },
+    {
+     "do": "to",
+     "target": "#needle",
+     "dur": 0.5,
+     "to": {
+      "rotation": 0,
+      "svgOrigin": "700 780"
+     }
+    },
+    {
+     "cue": "r",
+     "do": "hide",
+     "target": "#l-l",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#l-r"
+    },
+    {
+     "do": "to",
+     "target": "#scl",
+     "dur": 0.45,
+     "ease": "power1.in",
+     "note": "Rapid repeated contraction raises the force again: the staircase effect.",
+     "to": {
+      "x": 62
+     }
+    },
+    {
+     "do": "to",
+     "target": "#scr",
+     "dur": 0.45,
+     "ease": "power1.in",
+     "to": {
+      "x": -62
+     }
+    },
+    {
+     "do": "to",
+     "target": "#gff",
+     "dur": 0.45,
+     "to": {
+      "attr": {
+       "y": 605,
+       "height": 219
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#needle",
+     "dur": 0.45,
+     "to": {
+      "rotation": 70,
+      "svgOrigin": "700 780"
+     }
+    },
+    {
+     "do": "to",
+     "target": "#scl",
+     "at": 0.9,
+     "dur": 0.5,
+     "to": {
+      "x": -56
+     }
+    },
+    {
+     "do": "to",
+     "target": "#scr",
+     "dur": 0.5,
+     "to": {
+      "x": 56
+     }
+    },
+    {
+     "do": "to",
+     "target": "#needle",
+     "dur": 0.5,
+     "to": {
+      "rotation": 0,
+      "svgOrigin": "700 780"
+     }
+    },
+    {
+     "do": "to",
+     "target": "#scl",
+     "dur": 0.45,
+     "ease": "power1.in",
+     "at": 1.5,
+     "to": {
+      "x": 62
+     }
+    },
+    {
+     "do": "to",
+     "target": "#scr",
+     "dur": 0.45,
+     "ease": "power1.in",
+     "to": {
+      "x": -62
+     }
+    },
+    {
+     "do": "to",
+     "target": "#gff",
+     "dur": 0.45,
+     "to": {
+      "attr": {
+       "y": 579,
+       "height": 245
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#needle",
+     "dur": 0.45,
+     "to": {
+      "rotation": 70,
+      "svgOrigin": "700 780"
+     }
+    },
+    {
+     "do": "to",
+     "target": "#scl",
+     "at": 0.9,
+     "dur": 0.5,
+     "to": {
+      "x": -56
+     }
+    },
+    {
+     "do": "to",
+     "target": "#scr",
+     "dur": 0.5,
+     "to": {
+      "x": 56
+     }
+    },
+    {
+     "do": "to",
+     "target": "#needle",
+     "dur": 0.5,
+     "to": {
+      "rotation": 0,
+      "svgOrigin": "700 780"
+     }
+    },
+    {
+     "cue": "s",
+     "do": "show",
+     "target": "#l-s",
+     "note": "The speed of contraction is not changed by any of the three."
+    },
+    {
+     "do": "pulse",
+     "target": "#mark",
+     "times": 3,
+     "scale": 1.5
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "say": "{a}Resting length and stretch change how much force the cell makes, so the stroke volume rises. {b}A faster rate adds force as well. {c}But the speed is treated as a property of the muscle itself, set by its contractile proteins.",
+   "title": "What sets the speed",
+   "items": [
+    {
+     "cue": "a",
+     "text": "Length and stretch: **more force**",
+     "sub": "Frank-Starling"
+    },
+    {
+     "cue": "b",
+     "text": "Rapid rate: **more force**",
+     "sub": "the staircase effect"
+    },
+    {
+     "cue": "c",
+     "text": "Speed: a property of the **contractile proteins**",
+     "icon": "check"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Length, stretch and rate change the force of contraction, not its speed. {answer}None of the above.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Length, stretch, rate: **force,** not speed"
+    }
+   ],
+   "answer": "E · **None of the above**"
+  }
+ ],
+ "look": "plate"
+}

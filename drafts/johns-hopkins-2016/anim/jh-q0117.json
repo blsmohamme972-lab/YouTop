@@ -1,0 +1,138 @@
+{
+ "id": "jh-q0117",
+ "topic": "Bypass pumps",
+ "source": "Johns Hopkins · Q24.2",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which of the following is not an advantage of a roller pump over a centrifugal pump?",
+   "text": "Which is **not** an advantage of a **roller pump** over a centrifugal pump?"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}D. {state}Generation of microparticles is a disadvantage of the roller pump, not an advantage.",
+   "options": [
+    "Reduced cost",
+    "Minimal effects by afterload changes",
+    "Low priming volume",
+    "Generation of microparticles",
+    "Ability to generate pulsatile flow"
+   ],
+   "correct": 3,
+   "statement": "**Microparticles** from the tubing are a **drawback.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Rollers on a tube",
+   "say": "{r}A roller pump is simple. Two rollers turn against a length of tubing, and push the blood ahead of them. {a}That makes it cheap, with a low priming volume. Its flow holds steady when the afterload rises, and it can be made pulsatile. {m}But every pass squeezes the tubing wall, and the wall sheds microparticles into the blood: spallation.",
+   "svg": "<svg viewBox=\"0 60 1000 860\" xmlns=\"http://www.w3.org/2000/svg\">\n  <defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><g id=\"house\"><path d=\"M290 130 L290 450 A210 210 0 0 0 710 450 L710 130\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#767D86\" stroke-width=\"124\"/><mask id=\"s3k1\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M290 130 L290 450 A210 210 0 0 0 710 450 L710 130\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"118\"/></mask><g mask=\"url(#s3k1)\"><path class=\"dk\" d=\"M290 130 L290 450 A210 210 0 0 0 710 450 L710 130\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#A2A9B1\" stroke-width=\"118\"/><path class=\"body\" d=\"M290 130 L290 450 A210 210 0 0 0 710 450 L710 130\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#CBD0D5\" stroke-width=\"94.4\" transform=\"translate(-8.3 -9.4)\"/><path class=\"hi\" d=\"M290 130 L290 450 A210 210 0 0 0 710 450 L710 130\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#EEF1F4\" stroke-width=\"35.4\" transform=\"translate(-17.7 -20.1)\" opacity=\".85\"/></g></g>\n  <path id=\"wear\" d=\"M290 450 A210 210 0 0 0 710 450\" fill=\"none\" stroke-linecap=\"butt\" stroke=\"#E8472A\" stroke-width=\"84\" opacity=\".5\"/>\n  <g id=\"tubing\"><path d=\"M290 130 L290 450 A210 210 0 0 0 710 450 L710 130\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8F8A80\" stroke-width=\"62\"/><mask id=\"s3k2\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M290 130 L290 450 A210 210 0 0 0 710 450 L710 130\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"56\"/></mask><g mask=\"url(#s3k2)\"><path class=\"dk\" d=\"M290 130 L290 450 A210 210 0 0 0 710 450 L710 130\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#BBB5A9\" stroke-width=\"56\"/><path class=\"body\" d=\"M290 130 L290 450 A210 210 0 0 0 710 450 L710 130\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#DDD8CF\" stroke-width=\"44.8\" transform=\"translate(-3.9 -4.5)\"/><path class=\"hi\" d=\"M290 130 L290 450 A210 210 0 0 0 710 450 L710 130\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F2EFE9\" stroke-width=\"16.8\" transform=\"translate(-8.4 -9.5)\" opacity=\".85\"/></g></g><path d=\"M290 130 L290 450 A210 210 0 0 0 710 450 L710 130\" fill=\"none\" stroke-linecap=\"butt\" stroke=\"#D9584A\" stroke-width=\"34\"/>\n  <g id=\"rot\"><path d=\"M330 450 L670 450\" stroke=\"#767D86\" stroke-width=\"30\" stroke-linecap=\"round\"/><path d=\"M330 446 L670 446\" stroke=\"#CBD0D5\" stroke-width=\"12\" stroke-linecap=\"round\"/>\n    <circle cx=\"330\" cy=\"450\" r=\"40\" fill=\"#CBD0D5\" stroke=\"#4E545B\" stroke-width=\"5\"/><circle cx=\"670\" cy=\"450\" r=\"40\" fill=\"#CBD0D5\" stroke=\"#4E545B\" stroke-width=\"5\"/>\n    <circle cx=\"330\" cy=\"450\" r=\"12\" fill=\"#4E545B\"/><circle cx=\"670\" cy=\"450\" r=\"12\" fill=\"#4E545B\"/><circle cx=\"500\" cy=\"450\" r=\"30\" fill=\"#A2A9B1\" stroke=\"#4E545B\" stroke-width=\"5\"/></g>\n  <path id=\"fp\" d=\"M290 130 L290 450 A210 210 0 0 0 710 450 L710 130\" fill=\"none\" stroke=\"none\"/><path id=\"fm\" d=\"M648 598 A210 210 0 0 0 710 450 L710 130\" fill=\"none\" stroke=\"none\"/>\n  <text class=\"mono\" x=\"290\" y=\"108\" text-anchor=\"middle\">IN</text><text class=\"mono\" x=\"710\" y=\"108\" text-anchor=\"middle\">OUT</text>\n  <g id=\"l-a\"><text class=\"good\" x=\"60\" y=\"800\" text-anchor=\"start\">cheap · low priming volume · can be pulsatile</text><text class=\"good\" x=\"60\" y=\"836\" text-anchor=\"start\">flow holds against a rising afterload</text></g>\n  <g id=\"l-m\"><text class=\"bad\" x=\"60\" y=\"800\" text-anchor=\"start\">squeezed tubing sheds microparticles:</text><text class=\"bad\" x=\"60\" y=\"836\" text-anchor=\"start\">a drawback, not an advantage</text></g>\n</svg>\n",
+   "hidden": [
+    "#wear",
+    "#l-a",
+    "#l-m"
+   ],
+   "steps": [
+    {
+     "cue": "r",
+     "do": "to",
+     "target": "#rot",
+     "dur": 24,
+     "ease": "none",
+     "note": "Two rollers compress the tubing and drive the blood forward.",
+     "to": {
+      "rotation": -1800,
+      "svgOrigin": "500 450"
+     }
+    },
+    {
+     "do": "flow",
+     "path": "#fp",
+     "until": "m",
+     "count": 8,
+     "dur": 3.6,
+     "color": "#FBD9D0",
+     "r": 9
+    },
+    {
+     "cue": "a",
+     "do": "show",
+     "target": "#l-a",
+     "note": "Advantages: low cost, low priming volume, flow independent of afterload, pulsatile flow possible."
+    },
+    {
+     "cue": "m",
+     "do": "hide",
+     "target": "#l-a",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#wear",
+     "dur": 0.8,
+     "note": "Spallation: the compressed tubing sheds microparticles into the blood."
+    },
+    {
+     "do": "show",
+     "target": "#l-m",
+     "at": 0.3
+    },
+    {
+     "do": "flow",
+     "path": "#fm",
+     "count": 10,
+     "dur": 2.2,
+     "color": "#3A3F46",
+     "r": 5
+    },
+    {
+     "do": "flow",
+     "path": "#fp",
+     "count": 5,
+     "dur": 3.6,
+     "color": "#FBD9D0",
+     "r": 9
+    }
+   ]
+  },
+  {
+   "type": "figure",
+   "say": "{a}Here is the roller pump again: occlusive, so it can also pump air, or burst a blocked line. {b}The centrifugal pump spins a cone instead. It is not occlusive: it causes less blood trauma and cannot pump large volumes of air, but its flow falls when the afterload rises.",
+   "title": "Two ways to push blood",
+   "image": "lib:images/sabiston-chest/fig-65.9.jpg",
+   "cite": "Sabiston & Spencer Surgery of the Chest, Fig. 65.9",
+   "marks": [
+    {
+     "cue": "a",
+     "kind": "pointer",
+     "x": 0.42,
+     "y": 0.17,
+     "label": "Roller pump: occlusive"
+    },
+    {
+     "cue": "b",
+     "kind": "pointer",
+     "x": 0.5,
+     "y": 0.72,
+     "label": "Centrifugal: afterload sensitive",
+     "side": "top"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}The roller pump is cheap, low in prime, steady against afterload and can be pulsatile. {answer}Generating microparticles is not an advantage.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Roller: cheap, low prime, steady, pulsatile"
+    }
+   ],
+   "answer": "D · **Generation of microparticles**"
+  }
+ ],
+ "look": "plate"
+}
