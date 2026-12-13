@@ -1,0 +1,156 @@
+{
+ "id": "medcos-q0008",
+ "topic": "Double aortic arch",
+ "source": "MedCosmos · Q8",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which of these is a true vascular ring?",
+   "text": "Which is a **true vascular ring?**"
+  },
+  {
+   "type": "answer",
+   "say": "The answer is {reveal}B. {state}Double aortic arch.",
+   "options": [
+    "Pulmonary artery sling",
+    "Double aortic arch",
+    "Aberrant right subclavian from the descending aorta",
+    "Cervical aortic arch"
+   ],
+   "correct": 1,
+   "statement": "**Double aortic arch.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "A ring of arches",
+   "say": "{r}In a double aortic arch both the right and the left arch persist. They pass on either side of the trachea and the oesophagus, and join behind them. {c}So the two arches close a complete ring, which squeezes the airway and the gullet. {d}It is treated by dividing the smaller of the two arches.",
+   "svg": "<svg viewBox=\"60 40 1180 920\" xmlns=\"http://www.w3.org/2000/svg\">\n  <g opacity=\".75\"><g><path d=\"M372 380 C420 330 480 330 500 350 C520 330 580 330 628 380\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"56\"/><mask id=\"s3k1\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M372 380 C420 330 480 330 500 350 C520 330 580 330 628 380\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"50\"/></mask><g mask=\"url(#s3k1)\"><path class=\"dk\" d=\"M372 380 C420 330 480 330 500 350 C520 330 580 330 628 380\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"50\"/><path class=\"body\" d=\"M372 380 C420 330 480 330 500 350 C520 330 580 330 628 380\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"40.0\" transform=\"translate(-3.5 -4.0)\"/><path class=\"hi\" d=\"M372 380 C420 330 480 330 500 350 C520 330 580 330 628 380\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"15.0\" transform=\"translate(-7.5 -8.5)\" opacity=\".85\"/></g></g><g><path d=\"M500 360 L500 940\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"60\"/><mask id=\"s3k2\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M500 360 L500 940\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"54\"/></mask><g mask=\"url(#s3k2)\"><path class=\"dk\" d=\"M500 360 L500 940\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"54\"/><path class=\"body\" d=\"M500 360 L500 940\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"43.2\" transform=\"translate(-3.8 -4.3)\"/><path class=\"hi\" d=\"M500 360 L500 940\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"16.2\" transform=\"translate(-8.1 -9.2)\" opacity=\".85\"/></g></g></g>\n  <g id=\"oes\"><path d=\"M566 80 L566 760\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#A9574A\" stroke-width=\"62\"/><mask id=\"s3k3\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M566 80 L566 760\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"56\"/></mask><g mask=\"url(#s3k3)\"><path class=\"dk\" d=\"M566 80 L566 760\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#C97868\" stroke-width=\"56\"/><path class=\"body\" d=\"M566 80 L566 760\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#E7A193\" stroke-width=\"44.8\" transform=\"translate(-3.9 -4.5)\"/><path class=\"hi\" d=\"M566 80 L566 760\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F4C6BA\" stroke-width=\"16.8\" transform=\"translate(-8.4 -9.5)\" opacity=\".85\"/></g></g>\n  <g id=\"tr\"><g><path d=\"M500 60 L500 720\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8F8A80\" stroke-width=\"86\"/><mask id=\"s3k4\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M500 60 L500 720\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"80\"/></mask><g mask=\"url(#s3k4)\"><path class=\"dk\" d=\"M500 60 L500 720\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#BBB5A9\" stroke-width=\"80\"/><path class=\"body\" d=\"M500 60 L500 720\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#DDD8CF\" stroke-width=\"64.0\" transform=\"translate(-5.6 -6.4)\"/><path class=\"hi\" d=\"M500 60 L500 720\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F2EFE9\" stroke-width=\"24.0\" transform=\"translate(-12.0 -13.6)\" opacity=\".85\"/></g></g><path d=\"M462 140 L538 140\" stroke=\"#A8A295\" stroke-width=\"6\"/><path d=\"M462 176 L538 176\" stroke=\"#A8A295\" stroke-width=\"6\"/><path d=\"M462 212 L538 212\" stroke=\"#A8A295\" stroke-width=\"6\"/><path d=\"M462 248 L538 248\" stroke=\"#A8A295\" stroke-width=\"6\"/><path d=\"M462 284 L538 284\" stroke=\"#A8A295\" stroke-width=\"6\"/><path d=\"M462 320 L538 320\" stroke=\"#A8A295\" stroke-width=\"6\"/><path d=\"M462 356 L538 356\" stroke=\"#A8A295\" stroke-width=\"6\"/><path d=\"M462 392 L538 392\" stroke=\"#A8A295\" stroke-width=\"6\"/><path d=\"M462 428 L538 428\" stroke=\"#A8A295\" stroke-width=\"6\"/><path d=\"M462 464 L538 464\" stroke=\"#A8A295\" stroke-width=\"6\"/><path d=\"M462 500 L538 500\" stroke=\"#A8A295\" stroke-width=\"6\"/><path d=\"M462 536 L538 536\" stroke=\"#A8A295\" stroke-width=\"6\"/><path d=\"M462 572 L538 572\" stroke=\"#A8A295\" stroke-width=\"6\"/><path d=\"M462 608 L538 608\" stroke=\"#A8A295\" stroke-width=\"6\"/><path d=\"M462 644 L538 644\" stroke=\"#A8A295\" stroke-width=\"6\"/><path d=\"M462 680 L538 680\" stroke=\"#A8A295\" stroke-width=\"6\"/></g>\n  <g id=\"ra\"><g><path d=\"M500 940 C500 760 420 700 380 600 C350 520 352 440 372 380\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"46\"/><mask id=\"s3k5\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M500 940 C500 760 420 700 380 600 C350 520 352 440 372 380\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"40\"/></mask><g mask=\"url(#s3k5)\"><path class=\"dk\" d=\"M500 940 C500 760 420 700 380 600 C350 520 352 440 372 380\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"40\"/><path class=\"body\" d=\"M500 940 C500 760 420 700 380 600 C350 520 352 440 372 380\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"32.0\" transform=\"translate(-2.8 -3.2)\"/><path class=\"hi\" d=\"M500 940 C500 760 420 700 380 600 C350 520 352 440 372 380\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"12.0\" transform=\"translate(-6.0 -6.8)\" opacity=\".85\"/></g></g></g>\n  <g id=\"la\"><g><path d=\"M500 940 C500 760 590 700 630 600 C660 520 650 440 628 380\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"62\"/><mask id=\"s3k6\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M500 940 C500 760 590 700 630 600 C660 520 650 440 628 380\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"56\"/></mask><g mask=\"url(#s3k6)\"><path class=\"dk\" d=\"M500 940 C500 760 590 700 630 600 C660 520 650 440 628 380\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"56\"/><path class=\"body\" d=\"M500 940 C500 760 590 700 630 600 C660 520 650 440 628 380\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"44.8\" transform=\"translate(-3.9 -4.5)\"/><path class=\"hi\" d=\"M500 940 C500 760 590 700 630 600 C660 520 650 440 628 380\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"16.8\" transform=\"translate(-8.4 -9.5)\" opacity=\".85\"/></g></g></g>\n  <g id=\"cut\"><path d=\"M330 520 L400 540 M326 560 L396 580\" stroke=\"#25282D\" stroke-width=\"7\" stroke-linecap=\"round\"/></g>\n  <text class=\"s\" x=\"500\" y=\"30\" text-anchor=\"middle\">trachea</text><text class=\"s\" x=\"640\" y=\"70\">oesophagus</text>\n  <g id=\"l-r\"><path class=\"lead\" d=\"M754 254 L640 520\"/><circle class=\"dot\" cx=\"640\" cy=\"520\" r=\"6\"/><text class=\"bad\" x=\"760\" y=\"260\" text-anchor=\"start\">both arches persist:</text><text class=\"bad\" x=\"760\" y=\"296\" text-anchor=\"start\">right and left pass</text><text class=\"bad\" x=\"760\" y=\"332\" text-anchor=\"start\">either side, and join</text><text class=\"bad\" x=\"760\" y=\"368\" text-anchor=\"start\">behind</text></g>\n  <g id=\"l-c\"><text class=\"bad\" x=\"760\" y=\"260\" text-anchor=\"start\">a complete ring:</text><text class=\"bad\" x=\"760\" y=\"296\" text-anchor=\"start\">it squeezes trachea</text><text class=\"bad\" x=\"760\" y=\"332\" text-anchor=\"start\">and oesophagus</text></g>\n  <g id=\"l-d\"><path class=\"lead\" d=\"M754 254 L365 550\"/><circle class=\"dot\" cx=\"365\" cy=\"550\" r=\"6\"/><text class=\"good\" x=\"760\" y=\"260\" text-anchor=\"start\">treatment: divide</text><text class=\"good\" x=\"760\" y=\"296\" text-anchor=\"start\">the smaller arch</text></g>\n</svg>\n",
+   "hidden": [
+    "#cut",
+    "#l-r",
+    "#l-c",
+    "#l-d"
+   ],
+   "steps": [
+    {
+     "cue": "r",
+     "do": "pulse",
+     "target": "#ra",
+     "times": 2,
+     "scale": 1.02
+    },
+    {
+     "do": "pulse",
+     "target": "#la",
+     "at": 0.6,
+     "times": 2,
+     "scale": 1.02,
+     "note": "Both arches persist, encircling trachea and oesophagus."
+    },
+    {
+     "do": "show",
+     "target": "#l-r",
+     "at": 0.3
+    },
+    {
+     "cue": "c",
+     "do": "to",
+     "target": "#ra",
+     "dur": 0.8,
+     "repeat": 3,
+     "yoyo": true,
+     "note": "Complete ring: tracheal and oesophageal compression.",
+     "to": {
+      "scale": 0.97,
+      "svgOrigin": "500 500"
+     }
+    },
+    {
+     "do": "to",
+     "target": "#la",
+     "at": 0.0,
+     "dur": 0.8,
+     "repeat": 3,
+     "yoyo": true,
+     "to": {
+      "scale": 0.97,
+      "svgOrigin": "500 500"
+     }
+    },
+    {
+     "do": "hide",
+     "target": "#l-r",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#l-c",
+     "at": 0.3
+    },
+    {
+     "cue": "d",
+     "do": "show",
+     "target": "#cut",
+     "pop": true,
+     "note": "Divide the smaller (here the right) arch."
+    },
+    {
+     "do": "to",
+     "target": "#ra",
+     "at": 0.8,
+     "dur": 1.0,
+     "to": {
+      "opacity": 0.25
+     }
+    },
+    {
+     "do": "hide",
+     "target": "#l-c",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#l-d",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{a}A pulmonary artery sling squeezes the airway, but it is not a ring of arches. {c}An aberrant right subclavian passes behind the oesophagus, but closes no ring by itself. {d}A cervical arch rises into the neck; it is not a ring by itself.",
+   "items": [
+    {
+     "cue": "a",
+     "option": "Pulmonary artery sling",
+     "why": "Compresses, but **not a ring** of arches."
+    },
+    {
+     "cue": "c",
+     "option": "Aberrant right subclavian",
+     "why": "Behind the oesophagus, **no ring.**"
+    },
+    {
+     "cue": "d",
+     "option": "Cervical arch",
+     "why": "High, but **not a ring.**"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Two arches around the trachea and oesophagus, joined behind. {answer}The double aortic arch is a true ring.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Complete ring: **divide the smaller arch**"
+    }
+   ],
+   "answer": "B · **Double aortic arch**"
+  }
+ ],
+ "look": "plate"
+}

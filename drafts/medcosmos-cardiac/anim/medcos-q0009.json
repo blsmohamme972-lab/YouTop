@@ -1,0 +1,130 @@
+{
+ "id": "medcos-q0009",
+ "topic": "Coarctation in a young adult",
+ "source": "MedCosmos · Q9",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which may be physical findings in a young adult with coarctation of the aorta?",
+   "text": "Young adult with **coarctation:** which findings may be present?"
+  },
+  {
+   "type": "answer",
+   "say": "The answers are {reveal}A, B and C. {state}A murmur between the scapulae, weak femoral pulses, and a higher pressure in the left arm than the right.",
+   "options": [
+    "Systolic murmur between the scapulae",
+    "Diminished femoral pulses",
+    "Left arm pressure higher than right",
+    "Peripheral cyanosis"
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "statement": "**Murmur at the back,** **weak femorals,** **unequal arms.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "High above, low below",
+   "say": "{p}The narrowing keeps the pressure high above it, in the arms, and low below it: the femoral pulses are weak and late. {m}Flow through the narrowing and through large collateral arteries makes a systolic murmur, heard best at the back, between the scapulae. {s}The arm pressures may differ. If the right subclavian arises below the narrowing, the left arm reads higher.",
+   "svg": "<svg viewBox=\"-60 40 1300 920\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><g id=\"neck\"><path d=\"M430 262 L410 110 M540 236 L540 90 M650 262 L676 116\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"46\"/><mask id=\"s3k1\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M430 262 L410 110 M540 236 L540 90 M650 262 L676 116\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"40\"/></mask><g mask=\"url(#s3k1)\"><path class=\"dk\" d=\"M430 262 L410 110 M540 236 L540 90 M650 262 L676 116\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"40\"/><path class=\"body\" d=\"M430 262 L410 110 M540 236 L540 90 M650 262 L676 116\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"32.0\" transform=\"translate(-2.8 -3.2)\"/><path class=\"hi\" d=\"M430 262 L410 110 M540 236 L540 90 M650 262 L676 116\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"12.0\" transform=\"translate(-6.0 -6.8)\" opacity=\".85\"/></g></g><g transform=\"rotate(82 410 110)\"><ellipse cx=\"410\" cy=\"110\" rx=\"8.0\" ry=\"21.5\" fill=\"#F08A7B\" stroke=\"#8C2B21\" stroke-width=\"3\"/><ellipse cx=\"410\" cy=\"110\" rx=\"5.2\" ry=\"14.4\" fill=\"#6E1D16\"/></g><g transform=\"rotate(90 540 90)\"><ellipse cx=\"540\" cy=\"90\" rx=\"8.0\" ry=\"21.5\" fill=\"#F08A7B\" stroke=\"#8C2B21\" stroke-width=\"3\"/><ellipse cx=\"540\" cy=\"90\" rx=\"5.2\" ry=\"14.4\" fill=\"#6E1D16\"/></g><g transform=\"rotate(100 676 116)\"><ellipse cx=\"676\" cy=\"116\" rx=\"8.0\" ry=\"21.5\" fill=\"#F08A7B\" stroke=\"#8C2B21\" stroke-width=\"3\"/><ellipse cx=\"676\" cy=\"116\" rx=\"5.2\" ry=\"14.4\" fill=\"#6E1D16\"/></g><g id=\"ao\"><path d=\"M300 900 C290 640 300 400 420 300 C520 230 660 250 710 340 C750 420 740 600 740 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"98\"/><mask id=\"s3k2\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M300 900 C290 640 300 400 420 300 C520 230 660 250 710 340 C750 420 740 600 740 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"92\"/></mask><g mask=\"url(#s3k2)\"><path class=\"dk\" d=\"M300 900 C290 640 300 400 420 300 C520 230 660 250 710 340 C750 420 740 600 740 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"92\"/><path class=\"body\" d=\"M300 900 C290 640 300 400 420 300 C520 230 660 250 710 340 C750 420 740 600 740 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"73.6\" transform=\"translate(-6.4 -7.4)\"/><path class=\"hi\" d=\"M300 900 C290 640 300 400 420 300 C520 230 660 250 710 340 C750 420 740 600 740 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"27.6\" transform=\"translate(-13.8 -15.6)\" opacity=\".85\"/></g></g><g id=\"co\"><path d=\"M799 392 L777 392 C756 438 750 460 750 480 C750 500 762 522 789 568 L799 568 Z\" fill=\"#F3F0EA\"/><path d=\"M777 392 C756 438 750 460 750 480 C750 500 762 522 789 568\" fill=\"none\" stroke=\"#8C2B21\" stroke-width=\"4\"/><path d=\"M679 416 L682 416 C704 448 714 464 714 480 C714 496 708 512 691 544 L679 544 Z\" fill=\"#F3F0EA\"/><path d=\"M682 416 C704 448 714 464 714 480 C714 496 708 512 691 544\" fill=\"none\" stroke=\"#8C2B21\" stroke-width=\"4\"/></g><g id=\"duct\"><path d=\"M616 606 C650 574 688 534 714 494\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#6B4160\" stroke-width=\"36\"/><mask id=\"s3k3\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M616 606 C650 574 688 534 714 494\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"30\"/></mask><g mask=\"url(#s3k3)\"><path class=\"dk\" d=\"M616 606 C650 574 688 534 714 494\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8E5C80\" stroke-width=\"30\"/><path class=\"body\" d=\"M616 606 C650 574 688 534 714 494\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B07A9E\" stroke-width=\"24.0\" transform=\"translate(-2.1 -2.4)\"/><path class=\"hi\" d=\"M616 606 C650 574 688 534 714 494\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#C9A0C4\" stroke-width=\"9.0\" transform=\"translate(-4.5 -5.1)\" opacity=\".85\"/></g></g><g transform=\"rotate(-44 616 606)\"><ellipse cx=\"616\" cy=\"606\" rx=\"6.0\" ry=\"16.5\" fill=\"#C9A0C4\" stroke=\"#6B4160\" stroke-width=\"3\"/><ellipse cx=\"616\" cy=\"606\" rx=\"3.9\" ry=\"10.8\" fill=\"#4C2C44\"/></g>\n  <g id=\"col\"><path d=\"M760 600 C800 570 840 630 880 600\" fill=\"none\" stroke=\"#C0392B\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M760 680 C800 650 840 710 880 680\" fill=\"none\" stroke=\"#C0392B\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M760 760 C800 730 840 790 880 760\" fill=\"none\" stroke=\"#C0392B\" stroke-width=\"7\" stroke-linecap=\"round\"/></g>\n  <g id=\"mur\"><path d=\"M860 470 C880 490 880 530 860 550\" fill=\"none\" stroke=\"#2D6CB0\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M884 470 C904 490 904 530 884 550\" fill=\"none\" stroke=\"#2D6CB0\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M908 470 C928 490 928 530 908 550\" fill=\"none\" stroke=\"#2D6CB0\" stroke-width=\"6\" stroke-linecap=\"round\"/></g>\n  <g id=\"ars\"><g><path d=\"M760 420 C800 360 820 280 860 160\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"28\"/><mask id=\"s3k4\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M760 420 C800 360 820 280 860 160\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"22\"/></mask><g mask=\"url(#s3k4)\"><path class=\"dk\" d=\"M760 420 C800 360 820 280 860 160\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"22\"/><path class=\"body\" d=\"M760 420 C800 360 820 280 860 160\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"17.6\" transform=\"translate(-1.5 -1.8)\"/><path class=\"hi\" d=\"M760 420 C800 360 820 280 860 160\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"6.6\" transform=\"translate(-3.3 -3.7)\" opacity=\".85\"/></g></g></g>\n  <g id=\"b-a\"><rect x=\"-40\" y=\"120\" width=\"338\" height=\"46\" rx=\"23\" fill=\"#C0392B\"/><text x=\"129.0\" y=\"152\" text-anchor=\"middle\" style=\"fill:#FBF9F4;font-size:26px;font-weight:600\">arms: high pressure</text></g>\n  <g id=\"b-f\"><rect x=\"560\" y=\"905\" width=\"450\" height=\"46\" rx=\"23\" fill=\"#2D6CB0\"/><text x=\"785.0\" y=\"937\" text-anchor=\"middle\" style=\"fill:#FBF9F4;font-size:26px;font-weight:600\">femoral pulses: weak, late</text></g>\n  <g id=\"l-m\"><text class=\"hl\" x=\"920\" y=\"420\" text-anchor=\"start\">a systolic murmur</text><text class=\"hl\" x=\"920\" y=\"456\" text-anchor=\"start\">heard at the back,</text><text class=\"hl\" x=\"920\" y=\"492\" text-anchor=\"start\">between the scapulae</text></g>\n  <g id=\"l-s\"><path class=\"lead\" d=\"M914 114 L840 200\"/><circle class=\"dot\" cx=\"840\" cy=\"200\" r=\"6\"/><text x=\"920\" y=\"120\" text-anchor=\"start\">an aberrant right</text><text x=\"920\" y=\"156\" text-anchor=\"start\">subclavian below the</text><text x=\"920\" y=\"192\" text-anchor=\"start\">narrowing: left arm</text><text x=\"920\" y=\"228\" text-anchor=\"start\">higher than right</text></g>\n</svg>\n",
+   "hidden": [
+    "#col",
+    "#mur",
+    "#ars",
+    "#b-a",
+    "#b-f",
+    "#l-m",
+    "#l-s"
+   ],
+   "steps": [
+    {
+     "cue": "p",
+     "do": "pulse",
+     "target": "#co",
+     "times": 2,
+     "scale": 1.04
+    },
+    {
+     "do": "show",
+     "target": "#b-a",
+     "at": 0.4,
+     "pop": true,
+     "note": "High pressure above the coarctation."
+    },
+    {
+     "do": "show",
+     "target": "#b-f",
+     "at": 1.0,
+     "pop": true,
+     "note": "Weak, delayed femoral pulses."
+    },
+    {
+     "cue": "m",
+     "do": "show",
+     "target": "#col",
+     "dur": 0.8,
+     "note": "Collaterals and the narrowing: interscapular systolic murmur."
+    },
+    {
+     "do": "show",
+     "target": "#mur",
+     "at": 0.6,
+     "dur": 0.4
+    },
+    {
+     "do": "pulse",
+     "target": "#mur",
+     "at": 1.0,
+     "times": 3,
+     "scale": 1.1
+    },
+    {
+     "do": "show",
+     "target": "#l-m",
+     "at": 0.4
+    },
+    {
+     "cue": "s",
+     "do": "show",
+     "target": "#ars",
+     "dur": 0.8,
+     "note": "Aberrant right subclavian below the coarctation: left arm higher."
+    },
+    {
+     "do": "show",
+     "target": "#l-s",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{d}Peripheral cyanosis is not a feature: the blood is fully oxygenated.",
+   "items": [
+    {
+     "cue": "d",
+     "option": "Peripheral cyanosis",
+     "why": "**Not** a feature of coarctation."
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}High above, low below, with a murmur at the back. {answer}A, B and C may all be found.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Arms high, **femorals weak,** murmur at the back"
+    }
+   ],
+   "answer": "A, B, C · all may be found"
+  }
+ ],
+ "look": "plate"
+}

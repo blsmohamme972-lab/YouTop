@@ -1,0 +1,264 @@
+{
+ "id": "medcos-q0012",
+ "topic": "Untreated coarctation",
+ "source": "MedCosmos · Q12",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which of these are complications of untreated coarctation of the aorta?",
+   "text": "**Untreated coarctation:** which complications?"
+  },
+  {
+   "type": "answer",
+   "say": "The answers are {reveal}A, C and D. {state}Endocarditis, stroke, and congestive heart failure.",
+   "options": [
+    "Endocarditis",
+    "Pulmonary vascular disease",
+    "Cerebrovascular accident",
+    "Congestive heart failure"
+   ],
+   "correct": [
+    0,
+    2,
+    3
+   ],
+   "statement": "**Endocarditis,** **stroke,** **heart failure.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Pressure above the narrowing",
+   "say": "{p}Above the narrowing, the pressure stays high. {v}Infection can settle on the coarctation itself, or on a bicuspid aortic valve: endocarditis. {b}High pressure, and the berry aneurysms that go with coarctation, cause strokes and brain bleeds.",
+   "svg": "<svg viewBox=\"-100 -200 1300 1120\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><g id=\"neck\"><path d=\"M430 262 L410 110 M540 236 L540 90 M650 262 L676 116\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"46\"/><mask id=\"s3k1\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M430 262 L410 110 M540 236 L540 90 M650 262 L676 116\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"40\"/></mask><g mask=\"url(#s3k1)\"><path class=\"dk\" d=\"M430 262 L410 110 M540 236 L540 90 M650 262 L676 116\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"40\"/><path class=\"body\" d=\"M430 262 L410 110 M540 236 L540 90 M650 262 L676 116\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"32.0\" transform=\"translate(-2.8 -3.2)\"/><path class=\"hi\" d=\"M430 262 L410 110 M540 236 L540 90 M650 262 L676 116\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"12.0\" transform=\"translate(-6.0 -6.8)\" opacity=\".85\"/></g></g><g transform=\"rotate(82 410 110)\"><ellipse cx=\"410\" cy=\"110\" rx=\"8.0\" ry=\"21.5\" fill=\"#F08A7B\" stroke=\"#8C2B21\" stroke-width=\"3\"/><ellipse cx=\"410\" cy=\"110\" rx=\"5.2\" ry=\"14.4\" fill=\"#6E1D16\"/></g><g transform=\"rotate(90 540 90)\"><ellipse cx=\"540\" cy=\"90\" rx=\"8.0\" ry=\"21.5\" fill=\"#F08A7B\" stroke=\"#8C2B21\" stroke-width=\"3\"/><ellipse cx=\"540\" cy=\"90\" rx=\"5.2\" ry=\"14.4\" fill=\"#6E1D16\"/></g><g transform=\"rotate(100 676 116)\"><ellipse cx=\"676\" cy=\"116\" rx=\"8.0\" ry=\"21.5\" fill=\"#F08A7B\" stroke=\"#8C2B21\" stroke-width=\"3\"/><ellipse cx=\"676\" cy=\"116\" rx=\"5.2\" ry=\"14.4\" fill=\"#6E1D16\"/></g><g id=\"ao\"><path d=\"M300 900 C290 640 300 400 420 300 C520 230 660 250 710 340 C750 420 740 600 740 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"98\"/><mask id=\"s3k2\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M300 900 C290 640 300 400 420 300 C520 230 660 250 710 340 C750 420 740 600 740 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"92\"/></mask><g mask=\"url(#s3k2)\"><path class=\"dk\" d=\"M300 900 C290 640 300 400 420 300 C520 230 660 250 710 340 C750 420 740 600 740 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"92\"/><path class=\"body\" d=\"M300 900 C290 640 300 400 420 300 C520 230 660 250 710 340 C750 420 740 600 740 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"73.6\" transform=\"translate(-6.4 -7.4)\"/><path class=\"hi\" d=\"M300 900 C290 640 300 400 420 300 C520 230 660 250 710 340 C750 420 740 600 740 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"27.6\" transform=\"translate(-13.8 -15.6)\" opacity=\".85\"/></g></g><g id=\"co\"><path d=\"M799 392 L777 392 C756 438 750 460 750 480 C750 500 762 522 789 568 L799 568 Z\" fill=\"#F3F0EA\"/><path d=\"M777 392 C756 438 750 460 750 480 C750 500 762 522 789 568\" fill=\"none\" stroke=\"#8C2B21\" stroke-width=\"4\"/><path d=\"M679 416 L682 416 C704 448 714 464 714 480 C714 496 708 512 691 544 L679 544 Z\" fill=\"#F3F0EA\"/><path d=\"M682 416 C704 448 714 464 714 480 C714 496 708 512 691 544\" fill=\"none\" stroke=\"#8C2B21\" stroke-width=\"4\"/></g><g id=\"duct\"><path d=\"M616 606 C650 574 688 534 714 494\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#6B4160\" stroke-width=\"36\"/><mask id=\"s3k3\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M616 606 C650 574 688 534 714 494\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"30\"/></mask><g mask=\"url(#s3k3)\"><path class=\"dk\" d=\"M616 606 C650 574 688 534 714 494\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8E5C80\" stroke-width=\"30\"/><path class=\"body\" d=\"M616 606 C650 574 688 534 714 494\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B07A9E\" stroke-width=\"24.0\" transform=\"translate(-2.1 -2.4)\"/><path class=\"hi\" d=\"M616 606 C650 574 688 534 714 494\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#C9A0C4\" stroke-width=\"9.0\" transform=\"translate(-4.5 -5.1)\" opacity=\".85\"/></g></g><g transform=\"rotate(-44 616 606)\"><ellipse cx=\"616\" cy=\"606\" rx=\"6.0\" ry=\"16.5\" fill=\"#C9A0C4\" stroke=\"#6B4160\" stroke-width=\"3\"/><ellipse cx=\"616\" cy=\"606\" rx=\"3.9\" ry=\"10.8\" fill=\"#4C2C44\"/></g><g transform=\"translate(335 -290) scale(.5)\"><g id=\"br\"><defs><radialGradient id=\"s3k4\" cx=\"0.35\" cy=\"0.25\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#F8F0DC\"/><stop offset=\".5\" stop-color=\"#EDE1C6\"/><stop offset=\"1\" stop-color=\"#D5C49B\"/></radialGradient></defs><path class=\"body\" d=\"M250 400 C240 280 340 190 500 190 C660 190 780 270 780 390 C780 460 740 510 680 520 C660 570 600 590 560 570 L548 640 L470 640 L478 552 C400 560 290 520 250 400 Z\" fill=\"url(#s3k4)\" stroke=\"#A8935F\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/></g><path d=\"M320 330 C360 290 400 330 440 290 C470 260 520 300 560 260\" fill=\"none\" stroke=\"#A8935F\" stroke-width=\"7\" stroke-linecap=\"round\" opacity=\".7\"/><path d=\"M300 420 C350 390 380 440 430 400 C480 360 520 420 580 370 C620 340 680 380 720 340\" fill=\"none\" stroke=\"#A8935F\" stroke-width=\"7\" stroke-linecap=\"round\" opacity=\".7\"/><path d=\"M380 500 C420 470 470 520 520 480 C570 440 620 500 680 450\" fill=\"none\" stroke=\"#A8935F\" stroke-width=\"7\" stroke-linecap=\"round\" opacity=\".7\"/><g id=\"emb\"></g></g>\n  <ellipse id=\"veg\" cx=\"752\" cy=\"452\" rx=\"20\" ry=\"16\" fill=\"#E8D9A0\" stroke=\"#8C7A46\" stroke-width=\"3\"/>\n  <ellipse id=\"bleed\" cx=\"560\" cy=\"-80\" rx=\"34\" ry=\"26\" fill=\"#C0392B\" opacity=\".85\"/>\n  <g id=\"b-1\"><rect x=\"-80\" y=\"760\" width=\"290\" height=\"46\" rx=\"23\" fill=\"#C0392B\"/><text x=\"65.0\" y=\"792\" text-anchor=\"middle\" style=\"fill:#FBF9F4;font-size:26px;font-weight:600\">1 · endocarditis</text></g>\n  <g id=\"b-2\"><rect x=\"-80\" y=\"820\" width=\"450\" height=\"46\" rx=\"23\" fill=\"#C0392B\"/><text x=\"145.0\" y=\"852\" text-anchor=\"middle\" style=\"fill:#FBF9F4;font-size:26px;font-weight:600\">2 · stroke, cerebral bleed</text></g>\n  <g id=\"l-p\"><text class=\"bad\" x=\"-80\" y=\"120\" text-anchor=\"start\">high pressure above</text><text class=\"bad\" x=\"-80\" y=\"156\" text-anchor=\"start\">the narrowing</text></g>\n  <g id=\"l-v\"><path class=\"lead\" d=\"M894 474 L774 456\"/><circle class=\"dot\" cx=\"774\" cy=\"456\" r=\"6\"/><text class=\"bad\" x=\"900\" y=\"480\" text-anchor=\"start\">infection on the</text><text class=\"bad\" x=\"900\" y=\"516\" text-anchor=\"start\">narrowing (or on a</text><text class=\"bad\" x=\"900\" y=\"552\" text-anchor=\"start\">bicuspid valve)</text></g>\n  <g id=\"l-b\"><path class=\"lead\" d=\"M754 -126 L596 -84\"/><circle class=\"dot\" cx=\"596\" cy=\"-84\" r=\"6\"/><text class=\"bad\" x=\"760\" y=\"-120\" text-anchor=\"start\">hypertension and</text><text class=\"bad\" x=\"760\" y=\"-84\" text-anchor=\"start\">berry aneurysms</text></g>\n</svg>\n",
+   "hidden": [
+    "#veg",
+    "#bleed",
+    "#b-1",
+    "#b-2",
+    "#l-p",
+    "#l-v",
+    "#l-b"
+   ],
+   "steps": [
+    {
+     "cue": "p",
+     "do": "show",
+     "target": "#l-p",
+     "at": 0.2
+    },
+    {
+     "do": "pulse",
+     "target": "#neck",
+     "at": 0.3,
+     "times": 2,
+     "scale": 1.04,
+     "note": "Upper-body hypertension."
+    },
+    {
+     "cue": "v",
+     "do": "show",
+     "target": "#veg",
+     "pop": true,
+     "note": "Endocarditis or endarteritis at the coarctation or bicuspid valve."
+    },
+    {
+     "do": "show",
+     "target": "#l-v",
+     "at": 0.3
+    },
+    {
+     "do": "show",
+     "target": "#b-1",
+     "at": 0.6,
+     "pop": true
+    },
+    {
+     "cue": "b",
+     "do": "show",
+     "target": "#bleed",
+     "pop": true,
+     "note": "Hypertension and berry aneurysms: stroke, haemorrhage."
+    },
+    {
+     "do": "show",
+     "target": "#l-b",
+     "at": 0.3
+    },
+    {
+     "do": "show",
+     "target": "#b-2",
+     "at": 0.6,
+     "pop": true
+    }
+   ]
+  },
+  {
+   "type": "draw",
+   "title": "The ventricle gives way",
+   "say": "{t}The left ventricle works for years against the high pressure. {f}At last it dilates and fails: congestive heart failure.",
+   "svg": "<svg viewBox=\"100 40 1160 940\" xmlns=\"http://www.w3.org/2000/svg\">\n  <path id=\"law\" class=\"wall\" d=\"M262 300 L262 164 C262 54 638 54 638 164 L638 300 Z\"/><path id=\"la\" class=\"cavity\" d=\"M300 300 L300 170 C300 96 600 96 600 170 L600 300 Z\"/>\n  <path id=\"lw\" class=\"muscle\" d=\"M250 300 C250 560 350 780 450 824 C550 780 650 560 650 300 Z\"/><path id=\"lc\" class=\"cavity\" d=\"M300 300 C300 520 380 720 450 762 C520 720 600 520 600 300 Z\"/>\n  <g id=\"pa\"><path class=\"muscle-dark\" d=\"M346 690 L360 596 L386 600 L392 706 Z\"/></g><g id=\"pp\"><path class=\"muscle-dark\" d=\"M554 690 L540 596 L514 600 L508 706 Z\"/></g>\n  <path id=\"ca\" class=\"chord\" d=\"M454 332 L372 600\"/><path id=\"cp\" class=\"chord\" d=\"M446 332 L528 600\"/>\n  <path id=\"ant\" class=\"leaflet\" d=\"M300 300 L454 332\"/><path id=\"post\" class=\"leaflet\" d=\"M600 300 L446 332\"/>\n\n  <g id=\"b-3\"><rect x=\"760\" y=\"760\" width=\"306\" height=\"46\" rx=\"23\" fill=\"#C0392B\"/><text x=\"913.0\" y=\"792\" text-anchor=\"middle\" style=\"fill:#FBF9F4;font-size:26px;font-weight:600\">3 · heart failure</text></g>\n  <g id=\"l-t\"><text class=\"bad\" x=\"760\" y=\"300\" text-anchor=\"start\">years against high</text><text class=\"bad\" x=\"760\" y=\"336\" text-anchor=\"start\">pressure: thick,</text><text class=\"bad\" x=\"760\" y=\"372\" text-anchor=\"start\">then failing</text></g>\n</svg>\n",
+   "hidden": [
+    "#b-3",
+    "#l-t"
+   ],
+   "steps": [
+    {
+     "cue": "t",
+     "do": "show",
+     "target": "#l-t",
+     "at": 0.2
+    },
+    {
+     "do": "pulse",
+     "target": "#lw",
+     "at": 0.3,
+     "times": 2,
+     "scale": 1.02
+    },
+    {
+     "cue": "f",
+     "do": "to",
+     "target": "#lw",
+     "dur": 1.8,
+     "ease": "power2.inOut",
+     "note": "Chronic pressure load: LV dilatation and failure.",
+     "to": {
+      "attr": {
+       "d": "M176 300 C160 596 318 800 450 810 C582 800 740 596 724 300 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#lc",
+     "dur": 1.8,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M208 300 C196 566 330 766 450 774 C570 766 704 566 692 300 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#la",
+     "dur": 1.8,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M208 300 L250 170 C270 96 630 96 650 170 L692 300 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#law",
+     "dur": 1.8,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M170 300 L212 164 C240 54 660 54 688 164 L730 300 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#ant",
+     "dur": 1.8,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M208 300 L398 404"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#post",
+     "dur": 1.8,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M692 300 L502 404"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#ca",
+     "dur": 1.8,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M398 404 L302 620"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#cp",
+     "dur": 1.8,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M502 404 L598 620"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#pa",
+     "dur": 1.8,
+     "ease": "power2.inOut",
+     "to": {
+      "x": -70,
+      "y": 20
+     }
+    },
+    {
+     "do": "to",
+     "target": "#pp",
+     "dur": 1.8,
+     "ease": "power2.inOut",
+     "to": {
+      "x": 70,
+      "y": 20
+     }
+    },
+    {
+     "cue": "f",
+     "do": "show",
+     "target": "#b-3",
+     "at": 1.6,
+     "pop": true
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{b}Pulmonary vascular disease is not a complication: isolated coarctation has no shunt that floods the lungs.",
+   "items": [
+    {
+     "cue": "b",
+     "option": "Pulmonary vascular disease",
+     "why": "**No shunt** to the lungs."
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Pressure above, infection at the narrowing, and a tired ventricle. {answer}Endocarditis, stroke, and heart failure.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Infection, **stroke,** **failure**"
+    }
+   ],
+   "answer": "A, C, D"
+  }
+ ],
+ "look": "plate"
+}

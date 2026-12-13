@@ -1,0 +1,162 @@
+{
+ "id": "medcos-q0010",
+ "topic": "A significant PDA",
+ "source": "MedCosmos · Q10",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. A premature infant with hyaline membrane disease cannot be weaned from the ventilator. Which findings suggest a haemodynamically significant patent ductus?",
+   "text": "Premature infant who **cannot be weaned:** which findings suggest a **significant PDA?**"
+  },
+  {
+   "type": "answer",
+   "say": "The answers are {reveal}A and B. {state}A continuous murmur, and a hyperactive precordium with bounding pulses.",
+   "options": [
+    "Continuous murmur",
+    "Hyperactive precordium, bounding pulses",
+    "Jaundice",
+    "Diminished femoral pulses"
+   ],
+   "correct": [
+    0,
+    1
+   ],
+   "statement": "**Continuous murmur,** **bounding pulses.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Aorta into lung",
+   "say": "{d}The duct stays open, and blood runs from the aorta into the pulmonary artery. {l}The extra flow floods the lungs, so the infant cannot be weaned. {m}Flow through the duct in systole and diastole gives a continuous, machinery murmur.",
+   "svg": "<svg viewBox=\"-60 40 1300 920\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><g id=\"neck\"><path d=\"M430 262 L410 110 M540 236 L540 90 M650 262 L676 116\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"46\"/><mask id=\"s3k1\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M430 262 L410 110 M540 236 L540 90 M650 262 L676 116\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"40\"/></mask><g mask=\"url(#s3k1)\"><path class=\"dk\" d=\"M430 262 L410 110 M540 236 L540 90 M650 262 L676 116\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"40\"/><path class=\"body\" d=\"M430 262 L410 110 M540 236 L540 90 M650 262 L676 116\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"32.0\" transform=\"translate(-2.8 -3.2)\"/><path class=\"hi\" d=\"M430 262 L410 110 M540 236 L540 90 M650 262 L676 116\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"12.0\" transform=\"translate(-6.0 -6.8)\" opacity=\".85\"/></g></g><g transform=\"rotate(82 410 110)\"><ellipse cx=\"410\" cy=\"110\" rx=\"8.0\" ry=\"21.5\" fill=\"#F08A7B\" stroke=\"#8C2B21\" stroke-width=\"3\"/><ellipse cx=\"410\" cy=\"110\" rx=\"5.2\" ry=\"14.4\" fill=\"#6E1D16\"/></g><g transform=\"rotate(90 540 90)\"><ellipse cx=\"540\" cy=\"90\" rx=\"8.0\" ry=\"21.5\" fill=\"#F08A7B\" stroke=\"#8C2B21\" stroke-width=\"3\"/><ellipse cx=\"540\" cy=\"90\" rx=\"5.2\" ry=\"14.4\" fill=\"#6E1D16\"/></g><g transform=\"rotate(100 676 116)\"><ellipse cx=\"676\" cy=\"116\" rx=\"8.0\" ry=\"21.5\" fill=\"#F08A7B\" stroke=\"#8C2B21\" stroke-width=\"3\"/><ellipse cx=\"676\" cy=\"116\" rx=\"5.2\" ry=\"14.4\" fill=\"#6E1D16\"/></g><g id=\"ao\"><path d=\"M300 900 C290 640 300 400 420 300 C520 230 660 250 710 340 C750 420 740 600 740 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"98\"/><mask id=\"s3k2\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M300 900 C290 640 300 400 420 300 C520 230 660 250 710 340 C750 420 740 600 740 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"92\"/></mask><g mask=\"url(#s3k2)\"><path class=\"dk\" d=\"M300 900 C290 640 300 400 420 300 C520 230 660 250 710 340 C750 420 740 600 740 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"92\"/><path class=\"body\" d=\"M300 900 C290 640 300 400 420 300 C520 230 660 250 710 340 C750 420 740 600 740 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"73.6\" transform=\"translate(-6.4 -7.4)\"/><path class=\"hi\" d=\"M300 900 C290 640 300 400 420 300 C520 230 660 250 710 340 C750 420 740 600 740 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"27.6\" transform=\"translate(-13.8 -15.6)\" opacity=\".85\"/></g></g><g id=\"co\"><path d=\"M799 392 L777 392 C756 438 750 460 750 480 C750 500 762 522 789 568 L799 568 Z\" fill=\"#F3F0EA\"/><path d=\"M777 392 C756 438 750 460 750 480 C750 500 762 522 789 568\" fill=\"none\" stroke=\"#8C2B21\" stroke-width=\"4\"/><path d=\"M679 416 L682 416 C704 448 714 464 714 480 C714 496 708 512 691 544 L679 544 Z\" fill=\"#F3F0EA\"/><path d=\"M682 416 C704 448 714 464 714 480 C714 496 708 512 691 544\" fill=\"none\" stroke=\"#8C2B21\" stroke-width=\"4\"/></g><g id=\"duct\"><path d=\"M616 606 C650 574 688 534 714 494\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#6B4160\" stroke-width=\"36\"/><mask id=\"s3k3\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M616 606 C650 574 688 534 714 494\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"30\"/></mask><g mask=\"url(#s3k3)\"><path class=\"dk\" d=\"M616 606 C650 574 688 534 714 494\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8E5C80\" stroke-width=\"30\"/><path class=\"body\" d=\"M616 606 C650 574 688 534 714 494\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B07A9E\" stroke-width=\"24.0\" transform=\"translate(-2.1 -2.4)\"/><path class=\"hi\" d=\"M616 606 C650 574 688 534 714 494\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#C9A0C4\" stroke-width=\"9.0\" transform=\"translate(-4.5 -5.1)\" opacity=\".85\"/></g></g><g transform=\"rotate(-44 616 606)\"><ellipse cx=\"616\" cy=\"606\" rx=\"6.0\" ry=\"16.5\" fill=\"#C9A0C4\" stroke=\"#6B4160\" stroke-width=\"3\"/><ellipse cx=\"616\" cy=\"606\" rx=\"3.9\" ry=\"10.8\" fill=\"#4C2C44\"/></g><g id=\"pa\"><path d=\"M330 900 C400 800 500 690 604 622\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#3F4D94\" stroke-width=\"70\"/><mask id=\"s3k4\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M330 900 C400 800 500 690 604 622\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"64\"/></mask><g mask=\"url(#s3k4)\"><path class=\"dk\" d=\"M330 900 C400 800 500 690 604 622\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#5B6EBA\" stroke-width=\"64\"/><path class=\"body\" d=\"M330 900 C400 800 500 690 604 622\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#7F92D6\" stroke-width=\"51.2\" transform=\"translate(-4.5 -5.1)\"/><path class=\"hi\" d=\"M330 900 C400 800 500 690 604 622\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#AEBBEC\" stroke-width=\"19.2\" transform=\"translate(-9.6 -10.9)\" opacity=\".85\"/></g></g>\n  <path id=\"fd\" d=\"M724 470 C696 520 656 566 620 600 C560 650 480 740 400 840\" fill=\"none\" stroke=\"none\"/>\n  <g id=\"mur\"><path d=\"M850 560 C872 590 872 640 850 670\" fill=\"none\" stroke=\"#2D6CB0\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M876 560 C898 590 898 640 876 670\" fill=\"none\" stroke=\"#2D6CB0\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M902 560 C924 590 924 640 902 670\" fill=\"none\" stroke=\"#2D6CB0\" stroke-width=\"6\" stroke-linecap=\"round\"/></g>\n  <g id=\"l-d\"><path class=\"lead\" d=\"M934 374 L660 560\"/><circle class=\"dot\" cx=\"660\" cy=\"560\" r=\"6\"/><text class=\"bad\" x=\"940\" y=\"380\" text-anchor=\"start\">the duct stays open:</text><text class=\"bad\" x=\"940\" y=\"416\" text-anchor=\"start\">aorta → pulmonary</text><text class=\"bad\" x=\"940\" y=\"452\" text-anchor=\"start\">artery</text></g>\n  <g id=\"b-l\"><rect x=\"-40\" y=\"120\" width=\"450\" height=\"46\" rx=\"23\" fill=\"#C0392B\"/><text x=\"185.0\" y=\"152\" text-anchor=\"middle\" style=\"fill:#FBF9F4;font-size:26px;font-weight:600\">lungs flooded: cannot wean</text></g>\n  <g id=\"l-m\"><text class=\"hl\" x=\"940\" y=\"560\" text-anchor=\"start\">continuous</text><text class=\"hl\" x=\"940\" y=\"596\" text-anchor=\"start\">machinery murmur</text></g>\n  <text class=\"s\" x=\"330\" y=\"950\" text-anchor=\"middle\">pulmonary artery</text>\n</svg>\n",
+   "hidden": [
+    "#co",
+    "#mur",
+    "#l-d",
+    "#b-l",
+    "#l-m"
+   ],
+   "steps": [
+    {
+     "cue": "d",
+     "do": "show",
+     "target": "#l-d",
+     "at": 0.3
+    },
+    {
+     "do": "flow",
+     "path": "#fd",
+     "at": 0.2,
+     "count": 8,
+     "dur": 2.0,
+     "color": "#C0392B",
+     "r": 8,
+     "note": "Left-to-right shunt through the duct."
+    },
+    {
+     "cue": "l",
+     "do": "show",
+     "target": "#b-l",
+     "pop": true,
+     "note": "Pulmonary overcirculation: ventilator dependence."
+    },
+    {
+     "do": "pulse",
+     "target": "#pa",
+     "at": 0.3,
+     "times": 2,
+     "scale": 1.03
+    },
+    {
+     "cue": "m",
+     "do": "show",
+     "target": "#mur",
+     "dur": 0.4,
+     "note": "Continuous machinery murmur."
+    },
+    {
+     "do": "pulse",
+     "target": "#mur",
+     "at": 0.5,
+     "times": 3,
+     "scale": 1.1
+    },
+    {
+     "do": "show",
+     "target": "#l-m",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "type": "draw",
+   "title": "Bounding pulses",
+   "say": "{n}A normal pulse falls gently in diastole. {w}With a large duct, blood runs off into the lungs in diastole. The diastolic pressure falls low, so the pulse pressure is wide. {b}The pulses bound, and the precordium is hyperactive.",
+   "svg": "<svg viewBox=\"80 60 1060 860\" xmlns=\"http://www.w3.org/2000/svg\">\n<g id=\"ax\"><path d=\"M140 120 L140 820 L1100 820\" fill=\"none\" stroke=\"#8F8A80\" stroke-width=\"4\" stroke-linecap=\"round\"/><text class=\"s\" x=\"620.0\" y=\"864\" text-anchor=\"middle\">time</text><text class=\"s\" x=\"118\" y=\"470.0\" text-anchor=\"middle\" transform=\"rotate(-90 118 470.0)\">pressure</text></g>\n  <path id=\"wn\" d=\"M170 380 C188 380 196 200 222 200 C252 200 262 281 276 281 C320 289 360 380 400 380 C418 380 426 200 452 200 C482 200 492 281 506 281 C550 289 590 380 630 380 C648 380 656 200 682 200 C712 200 722 281 736 281 C780 289 820 380 860 380\" fill=\"none\" stroke=\"#8F8A80\" stroke-width=\"7\" stroke-linecap=\"round\"/>\n  <path id=\"wp\" d=\"M170 780 C188 780 196 470 222 470 C252 470 262 702 276 702 C320 710 360 780 400 780 C418 780 426 470 452 470 C482 470 492 702 506 702 C550 710 590 780 630 780 C648 780 656 470 682 470 C712 470 722 702 736 702 C780 710 820 780 860 780\" fill=\"none\" stroke=\"#C0392B\" stroke-width=\"8\" stroke-linecap=\"round\"/>\n  <text class=\"s\" x=\"900\" y=\"250\">normal pulse</text>\n  <g id=\"l-w\"><text class=\"bad\" x=\"880\" y=\"520\" text-anchor=\"start\">wide pulse pressure:</text><text class=\"bad\" x=\"880\" y=\"556\" text-anchor=\"start\">the diastolic run-off</text><text class=\"bad\" x=\"880\" y=\"592\" text-anchor=\"start\">into the duct</text></g>\n  <g id=\"b-b\"><rect x=\"200\" y=\"860\" width=\"674\" height=\"46\" rx=\"23\" fill=\"#C0392B\"/><text x=\"537.0\" y=\"892\" text-anchor=\"middle\" style=\"fill:#FBF9F4;font-size:26px;font-weight:600\">bounding pulses · hyperactive precordium</text></g>\n</svg>\n",
+   "hidden": [
+    "#wn",
+    "#wp",
+    "#l-w",
+    "#b-b"
+   ],
+   "steps": [
+    {
+     "cue": "n",
+     "do": "draw",
+     "target": "#wn",
+     "dur": 1.6
+    },
+    {
+     "cue": "w",
+     "do": "draw",
+     "target": "#wp",
+     "dur": 1.8,
+     "note": "Diastolic run-off: wide pulse pressure."
+    },
+    {
+     "do": "show",
+     "target": "#l-w",
+     "at": 1.0
+    },
+    {
+     "cue": "b",
+     "do": "show",
+     "target": "#b-b",
+     "pop": true,
+     "note": "Bounding pulses, hyperactive precordium."
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{c}Jaundice has nothing to do with the duct. {d}Weak femoral pulses point to coarctation, not to a duct.",
+   "items": [
+    {
+     "cue": "c",
+     "option": "Jaundice",
+     "why": "**Unrelated** to the duct."
+    },
+    {
+     "cue": "d",
+     "option": "Diminished femoral pulses",
+     "why": "Points to **coarctation.**"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}A duct that steals from the aorta floods the lungs. {answer}A continuous murmur and bounding pulses.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Duct open: **lungs flooded,** cannot wean"
+    }
+   ],
+   "answer": "A, B · **murmur** and **bounding pulses**"
+  }
+ ],
+ "look": "plate"
+}

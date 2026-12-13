@@ -1,0 +1,152 @@
+{
+ "id": "medcos-q0007",
+ "topic": "Neonatal coarctation repair",
+ "source": "MedCosmos · Q7",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which methods are acceptable to repair symptomatic isolated coarctation in a newborn?",
+   "text": "Newborn **coarctation:** which repairs are acceptable?"
+  },
+  {
+   "type": "answer",
+   "say": "The answers are {reveal}A and C. {state}Resection with end-to-end anastomosis, and subclavian flap aortoplasty.",
+   "options": [
+    "Resection with end-to-end anastomosis",
+    "Prosthetic patch aortoplasty",
+    "Subclavian flap aortoplasty",
+    "Prosthetic tube graft"
+   ],
+   "correct": [
+    0,
+    2
+   ],
+   "statement": "**Resection** and **subclavian flap.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Two repairs that grow",
+   "say": "{c}The narrowing lies just past the left subclavian artery, near the duct. {r}One repair cuts the narrow segment out and joins the ends, removing all the abnormal tissue. {f}The other turns the left subclavian artery down over the narrowing, to widen it with the baby's own tissue. Both are living tissue, and both grow with the child.",
+   "svg": "<svg viewBox=\"-60 40 1220 900\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><g id=\"neck\"><path d=\"M430 262 L410 110 M540 236 L540 90 M650 262 L676 116\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"46\"/><mask id=\"s3k1\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M430 262 L410 110 M540 236 L540 90 M650 262 L676 116\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"40\"/></mask><g mask=\"url(#s3k1)\"><path class=\"dk\" d=\"M430 262 L410 110 M540 236 L540 90 M650 262 L676 116\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"40\"/><path class=\"body\" d=\"M430 262 L410 110 M540 236 L540 90 M650 262 L676 116\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"32.0\" transform=\"translate(-2.8 -3.2)\"/><path class=\"hi\" d=\"M430 262 L410 110 M540 236 L540 90 M650 262 L676 116\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"12.0\" transform=\"translate(-6.0 -6.8)\" opacity=\".85\"/></g></g><g transform=\"rotate(82 410 110)\"><ellipse cx=\"410\" cy=\"110\" rx=\"8.0\" ry=\"21.5\" fill=\"#F08A7B\" stroke=\"#8C2B21\" stroke-width=\"3\"/><ellipse cx=\"410\" cy=\"110\" rx=\"5.2\" ry=\"14.4\" fill=\"#6E1D16\"/></g><g transform=\"rotate(90 540 90)\"><ellipse cx=\"540\" cy=\"90\" rx=\"8.0\" ry=\"21.5\" fill=\"#F08A7B\" stroke=\"#8C2B21\" stroke-width=\"3\"/><ellipse cx=\"540\" cy=\"90\" rx=\"5.2\" ry=\"14.4\" fill=\"#6E1D16\"/></g><g transform=\"rotate(100 676 116)\"><ellipse cx=\"676\" cy=\"116\" rx=\"8.0\" ry=\"21.5\" fill=\"#F08A7B\" stroke=\"#8C2B21\" stroke-width=\"3\"/><ellipse cx=\"676\" cy=\"116\" rx=\"5.2\" ry=\"14.4\" fill=\"#6E1D16\"/></g><g id=\"ao\"><path d=\"M300 900 C290 640 300 400 420 300 C520 230 660 250 710 340 C750 420 740 600 740 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"98\"/><mask id=\"s3k2\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M300 900 C290 640 300 400 420 300 C520 230 660 250 710 340 C750 420 740 600 740 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"92\"/></mask><g mask=\"url(#s3k2)\"><path class=\"dk\" d=\"M300 900 C290 640 300 400 420 300 C520 230 660 250 710 340 C750 420 740 600 740 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"92\"/><path class=\"body\" d=\"M300 900 C290 640 300 400 420 300 C520 230 660 250 710 340 C750 420 740 600 740 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"73.6\" transform=\"translate(-6.4 -7.4)\"/><path class=\"hi\" d=\"M300 900 C290 640 300 400 420 300 C520 230 660 250 710 340 C750 420 740 600 740 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"27.6\" transform=\"translate(-13.8 -15.6)\" opacity=\".85\"/></g></g><g id=\"co\"><path d=\"M799 392 L777 392 C756 438 750 460 750 480 C750 500 762 522 789 568 L799 568 Z\" fill=\"#F3F0EA\"/><path d=\"M777 392 C756 438 750 460 750 480 C750 500 762 522 789 568\" fill=\"none\" stroke=\"#8C2B21\" stroke-width=\"4\"/><path d=\"M679 416 L682 416 C704 448 714 464 714 480 C714 496 708 512 691 544 L679 544 Z\" fill=\"#F3F0EA\"/><path d=\"M682 416 C704 448 714 464 714 480 C714 496 708 512 691 544\" fill=\"none\" stroke=\"#8C2B21\" stroke-width=\"4\"/></g><g id=\"duct\"><path d=\"M616 606 C650 574 688 534 714 494\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#6B4160\" stroke-width=\"36\"/><mask id=\"s3k3\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M616 606 C650 574 688 534 714 494\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"30\"/></mask><g mask=\"url(#s3k3)\"><path class=\"dk\" d=\"M616 606 C650 574 688 534 714 494\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8E5C80\" stroke-width=\"30\"/><path class=\"body\" d=\"M616 606 C650 574 688 534 714 494\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B07A9E\" stroke-width=\"24.0\" transform=\"translate(-2.1 -2.4)\"/><path class=\"hi\" d=\"M616 606 C650 574 688 534 714 494\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#C9A0C4\" stroke-width=\"9.0\" transform=\"translate(-4.5 -5.1)\" opacity=\".85\"/></g></g><g transform=\"rotate(-44 616 606)\"><ellipse cx=\"616\" cy=\"606\" rx=\"6.0\" ry=\"16.5\" fill=\"#C9A0C4\" stroke=\"#6B4160\" stroke-width=\"3\"/><ellipse cx=\"616\" cy=\"606\" rx=\"3.9\" ry=\"10.8\" fill=\"#4C2C44\"/></g>\n  <g id=\"cl\"><rect x=\"640\" y=\"360\" width=\"190\" height=\"22\" rx=\"10\" fill=\"#4E545B\"/><rect x=\"640\" y=\"590\" width=\"190\" height=\"22\" rx=\"10\" fill=\"#4E545B\"/></g>\n  <path id=\"sut\" d=\"M690 480 C720 470 750 470 780 480\" fill=\"none\" stroke=\"#25282D\" stroke-width=\"5\" stroke-dasharray=\"4 8\"/>\n  <g id=\"fl\"><path d=\"M676 236 C700 300 716 380 722 440 C726 480 722 520 712 560 L770 560 C780 500 782 440 776 380 C766 300 740 240 712 200 Z\" fill=\"#E7887A\" stroke=\"#8C2B21\" stroke-width=\"4\"/><path d=\"M676 236 C700 300 716 380 722 440 C726 480 722 520 712 560 L770 560 C780 500 782 440 776 380 C766 300 740 240 712 200 Z\" fill=\"none\" stroke=\"#25282D\" stroke-width=\"3\" stroke-dasharray=\"3 8\"/></g>\n  <g id=\"l-c\"><path class=\"lead\" d=\"M854 154 L740 480\"/><circle class=\"dot\" cx=\"740\" cy=\"480\" r=\"6\"/><text class=\"bad\" x=\"860\" y=\"160\" text-anchor=\"start\">a tight narrowing just</text><text class=\"bad\" x=\"860\" y=\"196\" text-anchor=\"start\">past the left subclavian,</text><text class=\"bad\" x=\"860\" y=\"232\" text-anchor=\"start\">by the duct</text></g>\n  <g id=\"l-r\"><text class=\"good\" x=\"860\" y=\"160\" text-anchor=\"start\">A · cut it out, join the</text><text class=\"good\" x=\"860\" y=\"196\" text-anchor=\"start\">ends: all abnormal</text><text class=\"good\" x=\"860\" y=\"232\" text-anchor=\"start\">tissue removed</text></g>\n  <g id=\"l-f\"><path class=\"lead\" d=\"M854 154 L740 400\"/><circle class=\"dot\" cx=\"740\" cy=\"400\" r=\"6\"/><text class=\"good\" x=\"860\" y=\"160\" text-anchor=\"start\">C · turn the left</text><text class=\"good\" x=\"860\" y=\"196\" text-anchor=\"start\">subclavian down to</text><text class=\"good\" x=\"860\" y=\"232\" text-anchor=\"start\">widen it: own tissue</text></g>\n</svg>\n",
+   "hidden": [
+    "#cl",
+    "#sut",
+    "#fl",
+    "#l-c",
+    "#l-r",
+    "#l-f"
+   ],
+   "steps": [
+    {
+     "cue": "c",
+     "do": "pulse",
+     "target": "#co",
+     "times": 2,
+     "scale": 1.04,
+     "note": "Coarctation: juxtaductal, beyond the left subclavian."
+    },
+    {
+     "do": "show",
+     "target": "#l-c",
+     "at": 0.3
+    },
+    {
+     "cue": "r",
+     "do": "show",
+     "target": "#cl",
+     "pop": true,
+     "note": "Resection and end-to-end anastomosis."
+    },
+    {
+     "do": "hide",
+     "target": "#co",
+     "at": 1.0,
+     "dur": 0.6
+    },
+    {
+     "do": "show",
+     "target": "#sut",
+     "at": 1.4,
+     "dur": 0.4
+    },
+    {
+     "do": "hide",
+     "target": "#cl",
+     "at": 2.2,
+     "dur": 0.4
+    },
+    {
+     "do": "hide",
+     "target": "#l-c",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#l-r",
+     "at": 0.3
+    },
+    {
+     "cue": "f",
+     "do": "hide",
+     "target": "#sut",
+     "dur": 0.3
+    },
+    {
+     "do": "show",
+     "target": "#co",
+     "at": 0.2,
+     "dur": 0.4
+    },
+    {
+     "do": "show",
+     "target": "#fl",
+     "at": 0.8,
+     "dur": 1.2,
+     "note": "Subclavian flap aortoplasty: autologous, grows."
+    },
+    {
+     "do": "hide",
+     "target": "#l-r",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#l-f",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{b}A prosthetic patch is avoided: an aneurysm can form opposite it. {d}And a prosthetic tube cannot grow, so the narrowing returns.",
+   "items": [
+    {
+     "cue": "b",
+     "option": "Prosthetic patch",
+     "why": "**Aneurysm** opposite the patch."
+    },
+    {
+     "cue": "d",
+     "option": "Prosthetic tube",
+     "why": "**Cannot grow** with the child."
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}In a newborn, repair with tissue that grows. {answer}Resection with end-to-end anastomosis, or a subclavian flap.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Living tissue that **grows**"
+    }
+   ],
+   "answer": "A, C · **Resection,** **subclavian flap**"
+  }
+ ],
+ "look": "plate"
+}
