@@ -1,0 +1,116 @@
+{
+ "id": "medcos-q0096",
+ "topic": "Blood pressure drugs around surgery",
+ "source": "MedCosmos · Q96",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which drugs are safe during abdominal surgery in a seventy-five-year-old with hypertension and mild coronary disease?",
+   "text": "Elderly, **hypertension** + mild **CAD:** which drugs are safe?"
+  },
+  {
+   "type": "answer",
+   "say": "The answers are {reveal}A, B and D. {state}Nifedipine, atenolol and captopril.",
+   "options": [
+    "Nifedipine",
+    "Atenolol",
+    "Hydralazine",
+    "Captopril",
+    "Reserpine"
+   ],
+   "correct": [
+    0,
+    1,
+    3
+   ],
+   "statement": "**Nifedipine, atenolol, captopril.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Two to avoid",
+   "say": "{h}Hydralazine dilates arteries, and the heart races in reflex. In coronary disease, that tachycardia can provoke ischaemia. {r}Reserpine depletes the body's catecholamines, and blood pressure can fall badly under anaesthesia.",
+   "svg": "<svg viewBox=\"60 100 1180 820\" xmlns=\"http://www.w3.org/2000/svg\">\n  <text class=\"s\" x=\"100\" y=\"200\">heart rate after hydralazine</text>\n  <path id=\"e1\" d=\"M100 300 l20.0 0 q5.0 -14 10.0 0 l7.5 0 l2.5 8 l3.8 -78 l3.8 88 l2.5 -18 l12.5 0 q8.8 -24 17.5 0 l45.0 0 l20.0 0 q5.0 -14 10.0 0 l7.5 0 l2.5 8 l3.8 -78 l3.8 88 l2.5 -18 l12.5 0 q8.8 -24 17.5 0 l45.0 0 l20.0 0 q5.0 -14 10.0 0 l7.5 0 l2.5 8 l3.8 -78 l3.8 88 l2.5 -18 l12.5 0 q8.8 -24 17.5 0 l45.0 0 l20.0 0 q5.0 -14 10.0 0 l7.5 0 l2.5 8 l3.8 -78 l3.8 88 l2.5 -18 l12.5 0 q8.8 -24 17.5 0 l45.0 0\" fill=\"none\" stroke=\"#2F7D5B\" stroke-width=\"4\"/>\n  <path id=\"e2\" d=\"M600 300 l8.9 0 q2.2 -14 4.4 0 l3.3 0 l1.1 8 l1.7 -78 l1.7 88 l1.1 -18 l5.6 0 q3.9 -24 7.8 0 l20.0 0 l8.9 0 q2.2 -14 4.4 0 l3.3 0 l1.1 8 l1.7 -78 l1.7 88 l1.1 -18 l5.6 0 q3.9 -24 7.8 0 l20.0 0 l8.9 0 q2.2 -14 4.4 0 l3.3 0 l1.1 8 l1.7 -78 l1.7 88 l1.1 -18 l5.6 0 q3.9 -24 7.8 0 l20.0 0 l8.9 0 q2.2 -14 4.4 0 l3.3 0 l1.1 8 l1.7 -78 l1.7 88 l1.1 -18 l5.6 0 q3.9 -24 7.8 0 l20.0 0 l8.9 0 q2.2 -14 4.4 0 l3.3 0 l1.1 8 l1.7 -78 l1.7 88 l1.1 -18 l5.6 0 q3.9 -24 7.8 0 l20.0 0 l8.9 0 q2.2 -14 4.4 0 l3.3 0 l1.1 8 l1.7 -78 l1.7 88 l1.1 -18 l5.6 0 q3.9 -24 7.8 0 l20.0 0 l8.9 0 q2.2 -14 4.4 0 l3.3 0 l1.1 8 l1.7 -78 l1.7 88 l1.1 -18 l5.6 0 q3.9 -24 7.8 0 l20.0 0 l8.9 0 q2.2 -14 4.4 0 l3.3 0 l1.1 8 l1.7 -78 l1.7 88 l1.1 -18 l5.6 0 q3.9 -24 7.8 0 l20.0 0 l8.9 0 q2.2 -14 4.4 0 l3.3 0 l1.1 8 l1.7 -78 l1.7 88 l1.1 -18 l5.6 0 q3.9 -24 7.8 0 l20.0 0\" fill=\"none\" stroke=\"#C0392B\" stroke-width=\"4\"/>\n  <text id=\"t2\" class=\"bad\" x=\"700\" y=\"220\">reflex tachycardia: ischaemia</text>\n  <text class=\"s\" x=\"100\" y=\"520\">blood pressure under anaesthesia, after reserpine</text>\n  <path id=\"bp\" d=\"M100 640 L500 640 C600 640 650 760 1100 790\" fill=\"none\" stroke=\"#C0392B\" stroke-width=\"7\" stroke-linecap=\"round\"/>\n  <text id=\"t3\" class=\"bad\" x=\"700\" y=\"700\">catecholamines depleted</text>\n</svg>\n",
+   "hidden": [
+    "#e1",
+    "#e2",
+    "#t2",
+    "#bp",
+    "#t3"
+   ],
+   "steps": [
+    {
+     "cue": "h",
+     "do": "draw",
+     "target": "#e1",
+     "dur": 1.0
+    },
+    {
+     "do": "draw",
+     "target": "#e2",
+     "at": 1.0,
+     "dur": 1.2,
+     "note": "Hydralazine: reflex tachycardia."
+    },
+    {
+     "do": "show",
+     "target": "#t2",
+     "at": 1.6
+    },
+    {
+     "cue": "r",
+     "do": "draw",
+     "target": "#bp",
+     "dur": 1.8,
+     "note": "Reserpine: hypotension under anaesthesia."
+    },
+    {
+     "do": "show",
+     "target": "#t3",
+     "at": 1.2
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "say": "{s}A beta-blocker such as atenolol, a calcium channel blocker such as nifedipine, and an ACE inhibitor such as captopril are safe. A beta-blocker should never be stopped suddenly before an operation. {u}Hydralazine and reserpine are best avoided.",
+   "title": "Safe and unsafe",
+   "sides": [
+    {
+     "cue": "s",
+     "title": "Safe",
+     "tone": "good",
+     "lines": [
+      "Atenolol",
+      "Nifedipine",
+      "Captopril"
+     ]
+    },
+    {
+     "cue": "u",
+     "title": "Avoid",
+     "tone": "bad",
+     "lines": [
+      "Hydralazine: reflex tachycardia",
+      "Reserpine: hypotension"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Keep the beta-blocker; avoid reflex tachycardia and depleted catecholamines. {answer}A, B and D.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Safe: **atenolol, nifedipine, captopril**"
+    }
+   ],
+   "answer": "A, B, D"
+  }
+ ],
+ "look": "plate"
+}

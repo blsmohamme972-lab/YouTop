@@ -1,0 +1,136 @@
+{
+ "id": "medcos-q0095",
+ "topic": "Pacemaker-mediated tachycardia",
+ "source": "MedCosmos · Q95",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. What causes pacemaker-mediated tachycardia?",
+   "text": "**Pacemaker-mediated tachycardia** is caused by?"
+  },
+  {
+   "type": "answer",
+   "say": "The answer is {reveal}B. {state}Sensing of retrograde atrial activation.",
+   "options": [
+    "Pacer-induced atrial fibrillation",
+    "Sensing retrograde atrial activation",
+    "Inappropriate ventricular sensing",
+    "Lead fracture"
+   ],
+   "correct": 1,
+   "statement": "**Retrograde atrial sensing.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "An endless loop",
+   "say": "{r}A dual chamber pacemaker paces the ventricle. That beat conducts backwards to the atrium, giving a retrograde P wave. {s}The pacemaker senses it as a new atrial beat, and paces the ventricle again, which conducts back again: an endless loop tachycardia. {f}It is prevented by lengthening the post-ventricular atrial refractory period, so the retrograde P wave falls while the atrial channel is not listening.",
+   "svg": "<svg viewBox=\"-200 30 1480 900\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><ellipse cx=\"500\" cy=\"900\" rx=\"300\" ry=\"26\" fill=\"#25282D\" opacity=\".16\" filter=\"url(#soft)\"/><g id=\"svc\"><path d=\"M330 40 L330 262\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#3F4D94\" stroke-width=\"82\"/><mask id=\"s3k1\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M330 40 L330 262\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"76\"/></mask><g mask=\"url(#s3k1)\"><path class=\"dk\" d=\"M330 40 L330 262\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#5B6EBA\" stroke-width=\"76\"/><path class=\"body\" d=\"M330 40 L330 262\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#7F92D6\" stroke-width=\"60.8\" transform=\"translate(-5.3 -6.1)\"/><path class=\"hi\" d=\"M330 40 L330 262\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#AEBBEC\" stroke-width=\"22.8\" transform=\"translate(-11.4 -12.9)\" opacity=\".85\"/></g></g><g id=\"pvs\"><path d=\"M960 300 L796 318 M960 404 L796 392\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"40\"/><mask id=\"s3k2\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M960 300 L796 318 M960 404 L796 392\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"34\"/></mask><g mask=\"url(#s3k2)\"><path class=\"dk\" d=\"M960 300 L796 318 M960 404 L796 392\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"34\"/><path class=\"body\" d=\"M960 300 L796 318 M960 404 L796 392\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"27.2\" transform=\"translate(-2.4 -2.7)\"/><path class=\"hi\" d=\"M960 300 L796 318 M960 404 L796 392\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"10.2\" transform=\"translate(-5.1 -5.8)\" opacity=\".85\"/></g></g><g id=\"body\"><path class=\"wall\" d=\"M300 196 C186 220 146 320 152 430 C160 610 330 790 520 884 C706 790 850 610 856 430 C862 318 820 214 704 196 C628 184 566 196 506 214 C442 196 372 184 300 196 Z\"/><mask id=\"s3k3\"><path d=\"M300 196 C186 220 146 320 152 430 C160 610 330 790 520 884 C706 790 850 610 856 430 C862 318 820 214 704 196 C628 184 566 196 506 214 C442 196 372 184 300 196 Z\" fill=\"#fff\"/><path d=\"M300 196 C186 220 146 320 152 430 C160 610 330 790 520 884 C706 790 850 610 856 430 C862 318 820 214 704 196 C628 184 566 196 506 214 C442 196 372 184 300 196 Z\" fill=\"#000\" transform=\"translate(-9 -11)\"/></mask><path class=\"shade\" d=\"M300 196 C186 220 146 320 152 430 C160 610 330 790 520 884 C706 790 850 610 856 430 C862 318 820 214 704 196 C628 184 566 196 506 214 C442 196 372 184 300 196 Z\" mask=\"url(#s3k3)\"/></g><path id=\"ra\" d=\"M206 300 C210 246 300 236 410 244 L490 254 L490 448 L214 448 C204 402 202 348 206 300 Z\" fill=\"#DDE2F4\" stroke=\"#A9574A\" stroke-width=\"2.5\"/><path id=\"la\" d=\"M510 254 L600 244 C706 236 790 250 798 306 C804 352 800 404 790 448 L510 448 Z\" fill=\"#F7DAD3\" stroke=\"#A9574A\" stroke-width=\"2.5\"/><path id=\"rv\" d=\"M204 496 L466 496 L482 806 C380 766 250 650 204 496 Z\" fill=\"#DDE2F4\" stroke=\"#A9574A\" stroke-width=\"2.5\"/><path id=\"lv\" d=\"M536 496 L786 496 C774 646 664 800 528 852 C518 724 524 600 536 496 Z\" fill=\"#F7DAD3\" stroke=\"#A9574A\" stroke-width=\"2.5\"/><g id=\"tv\"><path class=\"tissue\" style=\"stroke-width:2.5\" d=\"M214 470 C236 520 270 560 300 584 C290 548 270 508 262 470 Z\"/><path class=\"tissue\" style=\"stroke-width:2.5\" d=\"M466 470 C452 520 430 560 404 586 C410 548 420 508 418 470 Z\"/></g><g id=\"mv\"><path id=\"mva1\" class=\"tissue\" style=\"stroke-width:2.5\" d=\"M538 470 C548 520 566 556 596 584 C600 548 606 508 610 470 Z\"/><path id=\"mva2\" class=\"tissue\" style=\"stroke-width:2.5\" d=\"M610 470 C610 508 612 548 616 586 C652 560 660 520 664 470 Z\"/><path class=\"tissue\" style=\"stroke-width:2.5\" d=\"M786 470 C772 520 746 560 716 586 C722 548 734 508 734 470 Z\"/></g><g id=\"h-sv\"><path d=\"M484 258 C496 252 504 252 516 258 L516 300 C504 306 496 306 484 300 Z\" fill=\"#C9B6DA\"/><path d=\"M484 258 C496 252 504 252 516 258 M484 300 C496 306 504 306 516 300\" fill=\"none\" stroke=\"#8C3B30\" stroke-width=\"7\" stroke-linecap=\"round\"/></g><g id=\"h-sec\"><path d=\"M484 320 C496 314 504 314 516 320 L516 392 C504 398 496 398 484 392 Z\" fill=\"#C9B6DA\"/><path d=\"M484 320 C496 314 504 314 516 320 M484 392 C496 398 504 398 516 392\" fill=\"none\" stroke=\"#8C3B30\" stroke-width=\"7\" stroke-linecap=\"round\"/></g><g id=\"h-pri\"><path d=\"M484 408 C496 402 504 402 516 408 L516 448 C504 454 496 454 484 448 Z\" fill=\"#C9B6DA\"/><path d=\"M484 408 C496 402 504 402 516 408 M484 448 C496 454 504 454 516 448\" fill=\"none\" stroke=\"#8C3B30\" stroke-width=\"7\" stroke-linecap=\"round\"/></g><path id=\"h-vsd\" d=\"M462 530 L540 530 L540 586 L462 586 Z\" fill=\"#C9B6DA\"/><path id=\"f-lr\" d=\"M700 330 C620 340 560 356 500 356 C420 356 360 380 330 450 C310 520 320 600 360 680\" fill=\"none\" stroke=\"none\"/><path id=\"f-rl\" d=\"M300 330 C380 340 440 356 500 356 C580 356 640 370 680 400\" fill=\"none\" stroke=\"none\"/><path id=\"f-mr\" d=\"M650 720 C630 640 616 560 614 490 C612 430 640 380 690 330\" fill=\"none\" stroke=\"none\"/><path id=\"f-pri\" d=\"M700 390 C620 410 560 428 500 428 C430 428 380 440 340 470\" fill=\"none\" stroke=\"none\"/><g id=\"gen\"><rect x=\"-150\" y=\"110\" width=\"170\" height=\"110\" rx=\"34\" fill=\"#B9BEC6\" stroke=\"#565A61\" stroke-width=\"4\"/><rect x=\"-36\" y=\"130\" width=\"40\" height=\"26\" rx=\"6\" fill=\"#80858E\"/></g><g id=\"lv\"><path d=\"M20 150 C150 150 300 100 330 220 C350 320 340 520 380 700\" fill=\"none\" stroke=\"#565A61\" stroke-width=\"7\" stroke-linecap=\"round\"/><circle cx=\"380\" cy=\"700\" r=\"10\" fill=\"#2C2F34\"/></g><g id=\"la\"><path d=\"M20 170 C140 180 260 160 300 260 C310 300 320 330 340 350\" fill=\"none\" stroke=\"#565A61\" stroke-width=\"7\" stroke-linecap=\"round\"/><circle cx=\"340\" cy=\"350\" r=\"10\" fill=\"#2C2F34\"/></g>\n  <path id=\"ret\" d=\"M380 700 C420 600 470 500 420 400 C390 350 360 340 340 350\" fill=\"none\" stroke=\"none\"/>\n  <path id=\"loop\" d=\"M340 350 C300 260 120 170 20 160 C140 160 300 120 330 220 C350 320 340 520 380 700 C420 600 470 500 420 400 C390 350 360 340 340 350\" fill=\"none\" stroke=\"none\"/>\n  <g id=\"l-r\"><path class=\"lead\" d=\"M860 148 L420 420\"/><circle class=\"dot\" cx=\"420\" cy=\"420\" r=\"6\"/><text class=\"bad\" x=\"870\" y=\"160\" text-anchor=\"start\">a paced ventricular beat</text><text class=\"bad\" x=\"870\" y=\"196\" text-anchor=\"start\">conducts back to the</text><text class=\"bad\" x=\"870\" y=\"232\" text-anchor=\"start\">atrium: a retrograde P</text></g>\n  <g id=\"l-s\"><text class=\"bad\" x=\"870\" y=\"450\" text-anchor=\"start\">the pacer senses it as</text><text class=\"bad\" x=\"870\" y=\"486\" text-anchor=\"start\">a new atrial beat, and</text><text class=\"bad\" x=\"870\" y=\"522\" text-anchor=\"start\">paces again: an endless loop</text></g>\n  <g id=\"l-f\"><text class=\"good\" x=\"870\" y=\"680\" text-anchor=\"start\">fix: lengthen PVARP, so</text><text class=\"good\" x=\"870\" y=\"716\" text-anchor=\"start\">the atrial channel is not</text><text class=\"good\" x=\"870\" y=\"752\" text-anchor=\"start\">listening then</text></g>\n</svg>\n",
+   "hidden": [
+    "#h-sv",
+    "#h-sec",
+    "#h-pri",
+    "#h-vsd",
+    "#gen",
+    "#la",
+    "#lv",
+    "#l-r",
+    "#l-s",
+    "#l-f"
+   ],
+   "steps": [
+    {
+     "cue": "r",
+     "do": "show",
+     "target": "#gen",
+     "dur": 0.3
+    },
+    {
+     "do": "show",
+     "target": "#la",
+     "at": 0.2,
+     "dur": 0.5
+    },
+    {
+     "do": "show",
+     "target": "#lv",
+     "at": 0.3,
+     "dur": 0.5
+    },
+    {
+     "do": "flow",
+     "path": "#ret",
+     "at": 0.6,
+     "count": 3,
+     "dur": 1.2,
+     "color": "#2D6CB0",
+     "r": 9,
+     "note": "Retrograde VA conduction."
+    },
+    {
+     "do": "show",
+     "target": "#l-r",
+     "at": 0.6
+    },
+    {
+     "cue": "s",
+     "do": "flow",
+     "path": "#loop",
+     "count": 6,
+     "dur": 2.4,
+     "color": "#C0392B",
+     "r": 9,
+     "note": "Sensed, then paced again: endless loop."
+    },
+    {
+     "do": "show",
+     "target": "#l-s",
+     "at": 0.8
+    },
+    {
+     "cue": "f",
+     "do": "show",
+     "target": "#l-f",
+     "at": 0.2,
+     "note": "Prevention: a longer PVARP."
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{a}It is not atrial fibrillation started by the pacer. {c}Nor inappropriate ventricular sensing. {d}Nor a broken lead, which causes failure to pace or sense.",
+   "items": [
+    {
+     "cue": "a",
+     "option": "Pacer-induced AF",
+     "why": "**Not** the mechanism."
+    },
+    {
+     "cue": "c",
+     "option": "Ventricular oversensing",
+     "why": "**Not** the mechanism."
+    },
+    {
+     "cue": "d",
+     "option": "Lead fracture",
+     "why": "Causes **failure,** not tachycardia."
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}A retrograde P wave, taken for a real one. {answer}Sensing of retrograde atrial activation.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "PMT: **retrograde P** sensed"
+    }
+   ],
+   "answer": "B · **Retrograde sensing**"
+  }
+ ],
+ "look": "plate"
+}
