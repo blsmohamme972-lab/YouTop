@@ -1,0 +1,127 @@
+{
+ "id": "sesat-q0005",
+ "topic": "Is the resection enough?",
+ "source": "SESAT 13 · Q5",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. After a standard septal myectomy, with no mitral regurgitation, needle pressures in the ventricle and aorta show a residual gradient of ten under provocation. What is the best next step?",
+   "text": "Provoked gradient **10** after myectomy: next step?"
+  },
+  {
+   "type": "answer",
+   "say": "The answer is {reveal}A. {state}Give protamine and complete the operation.",
+   "options": [
+    "Protamine and finish",
+    "Volume, slow the rate, remeasure",
+    "Back on bypass, resect more",
+    "Back on bypass, replace the mitral"
+   ],
+   "correct": 0,
+   "statement": "**A.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Two needles, one gradient",
+   "say": "{v}With one needle in the left ventricle {a}and one in the ascending aorta, the two pressures are recorded together, under provocation. {g}Here the ventricular peak is only ten above the aortic: the outflow tract is open. {k}That is an excellent result. Give protamine and close.",
+   "svg": "<svg viewBox=\"60 140 1240 620\" xmlns=\"http://www.w3.org/2000/svg\">\n<g id=\"ax\"><path d=\"M120 200 L120 660 L900 660\" fill=\"none\" stroke=\"#8F8A80\" stroke-width=\"4\" stroke-linecap=\"round\"/><text class=\"s\" x=\"510.0\" y=\"704\" text-anchor=\"middle\">time</text><text class=\"s\" x=\"98\" y=\"430.0\" text-anchor=\"middle\" transform=\"rotate(-90 98 430.0)\">mmHg</text></g>\n  <path id=\"ao\" d=\"M140 520 C220 520 250 300 330 296 C410 296 460 420 520 440 C600 470 700 500 860 520\" fill=\"none\" stroke=\"#C0392B\" stroke-width=\"6\"/>\n  <path id=\"lv\" d=\"M140 620 C200 620 236 270 320 266 C400 266 450 560 500 620 L860 620\" fill=\"none\" stroke=\"#2D6CB0\" stroke-width=\"6\"/>\n  <path id=\"gap\" d=\"M320 266 L320 296\" stroke=\"#2C2F34\" stroke-width=\"5\"/>\n  <g id=\"b-10\"><rect x=\"360\" y=\"200\" width=\"320\" height=\"46\" rx=\"23\" fill=\"#2F7D5B\"/><text x=\"520.0\" y=\"232\" text-anchor=\"middle\" style=\"fill:#FBF9F4;font-size:26px;font-weight:600\">10 mmHg, provoked</text></g>\n  <g id=\"l-a\"><path class=\"lead\" d=\"M930 348 L520 440\"/><circle class=\"dot\" cx=\"520\" cy=\"440\" r=\"6\"/><text class=\"bad\" x=\"940\" y=\"360\" text-anchor=\"start\">needle in the aorta</text></g>\n  <g id=\"l-v\"><path class=\"lead\" d=\"M930 548 L480 590\"/><circle class=\"dot\" cx=\"480\" cy=\"590\" r=\"6\"/><text x=\"940\" y=\"560\" text-anchor=\"start\">needle in the ventricle</text></g>\n  <g id=\"l-ok\"><text class=\"good\" x=\"940\" y=\"240\" text-anchor=\"start\">a good result:</text><text class=\"good\" x=\"940\" y=\"276\" text-anchor=\"start\">protamine, and close</text></g>\n</svg>\n",
+   "hidden": [
+    "#ax",
+    "#lv",
+    "#ao",
+    "#gap",
+    "#b-10",
+    "#l-a",
+    "#l-v",
+    "#l-ok"
+   ],
+   "steps": [
+    {
+     "cue": "v",
+     "do": "show",
+     "target": "#ax",
+     "dur": 0.4
+    },
+    {
+     "do": "draw",
+     "target": "#lv",
+     "at": 0.3,
+     "dur": 1.4
+    },
+    {
+     "do": "show",
+     "target": "#l-v",
+     "at": 1.0
+    },
+    {
+     "cue": "a",
+     "do": "draw",
+     "target": "#ao",
+     "dur": 1.4
+    },
+    {
+     "do": "show",
+     "target": "#l-a",
+     "at": 1.0
+    },
+    {
+     "cue": "g",
+     "do": "show",
+     "target": "#gap",
+     "pop": true
+    },
+    {
+     "do": "show",
+     "target": "#b-10",
+     "at": 0.4,
+     "pop": true,
+     "note": "A gradient of 10, provoked."
+    },
+    {
+     "cue": "k",
+     "do": "show",
+     "target": "#l-ok",
+     "dur": 0.5,
+     "note": "Protamine, and close."
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{c}Going back on bypass to resect more risks a ventricular septal defect and heart block, for no gain. {d}With no regurgitation and no systolic anterior motion, the mitral valve is left alone. {b}And the provoked measurement has already been made.",
+   "items": [
+    {
+     "cue": "c",
+     "option": "Resect more",
+     "why": "Risks **VSD** and **heart block.**"
+    },
+    {
+     "cue": "d",
+     "option": "Replace the mitral",
+     "why": "**No** MR, no SAM."
+    },
+    {
+     "cue": "b",
+     "option": "Remeasure",
+     "why": "Already **provoked.**"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}A small provoked gradient and no regurgitation: finish. {answer}A.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Provoked gradient **10:** done"
+    }
+   ],
+   "answer": "A"
+  }
+ ],
+ "look": "plate"
+}

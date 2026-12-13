@@ -1,0 +1,256 @@
+{
+ "id": "sesat-q0004",
+ "topic": "A leaflet held down",
+ "source": "SESAT 13 · Q4",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. In severe ischaemic mitral regurgitation, what is the strongest echo predictor that the leak will return after ring annuloplasty?",
+   "text": "Ischaemic MR: predictor of **recurrence** after a ring?"
+  },
+  {
+   "type": "answer",
+   "say": "The answer is {reveal}C. {state}Dyskinesis of the basal inferior wall.",
+   "options": [
+    "Annulus diameter",
+    "Anterolateral dyskinesis",
+    "Basal inferior dyskinesis",
+    "Effective regurgitant orifice area"
+   ],
+   "correct": 2,
+   "statement": "**C.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "The wall pulls the valve",
+   "say": "{n}Normally the two mitral leaflets meet. {d}After an inferior infarction, the basal inferior wall bulges outwards in systole. {t}It drags the posteromedial papillary muscle with it, and the papillary muscle tethers the posterior leaflet, so the leaflets no longer meet. {r}A ring makes the annulus smaller, but it cannot undo this pull from below, so the leak returns.",
+   "svg": "<svg viewBox=\"100 40 1240 880\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs>\n  <path id=\"law\" class=\"wall\" d=\"M262 300 L262 164 C262 54 638 54 638 164 L638 300 Z\"/><path id=\"la\" class=\"cavity\" d=\"M300 300 L300 170 C300 96 600 96 600 170 L600 300 Z\"/>\n  <path id=\"lw\" class=\"muscle\" d=\"M250 300 C250 560 350 780 450 824 C550 780 650 560 650 300 Z\"/><path id=\"lc\" class=\"cavity\" d=\"M300 300 C300 520 380 720 450 762 C520 720 600 520 600 300 Z\"/>\n  <g id=\"pa\"><path class=\"muscle-dark\" d=\"M346 690 L360 596 L386 600 L392 706 Z\"/></g><g id=\"pp\"><path class=\"muscle-dark\" d=\"M554 690 L540 596 L514 600 L508 706 Z\"/></g>\n  <path id=\"ca\" class=\"chord\" d=\"M454 332 L372 600\"/><path id=\"cp\" class=\"chord\" d=\"M446 332 L528 600\"/>\n  <path id=\"ant\" class=\"leaflet\" d=\"M300 300 L454 332\"/><path id=\"post\" class=\"leaflet\" d=\"M600 300 L446 332\"/>\n\n  <path id=\"ring\" d=\"M296 300 L604 300\" stroke=\"#8F8A80\" stroke-width=\"16\" stroke-linecap=\"round\"/>\n  <path id=\"jet\" d=\"M488 360 C478 290 470 220 462 150\" fill=\"none\" stroke=\"#7F92D6\" stroke-width=\"18\" stroke-linecap=\"round\" opacity=\".8\"/>\n  <g id=\"l-d\"><path class=\"lead\" d=\"M850 508 L700 520\"/><circle class=\"dot\" cx=\"700\" cy=\"520\" r=\"6\"/><text class=\"bad\" x=\"860\" y=\"520\" text-anchor=\"start\">basal inferior wall</text><text class=\"bad\" x=\"860\" y=\"556\" text-anchor=\"start\">bulges out (dyskinesis)</text></g>\n  <g id=\"l-t\"><path class=\"lead\" d=\"M850 688 L600 650\"/><circle class=\"dot\" cx=\"600\" cy=\"650\" r=\"6\"/><text class=\"bad\" x=\"860\" y=\"700\" text-anchor=\"start\">the papillary muscle pulls</text><text class=\"bad\" x=\"860\" y=\"736\" text-anchor=\"start\">the posterior leaflet down</text></g>\n  <g id=\"l-r\"><path class=\"lead\" d=\"M850 248 L604 300\"/><circle class=\"dot\" cx=\"604\" cy=\"300\" r=\"6\"/><text x=\"860\" y=\"260\" text-anchor=\"start\">a ring shrinks the annulus,</text><text x=\"860\" y=\"296\" text-anchor=\"start\">but the pull remains</text></g>\n</svg>\n",
+   "hidden": [
+    "#ring",
+    "#jet",
+    "#l-d",
+    "#l-t",
+    "#l-r"
+   ],
+   "steps": [
+    {
+     "cue": "n",
+     "do": "pulse",
+     "target": "#ant",
+     "times": 1,
+     "scale": 1.02
+    },
+    {
+     "cue": "d",
+     "do": "to",
+     "target": "#lw",
+     "dur": 1.8,
+     "ease": "power2.inOut",
+     "note": "Basal inferior dyskinesis.",
+     "to": {
+      "attr": {
+       "d": "M250 300 C250 560 350 780 450 824 C580 790 780 540 650 300 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#lc",
+     "dur": 1.8,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M300 300 C300 520 380 720 450 762 C550 730 720 500 600 300 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#la",
+     "dur": 1.8,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M300 300 L300 170 C300 96 600 96 600 170 L600 300 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#law",
+     "dur": 1.8,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M262 300 L262 164 C262 54 638 54 638 164 L638 300 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#ant",
+     "dur": 1.8,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M300 300 L454 332"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#post",
+     "dur": 1.8,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M600 300 L520 372"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#ca",
+     "dur": 1.8,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M454 332 L372 600"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#cp",
+     "dur": 1.8,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M520 372 L596 628"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#pa",
+     "dur": 1.8,
+     "ease": "power2.inOut",
+     "to": {
+      "x": 0,
+      "y": 0
+     }
+    },
+    {
+     "do": "to",
+     "target": "#pp",
+     "dur": 1.8,
+     "ease": "power2.inOut",
+     "to": {
+      "x": 60,
+      "y": 30
+     }
+    },
+    {
+     "cue": "d",
+     "do": "show",
+     "target": "#l-d",
+     "at": 1.0
+    },
+    {
+     "cue": "t",
+     "do": "pulse",
+     "target": "#pp",
+     "times": 2,
+     "scale": 1.08,
+     "note": "The posterior leaflet is tethered."
+    },
+    {
+     "do": "show",
+     "target": "#l-t",
+     "at": 0.4
+    },
+    {
+     "do": "show",
+     "target": "#jet",
+     "at": 0.8,
+     "dur": 0.6
+    },
+    {
+     "cue": "r",
+     "do": "show",
+     "target": "#ring",
+     "dur": 0.6,
+     "note": "A ring cannot undo the pull."
+    },
+    {
+     "do": "show",
+     "target": "#l-r",
+     "at": 0.4
+    },
+    {
+     "do": "pulse",
+     "target": "#jet",
+     "at": 1.0,
+     "times": 2,
+     "scale": 1.05
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "say": "{c}Ischaemic regurgitation is Carpentier type three b: restricted leaflet motion in systole. {s}With marked tethering and basal inferior dyskinesis, chordal-sparing replacement is favoured over repair.",
+   "title": "Repair or replace",
+   "items": [
+    {
+     "cue": "c",
+     "text": "Carpentier IIIb",
+     "sub": "restricted in systole",
+     "tone": "neutral"
+    },
+    {
+     "cue": "s",
+     "text": "Marked tethering",
+     "sub": "chordal-sparing replacement",
+     "tone": "good"
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{a}Annular diameter {e}and the regurgitant orifice area predict recurrence less well. {b}And the anterolateral wall does not pull on the posterior leaflet.",
+   "items": [
+    {
+     "cue": "a",
+     "option": "Annulus diameter",
+     "why": "A **weaker** predictor."
+    },
+    {
+     "cue": "e",
+     "option": "Orifice area",
+     "why": "A **weaker** predictor."
+    },
+    {
+     "cue": "b",
+     "option": "Anterolateral wall",
+     "why": "Does **not** tether the posterior leaflet."
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}The basal inferior wall pulls, and a ring cannot stop it. {answer}C.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "**Basal inferior** dyskinesis: ring fails"
+    }
+   ],
+   "answer": "C"
+  }
+ ],
+ "look": "plate"
+}
