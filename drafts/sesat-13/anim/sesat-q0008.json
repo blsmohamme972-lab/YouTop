@@ -1,0 +1,127 @@
+{
+ "id": "sesat-q0008",
+ "topic": "When to operate after STEMI",
+ "source": "SESAT 13 · Q8",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. A fifty-seven-year-old diabetic has an ST-elevation infarction. Catheterization at twelve hours shows three-vessel disease. He is now pain free, with an ejection fraction of thirty-five percent. What is the best next step?",
+   "text": "Stable after **STEMI,** 3-vessel disease: next step?"
+  },
+  {
+   "type": "answer",
+   "say": "The answer is {reveal}B. {state}Bypass more than seventy-two hours after the pain began.",
+   "options": [
+    "6 weeks of medicine, then CABG",
+    "CABG after 72 hours",
+    "Immediate PCI of the culprit",
+    "Urgent CABG with a balloon pump"
+   ],
+   "correct": 1,
+   "statement": "**B.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Let the infarct settle",
+   "say": "{e}Operating in the first days of a transmural infarction carries a clearly higher mortality. {l}So a stable, pain-free patient waits, and the operation is done more than seventy-two hours after the pain began. {s}He is diabetic, with three-vessel disease and a reduced ejection fraction: that favours bypass over stenting.",
+   "svg": "<svg viewBox=\"60 140 1300 640\" xmlns=\"http://www.w3.org/2000/svg\">\n<g id=\"ax\"><path d=\"M140 200 L140 640 L900 640\" fill=\"none\" stroke=\"#8F8A80\" stroke-width=\"4\" stroke-linecap=\"round\"/><text class=\"s\" x=\"520.0\" y=\"684\" text-anchor=\"middle\">time after onset of pain</text><text class=\"s\" x=\"118\" y=\"420.0\" text-anchor=\"middle\" transform=\"rotate(-90 118 420.0)\">operative mortality</text></g>\n  <path id=\"cv\" d=\"M160 240 C220 260 300 330 380 420 C460 500 560 560 880 590\" fill=\"none\" stroke=\"#C0392B\" stroke-width=\"7\"/>\n  <g id=\"m12\"><path d=\"M210 640 L210 230\" stroke=\"#8F8A80\" stroke-width=\"4\" stroke-dasharray=\"8 8\"/><text class=\"s\" x=\"210\" y=\"216\" text-anchor=\"middle\">12 h: cath</text></g>\n  <g id=\"m72\"><path d=\"M480 640 L480 230\" stroke=\"#2F7D5B\" stroke-width=\"5\" stroke-dasharray=\"8 8\"/><text class=\"good\" x=\"480\" y=\"216\" text-anchor=\"middle\">72 h</text></g>\n  <rect id=\"zone\" x=\"480\" y=\"230\" width=\"420\" height=\"410\" fill=\"#2F7D5B\" fill-opacity=\".08\"/>\n  <g id=\"l-e\"><path class=\"lead\" d=\"M950 288 L260 300\"/><circle class=\"dot\" cx=\"260\" cy=\"300\" r=\"6\"/><text class=\"bad\" x=\"960\" y=\"300\" text-anchor=\"start\">the first days of a</text><text class=\"bad\" x=\"960\" y=\"336\" text-anchor=\"start\">transmural infarction:</text><text class=\"bad\" x=\"960\" y=\"372\" text-anchor=\"start\">higher mortality</text></g>\n  <g id=\"l-l\"><path class=\"lead\" d=\"M950 508 L640 560\"/><circle class=\"dot\" cx=\"640\" cy=\"560\" r=\"6\"/><text class=\"good\" x=\"960\" y=\"520\" text-anchor=\"start\">stable, pain free:</text><text class=\"good\" x=\"960\" y=\"556\" text-anchor=\"start\">CABG after 72 hours</text></g>\n</svg>\n",
+   "hidden": [
+    "#ax",
+    "#cv",
+    "#m12",
+    "#m72",
+    "#zone",
+    "#l-e",
+    "#l-l"
+   ],
+   "steps": [
+    {
+     "cue": "e",
+     "do": "show",
+     "target": "#ax",
+     "dur": 0.3
+    },
+    {
+     "do": "draw",
+     "target": "#cv",
+     "at": 0.2,
+     "dur": 2.0
+    },
+    {
+     "do": "show",
+     "target": "#m12",
+     "at": 0.6,
+     "dur": 0.4
+    },
+    {
+     "do": "show",
+     "target": "#l-e",
+     "at": 1.2
+    },
+    {
+     "cue": "l",
+     "do": "show",
+     "target": "#m72",
+     "dur": 0.5,
+     "note": "Wait for 72 hours."
+    },
+    {
+     "do": "show",
+     "target": "#zone",
+     "at": 0.3,
+     "dur": 0.6
+    },
+    {
+     "do": "show",
+     "target": "#l-l",
+     "at": 0.6
+    },
+    {
+     "cue": "s",
+     "do": "pulse",
+     "target": "#zone",
+     "times": 1,
+     "scale": 1.0,
+     "note": "Diabetes, 3 vessels: surgery."
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{d}An urgent operation with a balloon pump is for ongoing ischaemia, shock or a mechanical complication: he has none. {a}Six weeks of waiting only adds the risk of a new event. {c}And stenting one culprit vessel undertreats diabetic three-vessel disease.",
+   "items": [
+    {
+     "cue": "d",
+     "option": "Urgent CABG with IABP",
+     "why": "No **ischaemia,** shock or rupture."
+    },
+    {
+     "cue": "a",
+     "option": "Wait 6 weeks",
+     "why": "Adds **risk.**"
+    },
+    {
+     "cue": "c",
+     "option": "PCI of the culprit",
+     "why": "**Undertreats** 3 vessels."
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Stable after STEMI: operate after seventy-two hours. {answer}B.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Stable STEMI: CABG **after 72 h**"
+    }
+   ],
+   "answer": "B"
+  }
+ ],
+ "look": "plate"
+}

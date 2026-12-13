@@ -1,0 +1,136 @@
+{
+ "id": "sesat-q0002",
+ "topic": "Going home after bypass",
+ "source": "SESAT 13 · Q2",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. A sixty-eight-year-old has recovered well after bypass for stable angina. The ejection fraction is preserved, and the chest film shows small pleural effusions. What is the best discharge regimen?",
+   "text": "Discharge **medicines** after CABG?"
+  },
+  {
+   "type": "answer",
+   "say": "The answer is {reveal}B. {state}Aspirin, a beta-blocker, a statin and a diuretic.",
+   "options": [
+    "Aspirin, beta-blocker, ACE inhibitor, statin",
+    "Aspirin, beta-blocker, statin, diuretic",
+    "Aspirin, clopidogrel, ACE inhibitor, diuretic",
+    "Aspirin, statin, ACE inhibitor, diuretic"
+   ],
+   "correct": 1,
+   "statement": "**B.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Four medicines, four reasons",
+   "say": "{a}Aspirin keeps the grafts open. {s}A statin slows disease in grafts and native arteries. {b}A beta-blocker protects the heart, and lowers atrial fibrillation after surgery. {d}And the small pleural effusions, with the fluid gained on bypass, call for a short course of diuretic.",
+   "svg": "<svg viewBox=\"120 150 1240 720\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><g id=\"lr\"><defs><radialGradient id=\"s3k1\" cx=\"0.3\" cy=\"0.25\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#F6DAD3\"/><stop offset=\".5\" stop-color=\"#E9BDB4\"/><stop offset=\"1\" stop-color=\"#D29C92\"/></radialGradient></defs><path class=\"body\" d=\"M446 262 C392 206 304 232 254 332 C204 440 172 600 182 716 C232 760 384 742 434 702 C446 600 450 420 446 262 Z\" fill=\"url(#s3k1)\" stroke=\"#A8726A\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/></g><g id=\"ll\"><defs><radialGradient id=\"s3k2\" cx=\"0.3\" cy=\"0.25\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#F6DAD3\"/><stop offset=\".5\" stop-color=\"#E9BDB4\"/><stop offset=\"1\" stop-color=\"#D29C92\"/></radialGradient></defs><path class=\"body\" d=\"M554 262 C608 206 696 232 746 332 C796 440 828 600 818 716 C770 758 664 750 604 706 C574 650 600 566 574 486 C560 424 552 330 554 262 Z\" fill=\"url(#s3k2)\" stroke=\"#A8726A\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/></g>\n  <path id=\"ef\" d=\"M186 650 C240 640 330 650 432 640 L434 702 C384 742 232 760 182 716 Z M604 650 C680 640 760 640 820 650 L818 716 C770 758 664 750 604 706 Z\" fill=\"#7F92D6\" fill-opacity=\".75\"/>\n  <g id=\"b-a\"><rect x=\"900\" y=\"220\" width=\"260\" height=\"46\" rx=\"23\" fill=\"#2F7D5B\"/><text x=\"1030.0\" y=\"252\" text-anchor=\"middle\" style=\"fill:#FBF9F4;font-size:26px;font-weight:600\">aspirin</text></g>\n  <g id=\"b-s\"><rect x=\"900\" y=\"300\" width=\"260\" height=\"46\" rx=\"23\" fill=\"#2F7D5B\"/><text x=\"1030.0\" y=\"332\" text-anchor=\"middle\" style=\"fill:#FBF9F4;font-size:26px;font-weight:600\">statin</text></g>\n  <g id=\"b-b\"><rect x=\"900\" y=\"380\" width=\"260\" height=\"46\" rx=\"23\" fill=\"#2F7D5B\"/><text x=\"1030.0\" y=\"412\" text-anchor=\"middle\" style=\"fill:#FBF9F4;font-size:26px;font-weight:600\">beta-blocker</text></g>\n  <g id=\"b-d\"><rect x=\"900\" y=\"460\" width=\"260\" height=\"46\" rx=\"23\" fill=\"#2D6CB0\"/><text x=\"1030.0\" y=\"492\" text-anchor=\"middle\" style=\"fill:#FBF9F4;font-size:26px;font-weight:600\">diuretic</text></g>\n  <g id=\"l-e\"><path class=\"lead\" d=\"M890 608 L300 690\"/><circle class=\"dot\" cx=\"300\" cy=\"690\" r=\"6\"/><text x=\"900\" y=\"620\" text-anchor=\"start\">small pleural effusions:</text><text x=\"900\" y=\"656\" text-anchor=\"start\">a short diuretic course</text></g>\n</svg>\n",
+   "hidden": [
+    "#lr",
+    "#ll",
+    "#ef",
+    "#b-a",
+    "#b-s",
+    "#b-b",
+    "#b-d",
+    "#l-e"
+   ],
+   "steps": [
+    {
+     "cue": "a",
+     "do": "show",
+     "target": "#lr",
+     "dur": 0.4
+    },
+    {
+     "do": "show",
+     "target": "#ll",
+     "at": 0.1,
+     "dur": 0.4
+    },
+    {
+     "do": "show",
+     "target": "#ef",
+     "at": 0.3,
+     "dur": 0.5
+    },
+    {
+     "do": "show",
+     "target": "#b-a",
+     "at": 0.6,
+     "pop": true,
+     "note": "Aspirin: graft patency."
+    },
+    {
+     "cue": "s",
+     "do": "show",
+     "target": "#b-s",
+     "pop": true,
+     "note": "Statin."
+    },
+    {
+     "cue": "b",
+     "do": "show",
+     "target": "#b-b",
+     "pop": true,
+     "note": "Beta-blocker."
+    },
+    {
+     "cue": "d",
+     "do": "show",
+     "target": "#b-d",
+     "pop": true
+    },
+    {
+     "do": "show",
+     "target": "#l-e",
+     "at": 0.3
+    },
+    {
+     "do": "to",
+     "target": "#ef",
+     "at": 0.8,
+     "dur": 1.6,
+     "note": "Diuretic for the effusions.",
+     "to": {
+      "attr": {
+       "fill-opacity": 0.12
+      }
+     }
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{c}An ACE inhibitor is not routine when the ejection fraction is normal and there is no hypertension, diabetes or kidney disease. {p}Clopidogrel follows an acute coronary syndrome, not elective bypass for stable angina.",
+   "items": [
+    {
+     "cue": "c",
+     "option": "ACE inhibitor",
+     "why": "**Not routine** with a normal EF."
+    },
+    {
+     "cue": "p",
+     "option": "Clopidogrel",
+     "why": "For **ACS,** not elective CABG."
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Aspirin, statin, beta-blocker, and a diuretic for the fluid. {answer}B.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "After CABG: **ASA, statin, BB** (+ diuretic)"
+    }
+   ],
+   "answer": "B"
+  }
+ ],
+ "look": "plate"
+}

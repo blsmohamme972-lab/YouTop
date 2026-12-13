@@ -1,0 +1,155 @@
+{
+ "id": "sesat-q0019",
+ "topic": "A torn papillary muscle",
+ "source": "SESAT 13 · Q19",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. A sixty-year-old diabetic has acute pulmonary oedema from severe mitral regurgitation due to a ruptured papillary muscle. The right coronary is occluded and the LAD severely narrowed. What is best?",
+   "text": "**Papillary muscle rupture** + 2-vessel CAD?"
+  },
+  {
+   "type": "answer",
+   "say": "The answer is {reveal}A. {state}Chordal-sparing mitral valve replacement and bypass grafting.",
+   "options": [
+    "Chordal-sparing MVR and CABG",
+    "Neochords and undersized ring",
+    "Stent the right coronary",
+    "Percutaneous repair and IABP"
+   ],
+   "correct": 0,
+   "statement": "**A.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Replace, spare, and graft",
+   "say": "{r}The papillary muscle has torn, in infarcted muscle. Its chords no longer hold the leaflet, which flails into the atrium. {v}Repair in dead tissue is unreliable, so the valve is replaced, keeping the remaining chordae to preserve the ventricle. {c}And grafts to the LAD and the right coronary, at the same operation, improve survival.",
+   "svg": "<svg viewBox=\"100 40 1300 880\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs>\n  <path id=\"law\" class=\"wall\" d=\"M262 300 L262 164 C262 54 638 54 638 164 L638 300 Z\"/><path id=\"la\" class=\"cavity\" d=\"M300 300 L300 170 C300 96 600 96 600 170 L600 300 Z\"/>\n  <path id=\"lw\" class=\"muscle\" d=\"M250 300 C250 560 350 780 450 824 C550 780 650 560 650 300 Z\"/><path id=\"lc\" class=\"cavity\" d=\"M300 300 C300 520 380 720 450 762 C520 720 600 520 600 300 Z\"/>\n  <g id=\"pa\"><path class=\"muscle-dark\" d=\"M346 690 L360 596 L386 600 L392 706 Z\"/></g><g id=\"pp\"><path class=\"muscle-dark\" d=\"M554 690 L540 596 L514 600 L508 706 Z\"/></g>\n  <path id=\"ca\" class=\"chord\" d=\"M454 332 L372 600\"/><path id=\"cp\" class=\"chord\" d=\"M446 332 L528 600\"/>\n  <path id=\"ant\" class=\"leaflet\" d=\"M300 300 L454 332\"/><path id=\"post\" class=\"leaflet\" d=\"M600 300 L446 332\"/>\n\n  <path id=\"jet\" d=\"M470 320 C420 260 370 200 320 150\" fill=\"none\" stroke=\"#7F92D6\" stroke-width=\"20\" stroke-linecap=\"round\" opacity=\".8\"/>\n  <g id=\"bio\"><path d=\"M300 300 L330 400 L570 400 L600 300 Z\" fill=\"#F3DDC8\" stroke=\"#B08A64\" stroke-width=\"6\"/><path d=\"M330 400 L350 440 M450 400 L450 446 M570 400 L550 440\" stroke=\"#8C6A48\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M296 300 L604 300\" stroke=\"#8F8A80\" stroke-width=\"16\" stroke-linecap=\"round\"/></g>\n  <g id=\"cabg\"><rect x=\"900\" y=\"640\" width=\"440\" height=\"46\" rx=\"23\" fill=\"#2F7D5B\"/><text x=\"1120.0\" y=\"672\" text-anchor=\"middle\" style=\"fill:#FBF9F4;font-size:26px;font-weight:600\">CABG: LAD and right coronary</text></g>\n  <g id=\"l-r\"><path class=\"lead\" d=\"M890 248 L520 420\"/><circle class=\"dot\" cx=\"520\" cy=\"420\" r=\"6\"/><text class=\"bad\" x=\"900\" y=\"260\" text-anchor=\"start\">a papillary muscle torn</text><text class=\"bad\" x=\"900\" y=\"296\" text-anchor=\"start\">in infarcted muscle:</text><text class=\"bad\" x=\"900\" y=\"332\" text-anchor=\"start\">the leaflet flails</text></g>\n  <g id=\"l-v\"><path class=\"lead\" d=\"M890 468 L580 380\"/><circle class=\"dot\" cx=\"580\" cy=\"380\" r=\"6\"/><text class=\"good\" x=\"900\" y=\"480\" text-anchor=\"start\">chordal-sparing</text><text class=\"good\" x=\"900\" y=\"516\" text-anchor=\"start\">replacement</text></g>\n</svg>\n",
+   "hidden": [
+    "#jet",
+    "#bio",
+    "#cabg",
+    "#l-r",
+    "#l-v"
+   ],
+   "steps": [
+    {
+     "cue": "r",
+     "do": "to",
+     "target": "#pp",
+     "dur": 1.2,
+     "to": {
+      "y": -120,
+      "x": -30
+     }
+    },
+    {
+     "do": "to",
+     "target": "#post",
+     "dur": 1.2,
+     "to": {
+      "attr": {
+       "d": "M600 300 C570 200 520 170 486 186"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#cp",
+     "dur": 1.2,
+     "to": {
+      "attr": {
+       "d": "M486 186 L520 470"
+      }
+     }
+    },
+    {
+     "do": "show",
+     "target": "#jet",
+     "at": 1.0,
+     "dur": 0.6,
+     "note": "Flail leaflet: acute MR."
+    },
+    {
+     "do": "show",
+     "target": "#l-r",
+     "at": 0.6
+    },
+    {
+     "cue": "v",
+     "do": "hide",
+     "target": "#jet",
+     "dur": 0.4
+    },
+    {
+     "do": "hide",
+     "target": "#post",
+     "at": 0.2,
+     "dur": 0.3
+    },
+    {
+     "do": "hide",
+     "target": "#ant",
+     "at": 0.2,
+     "dur": 0.3
+    },
+    {
+     "do": "show",
+     "target": "#bio",
+     "at": 0.5,
+     "dur": 0.8,
+     "note": "Chordal-sparing replacement."
+    },
+    {
+     "do": "show",
+     "target": "#l-v",
+     "at": 0.6
+    },
+    {
+     "cue": "c",
+     "do": "show",
+     "target": "#cabg",
+     "pop": true,
+     "note": "With CABG."
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{b}Neochords and a ring in infarcted tissue are unreliable. {c}A stent alone, {d}or a percutaneous repair with a balloon pump, does not fix the torn support of the valve.",
+   "items": [
+    {
+     "cue": "b",
+     "option": "Neochords and ring",
+     "why": "**Unreliable** in dead muscle."
+    },
+    {
+     "cue": "c",
+     "option": "Stent the RCA",
+     "why": "Valve **untreated.**"
+    },
+    {
+     "cue": "d",
+     "option": "Percutaneous repair, IABP",
+     "why": "Torn support **not fixed.**"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Papillary rupture: chordal-sparing replacement with grafts. {answer}A.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Papillary rupture: **MVR + CABG**"
+    }
+   ],
+   "answer": "A"
+  }
+ ],
+ "look": "plate"
+}

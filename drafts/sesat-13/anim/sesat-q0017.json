@@ -1,0 +1,154 @@
+{
+ "id": "sesat-q0017",
+ "topic": "Operate before symptoms",
+ "source": "SESAT 13 · Q17",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. A healthy forty-five-year-old has severe mitral regurgitation from posterior leaflet prolapse, without symptoms. Her ejection fraction is forty-five percent, and the end-systolic diameter forty-five millimetres. What is the best next step?",
+   "text": "Asymptomatic severe MR, **EF 45%, LVESD 45 mm?**"
+  },
+  {
+   "type": "answer",
+   "say": "The answer is {reveal}C. {state}Proceed with mitral valve surgery.",
+   "options": [
+    "Medicines, echo in 6 months",
+    "Surgery when symptomatic",
+    "Mitral valve surgery now",
+    "Transcatheter repair"
+   ],
+   "correct": 2,
+   "statement": "**C.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "The ventricle is already failing",
+   "say": "{p}The posterior leaflet prolapses into the atrium, and the valve leaks badly. {e}An ejection fraction of sixty percent or less {s}or an end-systolic diameter of forty millimetres or more shows the ventricle is already failing. Either one is a class one indication to operate, with or without symptoms. {r}A posterior prolapse in a healthy woman is almost always repairable.",
+   "svg": "<svg viewBox=\"100 40 1300 880\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs>\n  <path id=\"law\" class=\"wall\" d=\"M262 300 L262 164 C262 54 638 54 638 164 L638 300 Z\"/><path id=\"la\" class=\"cavity\" d=\"M300 300 L300 170 C300 96 600 96 600 170 L600 300 Z\"/>\n  <path id=\"lw\" class=\"muscle\" d=\"M250 300 C250 560 350 780 450 824 C550 780 650 560 650 300 Z\"/><path id=\"lc\" class=\"cavity\" d=\"M300 300 C300 520 380 720 450 762 C520 720 600 520 600 300 Z\"/>\n  <g id=\"pa\"><path class=\"muscle-dark\" d=\"M346 690 L360 596 L386 600 L392 706 Z\"/></g><g id=\"pp\"><path class=\"muscle-dark\" d=\"M554 690 L540 596 L514 600 L508 706 Z\"/></g>\n  <path id=\"ca\" class=\"chord\" d=\"M454 332 L372 600\"/><path id=\"cp\" class=\"chord\" d=\"M446 332 L528 600\"/>\n  <path id=\"ant\" class=\"leaflet\" d=\"M300 300 L454 332\"/><path id=\"post\" class=\"leaflet\" d=\"M600 300 L446 332\"/>\n\n  <path id=\"jet\" d=\"M470 320 C430 260 380 200 330 150\" fill=\"none\" stroke=\"#7F92D6\" stroke-width=\"18\" stroke-linecap=\"round\" opacity=\".8\"/>\n  <g id=\"g1\"><rect x=\"900\" y=\"260\" width=\"90\" height=\"360\" rx=\"10\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"3\"/><rect id=\"eff\" x=\"906\" y=\"405\" width=\"78\" height=\"209\" rx=\"6\" fill=\"#2D6CB0\"/><text class=\"s\" x=\"945.0\" y=\"654\" text-anchor=\"middle\">EF</text><path d=\"M890 405 L1000 405\" stroke=\"#2C2F34\" stroke-width=\"4\" stroke-dasharray=\"8 6\"/><text class=\"s\" x=\"1010\" y=\"411\">60%</text></g>\n  <g id=\"g2\"><rect x=\"1140\" y=\"260\" width=\"90\" height=\"360\" rx=\"10\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"3\"/><rect id=\"esf\" x=\"1146\" y=\"440\" width=\"78\" height=\"174\" rx=\"6\" fill=\"#C0392B\"/><text class=\"s\" x=\"1185.0\" y=\"654\" text-anchor=\"middle\">LVESD</text><path d=\"M1130 440 L1240 440\" stroke=\"#2C2F34\" stroke-width=\"4\" stroke-dasharray=\"8 6\"/><text class=\"s\" x=\"1250\" y=\"446\">40</text></g>\n  <g id=\"l-p\"><path class=\"lead\" d=\"M630 128 L500 250\"/><circle class=\"dot\" cx=\"500\" cy=\"250\" r=\"6\"/><text class=\"bad\" x=\"640\" y=\"140\" text-anchor=\"start\">posterior leaflet</text><text class=\"bad\" x=\"640\" y=\"176\" text-anchor=\"start\">prolapse: severe MR</text></g>\n</svg>\n",
+   "hidden": [
+    "#jet",
+    "#g1",
+    "#g2",
+    "#l-p"
+   ],
+   "steps": [
+    {
+     "cue": "p",
+     "do": "to",
+     "target": "#post",
+     "dur": 1.2,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M600 300 C570 230 510 220 470 262"
+      }
+     }
+    },
+    {
+     "do": "show",
+     "target": "#jet",
+     "at": 1.0,
+     "dur": 0.6,
+     "note": "Prolapse: severe MR."
+    },
+    {
+     "do": "show",
+     "target": "#l-p",
+     "at": 0.6
+    },
+    {
+     "cue": "e",
+     "do": "show",
+     "target": "#g1",
+     "dur": 0.4
+    },
+    {
+     "do": "to",
+     "target": "#eff",
+     "at": 0.4,
+     "dur": 1.2,
+     "note": "EF 45%: below 60.",
+     "to": {
+      "attr": {
+       "y": 457,
+       "height": 157
+      }
+     }
+    },
+    {
+     "cue": "s",
+     "do": "show",
+     "target": "#g2",
+     "dur": 0.4
+    },
+    {
+     "do": "to",
+     "target": "#esf",
+     "at": 0.4,
+     "dur": 1.2,
+     "note": "LVESD 45 mm: above 40.",
+     "to": {
+      "attr": {
+       "y": 419,
+       "height": 195
+      }
+     }
+    },
+    {
+     "cue": "r",
+     "do": "to",
+     "target": "#post",
+     "dur": 1.2,
+     "to": {
+      "attr": {
+       "d": "M600 300 L446 332"
+      }
+     }
+    },
+    {
+     "do": "hide",
+     "target": "#jet",
+     "at": 0.6,
+     "dur": 0.6
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{a}Another echo in six months, {b}or waiting for symptoms, lets the ventricle decline, sometimes for good. {d}Transcatheter repair is for patients at high surgical risk, not for a healthy woman.",
+   "items": [
+    {
+     "cue": "a",
+     "option": "Echo in 6 months",
+     "why": "The ventricle **declines.**"
+    },
+    {
+     "cue": "b",
+     "option": "Wait for symptoms",
+     "why": "May be **too late.**"
+    },
+    {
+     "cue": "d",
+     "option": "Transcatheter repair",
+     "why": "For **high-risk** patients."
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}EF sixty or less, or end-systolic diameter forty or more: operate, symptoms or not. {answer}C.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Severe MR: **EF ≤60%** or **LVESD ≥40 mm** = surgery"
+    }
+   ],
+   "answer": "C"
+  }
+ ],
+ "look": "plate"
+}

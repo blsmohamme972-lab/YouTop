@@ -121,8 +121,8 @@ film at a time (the economy rule stands), the plate look and the volume drawing 
   344, 346, 353, 359, 362, 365, 368, 374, 379-382, 392 (72 films).
 - **Shahzad is complete (2026-12-13): all 116 of its cardiac lessons have an Animation.** Shared drawings added for it:
   `anim/src/spasm.py` (coronary spasm, an ST-elevation trace) and `anim/src/opcab.py` (on-pump / off-pump heart).
-- **Next: the other books.** MedCosmos started 2026-12-13; published: `medcos-q0001`-0156 (all 151, complete; there is no q0111). To fix later: medcos-q0056 and medcos-q0079 explanations repeat one sentence ("The book prints option C..."); `anim/src/h4.py` is a four-chamber heart with septal holes and shunt paths. Then SESAT 13 195,
-  SESATS 12 68 cardiac lessons. Sources: `anim/src/l/medcos/<n>.py`. The kit now writes for any book: sources in `anim/src/l/<key>/<n>.py`,
+- **Next: the other books.** MedCosmos started 2026-12-13; published: `medcos-q0001`-0156 (all 151, complete; there is no q0111). To fix later: medcos-q0056 and medcos-q0079 explanations repeat one sentence ("The book prints option C..."); `anim/src/h4.py` is a four-chamber heart with septal holes and shunt paths. SESAT 13 started 2026-12-13; published: `sesat-q0001`-0016 (16 of 195; films 17-24 are written in `l/sesat/` but NOT published: re-run each, look at its sheet (flaps in 20, 21, 23 were being darkened, labels moved in 21 and 23), then attach and publish; sources `anim/src/l/sesat/`; helpers `apot.py` = an action potential, `aorta.py` = a plain thoracic aorta).
+  Then SESATS 12, 68 cardiac lessons. Sources: `anim/src/l/medcos/<n>.py`. The kit now writes for any book: sources in `anim/src/l/<key>/<n>.py`,
   run with `run.py <key>:<n>` and read with `show.py <key>:<n>` (keys in `sb.BOOKS`: jh, shahzad, medcos, sesat,
   sesats12); each book's storyboards go to `drafts/<book id>/anim/`. Also new: `parts.axes()`, `torsade()`, `vf()`.
 - Added to `parts.py` in this stretch: `brain_small()` (brain above `ext()`, emboli), `staged()` + `STAGED_TABLE`
