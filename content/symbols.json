@@ -15912,6 +15912,82 @@
    "status": "approved",
    "reason": "total 8/10, 2 layers",
    "audited": "2026-12-13"
+  },
+  {
+   "id": "urinary-catheter",
+   "concept": "Urinary (Foley) catheter",
+   "terms": [
+    "urinary catheter",
+    "urinary catheters",
+    "foley",
+    "foley catheter",
+    "foley catheters",
+    "bladder catheter",
+    "indwelling urinary catheter",
+    "urethral catheter"
+   ],
+   "symbol": "a little yellow FOAL (a FOLEY) tied to the patient's bed by a long yellow tube; leading the foal away = taking the catheter out",
+   "anchors": [
+    "foal"
+   ],
+   "kind": "sound + meaning + place",
+   "layers": {
+    "sound": "FOAL = FOLEY, the everyday name of the urinary catheter",
+    "meaning": "yellow as urine, tied to the patient by a long yellow tube; untied and led to its stable as soon as the patient is up",
+    "place": "tethered at the foot of the patient's bed"
+   },
+   "why": "FOAL-ey; a yellow foal on a yellow tube at the bedside",
+   "scores": {
+    "link": 2,
+    "concrete": 2,
+    "unmistakable": 2,
+    "drawable": 2,
+    "sticky": 2
+   },
+   "notes": "Made 2026-12-13 for the redo of Johns Hopkins 130 (the owner marked its symbols). Early removal lowers urinary infections; also the tube that measures urine output.",
+   "firstUsed": "Johns Hopkins 130 (redo)",
+   "status": "approved",
+   "reason": "total 10/10, 3 layers",
+   "audited": "2026-12-13"
+  },
+  {
+   "id": "nosocomial-infection",
+   "concept": "Hospital-acquired (nosocomial) infection",
+   "terms": [
+    "nosocomial infection",
+    "nosocomial infections",
+    "nosocomial",
+    "hospital-acquired infection",
+    "hospital-acquired infections",
+    "hospital acquired infection",
+    "healthcare-associated infection",
+    "catheter-related bloodstream infection",
+    "ventilator-associated pneumonia"
+   ],
+   "symbol": "little green germs with very BIG NOSES (NOSO-comial) clinging to the tubes and lines of a patient in bed, falling off when the tube is taken away",
+   "anchors": [
+    "big noses",
+    "big-nosed"
+   ],
+   "kind": "sound + meaning + place",
+   "layers": {
+    "sound": "NOSE-ocomial: germs with very big noses",
+    "meaning": "they ride on the tubes, lines and hoses the hospital puts in; take the tube out and they fall off",
+    "place": "clinging to a catheter, a drip line or a breathing tube at the bedside"
+   },
+   "why": "NOSE-ocomial germs riding on the hospital's tubes",
+   "scores": {
+    "link": 2,
+    "concrete": 2,
+    "unmistakable": 1,
+    "drawable": 2,
+    "sticky": 2
+   },
+   "notes": "Made 2026-12-13 for the redo of Johns Hopkins 130. Unmistakable 1: an image generator may draw ordinary germs unless the prompt insists on the big noses.",
+   "firstUsed": "Johns Hopkins 130 (redo)",
+   "status": "approved",
+   "reason": "total 9/10, 3 layers",
+   "audited": "2026-12-13"
   }
  ]
 }

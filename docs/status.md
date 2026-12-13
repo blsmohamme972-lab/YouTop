@@ -1,6 +1,6 @@
 # Where the work stands
 
-Updated 2026-12-12 (the night of "complete what is missing": see the first section; before that, 2026-12-03: Animations: thirty more with a better drawing kit, 130 in all, see the first section; the second fifty in the plate look; the first fifty written and published; before that, 2026-11-26: pictures-first production line; a style and quotation source per hundred lessons; SESAT 13 pictures checked; SESATS 12 prompts 1-100 with 100 new symbols). Whoever works on YouTop next: read `CLAUDE.md`, then this, then
+Updated 2026-12-13 (the night of "complete what is missing": see the first section; before that, 2026-12-03: Animations: thirty more with a better drawing kit, 130 in all, see the first section; the second fifty in the plate look; the first fifty written and published; before that, 2026-11-26: pictures-first production line; a style and quotation source per hundred lessons; SESAT 13 pictures checked; SESATS 12 prompts 1-100 with 100 new symbols). Whoever works on YouTop next: read `CLAUDE.md`, then this, then
 `docs/content-guide.md` and the `youtop-lessons` skill. Rewrite this file whenever the state changes (it replaces the
 `status-<n>.txt` files in the Drive folder "YouTop private", which stop at 7).
 
@@ -25,12 +25,10 @@ stands), works through them in this order; this section is rewritten as each par
      ("refusing to merge unrelated histories" from `publish.py --export`): remove it (`git worktree remove .content`,
      `git branch -D content`) and export again.
 2. **SESAT 13, second hundred** (101-125 adult, 251-328 congenital): every lesson whose picture arrived is written to
-   its real picture (story, quotation, explanation, voice lines, spots, circles). **Published: 101-116, 118-121, 124, 125,
-   251-261, 263-267, 269-272, 274-278, 280 (48 lessons; the book has 148).** **Built and being recorded
-   (`voice.py make`), then to publish: 279, 281-301, 303-312, 314-328 (47 lessons).** If a session finds them still
-   unpublished: the texts are in `drafts/sesat-13/batch-02xx/…03xx/` (`voice.txt`, `texts.txt`, `batch.txt`), the spots and
-   circles in `drafts/sesat-13/pictures-2026-12-12/`; build each batch (lessons without a story are left out with the
-   small script described below), `pictures`, `spots`, `marks`, `voice.py make`, publish with `--complete-only`.
+   its real picture (story, quotation, explanation, voice lines, spots, circles). **All published (2026-12-13): 101-116,
+   118-121, 124, 125, 251-261, 263-267, 269-272, 274-312 without 302, 314-328 (95 lessons; the book has 195, every one
+   with picture, circles and voice).** Texts: `drafts/sesat-13/batch-02xx/…03xx/`; spots and circles:
+   `drafts/sesat-13/pictures-2026-12-12/`.
    - **Waiting for the owner:** no picture at all for **117, 122, 123, 262, 268, 273, 313**; **302's picture is a flat
      line sketch, not a painting** (ask for it again with the same prompt). Their prompts are in the batch files.
    - The Drive folder holds several pictures twice under the same name (two different files). Used: the painting, not
@@ -46,8 +44,52 @@ stands), works through them in this order; this section is rewritten as each par
      the published name when the kept recording is the published file, byte for byte.
    - Not done: `voice.py check` (no speech recogniser in the session), a second agent's check (economy rule), any run
      on a phone. The circles of all 95 lessons were looked at on contact sheets.
-3. **SESATS 12**: 76 pictures are in its folder (among 1-116). Same work after SESAT 13.
-4. Then the open Redo notes (65 issues, #111-#193) that need new picture prompts.
+3. **SESATS 12** (a new book on the phone; ligne-claire comic, al-Mutanabbi's Aleppo, the healer al-Razi): 76 pictures
+   were in its folder. **All 68 lessons of 1-100 that have a picture are written to their real pictures** (story,
+   quotation, explanation, spots, circles): 1, 3, 4, 5, 8, 9, 15, 17, 18, 19, 22, 23, 25, 26, 28, 29, 32, 35, 37, 38, 39,
+   41, 43, 44, 46, 47, 49-59, 61, 63-66, 68-74, 77-85, 87-91, 93, 94, 98, 99, 100. Built in `.content-work`, circles looked
+   at on contact sheets, voices recorded with `voice.py make`. **STATE: see the line "SESATS 12 published" below; if it
+   is missing, the recording of 53-100 was still running: run `voice.py make` on `drafts/sesats-12/batch-0051-0060 …
+   0091-0100/voice.txt` again (kept recordings are reused), then publish with `--complete-only --no-check` from a folder
+   holding only `books/sesats-12` and `work/`.**
+   - Texts: `drafts/sesats-12/batch-00xx/` (`voice.txt`, `texts.txt`, `batch.txt`); spots and circles of all 68:
+     `drafts/sesats-12/pictures-2026-12-12/`. Question figures (18, 52, 56, 69, 70, 71) were cut from the PDF by the
+     tools and **not looked at**.
+   - Every quotation is a genuine line of al-Mutanabbi (`source: المتنبّي`), at most three uses each, twenty lessons
+     apart. Used three times already (do not use again in 101-200 without the 20-lesson gap): الرأي قبل شجاعة الشجعان;
+     ومن صحب الدنيا; أبلغ ما يطلب النجاح; إذا غامرت; ووضع الندى; على قدر أهل العزم; خذ ما تراه; إذا رأيت نيوب الليث;
+     ما كلّ ما يتمنّى; وما انتفاع أخي الدنيا; ومن يجعل الضرغام; ولم أر في عيوب الناس.
+   - **Waiting for the owner:** no picture yet for 2, 6, 7, 10-14, 16, 20, 21, 24, 27, 30, 31, 33, 34, 36, 40, 42, 45, 48,
+     60, 62, 67, 75, 76, 86, 92, 95, 96, 97 (32 lessons; their prompts are in the batch files). Pictures 102, 103, 107-110,
+     114, 116 are in the Drive folder, but lessons 101-116 have no prompts in `drafts/` (they were made in some other
+     session, or by the owner): find the prompts before writing to them.
+4. **Redo notes from the app: new picture prompts handed over (2026-12-13).** 65 open issues (#111-#193): 63 lessons
+   sent back with Redo (28 Shahzad, 19 MedCosmos, 16 Johns Hopkins) and one GOOD.
+   - 13 lessons already had prompts from 2026-11-22 (`drafts/redo-2026-11-22/`; no pictures have arrived for them).
+   - **50 lessons got new prompts under rules 1-7** (`symbols.py check`: 0 problems): `drafts/redo-2026-12-13/`
+     (`batch-<book>.txt` with the table of elements in `#` lines, `image-prompts-redo-2026-12-13.json`,
+     `redo-prompts-50.txt`, and **`redo-prompts-all-63.txt` = all 63, the file sent to the owner**; each prompt starts
+     with the book's name and the number, because 42 and 45 exist in two books). Shahzad 30, 42, 45, 68, 71, 77, 78,
+     82, 94, 96, 97, 99, 102, 103, 105, 106, 107, 109; MedCosmos 7, 18, 19, 23, 27, 31, 33, 35, 39, 40, 42, 43, 45, 51,
+     56, 57, 62; Johns Hopkins 129, 130, 132, 134, 137, 138, 152, 153, 155, 156, 159, 173, 207, 209, 343.
+   - What the owner's notes asked, and what was done: Shahzad 30 "long cute girl (long QT)" → the **torsades symbol is
+     now a very tall, long-limbed cute ballerina**; Shahzad 45 a level banana scale; Shahzad 71 the tear drawn low on
+     the front climb, not on the arch; Shahzad 77 the oval opening; Shahzad 105 a windmill for milrinone; MedCosmos 42
+     "where is the OLD child" → a grey-bearded schoolboy on a scooter; MedCosmos 18, 27, 57 and Johns Hopkins 156, 173,
+     207, 343 (picture not understood, "stupid", "worst", "confusing") → new, simpler ideas with one clear centre;
+     Johns Hopkins 209 "money is the axis" → two equal chests of gold coins on a level balance (never dollar bills:
+     those are the lungs).
+   - **Two new recurring symbols** (audited, approved): `urinary-catheter` = a yellow FOAL (Foley) on a yellow tube;
+     `nosocomial-infection` = green germs with very BIG NOSES. The list has 467 approved symbols.
+   - **Next, when the pictures arrive:** for each lesson write the story to the new picture (`voice.txt`), keep or fix
+     the explanation as its note says (the notes are in the issues; `explanation`, `english`, `question`, `answer`,
+     `tags`, `voice`, `spotlight`, `circles` are ticked on some), `batch.py build` (masters of Shahzad and MedCosmos
+     are in Drive "YouTop private": **the Drive connector must be signed in again by the owner first**),
+     `batch.py pictures <book> <folder> --replace <letter>`, spots, marks, `voice.py make`, then **publish with
+     `--redone <book>/<chapter>/<lesson>` for every one**, comment on its issue with the footer and close it. No issue
+     was closed tonight: none is finished until its new picture exists.
+   - **GOOD: MedCosmos 15** (`medcos-q0015`). The owner likes that lesson as it is: look at its picture and story
+     before writing the redone MedCosmos lessons, and make them like it.
 
 ## ANIMATIONS, THIRTY MORE WITH BETTER DRAWINGS (the owner, 2026-12-03): done and published
 
