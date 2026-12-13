@@ -1,0 +1,144 @@
+{
+ "id": "shahzad-q0093",
+ "topic": "Subarterial VSD with aortic regurgitation",
+ "source": "Shahzad · Q93",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. A 15-year-old boy has a subarterial ventricular septal defect and mild aortic regurgitation. What is the best plan?",
+   "text": "**Subarterial VSD** with **mild AR** in a 15-year-old. Best plan?"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}A. {state}Close the VSD.",
+   "options": [
+    "Close the VSD",
+    "Close the VSD and repair the aortic valve",
+    "Close the VSD and replace the aortic valve",
+    "Close the VSD and do a Ross procedure",
+    "Six-monthly follow-up with TOE"
+   ],
+   "correct": 0,
+   "statement": "Just **close the VSD.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "A cusp that lost its support",
+   "say": "{d}A subarterial ventricular septal defect lies in the outlet septum, directly under the arterial valves. {c}The right coronary cusp has no support at its edge, and it sags into the defect, so the valve begins to leak. {p}With only mild regurgitation, close the defect and nothing more. The cusp gets its support back, and the leak stops getting worse.",
+   "svg": "<svg viewBox=\"-60 60 1000 900\" xmlns=\"http://www.w3.org/2000/svg\">\n  <path d=\"M-40 600 L230 600 L230 890 L-40 890 Z\" fill=\"#D6E0F2\"/>\n  <text class=\"mono\" x=\"-30\" y=\"630\">RIGHT VENTRICLE</text>\n  <g id=\"roots\"><path class=\"muscle\" d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\"/><path d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" fill=\"url(#hatch)\" stroke=\"none\" opacity=\".55\"/><mask id=\"s3k1\"><path d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" fill=\"#fff\"/><path d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" fill=\"#000\" transform=\"translate(-9 -11)\"/></mask><path class=\"shade\" d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" mask=\"url(#s3k1)\"/></g><path id=\"rooto\" d=\"M376 634 L524 634 L548 890 L378 890 Z\" fill=\"#F7DAD3\"/><g id=\"rootm\"><path d=\"M528 640 C534 720 542 800 550 880\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"16\" stroke-linecap=\"round\"/><path d=\"M528 640 C534 720 542 800 550 880\" fill=\"none\" stroke=\"#F1E6CB\" stroke-width=\"10\" stroke-linecap=\"round\"/></g><g id=\"rootlc\"><path d=\"M572 510 C628 500 668 530 698 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"20\"/><path class=\"body\" d=\"M572 510 C628 500 668 530 698 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"16\"/><path d=\"M572 510 C628 500 668 530 698 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"4.8\" transform=\"translate(-2.2 -2.6)\"/></g><g id=\"rootrc\"><path d=\"M328 510 C272 500 232 530 202 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"20\"/><path class=\"body\" d=\"M328 510 C272 500 232 530 202 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"16\"/><path d=\"M328 510 C272 500 232 530 202 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"4.8\" transform=\"translate(-2.2 -2.6)\"/></g><g id=\"root\"><path d=\"M372 640 C342 610 322 570 322 520 C322 470 360 440 366 410 L366 120 L534 120 L534 410 C540 440 578 470 578 520 C578 570 558 610 528 640 Z\" fill=\"#F7DAD3\" stroke=\"#8C2B21\" stroke-width=\"26\" stroke-linejoin=\"round\"/><path d=\"M372 640 C342 610 322 570 322 520 C322 470 360 440 366 410 L366 120 L534 120 L534 410 C540 440 578 470 578 520 C578 570 558 610 528 640 Z\" fill=\"#F7DAD3\" stroke=\"#D9584A\" stroke-width=\"19\" stroke-linejoin=\"round\"/><path d=\"M372 640 C342 610 322 570 322 520 C322 470 360 440 366 410 L366 120 L534 120 L534 410 C540 440 578 470 578 520 C578 570 558 610 528 640 Z\" fill=\"#F7DAD3\" stroke=\"#F08A7B\" stroke-width=\"5.3\" stroke-linejoin=\"round\" transform=\"translate(-3.0 -1.9)\"/></g><rect class=\"cap\" x=\"326\" y=\"98\" width=\"248\" height=\"24\" fill=\"#F3F0EA\"/><path d=\"M386 641 L514 641\" stroke=\"#F7DAD3\" stroke-width=\"30\"/><path id=\"hole\" d=\"M218 660 L376 652 L380 770 L218 770 Z\" fill=\"#D6E0F2\"/><g id=\"rootL\"><path d=\"M372 640 C380 564 420 540 446 580\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"15\" stroke-linecap=\"round\"/><path d=\"M372 640 C380 564 420 540 446 580\" fill=\"none\" stroke=\"#F1E6CB\" stroke-width=\"9\" stroke-linecap=\"round\"/></g><g id=\"rootR\"><path d=\"M528 640 C520 564 480 540 454 580\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"15\" stroke-linecap=\"round\"/><path d=\"M528 640 C520 564 480 540 454 580\" fill=\"none\" stroke=\"#F1E6CB\" stroke-width=\"9\" stroke-linecap=\"round\"/></g>\n  <text class=\"mono\" x=\"560\" y=\"880\">LEFT VENTRICLE</text>\n  <path id=\"lk\" d=\"M430 420 C420 520 400 600 390 660 C380 720 420 780 450 860\" fill=\"none\" stroke=\"none\"/>\n  <g id=\"pat\"><rect x=\"200\" y=\"648\" width=\"34\" height=\"130\" rx=\"10\" fill=\"#F1E6CB\" stroke=\"#8C7A46\" stroke-width=\"5\"/><path d=\"M204 660 L230 660 M204 712 L230 712 M204 764 L230 764\" fill=\"none\" stroke=\"#25282D\" stroke-width=\"3\" stroke-dasharray=\"3 8\"/></g>\n  <g id=\"l-d\"><path class=\"lead\" d=\"M590 690 L300 710\"/><circle class=\"dot\" cx=\"300\" cy=\"710\" r=\"6\"/><text x=\"600\" y=\"700\" text-anchor=\"start\">A subarterial VSD:</text><text x=\"600\" y=\"736\" text-anchor=\"start\">a hole right under</text><text x=\"600\" y=\"772\" text-anchor=\"start\">the aortic valve</text></g>\n  <g id=\"l-c\"><path class=\"lead\" d=\"M590 690 L330 700\"/><circle class=\"dot\" cx=\"330\" cy=\"700\" r=\"6\"/><text class=\"bad\" x=\"600\" y=\"700\" text-anchor=\"start\">the right coronary cusp</text><text class=\"bad\" x=\"600\" y=\"736\" text-anchor=\"start\">loses its support,</text><text class=\"bad\" x=\"600\" y=\"772\" text-anchor=\"start\">sags into it, and leaks</text></g>\n  <g id=\"l-p\"><text class=\"good\" x=\"600\" y=\"700\" text-anchor=\"start\">Close the defect:</text><text class=\"good\" x=\"600\" y=\"736\" text-anchor=\"start\">the cusp has its</text><text class=\"good\" x=\"600\" y=\"772\" text-anchor=\"start\">support again</text></g>\n</svg>\n",
+   "hidden": [
+    "#pat",
+    "#l-d",
+    "#l-c",
+    "#l-p"
+   ],
+   "steps": [
+    {
+     "cue": "d",
+     "do": "pulse",
+     "target": "#hole",
+     "times": 2,
+     "scale": 1.0,
+     "note": "Doubly committed subarterial VSD in the outlet septum."
+    },
+    {
+     "do": "show",
+     "target": "#l-d",
+     "at": 0.3
+    },
+    {
+     "cue": "c",
+     "do": "to",
+     "target": "#rootL path",
+     "dur": 1.8,
+     "note": "Right coronary cusp prolapse into the defect: aortic regurgitation.",
+     "to": {
+      "attr": {
+       "d": "M372 640 C356 700 320 730 270 712"
+      }
+     }
+    },
+    {
+     "do": "flow",
+     "path": "#lk",
+     "at": 1.0,
+     "until": "p",
+     "count": 5,
+     "dur": 1.6,
+     "color": "#C0392B",
+     "r": 9
+    },
+    {
+     "do": "hide",
+     "target": "#l-d",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#l-c",
+     "at": 0.3
+    },
+    {
+     "cue": "p",
+     "do": "show",
+     "target": "#pat",
+     "pop": true,
+     "note": "VSD closure restores cusp support and halts progression."
+    },
+    {
+     "do": "to",
+     "target": "#rootL path",
+     "at": 0.4,
+     "dur": 1.4,
+     "to": {
+      "attr": {
+       "d": "M372 640 C380 564 420 540 446 580"
+      }
+     }
+    },
+    {
+     "do": "hide",
+     "target": "#l-c",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#l-p",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "Why not the others? {b}Repairing or replacing the valve, or a Ross procedure, is more than a mild leak needs. {e}Watching alone is wrong too: a long-standing leak with this defect can end in valve replacement.",
+   "items": [
+    {
+     "cue": "b",
+     "option": "B, C, D · valve surgery",
+     "why": "too much for **mild** AR"
+    },
+    {
+     "cue": "e",
+     "option": "E · follow-up only",
+     "why": "the leak **progresses**"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Give the cusp its support back early. {answer}With mild AR, close the VSD alone.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Subarterial VSD + mild AR: **close the VSD**"
+    }
+   ],
+   "answer": "A · **Close the VSD**"
+  }
+ ],
+ "look": "plate"
+}
