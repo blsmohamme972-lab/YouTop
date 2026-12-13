@@ -1,0 +1,124 @@
+{
+ "id": "shahzad-q0196",
+ "topic": "Frozen elephant trunk",
+ "source": "Shahzad · Q196",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. The frozen elephant trunk repairs the aortic arch and proximal descending aorta in one stage. Which statement about it is correct?",
+   "text": "**Frozen elephant trunk:** which is correct?"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}B. {state}Multiple organ failure is the most frequent cause of death.",
+   "options": [
+    "Mortality over 20%",
+    "Multiple organ failure: commonest cause of death",
+    "Spinal cord injury in 25%",
+    "Cerebral perfusion time strongly predicts death",
+    "Five-year survival 85-90%"
+   ],
+   "correct": 1,
+   "statement": "**Multiple organ failure** is the commonest cause of death."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Arch and trunk in one go",
+   "say": "{f}A graft replaces the arch, and a stented graft is passed from the open arch into the descending aorta, where it is left 'frozen'. {m}In a meta-analysis of seventeen studies, multiple organ failure was the most frequent cause of death: about half of all deaths.",
+   "svg": "<svg viewBox=\"-60 40 1300 900\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><g id=\"neck\"><path d=\"M430 262 L410 110 M540 236 L540 90 M650 262 L676 116\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"46\"/><mask id=\"s3k1\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M430 262 L410 110 M540 236 L540 90 M650 262 L676 116\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"40\"/></mask><g mask=\"url(#s3k1)\"><path class=\"dk\" d=\"M430 262 L410 110 M540 236 L540 90 M650 262 L676 116\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"40\"/><path class=\"body\" d=\"M430 262 L410 110 M540 236 L540 90 M650 262 L676 116\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"32.0\" transform=\"translate(-2.8 -3.2)\"/><path class=\"hi\" d=\"M430 262 L410 110 M540 236 L540 90 M650 262 L676 116\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"12.0\" transform=\"translate(-6.0 -6.8)\" opacity=\".85\"/></g></g><g transform=\"rotate(82 410 110)\"><ellipse cx=\"410\" cy=\"110\" rx=\"8.0\" ry=\"21.5\" fill=\"#F08A7B\" stroke=\"#8C2B21\" stroke-width=\"3\"/><ellipse cx=\"410\" cy=\"110\" rx=\"5.2\" ry=\"14.4\" fill=\"#6E1D16\"/></g><g transform=\"rotate(90 540 90)\"><ellipse cx=\"540\" cy=\"90\" rx=\"8.0\" ry=\"21.5\" fill=\"#F08A7B\" stroke=\"#8C2B21\" stroke-width=\"3\"/><ellipse cx=\"540\" cy=\"90\" rx=\"5.2\" ry=\"14.4\" fill=\"#6E1D16\"/></g><g transform=\"rotate(100 676 116)\"><ellipse cx=\"676\" cy=\"116\" rx=\"8.0\" ry=\"21.5\" fill=\"#F08A7B\" stroke=\"#8C2B21\" stroke-width=\"3\"/><ellipse cx=\"676\" cy=\"116\" rx=\"5.2\" ry=\"14.4\" fill=\"#6E1D16\"/></g><g id=\"ao\"><path d=\"M300 900 C290 640 300 400 420 300 C520 230 660 250 710 340 C750 420 740 600 740 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"98\"/><mask id=\"s3k2\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M300 900 C290 640 300 400 420 300 C520 230 660 250 710 340 C750 420 740 600 740 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"92\"/></mask><g mask=\"url(#s3k2)\"><path class=\"dk\" d=\"M300 900 C290 640 300 400 420 300 C520 230 660 250 710 340 C750 420 740 600 740 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"92\"/><path class=\"body\" d=\"M300 900 C290 640 300 400 420 300 C520 230 660 250 710 340 C750 420 740 600 740 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"73.6\" transform=\"translate(-6.4 -7.4)\"/><path class=\"hi\" d=\"M300 900 C290 640 300 400 420 300 C520 230 660 250 710 340 C750 420 740 600 740 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"27.6\" transform=\"translate(-13.8 -15.6)\" opacity=\".85\"/></g></g><g id=\"co\"><path d=\"M799 392 L777 392 C756 438 750 460 750 480 C750 500 762 522 789 568 L799 568 Z\" fill=\"#F3F0EA\"/><path d=\"M777 392 C756 438 750 460 750 480 C750 500 762 522 789 568\" fill=\"none\" stroke=\"#8C2B21\" stroke-width=\"4\"/><path d=\"M679 416 L682 416 C704 448 714 464 714 480 C714 496 708 512 691 544 L679 544 Z\" fill=\"#F3F0EA\"/><path d=\"M682 416 C704 448 714 464 714 480 C714 496 708 512 691 544\" fill=\"none\" stroke=\"#8C2B21\" stroke-width=\"4\"/></g><g id=\"duct\"><path d=\"M616 606 C650 574 688 534 714 494\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#6B4160\" stroke-width=\"36\"/><mask id=\"s3k3\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M616 606 C650 574 688 534 714 494\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"30\"/></mask><g mask=\"url(#s3k3)\"><path class=\"dk\" d=\"M616 606 C650 574 688 534 714 494\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8E5C80\" stroke-width=\"30\"/><path class=\"body\" d=\"M616 606 C650 574 688 534 714 494\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B07A9E\" stroke-width=\"24.0\" transform=\"translate(-2.1 -2.4)\"/><path class=\"hi\" d=\"M616 606 C650 574 688 534 714 494\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#C9A0C4\" stroke-width=\"9.0\" transform=\"translate(-4.5 -5.1)\" opacity=\".85\"/></g></g><g transform=\"rotate(-44 616 606)\"><ellipse cx=\"616\" cy=\"606\" rx=\"6.0\" ry=\"16.5\" fill=\"#C9A0C4\" stroke=\"#6B4160\" stroke-width=\"3\"/><ellipse cx=\"616\" cy=\"606\" rx=\"3.9\" ry=\"10.8\" fill=\"#4C2C44\"/></g>\n  <g id=\"fab\"><g><path d=\"M300 640 C296 440 330 360 420 300 C520 232 660 250 710 340\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#8F8A80\" stroke-width=\"84\"/><mask id=\"s3k4\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M300 640 C296 440 330 360 420 300 C520 232 660 250 710 340\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"78\"/></mask><g mask=\"url(#s3k4)\"><path class=\"dk\" d=\"M300 640 C296 440 330 360 420 300 C520 232 660 250 710 340\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#BBB5A9\" stroke-width=\"78\"/><path class=\"body\" d=\"M300 640 C296 440 330 360 420 300 C520 232 660 250 710 340\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#DDD8CF\" stroke-width=\"62.4\" transform=\"translate(-5.5 -6.2)\"/><path class=\"hi\" d=\"M300 640 C296 440 330 360 420 300 C520 232 660 250 710 340\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#F2EFE9\" stroke-width=\"23.4\" transform=\"translate(-11.7 -13.3)\" opacity=\".85\"/></g></g><path d=\"M278 600 L330 600\" stroke=\"#A8A295\" stroke-width=\"3\" transform=\"rotate(0 304 600)\"/><path d=\"M280 540 L332 540\" stroke=\"#A8A295\" stroke-width=\"3\" transform=\"rotate(4 306 540)\"/><path d=\"M288 480 L340 480\" stroke=\"#A8A295\" stroke-width=\"3\" transform=\"rotate(10 314 480)\"/><path d=\"M304 420 L356 420\" stroke=\"#A8A295\" stroke-width=\"3\" transform=\"rotate(22 330 420)\"/><path d=\"M334 370 L386 370\" stroke=\"#A8A295\" stroke-width=\"3\" transform=\"rotate(38 360 370)\"/><path d=\"M374 320 L426 320\" stroke=\"#A8A295\" stroke-width=\"3\" transform=\"rotate(52 400 320)\"/><path d=\"M424 286 L476 286\" stroke=\"#A8A295\" stroke-width=\"3\" transform=\"rotate(70 450 286)\"/><path d=\"M484 262 L536 262\" stroke=\"#A8A295\" stroke-width=\"3\" transform=\"rotate(82 510 262)\"/><path d=\"M544 256 L596 256\" stroke=\"#A8A295\" stroke-width=\"3\" transform=\"rotate(92 570 256)\"/><path d=\"M604 268 L656 268\" stroke=\"#A8A295\" stroke-width=\"3\" transform=\"rotate(108 630 268)\"/><path d=\"M654 300 L706 300\" stroke=\"#A8A295\" stroke-width=\"3\" transform=\"rotate(130 680 300)\"/></g>\n  <g id=\"stn\"><g><path d=\"M712 344 C748 420 742 560 740 760\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#8F8A80\" stroke-width=\"68\"/><mask id=\"s3k5\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M712 344 C748 420 742 560 740 760\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"62\"/></mask><g mask=\"url(#s3k5)\"><path class=\"dk\" d=\"M712 344 C748 420 742 560 740 760\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#BBB5A9\" stroke-width=\"62\"/><path class=\"body\" d=\"M712 344 C748 420 742 560 740 760\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#DDD8CF\" stroke-width=\"49.6\" transform=\"translate(-4.3 -5.0)\"/><path class=\"hi\" d=\"M712 344 C748 420 742 560 740 760\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#F2EFE9\" stroke-width=\"18.6\" transform=\"translate(-9.3 -10.5)\" opacity=\".85\"/></g></g><path d=\"M716 380 l28 34 l-28 34\" fill=\"none\" stroke=\"#4E545B\" stroke-width=\"4\"/><path d=\"M716 448 l28 34 l-28 34\" fill=\"none\" stroke=\"#4E545B\" stroke-width=\"4\"/><path d=\"M716 516 l28 34 l-28 34\" fill=\"none\" stroke=\"#4E545B\" stroke-width=\"4\"/><path d=\"M716 584 l28 34 l-28 34\" fill=\"none\" stroke=\"#4E545B\" stroke-width=\"4\"/><path d=\"M716 652 l28 34 l-28 34\" fill=\"none\" stroke=\"#4E545B\" stroke-width=\"4\"/><path d=\"M716 720 l28 34 l-28 34\" fill=\"none\" stroke=\"#4E545B\" stroke-width=\"4\"/></g>\n  <g id=\"pie\"><circle cx=\"1020\" cy=\"560\" r=\"130\" fill=\"#EDE6D6\" stroke=\"#A8935F\" stroke-width=\"4\"/><path d=\"M1020 690 A130 130 0 0 0 1020 430 L1020 560 A0 0 0 0 1 1020 560 Z\" fill=\"#C0392B\" opacity=\".85\"/>\n    <text x=\"1020\" y=\"740\" text-anchor=\"middle\" style=\"font-size:30px;font-weight:700;fill:#C0392B\">≈ half of deaths:</text><text x=\"1020\" y=\"776\" text-anchor=\"middle\" style=\"font-size:30px;font-weight:700;fill:#C0392B\">multiple organ failure</text></g>\n  <g id=\"l-f\"><path class=\"lead\" d=\"M854 144 L740 560\"/><circle class=\"dot\" cx=\"740\" cy=\"560\" r=\"6\"/><text class=\"hl\" x=\"860\" y=\"150\" text-anchor=\"start\">one stage: a graft for</text><text class=\"hl\" x=\"860\" y=\"186\" text-anchor=\"start\">the arch, with a stented</text><text class=\"hl\" x=\"860\" y=\"222\" text-anchor=\"start\">trunk 'frozen' into the</text><text class=\"hl\" x=\"860\" y=\"258\" text-anchor=\"start\">descending aorta</text></g>\n</svg>\n",
+   "hidden": [
+    "#fab",
+    "#stn",
+    "#pie",
+    "#l-f"
+   ],
+   "steps": [
+    {
+     "do": "hide",
+     "target": "#co",
+     "dur": 0.01
+    },
+    {
+     "cue": "f",
+     "do": "show",
+     "target": "#fab",
+     "dur": 1.0,
+     "note": "One-stage arch replacement with a stented descending trunk."
+    },
+    {
+     "do": "show",
+     "target": "#stn",
+     "at": 1.0,
+     "dur": 1.0
+    },
+    {
+     "do": "show",
+     "target": "#l-f",
+     "at": 0.4
+    },
+    {
+     "cue": "m",
+     "do": "show",
+     "target": "#pie",
+     "dur": 0.8,
+     "note": "Multiple organ failure: about half of deaths (meta-analysis of 17 studies)."
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "say": "{a}Early mortality averaged about eight percent. {b}Spinal cord injury and stroke each affected about five percent. {c}Bypass, ischaemic and arrest times correlated strongly with death; cerebral perfusion time only moderately. {d}Five-year survival ranged from about sixty-three to eighty-eight percent.",
+   "title": "The numbers",
+   "head": [
+    "Outcome",
+    "Meta-analysis"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "Early mortality",
+      "≈ **8%** (0-18%)"
+     ],
+     "cue": "a"
+    },
+    {
+     "cells": [
+      "Spinal cord injury · stroke",
+      "≈ **5%** each"
+     ],
+     "cue": "b"
+    },
+    {
+     "cells": [
+      "Cerebral perfusion time",
+      "only **moderate** link"
+     ],
+     "cue": "c"
+    },
+    {
+     "cells": [
+      "5-year survival",
+      "≈ **63-88%**"
+     ],
+     "cue": "d"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}About eight percent die early. {answer}Multiple organ failure is the commonest cause.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Mortality **≈8%** · SCI **≈5%**"
+    }
+   ],
+   "answer": "B · **Multiple organ failure**"
+  }
+ ],
+ "look": "plate"
+}

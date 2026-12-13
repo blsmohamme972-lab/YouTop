@@ -1,0 +1,244 @@
+{
+ "id": "shahzad-q0199",
+ "topic": "Freestyle or homograft",
+ "source": "Shahzad · Q199",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Compared with homografts, what is the Medtronic Freestyle stentless bioprosthesis associated with?",
+   "text": "**Freestyle** stentless valve vs **homograft:** which is true?"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}D. {state}A comparable reduction in left ventricular mass index.",
+   "options": [
+    "Higher hospital mortality",
+    "Inferior 8-year survival",
+    "Superior 8-year survival",
+    "Comparable fall in LV mass index",
+    "Superior fall in LV mass index"
+   ],
+   "correct": 3,
+   "statement": "A **comparable fall** in LV mass."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Two stentless valves, one result",
+   "say": "{h}In aortic valve disease the left ventricle grows thick and heavy. {v}Two stentless replacements were compared: the Freestyle, a pig's aortic root, and the homograft, a donor's human valve. {r}After either, the muscle thins again, and in three randomised studies the fall in mass was comparable.",
+   "svg": "<svg viewBox=\"100 40 1200 940\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs>\n  <path id=\"law\" class=\"wall\" d=\"M262 300 L262 164 C262 54 638 54 638 164 L638 300 Z\"/><path id=\"la\" class=\"cavity\" d=\"M300 300 L300 170 C300 96 600 96 600 170 L600 300 Z\"/>\n  <path id=\"lw\" class=\"muscle\" d=\"M214 300 C208 590 336 830 450 872 C564 830 692 590 686 300 Z\"/><path id=\"lc\" class=\"cavity\" d=\"M330 300 C330 500 396 676 450 704 C504 676 570 500 570 300 Z\"/>\n  <g id=\"pa\"><path class=\"muscle-dark\" d=\"M346 690 L360 596 L386 600 L392 706 Z\"/></g><g id=\"pp\"><path class=\"muscle-dark\" d=\"M554 690 L540 596 L514 600 L508 706 Z\"/></g>\n  <path id=\"ca\" class=\"chord\" d=\"M454 332 L372 600\"/><path id=\"cp\" class=\"chord\" d=\"M446 332 L528 600\"/>\n  <path id=\"ant\" class=\"leaflet\" d=\"M300 300 L454 332\"/><path id=\"post\" class=\"leaflet\" d=\"M600 300 L446 332\"/>\n\n  <g id=\"b-f\"><rect x=\"820\" y=\"300\" width=\"498\" height=\"46\" rx=\"23\" fill=\"#2D6CB0\"/><text x=\"1069.0\" y=\"332\" text-anchor=\"middle\" style=\"fill:#FBF9F4;font-size:26px;font-weight:600\">Freestyle: stentless pig root</text></g>\n  <g id=\"b-h\"><rect x=\"820\" y=\"380\" width=\"546\" height=\"46\" rx=\"23\" fill=\"#7A4FA0\"/><text x=\"1093.0\" y=\"412\" text-anchor=\"middle\" style=\"fill:#FBF9F4;font-size:26px;font-weight:600\">homograft: a donor's human valve</text></g>\n  <g id=\"b-m\"><rect x=\"820\" y=\"620\" width=\"434\" height=\"46\" rx=\"23\" fill=\"#2F7D5B\"/><text x=\"1037.0\" y=\"652\" text-anchor=\"middle\" style=\"fill:#FBF9F4;font-size:26px;font-weight:600\">LV mass falls: comparable</text></g>\n  <g id=\"l-h\"><text class=\"bad\" x=\"820\" y=\"140\" text-anchor=\"start\">aortic valve disease:</text><text class=\"bad\" x=\"820\" y=\"176\" text-anchor=\"start\">the left ventricle grows</text><text class=\"bad\" x=\"820\" y=\"212\" text-anchor=\"start\">thick and heavy</text></g>\n  <g id=\"l-r\"><text class=\"good\" x=\"820\" y=\"140\" text-anchor=\"start\">after replacement the</text><text class=\"good\" x=\"820\" y=\"176\" text-anchor=\"start\">muscle thins again</text></g>\n</svg>\n",
+   "hidden": [
+    "#b-f",
+    "#b-h",
+    "#b-m",
+    "#l-h",
+    "#l-r"
+   ],
+   "steps": [
+    {
+     "cue": "h",
+     "do": "show",
+     "target": "#l-h",
+     "note": "LV hypertrophy in aortic valve disease."
+    },
+    {
+     "do": "pulse",
+     "target": "#lw",
+     "at": 0.4,
+     "times": 2,
+     "scale": 1.02
+    },
+    {
+     "cue": "v",
+     "do": "show",
+     "target": "#b-f",
+     "pop": true,
+     "note": "Freestyle: stentless porcine root; homograft: human donor valve."
+    },
+    {
+     "do": "show",
+     "target": "#b-h",
+     "at": 0.6,
+     "pop": true
+    },
+    {
+     "cue": "r",
+     "do": "to",
+     "target": "#lw",
+     "dur": 2.0,
+     "ease": "power2.inOut",
+     "note": "Comparable LVMI regression (meta-analysis of 3 RCTs).",
+     "to": {
+      "attr": {
+       "d": "M250 300 C250 560 350 780 450 824 C550 780 650 560 650 300 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#lc",
+     "dur": 2.0,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M300 300 C300 520 380 720 450 762 C520 720 600 520 600 300 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#la",
+     "dur": 2.0,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M300 300 L300 170 C300 96 600 96 600 170 L600 300 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#law",
+     "dur": 2.0,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M262 300 L262 164 C262 54 638 54 638 164 L638 300 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#ant",
+     "dur": 2.0,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M300 300 L454 332"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#post",
+     "dur": 2.0,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M600 300 L446 332"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#ca",
+     "dur": 2.0,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M454 332 L372 600"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#cp",
+     "dur": 2.0,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M446 332 L528 600"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#pa",
+     "dur": 2.0,
+     "ease": "power2.inOut",
+     "to": {
+      "x": 0,
+      "y": 0
+     }
+    },
+    {
+     "do": "to",
+     "target": "#pp",
+     "dur": 2.0,
+     "ease": "power2.inOut",
+     "to": {
+      "x": 0,
+      "y": 0
+     }
+    },
+    {
+     "cue": "r",
+     "do": "hide",
+     "target": "#l-h",
+     "dur": 0.2
+    },
+    {
+     "cue": "r",
+     "do": "show",
+     "target": "#l-r",
+     "at": 0.3
+    },
+    {
+     "cue": "r",
+     "do": "show",
+     "target": "#b-m",
+     "at": 2.0,
+     "pop": true
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "say": "{a}Hospital mortality was comparable, {b}and so was survival at eight years. {c}The fall in left ventricular mass was comparable, not superior.",
+   "title": "Side by side",
+   "head": [
+    "Outcome",
+    "Freestyle vs homograft"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "Hospital mortality",
+      "≈4.5% vs 5.3%: **comparable**"
+     ],
+     "cue": "a"
+    },
+    {
+     "cells": [
+      "8-year survival",
+      "≈80% vs 77%: **comparable**"
+     ],
+     "cue": "b"
+    },
+    {
+     "cells": [
+      "LV mass index fall",
+      "**comparable**"
+     ],
+     "cue": "c",
+     "hi": true
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Freestyle and homograft were alike in death and survival. {answer}And alike in the fall of left ventricular mass.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Mortality and 8-year survival: **alike**"
+    }
+   ],
+   "answer": "D · **Comparable** LV mass regression"
+  }
+ ],
+ "look": "plate"
+}
