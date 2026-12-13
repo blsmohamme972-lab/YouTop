@@ -1,0 +1,148 @@
+{
+ "id": "shahzad-q0030",
+ "topic": "Arrhythmia",
+ "source": "Shahzad · Q30",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. A patient on flecainide for supraventricular tachycardia has palpitations and fainting. What is the most likely diagnosis on the E C G?",
+   "text": "On **flecainide,** with palpitations and syncope. The ECG most likely shows",
+   "facts": [
+    "Flecainide for SVT",
+    "Palpitations, syncope"
+   ]
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}C. {state}Torsade de pointes.",
+   "options": [
+    "AV nodal re-entrant tachycardia",
+    "Wolff-Parkinson-White syndrome",
+    "Torsade de pointes",
+    "Ventricular fibrillation",
+    "Atrial fibrillation with variable block"
+   ],
+   "correct": 2,
+   "statement": "A drug that lengthens QT, then **torsade de pointes.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Twisting points",
+   "say": "{d}Flecainide is a class one C antiarrhythmic, one of the drugs that can provoke this rhythm. {q}Between attacks, the Q T interval is long. {t}Then comes a fast polymorphic ventricular tachycardia: the complexes swell and shrink, and their points twist around the baseline. At two hundred beats a minute it does not perfuse, so the patient faints. {v}It may stop by itself, or turn into ventricular fibrillation. {m}Treatment is intravenous magnesium, and shocks if fibrillation follows.",
+   "svg": "<svg viewBox=\"0 120 1000 800\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs>\n  <rect x=\"20\" y=\"180\" width=\"960\" height=\"560\" rx=\"24\" fill=\"#FBF6EA\" stroke=\"#D8CBB0\" stroke-width=\"3\"/>\n  <path id=\"sr\" d=\"M40 330 l18.4 0 q9.2 -16 18.4 0 l9.2 0 l4.6 10 l6.9 -90 l6.9 100 l4.6 -20 l69.0 0 q23.0 -32 46.0 0 l23.0 0 l18.4 0 q9.2 -16 18.4 0 l9.2 0 l4.6 10 l6.9 -90 l6.9 100 l4.6 -20 l69.0 0 q23.0 -32 46.0 0 l23.0 0 l18.4 0 q9.2 -16 18.4 0 l9.2 0 l4.6 10 l6.9 -90 l6.9 100 l4.6 -20 l69.0 0 q23.0 -32 46.0 0 l23.0 0 l18.4 0 q9.2 -16 18.4 0 l9.2 0 l4.6 10 l6.9 -90 l6.9 100 l4.6 -20 l69.0 0 q23.0 -32 46.0 0 l23.0 0\" fill=\"none\" stroke=\"#25282D\" stroke-width=\"5\" stroke-linejoin=\"round\"/>\n  <g id=\"qt\"><path d=\"M95 400 L233 400 M95 386 L95 414 M233 386 L233 414\" stroke=\"#C0392B\" stroke-width=\"5\"/><text class=\"bad\" x=\"164\" y=\"446\" text-anchor=\"middle\">long QT</text></g>\n  <path id=\"td\" d=\"M40 600 q10.5 -20 20.9 0 q10.5 12 20.9 0 q10.5 -58 20.9 0 q10.5 35 20.9 0 q10.5 -92 20.9 0 q10.5 55 20.9 0 q10.5 -118 20.9 0 q10.5 71 20.9 0 q10.5 -134 20.9 0 q10.5 81 20.9 0 q10.5 -140 20.9 0 q10.5 84 20.9 0 q10.5 -134 20.9 0 q10.5 81 20.9 0 q10.5 -118 20.9 0 q10.5 71 20.9 0 q10.5 -92 20.9 0 q10.5 55 20.9 0 q10.5 -58 20.9 0 q10.5 35 20.9 0 q10.5 -20 20.9 0 q10.5 12 20.9 0 q10.5 20 20.9 0 q10.5 -12 20.9 0 q10.5 58 20.9 0 q10.5 -35 20.9 0 q10.5 92 20.9 0 q10.5 -55 20.9 0 q10.5 118 20.9 0 q10.5 -71 20.9 0 q10.5 134 20.9 0 q10.5 -81 20.9 0 q10.5 140 20.9 0 q10.5 -84 20.9 0 q10.5 134 20.9 0 q10.5 -81 20.9 0 q10.5 118 20.9 0 q10.5 -71 20.9 0 q10.5 92 20.9 0 q10.5 -55 20.9 0 q10.5 58 20.9 0 q10.5 -35 20.9 0 q10.5 20 20.9 0 q10.5 -12 20.9 0\" fill=\"none\" stroke=\"#C0392B\" stroke-width=\"5\" stroke-linejoin=\"round\"/>\n  <path id=\"vf\" d=\"M40 600 q11.5 17 23.0 3 q11.5 40 23.0 5 q11.5 33 23.0 5 q11.5 -64 23.0 -0 q11.5 60 23.0 2 q11.5 55 23.0 -5 q11.5 -4 23.0 -3 q11.5 6 23.0 1 q11.5 -66 23.0 -3 q11.5 -30 23.0 5 q11.5 36 23.0 -4 q11.5 40 23.0 -4 q11.5 16 23.0 -4 q11.5 -68 23.0 4 q11.5 -40 23.0 -3 q11.5 66 23.0 4 q11.5 -29 23.0 6 q11.5 5 23.0 2 q11.5 -40 23.0 5 q11.5 26 23.0 6 q11.5 54 23.0 -2 q11.5 -19 23.0 -4 q11.5 -48 23.0 -5 q11.5 -27 23.0 1 q11.5 -68 23.0 2 q11.5 -22 23.0 -2 q11.5 43 23.0 -0 q11.5 -25 23.0 -0 q11.5 28 23.0 -5 q11.5 65 23.0 -6 q11.5 34 23.0 4 q11.5 -66 23.0 3 q11.5 -18 23.0 1 q11.5 -67 23.0 -5 q11.5 -43 23.0 5 q11.5 -41 23.0 3 q11.5 58 23.0 5 q11.5 -21 23.0 -2 q11.5 3 23.0 3 q11.5 -53 23.0 3\" fill=\"none\" stroke=\"#8E5C80\" stroke-width=\"5\" stroke-linejoin=\"round\"/>\n  <g id=\"b-f\"><rect x=\"40\" y=\"780\" width=\"370\" height=\"46\" rx=\"23\" fill=\"#C0392B\"/><text x=\"225.0\" y=\"812\" text-anchor=\"middle\" style=\"fill:#FBF9F4;font-size:26px;font-weight:600\">flecainide · class Ic</text></g>\n  <g id=\"b-m\"><rect x=\"560\" y=\"780\" width=\"226\" height=\"46\" rx=\"23\" fill=\"#2F7D5B\"/><text x=\"673.0\" y=\"812\" text-anchor=\"middle\" style=\"fill:#FBF9F4;font-size:26px;font-weight:600\">IV magnesium</text></g>\n  <g id=\"l-t\"><text class=\"bad\" x=\"40\" y=\"868\" text-anchor=\"start\">the points twist round the baseline</text></g>\n  <g id=\"l-v\"><text class=\"bad\" x=\"40\" y=\"868\" text-anchor=\"start\">it can turn into ventricular fibrillation</text></g>\n</svg>\n",
+   "hidden": [
+    "#sr",
+    "#qt",
+    "#td",
+    "#vf",
+    "#b-f",
+    "#b-m",
+    "#l-t",
+    "#l-v"
+   ],
+   "steps": [
+    {
+     "cue": "d",
+     "do": "show",
+     "target": "#b-f",
+     "pop": true,
+     "note": "Class Ia, Ic and III drugs can provoke torsade."
+    },
+    {
+     "do": "draw",
+     "target": "#sr",
+     "at": 0.4,
+     "dur": 2.0
+    },
+    {
+     "cue": "q",
+     "do": "show",
+     "target": "#qt",
+     "dur": 0.6,
+     "note": "Between episodes: a long corrected QT interval."
+    },
+    {
+     "cue": "t",
+     "do": "draw",
+     "target": "#td",
+     "dur": 3.0,
+     "ease": "none",
+     "note": "Polymorphic VT with twisting QRS polarity: torsade de pointes."
+    },
+    {
+     "do": "show",
+     "target": "#l-t",
+     "at": 0.8
+    },
+    {
+     "cue": "v",
+     "do": "hide",
+     "target": "#td",
+     "dur": 0.6,
+     "note": "It may stop, or degenerate into VF."
+    },
+    {
+     "do": "draw",
+     "target": "#vf",
+     "at": 0.4,
+     "dur": 1.8,
+     "ease": "none"
+    },
+    {
+     "do": "hide",
+     "target": "#l-t",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#l-v",
+     "at": 0.4
+    },
+    {
+     "cue": "m",
+     "do": "show",
+     "target": "#b-m",
+     "pop": true,
+     "note": "Intravenous magnesium; DC shock for VF."
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "Why not the others? {a}A V nodal re-entry and Wolff-Parkinson-White are narrow and regular. {d}Fibrillation has no complexes at all. {e}And atrial fibrillation has no twisting.",
+   "items": [
+    {
+     "cue": "a",
+     "option": "A, B · AVNRT, WPW",
+     "why": "**regular** tachycardias"
+    },
+    {
+     "cue": "d",
+     "option": "D · VF",
+     "why": "no **complexes** at all"
+    },
+    {
+     "cue": "e",
+     "option": "E · AF with block",
+     "why": "irregular, **no twist**"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}A drug that prolongs Q T, then twisting points. {answer}The diagnosis is torsade de pointes.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Long QT + twisting QRS = **torsade**"
+    }
+   ],
+   "answer": "C · **Torsade de pointes**"
+  }
+ ],
+ "look": "plate"
+}

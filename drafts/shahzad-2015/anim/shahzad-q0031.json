@@ -1,0 +1,145 @@
+{
+ "id": "shahzad-q0031",
+ "topic": "Antiarrhythmic drugs",
+ "source": "Shahzad · Q31",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which class one antiarrhythmic drug enhances digitalis toxicity?",
+   "text": "Which **class I** antiarrhythmic **enhances digitalis toxicity?**"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}E. {state}Quinidine.",
+   "options": [
+    "Lidocaine",
+    "Flecainide",
+    "Procainamide",
+    "Disopyramide",
+    "Quinidine"
+   ],
+   "correct": 4,
+   "statement": "**Quinidine** raises digoxin levels."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Over the line",
+   "say": "{s}A patient takes digoxin at a dose that keeps the level safely below the toxic line. {q}Add quinidine, a class one A drug, and the plasma digoxin concentration rises, though the dose has not changed. {k}With a low potassium, the heart becomes more sensitive to digitalis, so toxicity comes even sooner.",
+   "svg": "<svg viewBox=\"0 150 1000 780\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs>\n  <rect x=\"260\" y=\"260\" width=\"140\" height=\"520\" rx=\"10\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"3\"/><rect id=\"gdf\" x=\"266\" y=\"561\" width=\"128\" height=\"213\" rx=\"6\" fill=\"#E6B94F\"/><text class=\"s\" x=\"330.0\" y=\"814\" text-anchor=\"middle\">digoxin in the blood</text>\n  <g id=\"tox\"><path d=\"M60 420 L640 420\" stroke=\"#C0392B\" stroke-width=\"5\" stroke-dasharray=\"14 10\"/><text class=\"bad\" x=\"60\" y=\"406\">toxic</text></g>\n  <g id=\"b-d\"><rect x=\"640\" y=\"300\" width=\"146\" height=\"46\" rx=\"23\" fill=\"#C3952E\"/><text x=\"713.0\" y=\"332\" text-anchor=\"middle\" style=\"fill:#FBF9F4;font-size:26px;font-weight:600\">digoxin</text></g><g id=\"b-q\"><rect x=\"640\" y=\"380\" width=\"210\" height=\"46\" rx=\"23\" fill=\"#C0392B\"/><text x=\"745.0\" y=\"412\" text-anchor=\"middle\" style=\"fill:#FBF9F4;font-size:26px;font-weight:600\">+ quinidine</text></g><g id=\"b-k\"><rect x=\"640\" y=\"460\" width=\"242\" height=\"46\" rx=\"23\" fill=\"#8E5C80\"/><text x=\"761.0\" y=\"492\" text-anchor=\"middle\" style=\"fill:#FBF9F4;font-size:26px;font-weight:600\">low potassium</text></g>\n  <g id=\"l-s\"><text x=\"640\" y=\"590\" text-anchor=\"start\">the same dose</text><text x=\"640\" y=\"624\" text-anchor=\"start\">was safe before</text></g>\n  <g id=\"l-q\"><text class=\"bad\" x=\"640\" y=\"590\" text-anchor=\"start\">quinidine raises</text><text class=\"bad\" x=\"640\" y=\"624\" text-anchor=\"start\">the digoxin level</text></g>\n  <g id=\"l-k\"><text class=\"bad\" x=\"640\" y=\"690\" text-anchor=\"start\">low potassium:</text><text class=\"bad\" x=\"640\" y=\"724\" text-anchor=\"start\">the heart is more</text><text class=\"bad\" x=\"640\" y=\"758\" text-anchor=\"start\">sensitive</text></g>\n</svg>\n",
+   "hidden": [
+    "#b-d",
+    "#b-q",
+    "#b-k",
+    "#l-s",
+    "#l-q",
+    "#l-k"
+   ],
+   "steps": [
+    {
+     "cue": "s",
+     "do": "show",
+     "target": "#b-d",
+     "pop": true,
+     "note": "A stable digoxin level, below the toxic range."
+    },
+    {
+     "do": "show",
+     "target": "#l-s",
+     "at": 0.4
+    },
+    {
+     "cue": "q",
+     "do": "show",
+     "target": "#b-q",
+     "pop": true,
+     "note": "Quinidine increases plasma digoxin concentration."
+    },
+    {
+     "do": "to",
+     "target": "#gdf",
+     "at": 0.6,
+     "dur": 1.8,
+     "to": {
+      "attr": {
+       "y": 378,
+       "height": 396
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#gdf",
+     "at": 1.6,
+     "dur": 0.6,
+     "to": {
+      "fill": "#E8472A"
+     }
+    },
+    {
+     "do": "hide",
+     "target": "#l-s",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#l-q",
+     "at": 0.4
+    },
+    {
+     "cue": "k",
+     "do": "show",
+     "target": "#b-k",
+     "pop": true,
+     "note": "Hypokalaemia sensitises the myocardium to digitalis."
+    },
+    {
+     "do": "to",
+     "target": "#tox",
+     "at": 0.6,
+     "dur": 1.6,
+     "to": {
+      "y": 110
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-k",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "say": "{a}Class one drugs block the fast sodium channels. {b}Of these five, quinidine is the one that raises digoxin, and the danger is greatest with a low potassium.",
+   "title": "Class I, in short",
+   "items": [
+    {
+     "cue": "a",
+     "text": "Class I: **sodium-channel** blockers"
+    },
+    {
+     "cue": "b",
+     "text": "**Quinidine** + digoxin: toxicity, worse with **low K⁺**",
+     "tone": "bad",
+     "icon": "alert"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Quinidine pushes digoxin up. {answer}Quinidine enhances digitalis toxicity.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Digoxin + quinidine: **check the level and K⁺**"
+    }
+   ],
+   "answer": "E · **Quinidine**"
+  }
+ ],
+ "look": "plate"
+}

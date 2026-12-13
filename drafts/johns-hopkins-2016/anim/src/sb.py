@@ -82,13 +82,18 @@ def _tidy(x, key=None):
         x = re.sub(r"\{\+(.+?)\+\}([,.:;?!]+)", r"{+\1\2+}", x)
         x = re.sub(r"\{-(.+?)-\}([,.:;?!]+)", r"{-\1\2-}", x)
     return x
+BOOKS = {"jh": ("johns-hopkins-2016", "jh-q%04d", "Johns Hopkins"), "shahzad": ("shahzad-2015", "shahzad-q%04d", "Shahzad"),
+         "medcos": ("medcosmos-cardiac", "medcos-q%04d", "MedCosmos"), "sesat": ("sesat-13", "sesat-q%04d", "SESAT 13"),
+         "sesats12": ("sesats-12", "sesats12-q%04d", "SESATS 12")}
+BOOK = os.environ.get("YOUTOP_ANIM_BOOK", "jh")      # which book save() writes for (run.py sets it from "shahzad:24")
 def save(n, topic, ref, scenes):
     scenes = _tidy(scenes)
-    lid = 'jh-q%04d' % n
+    bid, pat, name = BOOKS[BOOK]
+    lid = pat % n; out = os.path.join(OUT, '..', '..', bid, 'anim'); os.makedirs(out, exist_ok=True)
     for i, sc in enumerate(scenes):      # the same drawing in two scenes must not share mask and gradient ids (a hidden mask hides what it masks)
         if sc.get('svg'): sc['svg'] = re.sub(r'(id="|url\(#)k(\d+)', lambda m: '%ss%dk%s' % (m.group(1), i, m.group(2)), sc['svg'])
-    b = {"id": lid, "topic": topic, "source": "Johns Hopkins · Q" + ref, "scenes": scenes}
+    b = {"id": lid, "topic": topic, "source": name + " · Q" + ref, "scenes": scenes}
     if LOOK: b["look"] = LOOK
-    with open(os.path.join(OUT, lid + '.json'), 'w', encoding='utf-8') as f:
+    with open(os.path.join(out, lid + '.json'), 'w', encoding='utf-8') as f:
         json.dump(b, f, ensure_ascii=False, indent=1); f.write('\n')
     return lid
