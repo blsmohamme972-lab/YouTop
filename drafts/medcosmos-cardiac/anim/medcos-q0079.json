@@ -1,0 +1,132 @@
+{
+ "id": "medcos-q0079",
+ "topic": "Pure mitral stenosis",
+ "source": "MedCosmos · Q79",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which is not generally associated with mitral stenosis without regurgitation?",
+   "text": "Pure **mitral stenosis:** which is **not** associated?"
+  },
+  {
+   "type": "answer",
+   "say": "The answer is {reveal}C. {state}Left ventricular dilatation.",
+   "options": [
+    "Pulmonary hypertension",
+    "Pulmonary oedema",
+    "Left ventricular dilatation",
+    "Opening snap after S2"
+   ],
+   "correct": 2,
+   "statement": "**LV dilatation.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Behind the narrow valve",
+   "say": "{b}A narrow mitral valve dams the blood behind it. Pressure rises in the left atrium and the lungs, causing pulmonary oedema, and later pulmonary hypertension. {s}The stiff valve snaps open just after the second heart sound. {v}But the left ventricle receives less blood, not more, so it does not dilate.",
+   "svg": "<svg viewBox=\"-200 30 1480 900\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><ellipse cx=\"500\" cy=\"900\" rx=\"300\" ry=\"26\" fill=\"#25282D\" opacity=\".16\" filter=\"url(#soft)\"/><g id=\"svc\"><path d=\"M330 40 L330 262\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#3F4D94\" stroke-width=\"82\"/><mask id=\"s3k1\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M330 40 L330 262\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"76\"/></mask><g mask=\"url(#s3k1)\"><path class=\"dk\" d=\"M330 40 L330 262\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#5B6EBA\" stroke-width=\"76\"/><path class=\"body\" d=\"M330 40 L330 262\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#7F92D6\" stroke-width=\"60.8\" transform=\"translate(-5.3 -6.1)\"/><path class=\"hi\" d=\"M330 40 L330 262\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#AEBBEC\" stroke-width=\"22.8\" transform=\"translate(-11.4 -12.9)\" opacity=\".85\"/></g></g><g id=\"pvs\"><path d=\"M960 300 L796 318 M960 404 L796 392\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"40\"/><mask id=\"s3k2\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M960 300 L796 318 M960 404 L796 392\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"34\"/></mask><g mask=\"url(#s3k2)\"><path class=\"dk\" d=\"M960 300 L796 318 M960 404 L796 392\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"34\"/><path class=\"body\" d=\"M960 300 L796 318 M960 404 L796 392\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"27.2\" transform=\"translate(-2.4 -2.7)\"/><path class=\"hi\" d=\"M960 300 L796 318 M960 404 L796 392\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"10.2\" transform=\"translate(-5.1 -5.8)\" opacity=\".85\"/></g></g><g id=\"body\"><path class=\"wall\" d=\"M300 196 C186 220 146 320 152 430 C160 610 330 790 520 884 C706 790 850 610 856 430 C862 318 820 214 704 196 C628 184 566 196 506 214 C442 196 372 184 300 196 Z\"/><mask id=\"s3k3\"><path d=\"M300 196 C186 220 146 320 152 430 C160 610 330 790 520 884 C706 790 850 610 856 430 C862 318 820 214 704 196 C628 184 566 196 506 214 C442 196 372 184 300 196 Z\" fill=\"#fff\"/><path d=\"M300 196 C186 220 146 320 152 430 C160 610 330 790 520 884 C706 790 850 610 856 430 C862 318 820 214 704 196 C628 184 566 196 506 214 C442 196 372 184 300 196 Z\" fill=\"#000\" transform=\"translate(-9 -11)\"/></mask><path class=\"shade\" d=\"M300 196 C186 220 146 320 152 430 C160 610 330 790 520 884 C706 790 850 610 856 430 C862 318 820 214 704 196 C628 184 566 196 506 214 C442 196 372 184 300 196 Z\" mask=\"url(#s3k3)\"/></g><path id=\"ra\" d=\"M206 300 C210 246 300 236 410 244 L490 254 L490 448 L214 448 C204 402 202 348 206 300 Z\" fill=\"#DDE2F4\" stroke=\"#A9574A\" stroke-width=\"2.5\"/><path id=\"la\" d=\"M510 254 L600 244 C706 236 790 250 798 306 C804 352 800 404 790 448 L510 448 Z\" fill=\"#F7DAD3\" stroke=\"#A9574A\" stroke-width=\"2.5\"/><path id=\"rv\" d=\"M204 496 L466 496 L482 806 C380 766 250 650 204 496 Z\" fill=\"#DDE2F4\" stroke=\"#A9574A\" stroke-width=\"2.5\"/><path id=\"lv\" d=\"M536 496 L786 496 C774 646 664 800 528 852 C518 724 524 600 536 496 Z\" fill=\"#F7DAD3\" stroke=\"#A9574A\" stroke-width=\"2.5\"/><g id=\"tv\"><path class=\"tissue\" style=\"stroke-width:2.5\" d=\"M214 470 C236 520 270 560 300 584 C290 548 270 508 262 470 Z\"/><path class=\"tissue\" style=\"stroke-width:2.5\" d=\"M466 470 C452 520 430 560 404 586 C410 548 420 508 418 470 Z\"/></g><g id=\"mv\"><path id=\"mva1\" class=\"tissue\" style=\"stroke-width:2.5\" d=\"M538 470 C548 520 566 556 596 584 C600 548 606 508 610 470 Z\"/><path id=\"mva2\" class=\"tissue\" style=\"stroke-width:2.5\" d=\"M610 470 C610 508 612 548 616 586 C652 560 660 520 664 470 Z\"/><path class=\"tissue\" style=\"stroke-width:2.5\" d=\"M786 470 C772 520 746 560 716 586 C722 548 734 508 734 470 Z\"/></g><g id=\"h-sv\"><path d=\"M484 258 C496 252 504 252 516 258 L516 300 C504 306 496 306 484 300 Z\" fill=\"#C9B6DA\"/><path d=\"M484 258 C496 252 504 252 516 258 M484 300 C496 306 504 306 516 300\" fill=\"none\" stroke=\"#8C3B30\" stroke-width=\"7\" stroke-linecap=\"round\"/></g><g id=\"h-sec\"><path d=\"M484 320 C496 314 504 314 516 320 L516 392 C504 398 496 398 484 392 Z\" fill=\"#C9B6DA\"/><path d=\"M484 320 C496 314 504 314 516 320 M484 392 C496 398 504 398 516 392\" fill=\"none\" stroke=\"#8C3B30\" stroke-width=\"7\" stroke-linecap=\"round\"/></g><g id=\"h-pri\"><path d=\"M484 408 C496 402 504 402 516 408 L516 448 C504 454 496 454 484 448 Z\" fill=\"#C9B6DA\"/><path d=\"M484 408 C496 402 504 402 516 408 M484 448 C496 454 504 454 516 448\" fill=\"none\" stroke=\"#8C3B30\" stroke-width=\"7\" stroke-linecap=\"round\"/></g><path id=\"h-vsd\" d=\"M462 530 L540 530 L540 586 L462 586 Z\" fill=\"#C9B6DA\"/><path id=\"f-lr\" d=\"M700 330 C620 340 560 356 500 356 C420 356 360 380 330 450 C310 520 320 600 360 680\" fill=\"none\" stroke=\"none\"/><path id=\"f-rl\" d=\"M300 330 C380 340 440 356 500 356 C580 356 640 370 680 400\" fill=\"none\" stroke=\"none\"/><path id=\"f-mr\" d=\"M650 720 C630 640 616 560 614 490 C612 430 640 380 690 330\" fill=\"none\" stroke=\"none\"/><path id=\"f-pri\" d=\"M700 390 C620 410 560 428 500 428 C430 428 380 440 340 470\" fill=\"none\" stroke=\"none\"/>\n  <g id=\"mvt\"><path d=\"M540 470 L780 470\" stroke=\"#7A6520\" stroke-width=\"16\" stroke-linecap=\"round\" stroke-dasharray=\"80 30\"/></g>\n  <path id=\"fp\" d=\"M960 300 C860 320 760 340 660 360\" fill=\"none\" stroke=\"none\"/>\n  <g id=\"ph\"><path d=\"M-180 820 L-150 820 L-140 760 L-130 880 L-120 820 L-40 820 L-30 780 L-20 860 L-10 820 L20 820 L28 790 L36 850 L44 820 L140 820\" fill=\"none\" stroke=\"#25282D\" stroke-width=\"4\"/><text class=\"s\" x=\"-145\" y=\"740\">S1</text><text class=\"s\" x=\"-30\" y=\"740\">S2</text><text class=\"hl\" x=\"20\" y=\"740\">OS</text></g>\n  <g id=\"l-b\"><path class=\"lead\" d=\"M860 108 L900 310\"/><circle class=\"dot\" cx=\"900\" cy=\"310\" r=\"6\"/><text class=\"bad\" x=\"870\" y=\"120\" text-anchor=\"start\">pressure backs up:</text><text class=\"bad\" x=\"870\" y=\"156\" text-anchor=\"start\">pulmonary oedema, then</text><text class=\"bad\" x=\"870\" y=\"192\" text-anchor=\"start\">pulmonary hypertension</text></g>\n  <g id=\"l-v\"><path class=\"lead\" d=\"M860 608 L650 650\"/><circle class=\"dot\" cx=\"650\" cy=\"650\" r=\"6\"/><text class=\"good\" x=\"870\" y=\"620\" text-anchor=\"start\">the left ventricle gets</text><text class=\"good\" x=\"870\" y=\"656\" text-anchor=\"start\">less blood: it does</text><text class=\"good\" x=\"870\" y=\"692\" text-anchor=\"start\">not dilate</text></g>\n  <g id=\"l-s\"><text class=\"hl\" x=\"130\" y=\"620\" text-anchor=\"end\">a stiff valve snaps</text><text class=\"hl\" x=\"130\" y=\"656\" text-anchor=\"end\">open after S2</text></g>\n</svg>\n",
+   "hidden": [
+    "#h-sv",
+    "#h-sec",
+    "#h-pri",
+    "#h-vsd",
+    "#mvt",
+    "#ph",
+    "#l-b",
+    "#l-v",
+    "#l-s"
+   ],
+   "steps": [
+    {
+     "cue": "b",
+     "do": "show",
+     "target": "#mvt",
+     "dur": 0.5
+    },
+    {
+     "do": "flow",
+     "path": "#fp",
+     "at": 0.4,
+     "count": 8,
+     "dur": 2.0,
+     "color": "#C0392B",
+     "r": 8,
+     "note": "Back pressure: oedema, then pulmonary hypertension."
+    },
+    {
+     "do": "pulse",
+     "target": "#la",
+     "at": 0.6,
+     "times": 2,
+     "scale": 1.04
+    },
+    {
+     "do": "show",
+     "target": "#l-b",
+     "at": 0.8
+    },
+    {
+     "cue": "s",
+     "do": "draw",
+     "target": "#ph path",
+     "dur": 1.2
+    },
+    {
+     "cue": "s",
+     "do": "show",
+     "target": "#ph",
+     "dur": 0.3,
+     "note": "Opening snap after S2."
+    },
+    {
+     "do": "show",
+     "target": "#l-s",
+     "at": 0.8
+    },
+    {
+     "cue": "v",
+     "do": "to",
+     "target": "#lv",
+     "dur": 1.0,
+     "note": "An underfilled LV: no dilatation.",
+     "to": {
+      "scale": 0.9,
+      "svgOrigin": "650 650"
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-v",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{a}Pulmonary hypertension, pulmonary oedema and an opening snap are all classic findings of mitral stenosis, so they are associated with it.",
+   "items": [
+    {
+     "cue": "a",
+     "option": "Pulmonary hypertension, oedema, opening snap",
+     "why": "**Classic** findings of MS."
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Pressure behind the valve; an underfilled ventricle in front. {answer}Left ventricular dilatation.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "MS spares the **LV**"
+    }
+   ],
+   "answer": "C · **LV dilatation**"
+  }
+ ],
+ "look": "plate"
+}

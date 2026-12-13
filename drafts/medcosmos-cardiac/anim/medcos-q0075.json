@@ -1,0 +1,121 @@
+{
+ "id": "medcos-q0075",
+ "topic": "Repair or replace the mitral valve",
+ "source": "MedCosmos · Q75",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which is a relative indication for mitral replacement rather than repair?",
+   "text": "Mitral **replace** rather than **repair?**"
+  },
+  {
+   "type": "answer",
+   "say": "The answer is {reveal}A. {state}Extensive leaflet calcification.",
+   "options": [
+    "Extensive leaflet calcification",
+    "Mitral regurgitation",
+    "Ruptured chord, anterior leaflet",
+    "Significant annular dilatation"
+   ],
+   "correct": 0,
+   "statement": "**Extensive calcification.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Stone does not stitch",
+   "say": "{r}Most leaking mitral valves can be repaired: a ruptured chord is replaced or the leaflet resected, and a dilated annulus is reshaped with a ring. {c}But when the leaflets are heavily calcified, stitches will not hold, and the valve is replaced.",
+   "svg": "<svg viewBox=\"60 160 1200 640\" xmlns=\"http://www.w3.org/2000/svg\">\n<g id=\"mvx\"><ellipse id=\"mvxa\" cx=\"450\" cy=\"460\" rx=\"230\" ry=\"150\" fill=\"#F3D3C4\" stroke=\"#A9574A\" stroke-width=\"10\"/><path d=\"M240 470 C335.0 527.5 565.0 527.5 660 470\" fill=\"none\" stroke=\"#7A3B30\" stroke-width=\"7\" stroke-linecap=\"round\"/><text class=\"s\" x=\"450\" y=\"408\" text-anchor=\"middle\">anterior leaflet</text><text class=\"s\" x=\"450\" y=\"572\" text-anchor=\"middle\">posterior</text></g>\n  <g id=\"ring\"><ellipse cx=\"450\" cy=\"460\" rx=\"214\" ry=\"138\" fill=\"none\" stroke=\"#4E545B\" stroke-width=\"12\" stroke-dasharray=\"40 10\"/></g>\n  <path id=\"ch\" d=\"M450 380 C470 330 500 300 520 280\" fill=\"none\" stroke=\"#C0392B\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n  <g id=\"cal\"><circle cx=\"330\" cy=\"420\" r=\"22\" fill=\"#F4EFD9\" stroke=\"#9A8F6A\" stroke-width=\"3\"/><circle cx=\"380\" cy=\"400\" r=\"16\" fill=\"#F4EFD9\" stroke=\"#9A8F6A\" stroke-width=\"3\"/><circle cx=\"520\" cy=\"410\" r=\"20\" fill=\"#F4EFD9\" stroke=\"#9A8F6A\" stroke-width=\"3\"/><circle cx=\"570\" cy=\"430\" r=\"14\" fill=\"#F4EFD9\" stroke=\"#9A8F6A\" stroke-width=\"3\"/><circle cx=\"420\" cy=\"520\" r=\"18\" fill=\"#F4EFD9\" stroke=\"#9A8F6A\" stroke-width=\"3\"/><circle cx=\"500\" cy=\"530\" r=\"22\" fill=\"#F4EFD9\" stroke=\"#9A8F6A\" stroke-width=\"3\"/><circle cx=\"300\" cy=\"500\" r=\"14\" fill=\"#F4EFD9\" stroke=\"#9A8F6A\" stroke-width=\"3\"/><circle cx=\"600\" cy=\"500\" r=\"16\" fill=\"#F4EFD9\" stroke=\"#9A8F6A\" stroke-width=\"3\"/></g>\n  <g id=\"l-r\"><path class=\"lead\" d=\"M750 248 L520 300\"/><circle class=\"dot\" cx=\"520\" cy=\"300\" r=\"6\"/><text class=\"good\" x=\"760\" y=\"260\" text-anchor=\"start\">a dilated annulus, a</text><text class=\"good\" x=\"760\" y=\"296\" text-anchor=\"start\">ruptured chord:</text><text class=\"good\" x=\"760\" y=\"332\" text-anchor=\"start\">usually repaired</text></g>\n  <g id=\"l-c\"><path class=\"lead\" d=\"M750 508 L600 500\"/><circle class=\"dot\" cx=\"600\" cy=\"500\" r=\"6\"/><text class=\"bad\" x=\"760\" y=\"520\" text-anchor=\"start\">extensive calcium: a</text><text class=\"bad\" x=\"760\" y=\"556\" text-anchor=\"start\">repair will not hold,</text><text class=\"bad\" x=\"760\" y=\"592\" text-anchor=\"start\">so replace it</text></g>\n</svg>\n",
+   "hidden": [
+    "#ring",
+    "#ch",
+    "#cal",
+    "#l-r",
+    "#l-c"
+   ],
+   "steps": [
+    {
+     "cue": "r",
+     "do": "draw",
+     "target": "#ch",
+     "dur": 0.6,
+     "note": "Ruptured chorda: repairable."
+    },
+    {
+     "do": "show",
+     "target": "#ring",
+     "at": 0.8,
+     "dur": 0.8,
+     "note": "Annuloplasty ring for a dilated annulus."
+    },
+    {
+     "do": "show",
+     "target": "#l-r",
+     "at": 0.6
+    },
+    {
+     "cue": "c",
+     "do": "hide",
+     "target": "#ring",
+     "dur": 0.3
+    },
+    {
+     "cue": "c",
+     "do": "hide",
+     "target": "#ch",
+     "dur": 0.3
+    },
+    {
+     "cue": "c",
+     "do": "show",
+     "target": "#cal",
+     "at": 0.3,
+     "dur": 1.2,
+     "note": "Extensive calcification: replace."
+    },
+    {
+     "do": "show",
+     "target": "#l-c",
+     "at": 0.8
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "say": "{v}Repair keeps the valve and its chords, so the ventricle works better. {w}And it avoids lifelong warfarin. {m}Regurgitation, a ruptured anterior chord, or a dilated annulus are all usually repairable.",
+   "title": "Why repair is preferred",
+   "items": [
+    {
+     "cue": "v",
+     "text": "Preserves ventricular function",
+     "tone": "good"
+    },
+    {
+     "cue": "w",
+     "text": "No lifelong anticoagulation",
+     "tone": "good"
+    },
+    {
+     "cue": "m",
+     "text": "B, C, D: usually repairable",
+     "sub": "not reasons to replace"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Repair whenever you can; calcium forces replacement. {answer}Extensive leaflet calcification.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "**Calcified** leaflets: replace"
+    }
+   ],
+   "answer": "A · **Calcification**"
+  }
+ ],
+ "look": "plate"
+}
