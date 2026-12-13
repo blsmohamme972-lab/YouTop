@@ -1,0 +1,110 @@
+{
+ "id": "medcos-q0056",
+ "topic": "Emergency versus elective bypass",
+ "source": "MedCosmos · Q56",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Comparing elective bypass, X, with emergency bypass after failed angioplasty, Y: which is accurate?",
+   "text": "Elective CABG (**X**) vs emergency after failed PTCA (**Y**)?"
+  },
+  {
+   "type": "answer",
+   "say": "The answer is {reveal}C. {state}Both the operative mortality and the perioperative infarction rate are higher in Y.",
+   "options": [
+    "Mortality higher in Y, infarction unchanged",
+    "Mortality unchanged, infarction higher in Y",
+    "Both higher in Y than in X",
+    "No difference"
+   ],
+   "correct": 2,
+   "statement": "**Both higher in Y.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Both worse in an emergency",
+   "say": "{x}Elective bypass carries a low mortality and few infarctions. {y}Bypass rushed in after a failed angioplasty has a higher mortality, {i}and more perioperative infarctions, {w}because the muscle is already ischaemic when the operation begins.",
+   "svg": "<svg viewBox=\"0 60 1200 820\" xmlns=\"http://www.w3.org/2000/svg\">\n  <path d=\"M80 700 L1120 700\" stroke=\"#8F8A80\" stroke-width=\"4\"/>\n  <text class=\"big\" x=\"300\" y=\"150\" text-anchor=\"middle\">Operative mortality</text><text class=\"big\" x=\"860\" y=\"150\" text-anchor=\"middle\">Perioperative infarction</text>\n  <g id=\"m1\"><rect x=\"180\" y=\"580\" width=\"110\" height=\"120\" rx=\"8\" fill=\"#8F8A80\"/><text class=\"s\" x=\"235\" y=\"740\" text-anchor=\"middle\">X</text></g><g id=\"m2\"><rect x=\"330\" y=\"320\" width=\"110\" height=\"380\" rx=\"8\" fill=\"#C0392B\"/><text class=\"s\" x=\"385\" y=\"740\" text-anchor=\"middle\">Y</text></g>\n  <g id=\"i1\"><rect x=\"740\" y=\"560\" width=\"110\" height=\"140\" rx=\"8\" fill=\"#8F8A80\"/><text class=\"s\" x=\"795\" y=\"740\" text-anchor=\"middle\">X</text></g><g id=\"i2\"><rect x=\"890\" y=\"300\" width=\"110\" height=\"400\" rx=\"8\" fill=\"#C0392B\"/><text class=\"s\" x=\"945\" y=\"740\" text-anchor=\"middle\">Y</text></g>\n  <text class=\"s\" x=\"80\" y=\"800\">X: elective bypass · Y: emergency after failed angioplasty</text>\n  <g id=\"l-w\"><text class=\"bad\" x=\"80\" y=\"850\" text-anchor=\"start\">Y: the muscle is already ischaemic when the operation starts</text></g>\n</svg>\n",
+   "hidden": [
+    "#m1",
+    "#m2",
+    "#i1",
+    "#i2",
+    "#l-w"
+   ],
+   "steps": [
+    {
+     "cue": "x",
+     "do": "draw",
+     "target": "#m1 rect",
+     "dur": 0.6
+    },
+    {
+     "do": "show",
+     "target": "#m1",
+     "at": 0.0,
+     "dur": 0.3
+    },
+    {
+     "do": "show",
+     "target": "#i1",
+     "at": 0.4,
+     "dur": 0.6,
+     "note": "Elective: low mortality, few infarctions."
+    },
+    {
+     "cue": "y",
+     "do": "show",
+     "target": "#m2",
+     "dur": 0.8,
+     "note": "Emergency after failed PTCA: higher mortality."
+    },
+    {
+     "cue": "i",
+     "do": "show",
+     "target": "#i2",
+     "dur": 0.8,
+     "note": "And more perioperative infarctions."
+    },
+    {
+     "cue": "w",
+     "do": "show",
+     "target": "#l-w",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{a}The infarction rate is not unchanged. {b}Nor is the mortality. The book prints option C the wrong way round; it is shown corrected.",
+   "items": [
+    {
+     "cue": "a",
+     "option": "Infarction unchanged",
+     "why": "**Higher** in Y."
+    },
+    {
+     "cue": "b",
+     "option": "Mortality unchanged",
+     "why": "**Higher** in Y."
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}An emergency starts with muscle already at risk. {answer}Both are higher in Y.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Emergency: **both worse**"
+    }
+   ],
+   "answer": "C · **Both higher in Y**"
+  }
+ ],
+ "look": "plate"
+}

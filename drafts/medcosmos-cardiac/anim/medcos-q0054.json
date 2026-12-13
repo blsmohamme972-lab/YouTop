@@ -1,0 +1,117 @@
+{
+ "id": "medcos-q0054",
+ "topic": "Septal rupture after infarction",
+ "source": "MedCosmos · Q54",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. After acute myocardial infarction, how often does a ventricular septal defect occur?",
+   "text": "Post-infarction **VSD:** how often?"
+  },
+  {
+   "type": "answer",
+   "say": "The answer is {reveal}D. {state}Two percent or less.",
+   "options": [
+    "20%",
+    "10%",
+    "15%",
+    "2% or less"
+   ],
+   "correct": 3,
+   "statement": "**2% or less.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "A tear in the septum",
+   "say": "{i}An infarction can involve the ventricular septum. {r}Usually within the first week, the dead muscle tears, and a new defect opens. {f}Blood rushes from the left ventricle to the right. {m}A new, harsh pansystolic murmur appears, with sudden failure or shock.",
+   "svg": "<svg viewBox=\"-200 30 1480 900\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><ellipse cx=\"500\" cy=\"900\" rx=\"300\" ry=\"26\" fill=\"#25282D\" opacity=\".16\" filter=\"url(#soft)\"/><g id=\"svc\"><path d=\"M330 40 L330 262\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#3F4D94\" stroke-width=\"82\"/><mask id=\"s3k1\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M330 40 L330 262\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"76\"/></mask><g mask=\"url(#s3k1)\"><path class=\"dk\" d=\"M330 40 L330 262\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#5B6EBA\" stroke-width=\"76\"/><path class=\"body\" d=\"M330 40 L330 262\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#7F92D6\" stroke-width=\"60.8\" transform=\"translate(-5.3 -6.1)\"/><path class=\"hi\" d=\"M330 40 L330 262\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#AEBBEC\" stroke-width=\"22.8\" transform=\"translate(-11.4 -12.9)\" opacity=\".85\"/></g></g><g id=\"pvs\"><path d=\"M960 300 L796 318 M960 404 L796 392\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"40\"/><mask id=\"s3k2\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M960 300 L796 318 M960 404 L796 392\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"34\"/></mask><g mask=\"url(#s3k2)\"><path class=\"dk\" d=\"M960 300 L796 318 M960 404 L796 392\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"34\"/><path class=\"body\" d=\"M960 300 L796 318 M960 404 L796 392\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"27.2\" transform=\"translate(-2.4 -2.7)\"/><path class=\"hi\" d=\"M960 300 L796 318 M960 404 L796 392\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"10.2\" transform=\"translate(-5.1 -5.8)\" opacity=\".85\"/></g></g><g id=\"body\"><path class=\"wall\" d=\"M300 196 C186 220 146 320 152 430 C160 610 330 790 520 884 C706 790 850 610 856 430 C862 318 820 214 704 196 C628 184 566 196 506 214 C442 196 372 184 300 196 Z\"/><mask id=\"s3k3\"><path d=\"M300 196 C186 220 146 320 152 430 C160 610 330 790 520 884 C706 790 850 610 856 430 C862 318 820 214 704 196 C628 184 566 196 506 214 C442 196 372 184 300 196 Z\" fill=\"#fff\"/><path d=\"M300 196 C186 220 146 320 152 430 C160 610 330 790 520 884 C706 790 850 610 856 430 C862 318 820 214 704 196 C628 184 566 196 506 214 C442 196 372 184 300 196 Z\" fill=\"#000\" transform=\"translate(-9 -11)\"/></mask><path class=\"shade\" d=\"M300 196 C186 220 146 320 152 430 C160 610 330 790 520 884 C706 790 850 610 856 430 C862 318 820 214 704 196 C628 184 566 196 506 214 C442 196 372 184 300 196 Z\" mask=\"url(#s3k3)\"/></g><path id=\"ra\" d=\"M206 300 C210 246 300 236 410 244 L490 254 L490 448 L214 448 C204 402 202 348 206 300 Z\" fill=\"#DDE2F4\" stroke=\"#A9574A\" stroke-width=\"2.5\"/><path id=\"la\" d=\"M510 254 L600 244 C706 236 790 250 798 306 C804 352 800 404 790 448 L510 448 Z\" fill=\"#F7DAD3\" stroke=\"#A9574A\" stroke-width=\"2.5\"/><path id=\"rv\" d=\"M204 496 L466 496 L482 806 C380 766 250 650 204 496 Z\" fill=\"#DDE2F4\" stroke=\"#A9574A\" stroke-width=\"2.5\"/><path id=\"lv\" d=\"M536 496 L786 496 C774 646 664 800 528 852 C518 724 524 600 536 496 Z\" fill=\"#F7DAD3\" stroke=\"#A9574A\" stroke-width=\"2.5\"/><g id=\"tv\"><path class=\"tissue\" style=\"stroke-width:2.5\" d=\"M214 470 C236 520 270 560 300 584 C290 548 270 508 262 470 Z\"/><path class=\"tissue\" style=\"stroke-width:2.5\" d=\"M466 470 C452 520 430 560 404 586 C410 548 420 508 418 470 Z\"/></g><g id=\"mv\"><path id=\"mva1\" class=\"tissue\" style=\"stroke-width:2.5\" d=\"M538 470 C548 520 566 556 596 584 C600 548 606 508 610 470 Z\"/><path id=\"mva2\" class=\"tissue\" style=\"stroke-width:2.5\" d=\"M610 470 C610 508 612 548 616 586 C652 560 660 520 664 470 Z\"/><path class=\"tissue\" style=\"stroke-width:2.5\" d=\"M786 470 C772 520 746 560 716 586 C722 548 734 508 734 470 Z\"/></g><g id=\"h-sv\"><path d=\"M484 258 C496 252 504 252 516 258 L516 300 C504 306 496 306 484 300 Z\" fill=\"#C9B6DA\"/><path d=\"M484 258 C496 252 504 252 516 258 M484 300 C496 306 504 306 516 300\" fill=\"none\" stroke=\"#8C3B30\" stroke-width=\"7\" stroke-linecap=\"round\"/></g><g id=\"h-sec\"><path d=\"M484 320 C496 314 504 314 516 320 L516 392 C504 398 496 398 484 392 Z\" fill=\"#C9B6DA\"/><path d=\"M484 320 C496 314 504 314 516 320 M484 392 C496 398 504 398 516 392\" fill=\"none\" stroke=\"#8C3B30\" stroke-width=\"7\" stroke-linecap=\"round\"/></g><g id=\"h-pri\"><path d=\"M484 408 C496 402 504 402 516 408 L516 448 C504 454 496 454 484 448 Z\" fill=\"#C9B6DA\"/><path d=\"M484 408 C496 402 504 402 516 408 M484 448 C496 454 504 454 516 448\" fill=\"none\" stroke=\"#8C3B30\" stroke-width=\"7\" stroke-linecap=\"round\"/></g><path id=\"h-vsd\" d=\"M462 530 L540 530 L540 586 L462 586 Z\" fill=\"#C9B6DA\"/><path id=\"f-lr\" d=\"M700 330 C620 340 560 356 500 356 C420 356 360 380 330 450 C310 520 320 600 360 680\" fill=\"none\" stroke=\"none\"/><path id=\"f-rl\" d=\"M300 330 C380 340 440 356 500 356 C580 356 640 370 680 400\" fill=\"none\" stroke=\"none\"/><path id=\"f-mr\" d=\"M650 720 C630 640 616 560 614 490 C612 430 640 380 690 330\" fill=\"none\" stroke=\"none\"/><path id=\"f-pri\" d=\"M700 390 C620 410 560 428 500 428 C430 428 380 440 340 470\" fill=\"none\" stroke=\"none\"/>\n  <path id=\"inf\" d=\"M470 640 C480 700 500 760 520 820 C540 780 548 700 540 640 Z\" fill=\"#7C3A30\" opacity=\".55\"/>\n  <path id=\"rup\" d=\"M478 700 L540 692 L540 730 L482 740 Z\" fill=\"#C9B6DA\"/>\n  <path id=\"fv\" d=\"M650 700 C600 712 560 716 510 716 C460 716 420 700 380 690\" fill=\"none\" stroke=\"none\"/>\n  <g id=\"mur\"><path d=\"M880 640 C902 670 902 720 880 750\" fill=\"none\" stroke=\"#2D6CB0\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M906 640 C928 670 928 720 906 750\" fill=\"none\" stroke=\"#2D6CB0\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M932 640 C954 670 954 720 932 750\" fill=\"none\" stroke=\"#2D6CB0\" stroke-width=\"6\" stroke-linecap=\"round\"/></g>\n  <g id=\"l-r\"><path class=\"lead\" d=\"M140 588 L500 716\"/><circle class=\"dot\" cx=\"500\" cy=\"716\" r=\"6\"/><text class=\"bad\" x=\"130\" y=\"600\" text-anchor=\"end\">the infarcted septum</text><text class=\"bad\" x=\"130\" y=\"636\" text-anchor=\"end\">tears: a new VSD</text></g>\n  <g id=\"l-m\"><text class=\"bad\" x=\"870\" y=\"520\" text-anchor=\"start\">harsh pansystolic murmur,</text><text class=\"bad\" x=\"870\" y=\"556\" text-anchor=\"start\">sudden failure or shock</text></g>\n</svg>\n",
+   "hidden": [
+    "#h-sv",
+    "#h-sec",
+    "#h-pri",
+    "#h-vsd",
+    "#inf",
+    "#rup",
+    "#mur",
+    "#l-r",
+    "#l-m"
+   ],
+   "steps": [
+    {
+     "cue": "i",
+     "do": "show",
+     "target": "#inf",
+     "dur": 1.0,
+     "note": "Septal infarction."
+    },
+    {
+     "cue": "r",
+     "do": "show",
+     "target": "#rup",
+     "pop": true,
+     "note": "Septal rupture, usually in the first week."
+    },
+    {
+     "do": "show",
+     "target": "#l-r",
+     "at": 0.3
+    },
+    {
+     "cue": "f",
+     "do": "flow",
+     "path": "#fv",
+     "count": 8,
+     "dur": 1.6,
+     "color": "#C0392B",
+     "r": 8
+    },
+    {
+     "cue": "m",
+     "do": "show",
+     "target": "#mur",
+     "dur": 0.4,
+     "note": "New pansystolic murmur, heart failure, shock."
+    },
+    {
+     "do": "pulse",
+     "target": "#mur",
+     "at": 0.4,
+     "times": 3,
+     "scale": 1.1
+    },
+    {
+     "do": "show",
+     "target": "#l-m",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "say": "{n}It complicates about one to two percent of infarctions, and fewer since early reperfusion. Most patients need urgent repair: the defect grows, and medical treatment alone carries a very high mortality.",
+   "title": "Rare, and rarer now",
+   "cue": "n",
+   "value": "2",
+   "unit": "%",
+   "prefix": "≤",
+   "caption": "of acute infarctions",
+   "sub": "fewer since early reperfusion"
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Rare, early, and urgent. {answer}Two percent or less.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Rare, but **repair urgently**"
+    }
+   ],
+   "answer": "D · **≤ 2%**"
+  }
+ ],
+ "look": "plate"
+}
