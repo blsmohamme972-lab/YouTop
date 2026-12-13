@@ -1,0 +1,216 @@
+{
+ "id": "jh-q0359",
+ "topic": "Congenitally corrected transposition",
+ "source": "Johns Hopkins · Q75.5",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which of the following is not performed during an anatomic biventricular repair?",
+   "text": "Which is **not** performed in an **anatomic biventricular repair?**"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}E. {state}An extracardiac Fontan procedure.",
+   "options": [
+    "An intraatrial switch",
+    "An LV to aortic intracardiac baffle in the setting of VSD and PS",
+    "A Rastelli procedure",
+    "A Glenn anastomosis",
+    "An extracardiac Fontan procedure"
+   ],
+   "correct": 4,
+   "statement": "A **Fontan** is a one-ventricle route: not an anatomic repair."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "The double switch",
+   "say": "{n}In corrected transposition the ventricles are exchanged. Red blood from the left atrium enters a morphological right ventricle, which must pump to the body, and in time it fails. {a}The anatomic repair crosses the venous returns with an atrial switch, {s}and exchanges the great arteries with an arterial switch. Now the morphological left ventricle serves the body. {r}With a septal defect and pulmonary stenosis, a Rastelli tunnel and conduit take the place of the arterial switch, and a Glenn is often added. {f}A Fontan is the opposite idea: a circulation with one ventricle.",
+   "svg": "<svg viewBox=\"-170 40 1100 800\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs>\n  <path id=\"ao\" class=\"artery\" style=\"stroke-width:50\" d=\"M456 214 C452 150 440 110 400 70\"/>\n  <path class=\"vein\" style=\"stroke-width:44\" d=\"M520 210 C540 150 600 110 660 100\"/>\n  <path id=\"hbody\" class=\"muscle\" d=\"M450 170 C330 150 190 200 180 350 C170 520 300 700 520 800 C640 720 760 560 750 380 C745 230 600 150 450 170 Z\"/>\n  <path id=\"ra\" class=\"cavity\" style=\"fill:#DCE4F4\" d=\"M212 340 C212 252 330 224 408 250 L408 400 L226 400 C216 380 212 360 212 340 Z\"/>\n  <path id=\"la\" class=\"cavity\" d=\"M494 240 C590 212 714 262 718 360 L714 400 L494 400 Z\"/>\n  <path id=\"rv\" class=\"cavity\" style=\"fill:#DCE4F4\" d=\"M236 440 L408 440 L430 698 C340 650 262 560 236 440 Z\"/>\n  <path id=\"lv\" class=\"cavity\" d=\"M494 440 L714 440 C700 580 622 700 526 762 C502 700 494 560 494 440 Z\"/>\n  <path id=\"lvot\" class=\"cavity\" d=\"M436 214 L476 214 L494 440 L462 440 Z\"/>\n  <g id=\"av\"><path class=\"leaflet\" style=\"stroke-width:7\" d=\"M436 222 L454 244 M476 222 L458 244\"/></g>\n  <g id=\"tv\"><path class=\"leaflet\" style=\"stroke-width:7\" d=\"M236 420 L300 432 M408 420 L344 432\"/></g>\n  <g id=\"mv\"><path class=\"leaflet\" style=\"stroke-width:7\" d=\"M508 420 L574 434 M714 420 L640 434\"/></g>\n\n  <text id=\"t-l\" x=\"322\" y=\"560\" text-anchor=\"middle\" style=\"font-size:44px;font-weight:700;fill:#25282D\">LV</text><text class=\"s\" x=\"322\" y=\"618\" text-anchor=\"middle\">morphological</text>\n  <text id=\"t-r\" x=\"604\" y=\"560\" text-anchor=\"middle\" style=\"font-size:44px;font-weight:700;fill:#25282D\">RV</text><text class=\"s\" x=\"604\" y=\"618\" text-anchor=\"middle\">morphological</text>\n  <path id=\"f1\" d=\"M310 310 C380 380 520 430 600 640\" fill=\"none\" stroke=\"none\"/><path id=\"f2\" d=\"M610 310 C530 380 390 430 320 640\" fill=\"none\" stroke=\"none\"/>\n  <path id=\"f0\" d=\"M610 310 C612 400 606 520 600 640\" fill=\"none\" stroke=\"none\"/>\n  <g id=\"b-a\"><rect x=\"-150\" y=\"330\" width=\"242\" height=\"46\" rx=\"23\" fill=\"#2F7D5B\"/><text x=\"-29.0\" y=\"362\" text-anchor=\"middle\" style=\"fill:#FBF9F4;font-size:26px;font-weight:600\">atrial switch</text></g><g id=\"b-s\"><rect x=\"-150\" y=\"400\" width=\"274\" height=\"46\" rx=\"23\" fill=\"#2F7D5B\"/><text x=\"-13.0\" y=\"432\" text-anchor=\"middle\" style=\"fill:#FBF9F4;font-size:26px;font-weight:600\">arterial switch</text></g><g id=\"b-r\"><rect x=\"-150\" y=\"470\" width=\"162\" height=\"46\" rx=\"23\" fill=\"#2F7D5B\"/><text x=\"-69.0\" y=\"502\" text-anchor=\"middle\" style=\"fill:#FBF9F4;font-size:26px;font-weight:600\">Rastelli</text></g><g id=\"b-g\"><rect x=\"-150\" y=\"540\" width=\"114\" height=\"46\" rx=\"23\" fill=\"#2F7D5B\"/><text x=\"-93.0\" y=\"572\" text-anchor=\"middle\" style=\"fill:#FBF9F4;font-size:26px;font-weight:600\">Glenn</text></g>\n  <g id=\"b-f\"><rect x=\"-150\" y=\"660\" width=\"130\" height=\"46\" rx=\"23\" fill=\"#8A9099\"/><text x=\"-85.0\" y=\"692\" text-anchor=\"middle\" style=\"fill:#FBF9F4;font-size:26px;font-weight:600\">Fontan</text></g><path id=\"strike\" d=\"M-160 684 L0 684\" stroke=\"#25282D\" stroke-width=\"4\" stroke-linecap=\"round\" fill=\"none\"/>\n  <g id=\"l-n\"><text class=\"bad\" x=\"-140\" y=\"130\" text-anchor=\"start\">Corrected transposition:</text><text class=\"bad\" x=\"-140\" y=\"166\" text-anchor=\"start\">the right ventricle</text><text class=\"bad\" x=\"-140\" y=\"202\" text-anchor=\"start\">pumps to the body</text></g>\n  <g id=\"l-a\"><text class=\"hl\" x=\"-140\" y=\"130\" text-anchor=\"start\">Atrial switch:</text><text class=\"hl\" x=\"-140\" y=\"166\" text-anchor=\"start\">the venous returns</text><text class=\"hl\" x=\"-140\" y=\"202\" text-anchor=\"start\">are crossed</text></g>\n  <g id=\"l-s\"><text class=\"good\" x=\"-140\" y=\"130\" text-anchor=\"start\">Arterial switch:</text><text class=\"good\" x=\"-140\" y=\"166\" text-anchor=\"start\">the left ventricle</text><text class=\"good\" x=\"-140\" y=\"202\" text-anchor=\"start\">takes the aorta</text></g>\n  <g id=\"l-f\"><text class=\"s\" x=\"-150\" y=\"740\" text-anchor=\"start\">one-ventricle</text><text class=\"s\" x=\"-150\" y=\"770\" text-anchor=\"start\">route: not part</text></g>\n</svg>\n",
+   "hidden": [
+    "#b-a",
+    "#b-s",
+    "#b-r",
+    "#b-g",
+    "#b-f",
+    "#l-n",
+    "#l-a",
+    "#l-s",
+    "#l-f"
+   ],
+   "steps": [
+    {
+     "cue": "n",
+     "do": "flow",
+     "path": "#f0",
+     "until": "a",
+     "count": 4,
+     "dur": 1.6,
+     "color": "#C0392B",
+     "r": 9,
+     "note": "ccTGA: the morphological right ventricle is the systemic ventricle."
+    },
+    {
+     "do": "show",
+     "target": "#l-n",
+     "at": 0.2
+    },
+    {
+     "do": "pulse",
+     "target": "#t-r",
+     "at": 0.6,
+     "times": 2,
+     "scale": 1.2
+    },
+    {
+     "cue": "a",
+     "do": "flow",
+     "path": "#f1",
+     "until": "r",
+     "count": 4,
+     "dur": 1.6,
+     "color": "#5B6EBA",
+     "r": 9,
+     "note": "Atrial switch (Senning or Mustard): the venous returns are redirected."
+    },
+    {
+     "do": "flow",
+     "path": "#f2",
+     "at": 0.3,
+     "until": "r",
+     "count": 4,
+     "dur": 1.6,
+     "color": "#C0392B",
+     "r": 9
+    },
+    {
+     "do": "show",
+     "target": "#b-a",
+     "at": 0.3,
+     "pop": true
+    },
+    {
+     "do": "hide",
+     "target": "#l-n",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#l-a",
+     "at": 0.3
+    },
+    {
+     "cue": "s",
+     "do": "show",
+     "target": "#b-s",
+     "pop": true,
+     "note": "Arterial switch: the morphological left ventricle becomes systemic."
+    },
+    {
+     "do": "to",
+     "target": "#lv",
+     "dur": 0.8,
+     "to": {
+      "fill": "#DCE4F4"
+     }
+    },
+    {
+     "do": "to",
+     "target": "#rv",
+     "dur": 0.8,
+     "to": {
+      "fill": "#F8E6E1"
+     }
+    },
+    {
+     "do": "pulse",
+     "target": "#t-l",
+     "at": 0.6,
+     "times": 2,
+     "scale": 1.2
+    },
+    {
+     "do": "to",
+     "target": "#lvot, #av",
+     "dur": 0.6,
+     "to": {
+      "opacity": 0
+     }
+    },
+    {
+     "do": "hide",
+     "target": "#l-a",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#l-s",
+     "at": 0.3
+    },
+    {
+     "cue": "r",
+     "do": "show",
+     "target": "#b-r",
+     "pop": true,
+     "note": "With VSD and pulmonary stenosis: a Rastelli-type repair; a Glenn is often added."
+    },
+    {
+     "do": "show",
+     "target": "#b-g",
+     "at": 2.6,
+     "pop": true
+    },
+    {
+     "cue": "f",
+     "do": "show",
+     "target": "#b-f",
+     "pop": true,
+     "note": "A Fontan is a single-ventricle pathway: not part of a biventricular repair."
+    },
+    {
+     "do": "draw",
+     "target": "#strike",
+     "at": 0.8,
+     "dur": 0.5
+    },
+    {
+     "do": "show",
+     "target": "#l-f",
+     "at": 1.2
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "say": "{a}A right ventricle is not built for a lifetime of systemic pressure. {b}The anatomic repair gives that work back to the left ventricle.",
+   "title": "Why bother",
+   "items": [
+    {
+     "cue": "a",
+     "text": "A systemic **right** ventricle fails with time",
+     "icon": "alert"
+    },
+    {
+     "cue": "b",
+     "text": "Anatomic repair: the **left** ventricle serves the body",
+     "icon": "check"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Atrial switch plus arterial switch, or Rastelli, with or without a Glenn. {answer}An extracardiac Fontan is not part of an anatomic biventricular repair.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Double switch: **two** ventricles"
+    }
+   ],
+   "answer": "E · **An extracardiac Fontan**"
+  }
+ ],
+ "look": "plate"
+}

@@ -1,0 +1,210 @@
+{
+ "id": "jh-q0374",
+ "topic": "Aortic valve replacement",
+ "source": "Johns Hopkins · Q78.5",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. A hundred-kilogram, eighteen-year-old male is having an aortic valve replacement. The annulus sizes to nineteen millimetres. What is the most reasonable next step?",
+   "text": "The annulus sizes to **19 mm.** The most reasonable next step?",
+   "facts": [
+    "100 kg, 18 years, active",
+    "Aortic valve replacement",
+    "Annulus: 19 mm"
+   ]
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}B. {state}Perform a posterior annular enlarging procedure, and re-size the annulus.",
+   "options": [
+    "Implant a 19-mm prosthesis and separate from cardiopulmonary bypass",
+    "Perform a posterior annular enlarging procedure and re-size the annulus",
+    "Recannulate both vena cavae and perform a Konno aortoventriculoplasty",
+    "Implant a 21-mm prosthesis in the supra-annular position"
+   ],
+   "correct": 1,
+   "statement": "Small annulus, big patient: **enlarge it posteriorly.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Room for a bigger valve",
+   "say": "{s}This is the aortic root from above. Nineteen millimetres is a child's size, in a large, active young man. {m}A nineteen-millimetre prosthesis would mean severe mismatch: a high gradient, and poor long-term results. {p}So the root is opened at the back, towards the mitral valve, and a patch is sewn in. The annulus gains one or two valve sizes. {k}The Konno operation opens the septum in front. It is kept for tunnel-like narrowing.",
+   "svg": "<svg viewBox=\"0 60 900 880\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs>\n  <g id=\"mit\"><path d=\"M320 640 C380 716 520 716 580 640 C560 790 340 790 320 640 Z\" fill=\"#EDE1C6\" stroke=\"#A8935F\" stroke-width=\"3.5\"/></g>\n  <g id=\"rg\"><g id=\"rtrc\"><path d=\"M417 253 C357 203 267 213 207 283\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"24\"/><path class=\"body\" d=\"M417 253 C357 203 267 213 207 283\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"20\"/><path d=\"M417 253 C357 203 267 213 207 283\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"6.0\" transform=\"translate(-2.8 -3.2)\"/></g><g id=\"rtlc\"><path d=\"M629 505 C699 495 759 515 809 575\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"24\"/><path class=\"body\" d=\"M629 505 C699 495 759 515 809 575\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"20\"/><path d=\"M629 505 C699 495 759 515 809 575\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"6.0\" transform=\"translate(-2.8 -3.2)\"/></g><g id=\"rt\"><path d=\"M312 360 A141 141 0 0 1 588 360 A141 141 0 0 1 450 600 A141 141 0 0 1 312 360 Z\" fill=\"#F1E6CB\" stroke=\"#8C2B21\" stroke-width=\"31\" stroke-linejoin=\"round\"/><path d=\"M312 360 A141 141 0 0 1 588 360 A141 141 0 0 1 450 600 A141 141 0 0 1 312 360 Z\" fill=\"#F1E6CB\" stroke=\"#D9584A\" stroke-width=\"24\" stroke-linejoin=\"round\"/><path d=\"M312 360 A141 141 0 0 1 588 360 A141 141 0 0 1 450 600 A141 141 0 0 1 312 360 Z\" fill=\"#F1E6CB\" stroke=\"#F08A7B\" stroke-width=\"6.7\" stroke-linejoin=\"round\" transform=\"translate(-3.8 -2.4)\"/></g><g id=\"rtc\"><path d=\"M450 440 Q375 418 318 364 M450 440 Q507 386 582 364 M450 440 Q468 516 450 592 \" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M450 440 Q375 418 318 364 M450 440 Q507 386 582 364 M450 440 Q468 516 450 592 \" fill=\"none\" stroke=\"#C9B67E\" stroke-width=\"2\"/><circle cx=\"450\" cy=\"440\" r=\"9\" fill=\"#C9B67E\" stroke=\"#8C7A46\" stroke-width=\"3\"/></g><ellipse cx=\"422\" cy=\"279\" rx=\"15\" ry=\"11\" transform=\"rotate(-10 422 279)\" fill=\"#6E1D16\" stroke=\"#8C2B21\" stroke-width=\"3\"/><ellipse cx=\"604\" cy=\"496\" rx=\"15\" ry=\"11\" transform=\"rotate(110 604 496)\" fill=\"#6E1D16\" stroke=\"#8C2B21\" stroke-width=\"3\"/></g>\n  <path id=\"inc\" d=\"M450 596 L450 716\" fill=\"none\" stroke=\"#25282D\" stroke-width=\"6\" stroke-dasharray=\"10 9\"/>\n  <g id=\"patch\"><path fill=\"#FBF9F4\" stroke=\"#6F6A60\" stroke-width=\"3\" d=\"M450 560 C404 610 410 700 450 742 C490 700 496 610 450 560 Z\"/><path fill=\"none\" stroke=\"#25282D\" stroke-width=\"3\" stroke-dasharray=\"3 8\" d=\"M450 578 C420 620 424 690 450 724 C476 690 480 620 450 578\"/></g>\n  <path id=\"konno\" d=\"M478 262 L506 180\" fill=\"none\" stroke=\"#767D86\" stroke-width=\"6\" stroke-dasharray=\"10 9\"/>\n  <rect x=\"60\" y=\"610\" width=\"84\" height=\"230\" rx=\"10\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"3\"/><rect id=\"ggf\" x=\"66\" y=\"790\" width=\"72\" height=\"44\" rx=\"6\" fill=\"#C97868\"/><text class=\"s\" x=\"102.0\" y=\"874\" text-anchor=\"middle\">gradient</text>\n  <g id=\"l-s\"><text x=\"40\" y=\"110\" text-anchor=\"start\">Annulus 19 mm, in a 100-kg young man</text></g>\n  <g id=\"l-m\"><text class=\"bad\" x=\"40\" y=\"110\" text-anchor=\"start\">A 19-mm valve: severe mismatch,</text><text class=\"bad\" x=\"40\" y=\"146\" text-anchor=\"start\">a high gradient for life</text></g>\n  <g id=\"l-p\"><text class=\"good\" x=\"40\" y=\"110\" text-anchor=\"start\">Posterior enlargement:</text><text class=\"good\" x=\"40\" y=\"146\" text-anchor=\"start\">a patch widens the annulus</text></g>\n  <g id=\"l-z\"><path class=\"lead\" d=\"M612 716 L470 690\"/><circle class=\"dot\" cx=\"470\" cy=\"690\" r=\"6\"/><text class=\"good\" x=\"620\" y=\"720\" text-anchor=\"start\">one or two</text><text class=\"good\" x=\"620\" y=\"756\" text-anchor=\"start\">sizes larger</text></g>\n  <g id=\"l-mv\"><path class=\"lead\" d=\"M596 800 L540 730\"/><circle class=\"dot\" cx=\"540\" cy=\"730\" r=\"6\"/><text class=\"s\" x=\"600\" y=\"820\" text-anchor=\"start\">mitral valve</text><text class=\"s\" x=\"600\" y=\"850\" text-anchor=\"start\">(behind)</text></g>\n  <g id=\"l-k\"><text class=\"s\" x=\"524\" y=\"196\" text-anchor=\"start\">Konno (in front):</text><text class=\"s\" x=\"524\" y=\"226\" text-anchor=\"start\">for a tunnel</text></g>\n</svg>\n",
+   "hidden": [
+    "#inc",
+    "#patch",
+    "#konno",
+    "#l-s",
+    "#l-m",
+    "#l-p",
+    "#l-z",
+    "#l-mv",
+    "#l-k"
+   ],
+   "steps": [
+    {
+     "cue": "s",
+     "do": "show",
+     "target": "#l-s",
+     "note": "Aortic root from above: anterior is up, the mitral valve lies behind."
+    },
+    {
+     "do": "show",
+     "target": "#l-mv",
+     "at": 1.2
+    },
+    {
+     "cue": "m",
+     "do": "to",
+     "target": "#ggf",
+     "dur": 1.4,
+     "note": "Patient-prosthesis mismatch: too small a valve for the body.",
+     "to": {
+      "attr": {
+       "y": 633,
+       "height": 201
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#ggf",
+     "at": 0.6,
+     "dur": 0.5,
+     "to": {
+      "fill": "#E8472A"
+     }
+    },
+    {
+     "do": "hide",
+     "target": "#l-s",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#l-m",
+     "at": 0.3
+    },
+    {
+     "cue": "p",
+     "do": "draw",
+     "target": "#inc",
+     "dur": 0.6,
+     "note": "Nicks or Manouguian: the incision runs back into the aortomitral curtain."
+    },
+    {
+     "do": "show",
+     "target": "#patch",
+     "at": 1.6,
+     "pop": true
+    },
+    {
+     "do": "hide",
+     "target": "#inc",
+     "at": 1.6,
+     "dur": 0.2
+    },
+    {
+     "do": "to",
+     "target": "#rg",
+     "at": 1.8,
+     "dur": 1.2,
+     "to": {
+      "scale": 1.1,
+      "svgOrigin": "450 440"
+     }
+    },
+    {
+     "do": "to",
+     "target": "#ggf",
+     "at": 2.4,
+     "dur": 1.2,
+     "to": {
+      "attr": {
+       "y": 780,
+       "height": 54
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#ggf",
+     "at": 2.4,
+     "dur": 0.6,
+     "to": {
+      "fill": "#2F7D5B"
+     }
+    },
+    {
+     "do": "hide",
+     "target": "#l-m",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#l-p",
+     "at": 0.3
+    },
+    {
+     "do": "show",
+     "target": "#l-z",
+     "at": 3.0
+    },
+    {
+     "do": "hide",
+     "target": "#l-mv",
+     "dur": 0.2
+    },
+    {
+     "cue": "k",
+     "do": "show",
+     "target": "#konno",
+     "dur": 0.5,
+     "note": "Konno aortoventriculoplasty: for severe tunnel or annular hypoplasia."
+    },
+    {
+     "do": "show",
+     "target": "#l-k",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "Why not the others? {a}A nineteen means severe mismatch. {c}A Konno is more than this annulus needs. {d}And a twenty-one, even above the annulus, is still small for him.",
+   "items": [
+    {
+     "cue": "a",
+     "option": "A · implant a 19-mm valve",
+     "why": "severe **mismatch**"
+    },
+    {
+     "cue": "c",
+     "option": "C · Konno",
+     "why": "for **tunnel** hypoplasia"
+    },
+    {
+     "cue": "d",
+     "option": "D · 21-mm supra-annular",
+     "why": "still **too small**"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Do not accept a child's valve in a large adult. {answer}Perform a posterior annular enlarging procedure and re-size the annulus.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Posterior patch: **one or two sizes** more"
+    }
+   ],
+   "answer": "B · **Posterior annular enlargement**"
+  }
+ ],
+ "look": "plate"
+}

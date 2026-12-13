@@ -116,8 +116,20 @@ film at a time (the economy rule stands), the plate look and the volume drawing 
 - Checked for each film: `anim.py preview` gives `RESULT: ok`, the answer equals the published answer, every stage of
   every drawing was looked at on its sheet. Not done: a second agent's check of the medicine (economy rule), listening
   to the voice, a run on a phone.
-- **Published so far (56): `jh-q0111`, 112, 113, 115-123, 125-148, 152-160, 162-164, 166-173.** Johns Hopkins now has 186 lessons with an
-  Animation. Next: `jh-q0175` on.
+- **Johns Hopkins is complete (2026-12-13): every one of its 197 cardiac lessons has an Animation** (202 lessons
+  with one in all). Made in this stretch: `jh-q0111`, 112, 113, 115-123, 125-148, 152-160, 162-164, 166-173, 175-177,
+  344, 346, 353, 359, 362, 365, 368, 374, 379-382, 392 (72 films).
+- **Next: the other books**, all without any Animation yet: Shahzad 116 cardiac lessons, MedCosmos 151, SESAT 13 195,
+  SESATS 12 68 (530 films). First give `sb.save()` a book parameter (it writes `jh-q0<n>` ids and `../jh-q0<n>.json`),
+  and give `run.py` / `show.py` the same; the drawing kit (`atlas.py`, `parts.py`) can be shared from where it is.
+- Added to `parts.py` in this stretch: `brain_small()` (brain above `ext()`, emboli), `staged()` + `STAGED_TABLE`
+  (carotid and coronary disease), `ta_heart()` (tricuspid atresia on `atlas.heart()`: muscular floor, small right
+  ventricle, VSD, atrial way), `cor_tri()` + `MEMB` (a membrane across an atrium; cor triatriatum), and earlier
+  `sarcomere, clamp, cannula, cool, flows, badge, af, LIMA, SVG_RCA, plaque, clock, stabilizer, heart4, lv_long`.
+- Pitfalls met: `drw()` turns a dashed line solid (use `show`); `flow` dots are drawn in the SVG's own coordinates, so a
+  flow path inside a translated `<g>` lands in the wrong place (put flow paths outside it); an id may clash with an id
+  the kit already uses (`root_top()` uses `rt`); sliding a vessel with `x`/`y` can put it over another, rotate it about
+  its far end instead (`svgOrigin`); look at every sheet: labels off the screen or over the drawing are the commonest fault.
 
 ## BRANCH JOINED (2026-12-13): `sesats-12-second-hundred` (work of 2026-11-26/29 that was never merged)
 

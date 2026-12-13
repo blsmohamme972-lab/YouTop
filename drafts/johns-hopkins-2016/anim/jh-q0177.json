@@ -1,0 +1,178 @@
+{
+ "id": "jh-q0177",
+ "topic": "Mitral valve repair",
+ "source": "Johns Hopkins · Q36.2",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. An important advantage of the triangular resection technique over the quadrangular resection technique for mitral repair is which of the following?",
+   "text": "An advantage of **triangular** over **quadrangular** resection:"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}D. {state}It obviates the need for annular plication sutures.",
+   "options": [
+    "A higher success rate of repair",
+    "More consistent anatomic landmarks for resection",
+    "Reduction in the risk of systolic anterior motion",
+    "Obviates the need for annular plication sutures",
+    "Can be performed for Barlow's pathology"
+   ],
+   "correct": 3,
+   "statement": "Triangular resection: **no annular plication** sutures."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "How far the cut goes",
+   "say": "{p}This is the mitral valve seen from the atrium. The middle scallop of the posterior leaflet, P2, prolapses. {q}A quadrangular resection removes that segment all the way down to the annulus. {g}To close the gap, the annulus itself must be gathered with plication sutures. {t}A triangular resection removes a wedge that stops short of the annulus. {n}The two edges are simply sewn together. The annulus is left untouched.",
+   "svg": "<svg viewBox=\"120 130 760 720\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><g id=\"an\"><path d=\"M200 450 A300 220 0 1 0 800 450 A300 220 0 1 0 200 450 Z\" fill=\"#F1E6CB\" stroke=\"#96584E\" stroke-width=\"27\" stroke-linejoin=\"round\"/><path d=\"M200 450 A300 220 0 1 0 800 450 A300 220 0 1 0 200 450 Z\" fill=\"#F1E6CB\" stroke=\"#DFAEA4\" stroke-width=\"20\" stroke-linejoin=\"round\"/><path d=\"M200 450 A300 220 0 1 0 800 450 A300 220 0 1 0 200 450 Z\" fill=\"#F1E6CB\" stroke=\"#F1CEC6\" stroke-width=\"5.6\" stroke-linejoin=\"round\" transform=\"translate(-3.2 -2.0)\"/></g>\n  <path d=\"M250 430 C340 560 660 560 750 430\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M400 518 L372 640 M600 518 L628 640\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n  <text class=\"s\" x=\"500\" y=\"370\" text-anchor=\"middle\">anterior leaflet</text><text class=\"s\" x=\"318\" y=\"560\" text-anchor=\"middle\">P1</text><text class=\"s\" x=\"682\" y=\"560\" text-anchor=\"middle\">P3</text>\n  <path id=\"bulge\" d=\"M410 530 C440 494 560 494 590 530 C580 610 420 610 410 530 Z\" fill=\"#E7C7A0\" stroke=\"#8C7A46\" stroke-width=\"4\"/><text id=\"p2\" class=\"s\" x=\"500\" y=\"570\" text-anchor=\"middle\">P2</text>\n  <path id=\"quad\" d=\"M430 528 L570 528 L590 668 L410 668 Z\" fill=\"#B4342A\" fill-opacity=\".85\" stroke=\"#7A1F18\" stroke-width=\"4\" stroke-linejoin=\"round\"/>\n  <path id=\"plic\" d=\"M404 664 C470 682 530 682 596 664\" fill=\"none\" stroke=\"#25282D\" stroke-width=\"9\" stroke-dasharray=\"6 12\" stroke-linecap=\"round\"/>\n  <path id=\"tri\" d=\"M440 528 L560 528 L500 632 Z\" fill=\"#B4342A\" fill-opacity=\".85\" stroke=\"#7A1F18\" stroke-width=\"4\" stroke-linejoin=\"round\"/>\n  <path id=\"st\" d=\"M500 528 L500 632\" fill=\"none\" stroke=\"#25282D\" stroke-width=\"6\" stroke-dasharray=\"5 9\"/>\n  <path id=\"ok\" d=\"M404 664 C470 682 530 682 596 664\" fill=\"none\" stroke=\"#2F7D5B\" stroke-width=\"12\" stroke-linecap=\"round\"/>\n  <g id=\"l-p\"><text class=\"bad\" x=\"140\" y=\"180\" text-anchor=\"start\">P2 prolapses</text></g>\n  <g id=\"l-q\"><text class=\"hl\" x=\"140\" y=\"180\" text-anchor=\"start\">Quadrangular:</text><text class=\"hl\" x=\"140\" y=\"216\" text-anchor=\"start\">cut down to</text><text class=\"hl\" x=\"140\" y=\"252\" text-anchor=\"start\">the annulus</text></g>\n  <g id=\"l-g\"><path class=\"lead\" d=\"M640 770 L560 676\"/><circle class=\"dot\" cx=\"560\" cy=\"676\" r=\"6\"/><text class=\"bad\" x=\"610\" y=\"800\" text-anchor=\"start\">annular plication</text><text class=\"bad\" x=\"610\" y=\"836\" text-anchor=\"start\">sutures needed</text></g>\n  <g id=\"l-t\"><text class=\"good\" x=\"140\" y=\"180\" text-anchor=\"start\">Triangular:</text><text class=\"good\" x=\"140\" y=\"216\" text-anchor=\"start\">stops short of</text><text class=\"good\" x=\"140\" y=\"252\" text-anchor=\"start\">the annulus</text></g>\n  <g id=\"l-n\"><path class=\"lead\" d=\"M640 770 L560 676\"/><circle class=\"dot\" cx=\"560\" cy=\"676\" r=\"6\"/><text class=\"good\" x=\"610\" y=\"800\" text-anchor=\"start\">annulus untouched:</text><text class=\"good\" x=\"610\" y=\"836\" text-anchor=\"start\">no plication</text></g>\n</svg>\n",
+   "hidden": [
+    "#quad",
+    "#plic",
+    "#tri",
+    "#st",
+    "#ok",
+    "#l-p",
+    "#l-q",
+    "#l-g",
+    "#l-t",
+    "#l-n"
+   ],
+   "steps": [
+    {
+     "cue": "p",
+     "do": "pulse",
+     "target": "#bulge",
+     "times": 3,
+     "scale": 1.08,
+     "note": "The surgeon's view: P2 prolapses."
+    },
+    {
+     "do": "show",
+     "target": "#l-p",
+     "at": 0.2
+    },
+    {
+     "cue": "q",
+     "do": "show",
+     "target": "#quad",
+     "dur": 0.5,
+     "note": "Quadrangular resection reaches the annulus."
+    },
+    {
+     "do": "hide",
+     "target": "#bulge, #p2, #l-p",
+     "dur": 0.3
+    },
+    {
+     "do": "show",
+     "target": "#l-q",
+     "at": 0.3
+    },
+    {
+     "cue": "g",
+     "do": "to",
+     "target": "#quad",
+     "dur": 1.0,
+     "ease": "power2.inOut",
+     "note": "The gap in the annulus is closed with plication sutures (or a sliding repair).",
+     "to": {
+      "scaleX": 0.06,
+      "svgOrigin": "500 600"
+     }
+    },
+    {
+     "do": "draw",
+     "target": "#plic",
+     "at": 0.6,
+     "dur": 1.0
+    },
+    {
+     "do": "show",
+     "target": "#l-g",
+     "at": 0.8
+    },
+    {
+     "cue": "t",
+     "do": "hide",
+     "target": "#quad, #plic, #l-g, #l-q",
+     "dur": 0.3,
+     "note": "Triangular resection: the wedge stops short of the annulus."
+    },
+    {
+     "do": "show",
+     "target": "#tri",
+     "at": 0.4,
+     "dur": 0.5
+    },
+    {
+     "do": "show",
+     "target": "#l-t",
+     "at": 0.4
+    },
+    {
+     "cue": "n",
+     "do": "to",
+     "target": "#tri",
+     "dur": 1.0,
+     "ease": "power2.inOut",
+     "note": "No annular plication is needed.",
+     "to": {
+      "scaleX": 0.06,
+      "svgOrigin": "500 600"
+     }
+    },
+    {
+     "do": "draw",
+     "target": "#st",
+     "at": 0.8,
+     "dur": 0.8
+    },
+    {
+     "do": "show",
+     "target": "#ok",
+     "at": 1.2,
+     "dur": 0.6
+    },
+    {
+     "do": "show",
+     "target": "#l-n",
+     "at": 1.2
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "say": "{a}It is not more successful in itself, and it does not lower the risk of systolic anterior motion. {b}Its advantage is the untouched annulus.",
+   "title": "What it does not claim",
+   "items": [
+    {
+     "cue": "a",
+     "text": "Not a higher success rate; not less SAM",
+     "icon": "cross"
+    },
+    {
+     "cue": "b",
+     "text": "The gain: an **untouched annulus**",
+     "icon": "check"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}A wedge that stops short of the annulus leaves it alone. {answer}Triangular resection obviates the need for annular plication sutures.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Triangle: **short of the annulus**"
+    }
+   ],
+   "answer": "D · **No annular plication sutures**"
+  }
+ ],
+ "look": "plate"
+}

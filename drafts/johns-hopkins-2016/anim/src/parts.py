@@ -199,3 +199,29 @@ def staged(o1, o2):
             + gauge("gs", -112, 560, 96, 300, "#8E5C80", "stroke", .5) + gauge("gm", 4, 560, 96, 300, "#C97868", "infarction", .5)
             + badge("b1", 770, -160, "1 · " + o1, "#2D6CB0") + badge("b2", 770, -96, "2 · " + o2, "#2D6CB0"))
 STAGED_TABLE = [("CEA, then CABG", "lowest", "highest"), ("CABG, then CEA", "highest", "lowest"), ("Synchronous", "in between", "in between")]
+
+def ta_heart():
+    """Tricuspid atresia on atlas.heart(): a muscular floor (#floor) where the tricuspid valve should be, a small right
+    ventricle without an inlet (#rv), a ventricular septal defect (#vsd) and the way through the atrial septum, which lies
+    behind the aortic root (#asd, dashed). Left atrium #lac, left ventricle #lv."""
+    import atlas as A
+    s = A.heart().replace(A.RVP, "M398 560 C396 610 410 668 436 700 C452 712 462 700 460 680 C456 640 456 580 460 530 C462 490 468 440 478 404 L456 400 C450 440 436 500 398 560 Z")
+    s = s.replace(f'<path d="M290 496 L392 472 L400 508 L292 540 Z" fill="{A.BLUE}"/>', '')
+    a = s.index('<g id="tv">'); b = s.index('</g>', a) + 4; s = s[:a] + s[b:]
+    a = s.index('<path id="band"'); b = s.index('/>', a) + 2; s = s[:a] + s[b:]
+    a = s.index('<path class="muscle-dark" d="M338 690'); b = s.index('</g>', a); s = s[:a] + s[b:]
+    s += '<path id="floor" d="M262 522 C310 512 356 502 398 494" fill="none" stroke="#A9574A" stroke-width="16" stroke-linecap="round"/><path d="M262 522 C310 512 356 502 398 494" fill="none" stroke="#E7A193" stroke-width="9" stroke-linecap="round"/>'
+    s += f'<path id="vsd" d="M452 556 C474 550 498 550 518 556 L514 606 C494 600 474 600 454 606 Z" fill="{A.MIX}"/>'
+    s += '<path id="asd" d="M384 408 C440 386 520 376 584 380" fill="none" stroke="#6B4160" stroke-width="7" stroke-dasharray="4 13" stroke-linecap="round"/>'
+    return s
+
+MEMB = lambda d, i: f'<g id="{i}"><path d="{d}" fill="none" stroke="#8C7A46" stroke-width="11" stroke-linecap="round"/><path d="{d}" fill="none" stroke="#EDE1C6" stroke-width="5" stroke-linecap="round"/></g>'
+def cor_tri():
+    """Subdivided left atrium (cor triatriatum) on atlas.heart(): #mem, a membrane across the left atrium with one opening at
+    about (661, 411); #up, the upper chamber shaded as congested (show it); #way, the surgeon's way through the atrial septum."""
+    import atlas as A
+    s = A.heart()
+    s += '<path id="up" d="M580 330 C636 300 730 308 758 360 C768 390 760 412 742 424 L574 396 C570 372 572 350 580 330 Z" fill="#E9A99C"/>'
+    s += MEMB("M574 396 L646 408 M676 413 L742 424", "mem")
+    s += '<path id="way" d="M330 420 C384 408 520 376 600 372" fill="none" stroke="#25282D" stroke-width="6" stroke-dasharray="4 13" stroke-linecap="round"/>'
+    return s
