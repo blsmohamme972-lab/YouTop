@@ -1,0 +1,176 @@
+{
+ "id": "medcos-q0156",
+ "topic": "The four drug classes",
+ "source": "MedCosmos · Q156",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. In the drug treatment of cardiac arrhythmias, which statements are true?",
+   "text": "**Antiarrhythmic classes:** which are true?"
+  },
+  {
+   "type": "answer",
+   "say": "The answers are {reveal}A, D and E. {state}Class one blocks sodium channels, class three blocks the outward potassium current, and class four acts directly on the SA and AV nodes.",
+   "options": [
+    "Class 1: sodium channel block",
+    "Class 1 shortens refractory period",
+    "Class 2: nerves, not circulating catecholamines",
+    "Class 3: blocks potassium efflux",
+    "Class 4: acts on SA and AV nodes"
+   ],
+   "correct": [
+    0,
+    3,
+    4
+   ],
+   "statement": "**A, D, E.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Where the drugs act",
+   "say": "{n}Here is the normal action potential. {a}Class one drugs block the fast sodium channels, so the upstroke is slower. {d}Class three drugs, such as bretylium, block the potassium current that repolarizes the cell, so the action potential and the refractory period grow longer.",
+   "svg": "<svg viewBox=\"60 160 1180 560\" xmlns=\"http://www.w3.org/2000/svg\">\n<g id=\"ax\"><path d=\"M120 200 L120 640 L900 640\" fill=\"none\" stroke=\"#8F8A80\" stroke-width=\"4\" stroke-linecap=\"round\"/><text class=\"s\" x=\"510.0\" y=\"684\" text-anchor=\"middle\">time</text><text class=\"s\" x=\"98\" y=\"420.0\" text-anchor=\"middle\" transform=\"rotate(-90 98 420.0)\">mV</text></g><path id=\"p4\" d=\"M140 600 L300 600\" fill=\"none\" stroke=\"#565A61\" stroke-width=\"6\"/><path id=\"p0\" d=\"M300 600 L318 250\" fill=\"none\" stroke=\"#C0392B\" stroke-width=\"6\"/><path id=\"p2\" d=\"M318 250 L350 290 C420 300 500 310 560 340\" fill=\"none\" stroke=\"#2D6CB0\" stroke-width=\"6\"/><path id=\"p3\" d=\"M560 340 C610 420 640 560 690 600 L860 600\" fill=\"none\" stroke=\"#2F7D5B\" stroke-width=\"6\"/>\n  <path id=\"c1\" d=\"M300 600 L350 250\" fill=\"none\" stroke=\"#C0392B\" stroke-width=\"6\" stroke-dasharray=\"12 10\"/>\n  <path id=\"c3\" d=\"M318 250 L350 290 C460 300 600 312 700 350 \" fill=\"none\" stroke=\"#2F7D5B\" stroke-width=\"6\" stroke-dasharray=\"12 10\"/>\n  <path id=\"c3b\" d=\"M700 350 C750 430 780 560 830 600 L860 600\" fill=\"none\" stroke=\"#2F7D5B\" stroke-width=\"6\" stroke-dasharray=\"12 10\"/>\n  <g id=\"l-1\"><path class=\"lead\" d=\"M390 198 L334 300\"/><circle class=\"dot\" cx=\"334\" cy=\"300\" r=\"6\"/><text class=\"bad\" x=\"400\" y=\"210\" text-anchor=\"start\">class 1: blocks sodium,</text><text class=\"bad\" x=\"400\" y=\"246\" text-anchor=\"start\">a slower upstroke</text></g>\n  <g id=\"l-3\"><path class=\"lead\" d=\"M750 288 L720 380\"/><circle class=\"dot\" cx=\"720\" cy=\"380\" r=\"6\"/><text class=\"good\" x=\"760\" y=\"300\" text-anchor=\"start\">class 3: blocks potassium,</text><text class=\"good\" x=\"760\" y=\"336\" text-anchor=\"start\">a longer action potential</text></g>\n</svg>\n",
+   "hidden": [
+    "#ax",
+    "#p4",
+    "#p0",
+    "#p2",
+    "#p3",
+    "#c1",
+    "#c3",
+    "#c3b",
+    "#l-1",
+    "#l-3"
+   ],
+   "steps": [
+    {
+     "cue": "n",
+     "do": "show",
+     "target": "#ax",
+     "dur": 0.3
+    },
+    {
+     "do": "draw",
+     "target": "#p4",
+     "at": 0.2,
+     "dur": 0.4
+    },
+    {
+     "do": "draw",
+     "target": "#p0",
+     "at": 0.6,
+     "dur": 0.3
+    },
+    {
+     "do": "draw",
+     "target": "#p2",
+     "at": 0.9,
+     "dur": 0.8
+    },
+    {
+     "do": "draw",
+     "target": "#p3",
+     "at": 1.7,
+     "dur": 0.8
+    },
+    {
+     "cue": "a",
+     "do": "draw",
+     "target": "#c1",
+     "dur": 0.8,
+     "note": "Class 1: a slower upstroke."
+    },
+    {
+     "do": "show",
+     "target": "#l-1",
+     "at": 0.6
+    },
+    {
+     "cue": "d",
+     "do": "draw",
+     "target": "#c3",
+     "dur": 1.0
+    },
+    {
+     "do": "draw",
+     "target": "#c3b",
+     "at": 1.0,
+     "dur": 0.8,
+     "note": "Class 3: a longer action potential."
+    },
+    {
+     "do": "show",
+     "target": "#l-3",
+     "at": 1.0
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "say": "{a}Class one: sodium channels. {c}Class two, the beta-blockers: they block sympathetic nerves and circulating catecholamines alike. {d}Class three: the potassium current. {e}Class four, calcium channel blockers: directly on the sinus and AV nodes.",
+   "title": "Four classes",
+   "head": [
+    "Class",
+    "Acts on"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "1",
+      "Fast sodium channels"
+     ],
+     "cue": "a"
+    },
+    {
+     "cells": [
+      "2",
+      "Beta-receptors: nerves and circulating catecholamines"
+     ],
+     "cue": "c",
+     "hi": true
+    },
+    {
+     "cells": [
+      "3",
+      "Outward potassium current"
+     ],
+     "cue": "d"
+    },
+    {
+     "cells": [
+      "4",
+      "Calcium channels: SA and AV nodes"
+     ],
+     "cue": "e"
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{b}Class one drugs do not shorten the refractory period.",
+   "items": [
+    {
+     "cue": "b",
+     "option": "Class 1 shortens refractory",
+     "why": "It does **not.**"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Sodium, beta, potassium, calcium: one to four. {answer}A, D and E.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "**Na,** **β,** **K,** **Ca:** classes 1 to 4"
+    }
+   ],
+   "answer": "A, D, E"
+  }
+ ],
+ "look": "plate"
+}

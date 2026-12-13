@@ -1,0 +1,161 @@
+{
+ "id": "medcos-q0153",
+ "topic": "Finding the extra pathway",
+ "source": "MedCosmos · Q153",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. A twenty-nine-year-old with supraventricular tachycardia is thought to have Wolff-Parkinson-White syndrome. Which statements are true?",
+   "text": "**WPW** at EP study: which are true?"
+  },
+  {
+   "type": "answer",
+   "say": "The answers are {reveal}B and E. {state}Pace at twice the diastolic threshold; and if neither bundle branch block lengthens the VA interval, the pathway is septal.",
+   "options": [
+    "Catheters at RA, His, RV and CS required",
+    "Pace at twice diastolic threshold",
+    "CS earliest: right free wall",
+    "Atrial catheter earliest: left free wall",
+    "No BBB lengthens VA: septal"
+   ],
+   "correct": [
+    1,
+    4
+   ],
+   "statement": "**B** and **E.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Where the atrium fires first",
+   "say": "{c}If the coronary sinus catheter, along the mitral ring, records the earliest atrial activity during the tachycardia, the pathway is in the left free wall. {r}If the right atrial catheter is first, it is in the right free wall. {s}And if neither left nor right bundle branch block lengthens the VA interval, the pathway lies in the septum.",
+   "svg": "<svg viewBox=\"-140 120 1480 780\" xmlns=\"http://www.w3.org/2000/svg\">\n<g id=\"mv\"><ellipse cx=\"380\" cy=\"470\" rx=\"170\" ry=\"140\" fill=\"#F6E3D6\" stroke=\"#B0805E\" stroke-width=\"6\"/><text class=\"s\" x=\"380\" y=\"480\" text-anchor=\"middle\">mitral</text></g><g id=\"tv\"><ellipse cx=\"760\" cy=\"470\" rx=\"170\" ry=\"140\" fill=\"#F6E3D6\" stroke=\"#B0805E\" stroke-width=\"6\"/><text class=\"s\" x=\"760\" y=\"480\" text-anchor=\"middle\">tricuspid</text></g>\n  <path id=\"cs\" d=\"M230 560 C300 660 480 680 560 600\" fill=\"none\" stroke=\"#2D6CB0\" stroke-width=\"14\" stroke-linecap=\"round\"/>\n  <path id=\"ra\" d=\"M1120 240 C1040 260 960 300 920 360\" fill=\"none\" stroke=\"#565A61\" stroke-width=\"8\" stroke-linecap=\"round\"/>\n  <g id=\"kl\"><path d=\"M186 424 L238 476\" stroke=\"#C0392B\" stroke-width=\"16\" stroke-linecap=\"round\"/></g><g id=\"kr\"><path d=\"M902 424 L954 476\" stroke=\"#C0392B\" stroke-width=\"16\" stroke-linecap=\"round\"/></g><g id=\"ks\"><path d=\"M544 444 L596 496\" stroke=\"#C0392B\" stroke-width=\"16\" stroke-linecap=\"round\"/></g>\n  <g id=\"l-l\"><path class=\"lead\" d=\"M-10 188 L212 440\"/><circle class=\"dot\" cx=\"212\" cy=\"440\" r=\"6\"/><text class=\"bad\" x=\"0\" y=\"200\" text-anchor=\"start\">earliest at the coronary</text><text class=\"bad\" x=\"0\" y=\"236\" text-anchor=\"start\">sinus: left free wall</text></g>\n  <g id=\"l-r\"><path class=\"lead\" d=\"M1210 188 L928 440\"/><circle class=\"dot\" cx=\"928\" cy=\"440\" r=\"6\"/><text class=\"bad\" x=\"1200\" y=\"200\" text-anchor=\"end\">earliest at the right</text><text class=\"bad\" x=\"1200\" y=\"236\" text-anchor=\"end\">atrium: right free wall</text></g>\n  <g id=\"l-s\"><path class=\"lead\" d=\"M420 768 L570 490\"/><circle class=\"dot\" cx=\"570\" cy=\"490\" r=\"6\"/><text class=\"good\" x=\"430\" y=\"780\" text-anchor=\"start\">neither bundle branch block</text><text class=\"good\" x=\"430\" y=\"816\" text-anchor=\"start\">lengthens VA: septal</text></g>\n</svg>\n",
+   "hidden": [
+    "#mv",
+    "#tv",
+    "#cs",
+    "#ra",
+    "#kl",
+    "#kr",
+    "#ks",
+    "#l-l",
+    "#l-r",
+    "#l-s"
+   ],
+   "steps": [
+    {
+     "cue": "c",
+     "do": "show",
+     "target": "#mv",
+     "dur": 0.4
+    },
+    {
+     "do": "show",
+     "target": "#tv",
+     "at": 0.2,
+     "dur": 0.4
+    },
+    {
+     "do": "draw",
+     "target": "#cs",
+     "at": 0.6,
+     "dur": 1.0
+    },
+    {
+     "do": "show",
+     "target": "#kl",
+     "at": 1.4,
+     "pop": true,
+     "note": "Coronary sinus first: left free wall."
+    },
+    {
+     "do": "show",
+     "target": "#l-l",
+     "at": 0.4
+    },
+    {
+     "cue": "r",
+     "do": "draw",
+     "target": "#ra",
+     "dur": 0.8
+    },
+    {
+     "do": "show",
+     "target": "#kr",
+     "at": 0.8,
+     "pop": true,
+     "note": "Right atrium first: right free wall."
+    },
+    {
+     "do": "show",
+     "target": "#l-r",
+     "at": 0.4
+    },
+    {
+     "cue": "s",
+     "do": "show",
+     "target": "#ks",
+     "pop": true,
+     "note": "Septal."
+    },
+    {
+     "do": "pulse",
+     "target": "#ks",
+     "at": 0.5,
+     "times": 2,
+     "scale": 1.2
+    },
+    {
+     "do": "show",
+     "target": "#l-s",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "say": "{p}The stimuli are given at twice the diastolic threshold, strong enough to capture every time. {a}In the book, all four catheters are not obligatory.",
+   "title": "The pacing itself",
+   "items": [
+    {
+     "cue": "p",
+     "text": "Twice the diastolic threshold",
+     "sub": "reliable capture",
+     "tone": "good"
+    },
+    {
+     "cue": "a",
+     "text": "Four catheters",
+     "sub": "not obligatory",
+     "tone": "neutral"
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{x}Statements C and D swap the sides: the coronary sinus points left, the right atrium points right.",
+   "items": [
+    {
+     "cue": "x",
+     "option": "CS: right; atrium: left",
+     "why": "The **reverse** is true."
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Coronary sinus first: left. Right atrium first: right. Neither block helps: septum. {answer}B and E.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "**CS** = left, **RA** = right, no BBB effect = **septum**"
+    }
+   ],
+   "answer": "B, E"
+  }
+ ],
+ "look": "plate"
+}
