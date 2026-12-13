@@ -1,0 +1,170 @@
+{
+ "id": "shahzad-q0173",
+ "topic": "Blunt aortic injury",
+ "source": "Shahzad · Q173",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. A belted driver hits a tree head-on at about forty-five miles an hour. She is shocked, alert, with sharp chest pain going through to her back. What is the most likely injury?",
+   "text": "Head-on crash, shocked, **chest pain to the back.** Most likely injury?",
+   "facts": [
+    "45 mph into a tree, belted",
+    "BP 70 systolic, pulse 104",
+    "GCS 15, pain radiating to back"
+   ]
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}A. {state}Aortic transection.",
+   "options": [
+    "Aortic transection",
+    "Left pulmonary artery transection",
+    "Diaphragmatic hernia",
+    "Oesophageal rupture",
+    "Splenic rupture"
+   ],
+   "correct": 0,
+   "statement": "**Aortic transection.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Where the aorta tears",
+   "say": "{d}A head-on crash is a sudden deceleration. The mobile arch swings forward, while the descending aorta is held against the spine. {t}The shear tears the aorta where the two meet: the isthmus, by the ligamentum arteriosum. {h}The mediastinum holds the bleeding for a while. A plain film is unreliable; contrast CT is the test. {g}The pressure is kept low until repair, now mostly with a stent graft.",
+   "svg": "<svg viewBox=\"-60 20 1120 940\" xmlns=\"http://www.w3.org/2000/svg\">\n<rect x=\"830\" y=\"420\" width=\"70\" height=\"56\" rx=\"12\" fill=\"#EDE6D6\" stroke=\"#A8935F\" stroke-width=\"4\"/><rect x=\"830\" y=\"490\" width=\"70\" height=\"56\" rx=\"12\" fill=\"#EDE6D6\" stroke=\"#A8935F\" stroke-width=\"4\"/><rect x=\"830\" y=\"560\" width=\"70\" height=\"56\" rx=\"12\" fill=\"#EDE6D6\" stroke=\"#A8935F\" stroke-width=\"4\"/><rect x=\"830\" y=\"630\" width=\"70\" height=\"56\" rx=\"12\" fill=\"#EDE6D6\" stroke=\"#A8935F\" stroke-width=\"4\"/><rect x=\"830\" y=\"700\" width=\"70\" height=\"56\" rx=\"12\" fill=\"#EDE6D6\" stroke=\"#A8935F\" stroke-width=\"4\"/><rect x=\"830\" y=\"770\" width=\"70\" height=\"56\" rx=\"12\" fill=\"#EDE6D6\" stroke=\"#A8935F\" stroke-width=\"4\"/><rect x=\"830\" y=\"840\" width=\"70\" height=\"56\" rx=\"12\" fill=\"#EDE6D6\" stroke=\"#A8935F\" stroke-width=\"4\"/><defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><g id=\"neck\"><path d=\"M430 262 L410 110 M540 236 L540 90 M650 262 L676 116\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"46\"/><mask id=\"s3k1\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M430 262 L410 110 M540 236 L540 90 M650 262 L676 116\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"40\"/></mask><g mask=\"url(#s3k1)\"><path class=\"dk\" d=\"M430 262 L410 110 M540 236 L540 90 M650 262 L676 116\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"40\"/><path class=\"body\" d=\"M430 262 L410 110 M540 236 L540 90 M650 262 L676 116\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"32.0\" transform=\"translate(-2.8 -3.2)\"/><path class=\"hi\" d=\"M430 262 L410 110 M540 236 L540 90 M650 262 L676 116\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"12.0\" transform=\"translate(-6.0 -6.8)\" opacity=\".85\"/></g></g><g transform=\"rotate(82 410 110)\"><ellipse cx=\"410\" cy=\"110\" rx=\"8.0\" ry=\"21.5\" fill=\"#F08A7B\" stroke=\"#8C2B21\" stroke-width=\"3\"/><ellipse cx=\"410\" cy=\"110\" rx=\"5.2\" ry=\"14.4\" fill=\"#6E1D16\"/></g><g transform=\"rotate(90 540 90)\"><ellipse cx=\"540\" cy=\"90\" rx=\"8.0\" ry=\"21.5\" fill=\"#F08A7B\" stroke=\"#8C2B21\" stroke-width=\"3\"/><ellipse cx=\"540\" cy=\"90\" rx=\"5.2\" ry=\"14.4\" fill=\"#6E1D16\"/></g><g transform=\"rotate(100 676 116)\"><ellipse cx=\"676\" cy=\"116\" rx=\"8.0\" ry=\"21.5\" fill=\"#F08A7B\" stroke=\"#8C2B21\" stroke-width=\"3\"/><ellipse cx=\"676\" cy=\"116\" rx=\"5.2\" ry=\"14.4\" fill=\"#6E1D16\"/></g><g id=\"ao\"><path d=\"M300 900 C290 640 300 400 420 300 C520 230 660 250 710 340 C750 420 740 600 740 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"98\"/><mask id=\"s3k2\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M300 900 C290 640 300 400 420 300 C520 230 660 250 710 340 C750 420 740 600 740 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"92\"/></mask><g mask=\"url(#s3k2)\"><path class=\"dk\" d=\"M300 900 C290 640 300 400 420 300 C520 230 660 250 710 340 C750 420 740 600 740 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"92\"/><path class=\"body\" d=\"M300 900 C290 640 300 400 420 300 C520 230 660 250 710 340 C750 420 740 600 740 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"73.6\" transform=\"translate(-6.4 -7.4)\"/><path class=\"hi\" d=\"M300 900 C290 640 300 400 420 300 C520 230 660 250 710 340 C750 420 740 600 740 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"27.6\" transform=\"translate(-13.8 -15.6)\" opacity=\".85\"/></g></g><g id=\"co\"><path d=\"M799 392 L777 392 C756 438 750 460 750 480 C750 500 762 522 789 568 L799 568 Z\" fill=\"#F3F0EA\"/><path d=\"M777 392 C756 438 750 460 750 480 C750 500 762 522 789 568\" fill=\"none\" stroke=\"#8C2B21\" stroke-width=\"4\"/><path d=\"M679 416 L682 416 C704 448 714 464 714 480 C714 496 708 512 691 544 L679 544 Z\" fill=\"#F3F0EA\"/><path d=\"M682 416 C704 448 714 464 714 480 C714 496 708 512 691 544\" fill=\"none\" stroke=\"#8C2B21\" stroke-width=\"4\"/></g><g id=\"duct\"><path d=\"M616 606 C650 574 688 534 714 494\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#6B4160\" stroke-width=\"36\"/><mask id=\"s3k3\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M616 606 C650 574 688 534 714 494\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"30\"/></mask><g mask=\"url(#s3k3)\"><path class=\"dk\" d=\"M616 606 C650 574 688 534 714 494\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8E5C80\" stroke-width=\"30\"/><path class=\"body\" d=\"M616 606 C650 574 688 534 714 494\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B07A9E\" stroke-width=\"24.0\" transform=\"translate(-2.1 -2.4)\"/><path class=\"hi\" d=\"M616 606 C650 574 688 534 714 494\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#C9A0C4\" stroke-width=\"9.0\" transform=\"translate(-4.5 -5.1)\" opacity=\".85\"/></g></g><g transform=\"rotate(-44 616 606)\"><ellipse cx=\"616\" cy=\"606\" rx=\"6.0\" ry=\"16.5\" fill=\"#C9A0C4\" stroke=\"#6B4160\" stroke-width=\"3\"/><ellipse cx=\"616\" cy=\"606\" rx=\"3.9\" ry=\"10.8\" fill=\"#4C2C44\"/></g>\n  <text class=\"mono\" x=\"865\" y=\"405\" text-anchor=\"middle\">SPINE</text>\n  <g id=\"arr\"><path d=\"M330 330 C260 300 200 300 150 330\" fill=\"none\" stroke=\"#C0392B\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M168 300 L130 342 L186 350 Z\" fill=\"#C0392B\"/></g>\n  <g id=\"pin\"><circle cx=\"800\" cy=\"700\" r=\"14\" fill=\"#4E545B\"/><circle cx=\"800\" cy=\"800\" r=\"14\" fill=\"#4E545B\"/></g>\n  <ellipse id=\"hem\" cx=\"720\" cy=\"490\" rx=\"130\" ry=\"110\" fill=\"#7C3A30\" opacity=\".35\"/>\n  <path id=\"tear\" d=\"M690 480 L720 470 L705 495 L735 490\" fill=\"none\" stroke=\"#25282D\" stroke-width=\"8\" stroke-linecap=\"round\"/>\n  <g id=\"sg\"><rect x=\"694\" y=\"400\" width=\"88\" height=\"220\" rx=\"16\" fill=\"#B8C2CC\" opacity=\".8\" stroke=\"#4E545B\" stroke-width=\"4\"/><path d=\"M698 410 L778 430 M778 410 L698 430\" stroke=\"#4E545B\" stroke-width=\"3\"/><path d=\"M698 440 L778 460 M778 440 L698 460\" stroke=\"#4E545B\" stroke-width=\"3\"/><path d=\"M698 470 L778 490 M778 470 L698 490\" stroke=\"#4E545B\" stroke-width=\"3\"/><path d=\"M698 500 L778 520 M778 500 L698 520\" stroke=\"#4E545B\" stroke-width=\"3\"/><path d=\"M698 530 L778 550 M778 530 L698 550\" stroke=\"#4E545B\" stroke-width=\"3\"/><path d=\"M698 560 L778 580 M778 560 L698 580\" stroke=\"#4E545B\" stroke-width=\"3\"/><path d=\"M698 590 L778 610 M778 590 L698 610\" stroke=\"#4E545B\" stroke-width=\"3\"/></g>\n  <g id=\"l-d\"><text class=\"bad\" x=\"-40\" y=\"120\" text-anchor=\"start\">head-on at speed: the</text><text class=\"bad\" x=\"-40\" y=\"156\" text-anchor=\"start\">mobile arch swings</text><text class=\"bad\" x=\"-40\" y=\"192\" text-anchor=\"start\">forward; the descending</text><text class=\"bad\" x=\"-40\" y=\"228\" text-anchor=\"start\">aorta is held to the spine</text></g>\n  <g id=\"l-t\"><path class=\"lead\" d=\"M380 150 L705 485\"/><circle class=\"dot\" cx=\"705\" cy=\"485\" r=\"6\"/><text class=\"bad\" x=\"-40\" y=\"120\" text-anchor=\"start\">it tears where they meet:</text><text class=\"bad\" x=\"-40\" y=\"156\" text-anchor=\"start\">the isthmus, just past the</text><text class=\"bad\" x=\"-40\" y=\"192\" text-anchor=\"start\">left subclavian, by the</text><text class=\"bad\" x=\"-40\" y=\"228\" text-anchor=\"start\">ligamentum arteriosum</text></g>\n  <g id=\"l-h\"><text class=\"hl\" x=\"-40\" y=\"120\" text-anchor=\"start\">the mediastinum holds</text><text class=\"hl\" x=\"-40\" y=\"156\" text-anchor=\"start\">the blood for a while;</text><text class=\"hl\" x=\"-40\" y=\"192\" text-anchor=\"start\">CT with contrast finds it</text></g>\n  <g id=\"l-g\"><text class=\"good\" x=\"-40\" y=\"120\" text-anchor=\"start\">low blood pressure</text><text class=\"good\" x=\"-40\" y=\"156\" text-anchor=\"start\">until repair; a stent</text><text class=\"good\" x=\"-40\" y=\"192\" text-anchor=\"start\">graft, mostly</text></g>\n</svg>\n",
+   "hidden": [
+    "#arr",
+    "#pin",
+    "#hem",
+    "#tear",
+    "#sg",
+    "#l-d",
+    "#l-t",
+    "#l-h",
+    "#l-g"
+   ],
+   "steps": [
+    {
+     "do": "hide",
+     "target": "#co",
+     "dur": 0.01
+    },
+    {
+     "cue": "d",
+     "do": "show",
+     "target": "#arr",
+     "dur": 0.5,
+     "note": "Deceleration: the arch moves, the descending aorta is fixed."
+    },
+    {
+     "do": "show",
+     "target": "#pin",
+     "at": 0.6,
+     "pop": true
+    },
+    {
+     "do": "show",
+     "target": "#l-d",
+     "at": 0.3
+    },
+    {
+     "cue": "t",
+     "do": "show",
+     "target": "#tear",
+     "pop": true,
+     "note": "Transection at the isthmus, by the ligamentum arteriosum."
+    },
+    {
+     "do": "hide",
+     "target": "#arr",
+     "dur": 0.3
+    },
+    {
+     "do": "hide",
+     "target": "#l-d",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#l-t",
+     "at": 0.3
+    },
+    {
+     "cue": "h",
+     "do": "show",
+     "target": "#hem",
+     "opacity": 0.35,
+     "dur": 1.2,
+     "note": "Contained mediastinal haematoma; CT angiography to diagnose."
+    },
+    {
+     "do": "hide",
+     "target": "#l-t",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#l-h",
+     "at": 0.3
+    },
+    {
+     "cue": "g",
+     "do": "show",
+     "target": "#sg",
+     "dur": 1.0,
+     "note": "Permissive hypotension; endovascular stent graft."
+    },
+    {
+     "do": "to",
+     "target": "#hem",
+     "at": 0.8,
+     "dur": 1.0,
+     "to": {
+      "opacity": 0.12
+     }
+    },
+    {
+     "do": "hide",
+     "target": "#l-h",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#l-g",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{c}A torn diaphragm also follows a high-speed impact, but it puts abdominal contents in the chest, and does not send pain to the back. {e}A torn pulmonary artery, oesophagus or spleen fits this story far less well.",
+   "items": [
+    {
+     "cue": "c",
+     "option": "Diaphragmatic hernia",
+     "why": "Bowel in the chest; **no back pain.**"
+    },
+    {
+     "cue": "e",
+     "option": "PA, oesophagus, spleen",
+     "why": "Fit the deceleration story **far less.**"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Deceleration, shock, pain to the back: look at the isthmus. {answer}Aortic transection.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Tear at the **isthmus;** CT; stent graft"
+    }
+   ],
+   "answer": "A · **Aortic transection**"
+  }
+ ],
+ "look": "plate"
+}

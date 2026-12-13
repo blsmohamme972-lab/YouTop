@@ -1,0 +1,125 @@
+{
+ "id": "shahzad-q0170",
+ "topic": "Total peripheral resistance",
+ "source": "Shahzad · Q170",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. At rest, a man's blood pressure is 130 over 70, and his cardiac output is 5 litres a minute. What is his total peripheral resistance?",
+   "text": "BP **130/70,** cardiac output **5 L/min.** Total peripheral resistance?",
+   "facts": [
+    "BP 130/70 mm Hg",
+    "Cardiac output 5 L/min"
+   ]
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}A. {state}18 millimetres of mercury minutes per litre.",
+   "options": [
+    "18 mm Hg·min/L",
+    "20 mm Hg·min/L",
+    "22 mm Hg·min/L",
+    "0.05 L/min·mm Hg",
+    "20 L/min·mm Hg"
+   ],
+   "correct": 0,
+   "statement": "**18** mm Hg·min/L."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Find the true mean",
+   "say": "{d}Resistance is the mean arterial pressure divided by the cardiac output. But the pressure stays close to diastolic for most of each beat. {a}So the plain average, one hundred, is too high: it gives the wrong answer of twenty. {m}The mean is the diastolic plus a third of the pulse pressure: seventy plus twenty, ninety.",
+   "svg": "<svg viewBox=\"40 160 1180 760\" xmlns=\"http://www.w3.org/2000/svg\">\n<g id=\"ax\"><path d=\"M160 260 L160 760 L1160 760\" fill=\"none\" stroke=\"#8F8A80\" stroke-width=\"4\" stroke-linecap=\"round\"/><text class=\"s\" x=\"660.0\" y=\"804\" text-anchor=\"middle\">time</text><text class=\"s\" x=\"138\" y=\"510.0\" text-anchor=\"middle\" transform=\"rotate(-90 138 510.0)\">pressure, mm Hg</text></g>\n  <text class=\"s\" x=\"146\" y=\"330\" text-anchor=\"end\">130</text><text class=\"s\" x=\"146\" y=\"690\" text-anchor=\"end\">70</text>\n  <path id=\"wv\" d=\"M180 680 C200 600 214 330 236 320 C260 312 280 400 292 440 L304 430 C330 560 356 650 400 668 C430 676 460 679 480 680 C500 600 514 330 536 320 C560 312 580 400 592 440 L604 430 C630 560 656 650 700 668 C730 676 760 679 780 680 C800 600 814 330 836 320 C860 312 880 400 892 440 L904 430 C930 560 956 650 1000 668 C1030 676 1060 679 1080 680\" fill=\"none\" stroke=\"#C0392B\" stroke-width=\"7\" stroke-linejoin=\"round\"/>\n  <g id=\"avg\"><path d=\"M160 500 L1100 500\" stroke=\"#8F8A80\" stroke-width=\"5\" stroke-dasharray=\"16 12\"/><text x=\"1110\" y=\"508\" style=\"font-size:30px;font-weight:700;fill:#6A665E\">100</text></g>\n  <g id=\"map\"><path d=\"M160 560 L1100 560\" stroke=\"#2F7D5B\" stroke-width=\"7\"/><text x=\"1110\" y=\"570\" style=\"font-size:34px;font-weight:700;fill:#2F7D5B\">90</text></g>\n  <g id=\"l-d\"><text class=\"hl\" x=\"560\" y=\"220\" text-anchor=\"start\">most of each beat</text><text class=\"hl\" x=\"560\" y=\"256\" text-anchor=\"start\">is spent near diastolic</text></g>\n  <g id=\"l-a\"><text class=\"bad\" x=\"560\" y=\"220\" text-anchor=\"start\">the plain average, 100,</text><text class=\"bad\" x=\"560\" y=\"256\" text-anchor=\"start\">is too high</text></g>\n  <g id=\"l-m\"><text class=\"good\" x=\"560\" y=\"220\" text-anchor=\"start\">mean = 70 + 60 ÷ 3 = 90</text></g>\n</svg>\n",
+   "hidden": [
+    "#avg",
+    "#map",
+    "#l-d",
+    "#l-a",
+    "#l-m"
+   ],
+   "steps": [
+    {
+     "cue": "d",
+     "do": "draw",
+     "target": "#wv",
+     "dur": 2.4,
+     "note": "Arterial pressure stays near diastolic for most of the cycle."
+    },
+    {
+     "do": "show",
+     "target": "#l-d",
+     "at": 0.6
+    },
+    {
+     "cue": "a",
+     "do": "show",
+     "target": "#avg",
+     "dur": 0.6,
+     "note": "The arithmetic average (100) is the tempting error."
+    },
+    {
+     "do": "hide",
+     "target": "#l-d",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#l-a",
+     "at": 0.3
+    },
+    {
+     "cue": "m",
+     "do": "show",
+     "target": "#map",
+     "dur": 0.8,
+     "note": "MAP = diastolic + pulse pressure / 3 = 90 mm Hg."
+    },
+    {
+     "do": "to",
+     "target": "#avg",
+     "at": 0.3,
+     "dur": 0.5,
+     "to": {
+      "opacity": 0.35
+     }
+    },
+    {
+     "do": "hide",
+     "target": "#l-a",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#l-m",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "say": "{n}Ninety divided by five is eighteen millimetres of mercury minutes per litre. Litres per minute per millimetre would be the inverse: a conductance, not a resistance.",
+   "title": "The resistance",
+   "cue": "n",
+   "value": "18",
+   "unit": "mm Hg·min/L",
+   "caption": "90 ÷ 5",
+   "sub": "L/min per mm Hg is a conductance"
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Use the true mean, diastolic plus a third of the pulse pressure. {answer}Ninety over five: eighteen.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "**MAP = DBP + PP ÷ 3** = 90"
+    }
+   ],
+   "answer": "A · **18** mm Hg·min/L"
+  }
+ ],
+ "look": "plate"
+}
