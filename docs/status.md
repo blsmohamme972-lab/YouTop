@@ -121,7 +121,7 @@ film at a time (the economy rule stands), the plate look and the volume drawing 
   344, 346, 353, 359, 362, 365, 368, 374, 379-382, 392 (72 films).
 - **Shahzad is complete (2026-12-13): all 116 of its cardiac lessons have an Animation.** Shared drawings added for it:
   `anim/src/spasm.py` (coronary spasm, an ST-elevation trace) and `anim/src/opcab.py` (on-pump / off-pump heart).
-- **Next: the other books.** MedCosmos started 2026-12-13; published: `medcos-q0001`-0065 (65 of 151). To fix later: medcos-q0056 explanation repeats one sentence ("The book prints option C..."); `anim/src/h4.py` is a four-chamber heart with septal holes and shunt paths. Then SESAT 13 195,
+- **Next: the other books.** MedCosmos started 2026-12-13; published: `medcos-q0001`-0073 (73 of 151). To fix later: medcos-q0056 explanation repeats one sentence ("The book prints option C..."); `anim/src/h4.py` is a four-chamber heart with septal holes and shunt paths. Then SESAT 13 195,
   SESATS 12 68 cardiac lessons. Sources: `anim/src/l/medcos/<n>.py`. The kit now writes for any book: sources in `anim/src/l/<key>/<n>.py`,
   run with `run.py <key>:<n>` and read with `show.py <key>:<n>` (keys in `sb.BOOKS`: jh, shahzad, medcos, sesat,
   sesats12); each book's storyboards go to `drafts/<book id>/anim/`. Also new: `parts.axes()`, `torsade()`, `vf()`.
