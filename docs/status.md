@@ -24,10 +24,28 @@ stands), works through them in this order; this section is rewritten as each par
    - The local `.content` worktree of an old session can be on a history the `content` branch no longer has
      ("refusing to merge unrelated histories" from `publish.py --export`): remove it (`git worktree remove .content`,
      `git branch -D content`) and export again.
-2. **SESAT 13, second hundred** (101-125 adult, 251-328 congenital): pictures are in the Drive folder for 101-116, 118-121,
-   124, 125, 251-261, 263-267, 269-272, 274-312, 314-328 (96 of 103; missing 117, 122, 123, 262, 268, 273, 313). These
-   lessons have only their prompts: story, quotation, explanation, voice, spots and circles are being written to the
-   real pictures, ten at a time, each ten published when done. Progress is noted here.
+2. **SESAT 13, second hundred** (101-125 adult, 251-328 congenital): every lesson whose picture arrived is written to
+   its real picture (story, quotation, explanation, voice lines, spots, circles). **Published: 101-116, 118-121, 124, 125,
+   251-261, 263-267, 269-272, 274-278, 280 (48 lessons; the book has 148).** **Built and being recorded
+   (`voice.py make`), then to publish: 279, 281-301, 303-312, 314-328 (47 lessons).** If a session finds them still
+   unpublished: the texts are in `drafts/sesat-13/batch-02xx/…03xx/` (`voice.txt`, `texts.txt`, `batch.txt`), the spots and
+   circles in `drafts/sesat-13/pictures-2026-12-12/`; build each batch (lessons without a story are left out with the
+   small script described below), `pictures`, `spots`, `marks`, `voice.py make`, publish with `--complete-only`.
+   - **Waiting for the owner:** no picture at all for **117, 122, 123, 262, 268, 273, 313**; **302's picture is a flat
+     line sketch, not a painting** (ask for it again with the same prompt). Their prompts are in the batch files.
+   - The Drive folder holds several pictures twice under the same name (two different files). Used: the painting, not
+     the sketch, for 279, 282, 283, 284, 289, 314, 319; the second copy for 300, 311 and 318; the first copy elsewhere.
+   - Notes kept in the lessons (`note:`): 107, 121, 274, 283 (timing of surgery, guidelines differ), 317 (some centres
+     would replace a 5.5 cm neo-aortic root). The book's key is kept everywhere.
+   - Voices changed in `content/voices.json`: the third narrator and `old-man` (the two that sounded worst) are now
+     `en-US-AvaMultilingualNeural` and `en-US-AndrewMultilingualNeural`.
+   - A batch with a lesson that has no story yet cannot be built whole: copy the batch file without those lessons
+     (split on `== N`, keep the blocks that have `story:`) into `.content-work/work/<book>/<batch>/batch.txt` and build
+     that. `build` writes no prompts file for a batch with gaps.
+   - `voice.py make` on a rebuilt batch used to give already published, unchanged recordings a `-v2` name; it now keeps
+     the published name when the kept recording is the published file, byte for byte.
+   - Not done: `voice.py check` (no speech recogniser in the session), a second agent's check (economy rule), any run
+     on a phone. The circles of all 95 lessons were looked at on contact sheets.
 3. **SESATS 12**: 76 pictures are in its folder (among 1-116). Same work after SESAT 13.
 4. Then the open Redo notes (65 issues, #111-#193) that need new picture prompts.
 
