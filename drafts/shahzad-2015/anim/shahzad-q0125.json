@@ -1,0 +1,229 @@
+{
+ "id": "shahzad-q0125",
+ "topic": "Late survival after CABG",
+ "source": "Shahzad · Q125",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which is a recognised risk factor for late death after coronary bypass grafting?",
+   "text": "A recognised risk factor for **late mortality** after CABG?"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}E. {state}Impaired ventricular function.",
+   "options": [
+    "Acute non-Q infarction",
+    "Bilateral IMA grafting",
+    "Unstable angina",
+    "Multivessel disease",
+    "Impaired ventricular function"
+   ],
+   "correct": 4,
+   "statement": "**Impaired ventricular function.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "The ventricle decides",
+   "say": "{l}After coronary bypass, the state of the left ventricle is a major determinant of long-term survival. {p}A depressed ejection fraction, or heart failure, raises the risk of death over the years.",
+   "svg": "<svg viewBox=\"-190 20 1320 900\" xmlns=\"http://www.w3.org/2000/svg\">\n  <path id=\"law\" class=\"wall\" d=\"M262 300 L262 164 C262 54 638 54 638 164 L638 300 Z\"/><path id=\"la\" class=\"cavity\" d=\"M300 300 L300 170 C300 96 600 96 600 170 L600 300 Z\"/>\n  <path id=\"lw\" class=\"muscle\" d=\"M250 300 C250 560 350 780 450 824 C550 780 650 560 650 300 Z\"/><path id=\"lc\" class=\"cavity\" d=\"M300 300 C300 520 380 720 450 762 C520 720 600 520 600 300 Z\"/>\n  <g id=\"pa\"><path class=\"muscle-dark\" d=\"M346 690 L360 596 L386 600 L392 706 Z\"/></g><g id=\"pp\"><path class=\"muscle-dark\" d=\"M554 690 L540 596 L514 600 L508 706 Z\"/></g>\n  <path id=\"ca\" class=\"chord\" d=\"M454 332 L372 600\"/><path id=\"cp\" class=\"chord\" d=\"M446 332 L528 600\"/>\n  <path id=\"ant\" class=\"leaflet\" d=\"M300 300 L454 332\"/><path id=\"post\" class=\"leaflet\" d=\"M600 300 L446 332\"/>\n<g id=\"ax2\"><path d=\"M780 440 L780 800 L1090 800\" fill=\"none\" stroke=\"#8F8A80\" stroke-width=\"4\" stroke-linecap=\"round\"/><text class=\"s\" x=\"935.0\" y=\"844\" text-anchor=\"middle\">years</text><text class=\"s\" x=\"758\" y=\"620.0\" text-anchor=\"middle\" transform=\"rotate(-90 758 620.0)\">survival</text></g>\n  <path id=\"good\" d=\"M780 470 C880 480 990 510 1090 540\" fill=\"none\" stroke=\"#2F7D5B\" stroke-width=\"7\"/>\n  <path id=\"poor\" d=\"M780 470 C860 540 970 640 1090 720\" fill=\"none\" stroke=\"#C0392B\" stroke-width=\"7\"/>\n  <text id=\"t-g\" class=\"s\" x=\"1090\" y=\"500\" text-anchor=\"end\" style=\"fill:#2F7D5B\">good LV</text><text id=\"t-p\" class=\"s\" x=\"1000\" y=\"720\" text-anchor=\"end\" style=\"fill:#C0392B\">poor LV</text>\n  <g id=\"l-l\"><text x=\"-170\" y=\"110\" text-anchor=\"start\">After bypass, the left</text><text x=\"-170\" y=\"146\" text-anchor=\"start\">ventricle decides the</text><text x=\"-170\" y=\"182\" text-anchor=\"start\">long-term survival</text></g>\n  <g id=\"l-p\"><text class=\"bad\" x=\"-170\" y=\"110\" text-anchor=\"start\">a low ejection fraction,</text><text class=\"bad\" x=\"-170\" y=\"146\" text-anchor=\"start\">or heart failure, raises</text><text class=\"bad\" x=\"-170\" y=\"182\" text-anchor=\"start\">the risk of late death</text></g>\n</svg>\n",
+   "hidden": [
+    "#t-g",
+    "#t-p",
+    "#l-l",
+    "#l-p"
+   ],
+   "steps": [
+    {
+     "cue": "l",
+     "do": "show",
+     "target": "#l-l",
+     "note": "LV function: a major determinant of long-term survival."
+    },
+    {
+     "do": "draw",
+     "target": "#good",
+     "at": 0.6,
+     "dur": 1.6
+    },
+    {
+     "do": "show",
+     "target": "#t-g",
+     "at": 2.0
+    },
+    {
+     "cue": "p",
+     "do": "to",
+     "target": "#lw",
+     "dur": 2.0,
+     "ease": "power2.inOut",
+     "note": "Impaired LV function: higher late mortality.",
+     "to": {
+      "attr": {
+       "d": "M176 300 C160 596 318 800 450 810 C582 800 740 596 724 300 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#lc",
+     "dur": 2.0,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M208 300 C196 566 330 766 450 774 C570 766 704 566 692 300 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#la",
+     "dur": 2.0,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M208 300 L250 170 C270 96 630 96 650 170 L692 300 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#law",
+     "dur": 2.0,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M170 300 L212 164 C240 54 660 54 688 164 L730 300 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#ant",
+     "dur": 2.0,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M208 300 L398 404"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#post",
+     "dur": 2.0,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M692 300 L502 404"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#ca",
+     "dur": 2.0,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M398 404 L302 620"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#cp",
+     "dur": 2.0,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M502 404 L598 620"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#pa",
+     "dur": 2.0,
+     "ease": "power2.inOut",
+     "to": {
+      "x": -70,
+      "y": 20
+     }
+    },
+    {
+     "do": "to",
+     "target": "#pp",
+     "dur": 2.0,
+     "ease": "power2.inOut",
+     "to": {
+      "x": 70,
+      "y": 20
+     }
+    },
+    {
+     "do": "draw",
+     "target": "#poor",
+     "at": 0.8,
+     "dur": 1.6
+    },
+    {
+     "do": "show",
+     "target": "#t-p",
+     "at": 2.2
+    },
+    {
+     "do": "hide",
+     "target": "#l-l",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#l-p",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "Why not the others? {c}Unstable angina {a}and non-Q infarction before surgery have little effect on long-term survival. {b}Two mammary grafts may improve survival. {d}And multivessel disease is the usual reason for the operation.",
+   "items": [
+    {
+     "cue": "c",
+     "option": "C · unstable angina",
+     "why": "little **long-term** effect"
+    },
+    {
+     "cue": "a",
+     "option": "A · non-Q infarction",
+     "why": "little **long-term** effect"
+    },
+    {
+     "cue": "b",
+     "option": "B · bilateral IMA",
+     "why": "may **improve** survival"
+    },
+    {
+     "cue": "d",
+     "option": "D · multivessel disease",
+     "why": "the usual **indication**"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}The heart muscle left behind sets the long-term course. {answer}Impaired ventricular function predicts late death.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Late death after CABG: **poor LV**"
+    }
+   ],
+   "answer": "E · **Impaired ventricular function**"
+  }
+ ],
+ "look": "plate"
+}

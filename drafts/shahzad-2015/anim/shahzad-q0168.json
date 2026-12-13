@@ -1,0 +1,166 @@
+{
+ "id": "shahzad-q0168",
+ "topic": "Diabetes insipidus",
+ "source": "Shahzad · Q168",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. After an embolic stroke, a fifty-six year old has diabetes insipidus. His blood volume stays near normal. Why?",
+   "text": "**Diabetes insipidus:** why does blood volume stay near normal?",
+   "facts": [
+    "56 years old",
+    "After an embolic stroke"
+   ]
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}B. {state}Water intake is appropriately adjusted.",
+   "options": [
+    "Renin-angiotensin is stimulated",
+    "Water intake is appropriately adjusted",
+    "Plasma oncotic pressure rises",
+    "Sympathetic reflexes cut filtration",
+    "Renal blood flow falls"
+   ],
+   "correct": 1,
+   "statement": "**Thirst:** water intake matches the loss."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Thirst fills the gap",
+   "say": "{a}Too little vasopressin reaches the kidneys. They cannot concentrate the urine, and large volumes of dilute urine are lost. {t}But thirst makes him drink as much as he loses, so the blood volume stays near normal. {u}Only when water is denied, as in an unconscious patient, does the volume fall and the sodium rise.",
+   "svg": "<svg viewBox=\"60 120 1160 860\" xmlns=\"http://www.w3.org/2000/svg\">\n<g id=\"kid\"><g id=\"rart\"><path d=\"M520 170 C520 300 470 392 400 420\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"30\"/><mask id=\"s3k1\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M520 170 C520 300 470 392 400 420\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"24\"/></mask><g mask=\"url(#s3k1)\"><path class=\"dk\" d=\"M520 170 C520 300 470 392 400 420\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"24\"/><path class=\"body\" d=\"M520 170 C520 300 470 392 400 420\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"19.2\" transform=\"translate(-1.7 -1.9)\"/><path class=\"hi\" d=\"M520 170 C520 300 470 392 400 420\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"7.2\" transform=\"translate(-3.6 -4.1)\" opacity=\".85\"/></g></g><g id=\"ureter\"><path d=\"M402 442 C440 470 450 560 446 780\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#9A7420\" stroke-width=\"26\"/><mask id=\"s3k2\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M402 442 C440 470 450 560 446 780\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"20\"/></mask><g mask=\"url(#s3k2)\"><path class=\"dk\" d=\"M402 442 C440 470 450 560 446 780\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#C3952E\" stroke-width=\"20\"/><path class=\"body\" d=\"M402 442 C440 470 450 560 446 780\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#E6B94F\" stroke-width=\"16.0\" transform=\"translate(-1.4 -1.6)\"/><path class=\"hi\" d=\"M402 442 C440 470 450 560 446 780\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F6DC93\" stroke-width=\"6.0\" transform=\"translate(-3.0 -3.4)\" opacity=\".85\"/></g></g><g><path class=\"muscle-dark\" d=\"M290 200 C400 196 448 290 410 372 C392 410 392 450 410 488 C448 570 400 664 290 660 C186 660 130 560 130 430 C130 300 186 200 290 200 Z\"/><mask id=\"s3k3\"><path d=\"M290 200 C400 196 448 290 410 372 C392 410 392 450 410 488 C448 570 400 664 290 660 C186 660 130 560 130 430 C130 300 186 200 290 200 Z\" fill=\"#fff\"/><path d=\"M290 200 C400 196 448 290 410 372 C392 410 392 450 410 488 C448 570 400 664 290 660 C186 660 130 560 130 430 C130 300 186 200 290 200 Z\" fill=\"#000\" transform=\"translate(-9 -11)\"/></mask><path class=\"shade\" d=\"M290 200 C400 196 448 290 410 372 C392 410 392 450 410 488 C448 570 400 664 290 660 C186 660 130 560 130 430 C130 300 186 200 290 200 Z\" mask=\"url(#s3k3)\"/></g><path d=\"M290 236 C376 234 410 300 380 368 C360 410 360 450 380 492 C410 560 376 626 290 624 C208 624 166 540 166 430 C166 320 208 236 290 236 Z\" fill=\"#E6A99C\"/><path d=\"M344 370 L334 430\" stroke=\"#EDE1C6\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M363 283 L303 291 L344 370 Z\" fill=\"#B9614F\" stroke=\"#8E453A\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M318 363 L334 430\" stroke=\"#EDE1C6\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M298 257 L245 284 L318 363 Z\" fill=\"#B9614F\" stroke=\"#8E453A\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M294 386 L334 430\" stroke=\"#EDE1C6\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M233 302 L196 350 L294 386 Z\" fill=\"#B9614F\" stroke=\"#8E453A\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M285 430 L334 430\" stroke=\"#EDE1C6\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M192 400 L192 460 L285 430 Z\" fill=\"#B9614F\" stroke=\"#8E453A\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M294 474 L334 430\" stroke=\"#EDE1C6\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M196 510 L233 558 L294 474 Z\" fill=\"#B9614F\" stroke=\"#8E453A\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M318 497 L334 430\" stroke=\"#EDE1C6\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M245 576 L298 603 L318 497 Z\" fill=\"#B9614F\" stroke=\"#8E453A\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M344 490 L334 430\" stroke=\"#EDE1C6\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M303 569 L363 577 L344 490 Z\" fill=\"#B9614F\" stroke=\"#8E453A\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path class=\"tissue\" style=\"stroke-width:2.5\" d=\"M410 404 C372 398 334 412 322 430 C334 448 372 462 410 456 C420 444 420 416 410 404 Z\"/></g>\n  <path id=\"ur\" d=\"M402 442 C440 470 450 560 446 780 L446 900\" fill=\"none\" stroke=\"none\"/>\n  <path id=\"glass\" d=\"M640 360 L660 640 C662 660 676 670 700 670 L780 670 C804 670 818 660 820 640 L840 360 Z\" fill=\"#E8F1F8\" stroke=\"#7F92D6\" stroke-width=\"5\"/>\n  <rect id=\"wat\" x=\"652\" y=\"440\" width=\"176\" height=\"226\" rx=\"10\" fill=\"#AEC8EC\" opacity=\".9\"/>\n  <path id=\"sip\" d=\"M740 430 C760 360 860 330 960 360 C1000 372 1020 400 1030 440\" fill=\"none\" stroke=\"none\"/>\n  <rect x=\"980\" y=\"360\" width=\"100\" height=\"400\" rx=\"10\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"3\"/><rect id=\"bvf\" x=\"986\" y=\"444\" width=\"88\" height=\"310\" rx=\"6\" fill=\"#C0392B\"/><text class=\"s\" x=\"1030.0\" y=\"794\" text-anchor=\"middle\">blood volume</text>\n  <text id=\"tna\" x=\"1030\" y=\"320\" text-anchor=\"middle\" style=\"font-size:30px;font-weight:700;fill:#C0392B\">Na⁺ rises</text>\n  <g id=\"l-a\"><path class=\"lead\" d=\"M594 164 L444 640\"/><circle class=\"dot\" cx=\"444\" cy=\"640\" r=\"6\"/><text class=\"bad\" x=\"600\" y=\"170\" text-anchor=\"start\">little ADH: the kidney</text><text class=\"bad\" x=\"600\" y=\"206\" text-anchor=\"start\">cannot concentrate;</text><text class=\"bad\" x=\"600\" y=\"242\" text-anchor=\"start\">large volumes of</text><text class=\"bad\" x=\"600\" y=\"278\" text-anchor=\"start\">dilute urine</text></g>\n  <g id=\"l-t\"><text class=\"good\" x=\"600\" y=\"170\" text-anchor=\"start\">thirst: he drinks</text><text class=\"good\" x=\"600\" y=\"206\" text-anchor=\"start\">as much as he loses</text></g>\n  <g id=\"l-u\"><text class=\"bad\" x=\"600\" y=\"170\" text-anchor=\"start\">no water (unconscious):</text><text class=\"bad\" x=\"600\" y=\"206\" text-anchor=\"start\">the volume falls</text></g>\n</svg>\n",
+   "hidden": [
+    "#tna",
+    "#l-a",
+    "#l-t",
+    "#l-u"
+   ],
+   "steps": [
+    {
+     "cue": "a",
+     "do": "show",
+     "target": "#l-a",
+     "note": "Little ADH: large volumes of dilute urine."
+    },
+    {
+     "do": "flow",
+     "path": "#ur",
+     "at": 0.3,
+     "until": "u",
+     "count": 8,
+     "dur": 1.0,
+     "color": "#D9C55A",
+     "r": 10
+    },
+    {
+     "cue": "t",
+     "do": "hide",
+     "target": "#l-a",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#l-t",
+     "at": 0.3,
+     "note": "Thirst: intake matches loss; blood volume near normal."
+    },
+    {
+     "do": "flow",
+     "path": "#sip",
+     "at": 0.5,
+     "until": "u",
+     "count": 6,
+     "dur": 1.0,
+     "color": "#7F92D6",
+     "r": 10
+    },
+    {
+     "do": "pulse",
+     "target": "#bvf",
+     "at": 1.0,
+     "times": 2,
+     "scale": 1.03
+    },
+    {
+     "cue": "u",
+     "do": "hide",
+     "target": "#l-t",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#l-u",
+     "at": 0.3,
+     "note": "Water denied: volume falls, sodium rises."
+    },
+    {
+     "do": "to",
+     "target": "#wat",
+     "at": 0.2,
+     "dur": 1.2,
+     "to": {
+      "attr": {
+       "y": 640,
+       "height": 26
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#bvf",
+     "at": 0.8,
+     "dur": 1.6,
+     "to": {
+      "attr": {
+       "y": 618,
+       "height": 136
+      }
+     }
+    },
+    {
+     "do": "show",
+     "target": "#tna",
+     "at": 2.0
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{a}The renin-angiotensin system does help, but only for a short time. {c}A rise in oncotic pressure is short-lived too. {d}And sympathetic reflexes that cut filtration need extreme stimuli, such as haemorrhage.",
+   "items": [
+    {
+     "cue": "a",
+     "option": "Renin-angiotensin",
+     "why": "Helps, but only **short term.**"
+    },
+    {
+     "cue": "c",
+     "option": "Oncotic pressure rises",
+     "why": "Also a **short-term** effect."
+    },
+    {
+     "cue": "d",
+     "option": "Sympathetic reflexes",
+     "why": "Only under **extreme** stimuli, such as bleeding."
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Without vasopressin, the kidney loses water. {answer}Thirst makes him drink it back, so the volume holds.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "No ADH: dilute urine, **lost water**"
+    }
+   ],
+   "answer": "B · **Water intake** is adjusted"
+  }
+ ],
+ "look": "plate"
+}

@@ -1,0 +1,186 @@
+{
+ "id": "shahzad-q0107",
+ "topic": "Traumatic aortic transection",
+ "source": "Shahzad · Q107",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. What is the most important factor to consider in repairing a traumatic transection of the thoracic aorta?",
+   "text": "Repair of **traumatic aortic transection:** the most important factor?"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}B. {state}The risk of paraplegia.",
+   "options": [
+    "Timing of repair",
+    "Risk of paraplegia",
+    "Coronary artery disease",
+    "Renal failure",
+    "Age of the patient"
+   ],
+   "correct": 1,
+   "statement": "The **risk of paraplegia.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "The cord below the clamp",
+   "say": "{t}The repair usually means cross-clamping the descending aorta, above and below the tear. {i}Below the clamp, the spinal cord loses part of its blood supply, which comes through intercostal branches of the aorta. {s}Under 30 minutes of clamping, no shunt is used. Over 30 minutes, a shunt or a distal bypass keeps blood flowing beyond the clamp. Never underestimate the clamp time.",
+   "svg": "<svg viewBox=\"-60 40 1080 900\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><g id=\"neck\"><path d=\"M430 262 L410 110 M540 236 L540 90 M650 262 L676 116\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"46\"/><mask id=\"s3k1\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M430 262 L410 110 M540 236 L540 90 M650 262 L676 116\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"40\"/></mask><g mask=\"url(#s3k1)\"><path class=\"dk\" d=\"M430 262 L410 110 M540 236 L540 90 M650 262 L676 116\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"40\"/><path class=\"body\" d=\"M430 262 L410 110 M540 236 L540 90 M650 262 L676 116\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"32.0\" transform=\"translate(-2.8 -3.2)\"/><path class=\"hi\" d=\"M430 262 L410 110 M540 236 L540 90 M650 262 L676 116\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"12.0\" transform=\"translate(-6.0 -6.8)\" opacity=\".85\"/></g></g><g transform=\"rotate(82 410 110)\"><ellipse cx=\"410\" cy=\"110\" rx=\"8.0\" ry=\"21.5\" fill=\"#F08A7B\" stroke=\"#8C2B21\" stroke-width=\"3\"/><ellipse cx=\"410\" cy=\"110\" rx=\"5.2\" ry=\"14.4\" fill=\"#6E1D16\"/></g><g transform=\"rotate(90 540 90)\"><ellipse cx=\"540\" cy=\"90\" rx=\"8.0\" ry=\"21.5\" fill=\"#F08A7B\" stroke=\"#8C2B21\" stroke-width=\"3\"/><ellipse cx=\"540\" cy=\"90\" rx=\"5.2\" ry=\"14.4\" fill=\"#6E1D16\"/></g><g transform=\"rotate(100 676 116)\"><ellipse cx=\"676\" cy=\"116\" rx=\"8.0\" ry=\"21.5\" fill=\"#F08A7B\" stroke=\"#8C2B21\" stroke-width=\"3\"/><ellipse cx=\"676\" cy=\"116\" rx=\"5.2\" ry=\"14.4\" fill=\"#6E1D16\"/></g><g id=\"ao\"><path d=\"M300 900 C290 640 300 400 420 300 C520 230 660 250 710 340 C750 420 740 600 740 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"98\"/><mask id=\"s3k2\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M300 900 C290 640 300 400 420 300 C520 230 660 250 710 340 C750 420 740 600 740 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"92\"/></mask><g mask=\"url(#s3k2)\"><path class=\"dk\" d=\"M300 900 C290 640 300 400 420 300 C520 230 660 250 710 340 C750 420 740 600 740 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"92\"/><path class=\"body\" d=\"M300 900 C290 640 300 400 420 300 C520 230 660 250 710 340 C750 420 740 600 740 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"73.6\" transform=\"translate(-6.4 -7.4)\"/><path class=\"hi\" d=\"M300 900 C290 640 300 400 420 300 C520 230 660 250 710 340 C750 420 740 600 740 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"27.6\" transform=\"translate(-13.8 -15.6)\" opacity=\".85\"/></g></g><g id=\"co\"><path d=\"M799 392 L777 392 C756 438 750 460 750 480 C750 500 762 522 789 568 L799 568 Z\" fill=\"#F3F0EA\"/><path d=\"M777 392 C756 438 750 460 750 480 C750 500 762 522 789 568\" fill=\"none\" stroke=\"#8C2B21\" stroke-width=\"4\"/><path d=\"M679 416 L682 416 C704 448 714 464 714 480 C714 496 708 512 691 544 L679 544 Z\" fill=\"#F3F0EA\"/><path d=\"M682 416 C704 448 714 464 714 480 C714 496 708 512 691 544\" fill=\"none\" stroke=\"#8C2B21\" stroke-width=\"4\"/></g><g id=\"duct\"><path d=\"M616 606 C650 574 688 534 714 494\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#6B4160\" stroke-width=\"36\"/><mask id=\"s3k3\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M616 606 C650 574 688 534 714 494\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"30\"/></mask><g mask=\"url(#s3k3)\"><path class=\"dk\" d=\"M616 606 C650 574 688 534 714 494\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8E5C80\" stroke-width=\"30\"/><path class=\"body\" d=\"M616 606 C650 574 688 534 714 494\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B07A9E\" stroke-width=\"24.0\" transform=\"translate(-2.1 -2.4)\"/><path class=\"hi\" d=\"M616 606 C650 574 688 534 714 494\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#C9A0C4\" stroke-width=\"9.0\" transform=\"translate(-4.5 -5.1)\" opacity=\".85\"/></g></g><g transform=\"rotate(-44 616 606)\"><ellipse cx=\"616\" cy=\"606\" rx=\"6.0\" ry=\"16.5\" fill=\"#C9A0C4\" stroke=\"#6B4160\" stroke-width=\"3\"/><ellipse cx=\"616\" cy=\"606\" rx=\"3.9\" ry=\"10.8\" fill=\"#4C2C44\"/></g>\n  <rect x=\"900\" y=\"560\" width=\"44\" height=\"360\" rx=\"20\" fill=\"#F2E4B8\" stroke=\"#A8935F\" stroke-width=\"4\"/>\n  <rect id=\"cord\" x=\"900\" y=\"560\" width=\"44\" height=\"360\" rx=\"20\" fill=\"#7C8592\" opacity=\"0\"/>\n  <text class=\"mono\" x=\"922\" y=\"545\" text-anchor=\"middle\">CORD</text>\n  <g id=\"ic\"><path d=\"M780 600 C830 590 870 600 900 610\" fill=\"none\" stroke=\"#C0392B\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M780 680 C830 670 870 680 900 690\" fill=\"none\" stroke=\"#C0392B\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M780 760 C830 750 870 760 900 770\" fill=\"none\" stroke=\"#C0392B\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M780 840 C830 830 870 840 900 850\" fill=\"none\" stroke=\"#C0392B\" stroke-width=\"9\" stroke-linecap=\"round\"/></g>\n  <path id=\"tear\" d=\"M690 480 L720 470 L705 495 L735 490\" fill=\"none\" stroke=\"#25282D\" stroke-width=\"7\" stroke-linecap=\"round\"/>\n  <g id=\"c1\"><rect x=\"650\" y=\"372\" width=\"180\" height=\"22\" rx=\"10\" fill=\"#4E545B\"/></g>\n  <g id=\"c2\"><rect x=\"650\" y=\"552\" width=\"180\" height=\"22\" rx=\"10\" fill=\"#4E545B\"/></g>\n  <path id=\"sh\" d=\"M640 300 C520 360 520 640 700 700\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"16\" stroke-linecap=\"round\"/>\n  <g id=\"ck\"><circle cx=\"120\" cy=\"700\" r=\"90\" fill=\"#FBF9F4\" stroke=\"#4E545B\" stroke-width=\"7\"/><path d=\"M120 626 L120 614\" stroke=\"#4E545B\" stroke-width=\"5\"/><path d=\"M157 636 L163 626\" stroke=\"#4E545B\" stroke-width=\"5\"/><path d=\"M184 663 L194 657\" stroke=\"#4E545B\" stroke-width=\"5\"/><path d=\"M194 700 L206 700\" stroke=\"#4E545B\" stroke-width=\"5\"/><path d=\"M184 737 L194 743\" stroke=\"#4E545B\" stroke-width=\"5\"/><path d=\"M157 764 L163 774\" stroke=\"#4E545B\" stroke-width=\"5\"/><path d=\"M120 774 L120 786\" stroke=\"#4E545B\" stroke-width=\"5\"/><path d=\"M83 764 L77 774\" stroke=\"#4E545B\" stroke-width=\"5\"/><path d=\"M56 737 L46 743\" stroke=\"#4E545B\" stroke-width=\"5\"/><path d=\"M46 700 L34 700\" stroke=\"#4E545B\" stroke-width=\"5\"/><path d=\"M56 663 L46 657\" stroke=\"#4E545B\" stroke-width=\"5\"/><path d=\"M83 636 L77 626\" stroke=\"#4E545B\" stroke-width=\"5\"/><path id=\"cka\" d=\"M120 632 A68 68 0 0 1 120.0 768.0\" fill=\"none\" stroke=\"#E8472A\" stroke-width=\"14\" stroke-linecap=\"round\"/><g id=\"ckh\"><path d=\"M120 700 L120 636\" stroke=\"#25282D\" stroke-width=\"8\" stroke-linecap=\"round\"/></g><circle cx=\"120\" cy=\"700\" r=\"10\" fill=\"#25282D\"/><text class=\"s\" x=\"120\" y=\"826\" text-anchor=\"middle\">clamp time</text></g>\n  <g id=\"l-t\"><path class=\"lead\" d=\"M200 140 L720 480\"/><circle class=\"dot\" cx=\"720\" cy=\"480\" r=\"6\"/><text x=\"-40\" y=\"120\" text-anchor=\"start\">A tear at the</text><text x=\"-40\" y=\"156\" text-anchor=\"start\">isthmus is repaired</text><text x=\"-40\" y=\"192\" text-anchor=\"start\">between two clamps</text></g>\n  <g id=\"l-i\"><path class=\"lead\" d=\"M300 140 L840 680\"/><circle class=\"dot\" cx=\"840\" cy=\"680\" r=\"6\"/><text class=\"bad\" x=\"-40\" y=\"120\" text-anchor=\"start\">Below the clamp, the</text><text class=\"bad\" x=\"-40\" y=\"156\" text-anchor=\"start\">intercostal arteries to</text><text class=\"bad\" x=\"-40\" y=\"192\" text-anchor=\"start\">the spinal cord lose flow</text></g>\n  <g id=\"l-s\"><text class=\"good\" x=\"-40\" y=\"120\" text-anchor=\"start\">Under 30 minutes: no</text><text class=\"good\" x=\"-40\" y=\"156\" text-anchor=\"start\">shunt. Longer: a shunt</text><text class=\"good\" x=\"-40\" y=\"192\" text-anchor=\"start\">or distal bypass</text></g>\n</svg>\n",
+   "hidden": [
+    "#tear",
+    "#c1",
+    "#c2",
+    "#sh",
+    "#ck",
+    "#l-t",
+    "#l-i",
+    "#l-s"
+   ],
+   "steps": [
+    {
+     "do": "hide",
+     "target": "#co",
+     "dur": 0.01
+    },
+    {
+     "cue": "t",
+     "do": "show",
+     "target": "#tear",
+     "pop": true,
+     "note": "Isthmic transection."
+    },
+    {
+     "do": "show",
+     "target": "#c1",
+     "at": 0.4,
+     "pop": true
+    },
+    {
+     "do": "show",
+     "target": "#c2",
+     "at": 0.6,
+     "pop": true
+    },
+    {
+     "do": "show",
+     "target": "#l-t",
+     "at": 0.3
+    },
+    {
+     "cue": "i",
+     "do": "to",
+     "target": "#ic path",
+     "dur": 1.2,
+     "note": "Clamping interrupts intercostal flow to the spinal cord.",
+     "to": {
+      "stroke": "#7C8592"
+     }
+    },
+    {
+     "do": "to",
+     "target": "#cord",
+     "at": 0.6,
+     "dur": 1.6,
+     "to": {
+      "opacity": 0.6
+     }
+    },
+    {
+     "do": "hide",
+     "target": "#l-t",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#l-i",
+     "at": 0.3
+    },
+    {
+     "cue": "s",
+     "do": "to",
+     "target": "#ckh",
+     "dur": 2.0,
+     "note": "Clamp time > 30 min: shunt or left-heart/femoral bypass.",
+     "to": {
+      "rotation": 180,
+      "svgOrigin": "120 700"
+     }
+    },
+    {
+     "do": "show",
+     "target": "#ck",
+     "at": 0.01
+    },
+    {
+     "do": "show",
+     "target": "#sh",
+     "at": 1.4,
+     "dur": 0.8
+    },
+    {
+     "do": "to",
+     "target": "#ic path",
+     "at": 2.4,
+     "dur": 1.0,
+     "to": {
+      "stroke": "#C0392B"
+     }
+    },
+    {
+     "do": "to",
+     "target": "#cord",
+     "at": 2.4,
+     "dur": 1.0,
+     "to": {
+      "opacity": 0
+     }
+    },
+    {
+     "do": "hide",
+     "target": "#l-i",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#l-s",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "say": "{a}Paraplegia may appear at once, {b}or only hours or days later.",
+   "title": "Paraplegia can come late",
+   "items": [
+    {
+     "cue": "a",
+     "text": "**Immediate**",
+     "tone": "bad",
+     "icon": "alert"
+    },
+    {
+     "cue": "b",
+     "text": "or **delayed:** hours to days",
+     "tone": "bad",
+     "icon": "alert"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Clamping the descending aorta starves the cord. {answer}The risk of paraplegia matters most.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Clamp > 30 min: **shunt or bypass**"
+    }
+   ],
+   "answer": "B · **Risk of paraplegia**"
+  }
+ ],
+ "look": "plate"
+}

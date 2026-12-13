@@ -1,0 +1,145 @@
+{
+ "id": "shahzad-q0120",
+ "topic": "SYNTAX trial: left main disease",
+ "source": "Shahzad · Q120",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. At five years in the SYNTAX trial's left main group, what was found?",
+   "text": "SYNTAX, **left main,** at **5 years:** what was found?"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}E. {state}No difference in overall MACCE between the groups.",
+   "options": [
+    "More MACCE after CABG, low scores",
+    "More MACCE after PCI, intermediate scores",
+    "Similar MACCE, high scores",
+    "More MACCE after CABG, high scores",
+    "No overall difference in MACCE"
+   ],
+   "correct": 4,
+   "statement": "**No overall difference** in MACCE."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Similar overall, different in parts",
+   "say": "{t}In the left main group of SYNTAX, at five years, {m}major adverse cardiac and cerebrovascular events were 36.9% after PCI and 31.0% after CABG: not a significant difference. {r}Repeat revascularisation was more frequent after PCI. {s}Stroke was more frequent after CABG.",
+   "svg": "<svg viewBox=\"-190 100 1120 760\" xmlns=\"http://www.w3.org/2000/svg\">\n<rect x=\"40\" y=\"260\" width=\"120\" height=\"420\" rx=\"10\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"3\"/><rect id=\"pcf\" x=\"46\" y=\"666\" width=\"108\" height=\"8\" rx=\"6\" fill=\"#2D6CB0\"/><text class=\"s\" x=\"100.0\" y=\"714\" text-anchor=\"middle\">PCI</text><rect x=\"220\" y=\"260\" width=\"120\" height=\"420\" rx=\"10\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"3\"/><rect id=\"cbf\" x=\"226\" y=\"666\" width=\"108\" height=\"8\" rx=\"6\" fill=\"#C0392B\"/><text class=\"s\" x=\"280.0\" y=\"714\" text-anchor=\"middle\">CABG</text>\n  <text id=\"v1\" x=\"100\" y=\"240\" text-anchor=\"middle\" style=\"font-size:34px;font-weight:700;fill:#2D6CB0\">36.9%</text>\n  <text id=\"v2\" x=\"280\" y=\"240\" text-anchor=\"middle\" style=\"font-size:34px;font-weight:700;fill:#C0392B\">31.0%</text>\n  <path id=\"ns\" d=\"M100 200 L100 180 L280 180 L280 200\" fill=\"none\" stroke=\"#4E545B\" stroke-width=\"4\"/><text id=\"nst\" x=\"190\" y=\"168\" text-anchor=\"middle\" class=\"s\">not significant</text>\n  <g id=\"t-r\"><rect x=\"460\" y=\"300\" width=\"420\" height=\"140\" rx=\"24\" fill=\"#2D6CB0\"/><text x=\"670\" y=\"360\" text-anchor=\"middle\" style=\"font-size:30px;font-weight:700;fill:#FBF9F4\">repeat procedures</text><text x=\"670\" y=\"408\" text-anchor=\"middle\" style=\"font-size:28px;fill:#FBF9F4\">more after PCI</text></g>\n  <g id=\"t-s\"><rect x=\"460\" y=\"480\" width=\"420\" height=\"140\" rx=\"24\" fill=\"#C0392B\"/><text x=\"670\" y=\"540\" text-anchor=\"middle\" style=\"font-size:30px;font-weight:700;fill:#FBF9F4\">stroke</text><text x=\"670\" y=\"588\" text-anchor=\"middle\" style=\"font-size:28px;fill:#FBF9F4\">more after CABG</text></g>\n  <g id=\"l-t\"><text x=\"-170\" y=\"820\" text-anchor=\"start\">SYNTAX, left main,</text><text x=\"-170\" y=\"856\" text-anchor=\"start\">5 years: MACCE</text></g>\n</svg>\n",
+   "hidden": [
+    "#v1",
+    "#v2",
+    "#ns",
+    "#nst",
+    "#t-r",
+    "#t-s",
+    "#l-t"
+   ],
+   "steps": [
+    {
+     "cue": "t",
+     "do": "show",
+     "target": "#l-t",
+     "note": "SYNTAX left main cohort (705 patients), 5-year results."
+    },
+    {
+     "cue": "m",
+     "do": "to",
+     "target": "#pcf",
+     "dur": 1.6,
+     "note": "MACCE 36.9% PCI vs 31.0% CABG (p = NS).",
+     "to": {
+      "attr": {
+       "y": 523,
+       "height": 151
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#cbf",
+     "at": 0.2,
+     "dur": 1.6,
+     "to": {
+      "attr": {
+       "y": 548,
+       "height": 126
+      }
+     }
+    },
+    {
+     "do": "show",
+     "target": "#v1, #v2",
+     "at": 1.4
+    },
+    {
+     "do": "show",
+     "target": "#ns, #nst",
+     "at": 1.8
+    },
+    {
+     "cue": "r",
+     "do": "show",
+     "target": "#t-r",
+     "pop": true,
+     "note": "Repeat revascularisation: significantly higher after PCI."
+    },
+    {
+     "cue": "s",
+     "do": "show",
+     "target": "#t-s",
+     "pop": true,
+     "note": "Stroke: significantly higher after CABG."
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "say": "{a}With low and intermediate scores, MACCE was similar. {b}With high scores, of 33 or more, it was significantly higher after PCI. So 'similar at high scores' is the tempting wrong option.",
+   "title": "By SYNTAX score",
+   "head": [
+    "Score",
+    "MACCE"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "Low (0-22)",
+      "similar"
+     ],
+     "cue": "a"
+    },
+    {
+     "cells": [
+      "Intermediate (23-32)",
+      "similar"
+     ]
+    },
+    {
+     "cells": [
+      "High (≥ 33)",
+      "**higher after PCI**"
+     ],
+     "cue": "b",
+     "hi": true
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Overall, PCI and CABG were level for left main disease at five years. {answer}No overall difference in MACCE.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "PCI: more **repeat procedures;** CABG: more **stroke**"
+    }
+   ],
+   "answer": "E · **No overall difference**"
+  }
+ ],
+ "look": "plate"
+}

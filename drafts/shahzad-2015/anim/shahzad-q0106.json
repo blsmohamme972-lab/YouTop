@@ -1,0 +1,216 @@
+{
+ "id": "shahzad-q0106",
+ "topic": "Right heart failure after LVAD",
+ "source": "Shahzad · Q106",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. After an LVAD is placed following a difficult CABG, the cardiac index is under 2, left atrial pressure under 15, and right atrial pressure over 20. What is the next step?",
+   "text": "After an **LVAD:** CI < 2, **LAP < 15,** **RAP > 20.** Next step?",
+   "facts": [
+    "CI < 2",
+    "LAP < 15",
+    "RAP > 20"
+   ]
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}C. {state}Nitric oxide.",
+   "options": [
+    "Place an RVAD",
+    "Insert a balloon pump",
+    "Nitric oxide",
+    "Redo the CABG",
+    "More fluid"
+   ],
+   "correct": 2,
+   "statement": "Inhaled **nitric oxide.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "The right side cannot keep up",
+   "say": "{l}A left ventricular assist device can only pump what the right ventricle delivers to it, across the lungs. {r}A stunned right ventricle, or one facing a raised lung resistance, may fail once the device runs: the right side is full, and the device is underfilled. {n}The first step is to lower the right ventricle's afterload with a pulmonary vasodilator, inhaled nitric oxide, usually with inotropic support.",
+   "svg": "<svg viewBox=\"-200 30 1180 960\" xmlns=\"http://www.w3.org/2000/svg\">\n  \n  <path id=\"ao\" class=\"artery\" style=\"stroke-width:50\" d=\"M456 214 C452 150 440 110 400 70\"/>\n  <path class=\"vein\" style=\"stroke-width:44\" d=\"M520 210 C540 150 600 110 660 100\"/>\n  <path id=\"hbody\" class=\"muscle\" d=\"M450 170 C330 150 190 200 180 350 C170 520 300 700 520 800 C640 720 760 560 750 380 C745 230 600 150 450 170 Z\"/>\n  <path id=\"ra\" class=\"cavity\" style=\"fill:#DCE4F4\" d=\"M212 340 C212 252 330 224 408 250 L408 400 L226 400 C216 380 212 360 212 340 Z\"/>\n  <path id=\"la\" class=\"cavity\" d=\"M494 240 C590 212 714 262 718 360 L714 400 L494 400 Z\"/>\n  <path id=\"rv\" class=\"cavity\" style=\"fill:#DCE4F4\" d=\"M236 440 L408 440 L430 698 C340 650 262 560 236 440 Z\"/>\n  <path id=\"lv\" class=\"cavity\" d=\"M494 440 L714 440 C700 580 622 700 526 762 C502 700 494 560 494 440 Z\"/>\n  <path id=\"lvot\" class=\"cavity\" d=\"M436 214 L476 214 L494 440 L462 440 Z\"/>\n  <g id=\"av\"><path class=\"leaflet\" style=\"stroke-width:7\" d=\"M436 222 L454 244 M476 222 L458 244\"/></g>\n  <g id=\"tv\"><path class=\"leaflet\" style=\"stroke-width:7\" d=\"M236 420 L300 432 M408 420 L344 432\"/></g>\n  <g id=\"mv\"><path class=\"leaflet\" style=\"stroke-width:7\" d=\"M508 420 L574 434 M714 420 L640 434\"/></g>\n\n  <path id=\"graft\" class=\"graft\" d=\"M452 846 C250 830 96 620 116 380 C128 240 250 130 400 112\"/>\n  <path id=\"inflow\" class=\"metal\" d=\"M500 742 L556 742 L548 812 L508 812 Z\"/>\n  <g id=\"pump\"><circle class=\"metal\" cx=\"520\" cy=\"846\" r=\"56\"/><path class=\"line\" d=\"M520 808 L520 884 M482 846 L558 846\"/></g>\n  <path id=\"lvadpath\" fill=\"none\" stroke=\"none\" d=\"M600 560 C580 660 540 720 528 760 L520 846 L452 846 C250 830 96 620 116 380 C128 240 250 130 400 112 L420 70\"/>\n\n  <path id=\"pul\" fill=\"none\" stroke=\"none\" d=\"M330 600 C360 480 420 300 520 210 C560 150 620 120 660 100\"/>\n  <path id=\"pav\" d=\"M520 210 C540 150 600 110 660 100\" fill=\"none\" stroke=\"#3F4D94\" stroke-width=\"44\" opacity=\"0\"/>\n  <rect x=\"-180\" y=\"420\" width=\"80\" height=\"300\" rx=\"10\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"3\"/><rect id=\"raf\" x=\"-174\" y=\"599\" width=\"68\" height=\"115\" rx=\"6\" fill=\"#3F4D94\"/><text class=\"s\" x=\"-140.0\" y=\"754\" text-anchor=\"middle\">RAP</text>\n  <rect x=\"-80\" y=\"420\" width=\"80\" height=\"300\" rx=\"10\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"3\"/><rect id=\"laf\" x=\"-74\" y=\"570\" width=\"68\" height=\"144\" rx=\"6\" fill=\"#C0392B\"/><text class=\"s\" x=\"-40.0\" y=\"754\" text-anchor=\"middle\">LAP</text>\n  <g id=\"b-n\"><rect x=\"-180\" y=\"860\" width=\"354\" height=\"46\" rx=\"23\" fill=\"#2F7D5B\"/><text x=\"-3.0\" y=\"892\" text-anchor=\"middle\" style=\"fill:#FBF9F4;font-size:26px;font-weight:600\">inhaled nitric oxide</text></g>\n  <g id=\"l-l\"><path class=\"lead\" d=\"M110 130 L520 846\"/><circle class=\"dot\" cx=\"520\" cy=\"846\" r=\"6\"/><text x=\"-195\" y=\"110\" text-anchor=\"start\">The LVAD can pump</text><text x=\"-195\" y=\"146\" text-anchor=\"start\">only what the right</text><text x=\"-195\" y=\"182\" text-anchor=\"start\">ventricle sends it</text></g>\n  <g id=\"l-r\"><path class=\"lead\" d=\"M110 130 L330 560\"/><circle class=\"dot\" cx=\"330\" cy=\"560\" r=\"6\"/><text class=\"bad\" x=\"-195\" y=\"110\" text-anchor=\"start\">the right ventricle</text><text class=\"bad\" x=\"-195\" y=\"146\" text-anchor=\"start\">fails: RAP over 20,</text><text class=\"bad\" x=\"-195\" y=\"182\" text-anchor=\"start\">LAP under 15</text></g>\n  <g id=\"l-n\"><text class=\"good\" x=\"-195\" y=\"110\" text-anchor=\"start\">Open the lung vessels:</text><text class=\"good\" x=\"-195\" y=\"146\" text-anchor=\"start\">less work for the right</text><text class=\"good\" x=\"-195\" y=\"182\" text-anchor=\"start\">ventricle</text></g>\n</svg>\n",
+   "hidden": [
+    "#b-n",
+    "#l-l",
+    "#l-r",
+    "#l-n"
+   ],
+   "steps": [
+    {
+     "cue": "l",
+     "do": "flow",
+     "path": "#lvadpath",
+     "until": "r",
+     "count": 6,
+     "dur": 2.6,
+     "color": "#C0392B",
+     "r": 9,
+     "note": "LVAD output depends on RV output across the lungs."
+    },
+    {
+     "do": "show",
+     "target": "#l-l",
+     "at": 0.3
+    },
+    {
+     "cue": "r",
+     "do": "to",
+     "target": "#rv",
+     "dur": 1.8,
+     "note": "RV failure: RAP > 20, LAP < 15, low CI.",
+     "to": {
+      "scale": 1.15,
+      "svgOrigin": "330 560"
+     }
+    },
+    {
+     "do": "to",
+     "target": "#raf",
+     "at": 0.3,
+     "dur": 1.8,
+     "to": {
+      "attr": {
+       "y": 455,
+       "height": 259
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#laf",
+     "at": 0.3,
+     "dur": 1.8,
+     "to": {
+      "attr": {
+       "y": 656,
+       "height": 58
+      }
+     }
+    },
+    {
+     "do": "hide",
+     "target": "#l-l",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#l-r",
+     "at": 0.3
+    },
+    {
+     "cue": "n",
+     "do": "show",
+     "target": "#b-n",
+     "pop": true,
+     "note": "Inhaled NO: selective pulmonary vasodilator; plus inotropes."
+    },
+    {
+     "do": "to",
+     "target": "#pav",
+     "at": 0.4,
+     "dur": 1.0,
+     "to": {
+      "opacity": 0.5
+     }
+    },
+    {
+     "do": "flow",
+     "path": "#pul",
+     "at": 0.8,
+     "count": 6,
+     "dur": 1.8,
+     "color": "#3F4D94",
+     "r": 9
+    },
+    {
+     "do": "to",
+     "target": "#rv",
+     "at": 0.8,
+     "dur": 1.8,
+     "to": {
+      "scale": 1.0,
+      "svgOrigin": "330 560"
+     }
+    },
+    {
+     "do": "to",
+     "target": "#raf",
+     "at": 0.8,
+     "dur": 1.8,
+     "to": {
+      "attr": {
+       "y": 570,
+       "height": 144
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#laf",
+     "at": 0.8,
+     "dur": 1.8,
+     "to": {
+      "attr": {
+       "y": 570,
+       "height": 144
+      }
+     }
+    },
+    {
+     "do": "hide",
+     "target": "#l-r",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#l-n",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "Why not the others? {a}A right ventricular assist device is placed only if the right side still fails after this. {e}More fluid would overload a failing right ventricle. {b}A balloon pump {d}or a redo do not treat the right side.",
+   "items": [
+    {
+     "cue": "a",
+     "option": "A · RVAD",
+     "why": "only if **NO and inotropes** fail"
+    },
+    {
+     "cue": "e",
+     "option": "E · fluid",
+     "why": "RAP already **over 20**"
+    },
+    {
+     "cue": "b",
+     "option": "B · balloon pump",
+     "why": "helps the **left** side"
+    },
+    {
+     "cue": "d",
+     "option": "D · redo CABG",
+     "why": "not the **problem**"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}A full right side and an empty left side after an LVAD means the right ventricle is failing. {answer}Start with nitric oxide.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "RV failure on LVAD: **NO** first, RVAD if needed"
+    }
+   ],
+   "answer": "C · **Nitric oxide**"
+  }
+ ],
+ "look": "plate"
+}

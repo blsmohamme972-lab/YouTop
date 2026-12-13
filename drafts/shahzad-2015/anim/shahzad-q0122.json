@@ -1,0 +1,136 @@
+{
+ "id": "shahzad-q0122",
+ "topic": "Coarctation repair",
+ "source": "Shahzad · Q122",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. A 6-year-old is considered for repair of a late-diagnosed coarctation. Which statement about coarctation surgery is correct?",
+   "text": "Coarctation surgery: which statement is **correct?**"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}C. {state}The subclavian flap suits children under 10 years.",
+   "options": [
+    "A residual gradient is due to arch hypoplasia",
+    "Declamping syndrome causes hypoxia from duct ligation",
+    "Subclavian flap is best under 10 years",
+    "Intercostals are best ligated and divided",
+    "Distal arch hypoplasia: modified Norwood"
+   ],
+   "correct": 2,
+   "statement": "**Subclavian flap:** children under 10."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Turning the subclavian down",
+   "say": "{s}In the subclavian flap repair, the left subclavian artery {d}is divided, opened, and turned down {p}over the narrowed segment, as a patch. It suits children up to the age of 10. Older children and adults are better treated with an interposition graft.",
+   "svg": "<svg viewBox=\"-60 40 1080 900\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><g id=\"neck\"><path d=\"M430 262 L410 110 M540 236 L540 90 M650 262 L676 116\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"46\"/><mask id=\"s3k1\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M430 262 L410 110 M540 236 L540 90 M650 262 L676 116\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"40\"/></mask><g mask=\"url(#s3k1)\"><path class=\"dk\" d=\"M430 262 L410 110 M540 236 L540 90 M650 262 L676 116\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"40\"/><path class=\"body\" d=\"M430 262 L410 110 M540 236 L540 90 M650 262 L676 116\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"32.0\" transform=\"translate(-2.8 -3.2)\"/><path class=\"hi\" d=\"M430 262 L410 110 M540 236 L540 90 M650 262 L676 116\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"12.0\" transform=\"translate(-6.0 -6.8)\" opacity=\".85\"/></g></g><g transform=\"rotate(82 410 110)\"><ellipse cx=\"410\" cy=\"110\" rx=\"8.0\" ry=\"21.5\" fill=\"#F08A7B\" stroke=\"#8C2B21\" stroke-width=\"3\"/><ellipse cx=\"410\" cy=\"110\" rx=\"5.2\" ry=\"14.4\" fill=\"#6E1D16\"/></g><g transform=\"rotate(90 540 90)\"><ellipse cx=\"540\" cy=\"90\" rx=\"8.0\" ry=\"21.5\" fill=\"#F08A7B\" stroke=\"#8C2B21\" stroke-width=\"3\"/><ellipse cx=\"540\" cy=\"90\" rx=\"5.2\" ry=\"14.4\" fill=\"#6E1D16\"/></g><g transform=\"rotate(100 676 116)\"><ellipse cx=\"676\" cy=\"116\" rx=\"8.0\" ry=\"21.5\" fill=\"#F08A7B\" stroke=\"#8C2B21\" stroke-width=\"3\"/><ellipse cx=\"676\" cy=\"116\" rx=\"5.2\" ry=\"14.4\" fill=\"#6E1D16\"/></g><g id=\"ao\"><path d=\"M300 900 C290 640 300 400 420 300 C520 230 660 250 710 340 C750 420 740 600 740 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"98\"/><mask id=\"s3k2\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M300 900 C290 640 300 400 420 300 C520 230 660 250 710 340 C750 420 740 600 740 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"92\"/></mask><g mask=\"url(#s3k2)\"><path class=\"dk\" d=\"M300 900 C290 640 300 400 420 300 C520 230 660 250 710 340 C750 420 740 600 740 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"92\"/><path class=\"body\" d=\"M300 900 C290 640 300 400 420 300 C520 230 660 250 710 340 C750 420 740 600 740 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"73.6\" transform=\"translate(-6.4 -7.4)\"/><path class=\"hi\" d=\"M300 900 C290 640 300 400 420 300 C520 230 660 250 710 340 C750 420 740 600 740 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"27.6\" transform=\"translate(-13.8 -15.6)\" opacity=\".85\"/></g></g><g id=\"co\"><path d=\"M799 392 L777 392 C756 438 750 460 750 480 C750 500 762 522 789 568 L799 568 Z\" fill=\"#F3F0EA\"/><path d=\"M777 392 C756 438 750 460 750 480 C750 500 762 522 789 568\" fill=\"none\" stroke=\"#8C2B21\" stroke-width=\"4\"/><path d=\"M679 416 L682 416 C704 448 714 464 714 480 C714 496 708 512 691 544 L679 544 Z\" fill=\"#F3F0EA\"/><path d=\"M682 416 C704 448 714 464 714 480 C714 496 708 512 691 544\" fill=\"none\" stroke=\"#8C2B21\" stroke-width=\"4\"/></g><g id=\"duct\"><path d=\"M616 606 C650 574 688 534 714 494\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#6B4160\" stroke-width=\"36\"/><mask id=\"s3k3\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M616 606 C650 574 688 534 714 494\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"30\"/></mask><g mask=\"url(#s3k3)\"><path class=\"dk\" d=\"M616 606 C650 574 688 534 714 494\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8E5C80\" stroke-width=\"30\"/><path class=\"body\" d=\"M616 606 C650 574 688 534 714 494\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B07A9E\" stroke-width=\"24.0\" transform=\"translate(-2.1 -2.4)\"/><path class=\"hi\" d=\"M616 606 C650 574 688 534 714 494\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#C9A0C4\" stroke-width=\"9.0\" transform=\"translate(-4.5 -5.1)\" opacity=\".85\"/></g></g><g transform=\"rotate(-44 616 606)\"><ellipse cx=\"616\" cy=\"606\" rx=\"6.0\" ry=\"16.5\" fill=\"#C9A0C4\" stroke=\"#6B4160\" stroke-width=\"3\"/><ellipse cx=\"616\" cy=\"606\" rx=\"3.9\" ry=\"10.8\" fill=\"#4C2C44\"/></g>\n  <g id=\"cut\"><path d=\"M640 236 L700 226\" stroke=\"#25282D\" stroke-width=\"8\" stroke-linecap=\"round\"/></g>\n  <path id=\"flap\" d=\"M650 262 C680 200 676 160 676 116\" fill=\"none\" stroke=\"#E7A193\" stroke-width=\"40\" stroke-linecap=\"round\"/>\n  <path id=\"flapd\" d=\"M690 300 C720 380 730 450 728 540\" fill=\"none\" stroke=\"#E7A193\" stroke-width=\"40\" stroke-linecap=\"round\" opacity=\"0\"/>\n  <g id=\"l-s\"><path class=\"lead\" d=\"M200 130 L676 160\"/><circle class=\"dot\" cx=\"676\" cy=\"160\" r=\"6\"/><text x=\"-40\" y=\"120\" text-anchor=\"start\">The left subclavian</text><text x=\"-40\" y=\"156\" text-anchor=\"start\">artery</text></g>\n  <g id=\"l-d\"><text class=\"hl\" x=\"-40\" y=\"120\" text-anchor=\"start\">is divided, opened,</text><text class=\"hl\" x=\"-40\" y=\"156\" text-anchor=\"start\">and turned down</text></g>\n  <g id=\"l-p\"><text class=\"good\" x=\"-40\" y=\"120\" text-anchor=\"start\">as a patch over the</text><text class=\"good\" x=\"-40\" y=\"156\" text-anchor=\"start\">narrowing: best up</text><text class=\"good\" x=\"-40\" y=\"192\" text-anchor=\"start\">to 10 years of age</text></g>\n</svg>\n",
+   "hidden": [
+    "#cut",
+    "#l-s",
+    "#l-d",
+    "#l-p"
+   ],
+   "steps": [
+    {
+     "cue": "s",
+     "do": "pulse",
+     "target": "#flap",
+     "times": 2,
+     "scale": 1.0,
+     "note": "Left subclavian artery."
+    },
+    {
+     "do": "show",
+     "target": "#l-s",
+     "at": 0.3
+    },
+    {
+     "cue": "d",
+     "do": "show",
+     "target": "#cut",
+     "pop": true,
+     "note": "Divided distally and opened longitudinally."
+    },
+    {
+     "do": "hide",
+     "target": "#flap",
+     "at": 0.6,
+     "dur": 0.5
+    },
+    {
+     "do": "show",
+     "target": "#flapd",
+     "at": 0.8,
+     "opacity": 1,
+     "dur": 0.8
+    },
+    {
+     "do": "hide",
+     "target": "#l-s",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#l-d",
+     "at": 0.3
+    },
+    {
+     "cue": "p",
+     "do": "hide",
+     "target": "#co",
+     "dur": 1.0,
+     "note": "Flap aortoplasty: best for children up to 10 years."
+    },
+    {
+     "do": "hide",
+     "target": "#l-d",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#l-p",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "say": "{a}Intercostal arteries are friable, and are best controlled with small temporary clamps, not divided. {b}The declamping syndrome is ventricular fibrillation, not hypoxia; release the clamp slowly. {c}A residual gradient usually means an incompletely resected shelf.",
+   "title": "The other statements",
+   "items": [
+    {
+     "cue": "a",
+     "text": "Intercostals: **temporary clamps**"
+    },
+    {
+     "cue": "b",
+     "text": "Declamping: **VF;** release slowly",
+     "tone": "bad",
+     "icon": "alert"
+    },
+    {
+     "cue": "c",
+     "text": "Residual gradient: a **shelf** left"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}A child's own subclavian makes a living patch. {answer}The subclavian flap is best for children under 10.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Older patients: **interposition graft**"
+    }
+   ],
+   "answer": "C · **Subclavian flap under 10**"
+  }
+ ],
+ "look": "plate"
+}

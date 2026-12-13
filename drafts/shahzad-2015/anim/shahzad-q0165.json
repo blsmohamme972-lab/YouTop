@@ -1,0 +1,285 @@
+{
+ "id": "shahzad-q0165",
+ "topic": "STICH: ventricular reconstruction",
+ "source": "Shahzad · Q165",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. In ischaemic heart failure, STICH asked whether surgical ventricular reconstruction added to bypass grafting does better than bypass alone. Which is correct?",
+   "text": "**STICH:** CABG plus ventricular reconstruction vs CABG alone. Which is correct?"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}B. {state}Surgical ventricular reconstruction brought no greater improvement in symptoms.",
+   "options": [
+    "Randomised CABG alone vs SVR alone",
+    "No greater improvement in symptoms",
+    "Greater improvement in exercise tolerance",
+    "A greater fall in deaths",
+    "A greater fall in cardiac admissions"
+   ],
+   "correct": 1,
+   "statement": "**No greater improvement** in symptoms."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Smaller, but not better",
+   "say": "{d}The patients had ischaemic heart failure, an ejection fraction of thirty-five percent or less, and a large anterior scar. {r}Reconstruction excludes the scar and makes the ventricle smaller. {v}It cut the end-systolic volume index by nineteen percent, against six percent with bypass alone.",
+   "svg": "<svg viewBox=\"100 40 1160 940\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs>\n  <path id=\"law\" class=\"wall\" d=\"M170 300 L212 164 C240 54 660 54 688 164 L730 300 Z\"/><path id=\"la\" class=\"cavity\" d=\"M208 300 L250 170 C270 96 630 96 650 170 L692 300 Z\"/>\n  <path id=\"lw\" class=\"muscle\" d=\"M176 300 C160 596 318 800 450 810 C582 800 740 596 724 300 Z\"/><path id=\"lc\" class=\"cavity\" d=\"M208 300 C196 566 330 766 450 774 C570 766 704 566 692 300 Z\"/>\n  <g id=\"pa\"><path class=\"muscle-dark\" d=\"M346 690 L360 596 L386 600 L392 706 Z\"/></g><g id=\"pp\"><path class=\"muscle-dark\" d=\"M554 690 L540 596 L514 600 L508 706 Z\"/></g>\n  <path id=\"ca\" class=\"chord\" d=\"M398 404 L302 620\"/><path id=\"cp\" class=\"chord\" d=\"M502 404 L598 620\"/>\n  <path id=\"ant\" class=\"leaflet\" d=\"M208 300 L398 404\"/><path id=\"post\" class=\"leaflet\" d=\"M692 300 L502 404\"/>\n\n  <path id=\"scar\" class=\"neutral\" d=\"M262 610 C320 720 400 772 450 774 C500 772 580 720 638 610 C690 640 560 808 450 810 C340 808 210 640 262 610 Z\"/>\n  <g id=\"pt\"><ellipse cx=\"450\" cy=\"744\" rx=\"54\" ry=\"18\" fill=\"#FBF9F4\" stroke=\"#6F6A60\" stroke-width=\"4\"/><ellipse cx=\"450\" cy=\"744\" rx=\"44\" ry=\"11\" fill=\"none\" stroke=\"#25282D\" stroke-width=\"3\" stroke-dasharray=\"3 8\"/></g>\n  <rect x=\"860\" y=\"250\" width=\"300\" height=\"470\" rx=\"18\" fill=\"#FBF9F4\" stroke=\"#DDD8CF\" stroke-width=\"3\"/>\n  <text class=\"s\" x=\"1010\" y=\"292\" text-anchor=\"middle\">fall in end-systolic</text><text class=\"s\" x=\"1010\" y=\"324\" text-anchor=\"middle\">volume index</text>\n  <rect x=\"900\" y=\"380\" width=\"90\" height=\"260\" rx=\"10\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"3\"/><rect id=\"gsf\" x=\"906\" y=\"634\" width=\"78\" height=\"0\" rx=\"6\" fill=\"#2F7D5B\"/><text class=\"s\" x=\"945.0\" y=\"674\" text-anchor=\"middle\">CABG+SVR</text><rect x=\"1030\" y=\"380\" width=\"90\" height=\"260\" rx=\"10\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"3\"/><rect id=\"gcf\" x=\"1036\" y=\"634\" width=\"78\" height=\"0\" rx=\"6\" fill=\"#7F92D6\"/><text class=\"s\" x=\"1075.0\" y=\"674\" text-anchor=\"middle\">CABG</text>\n  <text id=\"ts\" x=\"945\" y=\"370\" text-anchor=\"middle\" style=\"font-size:32px;font-weight:700;fill:#2F7D5B\">−19%</text>\n  <text id=\"tc\" x=\"1075\" y=\"370\" text-anchor=\"middle\" style=\"font-size:32px;font-weight:700;fill:#5B6EBA\">−6%</text>\n  <g id=\"l-d\"><path class=\"lead\" d=\"M854 114 L450 760\"/><circle class=\"dot\" cx=\"450\" cy=\"760\" r=\"6\"/><text class=\"bad\" x=\"860\" y=\"120\" text-anchor=\"start\">ischaemic failure:</text><text class=\"bad\" x=\"860\" y=\"156\" text-anchor=\"start\">EF 35% or less,</text><text class=\"bad\" x=\"860\" y=\"192\" text-anchor=\"start\">anterior scar</text></g>\n  <g id=\"l-r\"><text class=\"good\" x=\"860\" y=\"120\" text-anchor=\"start\">reconstruction</text><text class=\"good\" x=\"860\" y=\"156\" text-anchor=\"start\">excludes the scar:</text><text class=\"good\" x=\"860\" y=\"192\" text-anchor=\"start\">a smaller ventricle</text></g>\n</svg>\n",
+   "hidden": [
+    "#scar",
+    "#pt",
+    "#ts",
+    "#tc",
+    "#l-d",
+    "#l-r"
+   ],
+   "steps": [
+    {
+     "cue": "d",
+     "do": "show",
+     "target": "#scar",
+     "note": "EF ≤ 35%, dominant anterior dysfunction."
+    },
+    {
+     "do": "show",
+     "target": "#l-d",
+     "at": 0.3
+    },
+    {
+     "cue": "r",
+     "do": "to",
+     "target": "#lw",
+     "dur": 1.8,
+     "ease": "power2.inOut",
+     "note": "SVR: the scar excluded, the LV made smaller.",
+     "to": {
+      "attr": {
+       "d": "M250 300 C250 560 350 780 450 824 C550 780 650 560 650 300 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#lc",
+     "dur": 1.8,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M300 300 C300 520 380 720 450 762 C520 720 600 520 600 300 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#la",
+     "dur": 1.8,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M300 300 L300 170 C300 96 600 96 600 170 L600 300 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#law",
+     "dur": 1.8,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M262 300 L262 164 C262 54 638 54 638 164 L638 300 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#ant",
+     "dur": 1.8,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M300 300 L454 332"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#post",
+     "dur": 1.8,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M600 300 L446 332"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#ca",
+     "dur": 1.8,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M454 332 L372 600"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#cp",
+     "dur": 1.8,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M446 332 L528 600"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#pa",
+     "dur": 1.8,
+     "ease": "power2.inOut",
+     "to": {
+      "x": 0,
+      "y": 0
+     }
+    },
+    {
+     "do": "to",
+     "target": "#pp",
+     "dur": 1.8,
+     "ease": "power2.inOut",
+     "to": {
+      "x": 0,
+      "y": 0
+     }
+    },
+    {
+     "cue": "r",
+     "do": "hide",
+     "target": "#scar",
+     "at": 0.6,
+     "dur": 0.6
+    },
+    {
+     "do": "show",
+     "target": "#pt",
+     "at": 1.0,
+     "pop": true
+    },
+    {
+     "do": "hide",
+     "target": "#l-d",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#l-r",
+     "at": 0.4
+    },
+    {
+     "cue": "v",
+     "do": "to",
+     "target": "#gsf",
+     "dur": 1.2,
+     "note": "ESVI −19% with SVR vs −6% with CABG alone.",
+     "to": {
+      "attr": {
+       "y": 398,
+       "height": 236
+      }
+     }
+    },
+    {
+     "do": "show",
+     "target": "#ts",
+     "at": 1.0
+    },
+    {
+     "do": "to",
+     "target": "#gcf",
+     "at": 1.4,
+     "dur": 1.0,
+     "to": {
+      "attr": {
+       "y": 560,
+       "height": 74
+      }
+     }
+    },
+    {
+     "do": "show",
+     "target": "#tc",
+     "at": 2.2
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "say": "{a}Yet symptoms and exercise tolerance improved to the same degree in both groups. {b}And death or admission for cardiac causes was the same.",
+   "title": "What the patients felt",
+   "head": [
+    "Outcome",
+    "CABG + SVR vs CABG"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "Symptoms",
+      "**same** improvement"
+     ],
+     "cue": "a",
+     "hi": true
+    },
+    {
+     "cells": [
+      "Exercise tolerance",
+      "**same** improvement"
+     ],
+     "cue": "a"
+    },
+    {
+     "cells": [
+      "Death or cardiac admission",
+      "**same** rate"
+     ],
+     "cue": "b"
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{a}The randomisation was bypass alone against bypass plus reconstruction, never reconstruction alone. {c}And exercise tolerance was not better: that is the tempting wrong option.",
+   "items": [
+    {
+     "cue": "a",
+     "option": "SVR alone as an arm",
+     "why": "Both arms had **CABG.**"
+    },
+    {
+     "cue": "c",
+     "option": "Better exercise tolerance",
+     "why": "**Not found:** the same in both."
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Reconstruction made the ventricle smaller. {answer}It did not make patients feel better than bypass alone.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "ESVI **−19%** vs −6%"
+    }
+   ],
+   "answer": "B · **No greater** symptom improvement"
+  }
+ ],
+ "look": "plate"
+}

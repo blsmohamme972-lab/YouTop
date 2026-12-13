@@ -1,0 +1,170 @@
+{
+ "id": "shahzad-q0126",
+ "topic": "Prognosis of coronary artery disease",
+ "source": "Shahzad · Q126",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which statement about the prognosis of coronary artery disease is correct?",
+   "text": "**Prognosis** of coronary disease: which is correct?"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}E. {state}The degree of positivity on exercise testing is associated with lower survival.",
+   "options": [
+    "2-vessel: 5-year survival over 95%",
+    "3-vessel: 10-year survival over 75%",
+    "Left main: 5-year survival 80%",
+    "Single LAD better than single RCA",
+    "Strongly positive exercise test: lower survival"
+   ],
+   "correct": 4,
+   "statement": "A **strongly positive** exercise test: **lower survival.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "The harder the test, the worse the outlook",
+   "say": "{n}With a negative exercise test, the outlook is good. {m}The earlier and the deeper the ischaemia on exercise, {s}the worse the prognosis. The degree of positivity is associated with lower survival.",
+   "svg": "<svg viewBox=\"-190 60 1120 880\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect x=\"-170\" y=\"200\" width=\"1060\" height=\"200\" rx=\"16\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"3\"/>\n  <text class=\"mono\" x=\"-150\" y=\"230\">EXERCISE ECG</text>\n  <path id=\"e0\" d=\"M-150 320 l40 0 q8 -12 16 0 l14 0 l6 10 l8 -80 l8 80 l6 0 q30 0 50 0 q20 -20 40 0 l30 0 l40 0 q8 -12 16 0 l14 0 l6 10 l8 -80 l8 80 l6 0 q30 0 50 0 q20 -20 40 0 l30 0 l40 0 q8 -12 16 0 l14 0 l6 10 l8 -80 l8 80 l6 0 q30 0 50 0 q20 -20 40 0 l30 0 l40 0 q8 -12 16 0 l14 0 l6 10 l8 -80 l8 80 l6 0 q30 0 50 0 q20 -20 40 0 l30 0\" fill=\"none\" stroke=\"#2F7D5B\" stroke-width=\"5\"/>\n  <path id=\"e1\" d=\"M-150 320 l40 0 q8 -12 16 0 l14 0 l6 10 l8 -80 l8 106 l6 0 q30 0 50 -26 q20 -20 40 0 l30 0 l40 0 q8 -12 16 0 l14 0 l6 10 l8 -80 l8 106 l6 0 q30 0 50 -26 q20 -20 40 0 l30 0 l40 0 q8 -12 16 0 l14 0 l6 10 l8 -80 l8 106 l6 0 q30 0 50 -26 q20 -20 40 0 l30 0 l40 0 q8 -12 16 0 l14 0 l6 10 l8 -80 l8 106 l6 0 q30 0 50 -26 q20 -20 40 0 l30 0\" fill=\"none\" stroke=\"#E8B23A\" stroke-width=\"5\" opacity=\"0\"/>\n  <path id=\"e2\" d=\"M-150 320 l40 0 q8 -12 16 0 l14 0 l6 10 l8 -80 l8 140 l6 0 q30 0 50 -60 q20 -20 40 0 l30 0 l40 0 q8 -12 16 0 l14 0 l6 10 l8 -80 l8 140 l6 0 q30 0 50 -60 q20 -20 40 0 l30 0 l40 0 q8 -12 16 0 l14 0 l6 10 l8 -80 l8 140 l6 0 q30 0 50 -60 q20 -20 40 0 l30 0 l40 0 q8 -12 16 0 l14 0 l6 10 l8 -80 l8 140 l6 0 q30 0 50 -60 q20 -20 40 0 l30 0\" fill=\"none\" stroke=\"#C0392B\" stroke-width=\"5\" opacity=\"0\"/>\n  <rect x=\"760\" y=\"460\" width=\"100\" height=\"300\" rx=\"10\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"3\"/><rect id=\"svf\" x=\"766\" y=\"495\" width=\"88\" height=\"259\" rx=\"6\" fill=\"#2F7D5B\"/><text class=\"s\" x=\"810.0\" y=\"794\" text-anchor=\"middle\">survival</text>\n  <g id=\"walker\"><g transform=\"translate(300 760) scale(1.165)\"><path d=\"M-13 -92 L-17 -8 M13 -92 L19 -8\" stroke=\"#2A2F3A\" stroke-width=\"26\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-13 -92 L-17 -8 M13 -92 L19 -8\" stroke=\"#4A5266\" stroke-width=\"20\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-32 -4 L-10 -4 M12 -4 L36 -4\" stroke=\"#25282D\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M-34 -148 L-44 -92 M34 -148 L46 -96\" stroke=\"#3F4D94\" stroke-width=\"20\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-34 -148 L-44 -92 M34 -148 L46 -96\" stroke=\"#7F92D6\" stroke-width=\"14\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-32 -152 C-32 -170 32 -170 32 -152 L27 -84 C27 -74 -27 -74 -27 -84 Z\" fill=\"#7F92D6\" stroke=\"#3F4D94\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><path d=\"M-20 -156 C-22 -130 -20 -104 -16 -86\" fill=\"none\" stroke=\"#AEBBEC\" stroke-width=\"8\" stroke-linecap=\"round\" opacity=\".8\"/><circle cx=\"0\" cy=\"-186\" r=\"23\" fill=\"#EBC9A8\" stroke=\"#A8805A\" stroke-width=\"3.5\"/><circle cx=\"-7\" cy=\"-193\" r=\"7\" fill=\"#fff\" opacity=\".4\"/></g></g>\n  <g id=\"l-n\"><text class=\"good\" x=\"-170\" y=\"500\" text-anchor=\"start\">A negative test:</text><text class=\"good\" x=\"-170\" y=\"536\" text-anchor=\"start\">a good outlook</text></g>\n  <g id=\"l-m\"><text class=\"hl\" x=\"-170\" y=\"500\" text-anchor=\"start\">Ischaemia earlier,</text><text class=\"hl\" x=\"-170\" y=\"536\" text-anchor=\"start\">and deeper</text></g>\n  <g id=\"l-s\"><text class=\"bad\" x=\"-170\" y=\"500\" text-anchor=\"start\">Strongly positive:</text><text class=\"bad\" x=\"-170\" y=\"536\" text-anchor=\"start\">lower survival</text></g>\n</svg>\n",
+   "hidden": [
+    "#l-n",
+    "#l-m",
+    "#l-s"
+   ],
+   "steps": [
+    {
+     "cue": "n",
+     "do": "show",
+     "target": "#l-n",
+     "note": "Graded exercise testing."
+    },
+    {
+     "do": "to",
+     "target": "#walker",
+     "at": 0.2,
+     "dur": 2.0,
+     "to": {
+      "x": 60
+     }
+    },
+    {
+     "cue": "m",
+     "do": "hide",
+     "target": "#e0",
+     "dur": 0.4,
+     "note": "Earlier, deeper ST depression."
+    },
+    {
+     "do": "to",
+     "target": "#e1",
+     "at": 0.3,
+     "dur": 0.6,
+     "to": {
+      "opacity": 1
+     }
+    },
+    {
+     "do": "to",
+     "target": "#svf",
+     "at": 0.4,
+     "dur": 1.6,
+     "to": {
+      "attr": {
+       "y": 581,
+       "height": 173
+      }
+     }
+    },
+    {
+     "do": "hide",
+     "target": "#l-n",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#l-m",
+     "at": 0.3
+    },
+    {
+     "cue": "s",
+     "do": "hide",
+     "target": "#e1",
+     "dur": 0.4,
+     "note": "Strongly positive test: lower survival."
+    },
+    {
+     "do": "to",
+     "target": "#e2",
+     "at": 0.3,
+     "dur": 0.6,
+     "to": {
+      "opacity": 1
+     }
+    },
+    {
+     "do": "to",
+     "target": "#svf",
+     "at": 0.4,
+     "dur": 1.6,
+     "to": {
+      "attr": {
+       "y": 668,
+       "height": 86
+      }
+     }
+    },
+    {
+     "do": "hide",
+     "target": "#l-m",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#l-s",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "say": "{a}Untreated left main stenosis reduces five-year survival to about 40 to 60%, not 80. {b}Single-vessel disease of the LAD is worse than of the right coronary, because it supplies far more muscle.",
+   "title": "The other statements",
+   "head": [
+    "",
+    "In fact"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "Left main, 5-year survival",
+      "≈ **40-60%**"
+     ],
+     "cue": "a"
+    },
+    {
+     "cells": [
+      "Single LAD vs single RCA",
+      "LAD **worse**"
+     ],
+     "cue": "b"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Ischaemia that comes early and deep on exercise means more muscle at risk. {answer}Degree of positivity predicts lower survival.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Strongly positive ETT: **worse prognosis**"
+    }
+   ],
+   "answer": "E · **Positivity: lower survival**"
+  }
+ ],
+ "look": "plate"
+}

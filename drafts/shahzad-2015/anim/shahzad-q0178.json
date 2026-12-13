@@ -1,0 +1,165 @@
+{
+ "id": "shahzad-q0178",
+ "topic": "PARTNER cohort B",
+ "source": "Shahzad · Q178",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. In the PARTNER trial, patients with severe aortic stenosis who could not have surgery were randomised to transcatheter valve replacement or standard therapy. Which statement is correct?",
+   "text": "**PARTNER:** TAVR vs AVR (A) or vs standard therapy (B). Which is correct?"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}D. {state}In cohort B, transfemoral TAVR reduced the risk of death to about twenty percent a year.",
+   "options": [
+    "Cohort A: better early survival after AVR",
+    "Cohort A: most CV deaths after trans-apical TAVR",
+    "Cohort B: standard therapy, 90% death a year",
+    "Cohort B: TF TAVR cut death to 20% a year",
+    "Cohort A: fewest non-CV deaths after AVR"
+   ],
+   "correct": 3,
+   "statement": "Transfemoral TAVR: **≈20% a year.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "A valve through the groin",
+   "say": "{a}Cohort B held patients with severe aortic stenosis who could not have surgery. {c}A catheter went up from the femoral artery in the groin, {v}and a new valve was opened inside the old one. {r}With standard therapy, the risk of death was about sixty percent a year. With transfemoral TAVR, about twenty.",
+   "svg": "<svg viewBox=\"120 60 1160 940\" xmlns=\"http://www.w3.org/2000/svg\">\n<g id=\"roots\"><path class=\"muscle\" d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\"/><path d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" fill=\"url(#hatch)\" stroke=\"none\" opacity=\".55\"/><mask id=\"s3k1\"><path d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" fill=\"#fff\"/><path d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" fill=\"#000\" transform=\"translate(-9 -11)\"/></mask><path class=\"shade\" d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" mask=\"url(#s3k1)\"/></g><path id=\"rooto\" d=\"M376 634 L524 634 L548 890 L378 890 Z\" fill=\"#F7DAD3\"/><g id=\"rootm\"><path d=\"M528 640 C534 720 542 800 550 880\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"16\" stroke-linecap=\"round\"/><path d=\"M528 640 C534 720 542 800 550 880\" fill=\"none\" stroke=\"#F1E6CB\" stroke-width=\"10\" stroke-linecap=\"round\"/></g><g id=\"rootlc\"><path d=\"M572 510 C628 500 668 530 698 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"20\"/><path class=\"body\" d=\"M572 510 C628 500 668 530 698 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"16\"/><path d=\"M572 510 C628 500 668 530 698 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"4.8\" transform=\"translate(-2.2 -2.6)\"/></g><g id=\"rootrc\"><path d=\"M328 510 C272 500 232 530 202 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"20\"/><path class=\"body\" d=\"M328 510 C272 500 232 530 202 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"16\"/><path d=\"M328 510 C272 500 232 530 202 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"4.8\" transform=\"translate(-2.2 -2.6)\"/></g><g id=\"root\"><path d=\"M372 640 C342 610 322 570 322 520 C322 470 360 440 366 410 L366 120 L534 120 L534 410 C540 440 578 470 578 520 C578 570 558 610 528 640 Z\" fill=\"#F7DAD3\" stroke=\"#8C2B21\" stroke-width=\"26\" stroke-linejoin=\"round\"/><path d=\"M372 640 C342 610 322 570 322 520 C322 470 360 440 366 410 L366 120 L534 120 L534 410 C540 440 578 470 578 520 C578 570 558 610 528 640 Z\" fill=\"#F7DAD3\" stroke=\"#D9584A\" stroke-width=\"19\" stroke-linejoin=\"round\"/><path d=\"M372 640 C342 610 322 570 322 520 C322 470 360 440 366 410 L366 120 L534 120 L534 410 C540 440 578 470 578 520 C578 570 558 610 528 640 Z\" fill=\"#F7DAD3\" stroke=\"#F08A7B\" stroke-width=\"5.3\" stroke-linejoin=\"round\" transform=\"translate(-3.0 -1.9)\"/></g><rect class=\"cap\" x=\"326\" y=\"98\" width=\"248\" height=\"24\" fill=\"#F3F0EA\"/><path d=\"M386 641 L514 641\" stroke=\"#F7DAD3\" stroke-width=\"30\"/><g id=\"rootL\"><path d=\"M372 640 C380 564 420 540 446 580\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"15\" stroke-linecap=\"round\"/><path d=\"M372 640 C380 564 420 540 446 580\" fill=\"none\" stroke=\"#F1E6CB\" stroke-width=\"9\" stroke-linecap=\"round\"/></g><g id=\"rootR\"><path d=\"M528 640 C520 564 480 540 454 580\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"15\" stroke-linecap=\"round\"/><path d=\"M528 640 C520 564 480 540 454 580\" fill=\"none\" stroke=\"#F1E6CB\" stroke-width=\"9\" stroke-linecap=\"round\"/></g><circle cx=\"392\" cy=\"590\" r=\"11\" fill=\"#F2D97E\" stroke=\"#7A6520\" stroke-width=\"3\"/><circle cx=\"414\" cy=\"560\" r=\"11\" fill=\"#F2D97E\" stroke=\"#7A6520\" stroke-width=\"3\"/><circle cx=\"508\" cy=\"590\" r=\"11\" fill=\"#F2D97E\" stroke=\"#7A6520\" stroke-width=\"3\"/><circle cx=\"486\" cy=\"560\" r=\"11\" fill=\"#F2D97E\" stroke=\"#7A6520\" stroke-width=\"3\"/>\n  <path id=\"cat\" d=\"M450 70 L450 560\" fill=\"none\" stroke=\"#4E545B\" stroke-width=\"12\" stroke-linecap=\"round\"/>\n  <g id=\"tav\"><rect x=\"380\" y=\"520\" width=\"140\" height=\"130\" rx=\"10\" fill=\"#B8C2CC\" opacity=\".85\" stroke=\"#4E545B\" stroke-width=\"4\"/><path d=\"M384 524 L419 646 M419 524 L384 646\" stroke=\"#4E545B\" stroke-width=\"3\"/><path d=\"M419 524 L454 646 M454 524 L419 646\" stroke=\"#4E545B\" stroke-width=\"3\"/><path d=\"M454 524 L489 646 M489 524 L454 646\" stroke=\"#4E545B\" stroke-width=\"3\"/><path d=\"M484 524 L519 646 M519 524 L484 646\" stroke=\"#4E545B\" stroke-width=\"3\"/></g>\n  <rect x=\"880\" y=\"300\" width=\"110\" height=\"420\" rx=\"10\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"3\"/><rect id=\"stf\" x=\"886\" y=\"706\" width=\"98\" height=\"8\" rx=\"6\" fill=\"#C0392B\"/><text class=\"s\" x=\"935.0\" y=\"754\" text-anchor=\"middle\">standard</text><rect x=\"1060\" y=\"300\" width=\"110\" height=\"420\" rx=\"10\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"3\"/><rect id=\"tff\" x=\"1066\" y=\"706\" width=\"98\" height=\"8\" rx=\"6\" fill=\"#2F7D5B\"/><text class=\"s\" x=\"1115.0\" y=\"754\" text-anchor=\"middle\">TF TAVR</text>\n  <text class=\"s\" x=\"1030\" y=\"240\" text-anchor=\"middle\">risk of death a year</text>\n  <text id=\"v1\" x=\"935\" y=\"290\" text-anchor=\"middle\" style=\"font-size:34px;font-weight:700;fill:#C0392B\">≈60%</text>\n  <text id=\"v2\" x=\"1115\" y=\"290\" text-anchor=\"middle\" style=\"font-size:34px;font-weight:700;fill:#2F7D5B\">≈20%</text>\n  <g id=\"l-a\"><path class=\"lead\" d=\"M634 114 L450 580\"/><circle class=\"dot\" cx=\"450\" cy=\"580\" r=\"6\"/><text class=\"bad\" x=\"640\" y=\"120\" text-anchor=\"start\">severe aortic stenosis,</text><text class=\"bad\" x=\"640\" y=\"156\" text-anchor=\"start\">unfit for surgery</text></g>\n  <g id=\"l-c\"><path class=\"lead\" d=\"M634 114 L450 300\"/><circle class=\"dot\" cx=\"450\" cy=\"300\" r=\"6\"/><text class=\"hl\" x=\"640\" y=\"120\" text-anchor=\"start\">from the groin: a</text><text class=\"hl\" x=\"640\" y=\"156\" text-anchor=\"start\">catheter up the femoral</text><text class=\"hl\" x=\"640\" y=\"192\" text-anchor=\"start\">artery to the valve</text></g>\n</svg>\n",
+   "hidden": [
+    "#cat",
+    "#tav",
+    "#v1",
+    "#v2",
+    "#l-a",
+    "#l-c"
+   ],
+   "steps": [
+    {
+     "cue": "a",
+     "do": "show",
+     "target": "#l-a",
+     "note": "Cohort B: severe AS, inoperable."
+    },
+    {
+     "do": "pulse",
+     "target": "#root",
+     "at": 0.4,
+     "times": 2,
+     "scale": 1.02
+    },
+    {
+     "cue": "c",
+     "do": "draw",
+     "target": "#cat",
+     "dur": 1.6,
+     "note": "Transfemoral route: via the femoral artery."
+    },
+    {
+     "do": "hide",
+     "target": "#l-a",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#l-c",
+     "at": 0.4
+    },
+    {
+     "cue": "v",
+     "do": "show",
+     "target": "#tav",
+     "dur": 0.4
+    },
+    {
+     "do": "to",
+     "target": "#tav",
+     "at": 0.1,
+     "dur": 1.0,
+     "to": {
+      "scale": 1
+     }
+    },
+    {
+     "do": "hide",
+     "target": "#cat",
+     "at": 1.2,
+     "dur": 0.6
+    },
+    {
+     "cue": "r",
+     "do": "hide",
+     "target": "#l-c",
+     "dur": 0.3
+    },
+    {
+     "do": "to",
+     "target": "#stf",
+     "at": 0.2,
+     "dur": 1.4,
+     "note": "Standard therapy ≈60%/year vs transfemoral TAVR ≈20%/year.",
+     "to": {
+      "attr": {
+       "y": 469,
+       "height": 245
+      }
+     }
+    },
+    {
+     "do": "show",
+     "target": "#v1",
+     "at": 1.2
+    },
+    {
+     "do": "to",
+     "target": "#tff",
+     "at": 1.6,
+     "dur": 1.2,
+     "to": {
+      "attr": {
+       "y": 632,
+       "height": 82
+      }
+     }
+    },
+    {
+     "do": "show",
+     "target": "#v2",
+     "at": 2.6
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{c}Standard therapy, often with a balloon valvuloplasty that does not last, carried about sixty percent a year, not ninety. {a}In cohort A, early survival was better after transfemoral TAVR, not after surgery; by two years it was similar.",
+   "items": [
+    {
+     "cue": "c",
+     "option": "90% a year on standard therapy",
+     "why": "About **60%** a year."
+    },
+    {
+     "cue": "a",
+     "option": "Better early survival after AVR",
+     "why": "Better after **TF TAVR;** similar by 2 years."
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}For inoperable aortic stenosis, a valve through the groin saves lives. {answer}Death fell from about sixty to about twenty percent a year.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Standard **≈60%**/yr · TF TAVR **≈20%**/yr"
+    }
+   ],
+   "answer": "D · TF TAVR: **≈20%** a year"
+  }
+ ],
+ "look": "plate"
+}

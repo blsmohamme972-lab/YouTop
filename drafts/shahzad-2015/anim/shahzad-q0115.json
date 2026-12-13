@@ -1,0 +1,149 @@
+{
+ "id": "shahzad-q0115",
+ "topic": "Hypoxaemia and shunt",
+ "source": "Shahzad · Q115",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. After mitral valve repair, a patient breathing 100% oxygen has a PaO2 of 125 mmHg. What does this point to?",
+   "text": "On **100% O₂,** **PaO₂ only 125.** This points to"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}A. {state}An anatomic right-to-left shunt.",
+   "options": [
+    "Anatomic right-to-left shunting",
+    "Diffusion abnormality",
+    "Profound hypoventilation",
+    "The normal response",
+    "V/Q inequality"
+   ],
+   "correct": 0,
+   "statement": "A **right-to-left shunt.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Blood that skips the lungs",
+   "say": "{o}On 100% oxygen, every ventilated alveolus fills with oxygen, and the blood passing it picks up plenty. {s}But in an anatomic right-to-left shunt, for example through a septal defect, venous blood bypasses the alveoli, and never meets the extra oxygen. {m}Mixed together, the arterial PaO2 stays low: 125, where a healthy person would reach about 670.",
+   "svg": "<svg viewBox=\"-190 60 1120 880\" xmlns=\"http://www.w3.org/2000/svg\">\n  <g id=\"alv\"><defs><radialGradient id=\"s3k1\" cx=\"0.3\" cy=\"0.25\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#F6DAD3\"/><stop offset=\".5\" stop-color=\"#E9BDB4\"/><stop offset=\"1\" stop-color=\"#D29C92\"/></radialGradient></defs><path class=\"body\" d=\"M330 150 C230 150 200 300 300 360 C400 420 600 420 700 360 C800 300 770 150 670 150 C600 110 400 110 330 150 Z\" fill=\"url(#s3k1)\" stroke=\"#A8726A\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/></g>\n  <text x=\"500\" y=\"250\" text-anchor=\"middle\" style=\"font-size:30px;font-weight:600;fill:#7C504A\">alveoli, 100% oxygen</text>\n  <path d=\"M60 480 L260 480\" fill=\"none\" stroke=\"#3F4D94\" stroke-width=\"30\" stroke-linecap=\"round\"/>\n  <path id=\"lung\" d=\"M260 480 C320 480 330 400 400 380 L600 380 C670 400 680 480 740 480\" fill=\"none\" stroke=\"#3F4D94\" stroke-width=\"30\" stroke-linecap=\"round\"/>\n  <path id=\"byp\" d=\"M260 480 C320 560 400 640 500 640 C600 640 680 560 740 480\" fill=\"none\" stroke=\"#3F4D94\" stroke-width=\"30\" stroke-linecap=\"round\"/>\n  <path id=\"out\" d=\"M740 480 L900 480\" fill=\"none\" stroke=\"#8E5C80\" stroke-width=\"30\" stroke-linecap=\"round\"/>\n  <text x=\"500\" y=\"700\" text-anchor=\"middle\" style=\"font-size:26px;font-weight:600;fill:#3F4D94\">a hole in the heart: blood skips the lungs</text>\n  <path id=\"f1\" d=\"M60 480 L260 480 C320 480 330 400 400 380 L600 380 C670 400 680 480 740 480 L900 480\" fill=\"none\" stroke=\"none\"/>\n  <path id=\"f2\" d=\"M60 480 L260 480 C320 560 400 640 500 640 C600 640 680 560 740 480 L900 480\" fill=\"none\" stroke=\"none\"/>\n  <g id=\"l-o\"><text class=\"good\" x=\"-170\" y=\"820\" text-anchor=\"start\">Blood through the lungs picks up plenty of oxygen</text></g>\n  <g id=\"l-s\"><text class=\"bad\" x=\"-170\" y=\"820\" text-anchor=\"start\">Shunted blood never meets the oxygen</text></g>\n  <g id=\"l-m\"><text class=\"hl\" x=\"-170\" y=\"820\" text-anchor=\"start\">Mixed: PaO₂ only 125, where 670 is expected</text></g>\n</svg>\n",
+   "hidden": [
+    "#out",
+    "#l-o",
+    "#l-s",
+    "#l-m"
+   ],
+   "steps": [
+    {
+     "cue": "o",
+     "do": "to",
+     "target": "#lung",
+     "dur": 1.4,
+     "note": "Ventilated alveoli: blood fully saturated on FiO₂ 1.0.",
+     "to": {
+      "stroke": "#C0392B"
+     }
+    },
+    {
+     "do": "flow",
+     "path": "#f1",
+     "at": 0.4,
+     "until": "m",
+     "count": 6,
+     "dur": 2.2,
+     "color": "#F4C7BE",
+     "r": 8
+    },
+    {
+     "do": "show",
+     "target": "#l-o",
+     "at": 0.3
+    },
+    {
+     "cue": "s",
+     "do": "flow",
+     "path": "#f2",
+     "until": "m",
+     "count": 5,
+     "dur": 2.2,
+     "color": "#C9D0EE",
+     "r": 8,
+     "note": "Anatomic shunt: blood bypasses the alveoli."
+    },
+    {
+     "do": "pulse",
+     "target": "#byp",
+     "at": 0.3,
+     "times": 2,
+     "scale": 1.0
+    },
+    {
+     "do": "hide",
+     "target": "#l-o",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#l-s",
+     "at": 0.3
+    },
+    {
+     "cue": "m",
+     "do": "show",
+     "target": "#out",
+     "dur": 0.6,
+     "note": "Shunt: PaO₂ barely rises with 100% oxygen (normal ≈ 670 mmHg)."
+    },
+    {
+     "do": "hide",
+     "target": "#l-s",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#l-m",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "say": "{a}With diffusion problems, V/Q inequality or hypoventilation, any alveolus that gets air becomes rich in oxygen, so the PaO2 rises greatly. {b}Only a true shunt keeps it low.",
+   "title": "The 100% oxygen test",
+   "sides": [
+    {
+     "cue": "a",
+     "title": "Diffusion, V/Q, hypoventilation",
+     "tone": "good",
+     "lines": [
+      "PaO₂ **rises greatly**"
+     ]
+    },
+    {
+     "cue": "b",
+     "title": "Anatomic shunt",
+     "tone": "bad",
+     "lines": [
+      "PaO₂ **stays low**",
+      "blood skips the alveoli"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Oxygen cannot reach blood that never passes the lungs. {answer}A low PaO2 on 100% oxygen means a right-to-left shunt.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "No rise on 100% O₂: **shunt**"
+    }
+   ],
+   "answer": "A · **Right-to-left shunt**"
+  }
+ ],
+ "look": "plate"
+}

@@ -1,0 +1,125 @@
+{
+ "id": "shahzad-q0119",
+ "topic": "Cyclosporine",
+ "source": "Shahzad · Q119",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which statement about cyclosporine is correct?",
+   "text": "Which is correct about **cyclosporine?**"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}D. {state}It has a low therapeutic index.",
+   "options": [
+    "A 15-amino-acid peptide from Tolypocladium",
+    "Attenuates suppressor T cells",
+    "Causes widespread immunosuppression",
+    "Has a low therapeutic index",
+    "Reduced immunosuppression-induced nephropathy"
+   ],
+   "correct": 3,
+   "statement": "A **low therapeutic index.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "A narrow band",
+   "say": "{w}The gap between an effective level of cyclosporine and a toxic one is narrow: it has a low therapeutic index. {v}And absorption varies between patients, so the level can swing out of the band, into rejection below or kidney damage above. {t}That is why trough levels are monitored closely.",
+   "svg": "<svg viewBox=\"-190 60 1120 900\" xmlns=\"http://www.w3.org/2000/svg\">\n<g id=\"ax\"><path d=\"M40 120 L40 760 L860 760\" fill=\"none\" stroke=\"#8F8A80\" stroke-width=\"4\" stroke-linecap=\"round\"/><text class=\"s\" x=\"450.0\" y=\"804\" text-anchor=\"middle\">time</text><text class=\"s\" x=\"18\" y=\"440.0\" text-anchor=\"middle\" transform=\"rotate(-90 18 440.0)\">blood level</text></g>\n  <rect id=\"win\" x=\"42\" y=\"400\" width=\"816\" height=\"110\" fill=\"#2F7D5B\" opacity=\".25\"/>\n  <rect id=\"tox\" x=\"42\" y=\"130\" width=\"816\" height=\"270\" fill=\"#C0392B\" opacity=\".12\"/>\n  <rect id=\"low\" x=\"42\" y=\"510\" width=\"816\" height=\"248\" fill=\"#8F8A80\" opacity=\".12\"/>\n  <text class=\"s\" x=\"850\" y=\"300\" text-anchor=\"end\" style=\"fill:#C0392B\">toxic: kidneys</text>\n  <text class=\"s\" x=\"850\" y=\"470\" text-anchor=\"end\" style=\"fill:#2F7D5B\">effective</text>\n  <text class=\"s\" x=\"850\" y=\"680\" text-anchor=\"end\">rejection</text>\n  <path id=\"lvl\" d=\"M60 700 C120 300 180 300 240 480 C300 620 330 620 380 400 C430 220 470 230 520 480 C560 640 600 640 650 420 C700 260 740 300 800 470\" fill=\"none\" stroke=\"#25282D\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n  <g id=\"l-w\"><text class=\"hl\" x=\"-170\" y=\"900\" text-anchor=\"start\">The safe band is narrow: a low therapeutic index</text></g>\n  <g id=\"l-v\"><text class=\"bad\" x=\"-170\" y=\"900\" text-anchor=\"start\">Absorption varies: levels swing out of the band</text></g>\n  <g id=\"l-t\"><text class=\"good\" x=\"-170\" y=\"900\" text-anchor=\"start\">So trough levels are watched closely</text></g>\n</svg>\n",
+   "hidden": [
+    "#win",
+    "#l-w",
+    "#l-v",
+    "#l-t"
+   ],
+   "steps": [
+    {
+     "cue": "w",
+     "do": "show",
+     "target": "#win",
+     "opacity": 0.25,
+     "dur": 0.8,
+     "note": "Narrow therapeutic window."
+    },
+    {
+     "do": "show",
+     "target": "#l-w",
+     "at": 0.3
+    },
+    {
+     "cue": "v",
+     "do": "draw",
+     "target": "#lvl",
+     "dur": 3.0,
+     "ease": "none",
+     "note": "Variable absorption: levels drift out of range."
+    },
+    {
+     "do": "hide",
+     "target": "#l-w",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#l-v",
+     "at": 0.3
+    },
+    {
+     "cue": "t",
+     "do": "pulse",
+     "target": "#win",
+     "times": 2,
+     "scale": 1.0,
+     "note": "Trough-level monitoring."
+    },
+    {
+     "do": "hide",
+     "target": "#l-v",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#l-t",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "say": "{a}It is selective: it blocks calcineurin in T cells, and spares suppressor T cells, so the suppression is not widespread. {b}It is nephrotoxic; its benefit came from fewer deaths from infection. {c}And it is an 11-amino-acid peptide, not 15.",
+   "title": "The other statements",
+   "items": [
+    {
+     "cue": "a",
+     "text": "**Selective:** calcineurin in T cells; spares suppressor T cells"
+    },
+    {
+     "cue": "b",
+     "text": "**Nephrotoxic;** fewer infection deaths",
+     "tone": "bad",
+     "icon": "alert"
+    },
+    {
+     "cue": "c",
+     "text": "**11** amino acids"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Too little rejects, too much poisons the kidney. {answer}Cyclosporine has a low therapeutic index.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Cyclosporine: **monitor trough levels**"
+    }
+   ],
+   "answer": "D · **Low therapeutic index**"
+  }
+ ],
+ "look": "plate"
+}

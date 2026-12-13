@@ -1,0 +1,155 @@
+{
+ "id": "shahzad-q0116",
+ "topic": "Acute aortic regurgitation",
+ "source": "Shahzad · Q116",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which statement about acute severe aortic regurgitation is correct?",
+   "text": "Which is correct about **acute severe aortic regurgitation?**"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}D. {state}A wide pulse pressure is not seen.",
+   "options": [
+    "Well tolerated with pressure-overload hypertrophy",
+    "Cardiomegaly is characteristic",
+    "Forward stroke volume rises",
+    "Wide pulse pressure is not seen",
+    "S1 is louder"
+   ],
+   "correct": 3,
+   "statement": "**No wide pulse pressure.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "A small ventricle, suddenly flooded",
+   "say": "{n}In acute severe regurgitation, a large volume suddenly enters a left ventricle of normal size and stiffness, which has had no time to adapt. {p}On the steep part of its curve, its diastolic pressure rises fast, and so does the left atrial pressure. {m}The high pressure closes the mitral valve early, so the first sound is soft. {w}And the aortic diastolic pressure falls to meet the high ventricular pressure, so there is no wide pulse pressure.",
+   "svg": "<svg viewBox=\"-190 20 1200 900\" xmlns=\"http://www.w3.org/2000/svg\">\n  <g id=\"aor\"><path d=\"M250 300 C230 220 190 120 140 40\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"96\"/><mask id=\"s3k1\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M250 300 C230 220 190 120 140 40\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"90\"/></mask><g mask=\"url(#s3k1)\"><path class=\"dk\" d=\"M250 300 C230 220 190 120 140 40\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"90\"/><path class=\"body\" d=\"M250 300 C230 220 190 120 140 40\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"72.0\" transform=\"translate(-6.3 -7.2)\"/><path class=\"hi\" d=\"M250 300 C230 220 190 120 140 40\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"27.0\" transform=\"translate(-13.5 -15.3)\" opacity=\".85\"/></g></g>\n  \n  <path id=\"law\" class=\"wall\" d=\"M262 300 L262 164 C262 54 638 54 638 164 L638 300 Z\"/><path id=\"la\" class=\"cavity\" d=\"M300 300 L300 170 C300 96 600 96 600 170 L600 300 Z\"/>\n  <path id=\"lw\" class=\"muscle\" d=\"M250 300 C250 560 350 780 450 824 C550 780 650 560 650 300 Z\"/><path id=\"lc\" class=\"cavity\" d=\"M300 300 C300 520 380 720 450 762 C520 720 600 520 600 300 Z\"/>\n  <g id=\"pa\"><path class=\"muscle-dark\" d=\"M346 690 L360 596 L386 600 L392 706 Z\"/></g><g id=\"pp\"><path class=\"muscle-dark\" d=\"M554 690 L540 596 L514 600 L508 706 Z\"/></g>\n  <path id=\"ca\" class=\"chord\" d=\"M454 332 L372 600\"/><path id=\"cp\" class=\"chord\" d=\"M446 332 L528 600\"/>\n  <path id=\"ant\" class=\"leaflet\" d=\"M300 300 L454 332\"/><path id=\"post\" class=\"leaflet\" d=\"M600 300 L446 332\"/>\n\n  <path id=\"jet\" d=\"M250 300 C300 380 360 460 420 600\" fill=\"none\" stroke=\"none\"/>\n  <rect x=\"760\" y=\"420\" width=\"90\" height=\"320\" rx=\"10\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"3\"/><rect id=\"lpf\" x=\"766\" y=\"672\" width=\"78\" height=\"62\" rx=\"6\" fill=\"#C0392B\"/><text class=\"s\" x=\"805.0\" y=\"774\" text-anchor=\"middle\">LV diastolic</text>\n  <g id=\"b-p\"><rect x=\"590\" y=\"820\" width=\"386\" height=\"46\" rx=\"23\" fill=\"#C0392B\"/><text x=\"783.0\" y=\"852\" text-anchor=\"middle\" style=\"fill:#FBF9F4;font-size:26px;font-weight:600\">pulse pressure: narrow</text></g>\n  <g id=\"l-n\"><path class=\"lead\" d=\"M660 120 L420 600\"/><circle class=\"dot\" cx=\"420\" cy=\"600\" r=\"6\"/><text x=\"670\" y=\"110\" text-anchor=\"start\">A sudden leak into a</text><text x=\"670\" y=\"146\" text-anchor=\"start\">normal-sized ventricle</text><text x=\"670\" y=\"182\" text-anchor=\"start\">that had no time to adapt</text></g>\n  <g id=\"l-p\"><text class=\"bad\" x=\"670\" y=\"110\" text-anchor=\"start\">its diastolic pressure</text><text class=\"bad\" x=\"670\" y=\"146\" text-anchor=\"start\">shoots up</text></g>\n  <g id=\"l-m\"><path class=\"lead\" d=\"M660 120 L450 320\"/><circle class=\"dot\" cx=\"450\" cy=\"320\" r=\"6\"/><text class=\"hl\" x=\"670\" y=\"110\" text-anchor=\"start\">the mitral valve closes</text><text class=\"hl\" x=\"670\" y=\"146\" text-anchor=\"start\">early: a soft first sound</text></g>\n  <g id=\"l-w\"><text class=\"good\" x=\"670\" y=\"110\" text-anchor=\"start\">aortic diastolic meets</text><text class=\"good\" x=\"670\" y=\"146\" text-anchor=\"start\">the high LV pressure:</text><text class=\"good\" x=\"670\" y=\"182\" text-anchor=\"start\">no wide pulse pressure</text></g>\n</svg>\n",
+   "hidden": [
+    "#b-p",
+    "#l-n",
+    "#l-p",
+    "#l-m",
+    "#l-w"
+   ],
+   "steps": [
+    {
+     "cue": "n",
+     "do": "flow",
+     "path": "#jet",
+     "until": "w",
+     "count": 8,
+     "dur": 1.2,
+     "color": "#C0392B",
+     "r": 10,
+     "note": "Acute AR: a non-dilated, non-compliant LV."
+    },
+    {
+     "do": "show",
+     "target": "#l-n",
+     "at": 0.3
+    },
+    {
+     "cue": "p",
+     "do": "to",
+     "target": "#lpf",
+     "dur": 2.0,
+     "note": "Rapid, marked rise in LVEDP and LA pressure.",
+     "to": {
+      "attr": {
+       "y": 457,
+       "height": 277
+      }
+     }
+    },
+    {
+     "do": "hide",
+     "target": "#l-n",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#l-p",
+     "at": 0.3
+    },
+    {
+     "cue": "m",
+     "do": "pulse",
+     "target": "#ant, #post",
+     "times": 2,
+     "note": "Premature mitral closure: soft S1."
+    },
+    {
+     "do": "hide",
+     "target": "#l-p",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#l-m",
+     "at": 0.3
+    },
+    {
+     "cue": "w",
+     "do": "show",
+     "target": "#b-p",
+     "pop": true,
+     "note": "Aortic diastolic equilibrates with LVEDP: no wide pulse pressure."
+    },
+    {
+     "do": "hide",
+     "target": "#l-m",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#l-w",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "say": "{a}In acute regurgitation the heart is not enlarged, forward stroke volume falls, and tachycardia tries to keep the output up. A thick, hypertrophied ventricle tolerates it even worse. {b}The big heart and the wide pulse pressure belong to chronic regurgitation.",
+   "title": "Acute is not chronic",
+   "sides": [
+    {
+     "cue": "a",
+     "title": "Acute",
+     "tone": "bad",
+     "lines": [
+      "normal-sized LV",
+      "**forward SV falls**",
+      "soft S1, narrow pulse pressure"
+     ]
+    },
+    {
+     "cue": "b",
+     "title": "Chronic",
+     "tone": "good",
+     "lines": [
+      "**cardiomegaly**",
+      "**wide** pulse pressure"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}A ventricle with no time to dilate cannot accept the leak quietly. {answer}In acute severe AR, a wide pulse pressure is not seen.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Acute AR: **high LVEDP,** early mitral closure"
+    }
+   ],
+   "answer": "D · **No wide pulse pressure**"
+  }
+ ],
+ "look": "plate"
+}

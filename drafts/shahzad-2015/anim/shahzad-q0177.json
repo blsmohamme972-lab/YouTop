@@ -1,0 +1,155 @@
+{
+ "id": "shahzad-q0177",
+ "topic": "FREEDOM trial",
+ "source": "Shahzad · Q177",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. FREEDOM compared drug-eluting stents with bypass grafting in diabetics with multivessel coronary disease. Which statement is correct?",
+   "text": "**FREEDOM:** diabetics, multivessel disease. Which is correct?"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}A. {state}The primary outcome was a composite of death from any cause, nonfatal infarction or nonfatal stroke.",
+   "options": [
+    "Primary outcome: death, nonfatal MI or nonfatal stroke",
+    "The primary outcome was commoner after CABG",
+    "Five-year stroke rates were similar",
+    "MI was higher after CABG",
+    "Death rates were similar"
+   ],
+   "correct": 0,
+   "statement": "Primary outcome: **death, nonfatal MI, nonfatal stroke.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Fewer events after grafting",
+   "say": "{t}About nineteen hundred diabetics with multivessel disease received drug-eluting stents or bypass grafts, all with full medical therapy. {m}The primary outcome, death, nonfatal infarction or nonfatal stroke, was commoner after PCI: 26.6 against 18.7 percent at five years. {s}Stroke was the one part that went the other way: 2.4 percent after PCI, 5.2 after bypass.",
+   "svg": "<svg viewBox=\"-190 100 1240 780\" xmlns=\"http://www.w3.org/2000/svg\">\n<rect x=\"40\" y=\"260\" width=\"120\" height=\"420\" rx=\"10\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"3\"/><rect id=\"pcf\" x=\"46\" y=\"666\" width=\"108\" height=\"8\" rx=\"6\" fill=\"#2D6CB0\"/><text class=\"s\" x=\"100.0\" y=\"714\" text-anchor=\"middle\">PCI</text><rect x=\"220\" y=\"260\" width=\"120\" height=\"420\" rx=\"10\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"3\"/><rect id=\"cbf\" x=\"226\" y=\"666\" width=\"108\" height=\"8\" rx=\"6\" fill=\"#C0392B\"/><text class=\"s\" x=\"280.0\" y=\"714\" text-anchor=\"middle\">CABG</text><rect x=\"560\" y=\"260\" width=\"120\" height=\"420\" rx=\"10\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"3\"/><rect id=\"psf\" x=\"566\" y=\"666\" width=\"108\" height=\"8\" rx=\"6\" fill=\"#2D6CB0\"/><text class=\"s\" x=\"620.0\" y=\"714\" text-anchor=\"middle\">PCI</text><rect x=\"740\" y=\"260\" width=\"120\" height=\"420\" rx=\"10\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"3\"/><rect id=\"csf\" x=\"746\" y=\"666\" width=\"108\" height=\"8\" rx=\"6\" fill=\"#C0392B\"/><text class=\"s\" x=\"800.0\" y=\"714\" text-anchor=\"middle\">CABG</text>\n  <text class=\"s\" x=\"190\" y=\"760\" text-anchor=\"middle\">death, MI or stroke</text>\n  <text class=\"s\" x=\"710\" y=\"760\" text-anchor=\"middle\">stroke</text>\n  <text id=\"v1\" x=\"100\" y=\"240\" text-anchor=\"middle\" style=\"font-size:34px;font-weight:700;fill:#2D6CB0\">26.6%</text>\n  <text id=\"v2\" x=\"280\" y=\"240\" text-anchor=\"middle\" style=\"font-size:34px;font-weight:700;fill:#C0392B\">18.7%</text>\n  <text id=\"v3\" x=\"620\" y=\"240\" text-anchor=\"middle\" style=\"font-size:34px;font-weight:700;fill:#2D6CB0\">2.4%</text>\n  <text id=\"v4\" x=\"800\" y=\"240\" text-anchor=\"middle\" style=\"font-size:34px;font-weight:700;fill:#C0392B\">5.2%</text>\n  <g id=\"l-t\"><text x=\"-170\" y=\"150\" text-anchor=\"start\">FREEDOM: about 1900 diabetics, multivessel disease;</text><text x=\"-170\" y=\"186\" text-anchor=\"start\">drug-eluting stents or CABG; full medical therapy</text></g>\n</svg>\n",
+   "hidden": [
+    "#v1",
+    "#v2",
+    "#v3",
+    "#v4",
+    "#l-t"
+   ],
+   "steps": [
+    {
+     "cue": "t",
+     "do": "show",
+     "target": "#l-t",
+     "note": "~1900 diabetics with multivessel CAD; DES vs CABG; optimal medical therapy."
+    },
+    {
+     "cue": "m",
+     "do": "to",
+     "target": "#pcf",
+     "dur": 1.6,
+     "note": "Primary outcome at 5 years: 26.6% PCI vs 18.7% CABG.",
+     "to": {
+      "attr": {
+       "y": 312,
+       "height": 362
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#cbf",
+     "at": 0.2,
+     "dur": 1.6,
+     "to": {
+      "attr": {
+       "y": 420,
+       "height": 254
+      }
+     }
+    },
+    {
+     "do": "show",
+     "target": "#v1, #v2",
+     "at": 1.4
+    },
+    {
+     "cue": "s",
+     "do": "to",
+     "target": "#psf",
+     "dur": 1.2,
+     "note": "Stroke: 2.4% PCI vs 5.2% CABG.",
+     "to": {
+      "attr": {
+       "y": 641,
+       "height": 33
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#csf",
+     "at": 0.2,
+     "dur": 1.2,
+     "to": {
+      "attr": {
+       "y": 603,
+       "height": 71
+      }
+     }
+    },
+    {
+     "do": "show",
+     "target": "#v3, #v4",
+     "at": 1.2
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "say": "{a}Bypass grafting meant fewer infarctions {b}and fewer deaths from any cause. {c}Only stroke was more frequent after it.",
+   "title": "Where the benefit came from",
+   "head": [
+    "Component",
+    "CABG vs PCI"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "Myocardial infarction",
+      "**fewer** after CABG"
+     ],
+     "cue": "a"
+    },
+    {
+     "cells": [
+      "Death from any cause",
+      "**fewer** after CABG"
+     ],
+     "cue": "b"
+    },
+    {
+     "cells": [
+      "Stroke",
+      "**more** after CABG"
+     ],
+     "cue": "c",
+     "hi": true
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}In diabetics, grafting beat stents, at the price of more strokes. {answer}The primary outcome was death, nonfatal infarction or nonfatal stroke.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "CABG: fewer **MI and deaths,** more stroke"
+    }
+   ],
+   "answer": "A · **Death, nonfatal MI, nonfatal stroke**"
+  }
+ ],
+ "look": "plate"
+}
