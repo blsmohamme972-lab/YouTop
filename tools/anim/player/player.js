@@ -360,6 +360,36 @@
           const hd = 26, head = svg("path", { d: `M${x2 - hd * Math.cos(a - 0.5)} ${y2 - hd * Math.sin(a - 0.5)} L${x2} ${y2} L${x2 - hd * Math.cos(a + 0.5)} ${y2 - hd * Math.sin(a + 0.5)}`, fill: "none", stroke: col, "stroke-width": 7, "stroke-linecap": "round", "stroke-linejoin": "round" });
           art.append(line, head); draw(line, t, 0.6); tl.from(head, { opacity: 0, duration: 0.25 }, t + 0.5);
           nodes.push(line, head); anchor = [x1, y1]; reach = 20;
+        } else if (m.kind === "trace" || m.kind === "area" || m.kind === "flow") {
+          // a line drawn along a structure of the picture, a tinted region, or drops that travel along a course
+          const pts = (Array.isArray(m.pts) ? m.pts : []).filter(p => Array.isArray(p) && p.length >= 2).map(p => map(+p[0], +p[1]));
+          if (pts.length < 2) ISSUES.push(`scene ${n} figure mark ${i + 1}: "${m.kind}" needs "pts": [[x, y], ...], two points at least`);
+          else {
+            const d = smooth(pts, m.kind === "area");
+            if (m.kind === "area") {
+              const a = svg("path", { d, fill: col, "fill-opacity": 0.26, stroke: col, "stroke-width": 5, "stroke-linejoin": "round" });
+              art.append(a); tl.fromTo(a, { autoAlpha: 0 }, { autoAlpha: 1, duration: 0.6, ease: "power2.out" }, t); nodes.push(a);
+              const cx = pts.reduce((q, p) => q + p[0], 0) / pts.length, cy = pts.reduce((q, p) => q + p[1], 0) / pts.length;
+              anchor = [cx, cy]; reach = Math.max(...pts.map(p => Math.hypot(p[0] - cx, p[1] - cy))) * 0.7 + 8;
+            } else if (m.kind === "trace") {
+              const casing = svg("path", { d, fill: "none", stroke: "#fff", "stroke-opacity": 0.9, "stroke-width": 14, "stroke-linecap": "round", "stroke-linejoin": "round" });
+              const line = svg("path", { d, fill: "none", stroke: col, "stroke-width": 7, "stroke-linecap": "round", "stroke-linejoin": "round" });
+              art.append(casing, line); draw(casing, t, m.dur || 1.2); draw(line, t, m.dur || 1.2); nodes.push(casing, line);
+              anchor = pts[Math.floor(pts.length / 2)]; reach = 20;
+            } else {
+              const g = svg("g", {}), path = svg("path", { d, fill: "none", stroke: "none" }); g.append(path); art.append(g);
+              const later = times.slice(i + 1).find(x => x - t > 0.05), u = m.until != null ? cueTime(s, m.until, `scene ${n} figure mark ${i + 1}`) : null;
+              const t1 = u != null ? u : (m.keep || later == null ? s.end - 0.5 : later - 0.2), trip = m.dur || 1.5, count = m.count || 5;
+              for (let j = 0; j < count; j++) {
+                const c = svg("circle", { r: m.r || 11, fill: col, stroke: "#fff", "stroke-width": 3, opacity: 0 }); g.append(c);
+                const t0 = t + j * trip / count, reps = Math.max(0, Math.floor((t1 - t0) / trip) - 1);
+                if (t0 + trip > t1 + 0.01) continue;
+                tl.to(c, { motionPath: { path, align: path, alignOrigin: [0.5, 0.5] }, duration: trip, ease: "none", repeat: reps }, t0);
+                tl.to(c, { keyframes: { "0%": { opacity: 0 }, "15%": { opacity: 1 }, "80%": { opacity: 1 }, "100%": { opacity: 0 } }, duration: trip, ease: "none", repeat: reps }, t0);
+              }
+              nodes.push(g); anchor = pts[0]; reach = 22;
+            }
+          }
         } else { // pointer
           const [px, py] = map(m.x, m.y);
           if (!ptr.parentNode) art.append(ptr);
@@ -415,6 +445,19 @@
     return animate;
   };
 
+
+  /** A smooth line through points (closed for a region). */
+  function smooth(p, closed) {
+    const n = p.length, f = v => v.toFixed(1);
+    if (n < 3) return "M" + p.map(q => f(q[0]) + " " + f(q[1])).join(" L") + (closed ? " Z" : "");
+    const at = i => closed ? p[(i + n) % n] : p[Math.max(0, Math.min(n - 1, i))];
+    let d = `M${f(p[0][0])} ${f(p[0][1])}`;
+    for (let i = 0; i < (closed ? n : n - 1); i++) {
+      const a = at(i - 1), b = at(i), c = at(i + 1), e = at(i + 2);
+      d += ` C${f(b[0] + (c[0] - a[0]) / 6)} ${f(b[1] + (c[1] - a[1]) / 6)} ${f(c[0] - (e[0] - b[0]) / 6)} ${f(c[1] - (e[1] - b[1]) / 6)} ${f(c[0])} ${f(c[1])}`;
+    }
+    return d + (closed ? " Z" : "");
+  }
 
   // ---- animated drawings: an SVG whose parts appear, draw themselves, move and change as the voice speaks
 
@@ -517,7 +560,8 @@
       /** Frames the drawing on what it shows, so its subject fills the screen ("fit": false keeps the frame as
           written; "view": "x y w h" names one). Called once the typefaces are in, before anything is measured. */
       autofit(s) {
-        if (dry || spec.fit === false) return;
+        if (dry) return;
+        if (spec.fit === false) { FITS.push({ from: vb0, to: null, ms: 0 }); return; }
         const t0 = performance.now();
         let box = four(spec.view);
         if (!box) { try { box = frameFor(everShown(spec, s), vb0, (B.std || 0) >= 3); } catch (e) { box = null; } }
@@ -538,6 +582,19 @@
             `<mask id="${id}" maskUnits="userSpaceOnUse" x="${big[0]}" y="${big[1]}" width="${big[2]}" height="${big[3]}"><rect x="${big[0]}" y="${big[1]}" width="${big[2]}" height="${big[3]}" fill="#fff"/><ellipse cx="${vb[0] + vb[2] / 2}" cy="${vb[1] + vb[3] / 2}" rx="${vb[2]}" ry="${vb[3]}" fill="url(#${id}g)"/></mask></defs>` +
             `<rect x="${big[0]}" y="${big[1]}" width="${big[2]}" height="${big[3]}" fill="${cv("--ink", "#0C0B0A")}" opacity="0" mask="url(#${id})"/>`;
           art.append(veil);
+        }
+        // labels keep their size on the screen while the camera is close: each shrinks about the point it names
+        // (the dot of its leader), so the leader shortens and the words stay beside their part
+        const labels = [];
+        if (!dry && steps.some(st => st.do === "cam")) {
+          const done = new Set(), mid = n => { const b = paintedBox(art, [n]); return b ? (b[0] + b[2] / 2) + " " + (b[1] + b[3] / 2) : null; };
+          for (const lead of art.querySelectorAll("g > .lead")) {
+            const g = lead.parentNode; if (done.has(g)) continue; done.add(g);
+            const o = mid(g.querySelector(".dot") || lead);
+            if (o) labels.push({ nodes: [...g.children], origin: o });
+            for (const t of g.querySelectorAll("text")) done.add(t);
+          }
+          for (const t of art.querySelectorAll("text")) if (!done.has(t) && !t.closest("defs")) { const o = mid(t); if (o) labels.push({ nodes: [t], origin: o }); }
         }
         let last = s.start + 0.5, noteNow = null, spotOn = false;
         steps.forEach((st, i) => {
@@ -609,6 +666,7 @@
                 else { v[0] = Math.min(Math.max(v[0], vb[0]), vb[0] + vb[2] - v[2]); v[1] = Math.min(Math.max(v[1], vb[1]), vb[1] + vb[3] - v[3]); }
                 if (vb[2] / v[2] > 3.2) ISSUES.push(`${w}: the camera closes in ${(vb[2] / v[2]).toFixed(1)} times; lines and letters become huge beyond 3 (use a larger "pad" or "view")`);
                 line.to(art, { attr: { viewBox: v.map(n => Math.round(n * 10) / 10).join(" ") }, duration: dur || 1.2, ease: st.ease || "power2.inOut" }, t);
+                for (const L of labels) line.to(L.nodes, { scale: Math.min(1, (v[2] / vb[2]) * 1.15), svgOrigin: L.origin, duration: dur || 1.2, ease: st.ease || "power2.inOut" }, t);
                 KEYS.push({ t: Math.min(t + (dur || 1.2) + 0.5, s.end - 0.4), label: `${where}: camera ${st.target || st.view || "back"}` });
               }
             }
@@ -619,7 +677,7 @@
               if (st.target && b) {
                 const p = st.pad != null ? st.pad : 26, to = { cx: b[0] + b[2] / 2, cy: b[1] + b[3] / 2, rx: (b[2] / 2 + p) * 1.8, ry: (b[3] / 2 + p) * 1.8 };
                 if (!spotOn) line.set(hole, { attr: to }, t); else line.to(hole, { attr: to, duration: dur || 0.8, ease: "power2.inOut" }, t);
-                if (!spotOn) line.to(shade, { opacity: st.dim != null ? st.dim : 0.72, duration: dur || 0.6, ease: "power2.out" }, t);
+                if (!spotOn) line.to(shade, { opacity: st.dim != null ? st.dim : 0.62, duration: dur || 0.6, ease: "power2.out" }, t);
                 spotOn = true;
                 KEYS.push({ t: Math.min(t + (dur || 0.8) + 0.4, s.end - 0.4), label: `${where}: spotlight ${st.target}` });
               } else { if (st.target) ISSUES.push(`${w}: nothing to light`); line.to(shade, { opacity: 0, duration: dur || 0.5, ease: "power2.in" }, t); spotOn = false; }
@@ -655,7 +713,8 @@
       if (notes.children.length) notes.style.height = Math.max(...[...notes.children].map(e => e.offsetHeight)) + "px";
       dw.fit(0, 0);
       const h = dw.fit(SCENE_W, SCENE_H - inner.offsetHeight);
-      if (h < 420) ISSUES.push(`scene ${n} draw: the drawing is only ${Math.round(h)} px high; shorten the title or notes`);
+      const least = (B.std || 0) >= 3 ? 540 : 420;
+      if (h < least) ISSUES.push(`scene ${n} draw: the drawing is only ${Math.round(h)} px high (${least} at least); shorten the title or notes, or compose it taller (labels above and below a part, not beside it)`);
       return inner.offsetHeight;
     };
     const animate = function () {

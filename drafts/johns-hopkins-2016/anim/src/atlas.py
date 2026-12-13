@@ -441,8 +441,10 @@ def person(x, y, ident="walker", shirt="ven", h=200):
             f'<path d="M-20 -156 C-22 -130 -20 -104 -16 -86" fill="none" stroke="{li}" stroke-width="8" stroke-linecap="round" opacity=".8"/>'
             '<circle cx="0" cy="-186" r="23" fill="#EBC9A8" stroke="#A8805A" stroke-width="3.5"/><circle cx="-7" cy="-193" r="7" fill="#fff" opacity=".4"/></g></g>')
 
-def lab(ident, x, y, lines, pt=None, cls="", anchor="start", lh=36, frm=None, size=""):
-    """A label: lines of text starting at (x, y), and, with pt, a leader from the text (frm, default just left of its first line) to a dot on the part."""
+def lab(ident, x, y, lines, pt=None, cls="", anchor="start", lh=None, frm=None, size=""):
+    """A label: lines of text starting at (x, y), and, with pt, a leader from the text (frm, default just left of its first line) to a dot on the part.
+    size: "" (34), "big" (44), "s" (28). The player keeps a label's size on the screen while the camera is close (it shrinks about its dot)."""
+    lh = lh or {"big": 50, "s": 32}.get(size, 36)
     c = (cls + " " + size).strip(); c = f' class="{c}"' if c else ""
     t = "".join(f'<text{c} x="{x}" y="{y + i * lh}" text-anchor="{anchor}">{s}</text>' for i, s in enumerate([lines] if isinstance(lines, str) else lines))
     if pt:

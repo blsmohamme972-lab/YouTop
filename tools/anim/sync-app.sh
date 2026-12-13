@@ -8,7 +8,7 @@ OUT=../../app/src/main/assets/anim
 rm -rf "$OUT"
 mkdir -p "$OUT/fonts"
 cp player/app.html player/player.js "$OUT/"
-cp node_modules/gsap/dist/gsap.min.js node_modules/gsap/dist/MotionPathPlugin.min.js "$OUT/"
+cp node_modules/gsap/dist/gsap.min.js node_modules/gsap/dist/MotionPathPlugin.min.js node_modules/gsap/dist/MorphSVGPlugin.min.js "$OUT/"
 # the typefaces the stylesheet names, and the stylesheet pointing at their copies
 grep -o 'node_modules/@fontsource/[^"]*\.woff2' player/style.css | sort -u | while read f; do cp "$f" "$OUT/fonts/"; done
 sed -E 's#\.\./node_modules/@fontsource/[a-z-]+/files/#fonts/#g' player/style.css > "$OUT/style.css"

@@ -214,7 +214,7 @@ STATES = {}
 def dye(ident, kind):
     """(selector, props) pairs that recolour an atlas.tube layer to another palette kind (art, ven, mix ...)."""
     li, ba, dk, ol, lu = PAL[kind]
-    return [(f"#{ident} .dk", {"stroke": dk}), (f"#{ident} .body", {"stroke": ba}), (f"#{ident} .hi", {"stroke": li}), (f"#{ident} g > path:first-child", {"stroke": ol}),
+    return [(f"#{ident} .dk", {"stroke": dk}), (f"#{ident} .body", {"stroke": ba}), (f"#{ident} .hi", {"stroke": li}), (f"#{ident} g > path:first-child:not(.dk)", {"stroke": ol}),
             (f"#{ident} ellipse:first-child", {"fill": li, "stroke": ol}), (f"#{ident} ellipse:last-child", {"fill": lu})]
 def dyev(ident, kind):
     """The same for a vt() vessel."""
@@ -240,86 +240,226 @@ from atlas import AO_N, NECK
 PAB = "M152 332 C300 312 520 300 650 318 C720 302 800 312 872 338"            # both branch pulmonary arteries, right lung to left lung
 NEO = "M590 520 C580 440 536 380 526 300 C514 190 620 120 706 176 C764 216 760 330 756 480"      # the reconstructed (neo) aorta, root to descending
 NEO_W = [(0, 96), (.06, 108), (.16, 86), (.45, 80), (.7, 70), (1, 64)]
-HYPO = "M492 505 C480 440 474 370 492 300 C510 176 624 100 716 168 C766 212 760 330 756 480"     # the native aorta of a hypoplastic left heart
-HYPO_W = [(0, 20), (.3, 22), (.42, 30), (.62, 36), (.7, 58), (1, 64)]
-ASC = "M492 505 C480 440 476 380 494 322"                                      # the thread of native ascending aorta beside the neo-aorta
-PT = "M590 520 C594 440 612 376 652 318"                                       # pulmonary trunk
-DUCT = "M662 300 C684 262 712 238 742 228"
+HYPO = "M492 505 C480 440 474 370 492 300 C510 176 624 100 716 168 C748 194 756 226 757 262"     # the thread-like native aorta and arch of a hypoplastic left heart
+HYPO_W = [(0, 20), (.35, 22), (.5, 30), (.8, 36), (1, 44)]
+DARCH = "M590 520 C594 440 612 376 652 318 C688 256 754 232 758 312 C760 370 757 420 756 480"    # pulmonary trunk, duct and descending aorta of the same heart
+DARCH_W = [(0, 100), (.07, 108), (.2, 86), (.4, 80), (.55, 56), (.7, 62), (1, 64)]
+ASC = "M492 505 C480 440 476 380 494 322"                                      # the native ascending aorta left beside the neo-aorta (it feeds the coronaries)
 BT = "M548 122 C500 152 448 232 436 300"                                       # modified Blalock-Taussig shunt, innominate artery to right pulmonary artery
-SANO = "M632 574 C640 500 672 420 660 332"                                     # right ventricle to pulmonary artery conduit
-ECC = "M300 668 C294 560 270 450 278 349"                                      # extracardiac conduit, inferior vena cava to right pulmonary artery
+SANO = "M632 574 C640 500 672 420 660 332"                                     # right ventricle to pulmonary artery (Sano) conduit
+ECC = "M300 668 C282 570 236 450 252 350"                                      # extracardiac conduit, inferior vena cava to right pulmonary artery
+TUN = "M300 668 C262 600 250 480 276 392"                                      # the lateral tunnel inside the right atrium
 RA = dict(n="M336 332 C262 318 190 380 180 482 C172 584 232 654 322 654 C362 642 372 500 362 400 Z",
           glenn="M340 360 C270 344 196 392 184 486 C174 584 232 654 322 654 C362 642 372 500 362 410 Z",
-          ecc="M346 366 C312 356 282 400 276 486 C270 580 284 640 334 648 C366 640 374 500 364 412 Z",
-          ap="M424 316 C300 286 172 350 158 482 C146 602 226 668 326 664 C366 650 380 500 372 400 Z",
-          fail="M426 314 C268 262 116 336 104 496 C92 654 208 726 332 702 C374 682 386 500 376 400 Z",
-          conv="M346 366 C306 352 268 398 262 486 C256 582 276 644 334 650 C366 640 374 500 364 412 Z")
+          ecc="M350 366 C318 352 292 400 288 486 C284 580 294 640 336 648 C366 640 374 500 364 412 Z",
+          ap="M424 326 C330 318 176 350 158 482 C146 602 226 668 326 664 C366 650 384 500 404 380 Z",
+          fail="M426 326 C300 296 116 336 104 496 C92 654 208 726 332 702 C374 682 388 500 406 380 Z")
+RA["conv"] = "M392 396 C330 346 292 400 288 486 C284 580 294 640 336 648 C366 640 378 500 384 440 Z"; RA["lt"] = RA["n"]
 LADS = dict(native="M648 492 C672 582 676 722 628 872", neo="M704 512 C736 600 734 722 690 820")
-P_SINGLE = dict(svc=(300, 200), ivc=(300, 720), ra=(250, 500), rpa=(200, 326), lpa=(800, 318), neo=(530, 330), arch=(620, 156), asc=(482, 420),
-                patch=(600, 196), bt=(476, 196), sano=(656, 440), glenn=(300, 304), ecc=(284, 500), fen=(324, 520), vent=(540, 700), desc=(757, 400))
+P_SINGLE = dict(svc=(300, 200), ivc=(300, 724), ra=(330, 540), rpa=(196, 328), lpa=(810, 320), ao=(530, 330), arch=(630, 150), asc=(480, 420), desc=(757, 400),
+                patch=(600, 200), bt=(478, 190), sano=(656, 440), glenn=(300, 300), ecc=(262, 510), fen=(293, 520), tunnel=(262, 520), vent=(540, 700),
+                apc=(380, 324), thr=(176, 580), rvn=(150, 466), lvn=(850, 456))
 STATES["single"] = ("hlhs", "bt", "sano", "glenn", "lt", "ecc", "ap", "fail", "conv")
 VB["single"] = "100 30 820 900"
 def _single(state, ao=None):
-    neo = (ao or ("native" if state in ("ap", "fail", "conv") else "neo")) == "neo"
+    neo = state in ("hlhs", "bt", "sano") or (ao or ("native" if state in ("ap", "fail", "conv") else "neo")) == "neo"
     ak = "mix" if state in ("hlhs", "bt", "sano", "glenn") else "art"; pk = "mix" if state in ("hlhs", "bt", "sano") else "ven"
-    S = _Stage(); S.add("", DEFS + ground(520, 912, 280)); c = _id()
-    gl = "glenn lt ecc conv"; no = "hlhs bt sano ap fail"
+    S = _Stage(); S.add("", DEFS + ground(520, 912, 280))
+    gl = "glenn lt ecc conv"; rep = "bt sano glenn lt ecc ap fail conv"
     if neo:
-        nk = "M566 172 L542 100 M542 106 C500 84 430 78 372 76 M540 108 L536 46 M632 146 L630 50 M694 156 L716 62"
-        S.add("neck", tube(nk, 26, ak) + cut(372, 76, 26, 0, ak) + cut(536, 46, 26, 86, ak) + cut(630, 50, 26, 90, ak) + cut(716, 62, 26, 102, ak))
-        S.add("hypo", vt(HYPO, HYPO_W, ak), "hlhs")
-        S.add("asc", vt(ASC, 20, ak), "bt sano glenn lt ecc ap fail conv")
-        S.add("ao", vt(NEO, NEO_W, ak), "bt sano glenn lt ecc ap fail conv")
-        S.val("ao.k", dyev("ao", ak) + dyev("ao2", ak) + dyev("asc", ak) + dye("neck", ak))
+        S.add("neck", tube("M546 110 C500 86 430 78 372 76", 24, ak) + cut(372, 76, 24, 0, ak) + tube("M566 172 L544 104 L538 46 M632 146 L630 50 M694 156 L716 62", 26, ak)
+              + cut(538, 46, 26, 86, ak) + cut(630, 50, 26, 90, ak) + cut(716, 62, 26, 102, ak))
     else:
         S.add("neck", tube(NECK, 32, ak) + cut(480, 66, 32, 80, ak) + cut(590, 54, 32, 90, ak) + cut(690, 70, 32, 98, ak))
-        S.add("ao", tube(AO_N, 84, ak))
-        S.val("ao.k", dye("ao", ak) + dye("ao2", ak) + dye("neck", ak))
     S.add("svcg", tube("M300 86 L300 316", 74, "ven") + cut(300, 86, 74, 90, "ven"), gl)
-    S.add("pab", tube(PAB, 42, pk) + cut(152, 332, 42, 0, pk) + cut(872, 338, 42, 0, pk)); S.val("pab.k", dye("pab", pk))
+    pab = lambda: tube(PAB, 42, pk) + cut(152, 332, 42, 0, pk) + cut(872, 338, 42, 0, pk)
+    S.add("pab", pab()); S.val("pab.k", dye("pab", pk) + dye("lpa2", pk))
+    if neo:
+        S.add("hypo", vt(HYPO, HYPO_W, ak), "hlhs")
+        S.add("asc", vt(ASC, 20, ak), rep)
+        S.add("ao", vt(NEO, NEO_W, ak), rep)
+        S.add("pt", vt(DARCH, DARCH_W, "mix"), "hlhs")
+        S.val("ao.k", dyev("ao", ak) + dyev("asc", ak) + dye("neck", ak))
+    else:
+        S.add("ao", tube(AO_N, 84, ak)); S.val("ao.k", dye("ao", ak) + dye("neck", ak))
+    S.add("lpa2", over(pab(), 706, 262, 200, 120))
+    if neo: S.add("patch", patch(strip(NEO, NEO_W, -.5, -.1, .23, .82), "", "tis", every=12), rep)
+    else: S.add("ptstump", tube("M598 520 C598 490 602 470 608 452", 62, "ven", cap="round") + stitch("M582 446 C596 436 620 438 634 450", every=10, ln=8))
     S.add("lvn", tube("M740 432 L868 414 M746 492 L870 496", 28, "art") + cut(868, 414, 28, -8) + cut(870, 496, 28, 2))
     S.add("rvn", tube("M250 440 L140 428 M250 506 L138 506", 28, "art") + cut(140, 428, 28, 6) + cut(138, 506, 28, 0))
     S.add("laa", vol("M690 424 C716 384 790 388 804 440 C810 484 772 508 730 504 C700 500 678 462 690 424 Z", "atr"))
-    S.add("svc", tube("M300 86 L300 380", 74, "ven") + cut(300, 86, 74, 90, "ven"), no)
-    S.add("svc2", tube("M300 342 L300 392", 74, "ven") + stitch("M266 347 C284 350 318 349 336 346"), "lt")
+    S.add("svc", tube("M300 86 L300 380", 74, "ven") + cut(300, 86, 74, 90, "ven"), "hlhs bt sano ap fail")
+    S.add("svc2", tube("M300 340 L300 396", 74, "ven") + stitch("M264 347 C284 350 318 349 337 345"), "lt")
     S.add("ivc", tube("M300 770 L300 600", 74, "ven") + cut(300, 770, 74, 90, "ven"))
-    rk = {"hlhs": "n", "bt": "n", "sano": "n", "lt": "n"}.get(state, state)
+    rk = state if state in RA else "n"
     S.add("ra", vol(RA[rk], "atr")); S.val("ra.d", [("#ra path", {"attr": {"d": RA[rk]}})])
-    S.add("svcs", vol("M268 372 C270 346 330 346 332 372 C330 384 270 384 268 372 Z", "ven", sw=3) + stitch("M276 362 C290 354 310 354 324 362", every=10, ln=8), "glenn ecc conv")
-    if neo:
-        S.add("ao2", f'<clipPath id="{c}"><rect x="430" y="270" width="250" height="300"/></clipPath><g clip-path="url(#{c})">' + vt(NEO, NEO_W, ak) + '</g>', "bt sano glenn lt ecc ap fail conv")
-        S.add("patch", patch(strip(NEO, NEO_W, -.5, .12, .2, .8), "", "tis"), "bt sano glenn lt ecc ap fail conv")
-        S.add("duct", vt(DUCT, [(0, 44), (1, 38)], "mix"), "hlhs")
-        S.add("pt", vt(PT, [(0, 100), (.12, 108), (.3, 88), (1, 84)], "mix", cap="round"), "hlhs")
-    else:
-        S.add("ao2", f'<clipPath id="{c}"><rect x="370" y="216" width="200" height="330"/></clipPath><g clip-path="url(#{c})">' + tube(AO_N, 84, ak) + '</g>')
+    S.add("svcs", vol("M268 374 C270 348 330 348 332 374 C330 386 270 386 268 374 Z", "ven", sw=3) + stitch("M276 364 C290 356 310 356 324 364", every=10, ln=8), "glenn ecc conv")
+    S.add("apc", stitch("M340 327 C366 325 396 324 422 326", every=11), "ap fail")
     S.add("vent", vol(VENT_X, "mus", lx=.34, ly=.2) + gloss("M372 520 C352 580 360 660 420 740", 14, .3))
     S.add("raa", vol("M338 384 C380 352 452 384 472 442 C474 474 440 490 400 484 C368 480 340 472 332 452 Z", "atr"), "hlhs bt sano glenn lt ecc")
-    lad = LADS["neo" if neo else "native"]
-    S.add("cor", f'<path d="M452 482 C400 484 350 524 330 604" fill="none" stroke="#B0584C" stroke-width="26" stroke-linecap="round" opacity=".28"/>'
-          + artery(lad, 11, "art", "lad") + artery("M456 482 C402 484 352 524 330 602 C324 642 332 682 352 712", 11, "art", "rca") + artery("M372 546 C430 580 470 640 486 700", 8, "art", "am"))
+    S.add("cor", '<path d="M452 482 C400 484 350 524 330 604" fill="none" stroke="#B0584C" stroke-width="26" stroke-linecap="round" opacity=".28"/>'
+          + artery(LADS["neo" if neo else "native"], 11, "art", "lad") + artery("M456 482 C402 484 352 524 330 602 C324 642 332 682 352 712", 11, "art", "rca") + artery("M372 546 C430 580 470 640 486 700", 8, "art", "am"))
     if neo:
-        S.add("bt", tube(BT, 17, "graft") + ribs(BT, 17, 8) + stitch(oval(546, 122, 12, 9, -30), every=8, ln=6) + stitch("M420 298 C430 294 442 294 452 297", every=8, ln=7), "bt")
-        S.add("sano", tube(SANO, 25, "graft") + ribs(SANO, 25, 9) + stitch(oval(632, 578, 21, 12, -8), every=9, ln=7) + stitch("M644 334 C654 328 668 328 678 334", every=8, ln=7), "sano")
+        S.add("bt", tube(BT, 17, "graft") + ribs(BT, 17, 8) + stitch("M538 112 L556 132", every=7, ln=7, seam=False) + stitch("M422 298 C430 295 442 295 450 297", every=8, ln=7), "bt")
+        S.add("sano", tube(SANO, 25, "graft") + ribs(SANO, 25, 9) + stitch(oval(632, 578, 20, 11, -8), every=9, ln=7) + stitch("M645 335 C654 329 668 329 677 335", every=8, ln=7), "sano")
     S.add("gst", stitch("M262 303 C282 299 318 297 338 296"), gl)
-    S.add("ecc", tube(ECC, 64, "graft") + ribs(ECC, 64, 11) + stitch("M266 668 C286 674 314 674 334 668") + stitch("M246 350 C266 347 290 345 311 344"), "ecc conv")
-    S.add("fen", f'<path d="{oval(324, 520, 9, 15, 0)}" fill="{PAL["ven"][4]}" stroke="{PAL["graft"][3]}" stroke-width="3"/>' + stitch(oval(324, 520, 14, 20, 0), every=9, ln=6, seam=False), "ecc")
+    # the lateral tunnel, seen through a window cut in the free wall of the right atrium
+    k = _id(); WIN = "M236 430 C242 392 310 388 326 424 C340 476 338 560 322 612 C302 642 246 634 234 598 C220 540 220 482 236 430 Z"
+    S.add("tunnel", f'<clipPath id="{k}"><path d="{WIN}"/></clipPath><path d="{WIN}" fill="{PAL["atr"][4]}"/><g clip-path="url(#{k})">' + tube(TUN, 74, "graft") + ribs(TUN, 74, 11)
+          + stitch("M330 650 C298 590 290 480 312 400", every=12) + f'<path id="tfen" d="{oval(303, 520, 7, 12, 8)}" fill="{PAL["atr"][4]}" stroke="{PAL["graft"][3]}" stroke-width="2.5"/></g>'
+          + f'<path d="{WIN}" fill="none" stroke="{PAL["atr"][3]}" stroke-width="7"/><path d="{WIN}" fill="none" stroke="{PAL["atr"][0]}" stroke-width="2.5" transform="translate(-1.5 -1.5)"/>', "lt")
+    S.add("ecc", tube(ECC, 64, "graft") + ribs(ECC, 64, 11) + stitch("M266 668 C286 675 314 675 334 668") + stitch("M219 349 C240 346 262 345 285 344"), "ecc conv")
+    S.add("fen", f'<path d="{oval(292, 520, 8, 14, 6)}" fill="{PAL["ven"][4]}" stroke="{PAL["graft"][3]}" stroke-width="3"/>' + stitch(oval(292, 520, 12, 18, 6), every=8, ln=5, w=1.8, seam=False), "ecc")
+    S.add("thr", vol("M140 560 C146 520 196 522 210 560 C222 604 196 648 166 634 C146 622 136 592 140 560 Z", "liver", sw=3), "fail")
+    S.add("plasty", stitch("M356 400 C342 470 340 560 350 636", every=12), "conv")
+    ice = lambda d: f'<path d="{d}" fill="none" stroke="{PAL["ven"][3]}" stroke-width="9" stroke-linecap="round"/><path d="{d}" fill="none" stroke="{PAL["steel"][0]}" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 9"/>'
+    S.add("maze", ice("M318 392 C304 450 304 560 318 640") + ice("M310 540 C326 534 340 528 352 520") + ice("M322 392 C344 396 366 410 380 432"), "conv")
+    S.add("lead", '<path d="M150 884 C230 850 300 720 330 596" fill="none" stroke="#4E545B" stroke-width="6" stroke-linecap="round"/><path d="M150 884 C230 850 300 720 330 596" fill="none" stroke="#CBD0D5" stroke-width="2.5" stroke-linecap="round"/>'
+          '<circle cx="330" cy="592" r="9" fill="#CBD0D5" stroke="#4E545B" stroke-width="3"/>', "conv")
     F = {"f-svc": "M300 90 L300 372", "f-ivc": "M300 766 L300 640", "f-ao": NEO if neo else AO_N, "f-cor": "M494 322 C476 380 480 440 492 505",
-         "f-bt": "M566 178 L546 122 C500 152 448 232 436 316", "f-sano": "M620 640 C628 560 672 440 656 320",
+         "f-duct": DARCH, "f-bt": "M566 178 L546 122 C500 152 448 232 436 316", "f-sano": "M620 640 C628 560 672 440 656 320",
          "f-pr": "M436 318 C340 316 240 324 156 332", "f-pl": "M436 318 C520 304 600 308 650 318 C720 302 800 312 868 338",
          "f-gr": "M300 90 L300 300 C286 326 220 326 156 332", "f-gl": "M300 90 L300 296 C330 322 520 300 650 318 C720 302 800 312 868 338",
-         "f-er": "M300 766 L300 668 C294 560 270 450 276 360 C262 328 210 328 156 332", "f-el": "M300 766 L300 668 C294 560 270 450 282 356 C320 316 520 300 650 318 C720 302 800 312 868 338",
-         "f-fen": "M296 540 C316 520 340 516 372 526", "f-pvr": "M140 466 C200 470 250 472 300 486", "f-pvl": "M868 456 C810 462 770 466 730 470",
-         "f-duct": "M590 520 C594 440 612 376 652 318 C684 262 712 238 742 228 C764 250 760 330 756 480"}
-    S.add("", "".join(flowp(k, v) for k, v in F.items()))
+         "f-er": "M300 766 L300 668 C282 570 236 450 250 356 C236 330 200 328 156 332", "f-el": "M300 766 L300 668 C282 570 236 450 254 352 C300 318 520 300 650 318 C720 302 800 312 868 338",
+         "f-tr": "M300 766 L300 668 C262 600 250 480 276 392 C292 356 290 336 262 328 C230 326 200 328 156 332",
+         "f-tl": "M300 766 L300 668 C262 600 250 480 276 392 C300 340 520 300 650 318 C720 302 800 312 868 338",
+         "f-apr": "M300 766 L300 640 C236 560 250 420 340 352 C330 326 240 326 156 332", "f-apl": "M300 90 L300 380 C330 400 360 360 390 322 C470 304 560 306 650 318 C720 302 800 312 868 338",
+         "f-swirl": "M300 640 C180 640 130 520 200 430 C260 360 360 400 340 490 C326 550 250 570 232 506 C222 462 270 436 296 472",
+         "f-fen": "M262 540 C290 524 320 518 352 524", "f-tfen": "M276 540 C296 526 312 520 330 520",
+         "f-pvr": "M140 466 C200 470 250 472 300 486", "f-pvl": "M868 456 C810 462 770 466 730 470"}
+    S.add("", "".join(flowp(i, d) for i, d in F.items()))
     return S
 BUILD["single"] = _single
 def single(state="bt", also=(), ao=None):
-    """x"""
+    """The single-ventricle pathway on the whole heart, seen from the front (patient's left on the right). viewBox VB["single"] = "100 30 820 900".
+    state: "hlhs" (unoperated hypoplastic left heart: a thread of aorta #hypo, a big pulmonary trunk running through the duct into the
+    descending aorta #pt); "bt" (Norwood: neo-aorta #ao made of the pulmonary root and the arch, homograft #patch on the arch, the native
+    aorta #asc left beside it, and a modified Blalock-Taussig shunt #bt from the innominate artery to the right pulmonary artery);
+    "sano" (the same with a right ventricle to pulmonary artery conduit #sano); "glenn" (superior vena cava #svcg sewn to the right
+    pulmonary artery, suture line #gst, oversewn stump #svcs on the atrium, no shunt); "lt" (lateral tunnel Fontan: #tunnel, a window in
+    the atrial wall showing the PTFE baffle from the inferior vena cava, its fenestration #tfen, and #svc2 the cardiac end of the cava
+    joined to the under side of the artery); "ecc" (extracardiac conduit #ecc from the inferior vena cava to the right pulmonary artery,
+    fenestration #fen into the atrium); "ap" (old atriopulmonary Fontan in tricuspid atresia: the right atrium sewn to the pulmonary
+    artery at #apc, native aorta, oversewn pulmonary stump #ptstump); "fail" (the same failing: a huge right atrium, clot #thr);
+    "conv" (Fontan conversion: Glenn, #ecc, the atrium reduced along #plasty, cryoablation lines #maze, an atrial pacing lead #lead).
+    ao: "neo" (Norwood aorta) or "native" (tricuspid atresia); by default neo, native for ap, fail and conv. Pass the same ao to go().
+    Always there: #neck #pab (branch pulmonary arteries) #lpa2 (their left end again, in front of the aorta) #ao #lvn #rvn (pulmonary
+    veins) #laa #ivc #ra #vent #cor (with #lad #rca #am) and, where the state has them, #svc #raa.
+    Colour follows saturation: the aorta and its branches are "mix" until the Fontan and "art" after it, the pulmonary arteries "mix"
+    with a shunt and "ven" after the Glenn; go() dyes them. The atrium changes shape (table RA: n, glenn, ecc, ap, fail, conv; morph
+    "#ra path").
+    Flows: #f-svc #f-ivc (cavae to the atrium) #f-ao (ventricle to the body) #f-cor (back down the native aorta to the coronaries)
+    #f-duct (hlhs: trunk, duct, descending aorta) #f-bt (aorta, innominate, shunt) #f-sano (ventricle, conduit) #f-pr #f-pl (from the
+    shunt to the right and left lung) #f-gr #f-gl (Glenn: cava to right and left lung) #f-er #f-el (extracardiac conduit to each lung)
+    #f-tr #f-tl (lateral tunnel to each lung) #f-apr #f-apl (atriopulmonary: atrium to each lung) #f-swirl (blood turning slowly in
+    the huge atrium) #f-fen #f-tfen (through the fenestration into the atrium) #f-pvr #f-pvl (pulmonary veins to the heart).
+    Points for labels: P_SINGLE. Example: single("glenn", also=("ecc",)) then go("single", "glenn", "ecc", cue="f")."""
     return _draw("single", state, also, ao=ao)
 
+# ---------------------------------------------------------------- 2. transposition: the arterial switch
+def _mouth(x, y, rx, ry, rot, kind, valve=True):
+    """The open end of a divided root seen a little from above: rim, the far wall inside, and the valve at the bottom."""
+    li, ba, dk, ol, lu = PAL[kind]
+    o = f'<path d="{oval(x, y, rx, ry, rot)}" fill="{dk}" stroke="{ol}" stroke-width="3"/><path d="{oval(x, y + ry * .22, rx * .84, ry * .7, rot)}" fill="{lu}"/>'
+    if valve:
+        cx, cy = x, y + ry * .3; a, b = rx * .62, ry * .46
+        o += (f'<path d="{oval(cx, cy, a, b, rot)}" fill="#F1E6CB" stroke="#8C7A46" stroke-width="2"/>'
+              f'<path d="M{cx:.0f} {cy:.0f} L{cx:.0f} {cy - b:.0f} M{cx:.0f} {cy:.0f} L{cx - a * .82:.0f} {cy + b * .55:.0f} M{cx:.0f} {cy:.0f} L{cx + a * .82:.0f} {cy + b * .55:.0f}" fill="none" stroke="#8C7A46" stroke-width="2"/>')
+    return o
+def _dyea(ident, kind):
+    li, ba, dk, ol, lu = PAL[kind]
+    return [(f"#{ident} path:first-child", {"stroke": ol}), (f"#{ident} .body", {"stroke": ba}), (f"#{ident} path:last-child", {"stroke": li})]
+def _ctx(S, raa="M338 384 C380 352 452 384 472 442 C474 474 440 490 400 484 C368 480 340 472 332 452 Z", ra=None, svc=True):
+    """The parts of the whole heart that most plates share: veins, atria, ventricles (ids as atlas.ext)."""
+    S.add("lvn", tube("M740 432 L868 414 M746 492 L870 496", 28, "art") + cut(868, 414, 28, -8) + cut(870, 496, 28, 2))
+    S.add("rvn", tube("M250 440 L140 428 M250 506 L138 506", 28, "art") + cut(140, 428, 28, 6) + cut(138, 506, 28, 0))
+    S.add("laa", vol("M690 424 C716 384 790 388 804 440 C810 484 772 508 730 504 C700 500 678 462 690 424 Z", "atr"))
+    if svc: S.add("svc", tube("M300 86 L300 380", 74, "ven") + cut(300, 86, 74, 90, "ven"))
+    S.add("ivc", tube("M300 770 L300 600", 74, "ven") + cut(300, 770, 74, 90, "ven"))
+    S.add("ra", vol(ra or RA["n"], "atr"))
+    S.add("vent", vol(VENT_X, "mus", lx=.34, ly=.2) + gloss("M372 520 C352 580 360 660 420 740", 14, .3))
+    if raa: S.add("raa", vol(raa, "atr"))
+R1 = "M508 524 C506 480 500 440 494 404"; R1_W = [(0, 120), (.4, 128), (1, 100)]            # the anterior root (the aortic root of transposition; the neo-pulmonary root after the switch)
+R2 = "M640 524 C642 470 646 420 648 384"; R2_W = [(0, 120), (.4, 130), (1, 100)]            # the posterior root (pulmonary; the neo-aortic root after the switch)
+R2_LATE = [(0, 150), (.45, 204), (1, 104)]                                                 # the neo-aortic root dilated years later
+DAO = dict(joined="M495 412 C490 350 480 300 486 250 C500 140 650 112 728 192 C764 240 760 330 756 480",
+           lifted="M484 350 C482 320 480 290 486 250 C500 140 650 112 728 192 C764 240 760 330 756 480",
+           neo="M648 392 C646 330 600 300 592 250 C584 160 660 120 728 192 C764 240 760 330 756 480")
+DAO_W = [(0, 100), (.1, 88), (.5, 84), (1, 70)]
+RCA_P = dict(on="M458 396 C440 400 430 420 430 440 C430 456 434 468 440 478", free="M432 366 C420 390 420 420 426 442 C428 458 434 468 440 478",
+             moved="M606 446 C570 452 520 458 490 462 C468 466 452 472 440 478")
+LCA_P = dict(on="M530 392 C556 398 580 440 610 462 C636 478 656 482 676 482", free="M572 366 C594 388 606 430 626 456 C644 474 660 480 676 482",
+             moved="M672 442 C676 450 680 458 680 466 C680 474 678 478 676 482", kink="M672 442 C716 438 728 472 696 468 C682 466 676 472 676 482")
+BTN = dict(on=((458, 396), (530, 392)), free=((432, 366), (572, 366)), moved=((606, 446), (672, 442)))     # right and left coronary buttons
+PAB1 = "M152 334 C270 324 400 316 500 322 C600 304 760 304 872 338"                         # branch pulmonary arteries after the Lecompte manoeuvre
+P_SWITCH = dict(r1=(500, 450), r2=(648, 430), dao=(486, 250), arch=(600, 150), rpa=(200, 328), lpa=(800, 312), btn_r=(606, 446), btn_l=(672, 442), lad=(696, 640),
+                rca=(340, 580), npa=(496, 376), bif=(500, 322), isch=(690, 700), svc=(300, 200))
+STATES["switch"] = ("tga", "cut", "buttons", "moved", "lecompte", "done", "kink", "late")
+VB["switch"] = "100 30 820 900"
+def _switch(state):
+    pre = state in ("tga", "cut", "buttons", "moved"); S = _Stage(); S.add("", DEFS + ground(520, 912, 280))
+    ak = "ven" if pre else "art"; ck = "mix" if pre else "art"
+    PRE, POST = "tga cut buttons moved", "lecompte done kink late"; OPEN = "cut buttons moved"
+    S.add("neck", tube(NECK, 30, ak) + cut(480, 66, 30, 80, ak) + cut(590, 54, 30, 90, ak) + cut(690, 70, 30, 98, ak))
+    pab0 = lambda: tube(PAB, 50, "art") + cut(152, 332, 50, 0, "art") + cut(872, 338, 50, 0, "art")
+    S.add("dpa0", pab0(), PRE)
+    S.add("pstub", vt("M646 396 C648 370 650 346 650 324", [(0, 100), (1, 92)], "art"), "tga")
+    S.add("dpac0", f'<path d="{oval(650, 338, 44, 13, 0)}" fill="{PAL["art"][4]}" stroke="{PAL["art"][3]}" stroke-width="3"/>', OPEN)
+    S.add("r2", vt(R2, R2_LATE if state == "late" else R2_W, "art")); S.val("r2.d", vt_to("r2", R2, R2_LATE if state == "late" else R2_W))
+    S.add("r2m", _mouth(648, 384, 50, 18, 2, "art"), OPEN)
+    bs = "on" if state in ("tga", "cut") else "free" if state == "buttons" else "moved"
+    S.add("rcap", artery(RCA_P[bs], 11, ck)); S.val("rcap.d", [("#rcap path", {"attr": {"d": RCA_P[bs]}})])
+    S.add("r1", vt(R1, R1_W, "ven"))
+    S.add("r1m", _mouth(494, 404, 50, 18, -6, "ven"), "cut buttons moved lecompte")
+    S.add("notch", "".join(f'<path d="M{x - 15} {y - 6} C{x - 14} {y + 20} {x + 14} {y + 20} {x + 15} {y - 6} Z" fill="{PAL["ven"][4]}" stroke="{PAL["ven"][3]}" stroke-width="2.5"/>' for x, y in BTN["on"]), "buttons moved lecompte")
+    dk = "joined" if state == "tga" else "lifted" if pre else "neo"
+    S.add("dao", vt(DAO[dk], DAO_W, ak)); S.val("dao.d", vt_to("dao", DAO[dk], DAO_W)); S.val("dao.k", dyev("dao", ak) + dye("neck", ak))
+    S.add("daoc", cut(484, 350, 100, 86, "ven"), OPEN)
+    S.add("lpa0f", over(pab0(), 706, 262, 200, 120), PRE)
+    S.add("dpa1", vt("M494 404 C496 380 498 356 500 330", [(0, 100), (1, 96)], "ven") + tube(PAB1, 50, "ven") + cut(152, 334, 50, 0, "ven") + cut(872, 338, 50, 0, "ven"), POST)
+    _ctx(S, raa="M338 388 C372 362 420 380 432 432 C434 468 412 486 388 484 C362 480 340 472 332 452 Z")
+    S.add("isch", f'<path d="M650 492 C710 496 762 512 772 544 C788 640 734 790 652 872 C610 880 590 770 604 650 C612 580 628 530 650 492 Z" fill="{PAL["ven"][2]}" opacity=".42"/>', "kink")
+    S.add("cor", '<path d="M440 480 C398 486 350 524 330 604" fill="none" stroke="#B0584C" stroke-width="26" stroke-linecap="round" opacity=".28"/>'
+          + artery("M676 482 C700 572 700 722 656 868", 11, ck, "lad") + artery("M676 482 C700 498 730 510 762 514", 9, ck, "cx")
+          + artery("M440 478 C400 486 352 524 330 602 C324 642 332 682 352 712", 11, ck, "rca") + artery("M372 546 C430 580 470 640 486 700", 8, ck, "am"))
+    lk = "kink" if state == "kink" else bs
+    S.add("lcap", artery(LCA_P[lk], 11, ck)); S.val("lcap.d", [("#lcap path", {"attr": {"d": LCA_P[lk]}})])
+    S.val("cor.k", _dyea("lad", ck) + _dyea("cx", ck) + _dyea("rca", ck) + _dyea("am", ck) + _dyea("rcap", ck) + _dyea("lcap", ck))
+    for i, name in enumerate(("btnr", "btnl")):
+        x0, y0 = BTN["on"][i]; x, y = BTN[bs][i]; t = f' transform="translate({x - x0} {y - y0})"' if (x, y) != (x0, y0) else ""
+        S.add(name, f'<g{t}><circle cx="{x0}" cy="{y0}" r="18" fill="{PAL["ven"][1]}" stroke="{PAL["ven"][3]}" stroke-width="3"/><circle cx="{x0 - 4}" cy="{y0 - 5}" r="9" fill="{PAL["ven"][0]}" opacity=".7"/>'
+              f'<circle cx="{x0}" cy="{y0}" r="6.5" fill="{PAL["ven"][4]}"/></g>', "cut buttons moved lecompte done kink late")
+        S.val(name + ".p", [(f"#{name} > g", {"x": x - x0, "y": y - y0})])
+    S.add("bst", stitch(oval(606, 446, 21, 21), every=8, ln=6, w=1.9, seam=False) + stitch(oval(672, 442, 21, 21), every=8, ln=6, w=1.9, seam=False), "moved lecompte done kink late")
+    S.add("aost", stitch("M599 392 C620 403 676 403 697 392", every=10, ln=8), POST)
+    S.add("npa", patch("M442 404 C460 416 528 416 546 402 L550 352 C530 362 470 364 450 354 Z", "", "tis", every=11), "done kink late")
+    F = {"f-rvao": "M520 640 C510 560 500 470 494 404 C486 330 480 290 486 250 C500 140 650 112 728 192 C764 240 760 330 756 480",
+         "f-lvpa": "M660 640 C650 560 644 470 648 384 L650 322", "f-pr0": "M650 322 C520 304 300 316 156 332", "f-pl0": "M650 322 C720 302 800 312 868 338",
+         "f-lvao": "M660 640 C650 560 644 470 648 380 C646 330 600 300 592 250 C584 160 660 120 728 192 C764 240 760 330 756 480",
+         "f-rvpa": "M520 640 C510 560 500 470 494 404 L500 324", "f-pr1": "M500 324 C400 316 270 324 156 334", "f-pl1": "M500 324 C600 304 760 304 868 338",
+         "f-lca": "M672 442 C676 450 680 458 676 482 C700 572 700 722 656 868", "f-rca": "M606 446 C570 452 520 458 440 478 C400 486 352 524 330 602"}
+    S.add("", "".join(flowp(i, d) for i, d in F.items()))
+    return S
+BUILD["switch"] = _switch
+def switch(state="tga", also=()):
+    """The arterial switch for transposition, on the whole heart seen from the front and a little from above. viewBox VB["switch"].
+    Colour follows the blood: before, the anterior aorta is blue (from the right ventricle) and the pulmonary artery behind it red.
+    States, in order: "tga" (unoperated); "cut" (both great arteries divided: open roots #r1m (anterior, aortic) and #r2m (posterior,
+    pulmonary) with their valves, the distal aorta #dao lifted with its cut end #daoc, the pulmonary bifurcation #dpa0 behind it with
+    its opening #dpac0); "buttons" (the coronary buttons #btnr #btnl cut out of the anterior root, leaving notches #notch, and lifted
+    free on their arteries #rcap #lcap); "moved" (buttons sewn into the posterior root, the neo-aorta, sutures #bst); "lecompte"
+    (the pulmonary bifurcation now in front, #dpa1, and the distal aorta brought down behind it onto the neo-aortic root, suture
+    #aost; aorta dyed red, pulmonary arteries blue); "done" (neo-pulmonary root rebuilt with a pericardial patch #npa that fills the
+    button defects and joins it to the bifurcation); "kink" (as done, the left coronary artery #lcap folded at its button and the
+    myocardium it feeds dusky, #isch); "late" (as done, the neo-aortic root #r2 dilated).
+    Always there: #neck #r1 #r2 (roots) #dao #rcap #lcap (first part of each coronary) #cor (#lad #cx #rca #am) #svc #ivc #ra #raa
+    #vent #laa #lvn #rvn. Shapes that morph: DAO (joined, lifted, neo; vt_to("dao", ...)), RCA_P and LCA_P (on, free, moved, kink;
+    "#rcap path", "#lcap path"), the buttons move with x and y (table BTN), R2_W to R2_LATE (vt_to("r2", R2, R2_LATE)).
+    Flows: before #f-rvao (right ventricle to aorta) #f-lvpa #f-pr0 #f-pl0 (left ventricle to the lungs); after #f-lvao (left
+    ventricle, neo-aorta, body) #f-rvpa #f-pr1 #f-pl1 (right ventricle to the lungs) #f-lca #f-rca (the moved coronaries).
+    Points for labels: P_SWITCH. Example: switch("cut", also=("buttons", "moved")); go("switch", "cut", "buttons", cue="b")."""
+    return _draw("switch", state, also)
 
 # ---------------------------------------------------------------- SHEET
-SHEET = [(f"single {k}", (lambda k=k: single(k)), VB["single"]) for k in STATES["single"][:4]] + [
-    ("vt test", lambda: tube("M200 100 C200 300 300 500 500 500 L800 500", 60, "art") + vt("M200 300 C200 500 300 700 500 700 L800 700", [(0, 60), (.4, 60), (.5, 24), (.6, 60), (1, 90)], "art", "x"), "100 30 820 900"),
-]
+SHEET = ([(f"single {k}", (lambda k=k: single(k)), VB["single"]) for k in STATES["single"]]
+         + [(f"switch {k}", (lambda k=k: switch(k)), VB["switch"]) for k in STATES["switch"]])

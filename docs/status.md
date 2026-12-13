@@ -61,19 +61,32 @@ Checked on all 485 published films with `regress.js` (old player against new): n
 the new player no film's smallest letters became smaller, 115 films' became larger, 134 old drawings are framed closer
 (an old film's frame only ever closes in, and only when nothing it shows lies outside its author's frame).
 
+**Added the same evening (the engine is now complete; `regress.js` on all 485 published films again: no issue, nothing
+smaller, the same as before):**
+- Marks that move on a library picture (`figure` scenes): `trace` (a line drawn along a vessel or an incision, `pts`),
+  `flow` (drops running along `pts`), `area` (a tinted region). `tools/anim/grid.py <picture or lib:path> out.png` lays a
+  numbered 0..1 grid over a picture to read the points off it.
+- While the camera is close, labels keep their size on the screen (each shrinks about the dot it names). `lab()` sets
+  its line height from its size. `render.js` knows that a drawing under the camera is cut at its frame.
+- **Standard 3** (`"std": 3`, written by `sb.save()`; old films have no `std` and are not judged by it): `anim.py`
+  refuses a "why not" item without an option number (or of the right option, or one twice), a statement or recap answer
+  that is only a letter, fewer than two scenes with a drawing or picture, fewer than two steps that really move
+  (`to`, `flow`, `beat`), and a label under 28 px on the screen. `bundle` stores each drawing's frame (`view`), so the
+  phone does not measure new films. `sb.py`: `W(cue, option number, why)`, `cam()`, `spot()`, `beat()`, `loop()`,
+  `morph()`, `D(..., view=, fit=)`.
+- `MorphSVGPlugin` is in `app.html`, `sync-app.sh` and `anim.py page` (which now inlines the scripts instead of a CDN).
+- `l/sesat/42.py` is a TEST of all of it (not a model film; to be made again with `cabgk`'s heart).
+
 **Still to do, in order:**
-1. Finish the player: figure marks that move on a library picture (`trace`, `flow`, `area`) and a grid tool to read
-   coordinates off a picture; ship `MorphSVGPlugin` with the app (`sync-app.sh`, `app.html`, `anim.py page`); decide
-   from `regress.js` whether auto-framing also applies to the old films (it must never make their letters smaller).
-2. `anim.py` and `render.js`: a storyboard with `"std": 3` (written by `sb.save()`) is refused when a "why not" item
-   has no option number, a statement or recap answer is a letter, a label is under 28 px, a film has fewer than two
-   scenes with a drawing or picture, or nothing really moves. `sb.py`: `W()` takes the option's number.
-3. Look at each kit module's sheet; send weak ones back. Write the modules' index into `KIT.md`.
-4. Two model films by hand with the new engine; then the guide (`docs/animation-guide.md`) and the skill.
-5. The 247 films: writer agents in parallel, lessons grouped by topic; then reviewer agents (medicine and sheets).
-6. Publish (`anim.py attach`, `publish.py --no-check`), every ten or so.
-7. New APK (2.9.3, versionCode 23): `sync-app.sh`, signed build, look at `app/build/screens/`, send it to the owner.
-8. Rewrite this section, the guide and the skill; merge into `main`.
+1. Kit modules (two or three sub-agents at a time): `cabgk`, `chdopk`, `mitralk` are being finished; then `chdk`,
+   `aortak`, `avk`, `cpbk` + `perfk`, `mcsk`, `ecgk`, `clink`. Look at each module's sheet (`sheet.py`); send weak ones
+   back. Write the modules' index into `KIT.md`. The missing films by topic: congenital 77, aorta 43, mitral and
+   tricuspid 37, coronary 37, bypass 32, aortic valve 27, heart failure 18, arrhythmia 18, other 17.
+2. Two model films by hand with the new engine; then the guide (`docs/animation-guide.md`), the skill and `KIT.md`.
+3. The 247 films: writer agents, lessons grouped by topic; then reviewer agents (medicine and sheets).
+4. Publish (`anim.py attach`, `publish.py --no-check`), every ten or so.
+5. New APK (2.9.3, versionCode 23): `sync-app.sh`, signed build, look at `app/build/screens/`, send it to the owner.
+6. Rewrite this section, the guide and the skill; merge into `main`; stop the two-hour alarm.
 
 ## NIGHT OF 2026-12-12: "COMPLETE WHAT IS MISSING" (the owner: «اعمل دون توقف اثناء ليل اكمل نقص»); start here
 
