@@ -1,0 +1,199 @@
+{
+ "id": "shahzad-q0108",
+ "topic": "Traumatic aortic transection",
+ "source": "Shahzad · Q108",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. The chest is opened over a traumatic aortic transection, and there is torrential bleeding. What is the next step?",
+   "text": "Chest open over a **transected aorta:** **torrential bleeding.** Next step?"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}B. {state}Clamp and sew.",
+   "options": [
+    "Immediate fem-fem bypass",
+    "Clamp and sew",
+    "Partial left atrial-femoral bypass",
+    "Gott shunt",
+    "Pack and transfuse"
+   ],
+   "correct": 1,
+   "statement": "**Clamp and sew.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "No time for protection",
+   "say": "{b}With a free rupture, the patient will die within minutes. {c}There is only one option: cross-clamp the aorta, and sew the tear. {t}Every minute counts. The best one can do for the spinal cord is to keep the clamp time as short as possible.",
+   "svg": "<svg viewBox=\"-60 40 1080 900\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><g id=\"neck\"><path d=\"M430 262 L410 110 M540 236 L540 90 M650 262 L676 116\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"46\"/><mask id=\"s3k1\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M430 262 L410 110 M540 236 L540 90 M650 262 L676 116\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"40\"/></mask><g mask=\"url(#s3k1)\"><path class=\"dk\" d=\"M430 262 L410 110 M540 236 L540 90 M650 262 L676 116\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"40\"/><path class=\"body\" d=\"M430 262 L410 110 M540 236 L540 90 M650 262 L676 116\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"32.0\" transform=\"translate(-2.8 -3.2)\"/><path class=\"hi\" d=\"M430 262 L410 110 M540 236 L540 90 M650 262 L676 116\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"12.0\" transform=\"translate(-6.0 -6.8)\" opacity=\".85\"/></g></g><g transform=\"rotate(82 410 110)\"><ellipse cx=\"410\" cy=\"110\" rx=\"8.0\" ry=\"21.5\" fill=\"#F08A7B\" stroke=\"#8C2B21\" stroke-width=\"3\"/><ellipse cx=\"410\" cy=\"110\" rx=\"5.2\" ry=\"14.4\" fill=\"#6E1D16\"/></g><g transform=\"rotate(90 540 90)\"><ellipse cx=\"540\" cy=\"90\" rx=\"8.0\" ry=\"21.5\" fill=\"#F08A7B\" stroke=\"#8C2B21\" stroke-width=\"3\"/><ellipse cx=\"540\" cy=\"90\" rx=\"5.2\" ry=\"14.4\" fill=\"#6E1D16\"/></g><g transform=\"rotate(100 676 116)\"><ellipse cx=\"676\" cy=\"116\" rx=\"8.0\" ry=\"21.5\" fill=\"#F08A7B\" stroke=\"#8C2B21\" stroke-width=\"3\"/><ellipse cx=\"676\" cy=\"116\" rx=\"5.2\" ry=\"14.4\" fill=\"#6E1D16\"/></g><g id=\"ao\"><path d=\"M300 900 C290 640 300 400 420 300 C520 230 660 250 710 340 C750 420 740 600 740 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"98\"/><mask id=\"s3k2\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M300 900 C290 640 300 400 420 300 C520 230 660 250 710 340 C750 420 740 600 740 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"92\"/></mask><g mask=\"url(#s3k2)\"><path class=\"dk\" d=\"M300 900 C290 640 300 400 420 300 C520 230 660 250 710 340 C750 420 740 600 740 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"92\"/><path class=\"body\" d=\"M300 900 C290 640 300 400 420 300 C520 230 660 250 710 340 C750 420 740 600 740 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"73.6\" transform=\"translate(-6.4 -7.4)\"/><path class=\"hi\" d=\"M300 900 C290 640 300 400 420 300 C520 230 660 250 710 340 C750 420 740 600 740 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"27.6\" transform=\"translate(-13.8 -15.6)\" opacity=\".85\"/></g></g><g id=\"co\"><path d=\"M799 392 L777 392 C756 438 750 460 750 480 C750 500 762 522 789 568 L799 568 Z\" fill=\"#F3F0EA\"/><path d=\"M777 392 C756 438 750 460 750 480 C750 500 762 522 789 568\" fill=\"none\" stroke=\"#8C2B21\" stroke-width=\"4\"/><path d=\"M679 416 L682 416 C704 448 714 464 714 480 C714 496 708 512 691 544 L679 544 Z\" fill=\"#F3F0EA\"/><path d=\"M682 416 C704 448 714 464 714 480 C714 496 708 512 691 544\" fill=\"none\" stroke=\"#8C2B21\" stroke-width=\"4\"/></g><g id=\"duct\"><path d=\"M616 606 C650 574 688 534 714 494\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#6B4160\" stroke-width=\"36\"/><mask id=\"s3k3\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M616 606 C650 574 688 534 714 494\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"30\"/></mask><g mask=\"url(#s3k3)\"><path class=\"dk\" d=\"M616 606 C650 574 688 534 714 494\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8E5C80\" stroke-width=\"30\"/><path class=\"body\" d=\"M616 606 C650 574 688 534 714 494\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B07A9E\" stroke-width=\"24.0\" transform=\"translate(-2.1 -2.4)\"/><path class=\"hi\" d=\"M616 606 C650 574 688 534 714 494\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#C9A0C4\" stroke-width=\"9.0\" transform=\"translate(-4.5 -5.1)\" opacity=\".85\"/></g></g><g transform=\"rotate(-44 616 606)\"><ellipse cx=\"616\" cy=\"606\" rx=\"6.0\" ry=\"16.5\" fill=\"#C9A0C4\" stroke=\"#6B4160\" stroke-width=\"3\"/><ellipse cx=\"616\" cy=\"606\" rx=\"3.9\" ry=\"10.8\" fill=\"#4C2C44\"/></g><path id=\"sp0\" d=\"M720 485 C760 420 820 380 880 440\" fill=\"none\" stroke=\"none\"/><path id=\"sp1\" d=\"M720 485 C790 380 860 360 910 470\" fill=\"none\" stroke=\"none\"/><path id=\"sp2\" d=\"M720 485 C820 340 900 340 940 500\" fill=\"none\" stroke=\"none\"/><path id=\"sp3\" d=\"M720 485 C850 300 940 320 970 530\" fill=\"none\" stroke=\"none\"/>\n  <path id=\"tear\" d=\"M690 480 L720 470 L705 495 L735 490\" fill=\"none\" stroke=\"#25282D\" stroke-width=\"7\" stroke-linecap=\"round\"/>\n  <ellipse id=\"pool\" cx=\"760\" cy=\"760\" rx=\"60\" ry=\"24\" fill=\"#9B2C22\" opacity=\".85\"/>\n  <g id=\"c1\"><rect x=\"650\" y=\"372\" width=\"180\" height=\"22\" rx=\"10\" fill=\"#4E545B\"/></g>\n  <g id=\"c2\"><rect x=\"650\" y=\"552\" width=\"180\" height=\"22\" rx=\"10\" fill=\"#4E545B\"/></g>\n  <path id=\"sew\" d=\"M690 470 L700 500 M712 466 L722 498 M734 468 L742 498\" fill=\"none\" stroke=\"#25282D\" stroke-width=\"3\" stroke-dasharray=\"3 8\" style=\"stroke-width:5\"/>\n  <g id=\"l-b\"><text class=\"bad\" x=\"-40\" y=\"120\" text-anchor=\"start\">Torrential bleeding:</text><text class=\"bad\" x=\"-40\" y=\"156\" text-anchor=\"start\">minutes to live</text></g>\n  <g id=\"l-c\"><text class=\"good\" x=\"-40\" y=\"120\" text-anchor=\"start\">Clamp above and below,</text><text class=\"good\" x=\"-40\" y=\"156\" text-anchor=\"start\">and sew the tear</text></g>\n  <g id=\"l-t\"><text class=\"hl\" x=\"-40\" y=\"120\" text-anchor=\"start\">keep the clamp time</text><text class=\"hl\" x=\"-40\" y=\"156\" text-anchor=\"start\">as short as possible</text></g>\n</svg>\n",
+   "hidden": [
+    "#tear",
+    "#pool",
+    "#c1",
+    "#c2",
+    "#l-b",
+    "#l-c",
+    "#l-t"
+   ],
+   "steps": [
+    {
+     "do": "hide",
+     "target": "#co",
+     "dur": 0.01
+    },
+    {
+     "cue": "b",
+     "do": "show",
+     "target": "#tear",
+     "pop": true,
+     "note": "Free rupture: exsanguinating haemorrhage."
+    },
+    {
+     "do": "flow",
+     "path": "#sp0",
+     "at": 0.2,
+     "until": "c",
+     "count": 6,
+     "dur": 0.9,
+     "color": "#9B2C22",
+     "r": 11
+    },
+    {
+     "do": "flow",
+     "path": "#sp1",
+     "at": 0.3,
+     "until": "c",
+     "count": 6,
+     "dur": 1.0,
+     "color": "#9B2C22",
+     "r": 11
+    },
+    {
+     "do": "flow",
+     "path": "#sp2",
+     "at": 0.4,
+     "until": "c",
+     "count": 6,
+     "dur": 1.1,
+     "color": "#9B2C22",
+     "r": 11
+    },
+    {
+     "do": "flow",
+     "path": "#sp3",
+     "at": 0.5,
+     "until": "c",
+     "count": 6,
+     "dur": 1.2,
+     "color": "#9B2C22",
+     "r": 11
+    },
+    {
+     "do": "show",
+     "target": "#pool",
+     "at": 0.6
+    },
+    {
+     "do": "to",
+     "target": "#pool",
+     "at": 0.8,
+     "dur": 2.4,
+     "to": {
+      "attr": {
+       "rx": 140,
+       "ry": 50
+      }
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-b",
+     "at": 0.3
+    },
+    {
+     "cue": "c",
+     "do": "show",
+     "target": "#c1",
+     "pop": true,
+     "note": "Clamp and sew."
+    },
+    {
+     "do": "show",
+     "target": "#c2",
+     "at": 0.3,
+     "pop": true
+    },
+    {
+     "do": "draw",
+     "target": "#sew",
+     "at": 0.8,
+     "dur": 1.2
+    },
+    {
+     "do": "hide",
+     "target": "#l-b",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#l-c",
+     "at": 0.3
+    },
+    {
+     "cue": "t",
+     "do": "hide",
+     "target": "#l-c",
+     "dur": 0.2,
+     "note": "Minimise the cross-clamp time."
+    },
+    {
+     "do": "show",
+     "target": "#l-t",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "Why not the others? {a}Femoral bypass, {c}left atrial-femoral bypass, {d}and a Gott shunt would protect the cord, but each takes time this patient does not have. {e}Packing and transfusing cannot control a free aortic rupture.",
+   "items": [
+    {
+     "cue": "a",
+     "option": "A · fem-fem bypass",
+     "why": "takes **time**"
+    },
+    {
+     "cue": "c",
+     "option": "C · LA-femoral bypass",
+     "why": "takes **time**"
+    },
+    {
+     "cue": "d",
+     "option": "D · Gott shunt",
+     "why": "also needs **time**"
+    },
+    {
+     "cue": "e",
+     "option": "E · pack and transfuse",
+     "why": "cannot control a **free rupture**"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}With torrential bleeding, saving the life comes first. {answer}Clamp and sew.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Free rupture: **clamp and sew,** fast"
+    }
+   ],
+   "answer": "B · **Clamp and sew**"
+  }
+ ],
+ "look": "plate"
+}
