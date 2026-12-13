@@ -1,0 +1,163 @@
+{
+ "id": "jh-q0156",
+ "topic": "Aortic valve disease",
+ "source": "Johns Hopkins · Q32.1",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which of the following is true regarding embryology and anatomy of the aortic valve?",
+   "text": "Which is true regarding the **embryology and anatomy** of the aortic valve?"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}C. {state}Portions of the noncoronary and left coronary cusps are in continuity with the anterior leaflet of the mitral valve.",
+   "options": [
+    "The free margin of the left cusp is 1.5 times longer than the hinge",
+    "The aortic valve forms during the 12th week",
+    "Parts of the noncoronary and left cusps are continuous with the anterior mitral leaflet",
+    "The annulus is most robust at the right coronary sinus",
+    "The valve layers are devoid of elastin, collagen and GAGs"
+   ],
+   "correct": 2,
+   "statement": "The **left and noncoronary cusps** continue into the **anterior mitral leaflet.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Muscle here, curtain there",
+   "say": "{a}The aortic root, cut lengthwise. {s}On one side, the cusp is attached to muscle, the septum: the right coronary cusp. {c}On the other side there is no muscle at all. The cusp hangs from a sheet of fibrous tissue, {m}which runs straight on into the anterior leaflet of the mitral valve. This is the aortomitral curtain.",
+   "svg": "<svg viewBox=\"60 80 800 890\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><g id=\"roots\"><path class=\"muscle\" d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\"/><path d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" fill=\"url(#hatch)\" stroke=\"none\" opacity=\".55\"/><mask id=\"s3k1\"><path d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" fill=\"#fff\"/><path d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" fill=\"#000\" transform=\"translate(-9 -11)\"/></mask><path class=\"shade\" d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" mask=\"url(#s3k1)\"/></g><path id=\"rooto\" d=\"M376 634 L524 634 L548 890 L378 890 Z\" fill=\"#F7DAD3\"/><g id=\"rootm\"><path d=\"M528 640 C534 720 542 800 550 880\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"16\" stroke-linecap=\"round\"/><path d=\"M528 640 C534 720 542 800 550 880\" fill=\"none\" stroke=\"#F1E6CB\" stroke-width=\"10\" stroke-linecap=\"round\"/></g><g id=\"rootlc\"><path d=\"M572 510 C628 500 668 530 698 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"20\"/><path class=\"body\" d=\"M572 510 C628 500 668 530 698 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"16\"/><path d=\"M572 510 C628 500 668 530 698 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"4.8\" transform=\"translate(-2.2 -2.6)\"/></g><g id=\"rootrc\"><path d=\"M328 510 C272 500 232 530 202 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"20\"/><path class=\"body\" d=\"M328 510 C272 500 232 530 202 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"16\"/><path d=\"M328 510 C272 500 232 530 202 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"4.8\" transform=\"translate(-2.2 -2.6)\"/></g><g id=\"root\"><path d=\"M372 640 C342 610 322 570 322 520 C322 470 360 440 366 410 L366 120 L534 120 L534 410 C540 440 578 470 578 520 C578 570 558 610 528 640 Z\" fill=\"#F7DAD3\" stroke=\"#8C2B21\" stroke-width=\"26\" stroke-linejoin=\"round\"/><path d=\"M372 640 C342 610 322 570 322 520 C322 470 360 440 366 410 L366 120 L534 120 L534 410 C540 440 578 470 578 520 C578 570 558 610 528 640 Z\" fill=\"#F7DAD3\" stroke=\"#D9584A\" stroke-width=\"19\" stroke-linejoin=\"round\"/><path d=\"M372 640 C342 610 322 570 322 520 C322 470 360 440 366 410 L366 120 L534 120 L534 410 C540 440 578 470 578 520 C578 570 558 610 528 640 Z\" fill=\"#F7DAD3\" stroke=\"#F08A7B\" stroke-width=\"5.3\" stroke-linejoin=\"round\" transform=\"translate(-3.0 -1.9)\"/></g><rect class=\"cap\" x=\"326\" y=\"98\" width=\"248\" height=\"24\" fill=\"#F3F0EA\"/><path d=\"M386 641 L514 641\" stroke=\"#F7DAD3\" stroke-width=\"30\"/><g id=\"rootL\"><path d=\"M372 640 C380 564 420 540 446 580\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"15\" stroke-linecap=\"round\"/><path d=\"M372 640 C380 564 420 540 446 580\" fill=\"none\" stroke=\"#F1E6CB\" stroke-width=\"9\" stroke-linecap=\"round\"/></g><g id=\"rootR\"><path d=\"M528 640 C520 564 480 540 454 580\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"15\" stroke-linecap=\"round\"/><path d=\"M528 640 C520 564 480 540 454 580\" fill=\"none\" stroke=\"#F1E6CB\" stroke-width=\"9\" stroke-linecap=\"round\"/></g>\n  <path id=\"cur\" d=\"M524 600 C528 620 530 640 530 660 C536 720 542 790 550 860\" fill=\"none\" stroke=\"#E6B94F\" stroke-width=\"14\" stroke-linecap=\"round\" opacity=\".9\"/>\n  <g id=\"l-s\"><path class=\"lead\" d=\"M200 912 L300 800\"/><circle class=\"dot\" cx=\"300\" cy=\"800\" r=\"6\"/><text x=\"80\" y=\"940\" text-anchor=\"start\">muscle: the septum</text></g>\n  <g id=\"l-r\"><path class=\"lead\" d=\"M150 560 L384 590\"/><circle class=\"dot\" cx=\"384\" cy=\"590\" r=\"6\"/><text class=\"s\" x=\"80\" y=\"560\" text-anchor=\"start\">right</text><text class=\"s\" x=\"80\" y=\"590\" text-anchor=\"start\">coronary</text><text class=\"s\" x=\"80\" y=\"620\" text-anchor=\"start\">cusp</text></g>\n  <g id=\"l-c\"><path class=\"lead\" d=\"M596 692 L534 680\"/><circle class=\"dot\" cx=\"534\" cy=\"680\" r=\"6\"/><text class=\"hl\" x=\"600\" y=\"700\" text-anchor=\"start\">aortomitral</text><text class=\"hl\" x=\"600\" y=\"736\" text-anchor=\"start\">curtain</text></g>\n  <g id=\"l-m\"><path class=\"lead\" d=\"M596 872 L548 840\"/><circle class=\"dot\" cx=\"548\" cy=\"840\" r=\"6\"/><text x=\"600\" y=\"880\" text-anchor=\"start\">anterior</text><text x=\"600\" y=\"916\" text-anchor=\"start\">mitral leaflet</text></g>\n</svg>\n",
+   "hidden": [
+    "#l-s",
+    "#l-r",
+    "#l-c",
+    "#l-m"
+   ],
+   "steps": [
+    {
+     "cue": "a",
+     "do": "pulse",
+     "target": "#rootL, #rootR",
+     "times": 1,
+     "scale": 1.03,
+     "note": "The aortic root in long section."
+    },
+    {
+     "cue": "s",
+     "do": "pulse",
+     "target": "#roots",
+     "times": 2,
+     "scale": 1.02,
+     "note": "The right coronary cusp sits over the muscular septum."
+    },
+    {
+     "do": "show",
+     "target": "#l-s",
+     "at": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#l-r",
+     "at": 1.2
+    },
+    {
+     "cue": "c",
+     "do": "draw",
+     "target": "#cur",
+     "dur": 2.2,
+     "note": "The aortomitral curtain: fibrous continuity between the two valves."
+    },
+    {
+     "do": "show",
+     "target": "#l-c",
+     "at": 0.8
+    },
+    {
+     "cue": "m",
+     "do": "show",
+     "target": "#l-m"
+    },
+    {
+     "do": "pulse",
+     "target": "#rootm",
+     "at": 0.2,
+     "times": 2,
+     "scale": 1.03
+    }
+   ]
+  },
+  {
+   "type": "draw",
+   "title": "The same, from above",
+   "say": "{t}From above, the right cusp lies in front, over the septum. {c}Behind, parts of the left and the noncoronary cusps meet the anterior mitral leaflet. {e}So infection, calcification and surgery on one valve often involve the other.",
+   "svg": "<svg viewBox=\"130 120 660 720\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><g id=\"rtrc\"><path d=\"M415 253 C355 203 265 213 205 283\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"24\"/><path class=\"body\" d=\"M415 253 C355 203 265 213 205 283\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"20\"/><path d=\"M415 253 C355 203 265 213 205 283\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"6.0\" transform=\"translate(-2.8 -3.2)\"/></g><g id=\"rtlc\"><path d=\"M638 518 C708 508 768 528 818 588\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"24\"/><path class=\"body\" d=\"M638 518 C708 508 768 528 818 588\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"20\"/><path d=\"M638 518 C708 508 768 528 818 588\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"6.0\" transform=\"translate(-2.8 -3.2)\"/></g><g id=\"rt\"><path d=\"M305 366 A148 148 0 0 1 595 366 A148 148 0 0 1 450 618 A148 148 0 0 1 305 366 Z\" fill=\"#F1E6CB\" stroke=\"#8C2B21\" stroke-width=\"31\" stroke-linejoin=\"round\"/><path d=\"M305 366 A148 148 0 0 1 595 366 A148 148 0 0 1 450 618 A148 148 0 0 1 305 366 Z\" fill=\"#F1E6CB\" stroke=\"#D9584A\" stroke-width=\"24\" stroke-linejoin=\"round\"/><path d=\"M305 366 A148 148 0 0 1 595 366 A148 148 0 0 1 450 618 A148 148 0 0 1 305 366 Z\" fill=\"#F1E6CB\" stroke=\"#F08A7B\" stroke-width=\"6.7\" stroke-linejoin=\"round\" transform=\"translate(-3.8 -2.4)\"/></g><g id=\"rtc\"><path d=\"M450 450 Q371 427 311 370 M450 450 Q510 393 589 370 M450 450 Q469 530 450 610 \" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M450 450 Q371 427 311 370 M450 450 Q510 393 589 370 M450 450 Q469 530 450 610 \" fill=\"none\" stroke=\"#C9B67E\" stroke-width=\"2\"/><circle cx=\"450\" cy=\"450\" r=\"9\" fill=\"#C9B67E\" stroke=\"#8C7A46\" stroke-width=\"3\"/></g><ellipse cx=\"420\" cy=\"281\" rx=\"15\" ry=\"11\" transform=\"rotate(-10 420 281)\" fill=\"#6E1D16\" stroke=\"#8C2B21\" stroke-width=\"3\"/><ellipse cx=\"612\" cy=\"509\" rx=\"15\" ry=\"11\" transform=\"rotate(110 612 509)\" fill=\"#6E1D16\" stroke=\"#8C2B21\" stroke-width=\"3\"/>\n  <g id=\"mit\"><path d=\"M310 660 C340 760 560 760 590 660 C560 700 340 700 310 660 Z\" fill=\"#F1E6CB\" stroke=\"#8C7A46\" stroke-width=\"5\" stroke-linejoin=\"round\"/></g>\n  <path id=\"cur2\" d=\"M316 640 C380 690 520 690 584 640\" fill=\"none\" stroke=\"#E6B94F\" stroke-width=\"14\" stroke-linecap=\"round\" opacity=\".9\"/>\n  <path id=\"spread\" d=\"M450 520 C450 580 450 640 450 720\" fill=\"none\" stroke=\"none\"/>\n  <g id=\"l-rc\"><path class=\"lead\" d=\"M596 210 L450 330\"/><circle class=\"dot\" cx=\"450\" cy=\"330\" r=\"6\"/><text class=\"s\" x=\"600\" y=\"200\" text-anchor=\"start\">right cusp:</text><text class=\"s\" x=\"600\" y=\"230\" text-anchor=\"start\">over the septum</text></g>\n  <g id=\"l-n\"><path class=\"lead\" d=\"M230 716 L350 560\"/><circle class=\"dot\" cx=\"350\" cy=\"560\" r=\"6\"/><text class=\"s\" x=\"140\" y=\"740\" text-anchor=\"start\">non-coronary</text></g>\n  <g id=\"l-l\"><path class=\"lead\" d=\"M690 716 L552 560\"/><circle class=\"dot\" cx=\"552\" cy=\"560\" r=\"6\"/><text class=\"s\" x=\"680\" y=\"740\" text-anchor=\"start\">left</text></g>\n  <g id=\"l-mv\"><text class=\"hl\" x=\"450\" y=\"820\" text-anchor=\"middle\">anterior mitral leaflet</text></g>\n</svg>\n",
+   "hidden": [
+    "#mit",
+    "#l-rc",
+    "#l-n",
+    "#l-l",
+    "#l-mv"
+   ],
+   "steps": [
+    {
+     "cue": "t",
+     "do": "show",
+     "target": "#l-rc",
+     "note": "Right coronary cusp: anterior, over the septum."
+    },
+    {
+     "cue": "c",
+     "do": "show",
+     "target": "#mit",
+     "note": "Left and noncoronary cusps: continuous with the anterior mitral leaflet."
+    },
+    {
+     "do": "draw",
+     "target": "#cur2",
+     "at": 0.5,
+     "dur": 1.4
+    },
+    {
+     "do": "show",
+     "target": "#l-n",
+     "at": 0.4
+    },
+    {
+     "do": "show",
+     "target": "#l-l",
+     "at": 0.8
+    },
+    {
+     "do": "show",
+     "target": "#l-mv",
+     "at": 1.2
+    },
+    {
+     "cue": "e",
+     "do": "flow",
+     "path": "#spread",
+     "count": 5,
+     "dur": 1.6,
+     "color": "#5A7A2E",
+     "r": 8,
+     "note": "Endocarditis and calcification spread across the curtain."
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}The aortic and mitral valves share a fibrous curtain. {answer}Parts of the noncoronary and left coronary cusps are continuous with the anterior mitral leaflet.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Two valves, **one curtain**"
+    }
+   ],
+   "answer": "C · **Continuity with the anterior mitral leaflet**"
+  }
+ ],
+ "look": "plate"
+}

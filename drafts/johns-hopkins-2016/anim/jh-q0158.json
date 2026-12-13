@@ -1,0 +1,149 @@
+{
+ "id": "jh-q0158",
+ "topic": "Aortic valve disease",
+ "source": "Johns Hopkins · Q32.3",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which is true regarding aortic insufficiency?",
+   "text": "Which is true regarding **aortic insufficiency?**"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}A. {state}Isolated insufficiency is usually due to structural abnormalities of the valve, causing leaflet elongation and prolapse.",
+   "options": [
+    "Isolated AI: structural valve abnormality with leaflet elongation and prolapse",
+    "Acute severe AI can be managed with delayed elective operation",
+    "The dilating ventricle has an increased diameter to wall-thickness ratio",
+    "Chronic AI decreases stiffness and enhances relaxation",
+    "Chronic AI: narrowed pulse pressure, preserved coronary perfusion"
+   ],
+   "correct": 0,
+   "statement": "Isolated AI: **elongated cusps that prolapse.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "A cusp too long",
+   "say": "{n}In diastole, the cusps of a healthy valve meet and hold the blood up in the aorta. {t}In isolated insufficiency the root is a normal size. The fault is in the valve itself. {p}A cusp has grown too long. It sags below its partner and prolapses, {j}and blood falls back into the ventricle with every diastole.",
+   "svg": "<svg viewBox=\"60 80 800 860\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><g id=\"roots\"><path class=\"muscle\" d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\"/><path d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" fill=\"url(#hatch)\" stroke=\"none\" opacity=\".55\"/><mask id=\"s3k1\"><path d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" fill=\"#fff\"/><path d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" fill=\"#000\" transform=\"translate(-9 -11)\"/></mask><path class=\"shade\" d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" mask=\"url(#s3k1)\"/></g><path id=\"rooto\" d=\"M376 634 L524 634 L548 890 L378 890 Z\" fill=\"#F7DAD3\"/><g id=\"rootm\"><path d=\"M528 640 C534 720 542 800 550 880\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"16\" stroke-linecap=\"round\"/><path d=\"M528 640 C534 720 542 800 550 880\" fill=\"none\" stroke=\"#F1E6CB\" stroke-width=\"10\" stroke-linecap=\"round\"/></g><g id=\"rootlc\"><path d=\"M572 510 C628 500 668 530 698 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"20\"/><path class=\"body\" d=\"M572 510 C628 500 668 530 698 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"16\"/><path d=\"M572 510 C628 500 668 530 698 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"4.8\" transform=\"translate(-2.2 -2.6)\"/></g><g id=\"rootrc\"><path d=\"M328 510 C272 500 232 530 202 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"20\"/><path class=\"body\" d=\"M328 510 C272 500 232 530 202 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"16\"/><path d=\"M328 510 C272 500 232 530 202 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"4.8\" transform=\"translate(-2.2 -2.6)\"/></g><g id=\"root\"><path d=\"M372 640 C342 610 322 570 322 520 C322 470 360 440 366 410 L366 120 L534 120 L534 410 C540 440 578 470 578 520 C578 570 558 610 528 640 Z\" fill=\"#F7DAD3\" stroke=\"#8C2B21\" stroke-width=\"26\" stroke-linejoin=\"round\"/><path d=\"M372 640 C342 610 322 570 322 520 C322 470 360 440 366 410 L366 120 L534 120 L534 410 C540 440 578 470 578 520 C578 570 558 610 528 640 Z\" fill=\"#F7DAD3\" stroke=\"#D9584A\" stroke-width=\"19\" stroke-linejoin=\"round\"/><path d=\"M372 640 C342 610 322 570 322 520 C322 470 360 440 366 410 L366 120 L534 120 L534 410 C540 440 578 470 578 520 C578 570 558 610 528 640 Z\" fill=\"#F7DAD3\" stroke=\"#F08A7B\" stroke-width=\"5.3\" stroke-linejoin=\"round\" transform=\"translate(-3.0 -1.9)\"/></g><rect class=\"cap\" x=\"326\" y=\"98\" width=\"248\" height=\"24\" fill=\"#F3F0EA\"/><path d=\"M386 641 L514 641\" stroke=\"#F7DAD3\" stroke-width=\"30\"/><g id=\"rootL\"><path d=\"M372 640 C380 564 420 540 446 580\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"15\" stroke-linecap=\"round\"/><path d=\"M372 640 C380 564 420 540 446 580\" fill=\"none\" stroke=\"#F1E6CB\" stroke-width=\"9\" stroke-linecap=\"round\"/></g><g id=\"rootR\"><path d=\"M528 640 C520 564 480 540 454 580\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"15\" stroke-linecap=\"round\"/><path d=\"M528 640 C520 564 480 540 454 580\" fill=\"none\" stroke=\"#F1E6CB\" stroke-width=\"9\" stroke-linecap=\"round\"/></g>\n  <path id=\"jet\" d=\"M452 640 C446 700 440 780 436 880\" fill=\"none\" stroke=\"none\"/>\n  <g id=\"tape\"><path d=\"M322 500 L578 500 M322 484 L322 516 M578 484 L578 516\" stroke=\"#25282D\" stroke-width=\"5\" fill=\"none\"/></g>\n  <g id=\"l-n\"><text class=\"good\" x=\"80\" y=\"200\" text-anchor=\"start\">Closed valve:</text><text class=\"good\" x=\"80\" y=\"236\" text-anchor=\"start\">the cusps meet</text></g>\n  <g id=\"l-t\"><path class=\"lead\" d=\"M616 470 L578 500\"/><circle class=\"dot\" cx=\"578\" cy=\"500\" r=\"6\"/><text class=\"s\" x=\"620\" y=\"470\" text-anchor=\"start\">root: normal</text><text class=\"s\" x=\"620\" y=\"500\" text-anchor=\"start\">size</text></g>\n  <g id=\"l-p\"><path class=\"lead\" d=\"M200 250 L430 650\"/><circle class=\"dot\" cx=\"430\" cy=\"650\" r=\"6\"/><text class=\"bad\" x=\"80\" y=\"200\" text-anchor=\"start\">A long cusp</text><text class=\"bad\" x=\"80\" y=\"236\" text-anchor=\"start\">prolapses</text></g>\n  <g id=\"l-j\"><path class=\"lead\" d=\"M596 792 L440 800\"/><circle class=\"dot\" cx=\"440\" cy=\"800\" r=\"6\"/><text class=\"bad\" x=\"600\" y=\"800\" text-anchor=\"start\">blood falls back</text><text class=\"bad\" x=\"600\" y=\"836\" text-anchor=\"start\">in diastole</text></g>\n</svg>\n",
+   "hidden": [
+    "#tape",
+    "#l-n",
+    "#l-t",
+    "#l-p",
+    "#l-j"
+   ],
+   "steps": [
+    {
+     "cue": "n",
+     "do": "show",
+     "target": "#l-n",
+     "note": "A competent valve: the cusps coapt."
+    },
+    {
+     "cue": "t",
+     "do": "show",
+     "target": "#tape",
+     "note": "Isolated insufficiency: the root is normal; the valve is abnormal."
+    },
+    {
+     "do": "show",
+     "target": "#l-t",
+     "at": 0.3
+    },
+    {
+     "cue": "p",
+     "do": "to",
+     "target": "#rootL path",
+     "dur": 1.2,
+     "ease": "power2.inOut",
+     "note": "An elongated cusp prolapses.",
+     "to": {
+      "attr": {
+       "d": "M372 640 C392 610 410 610 440 656"
+      }
+     }
+    },
+    {
+     "do": "hide",
+     "target": "#l-n",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#l-p",
+     "at": 0.6
+    },
+    {
+     "cue": "j",
+     "do": "flow",
+     "path": "#jet",
+     "count": 7,
+     "dur": 1.2,
+     "color": "#C0392B",
+     "r": 9,
+     "note": "Regurgitation in diastole."
+    },
+    {
+     "do": "show",
+     "target": "#l-j",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "type": "chain",
+   "say": "{a}The ventricle takes the extra volume, so it dilates and grows eccentrically. {b}The pulse pressure widens, and the diastolic pressure falls. {c}So less blood reaches the coronary arteries in diastole.",
+   "title": "What the leak does, over years",
+   "steps": [
+    {
+     "cue": "a",
+     "text": "Volume load: the ventricle **dilates** (eccentric hypertrophy)"
+    },
+    {
+     "cue": "b",
+     "text": "**Wide** pulse pressure, low diastolic pressure",
+     "tone": "hl"
+    },
+    {
+     "cue": "c",
+     "text": "**Less** diastolic coronary perfusion",
+     "tone": "bad"
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "say": "{a}Acute severe insufficiency is an emergency: {b}most patients need an urgent operation.",
+   "title": "When it is acute",
+   "items": [
+    {
+     "cue": "a",
+     "text": "Acute severe AI: **no time to adapt**",
+     "icon": "alert"
+    },
+    {
+     "cue": "b",
+     "text": "**Urgent** operation",
+     "icon": "check"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}A normal root with a leaking valve means the cusps are at fault. {answer}Isolated insufficiency is usually due to leaflet elongation and prolapse.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Normal root, leaking valve: **the cusps**"
+    }
+   ],
+   "answer": "A · **Leaflet elongation and prolapse**"
+  }
+ ],
+ "look": "plate"
+}

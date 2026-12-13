@@ -1,0 +1,160 @@
+{
+ "id": "jh-q0139",
+ "topic": "Off-pump coronary bypass",
+ "source": "Johns Hopkins · Q28.4",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Intracoronary shunts should be used according to which of the following criteria?",
+   "text": "**Intracoronary shunts** should be used:"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}E. {state}Routinely, after thorough simulator training.",
+   "options": [
+    "Rarely due to high risk of endothelial damage",
+    "Selectively based on arterial size",
+    "Selectively based on artery location",
+    "Selectively based on ischemia during vessel occlusion",
+    "Routinely after thorough simulator training"
+   ],
+   "correct": 4,
+   "statement": "Shunts: **routinely,** after **simulator training.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "A bridge inside the artery",
+   "say": "{o}To sew a graft on a beating heart, the coronary artery is opened. {x}If it is simply occluded, the muscle beyond gets no blood, and blood still wells into the field. {s}A shunt is a small soft tube, slipped into the opening. Blood runs through it to the muscle, {d}and the field stays dry while the graft is sewn. {g}By this book, it is used every time, once the surgeon has practised on a simulator.",
+   "svg": "<svg viewBox=\"0 60 1000 860\" xmlns=\"http://www.w3.org/2000/svg\">\n  <defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><rect x=\"30\" y=\"376\" width=\"380\" height=\"44\" fill=\"#D9584A\" stroke=\"#8C2B21\" stroke-width=\"4\"/><rect x=\"590\" y=\"376\" width=\"380\" height=\"44\" fill=\"#D9584A\" stroke=\"#8C2B21\" stroke-width=\"4\"/><rect x=\"30\" y=\"560\" width=\"940\" height=\"44\" fill=\"#D9584A\" stroke=\"#8C2B21\" stroke-width=\"4\"/>\n  <rect x=\"30\" y=\"420\" width=\"940\" height=\"140\" fill=\"#F7DAD3\"/><rect id=\"dist\" x=\"300\" y=\"420\" width=\"670\" height=\"140\" fill=\"#E9C9C0\"/>\n  <g id=\"myo\"><defs><radialGradient id=\"s3k1\" cx=\"0.3\" cy=\"0.2\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#F4C6BA\"/><stop offset=\".5\" stop-color=\"#E7A193\"/><stop offset=\"1\" stop-color=\"#C97868\"/></radialGradient></defs><path class=\"body\" d=\"M30 604 L970 604 L970 760 C700 800 300 800 30 760 Z\" fill=\"url(#s3k1)\" stroke=\"#A9574A\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/></g>\n  <path id=\"dull\" d=\"M420 606 L968 606 L968 758 C800 782 600 790 420 786 Z\" fill=\"#6E7FA8\"/>\n  <g id=\"snare\"><path d=\"M270 330 L270 640\" stroke=\"#4E545B\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M270 330 L270 640\" stroke=\"#CBD0D5\" stroke-width=\"6\" stroke-linecap=\"round\"/></g>\n  <g id=\"pool\"><g><defs><radialGradient id=\"s3k2\" cx=\"0.4\" cy=\"0.3\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#F08A7B\"/><stop offset=\".5\" stop-color=\"#D9584A\"/><stop offset=\"1\" stop-color=\"#B03D31\"/></radialGradient></defs><path class=\"body\" d=\"M400 420 C380 360 430 330 500 334 C570 330 620 360 600 420 Z\" fill=\"url(#s3k2)\" stroke=\"#8C2B21\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/></g></g>\n  <g id=\"shunt\"><path d=\"M360 490 L640 490\" stroke=\"#5B6470\" stroke-width=\"58\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M360 490 L640 490\" stroke=\"#F4F6F9\" stroke-width=\"48\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M360 490 L640 490\" stroke=\"#F7DAD3\" stroke-width=\"26\" fill=\"none\"/>\n    <path d=\"M500 462 L500 250\" stroke=\"#2D6CB0\" stroke-width=\"5\"/><rect x=\"484\" y=\"226\" width=\"32\" height=\"26\" rx=\"6\" fill=\"#2D6CB0\"/></g>\n  <path id=\"f1\" d=\"M30 490 L970 490\" fill=\"none\" stroke=\"none\"/>\n  <g id=\"graft\"><g><path d=\"M860 110 C760 150 560 220 500 400\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"52\"/><mask id=\"s3k3\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M860 110 C760 150 560 220 500 400\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"46\"/></mask><g mask=\"url(#s3k3)\"><path class=\"dk\" d=\"M860 110 C760 150 560 220 500 400\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"46\"/><path class=\"body\" d=\"M860 110 C760 150 560 220 500 400\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"36.8\" transform=\"translate(-3.2 -3.7)\"/><path class=\"hi\" d=\"M860 110 C760 150 560 220 500 400\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"13.8\" transform=\"translate(-6.9 -7.8)\" opacity=\".85\"/></g></g></g>\n  <text class=\"mono\" x=\"44\" y=\"850\">CORONARY ARTERY, OPENED</text>\n  <g id=\"l-i\"><path class=\"lead\" d=\"M690 836 L700 700\"/><circle class=\"dot\" cx=\"700\" cy=\"700\" r=\"6\"/><text class=\"bad\" x=\"600\" y=\"860\" text-anchor=\"start\">no flow: ischaemia</text></g>\n  <g id=\"l-b\"><path class=\"lead\" d=\"M614 322 L560 370\"/><circle class=\"dot\" cx=\"560\" cy=\"370\" r=\"6\"/><text class=\"bad\" x=\"620\" y=\"330\" text-anchor=\"start\">blood in the field</text></g>\n  <g id=\"l-s\"><path class=\"lead\" d=\"M200 300 L400 480\"/><circle class=\"dot\" cx=\"400\" cy=\"480\" r=\"6\"/><text class=\"good\" x=\"60\" y=\"250\" text-anchor=\"start\">shunt: flow continues,</text><text class=\"good\" x=\"60\" y=\"286\" text-anchor=\"start\">the field is dry</text></g>\n</svg>\n",
+   "hidden": [
+    "#dist",
+    "#dull",
+    "#snare",
+    "#pool",
+    "#shunt",
+    "#l-i",
+    "#l-b",
+    "#l-s"
+   ],
+   "steps": [
+    {
+     "cue": "x",
+     "do": "show",
+     "target": "#snare",
+     "pop": true,
+     "note": "Occlusion alone: the muscle beyond is ischaemic."
+    },
+    {
+     "do": "show",
+     "target": "#dist",
+     "at": 0.3,
+     "dur": 0.6
+    },
+    {
+     "do": "show",
+     "target": "#dull",
+     "at": 0.5,
+     "opacity": 0.45,
+     "dur": 0.8
+    },
+    {
+     "do": "show",
+     "target": "#l-i",
+     "at": 0.7
+    },
+    {
+     "do": "show",
+     "target": "#pool",
+     "at": 1.4,
+     "pop": true
+    },
+    {
+     "do": "show",
+     "target": "#l-b",
+     "at": 1.7
+    },
+    {
+     "cue": "s",
+     "do": "hide",
+     "target": "#snare, #pool, #l-b, #l-i",
+     "dur": 0.3
+    },
+    {
+     "do": "show",
+     "target": "#shunt",
+     "at": 0.2,
+     "dur": 0.6,
+     "note": "A shunt carries blood across the opening."
+    },
+    {
+     "do": "hide",
+     "target": "#dist",
+     "at": 0.8,
+     "dur": 0.6
+    },
+    {
+     "do": "hide",
+     "target": "#dull",
+     "at": 0.8,
+     "dur": 0.8
+    },
+    {
+     "do": "flow",
+     "path": "#f1",
+     "at": 0.8,
+     "count": 7,
+     "dur": 1.8,
+     "color": "#B4342A",
+     "r": 7
+    },
+    {
+     "do": "show",
+     "target": "#l-s",
+     "at": 0.9
+    },
+    {
+     "cue": "g",
+     "do": "draw",
+     "target": "#graft path",
+     "dur": 1.6,
+     "note": "The book uses a shunt routinely, after thorough simulator training."
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "say": "{a}A shunt prevents ischaemia during the anastomosis. {b}It gives a dry field, and holds the artery open for the stitches. {c}Its one risk is injury to the endothelium. Gentle technique, learned on a simulator, avoids it.",
+   "title": "Why every time",
+   "items": [
+    {
+     "cue": "a",
+     "text": "**No ischaemia** while sewing"
+    },
+    {
+     "cue": "b",
+     "text": "A **dry field;** the artery held open"
+    },
+    {
+     "cue": "c",
+     "text": "Risk: **endothelial injury,** avoided by trained, gentle hands"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}A shunt keeps the muscle perfused while the graft is sewn. {answer}Use it routinely, after thorough simulator training.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Perfusion kept, field dry"
+    }
+   ],
+   "answer": "E · **Routinely, after simulator training**"
+  }
+ ],
+ "look": "plate"
+}

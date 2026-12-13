@@ -1,0 +1,213 @@
+{
+ "id": "jh-q0157",
+ "topic": "Aortic valve disease",
+ "source": "Johns Hopkins · Q32.2",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which of the following is true regarding aortic valve stenosis?",
+   "text": "Which is true regarding **aortic valve stenosis?**"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}C. {state}Severe concentric and septal hypertrophy may not be correctable with valve replacement.",
+   "options": [
+    "LV response: eccentric hypertrophy and increased compliance",
+    "Coronary flow is impaired during late systole",
+    "Severe concentric and septal hypertrophy may not be correctable with valve replacement",
+    "Valve replacement normalizes function within 1 month",
+    "Bicuspid valve occurs in 15 percent of the population"
+   ],
+   "correct": 2,
+   "statement": "Severe **concentric hypertrophy** may **not regress** after valve replacement."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Walls that grow inwards",
+   "say": "{n}This is the left ventricle, cut across. {p}A stenotic valve is a fixed obstruction, and the pressure inside the ventricle climbs. {h}The wall answers by thickening inwards: concentric hypertrophy. {f}With time, fibrosis is laid down, and the wall grows stiff. {v}A new valve removes the load. {s}But the muscle regresses slowly, over months to years, and when the hypertrophy was severe, some of it stays for good.",
+   "svg": "<svg viewBox=\"-180 60 1000 830\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><ellipse cx=\"470\" cy=\"730\" rx=\"330\" ry=\"24\" fill=\"#25282D\" opacity=\".16\" filter=\"url(#soft)\"/><g id=\"rvw\"><path class=\"muscle\" d=\"M392 224 C250 190 110 300 108 450 C106 600 250 712 392 676 C330 610 300 530 300 450 C300 370 330 290 392 224 Z\"/><path d=\"M392 224 C250 190 110 300 108 450 C106 600 250 712 392 676 C330 610 300 530 300 450 C300 370 330 290 392 224 Z\" fill=\"url(#hatch)\" stroke=\"none\" opacity=\".55\"/><mask id=\"s3k1\"><path d=\"M392 224 C250 190 110 300 108 450 C106 600 250 712 392 676 C330 610 300 530 300 450 C300 370 330 290 392 224 Z\" fill=\"#fff\"/><path d=\"M392 224 C250 190 110 300 108 450 C106 600 250 712 392 676 C330 610 300 530 300 450 C300 370 330 290 392 224 Z\" fill=\"#000\" transform=\"translate(-9 -11)\"/></mask><path class=\"shade\" d=\"M392 224 C250 190 110 300 108 450 C106 600 250 712 392 676 C330 610 300 530 300 450 C300 370 330 290 392 224 Z\" mask=\"url(#s3k1)\"/></g><path id=\"rvc\" d=\"M356 250 C250 240 140 330 138 450 C136 570 250 662 356 650 C300 590 274 520 274 450 C274 380 300 310 356 250 Z\" fill=\"#DDE2F4\" stroke=\"#A9574A\" stroke-width=\"2.5\"/><g id=\"lvw\"><path class=\"muscle\" d=\"M750 450 C750 312 638 200 500 200 C362 200 250 312 250 450 C250 588 362 700 500 700 C638 700 750 588 750 450 Z\"/><path d=\"M750 450 C750 312 638 200 500 200 C362 200 250 312 250 450 C250 588 362 700 500 700 C638 700 750 588 750 450 Z\" fill=\"url(#hatch)\" stroke=\"none\" opacity=\".55\"/><mask id=\"s3k2\"><path d=\"M750 450 C750 312 638 200 500 200 C362 200 250 312 250 450 C250 588 362 700 500 700 C638 700 750 588 750 450 Z\" fill=\"#fff\"/><path d=\"M750 450 C750 312 638 200 500 200 C362 200 250 312 250 450 C250 588 362 700 500 700 C638 700 750 588 750 450 Z\" fill=\"#000\" transform=\"translate(-9 -11)\"/></mask><path class=\"shade\" d=\"M750 450 C750 312 638 200 500 200 C362 200 250 312 250 450 C250 588 362 700 500 700 C638 700 750 588 750 450 Z\" mask=\"url(#s3k2)\"/></g><path id=\"cav\" d=\"M668 450 C668 357 593 282 500 282 C407 282 332 357 332 450 C332 543 407 618 500 618 C593 618 668 543 668 450 Z\" fill=\"#F7DAD3\" stroke=\"#A9574A\" stroke-width=\"2.5\"/><g id=\"pm1\"><circle class=\"muscle-dark\" cx=\"400\" cy=\"578\" r=\"38\"/></g><g id=\"pm2\"><circle class=\"muscle-dark\" cx=\"620\" cy=\"558\" r=\"38\"/></g>\n  <g id=\"fib\"><path class=\"fb\" d=\"M602 272 l14 2\" stroke=\"#6C7186\" stroke-width=\"7\" stroke-linecap=\"round\"/><path class=\"fb\" d=\"M678 348 l11 9\" stroke=\"#6C7186\" stroke-width=\"7\" stroke-linecap=\"round\"/><path class=\"fb\" d=\"M705 450 l5 13\" stroke=\"#6C7186\" stroke-width=\"7\" stroke-linecap=\"round\"/><path class=\"fb\" d=\"M678 552 l-2 14\" stroke=\"#6C7186\" stroke-width=\"7\" stroke-linecap=\"round\"/><path class=\"fb\" d=\"M602 628 l-9 11\" stroke=\"#6C7186\" stroke-width=\"7\" stroke-linecap=\"round\"/><path class=\"fb\" d=\"M500 655 l-13 5\" stroke=\"#6C7186\" stroke-width=\"7\" stroke-linecap=\"round\"/><path class=\"fb\" d=\"M398 628 l-14 -2\" stroke=\"#6C7186\" stroke-width=\"7\" stroke-linecap=\"round\"/><path class=\"fb\" d=\"M322 552 l-11 -9\" stroke=\"#6C7186\" stroke-width=\"7\" stroke-linecap=\"round\"/><path class=\"fb\" d=\"M295 450 l-5 -13\" stroke=\"#6C7186\" stroke-width=\"7\" stroke-linecap=\"round\"/><path class=\"fb\" d=\"M322 348 l2 -14\" stroke=\"#6C7186\" stroke-width=\"7\" stroke-linecap=\"round\"/><path class=\"fb\" d=\"M397 272 l9 -11\" stroke=\"#6C7186\" stroke-width=\"7\" stroke-linecap=\"round\"/><path class=\"fb\" d=\"M500 245 l13 -5\" stroke=\"#6C7186\" stroke-width=\"7\" stroke-linecap=\"round\"/></g>\n  <rect x=\"-150\" y=\"250\" width=\"100\" height=\"300\" rx=\"10\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"3\"/><rect id=\"gpf\" x=\"-144\" y=\"472\" width=\"88\" height=\"72\" rx=\"6\" fill=\"#B4452F\"/><text class=\"s\" x=\"-100.0\" y=\"584\" text-anchor=\"middle\">pressure load</text>\n  <g id=\"l-n\"><text x=\"-160\" y=\"130\" text-anchor=\"start\">Left ventricle,</text><text x=\"-160\" y=\"166\" text-anchor=\"start\">cut across</text></g>\n  <g id=\"l-h\"><text class=\"bad\" x=\"-160\" y=\"130\" text-anchor=\"start\">Concentric hypertrophy:</text><text class=\"bad\" x=\"-160\" y=\"166\" text-anchor=\"start\">thick, stiff walls</text></g>\n  <g id=\"l-f\"><path class=\"lead\" d=\"M600 780 L640 600\"/><circle class=\"dot\" cx=\"640\" cy=\"600\" r=\"6\"/><text class=\"bad\" x=\"560\" y=\"800\" text-anchor=\"start\">fibrosis</text></g>\n  <g id=\"l-v\"><text class=\"good\" x=\"-160\" y=\"130\" text-anchor=\"start\">New valve:</text><text class=\"good\" x=\"-160\" y=\"166\" text-anchor=\"start\">the load is gone</text></g>\n  <g id=\"l-s\"><text class=\"hl\" x=\"-160\" y=\"700\" text-anchor=\"start\">regression is slow,</text><text class=\"hl\" x=\"-160\" y=\"736\" text-anchor=\"start\">and may be</text><text class=\"hl\" x=\"-160\" y=\"772\" text-anchor=\"start\">incomplete</text></g>\n</svg>\n",
+   "hidden": [
+    "#fib .fb",
+    "#l-n",
+    "#l-h",
+    "#l-f",
+    "#l-v",
+    "#l-s"
+   ],
+   "steps": [
+    {
+     "cue": "n",
+     "do": "show",
+     "target": "#l-n",
+     "note": "The left ventricle in short axis."
+    },
+    {
+     "cue": "p",
+     "do": "to",
+     "target": "#gpf",
+     "dur": 1.6,
+     "note": "Aortic stenosis: a fixed obstruction, a pressure load.",
+     "to": {
+      "attr": {
+       "y": 285,
+       "height": 259
+      }
+     }
+    },
+    {
+     "cue": "h",
+     "do": "to",
+     "target": "#cav",
+     "dur": 2.4,
+     "ease": "power1.inOut",
+     "note": "Concentric hypertrophy: the wall thickens inwards and compliance falls.",
+     "to": {
+      "attr": {
+       "d": "M596 450 C596 397 553 354 500 354 C447 354 404 397 404 450 C404 503 447 546 500 546 C553 546 596 503 596 450 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#pm1",
+     "dur": 2.4,
+     "ease": "power1.inOut",
+     "to": {
+      "x": 44.32762622344738,
+      "y": -56.73677425968399
+     }
+    },
+    {
+     "do": "to",
+     "target": "#pm2",
+     "dur": 2.4,
+     "ease": "power1.inOut",
+     "to": {
+      "x": -53.506427434372384,
+      "y": -48.177403657837786
+     }
+    },
+    {
+     "do": "hide",
+     "target": "#l-n",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#l-h",
+     "at": 0.4
+    },
+    {
+     "cue": "f",
+     "do": "show",
+     "target": "#fib .fb",
+     "stagger": 0.12,
+     "note": "Progressive myocardial fibrosis."
+    },
+    {
+     "do": "show",
+     "target": "#l-f",
+     "at": 0.4
+    },
+    {
+     "cue": "v",
+     "do": "to",
+     "target": "#gpf",
+     "dur": 1.2,
+     "note": "Valve replacement relieves the pressure load.",
+     "to": {
+      "attr": {
+       "y": 472,
+       "height": 72
+      }
+     }
+    },
+    {
+     "do": "hide",
+     "target": "#l-h",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#l-v",
+     "at": 0.3
+    },
+    {
+     "cue": "s",
+     "do": "to",
+     "target": "#cav",
+     "dur": 3.4,
+     "ease": "power1.inOut",
+     "note": "Regression takes months to years; severe hypertrophy may not be corrected.",
+     "to": {
+      "attr": {
+       "d": "M628 450 C628 379 571 322 500 322 C429 322 372 379 372 450 C372 521 429 578 500 578 C571 578 628 521 628 450 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#pm1",
+     "dur": 3.4,
+     "ease": "power1.inOut",
+     "to": {
+      "x": 24.626459013026324,
+      "y": -31.520430144268886
+     }
+    },
+    {
+     "do": "to",
+     "target": "#pm2",
+     "dur": 3.4,
+     "ease": "power1.inOut",
+     "to": {
+      "x": -29.725793019095768,
+      "y": -26.765224254354326
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-s",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "Why not the others? {a}The hypertrophy is concentric, and compliance falls. {d}Recovery is neither complete nor rapid. {e}A bicuspid valve is found in 1 to 2 percent of people.",
+   "items": [
+    {
+     "cue": "a",
+     "option": "A · eccentric, more compliant",
+     "why": "**concentric,** and stiffer"
+    },
+    {
+     "cue": "d",
+     "option": "D · normal within a month",
+     "why": "slow, sometimes incomplete"
+    },
+    {
+     "cue": "e",
+     "option": "E · bicuspid in 15%",
+     "why": "about **1 to 2%**"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Pressure thickens the wall inwards, and fibrosis fixes it. {answer}Severe concentric and septal hypertrophy may not be corrected by valve replacement.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Pressure load: **concentric** hypertrophy"
+    }
+   ],
+   "answer": "C · **May not regress after valve replacement**"
+  }
+ ],
+ "look": "plate"
+}

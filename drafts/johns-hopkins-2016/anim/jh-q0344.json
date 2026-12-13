@@ -1,0 +1,176 @@
+{
+ "id": "jh-q0344",
+ "topic": "Truncus arteriosus",
+ "source": "Johns Hopkins · Q72.4",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which is correct regarding surgical technique for repair of truncus arteriosus?",
+   "text": "Which is correct regarding **repair of truncus arteriosus?**"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}B. {state}An anomalous right subclavian artery from the descending aorta can be ligated and divided in the setting of interrupted aortic arch.",
+   "options": [
+    "A composite bioprosthesis is the preferred conduit for discontinuous PAs",
+    "With interrupted arch, an anomalous right subclavian artery can be ligated and divided",
+    "Bronchial compression is avoided by limiting mobilization",
+    "The fundamental goal is to narrow the common valve orifice",
+    "Postrepair stenosis is best treated by balloon valvuloplasty"
+   ],
+   "correct": 1,
+   "statement": "With interrupted arch, an **aberrant right subclavian** can be **divided.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Freeing the descending aorta",
+   "say": "{g}Truncus can come with an interrupted arch: the ascending aorta feeds the head, and the ductus feeds the descending aorta. {r}Sometimes the right subclavian artery arises from the descending aorta, and holds it down. {c}That artery can be tied and divided. {j}The descending aorta is then free. It is brought up and joined to the ascending aorta, without tension.",
+   "svg": "<svg viewBox=\"0 60 1000 880\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs>\n  <g id=\"rsa2\"><g><path d=\"M580 506 C440 460 280 420 110 330\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#6B4160\" stroke-width=\"32\"/><mask id=\"s3k1\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M580 506 C440 460 280 420 110 330\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"26\"/></mask><g mask=\"url(#s3k1)\"><path class=\"dk\" d=\"M580 506 C440 460 280 420 110 330\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#8E5C80\" stroke-width=\"26\"/><path class=\"body\" d=\"M580 506 C440 460 280 420 110 330\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#B07A9E\" stroke-width=\"20.8\" transform=\"translate(-1.8 -2.1)\"/><path class=\"hi\" d=\"M580 506 C440 460 280 420 110 330\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#C9A0C4\" stroke-width=\"7.8\" transform=\"translate(-3.9 -4.4)\" opacity=\".85\"/></g></g></g>\n  <g id=\"duct\"><g><path d=\"M500 640 C580 600 650 540 694 470\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#6B4160\" stroke-width=\"56\"/><mask id=\"s3k2\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M500 640 C580 600 650 540 694 470\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"50\"/></mask><g mask=\"url(#s3k2)\"><path class=\"dk\" d=\"M500 640 C580 600 650 540 694 470\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8E5C80\" stroke-width=\"50\"/><path class=\"body\" d=\"M500 640 C580 600 650 540 694 470\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B07A9E\" stroke-width=\"40.0\" transform=\"translate(-3.5 -4.0)\"/><path class=\"hi\" d=\"M500 640 C580 600 650 540 694 470\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#C9A0C4\" stroke-width=\"15.0\" transform=\"translate(-7.5 -8.5)\" opacity=\".85\"/></g></g></g>\n  <g id=\"dao\"><g id=\"rsa1\"><g><path d=\"M704 544 C660 532 620 518 580 506\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#6B4160\" stroke-width=\"32\"/><mask id=\"s3k3\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M704 544 C660 532 620 518 580 506\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"26\"/></mask><g mask=\"url(#s3k3)\"><path class=\"dk\" d=\"M704 544 C660 532 620 518 580 506\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8E5C80\" stroke-width=\"26\"/><path class=\"body\" d=\"M704 544 C660 532 620 518 580 506\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B07A9E\" stroke-width=\"20.8\" transform=\"translate(-1.8 -2.1)\"/><path class=\"hi\" d=\"M704 544 C660 532 620 518 580 506\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#C9A0C4\" stroke-width=\"7.8\" transform=\"translate(-3.9 -4.4)\" opacity=\".85\"/></g></g></g><g><path d=\"M704 450 C770 390 830 350 910 330\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#6B4160\" stroke-width=\"32\"/><mask id=\"s3k4\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M704 450 C770 390 830 350 910 330\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"26\"/></mask><g mask=\"url(#s3k4)\"><path class=\"dk\" d=\"M704 450 C770 390 830 350 910 330\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#8E5C80\" stroke-width=\"26\"/><path class=\"body\" d=\"M704 450 C770 390 830 350 910 330\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#B07A9E\" stroke-width=\"20.8\" transform=\"translate(-1.8 -2.1)\"/><path class=\"hi\" d=\"M704 450 C770 390 830 350 910 330\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#C9A0C4\" stroke-width=\"7.8\" transform=\"translate(-3.9 -4.4)\" opacity=\".85\"/></g></g><g><path d=\"M700 430 L712 920\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#6B4160\" stroke-width=\"66\"/><mask id=\"s3k5\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M700 430 L712 920\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"60\"/></mask><g mask=\"url(#s3k5)\"><path class=\"dk\" d=\"M700 430 L712 920\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#8E5C80\" stroke-width=\"60\"/><path class=\"body\" d=\"M700 430 L712 920\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#B07A9E\" stroke-width=\"48.0\" transform=\"translate(-4.2 -4.8)\"/><path class=\"hi\" d=\"M700 430 L712 920\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#C9A0C4\" stroke-width=\"18.0\" transform=\"translate(-9.0 -10.2)\" opacity=\".85\"/></g></g></g>\n  <g><path d=\"M392 410 L350 150 M410 410 L480 150\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#6B4160\" stroke-width=\"32\"/><mask id=\"s3k6\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M392 410 L350 150 M410 410 L480 150\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"26\"/></mask><g mask=\"url(#s3k6)\"><path class=\"dk\" d=\"M392 410 L350 150 M410 410 L480 150\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#8E5C80\" stroke-width=\"26\"/><path class=\"body\" d=\"M392 410 L350 150 M410 410 L480 150\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#B07A9E\" stroke-width=\"20.8\" transform=\"translate(-1.8 -2.1)\"/><path class=\"hi\" d=\"M392 410 L350 150 M410 410 L480 150\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#C9A0C4\" stroke-width=\"7.8\" transform=\"translate(-3.9 -4.4)\" opacity=\".85\"/></g></g><g><path d=\"M450 920 C450 780 440 640 420 520 C412 470 404 430 396 392\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#6B4160\" stroke-width=\"70\"/><mask id=\"s3k7\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M450 920 C450 780 440 640 420 520 C412 470 404 430 396 392\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"64\"/></mask><g mask=\"url(#s3k7)\"><path class=\"dk\" d=\"M450 920 C450 780 440 640 420 520 C412 470 404 430 396 392\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#8E5C80\" stroke-width=\"64\"/><path class=\"body\" d=\"M450 920 C450 780 440 640 420 520 C412 470 404 430 396 392\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#B07A9E\" stroke-width=\"51.2\" transform=\"translate(-4.5 -5.1)\"/><path class=\"hi\" d=\"M450 920 C450 780 440 640 420 520 C412 470 404 430 396 392\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#C9A0C4\" stroke-width=\"19.2\" transform=\"translate(-9.6 -10.9)\" opacity=\".85\"/></g></g>\n  <path id=\"gap\" d=\"M440 384 C520 330 620 350 690 410\" fill=\"none\" stroke=\"#767D86\" stroke-width=\"5\" stroke-dasharray=\"10 10\"/>\n  <g id=\"lig\"><path d=\"M612 500 L604 528 M632 506 L624 534\" stroke=\"#25282D\" stroke-width=\"7\" stroke-linecap=\"round\"/></g>\n  <g id=\"l-as\"><path class=\"lead\" d=\"M250 680 L430 600\"/><circle class=\"dot\" cx=\"430\" cy=\"600\" r=\"6\"/><text class=\"s\" x=\"60\" y=\"700\" text-anchor=\"start\">ascending aorta:</text><text class=\"s\" x=\"60\" y=\"730\" text-anchor=\"start\">the two carotids</text></g>\n  <g id=\"l-de\"><path class=\"lead\" d=\"M776 690 L716 660\"/><circle class=\"dot\" cx=\"716\" cy=\"660\" r=\"6\"/><text class=\"s\" x=\"780\" y=\"700\" text-anchor=\"start\">descending</text><text class=\"s\" x=\"780\" y=\"730\" text-anchor=\"start\">aorta</text></g>\n  <g id=\"l-g\"><text class=\"bad\" x=\"470\" y=\"300\" text-anchor=\"start\">the arch is</text><text class=\"bad\" x=\"470\" y=\"336\" text-anchor=\"start\">interrupted</text></g>\n  <g id=\"l-d\"><path class=\"lead\" d=\"M560 700 L590 590\"/><circle class=\"dot\" cx=\"590\" cy=\"590\" r=\"6\"/><text class=\"s\" x=\"520\" y=\"720\" text-anchor=\"start\">ductus</text></g>\n  <g id=\"l-r\"><path class=\"lead\" d=\"M160 280 L240 384\"/><circle class=\"dot\" cx=\"240\" cy=\"384\" r=\"6\"/><text class=\"hl\" x=\"60\" y=\"230\" text-anchor=\"start\">aberrant right</text><text class=\"hl\" x=\"60\" y=\"266\" text-anchor=\"start\">subclavian artery</text></g>\n  <g id=\"l-c\"><text class=\"good\" x=\"40\" y=\"820\" text-anchor=\"start\">Tied and divided:</text><text class=\"good\" x=\"40\" y=\"856\" text-anchor=\"start\">the aorta is free</text></g>\n  <g id=\"l-j\"><text class=\"good\" x=\"700\" y=\"720\" text-anchor=\"start\">joined without</text><text class=\"good\" x=\"700\" y=\"756\" text-anchor=\"start\">tension</text></g>\n</svg>\n",
+   "hidden": [
+    "#lig",
+    "#l-as",
+    "#l-de",
+    "#l-g",
+    "#l-d",
+    "#l-r",
+    "#l-c",
+    "#l-j"
+   ],
+   "steps": [
+    {
+     "cue": "g",
+     "do": "show",
+     "target": "#l-g",
+     "note": "Interrupted aortic arch: the lower body depends on the ductus."
+    },
+    {
+     "do": "show",
+     "target": "#l-as",
+     "at": 0.6
+    },
+    {
+     "do": "show",
+     "target": "#l-de",
+     "at": 1.0
+    },
+    {
+     "do": "show",
+     "target": "#l-d",
+     "at": 1.4
+    },
+    {
+     "do": "pulse",
+     "target": "#gap",
+     "at": 0.2,
+     "times": 2,
+     "scale": 1.03
+    },
+    {
+     "cue": "r",
+     "do": "pulse",
+     "target": "#rsa2",
+     "times": 2,
+     "scale": 1.03,
+     "note": "An anomalous right subclavian artery from the descending aorta tethers it."
+    },
+    {
+     "do": "show",
+     "target": "#l-r",
+     "at": 0.3
+    },
+    {
+     "do": "hide",
+     "target": "#l-g, #l-d, #l-as, #l-de",
+     "dur": 0.3
+    },
+    {
+     "cue": "c",
+     "do": "show",
+     "target": "#lig",
+     "pop": true,
+     "note": "It can be ligated and divided."
+    },
+    {
+     "do": "hide",
+     "target": "#rsa1",
+     "at": 0.8,
+     "dur": 0.4
+    },
+    {
+     "do": "hide",
+     "target": "#lig",
+     "at": 0.8,
+     "dur": 0.4
+    },
+    {
+     "do": "hide",
+     "target": "#l-r",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#l-c",
+     "at": 0.5
+    },
+    {
+     "cue": "j",
+     "do": "hide",
+     "target": "#duct, #gap",
+     "dur": 0.5,
+     "note": "The freed descending aorta reaches the ascending aorta without tension."
+    },
+    {
+     "do": "to",
+     "target": "#dao",
+     "at": 0.5,
+     "dur": 2.0,
+     "ease": "power1.inOut",
+     "to": {
+      "rotation": -22,
+      "svgOrigin": "712 920"
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-j",
+     "at": 2.0
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "say": "{a}The right ventricle is joined to the pulmonary arteries with a valved conduit, usually a homograft. {b}The goal is to separate the two circulations. {c}Mobilizing the aorta well protects the left main bronchus from compression.",
+   "title": "The rest of the repair",
+   "items": [
+    {
+     "cue": "a",
+     "text": "RV to PA: a **valved conduit** (homograft)"
+    },
+    {
+     "cue": "b",
+     "text": "Goal: **separate** the circulations"
+    },
+    {
+     "cue": "c",
+     "text": "Good mobilization protects the **bronchus**"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Dividing the aberrant artery frees the aorta. {answer}An anomalous right subclavian artery from the descending aorta can be ligated and divided.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Divide it: a **tension-free** arch"
+    }
+   ],
+   "answer": "B · **Ligate and divide the aberrant subclavian**"
+  }
+ ],
+ "look": "plate"
+}

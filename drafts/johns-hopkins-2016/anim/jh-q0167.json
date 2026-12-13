@@ -1,0 +1,438 @@
+{
+ "id": "jh-q0167",
+ "topic": "Mitral valve disease",
+ "source": "Johns Hopkins · Q34.2",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which is accurate according to the Carpentier classification of the mitral valve?",
+   "text": "Which is accurate in the **Carpentier classification?**"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}E. {state}Type three b is ischemic mitral insufficiency.",
+   "options": [
+    "Type IIIb = excessive motion during systole",
+    "Type I = isolated leaflet prolapse",
+    "Type II = annular dilation",
+    "Type IIIa = excessive motion during diastole",
+    "Type IIIb = ischemic mitral insufficiency"
+   ],
+   "correct": 4,
+   "statement": "**Type IIIb:** restricted in systole: **ischemic** mitral regurgitation."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "How do the leaflets move?",
+   "say": "{a}Type one: the leaflets move normally, but the annulus is wide, or a leaflet has a hole. {b}Type two: a leaflet moves too far. It prolapses, or flails. {c}Type three a: the leaflets are stiff, restricted both in systole and in diastole, as in rheumatic disease. {d}Type three b: after an infarction, the wall of the ventricle moves outward and pulls the chords down. The leaflets are restricted in systole, and cannot close. That is ischemic regurgitation.",
+   "svg": "<svg viewBox=\"40 30 920 880\" xmlns=\"http://www.w3.org/2000/svg\">\n  <defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><g transform=\"translate(180 0)\">\n  <path id=\"law\" class=\"wall\" d=\"M262 300 L262 164 C262 54 638 54 638 164 L638 300 Z\"/><path id=\"la\" class=\"cavity\" d=\"M300 300 L300 170 C300 96 600 96 600 170 L600 300 Z\"/>\n  <path id=\"lw\" class=\"muscle\" d=\"M250 300 C250 560 350 780 450 824 C550 780 650 560 650 300 Z\"/><path id=\"lc\" class=\"cavity\" d=\"M300 300 C300 520 380 720 450 762 C520 720 600 520 600 300 Z\"/>\n  <g id=\"pa\"><path class=\"muscle-dark\" d=\"M346 690 L360 596 L386 600 L392 706 Z\"/></g><g id=\"pp\"><path class=\"muscle-dark\" d=\"M554 690 L540 596 L514 600 L508 706 Z\"/></g>\n  <path id=\"ca\" class=\"chord\" d=\"M454 332 L372 600\"/><path id=\"cp\" class=\"chord\" d=\"M446 332 L528 600\"/>\n  <path id=\"ant\" class=\"leaflet\" d=\"M300 300 L454 332\"/><path id=\"post\" class=\"leaflet\" d=\"M600 300 L446 332\"/>\n<path id=\"scar\" d=\"M604 420 C640 520 600 680 520 770 C560 690 590 560 604 420 Z\" fill=\"#6C7186\"/>\n  </g><path id=\"jet\" d=\"M630 420 C632 330 628 240 630 130\" fill=\"none\" stroke=\"none\"/>\n  <text id=\"t1\" x=\"60\" y=\"200\" style=\"font-size:64px;font-weight:700;fill:#25282D\">I</text><text id=\"t2\" x=\"60\" y=\"200\" style=\"font-size:64px;font-weight:700;fill:#25282D\">II</text><text id=\"t3\" x=\"60\" y=\"200\" style=\"font-size:64px;font-weight:700;fill:#25282D\">IIIa</text><text id=\"t4\" x=\"60\" y=\"200\" style=\"font-size:64px;font-weight:700;fill:#25282D\">IIIb</text>\n  <g id=\"l-1\"><text class=\"s\" x=\"60\" y=\"260\" text-anchor=\"start\">normal motion:</text><text class=\"s\" x=\"60\" y=\"290\" text-anchor=\"start\">a wide annulus</text></g>\n  <g id=\"l-2\"><text class=\"s\" x=\"60\" y=\"260\" text-anchor=\"start\">excess motion:</text><text class=\"s\" x=\"60\" y=\"290\" text-anchor=\"start\">prolapse, flail</text></g>\n  <g id=\"l-3\"><text class=\"s\" x=\"60\" y=\"260\" text-anchor=\"start\">restricted, systole</text><text class=\"s\" x=\"60\" y=\"290\" text-anchor=\"start\">and diastole:</text><text class=\"s\" x=\"60\" y=\"320\" text-anchor=\"start\">rheumatic</text></g>\n  <g id=\"l-4\"><text class=\"bad\" x=\"60\" y=\"260\" text-anchor=\"start\">restricted in</text><text class=\"bad\" x=\"60\" y=\"292\" text-anchor=\"start\">systole only:</text><text class=\"bad\" x=\"60\" y=\"324\" text-anchor=\"start\">ischaemic</text></g>\n</svg>\n",
+   "hidden": [
+    "#scar",
+    "#t1",
+    "#t2",
+    "#t3",
+    "#t4",
+    "#l-1",
+    "#l-2",
+    "#l-3",
+    "#l-4"
+   ],
+   "steps": [
+    {
+     "cue": "a",
+     "do": "to",
+     "target": "#ant",
+     "dur": 0.8,
+     "ease": "power2.inOut",
+     "note": "Type I: normal leaflet motion; annular dilatation or perforation.",
+     "to": {
+      "attr": {
+       "d": "M300 300 L420 326"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#post",
+     "dur": 0.8,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M600 300 L480 326"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#ca",
+     "dur": 0.8,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M420 326 L372 600"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#cp",
+     "dur": 0.8,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M480 326 L528 600"
+      }
+     }
+    },
+    {
+     "do": "show",
+     "target": "#t1",
+     "pop": true
+    },
+    {
+     "do": "show",
+     "target": "#l-1",
+     "at": 0.2
+    },
+    {
+     "cue": "b",
+     "do": "to",
+     "target": "#ant",
+     "dur": 0.8,
+     "ease": "power2.inOut",
+     "note": "Type II: excessive motion; prolapse or flail.",
+     "to": {
+      "attr": {
+       "d": "M300 300 L454 332"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#post",
+     "dur": 0.8,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M600 300 L470 252"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#ca",
+     "dur": 0.8,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M454 332 L372 600"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#cp",
+     "dur": 0.8,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M470 252 L500 400"
+      }
+     }
+    },
+    {
+     "do": "hide",
+     "target": "#t1, #l-1",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#t2",
+     "at": 0.2,
+     "pop": true
+    },
+    {
+     "do": "show",
+     "target": "#l-2",
+     "at": 0.3
+    },
+    {
+     "cue": "c",
+     "do": "to",
+     "target": "#ant",
+     "dur": 0.8,
+     "ease": "power2.inOut",
+     "note": "Type IIIa: restricted in systole and diastole; rheumatic.",
+     "to": {
+      "attr": {
+       "d": "M300 300 L404 384"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#post",
+     "dur": 0.8,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M600 300 L512 372"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#ca",
+     "dur": 0.8,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M404 384 L372 600"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#cp",
+     "dur": 0.8,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M512 372 L528 600"
+      }
+     }
+    },
+    {
+     "do": "hide",
+     "target": "#t2, #l-2",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#t3",
+     "at": 0.2,
+     "pop": true
+    },
+    {
+     "do": "show",
+     "target": "#l-3",
+     "at": 0.3
+    },
+    {
+     "do": "to",
+     "target": "#ant, #post",
+     "at": 0.3,
+     "dur": 0.6,
+     "to": {
+      "strokeWidth": 16
+     }
+    },
+    {
+     "cue": "d",
+     "do": "hide",
+     "target": "#t3, #l-3",
+     "dur": 0.2
+    },
+    {
+     "do": "to",
+     "target": "#ant, #post",
+     "dur": 0.4,
+     "to": {
+      "strokeWidth": 9
+     }
+    },
+    {
+     "do": "to",
+     "target": "#lw",
+     "dur": 1.8,
+     "ease": "power2.inOut",
+     "note": "Type IIIb: restricted in systole; the tethered leaflets of ischaemic regurgitation.",
+     "at": 0.8,
+     "to": {
+      "attr": {
+       "d": "M176 300 C160 596 318 800 450 810 C582 800 740 596 724 300 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#lc",
+     "dur": 1.8,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M208 300 C196 566 330 766 450 774 C570 766 704 566 692 300 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#la",
+     "dur": 1.8,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M208 300 L250 170 C270 96 630 96 650 170 L692 300 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#law",
+     "dur": 1.8,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M170 300 L212 164 C240 54 660 54 688 164 L730 300 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#ant",
+     "dur": 1.8,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M208 300 L398 404"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#post",
+     "dur": 1.8,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M692 300 L502 404"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#ca",
+     "dur": 1.8,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M398 404 L302 620"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#cp",
+     "dur": 1.8,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M502 404 L598 620"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#pa",
+     "dur": 1.8,
+     "ease": "power2.inOut",
+     "to": {
+      "x": -70,
+      "y": 20
+     }
+    },
+    {
+     "do": "to",
+     "target": "#pp",
+     "dur": 1.8,
+     "ease": "power2.inOut",
+     "to": {
+      "x": 70,
+      "y": 20
+     }
+    },
+    {
+     "do": "show",
+     "target": "#t4",
+     "at": 0.4,
+     "pop": true
+    },
+    {
+     "do": "show",
+     "target": "#l-4",
+     "at": 0.6
+    },
+    {
+     "do": "flow",
+     "path": "#jet",
+     "at": 3.0,
+     "count": 6,
+     "dur": 1.2,
+     "color": "#C0392B",
+     "r": 9
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "say": "{a}One: normal motion. {b}Two: excess motion. {c}Three a: restricted, systole and diastole. {d}Three b: restricted in systole.",
+   "title": "The four types",
+   "head": [
+    "Type",
+    "Leaflet motion",
+    "Example"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "I",
+      "Normal",
+      "Annular dilatation"
+     ],
+     "cue": "a"
+    },
+    {
+     "cells": [
+      "II",
+      "Excessive",
+      "Prolapse, flail"
+     ],
+     "cue": "b"
+    },
+    {
+     "cells": [
+      "IIIa",
+      "Restricted, both phases",
+      "Rheumatic"
+     ],
+     "cue": "c"
+    },
+    {
+     "cells": [
+      "IIIb",
+      "Restricted in systole",
+      "Ischaemic"
+     ],
+     "cue": "d",
+     "hi": true
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}The classification is about leaflet motion, not about cause. {answer}Type three b is ischemic mitral insufficiency.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Normal · excessive · restricted"
+    }
+   ],
+   "answer": "E · **Type IIIb = ischemic MR**"
+  }
+ ],
+ "look": "plate"
+}

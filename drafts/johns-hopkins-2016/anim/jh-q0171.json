@@ -1,0 +1,277 @@
+{
+ "id": "jh-q0171",
+ "topic": "Mitral valve surgery",
+ "source": "Johns Hopkins · Q35.1",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Mitral valve replacement is indicated for which of these patients?",
+   "text": "**Mitral valve replacement** is indicated for:"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}C. {state}The woman with symptomatic mitral stenosis, thick leaflets and severely fibrosed, shortened chordae, not amenable to balloon valvuloplasty.",
+   "options": [
+    "65-year-old man, severe MR, posterior leaflet prolapse",
+    "25-year-old man, endocarditis, anterior leaflet vegetation over 1.5 cm",
+    "55-year-old woman, mitral stenosis, fibrosed short chordae, not amenable to balloon",
+    "70-year-old man, 3-vessel disease, NSTEMI, ischemic MR"
+   ],
+   "correct": 2,
+   "statement": "Stenosis that **cannot be ballooned or repaired:** replace the valve."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "A funnel that will not open",
+   "say": "{o}In diastole, a healthy mitral valve opens wide, and blood pours into the ventricle. {s}Rheumatic disease thickens the leaflets, and fibroses and shortens the chords. The valve becomes a stiff funnel with a small opening. {b}A balloon can split fused commissures. It cannot free a valve tied down by short, scarred chords. {r}With symptoms on minimal effort, that valve is replaced.",
+   "svg": "<svg viewBox=\"40 30 920 880\" xmlns=\"http://www.w3.org/2000/svg\">\n  <defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><g transform=\"translate(180 0)\">\n  <path id=\"law\" class=\"wall\" d=\"M262 300 L262 164 C262 54 638 54 638 164 L638 300 Z\"/><path id=\"la\" class=\"cavity\" d=\"M300 300 L300 170 C300 96 600 96 600 170 L600 300 Z\"/>\n  <path id=\"lw\" class=\"muscle\" d=\"M250 300 C250 560 350 780 450 824 C550 780 650 560 650 300 Z\"/><path id=\"lc\" class=\"cavity\" d=\"M300 300 C300 520 380 720 450 762 C520 720 600 520 600 300 Z\"/>\n  <g id=\"pa\"><path class=\"muscle-dark\" d=\"M346 690 L360 596 L386 600 L392 706 Z\"/></g><g id=\"pp\"><path class=\"muscle-dark\" d=\"M554 690 L540 596 L514 600 L508 706 Z\"/></g>\n  <path id=\"ca\" class=\"chord\" d=\"M454 332 L372 600\"/><path id=\"cp\" class=\"chord\" d=\"M446 332 L528 600\"/>\n  <path id=\"ant\" class=\"leaflet\" d=\"M300 300 L454 332\"/><path id=\"post\" class=\"leaflet\" d=\"M600 300 L446 332\"/>\n\n  \n  <g id=\"bal\"><ellipse cx=\"450\" cy=\"470\" rx=\"46\" ry=\"84\" fill=\"#7FB4E6\" fill-opacity=\".75\" stroke=\"#2D6CB0\" stroke-width=\"5\"/><path d=\"M450 386 L450 120\" stroke=\"#2D6CB0\" stroke-width=\"5\"/></g>\n  <g id=\"pro\"><rect x=\"290\" y=\"286\" width=\"64\" height=\"30\" rx=\"12\" fill=\"#DADFE6\" stroke=\"#4E545B\" stroke-width=\"4\"/><rect x=\"546\" y=\"286\" width=\"64\" height=\"30\" rx=\"12\" fill=\"#DADFE6\" stroke=\"#4E545B\" stroke-width=\"4\"/>\n    <path d=\"M372 312 L398 400 M528 312 L502 400\" stroke=\"#2C2F34\" stroke-width=\"13\" stroke-linecap=\"round\"/></g></g><path id=\"in\" d=\"M630 110 C630 250 630 420 630 720\" fill=\"none\" stroke=\"none\"/>\n  <g id=\"l-o\"><text class=\"good\" x=\"60\" y=\"200\" text-anchor=\"start\">Diastole:</text><text class=\"good\" x=\"60\" y=\"236\" text-anchor=\"start\">the valve</text><text class=\"good\" x=\"60\" y=\"272\" text-anchor=\"start\">opens wide</text></g>\n  <g id=\"l-s\"><text class=\"bad\" x=\"60\" y=\"200\" text-anchor=\"start\">Rheumatic stenosis:</text><text class=\"bad\" x=\"60\" y=\"236\" text-anchor=\"start\">thick leaflets,</text><text class=\"bad\" x=\"60\" y=\"272\" text-anchor=\"start\">short fibrosed</text><text class=\"bad\" x=\"60\" y=\"308\" text-anchor=\"start\">chords</text></g>\n  <g id=\"l-b\"><text class=\"hl\" x=\"60\" y=\"560\" text-anchor=\"start\">a balloon</text><text class=\"hl\" x=\"60\" y=\"596\" text-anchor=\"start\">cannot open it</text></g>\n  <g id=\"l-r\"><text class=\"good\" x=\"60\" y=\"200\" text-anchor=\"start\">The valve</text><text class=\"good\" x=\"60\" y=\"236\" text-anchor=\"start\">is replaced</text></g>\n</svg>\n",
+   "hidden": [
+    "#bal",
+    "#pro",
+    "#l-o",
+    "#l-s",
+    "#l-b",
+    "#l-r"
+   ],
+   "steps": [
+    {
+     "cue": "o",
+     "do": "to",
+     "target": "#ant",
+     "dur": 1.0,
+     "ease": "power2.inOut",
+     "note": "Normal diastole: a wide opening.",
+     "to": {
+      "attr": {
+       "d": "M300 300 L356 430"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#post",
+     "dur": 1.0,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M600 300 L544 430"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#ca",
+     "dur": 1.0,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M356 430 L372 600"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#cp",
+     "dur": 1.0,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M544 430 L528 600"
+      }
+     }
+    },
+    {
+     "do": "flow",
+     "path": "#in",
+     "at": 0.4,
+     "until": "s",
+     "count": 7,
+     "dur": 1.2,
+     "color": "#C0392B",
+     "r": 9
+    },
+    {
+     "do": "show",
+     "target": "#l-o",
+     "at": 0.2
+    },
+    {
+     "cue": "s",
+     "do": "to",
+     "target": "#ant",
+     "dur": 1.4,
+     "ease": "power2.inOut",
+     "note": "Mitral stenosis: thick leaflets, fibrosed and shortened chordae.",
+     "to": {
+      "attr": {
+       "d": "M300 300 L420 480"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#post",
+     "dur": 1.4,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M600 300 L480 480"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#ca",
+     "dur": 1.4,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M420 480 L372 600"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#cp",
+     "dur": 1.4,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M480 480 L528 600"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#ant, #post",
+     "dur": 1.4,
+     "to": {
+      "strokeWidth": 18
+     }
+    },
+    {
+     "do": "to",
+     "target": "#ca, #cp",
+     "dur": 1.4,
+     "to": {
+      "strokeWidth": 9
+     }
+    },
+    {
+     "do": "hide",
+     "target": "#l-o",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#l-s",
+     "at": 0.4
+    },
+    {
+     "do": "flow",
+     "path": "#in",
+     "at": 1.6,
+     "until": "b",
+     "count": 2,
+     "dur": 2.4,
+     "color": "#C0392B",
+     "r": 7
+    },
+    {
+     "cue": "b",
+     "do": "show",
+     "target": "#bal",
+     "dur": 0.5,
+     "note": "Not amenable to percutaneous balloon valvuloplasty."
+    },
+    {
+     "do": "to",
+     "target": "#bal ellipse",
+     "at": 0.6,
+     "dur": 0.5,
+     "yoyo": true,
+     "repeat": 3,
+     "to": {
+      "attr": {
+       "rx": 58
+      }
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-b",
+     "at": 0.4
+    },
+    {
+     "cue": "r",
+     "do": "hide",
+     "target": "#bal, #l-b, #l-s",
+     "dur": 0.3,
+     "note": "Symptomatic, and neither ballooned nor repaired: valve replacement."
+    },
+    {
+     "do": "hide",
+     "target": "#ant, #post, #ca, #cp",
+     "dur": 0.5
+    },
+    {
+     "do": "show",
+     "target": "#pro",
+     "at": 0.6,
+     "pop": true
+    },
+    {
+     "do": "show",
+     "target": "#l-r",
+     "at": 0.6
+    },
+    {
+     "do": "flow",
+     "path": "#in",
+     "at": 1.4,
+     "count": 7,
+     "dur": 1.2,
+     "color": "#C0392B",
+     "r": 9
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "Why not the others? {a}A prolapsing posterior leaflet is repaired. {b}With a large vegetation, surgery is indicated, but repair is tried first. {d}Ischemic regurgitation: bypass, often with an annuloplasty.",
+   "items": [
+    {
+     "cue": "a",
+     "option": "A · posterior prolapse",
+     "why": "**repair,** not replacement"
+    },
+    {
+     "cue": "b",
+     "option": "B · large vegetation",
+     "why": "surgery, with repair tried first"
+    },
+    {
+     "cue": "d",
+     "option": "D · ischemic MR",
+     "why": "bypass, often with an **annuloplasty**"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Replace the mitral valve when it can be neither ballooned nor repaired. {answer}The woman with stenosis and severely fibrosed, shortened chordae.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "No balloon, no repair: **replace**"
+    }
+   ],
+   "answer": "C · **Stenosis unfit for balloon valvuloplasty**"
+  }
+ ],
+ "look": "plate"
+}

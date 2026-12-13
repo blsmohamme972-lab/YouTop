@@ -1,0 +1,186 @@
+{
+ "id": "jh-q0162",
+ "topic": "Aortic root surgery",
+ "source": "Johns Hopkins · Q33.2",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which is correct concerning valve-sparing root replacement with the David one technique?",
+   "text": "Which is correct for valve-sparing root replacement, **David I?**"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}D. {state}It utilizes a straight tube graft.",
+   "options": [
+    "Recreates the sinuses of Valsalva",
+    "Precedes the Yacoub technique",
+    "Stabilizes the root with sutures distal to the annulus",
+    "Utilizes a straight tube graft",
+    "More aortic insufficiency than the remodeling technique"
+   ],
+   "correct": 3,
+   "statement": "David I: the valve is reimplanted in a **straight tube graft.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "The valve inside a tube",
+   "say": "{a}The root has become an aneurysm, but the cusps themselves are healthy. {k}So the dilated sinuses are cut away, and the patient's own valve is kept. {t}In the original David operation, the valve is reimplanted inside a straight tube of Dacron. {n}Straight means no sinuses of Valsalva. Later versions added them. {s}The tube is anchored by sutures placed below the annulus, which holds the annulus against later dilatation.",
+   "svg": "<svg viewBox=\"60 80 800 860\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><g id=\"roots\"><path class=\"muscle\" d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\"/><path d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" fill=\"url(#hatch)\" stroke=\"none\" opacity=\".55\"/><mask id=\"s3k1\"><path d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" fill=\"#fff\"/><path d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" fill=\"#000\" transform=\"translate(-9 -11)\"/></mask><path class=\"shade\" d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" mask=\"url(#s3k1)\"/></g><path id=\"rooto\" d=\"M376 634 L524 634 L548 890 L378 890 Z\" fill=\"#F7DAD3\"/><g id=\"rootm\"><path d=\"M528 640 C534 720 542 800 550 880\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"16\" stroke-linecap=\"round\"/><path d=\"M528 640 C534 720 542 800 550 880\" fill=\"none\" stroke=\"#F1E6CB\" stroke-width=\"10\" stroke-linecap=\"round\"/></g><g id=\"rootlc\"><path d=\"M572 510 C628 500 668 530 698 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"20\"/><path class=\"body\" d=\"M572 510 C628 500 668 530 698 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"16\"/><path d=\"M572 510 C628 500 668 530 698 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"4.8\" transform=\"translate(-2.2 -2.6)\"/></g><g id=\"rootrc\"><path d=\"M328 510 C272 500 232 530 202 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"20\"/><path class=\"body\" d=\"M328 510 C272 500 232 530 202 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"16\"/><path d=\"M328 510 C272 500 232 530 202 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"4.8\" transform=\"translate(-2.2 -2.6)\"/></g><g id=\"root\"><path d=\"M372 640 C342 610 322 570 322 520 C322 470 360 440 366 410 L366 120 L534 120 L534 410 C540 440 578 470 578 520 C578 570 558 610 528 640 Z\" fill=\"#F7DAD3\" stroke=\"#8C2B21\" stroke-width=\"26\" stroke-linejoin=\"round\"/><path d=\"M372 640 C342 610 322 570 322 520 C322 470 360 440 366 410 L366 120 L534 120 L534 410 C540 440 578 470 578 520 C578 570 558 610 528 640 Z\" fill=\"#F7DAD3\" stroke=\"#D9584A\" stroke-width=\"19\" stroke-linejoin=\"round\"/><path d=\"M372 640 C342 610 322 570 322 520 C322 470 360 440 366 410 L366 120 L534 120 L534 410 C540 440 578 470 578 520 C578 570 558 610 528 640 Z\" fill=\"#F7DAD3\" stroke=\"#F08A7B\" stroke-width=\"5.3\" stroke-linejoin=\"round\" transform=\"translate(-3.0 -1.9)\"/></g><rect class=\"cap\" x=\"326\" y=\"98\" width=\"248\" height=\"24\" fill=\"#F3F0EA\"/><path d=\"M386 641 L514 641\" stroke=\"#F7DAD3\" stroke-width=\"30\"/><g id=\"rootL\"><path d=\"M372 640 C380 564 420 540 446 580\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"15\" stroke-linecap=\"round\"/><path d=\"M372 640 C380 564 420 540 446 580\" fill=\"none\" stroke=\"#F1E6CB\" stroke-width=\"9\" stroke-linecap=\"round\"/></g><g id=\"rootR\"><path d=\"M528 640 C520 564 480 540 454 580\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"15\" stroke-linecap=\"round\"/><path d=\"M528 640 C520 564 480 540 454 580\" fill=\"none\" stroke=\"#F1E6CB\" stroke-width=\"9\" stroke-linecap=\"round\"/></g>\n  <g id=\"graft\"><rect x=\"350\" y=\"130\" width=\"22\" height=\"528\" rx=\"4\" fill=\"#F2EFE9\" stroke=\"#8F8A80\" stroke-width=\"3\"/><rect x=\"528\" y=\"130\" width=\"22\" height=\"528\" rx=\"4\" fill=\"#F2EFE9\" stroke=\"#8F8A80\" stroke-width=\"3\"/><path d=\"M352 150 l18 0\" stroke=\"#8F8A80\" stroke-width=\"3\"/><path d=\"M352 172 l18 0\" stroke=\"#8F8A80\" stroke-width=\"3\"/><path d=\"M352 194 l18 0\" stroke=\"#8F8A80\" stroke-width=\"3\"/><path d=\"M352 216 l18 0\" stroke=\"#8F8A80\" stroke-width=\"3\"/><path d=\"M352 238 l18 0\" stroke=\"#8F8A80\" stroke-width=\"3\"/><path d=\"M352 260 l18 0\" stroke=\"#8F8A80\" stroke-width=\"3\"/><path d=\"M352 282 l18 0\" stroke=\"#8F8A80\" stroke-width=\"3\"/><path d=\"M352 304 l18 0\" stroke=\"#8F8A80\" stroke-width=\"3\"/><path d=\"M352 326 l18 0\" stroke=\"#8F8A80\" stroke-width=\"3\"/><path d=\"M352 348 l18 0\" stroke=\"#8F8A80\" stroke-width=\"3\"/><path d=\"M352 370 l18 0\" stroke=\"#8F8A80\" stroke-width=\"3\"/><path d=\"M352 392 l18 0\" stroke=\"#8F8A80\" stroke-width=\"3\"/><path d=\"M352 414 l18 0\" stroke=\"#8F8A80\" stroke-width=\"3\"/><path d=\"M352 436 l18 0\" stroke=\"#8F8A80\" stroke-width=\"3\"/><path d=\"M352 458 l18 0\" stroke=\"#8F8A80\" stroke-width=\"3\"/><path d=\"M352 480 l18 0\" stroke=\"#8F8A80\" stroke-width=\"3\"/><path d=\"M352 502 l18 0\" stroke=\"#8F8A80\" stroke-width=\"3\"/><path d=\"M352 524 l18 0\" stroke=\"#8F8A80\" stroke-width=\"3\"/><path d=\"M352 546 l18 0\" stroke=\"#8F8A80\" stroke-width=\"3\"/><path d=\"M352 568 l18 0\" stroke=\"#8F8A80\" stroke-width=\"3\"/><path d=\"M352 590 l18 0\" stroke=\"#8F8A80\" stroke-width=\"3\"/><path d=\"M352 612 l18 0\" stroke=\"#8F8A80\" stroke-width=\"3\"/><path d=\"M352 634 l18 0\" stroke=\"#8F8A80\" stroke-width=\"3\"/><path d=\"M530 150 l18 0\" stroke=\"#8F8A80\" stroke-width=\"3\"/><path d=\"M530 172 l18 0\" stroke=\"#8F8A80\" stroke-width=\"3\"/><path d=\"M530 194 l18 0\" stroke=\"#8F8A80\" stroke-width=\"3\"/><path d=\"M530 216 l18 0\" stroke=\"#8F8A80\" stroke-width=\"3\"/><path d=\"M530 238 l18 0\" stroke=\"#8F8A80\" stroke-width=\"3\"/><path d=\"M530 260 l18 0\" stroke=\"#8F8A80\" stroke-width=\"3\"/><path d=\"M530 282 l18 0\" stroke=\"#8F8A80\" stroke-width=\"3\"/><path d=\"M530 304 l18 0\" stroke=\"#8F8A80\" stroke-width=\"3\"/><path d=\"M530 326 l18 0\" stroke=\"#8F8A80\" stroke-width=\"3\"/><path d=\"M530 348 l18 0\" stroke=\"#8F8A80\" stroke-width=\"3\"/><path d=\"M530 370 l18 0\" stroke=\"#8F8A80\" stroke-width=\"3\"/><path d=\"M530 392 l18 0\" stroke=\"#8F8A80\" stroke-width=\"3\"/><path d=\"M530 414 l18 0\" stroke=\"#8F8A80\" stroke-width=\"3\"/><path d=\"M530 436 l18 0\" stroke=\"#8F8A80\" stroke-width=\"3\"/><path d=\"M530 458 l18 0\" stroke=\"#8F8A80\" stroke-width=\"3\"/><path d=\"M530 480 l18 0\" stroke=\"#8F8A80\" stroke-width=\"3\"/><path d=\"M530 502 l18 0\" stroke=\"#8F8A80\" stroke-width=\"3\"/><path d=\"M530 524 l18 0\" stroke=\"#8F8A80\" stroke-width=\"3\"/><path d=\"M530 546 l18 0\" stroke=\"#8F8A80\" stroke-width=\"3\"/><path d=\"M530 568 l18 0\" stroke=\"#8F8A80\" stroke-width=\"3\"/><path d=\"M530 590 l18 0\" stroke=\"#8F8A80\" stroke-width=\"3\"/><path d=\"M530 612 l18 0\" stroke=\"#8F8A80\" stroke-width=\"3\"/><path d=\"M530 634 l18 0\" stroke=\"#8F8A80\" stroke-width=\"3\"/></g>\n  <path id=\"sut\" d=\"M346 676 L554 676\" fill=\"none\" stroke=\"#25282D\" stroke-width=\"3\" stroke-dasharray=\"3 8\"/>\n  <g id=\"l-a\"><text class=\"bad\" x=\"80\" y=\"200\" text-anchor=\"start\">Aneurysm of</text><text class=\"bad\" x=\"80\" y=\"236\" text-anchor=\"start\">the root</text></g>\n  <g id=\"l-k\"><text class=\"hl\" x=\"80\" y=\"200\" text-anchor=\"start\">Sinuses removed,</text><text class=\"hl\" x=\"80\" y=\"236\" text-anchor=\"start\">the valve is kept</text></g>\n  <g id=\"l-t\"><text class=\"good\" x=\"80\" y=\"200\" text-anchor=\"start\">David I:</text><text class=\"good\" x=\"80\" y=\"236\" text-anchor=\"start\">a straight</text><text class=\"good\" x=\"80\" y=\"272\" text-anchor=\"start\">tube graft</text></g>\n  <g id=\"l-n\"><path class=\"lead\" d=\"M606 500 L552 520\"/><circle class=\"dot\" cx=\"552\" cy=\"520\" r=\"6\"/><text class=\"s\" x=\"610\" y=\"500\" text-anchor=\"start\">no sinuses</text><text class=\"s\" x=\"610\" y=\"530\" text-anchor=\"start\">of Valsalva</text></g>\n  <g id=\"l-s\"><path class=\"lead\" d=\"M596 730 L554 676\"/><circle class=\"dot\" cx=\"554\" cy=\"676\" r=\"6\"/><text class=\"hl\" x=\"600\" y=\"740\" text-anchor=\"start\">sutures below</text><text class=\"hl\" x=\"600\" y=\"776\" text-anchor=\"start\">the annulus</text></g>\n</svg>\n",
+   "hidden": [
+    "#graft",
+    "#l-a",
+    "#l-k",
+    "#l-t",
+    "#l-n",
+    "#l-s"
+   ],
+   "steps": [
+    {
+     "cue": "a",
+     "do": "to",
+     "target": "#root path",
+     "dur": 1.6,
+     "ease": "power1.inOut",
+     "note": "A root aneurysm with normal cusps.",
+     "to": {
+      "attr": {
+       "d": "M372 640 C342 610 274 570 274 520 C274 470 344 440 350 410 L350 120 L550 120 L550 410 C556 440 626 470 626 520 C626 570 558 610 528 640 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#rootlc",
+     "dur": 1.6,
+     "to": {
+      "x": 46
+     }
+    },
+    {
+     "do": "to",
+     "target": "#rootrc",
+     "dur": 1.6,
+     "to": {
+      "x": -46
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-a",
+     "at": 0.3
+    },
+    {
+     "cue": "k",
+     "do": "to",
+     "target": "#root path",
+     "dur": 1.6,
+     "ease": "power2.inOut",
+     "note": "Valve-sparing: the sinuses are excised, the valve stays.",
+     "to": {
+      "attr": {
+       "d": "M372 640 C342 610 358 570 358 520 C358 470 352 440 358 410 L358 120 L542 120 L542 410 C548 440 542 470 542 520 C542 570 558 610 528 640 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#rootlc",
+     "dur": 1.6,
+     "to": {
+      "x": -30
+     }
+    },
+    {
+     "do": "to",
+     "target": "#rootrc",
+     "dur": 1.6,
+     "to": {
+      "x": 30
+     }
+    },
+    {
+     "do": "hide",
+     "target": "#l-a",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#l-k",
+     "at": 0.4
+    },
+    {
+     "cue": "t",
+     "do": "show",
+     "target": "#graft",
+     "dur": 0.8,
+     "note": "David I, reimplantation: the valve inside a straight tube graft."
+    },
+    {
+     "do": "hide",
+     "target": "#l-k",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#l-t",
+     "at": 0.4
+    },
+    {
+     "cue": "n",
+     "do": "show",
+     "target": "#l-n",
+     "note": "A straight graft does not recreate the sinuses of Valsalva."
+    },
+    {
+     "cue": "s",
+     "do": "draw",
+     "target": "#sut",
+     "dur": 1.0,
+     "note": "Sutures below the annulus stabilise it."
+    },
+    {
+     "do": "show",
+     "target": "#l-s",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "Why not the others? {b}Yacoub's remodelling operation came first. {c}The sutures lie below the annulus, not distal to it. {e}And reimplantation does not leak more than remodelling.",
+   "items": [
+    {
+     "cue": "b",
+     "option": "B · precedes Yacoub",
+     "why": "Yacoub's remodelling came **first**"
+    },
+    {
+     "cue": "c",
+     "option": "C · sutures distal to the annulus",
+     "why": "they are **below** it"
+    },
+    {
+     "cue": "e",
+     "option": "E · more insufficiency",
+     "why": "not more than remodelling"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Reimplantation puts the patient's valve inside a graft. {answer}The David one technique uses a straight tube graft.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Reimplantation: valve **inside** the graft"
+    }
+   ],
+   "answer": "D · **A straight tube graft**"
+  }
+ ],
+ "look": "plate"
+}

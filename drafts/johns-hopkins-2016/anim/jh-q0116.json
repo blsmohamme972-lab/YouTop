@@ -1,0 +1,204 @@
+{
+ "id": "jh-q0116",
+ "topic": "History of bypass",
+ "source": "Johns Hopkins · Q24.1",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which surgeon pioneered cross-circulation?",
+   "text": "Who pioneered **cross-circulation?**"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}C. {state}Walton Lillehei pioneered controlled cross-circulation.",
+   "options": [
+    "Gibbon",
+    "Bigelow",
+    "Lillehei",
+    "Kirklin",
+    "Mayo"
+   ],
+   "correct": 2,
+   "statement": "**Lillehei** pioneered controlled cross-circulation."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Two circulations, joined",
+   "say": "{c}In 1954 there was no reliable heart-lung machine for a child whose heart had to be opened. {p}Lillehei's answer was a second person, usually a parent. {a}A pump carried the parent's oxygenated blood to the child, {v}and returned the child's venous blood to the parent. The parent's heart and lungs worked for both.",
+   "svg": "<svg viewBox=\"0 60 1000 860\" xmlns=\"http://www.w3.org/2000/svg\">\n  <defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><ellipse cx=\"240\" cy=\"806\" rx=\"120\" ry=\"16\" fill=\"#25282D\" opacity=\".16\" filter=\"url(#soft)\"/><ellipse cx=\"760\" cy=\"806\" rx=\"180\" ry=\"18\" fill=\"#25282D\" opacity=\".16\" filter=\"url(#soft)\"/>\n  <g id=\"adult\"><g transform=\"translate(760 800) scale(2.524)\"><path d=\"M-13 -92 L-17 -8 M13 -92 L19 -8\" stroke=\"#2A2F3A\" stroke-width=\"26\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-13 -92 L-17 -8 M13 -92 L19 -8\" stroke=\"#4A5266\" stroke-width=\"20\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-32 -4 L-10 -4 M12 -4 L36 -4\" stroke=\"#25282D\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M-34 -148 L-44 -92 M34 -148 L46 -96\" stroke=\"#3F4D94\" stroke-width=\"20\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-34 -148 L-44 -92 M34 -148 L46 -96\" stroke=\"#7F92D6\" stroke-width=\"14\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-32 -152 C-32 -170 32 -170 32 -152 L27 -84 C27 -74 -27 -74 -27 -84 Z\" fill=\"#7F92D6\" stroke=\"#3F4D94\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><path d=\"M-20 -156 C-22 -130 -20 -104 -16 -86\" fill=\"none\" stroke=\"#AEBBEC\" stroke-width=\"8\" stroke-linecap=\"round\" opacity=\".8\"/><circle cx=\"0\" cy=\"-186\" r=\"23\" fill=\"#EBC9A8\" stroke=\"#A8805A\" stroke-width=\"3.5\"/><circle cx=\"-7\" cy=\"-193\" r=\"7\" fill=\"#fff\" opacity=\".4\"/></g></g><g id=\"child\"><g transform=\"translate(240 800) scale(1.553)\"><path d=\"M-13 -92 L-17 -8 M13 -92 L19 -8\" stroke=\"#2A2F3A\" stroke-width=\"26\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-13 -92 L-17 -8 M13 -92 L19 -8\" stroke=\"#4A5266\" stroke-width=\"20\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-32 -4 L-10 -4 M12 -4 L36 -4\" stroke=\"#25282D\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M-34 -148 L-44 -92 M34 -148 L46 -96\" stroke=\"#9A7420\" stroke-width=\"20\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-34 -148 L-44 -92 M34 -148 L46 -96\" stroke=\"#E6B94F\" stroke-width=\"14\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-32 -152 C-32 -170 32 -170 32 -152 L27 -84 C27 -74 -27 -74 -27 -84 Z\" fill=\"#E6B94F\" stroke=\"#9A7420\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><path d=\"M-20 -156 C-22 -130 -20 -104 -16 -86\" fill=\"none\" stroke=\"#F6DC93\" stroke-width=\"8\" stroke-linecap=\"round\" opacity=\".8\"/><circle cx=\"0\" cy=\"-186\" r=\"23\" fill=\"#EBC9A8\" stroke=\"#A8805A\" stroke-width=\"3.5\"/><circle cx=\"-7\" cy=\"-193\" r=\"7\" fill=\"#fff\" opacity=\".4\"/></g></g>\n  <g id=\"hc\"><path transform=\"translate(240 592) scale(0.9)\" d=\"M0 -8 C-18 -36 -56 -8 0 38 C56 -8 18 -36 0 -8 Z\" fill=\"#D63C20\" stroke=\"#8C2B21\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/></g><g id=\"ha\"><path transform=\"translate(760 440) scale(1.5)\" d=\"M0 -8 C-18 -36 -56 -8 0 38 C56 -8 18 -36 0 -8 Z\" fill=\"#D63C20\" stroke=\"#8C2B21\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/></g>\n  <g id=\"ta\"><g><path d=\"M742 592 C700 720 590 748 500 716 C410 684 320 640 252 604\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"22\"/><mask id=\"s3k1\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M742 592 C700 720 590 748 500 716 C410 684 320 640 252 604\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"16\"/></mask><g mask=\"url(#s3k1)\"><path class=\"dk\" d=\"M742 592 C700 720 590 748 500 716 C410 684 320 640 252 604\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"16\"/><path class=\"body\" d=\"M742 592 C700 720 590 748 500 716 C410 684 320 640 252 604\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"12.8\" transform=\"translate(-1.1 -1.3)\"/><path class=\"hi\" d=\"M742 592 C700 720 590 748 500 716 C410 684 320 640 252 604\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"4.8\" transform=\"translate(-2.4 -2.7)\" opacity=\".85\"/></g></g></g><g id=\"tv\"><g><path d=\"M232 584 C300 420 560 396 690 500 C726 530 756 560 776 590\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#3F4D94\" stroke-width=\"22\"/><mask id=\"s3k2\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M232 584 C300 420 560 396 690 500 C726 530 756 560 776 590\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"16\"/></mask><g mask=\"url(#s3k2)\"><path class=\"dk\" d=\"M232 584 C300 420 560 396 690 500 C726 530 756 560 776 590\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#5B6EBA\" stroke-width=\"16\"/><path class=\"body\" d=\"M232 584 C300 420 560 396 690 500 C726 530 756 560 776 590\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#7F92D6\" stroke-width=\"12.8\" transform=\"translate(-1.1 -1.3)\"/><path class=\"hi\" d=\"M232 584 C300 420 560 396 690 500 C726 530 756 560 776 590\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#AEBBEC\" stroke-width=\"4.8\" transform=\"translate(-2.4 -2.7)\" opacity=\".85\"/></g></g></g>\n  <g id=\"pump\"><circle cx=\"500\" cy=\"716\" r=\"40\" fill=\"#CBD0D5\" stroke=\"#767D86\" stroke-width=\"4\"/><path d=\"M500 684 L500 748 M468 716 L532 716\" stroke=\"#4E545B\" stroke-width=\"6\" stroke-linecap=\"round\"/></g>\n  <path id=\"fa\" d=\"M742 592 C700 720 590 748 500 716 C410 684 320 640 252 604\" fill=\"none\" stroke=\"none\"/><path id=\"fv\" d=\"M232 584 C300 420 560 396 690 500 C726 530 756 560 776 590\" fill=\"none\" stroke=\"none\"/>\n  <g id=\"l-c\"><text x=\"60\" y=\"380\" text-anchor=\"start\">The child:</text><text x=\"60\" y=\"416\" text-anchor=\"start\">heart opened</text></g>\n  <g id=\"l-p\"><text class=\"hl\" x=\"560\" y=\"180\" text-anchor=\"start\">A parent: the living</text><text class=\"hl\" x=\"560\" y=\"216\" text-anchor=\"start\">heart-lung machine</text></g>\n  <g id=\"l-a\"><text class=\"bad s\" x=\"380\" y=\"800\" text-anchor=\"start\">oxygenated blood</text><text class=\"bad s\" x=\"380\" y=\"830\" text-anchor=\"start\">to the child</text></g>\n  <g id=\"l-v\"><text class=\"sky s\" x=\"330\" y=\"330\" text-anchor=\"start\">venous blood</text><text class=\"sky s\" x=\"330\" y=\"360\" text-anchor=\"start\">back to the parent</text></g>\n</svg>\n",
+   "hidden": [
+    "#pump",
+    "#l-c",
+    "#l-p",
+    "#l-a",
+    "#l-v"
+   ],
+   "steps": [
+    {
+     "cue": "c",
+     "do": "pulse",
+     "target": "#child",
+     "note": "1954: a child with a defect inside the heart."
+    },
+    {
+     "do": "show",
+     "target": "#l-c",
+     "at": 0.2
+    },
+    {
+     "cue": "p",
+     "do": "pulse",
+     "target": "#adult",
+     "note": "The donor: usually a parent with a compatible blood group."
+    },
+    {
+     "do": "show",
+     "target": "#l-p",
+     "at": 0.2
+    },
+    {
+     "cue": "a",
+     "do": "draw",
+     "target": "#ta path",
+     "dur": 1.2,
+     "note": "Arterial blood from the parent perfuses the child."
+    },
+    {
+     "do": "show",
+     "target": "#pump",
+     "at": 0.5,
+     "pop": true
+    },
+    {
+     "do": "flow",
+     "path": "#fa",
+     "at": 1.0,
+     "count": 6,
+     "dur": 2.6,
+     "color": "#E8472A",
+     "r": 8
+    },
+    {
+     "do": "show",
+     "target": "#l-a",
+     "at": 0.8
+    },
+    {
+     "cue": "v",
+     "do": "draw",
+     "target": "#tv path",
+     "dur": 1.2,
+     "note": "The child's venous blood returns to the parent to be oxygenated."
+    },
+    {
+     "do": "flow",
+     "path": "#fv",
+     "at": 1.0,
+     "count": 6,
+     "dur": 2.6,
+     "color": "#5B6EBA",
+     "r": 8
+    },
+    {
+     "do": "show",
+     "target": "#l-v",
+     "at": 0.8
+    },
+    {
+     "do": "pulse",
+     "target": "#ha",
+     "at": 1.6,
+     "times": 3
+    }
+   ]
+  },
+  {
+   "type": "figure",
+   "say": "This is the original method. {pt}The patient, with the heart open. {dn}The donor, cannulated in the groin. {pm}And between them a pump, that kept the exchange of blood exactly equal.",
+   "title": "Controlled cross-circulation",
+   "image": "lib:images/cohn-adult-cardiac-5e/fig-1.4.jpg",
+   "cite": "Cardiac Surgery in the Adult, Fig. 1.4",
+   "marks": [
+    {
+     "cue": "pt",
+     "kind": "pointer",
+     "x": 0.17,
+     "y": 0.33,
+     "label": "The patient"
+    },
+    {
+     "cue": "dn",
+     "kind": "pointer",
+     "x": 0.74,
+     "y": 0.33,
+     "label": "The donor"
+    },
+    {
+     "cue": "pm",
+     "kind": "ring",
+     "x": 0.36,
+     "y": 0.15,
+     "r": 0.09,
+     "label": "Pump: equal exchange",
+     "tone": "hl"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "say": "{b}Bigelow pioneered hypothermia. {g}Gibbon did the first successful operation with a heart-lung machine, in 1953. {l}Lillehei: cross-circulation, 1954. {k}Kirklin developed the pump oxygenator at the Mayo Clinic.",
+   "title": "The pioneers",
+   "head": [
+    "Surgeon",
+    "Known for"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "Bigelow",
+      "Hypothermia"
+     ],
+     "cue": "b"
+    },
+    {
+     "cells": [
+      "Gibbon",
+      "Heart-lung machine, 1953"
+     ],
+     "cue": "g"
+    },
+    {
+     "cells": [
+      "**Lillehei**",
+      "Cross-circulation, 1954"
+     ],
+     "cue": "l",
+     "hi": true
+    },
+    {
+     "cells": [
+      "Kirklin",
+      "Pump oxygenator, Mayo Clinic"
+     ],
+     "cue": "k"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Before the oxygenator was reliable, a parent's circulation supported the child. {answer}Lillehei pioneered cross-circulation.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "A **parent** as the heart-lung machine, 1954"
+    }
+   ],
+   "answer": "C · **Lillehei**"
+  }
+ ],
+ "look": "plate"
+}

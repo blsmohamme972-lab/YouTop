@@ -1,0 +1,207 @@
+{
+ "id": "jh-q0128",
+ "topic": "Respiratory failure after surgery",
+ "source": "Johns Hopkins · Q26.3",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. The likelihood of requiring tracheostomy for ventilator dependent respiratory failure is greatest in which patient?",
+   "text": "In which patient is **tracheostomy** for ventilator dependent respiratory failure **most likely?**"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}D. {state}The 80 year old, 100 pack-year smoker after a redo operation with a long bypass time and a balloon pump.",
+   "options": [
+    "30-year-old Marfan patient after emergency root replacement for dissection",
+    "70-year-old on home oxygen, no CO2 retention, after semi-urgent 4-vessel CABG",
+    "70-year-old 40 pack-year smoker reintubated for respiratory acidosis after AVR",
+    "80-year-old, 100 pack-years, redo CABG and mitral re-replacement, bypass 270 min, IABP",
+    "72-year-old, tracheostomy in youth for Guillain-Barre, now after 3-vessel CABG"
+   ],
+   "correct": 3,
+   "statement": "**Age, smoking, redo, long bypass, balloon pump:** all in one patient."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Risks that add up",
+   "say": "Each risk factor pushes the lungs further towards prolonged ventilation. {a}Advanced age. {b}A heavy smoking history. {c}A reoperation. {d}A long time on cardiopulmonary bypass. {e}And a balloon pump, needed to come off bypass. {t}This patient carries all five together, so he is the one most likely to end with a tracheostomy.",
+   "svg": "<svg viewBox=\"-60 60 1060 880\" xmlns=\"http://www.w3.org/2000/svg\">\n  <defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><ellipse cx=\"500\" cy=\"800\" rx=\"300\" ry=\"26\" fill=\"#25282D\" opacity=\".16\" filter=\"url(#soft)\"/><g id=\"rl\"><defs><radialGradient id=\"s3k1\" cx=\"0.35\" cy=\"0.25\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#F6DAD3\"/><stop offset=\".5\" stop-color=\"#E9BDB4\"/><stop offset=\"1\" stop-color=\"#D29C92\"/></radialGradient></defs><path class=\"body\" d=\"M452 330 C360 290 262 380 246 560 C238 690 300 780 430 756 C460 720 462 440 452 330 Z\" fill=\"url(#s3k1)\" stroke=\"#A8726A\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/></g><g id=\"ll\"><defs><radialGradient id=\"s3k2\" cx=\"0.35\" cy=\"0.25\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#F6DAD3\"/><stop offset=\".5\" stop-color=\"#E9BDB4\"/><stop offset=\"1\" stop-color=\"#D29C92\"/></radialGradient></defs><path class=\"body\" d=\"M548 330 C640 290 738 380 754 560 C762 690 700 780 600 760 C590 700 540 660 540 560 C540 460 544 380 548 330 Z\" fill=\"url(#s3k2)\" stroke=\"#A8726A\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/></g>\n  <g id=\"tr\"><path d=\"M500 110 L500 330 M500 330 C480 360 450 380 420 400 M500 330 C520 360 550 380 580 400\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#A8935F\" stroke-width=\"52\"/><mask id=\"s3k3\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M500 110 L500 330 M500 330 C480 360 450 380 420 400 M500 330 C520 360 550 380 580 400\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"46\"/></mask><g mask=\"url(#s3k3)\"><path class=\"dk\" d=\"M500 110 L500 330 M500 330 C480 360 450 380 420 400 M500 330 C520 360 550 380 580 400\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#D5C49B\" stroke-width=\"46\"/><path class=\"body\" d=\"M500 110 L500 330 M500 330 C480 360 450 380 420 400 M500 330 C520 360 550 380 580 400\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#EDE1C6\" stroke-width=\"36.8\" transform=\"translate(-3.2 -3.7)\"/><path class=\"hi\" d=\"M500 110 L500 330 M500 330 C480 360 450 380 420 400 M500 330 C520 360 550 380 580 400\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#F8F0DC\" stroke-width=\"13.8\" transform=\"translate(-6.9 -7.8)\" opacity=\".85\"/></g></g>\n  <path d=\"M478 140 L522 140\" stroke=\"#A8935F\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M478 174 L522 174\" stroke=\"#A8935F\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M478 208 L522 208\" stroke=\"#A8935F\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M478 242 L522 242\" stroke=\"#A8935F\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M478 276 L522 276\" stroke=\"#A8935F\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M478 310 L522 310\" stroke=\"#A8935F\" stroke-width=\"5\" stroke-linecap=\"round\"/>\n  <g id=\"trach\"><g><path d=\"M640 216 C590 216 540 220 512 232 C500 240 500 262 500 286\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#767D86\" stroke-width=\"28\"/><mask id=\"s3k4\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M640 216 C590 216 540 220 512 232 C500 240 500 262 500 286\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"22\"/></mask><g mask=\"url(#s3k4)\"><path class=\"dk\" d=\"M640 216 C590 216 540 220 512 232 C500 240 500 262 500 286\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#A2A9B1\" stroke-width=\"22\"/><path class=\"body\" d=\"M640 216 C590 216 540 220 512 232 C500 240 500 262 500 286\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#CBD0D5\" stroke-width=\"17.6\" transform=\"translate(-1.5 -1.8)\"/><path class=\"hi\" d=\"M640 216 C590 216 540 220 512 232 C500 240 500 262 500 286\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#EEF1F4\" stroke-width=\"6.6\" transform=\"translate(-3.3 -3.7)\" opacity=\".85\"/></g></g><rect x=\"628\" y=\"186\" width=\"20\" height=\"60\" rx=\"8\" fill=\"#CBD0D5\" stroke=\"#767D86\" stroke-width=\"3\"/></g>\n  <rect x=\"850\" y=\"300\" width=\"110\" height=\"480\" rx=\"10\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"3\"/><rect id=\"grf\" x=\"856\" y=\"746\" width=\"98\" height=\"28\" rx=\"6\" fill=\"#E8472A\"/><text class=\"s\" x=\"905.0\" y=\"814\" text-anchor=\"middle\">risk</text>\n  <g id=\"b1\"><rect x=\"-40\" y=\"150\" width=\"130\" height=\"46\" rx=\"23\" fill=\"#6B4160\"/><text x=\"25.0\" y=\"182\" text-anchor=\"middle\" style=\"fill:#FBF9F4;font-size:26px;font-weight:600\">age 80</text></g><g id=\"b2\"><rect x=\"-40\" y=\"220\" width=\"258\" height=\"46\" rx=\"23\" fill=\"#6B4160\"/><text x=\"89.0\" y=\"252\" text-anchor=\"middle\" style=\"fill:#FBF9F4;font-size:26px;font-weight:600\">100 pack-years</text></g><g id=\"b3\"><rect x=\"-40\" y=\"290\" width=\"274\" height=\"46\" rx=\"23\" fill=\"#6B4160\"/><text x=\"97.0\" y=\"322\" text-anchor=\"middle\" style=\"fill:#FBF9F4;font-size:26px;font-weight:600\">redo sternotomy</text></g><g id=\"b4\"><rect x=\"-40\" y=\"360\" width=\"258\" height=\"46\" rx=\"23\" fill=\"#6B4160\"/><text x=\"89.0\" y=\"392\" text-anchor=\"middle\" style=\"fill:#FBF9F4;font-size:26px;font-weight:600\">bypass 270 min</text></g><g id=\"b5\"><rect x=\"-40\" y=\"430\" width=\"226\" height=\"46\" rx=\"23\" fill=\"#6B4160\"/><text x=\"73.0\" y=\"462\" text-anchor=\"middle\" style=\"fill:#FBF9F4;font-size:26px;font-weight:600\">balloon pump</text></g>\n  <g id=\"l-t\"><text class=\"bad\" x=\"660\" y=\"170\" text-anchor=\"start\">tracheostomy</text></g>\n</svg>\n",
+   "hidden": [
+    "#b1",
+    "#b2",
+    "#b3",
+    "#b4",
+    "#b5",
+    "#trach",
+    "#l-t"
+   ],
+   "steps": [
+    {
+     "cue": "a",
+     "do": "show",
+     "target": "#b1",
+     "pop": true
+    },
+    {
+     "do": "to",
+     "target": "#grf",
+     "at": 0.3,
+     "dur": 0.8,
+     "to": {
+      "attr": {
+       "y": 671,
+       "height": 103
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#b1",
+     "note": "Risk factors for prolonged ventilation add up.",
+     "dur": 0.1,
+     "to": {
+      "opacity": 1
+     }
+    },
+    {
+     "cue": "b",
+     "do": "show",
+     "target": "#b2",
+     "pop": true
+    },
+    {
+     "do": "to",
+     "target": "#grf",
+     "at": 0.3,
+     "dur": 0.8,
+     "to": {
+      "attr": {
+       "y": 577,
+       "height": 197
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#rl .body, #ll .body",
+     "at": 0.2,
+     "dur": 0.6,
+     "to": {
+      "stroke": "#6A665E"
+     }
+    },
+    {
+     "cue": "c",
+     "do": "show",
+     "target": "#b3",
+     "pop": true
+    },
+    {
+     "do": "to",
+     "target": "#grf",
+     "at": 0.3,
+     "dur": 0.8,
+     "to": {
+      "attr": {
+       "y": 493,
+       "height": 281
+      }
+     }
+    },
+    {
+     "cue": "d",
+     "do": "show",
+     "target": "#b4",
+     "pop": true
+    },
+    {
+     "do": "to",
+     "target": "#grf",
+     "at": 0.3,
+     "dur": 0.8,
+     "to": {
+      "attr": {
+       "y": 400,
+       "height": 374
+      }
+     }
+    },
+    {
+     "cue": "e",
+     "do": "show",
+     "target": "#b5",
+     "pop": true
+    },
+    {
+     "do": "to",
+     "target": "#grf",
+     "at": 0.3,
+     "dur": 0.8,
+     "to": {
+      "attr": {
+       "y": 325,
+       "height": 449
+      }
+     }
+    },
+    {
+     "cue": "t",
+     "do": "show",
+     "target": "#trach",
+     "dur": 0.9,
+     "note": "All five in one patient: the highest likelihood of tracheostomy."
+    },
+    {
+     "do": "show",
+     "target": "#l-t",
+     "at": 0.4
+    },
+    {
+     "do": "pulse",
+     "target": "#grf",
+     "times": 2,
+     "scale": 1.04
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "say": "{a}The young Marfan patient has healthy lungs. {b}Home oxygen without carbon dioxide retention is one risk only. {c}So is one reintubation in a smoker. {d}And a tracheostomy long ago for Guillain-Barre does not predict a new one.",
+   "title": "Why not the others",
+   "items": [
+    {
+     "cue": "a",
+     "text": "Marfan, 30: **healthy lungs**"
+    },
+    {
+     "cue": "b",
+     "text": "Home oxygen: **one** risk"
+    },
+    {
+     "cue": "c",
+     "text": "Reintubated smoker: **one** risk"
+    },
+    {
+     "cue": "d",
+     "text": "Old Guillain-Barre: **not** a predictor"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Age, smoking, reoperation, a long bypass time and a balloon pump each raise the risk of prolonged ventilation. {answer}The patient who has all of them.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Five risks **together**"
+    }
+   ],
+   "answer": "D · The **80-year-old** with every risk factor"
+  }
+ ],
+ "look": "plate"
+}

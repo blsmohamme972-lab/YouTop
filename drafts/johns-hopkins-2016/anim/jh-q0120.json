@@ -1,0 +1,211 @@
+{
+ "id": "jh-q0120",
+ "topic": "Acid-base on bypass",
+ "source": "Johns Hopkins · Q24.5",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which is true regarding alpha-stat management?",
+   "text": "Which is true regarding **alpha-stat** management?"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}C. {state}Alpha-stat management preserves autoregulation of cerebral blood flow.",
+   "options": [
+    "pH of 7.40 at 28°C",
+    "Increased cerebral blood flow",
+    "Autoregulation of cerebral blood flow",
+    "Increased administration of CO2 during cooling",
+    "Increased cerebral microembolization"
+   ],
+   "correct": 2,
+   "statement": "Alpha-stat keeps **autoregulation** of cerebral blood flow."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Flow that holds, flow that follows",
+   "say": "{a}In alpha-stat management, the blood gas is read at 37 degrees and kept at a pH of 7.40. No carbon dioxide is added during cooling. {p}Cerebral vessels keep their tone, so as the perfusion pressure changes, the flow stays level, matched to the brain's metabolism: autoregulation. {h}pH-stat adds carbon dioxide, to hold 7.40 at the patient's real temperature. The vessels dilate. {l}Flow rises and simply follows the pressure, and it carries more microemboli to the brain.",
+   "svg": "<svg viewBox=\"0 60 1000 860\" xmlns=\"http://www.w3.org/2000/svg\">\n  <defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><path class=\"axis\" d=\"M160 200 L160 760 L920 760\"/>\n  <text class=\"s\" x=\"176\" y=\"220\">cerebral blood flow</text><text class=\"s\" x=\"920\" y=\"806\" text-anchor=\"end\">perfusion pressure</text>\n  <path id=\"cv\" class=\"curve\" style=\"stroke-width:9\" d=\"M160 730 C260 600 300 520 380 500 L700 478 C780 470 840 380 880 260\"/>\n  <circle id=\"dot\" cx=\"400\" cy=\"498\" r=\"17\" fill=\"#E8472A\" stroke=\"#8E2B1A\" stroke-width=\"4\"/>\n  <g id=\"ves\"><circle cx=\"800\" cy=\"630\" r=\"74\" fill=\"#D9584A\" stroke=\"#8C2B21\" stroke-width=\"5\"/><circle id=\"lum\" cx=\"800\" cy=\"630\" r=\"30\" fill=\"#F7DAD3\" stroke=\"#8C2B21\" stroke-width=\"4\"/><text class=\"s\" x=\"800\" y=\"742\" text-anchor=\"middle\">cerebral arteriole</text></g>\n  <g id=\"c1\"><rect x=\"190\" y=\"250\" width=\"104\" height=\"46\" rx=\"23\" fill=\"#8E5C80\"/><text x=\"242\" y=\"282\" text-anchor=\"middle\" style=\"fill:#FBF9F4;font-size:26px;font-weight:600\">CO2</text></g><g id=\"c2\"><rect x=\"310\" y=\"250\" width=\"104\" height=\"46\" rx=\"23\" fill=\"#8E5C80\"/><text x=\"362\" y=\"282\" text-anchor=\"middle\" style=\"fill:#FBF9F4;font-size:26px;font-weight:600\">CO2</text></g>\n  <g id=\"emb\"><circle cx=\"782\" cy=\"618\" r=\"6\" fill=\"#25282D\"/><circle cx=\"806\" cy=\"640\" r=\"6\" fill=\"#25282D\"/><circle cx=\"818\" cy=\"612\" r=\"6\" fill=\"#25282D\"/><circle cx=\"792\" cy=\"650\" r=\"6\" fill=\"#25282D\"/><circle cx=\"770\" cy=\"640\" r=\"6\" fill=\"#25282D\"/></g>\n  <g id=\"l-a\"><text class=\"good\" x=\"60\" y=\"120\" text-anchor=\"start\">Alpha-stat: pH 7.40 read at 37 °C, no CO2 added</text></g>\n  <g id=\"l-p\"><text class=\"bad\" x=\"60\" y=\"120\" text-anchor=\"start\">pH-stat: CO2 added to hold 7.40 at the cold temperature</text></g>\n  <g id=\"l-f\"><text class=\"good s\" x=\"420\" y=\"440\" text-anchor=\"start\">flow stays level</text></g>\n  <g id=\"l-l\"><text class=\"bad s\" x=\"330\" y=\"420\" text-anchor=\"start\">flow follows</text><text class=\"bad s\" x=\"330\" y=\"450\" text-anchor=\"start\">pressure</text></g>\n</svg>\n",
+   "hidden": [
+    "#dot",
+    "#c1",
+    "#c2",
+    "#emb",
+    "#l-a",
+    "#l-p",
+    "#l-f",
+    "#l-l"
+   ],
+   "steps": [
+    {
+     "cue": "a",
+     "do": "draw",
+     "target": "#cv",
+     "dur": 1.6,
+     "note": "Alpha-stat: pH 7.40 measured at 37 degrees, no carbon dioxide added."
+    },
+    {
+     "do": "show",
+     "target": "#l-a"
+    },
+    {
+     "do": "show",
+     "target": "#dot",
+     "at": 1.4,
+     "pop": true
+    },
+    {
+     "cue": "p",
+     "do": "to",
+     "target": "#dot",
+     "dur": 1.6,
+     "repeat": 3,
+     "yoyo": true,
+     "ease": "sine.inOut",
+     "note": "Autoregulation is preserved: flow stays matched to cerebral metabolism.",
+     "to": {
+      "attr": {
+       "cx": 690,
+       "cy": 479
+      }
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-f",
+     "at": 0.4
+    },
+    {
+     "do": "pulse",
+     "target": "#ves",
+     "at": 0.6
+    },
+    {
+     "cue": "h",
+     "do": "hide",
+     "target": "#l-a",
+     "dur": 0.2
+    },
+    {
+     "do": "hide",
+     "target": "#l-f",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#l-p"
+    },
+    {
+     "do": "show",
+     "target": "#c1, #c2",
+     "pop": true,
+     "stagger": 0.25,
+     "note": "pH-stat: carbon dioxide is added; cerebral vessels dilate."
+    },
+    {
+     "do": "to",
+     "target": "#lum",
+     "at": 0.8,
+     "dur": 1.2,
+     "to": {
+      "attr": {
+       "r": 56
+      }
+     }
+    },
+    {
+     "cue": "l",
+     "do": "to",
+     "target": "#cv",
+     "dur": 1.4,
+     "note": "Flow rises and becomes pressure dependent; more microemboli reach the brain.",
+     "to": {
+      "attr": {
+       "d": "M160 716 C260 640 300 610 380 584 L700 330 C780 270 840 226 880 196"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#dot",
+     "dur": 1.4,
+     "to": {
+      "attr": {
+       "cx": 400,
+       "cy": 568
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#dot",
+     "at": 1.5,
+     "dur": 1.6,
+     "repeat": 1,
+     "yoyo": true,
+     "ease": "sine.inOut",
+     "to": {
+      "attr": {
+       "cx": 690,
+       "cy": 338
+      }
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-l",
+     "at": 1.0
+    },
+    {
+     "do": "show",
+     "target": "#emb",
+     "at": 1.6,
+     "stagger": 0.15
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "say": "{a}Alpha-stat: no added carbon dioxide, autoregulation kept, fewer emboli. {b}pH-stat: added carbon dioxide, more cerebral flow, autoregulation lost, more emboli.",
+   "title": "Two strategies",
+   "sides": [
+    {
+     "cue": "a",
+     "title": "Alpha-stat",
+     "tone": "good",
+     "lines": [
+      "pH 7.40 read at 37 °C",
+      "Autoregulation preserved",
+      "Fewer microemboli"
+     ]
+    },
+    {
+     "cue": "b",
+     "title": "pH-stat",
+     "tone": "bad",
+     "lines": [
+      "CO2 added while cooling",
+      "Higher cerebral flow",
+      "Autoregulation lost"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Alpha-stat adds no carbon dioxide, and the brain keeps control of its own flow. {answer}Autoregulation of cerebral blood flow.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "pH-stat: **more flow, more emboli**"
+    }
+   ],
+   "answer": "C · **Autoregulation** of cerebral blood flow"
+  }
+ ],
+ "look": "plate"
+}

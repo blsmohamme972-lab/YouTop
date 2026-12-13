@@ -1,0 +1,201 @@
+{
+ "id": "jh-q0118",
+ "topic": "Venous reservoirs",
+ "source": "Johns Hopkins · Q24.3",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which of the following is not an advantage of an open venous reservoir, compared to a closed venous reservoir?",
+   "text": "Which is **not** an advantage of an **open** venous reservoir over a closed one?"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}D. {state}An open reservoir does not minimize the air-blood interface: it increases it.",
+   "options": [
+    "Facilitation of volume measurements",
+    "Easier to manage venous air",
+    "Larger capacity",
+    "Minimizes air-blood interface",
+    "Reduced cost"
+   ],
+   "correct": 3,
+   "statement": "An open reservoir **increases** the air-blood interface."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Hard shell or soft bag",
+   "say": "{o}An open reservoir is a rigid, vented container. The blood level moves against a scale, so the volume is easy to read. {b}Air coming down the venous line simply rises to the surface and escapes. It is also large, and cheap. {i}But the blood has a free surface. That air-blood interface activates it: complement, and inflammation. {c}A closed reservoir is a collapsible bag. It empties by collapsing, with no air inside.",
+   "svg": "<svg viewBox=\"0 60 1000 860\" xmlns=\"http://www.w3.org/2000/svg\">\n  <defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><clipPath id=\"sc\"><path d=\"M110 210 L110 720 C110 762 132 772 160 772 L360 772 C388 772 410 762 410 720 L410 210 Z\"/></clipPath>\n  <path d=\"M110 210 L110 720 C110 762 132 772 160 772 L360 772 C388 772 410 762 410 720 L410 210 Z\" fill=\"#FBF9F4\"/><g clip-path=\"url(#sc)\"><rect id=\"lv\" x=\"100\" y=\"430\" width=\"320\" height=\"356\" fill=\"#D9584A\"/><rect id=\"lvs\" x=\"100\" y=\"430\" width=\"120\" height=\"356\" fill=\"#F08A7B\" opacity=\".35\"/></g>\n  <path id=\"iface\" d=\"M116 430 L404 430\" stroke=\"#E8472A\" stroke-width=\"12\" stroke-linecap=\"round\"/>\n  <path d=\"M110 210 L110 720 C110 762 132 772 160 772 L360 772 C388 772 410 762 410 720 L410 210\" fill=\"none\" stroke=\"#767D86\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M410 700 L436 700\" stroke=\"#4E545B\" stroke-width=\"4\"/><text class=\"s\" x=\"444\" y=\"709\">0.5 L</text><path d=\"M410 600 L436 600\" stroke=\"#4E545B\" stroke-width=\"4\"/><text class=\"s\" x=\"444\" y=\"609\">1 L</text><path d=\"M410 500 L436 500\" stroke=\"#4E545B\" stroke-width=\"4\"/><text class=\"s\" x=\"444\" y=\"509\">1.5 L</text><path d=\"M410 400 L436 400\" stroke=\"#4E545B\" stroke-width=\"4\"/><text class=\"s\" x=\"444\" y=\"409\">2 L</text><path d=\"M410 300 L436 300\" stroke=\"#4E545B\" stroke-width=\"4\"/><text class=\"s\" x=\"444\" y=\"309\">2.5 L</text>\n  <g><path d=\"M190 120 L190 250\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#3F4D94\" stroke-width=\"36\"/><mask id=\"s3k1\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M190 120 L190 250\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"30\"/></mask><g mask=\"url(#s3k1)\"><path class=\"dk\" d=\"M190 120 L190 250\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#5B6EBA\" stroke-width=\"30\"/><path class=\"body\" d=\"M190 120 L190 250\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#7F92D6\" stroke-width=\"24.0\" transform=\"translate(-2.1 -2.4)\"/><path class=\"hi\" d=\"M190 120 L190 250\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#AEBBEC\" stroke-width=\"9.0\" transform=\"translate(-4.5 -5.1)\" opacity=\".85\"/></g></g><g><path d=\"M260 772 L260 850\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#3F4D94\" stroke-width=\"36\"/><mask id=\"s3k2\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M260 772 L260 850\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"30\"/></mask><g mask=\"url(#s3k2)\"><path class=\"dk\" d=\"M260 772 L260 850\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#5B6EBA\" stroke-width=\"30\"/><path class=\"body\" d=\"M260 772 L260 850\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#7F92D6\" stroke-width=\"24.0\" transform=\"translate(-2.1 -2.4)\"/><path class=\"hi\" d=\"M260 772 L260 850\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#AEBBEC\" stroke-width=\"9.0\" transform=\"translate(-4.5 -5.1)\" opacity=\".85\"/></g></g>\n  <text class=\"mono\" x=\"318\" y=\"262\" text-anchor=\"middle\">AIR</text>\n  <path id=\"fb\" d=\"M190 720 C200 640 180 540 190 438\" fill=\"none\" stroke=\"none\"/>\n  <g><path d=\"M740 150 L740 270\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#3F4D94\" stroke-width=\"36\"/><mask id=\"s3k3\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M740 150 L740 270\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"30\"/></mask><g mask=\"url(#s3k3)\"><path class=\"dk\" d=\"M740 150 L740 270\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#5B6EBA\" stroke-width=\"30\"/><path class=\"body\" d=\"M740 150 L740 270\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#7F92D6\" stroke-width=\"24.0\" transform=\"translate(-2.1 -2.4)\"/><path class=\"hi\" d=\"M740 150 L740 270\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#AEBBEC\" stroke-width=\"9.0\" transform=\"translate(-4.5 -5.1)\" opacity=\".85\"/></g></g><g id=\"bag\"><defs><radialGradient id=\"s3k4\" cx=\"0.3\" cy=\"0.2\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#F08A7B\"/><stop offset=\".5\" stop-color=\"#D9584A\"/><stop offset=\"1\" stop-color=\"#B03D31\"/></radialGradient></defs><path class=\"body\" d=\"M600 310 C600 256 880 256 880 310 L880 700 C880 764 600 764 600 700 Z\" fill=\"url(#s3k4)\" stroke=\"#8C2B21\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/></g><g><path d=\"M740 752 L740 850\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#3F4D94\" stroke-width=\"36\"/><mask id=\"s3k5\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M740 752 L740 850\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"30\"/></mask><g mask=\"url(#s3k5)\"><path class=\"dk\" d=\"M740 752 L740 850\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#5B6EBA\" stroke-width=\"30\"/><path class=\"body\" d=\"M740 752 L740 850\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#7F92D6\" stroke-width=\"24.0\" transform=\"translate(-2.1 -2.4)\"/><path class=\"hi\" d=\"M740 752 L740 850\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#AEBBEC\" stroke-width=\"9.0\" transform=\"translate(-4.5 -5.1)\" opacity=\".85\"/></g></g>\n  <text x=\"260\" y=\"906\" text-anchor=\"middle\">open: hard shell</text><text x=\"740\" y=\"906\" text-anchor=\"middle\">closed: soft bag</text>\n  <g id=\"l-v\"><text class=\"good s\" x=\"480\" y=\"130\" text-anchor=\"start\">volume read</text><text class=\"good s\" x=\"480\" y=\"160\" text-anchor=\"start\">off the scale</text></g>\n  <g id=\"l-b\"><text class=\"good s\" x=\"480\" y=\"130\" text-anchor=\"start\">venous air rises</text><text class=\"good s\" x=\"480\" y=\"160\" text-anchor=\"start\">and escapes</text></g>\n  <g id=\"l-i\"><path class=\"lead\" d=\"M70 112 L150 430\"/><circle class=\"dot\" cx=\"150\" cy=\"430\" r=\"6\"/><text class=\"bad\" x=\"30\" y=\"100\" text-anchor=\"start\">air meets blood</text></g>\n  <g id=\"l-c\"><text class=\"good s\" x=\"786\" y=\"130\" text-anchor=\"start\">no air inside:</text><text class=\"good s\" x=\"786\" y=\"160\" text-anchor=\"start\">minimal interface</text></g>\n</svg>\n",
+   "hidden": [
+    "#iface",
+    "#l-v",
+    "#l-b",
+    "#l-i",
+    "#l-c"
+   ],
+   "steps": [
+    {
+     "cue": "o",
+     "do": "to",
+     "target": "#lv, #lvs",
+     "dur": 1.4,
+     "note": "Open reservoir: the volume is read directly from the level.",
+     "to": {
+      "attr": {
+       "y": 560
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#iface",
+     "dur": 1.4,
+     "to": {
+      "attr": {
+       "d": "M116 560 L404 560"
+      }
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-v",
+     "at": 0.2
+    },
+    {
+     "do": "to",
+     "target": "#lv, #lvs",
+     "at": 1.8,
+     "dur": 1.4,
+     "to": {
+      "attr": {
+       "y": 430
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#iface",
+     "dur": 1.4,
+     "to": {
+      "attr": {
+       "d": "M116 430 L404 430"
+      }
+     }
+    },
+    {
+     "cue": "b",
+     "do": "hide",
+     "target": "#l-v",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#l-b"
+    },
+    {
+     "do": "flow",
+     "path": "#fb",
+     "until": "i",
+     "count": 6,
+     "dur": 1.8,
+     "color": "#FBF9F4",
+     "r": 9,
+     "note": "Venous air rises to the surface and leaves through the vent. Large capacity, low cost."
+    },
+    {
+     "cue": "i",
+     "do": "hide",
+     "target": "#l-b",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#iface",
+     "note": "A free surface: a large air-blood interface that activates the blood."
+    },
+    {
+     "do": "pulse",
+     "target": "#iface",
+     "at": 0.3,
+     "times": 3,
+     "scale": 1.03
+    },
+    {
+     "do": "show",
+     "target": "#l-i",
+     "at": 0.2
+    },
+    {
+     "cue": "c",
+     "do": "to",
+     "target": "#bag path",
+     "dur": 1.6,
+     "note": "Closed reservoir: a collapsible bag with no air, so the interface is minimal.",
+     "to": {
+      "attr": {
+       "d": "M668 310 C668 256 812 256 812 310 L796 700 C796 764 684 764 684 700 Z"
+      }
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-c",
+     "at": 0.3
+    },
+    {
+     "do": "to",
+     "target": "#bag path",
+     "at": 2.2,
+     "dur": 1.6,
+     "to": {
+      "attr": {
+       "d": "M600 310 C600 256 880 256 880 310 L880 700 C880 764 600 764 600 700 Z"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "say": "{a}So the open reservoir wins on measurement, on handling venous air, on capacity and on cost. {b}The closed bag wins on one thing: less contact between air and blood.",
+   "title": "Open against closed",
+   "sides": [
+    {
+     "cue": "a",
+     "title": "Open",
+     "tone": "hl",
+     "lines": [
+      "Easy volume measurement",
+      "Handles venous air",
+      "Large and cheap"
+     ]
+    },
+    {
+     "cue": "b",
+     "title": "Closed",
+     "tone": "good",
+     "lines": [
+      "Minimal air-blood interface",
+      "Less blood activation"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Open reservoirs are practical, but their free surface exposes blood to air. {answer}Minimizing the air-blood interface is not their advantage.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Free surface: **complement and inflammation**"
+    }
+   ],
+   "answer": "D · **Minimizes air-blood interface**"
+  }
+ ],
+ "look": "plate"
+}

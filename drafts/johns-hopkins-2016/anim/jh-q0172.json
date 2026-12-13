@@ -1,0 +1,165 @@
+{
+ "id": "jh-q0172",
+ "topic": "Mitral valve surgery",
+ "source": "Johns Hopkins · Q35.2",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. A bioprosthetic valve is preferable to a mechanical valve for mitral valve replacement in which patient?",
+   "text": "A **bioprosthetic** valve is preferable to a mechanical one for:"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}B. {state}The 35 year old woman with rheumatic mitral stenosis who wishes to conceive.",
+   "options": [
+    "45-year-old man, endocarditis with emboli despite antibiotics",
+    "35-year-old woman, rheumatic severe MS, who wishes to conceive",
+    "60-year-old man, atrial fibrillation on warfarin, severe MS",
+    "55-year-old woman with severe MS"
+   ],
+   "correct": 1,
+   "statement": "A woman who **wishes to conceive:** a **bioprosthesis.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Warfarin and the child",
+   "say": "{m}A mechanical valve needs warfarin for life. {w}Warfarin crosses the placenta, and can harm the unborn child. {t}Pregnancy also carries a high risk of clot on a mechanical valve, whichever anticoagulant is used. {b}A bioprosthesis needs no warfarin, so the child is safe. {d}The price is that it wears out sooner in a young patient, and will need replacing.",
+   "svg": "<svg viewBox=\"0 60 1000 860\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs>\n  <g id=\"mech\"><rect x=\"70\" y=\"252\" width=\"280\" height=\"40\" rx=\"20\" fill=\"#DADFE6\" stroke=\"#4E545B\" stroke-width=\"4\"/><path d=\"M150 250 L186 150 M270 250 L234 150\" stroke=\"#2C2F34\" stroke-width=\"15\" stroke-linecap=\"round\"/></g>\n  <g id=\"bio\"><rect x=\"70\" y=\"252\" width=\"280\" height=\"40\" rx=\"20\" fill=\"#DADFE6\" stroke=\"#4E545B\" stroke-width=\"4\"/><path d=\"M100 252 L100 190 C100 150 140 150 140 190 L140 206 C160 232 180 232 190 206 L190 190 C190 150 230 150 230 190 L230 206 C250 232 270 232 280 206 L280 190 C280 150 320 150 320 190 L320 252 Z\" fill=\"#F1E6CB\" stroke=\"#8C7A46\" stroke-width=\"5\" stroke-linejoin=\"round\"/></g>\n  <g id=\"clot\"><g><defs><radialGradient id=\"s3k1\" cx=\"0.4\" cy=\"0.3\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#C98A76\"/><stop offset=\".5\" stop-color=\"#A9614F\"/><stop offset=\"1\" stop-color=\"#86463A\"/></radialGradient></defs><path class=\"body\" d=\"M186 190 C200 160 232 164 236 196 C232 224 196 222 186 190 Z\" fill=\"url(#s3k1)\" stroke=\"#633228\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/></g></g>\n  <g id=\"ut\"><defs><radialGradient id=\"s3k2\" cx=\"0.3\" cy=\"0.2\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#F4C6BA\"/><stop offset=\".5\" stop-color=\"#E7A193\"/><stop offset=\"1\" stop-color=\"#C97868\"/></radialGradient></defs><path class=\"body\" d=\"M470 470 C470 330 850 330 850 470 C850 640 760 780 660 820 C560 780 470 640 470 470 Z\" fill=\"url(#s3k2)\" stroke=\"#A9574A\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/></g>\n  <path d=\"M510 480 C510 384 810 384 810 480 C810 620 740 730 660 768 C580 730 510 620 510 480 Z\" fill=\"#FAEDE8\" stroke=\"#A9574A\" stroke-width=\"2.5\"/>\n  <g id=\"plac\"><defs><radialGradient id=\"s3k3\" cx=\"0.4\" cy=\"0.3\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#C98A76\"/><stop offset=\".5\" stop-color=\"#A9614F\"/><stop offset=\"1\" stop-color=\"#86463A\"/></radialGradient></defs><path class=\"body\" d=\"M700 400 C770 400 808 440 800 500 C756 484 720 450 700 400 Z\" fill=\"url(#s3k3)\" stroke=\"#633228\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/></g>\n  <path d=\"M752 470 C720 520 700 560 672 600\" fill=\"none\" stroke=\"#B07A8E\" stroke-width=\"9\" stroke-linecap=\"round\"/>\n  <g id=\"fet\"><path id=\"fb\" d=\"M600 560 C560 600 570 690 640 700 C700 704 720 640 690 600 C670 570 630 560 600 560 Z\" fill=\"#F1CDB4\" stroke=\"#A8805A\" stroke-width=\"4\"/><circle id=\"fh\" cx=\"610\" cy=\"540\" r=\"46\" fill=\"#F1CDB4\" stroke=\"#A8805A\" stroke-width=\"4\"/></g>\n  <path id=\"fm\" d=\"M210 300 C230 420 330 400 470 420 C560 400 680 380 750 430\" fill=\"none\" stroke=\"none\"/><path id=\"fc\" d=\"M752 470 C720 520 700 560 672 600\" fill=\"none\" stroke=\"none\"/>\n  <g id=\"l-m\"><text class=\"hl\" x=\"60\" y=\"380\" text-anchor=\"start\">Mechanical valve:</text><text class=\"hl\" x=\"60\" y=\"416\" text-anchor=\"start\">warfarin for life</text></g>\n  <g id=\"l-w\"><text class=\"bad\" x=\"60\" y=\"560\" text-anchor=\"start\">warfarin crosses</text><text class=\"bad\" x=\"60\" y=\"596\" text-anchor=\"start\">the placenta</text></g>\n  <g id=\"l-t\"><path class=\"lead\" d=\"M376 150 L232 190\"/><circle class=\"dot\" cx=\"232\" cy=\"190\" r=\"6\"/><text class=\"bad\" x=\"380\" y=\"150\" text-anchor=\"start\">pregnancy: high risk</text><text class=\"bad\" x=\"380\" y=\"186\" text-anchor=\"start\">of valve thrombosis</text></g>\n  <g id=\"l-b\"><text class=\"good\" x=\"60\" y=\"380\" text-anchor=\"start\">Bioprosthesis:</text><text class=\"good\" x=\"60\" y=\"416\" text-anchor=\"start\">no warfarin</text></g>\n  <g id=\"l-d\"><text class=\"s\" x=\"60\" y=\"560\" text-anchor=\"start\">the price: it wears</text><text class=\"s\" x=\"60\" y=\"590\" text-anchor=\"start\">out sooner</text></g>\n  <text class=\"mono\" x=\"560\" y=\"852\">UTERUS, PLACENTA, CHILD</text>\n</svg>\n",
+   "hidden": [
+    "#bio",
+    "#clot",
+    "#l-m",
+    "#l-w",
+    "#l-t",
+    "#l-b",
+    "#l-d"
+   ],
+   "steps": [
+    {
+     "cue": "m",
+     "do": "show",
+     "target": "#l-m",
+     "note": "A mechanical valve needs lifelong warfarin."
+    },
+    {
+     "do": "pulse",
+     "target": "#mech",
+     "at": 0.2,
+     "times": 2,
+     "scale": 1.05
+    },
+    {
+     "cue": "w",
+     "do": "flow",
+     "path": "#fm",
+     "until": "b",
+     "count": 5,
+     "dur": 2.0,
+     "color": "#B4452F",
+     "r": 8,
+     "note": "Warfarin crosses the placenta and can harm the fetus."
+    },
+    {
+     "do": "flow",
+     "path": "#fc",
+     "at": 1.6,
+     "until": "b",
+     "count": 3,
+     "dur": 1.4,
+     "color": "#B4452F",
+     "r": 7
+    },
+    {
+     "do": "to",
+     "target": "#fb, #fh",
+     "at": 2.4,
+     "dur": 1.0,
+     "to": {
+      "fill": "#D9A7A0"
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-w",
+     "at": 0.4
+    },
+    {
+     "cue": "t",
+     "do": "show",
+     "target": "#clot",
+     "pop": true,
+     "note": "Pregnancy: a high risk of mechanical valve thrombosis."
+    },
+    {
+     "do": "show",
+     "target": "#l-t",
+     "at": 0.3
+    },
+    {
+     "cue": "b",
+     "do": "hide",
+     "target": "#mech, #clot, #l-m, #l-w, #l-t",
+     "dur": 0.4,
+     "note": "A bioprosthesis needs no anticoagulation."
+    },
+    {
+     "do": "show",
+     "target": "#bio",
+     "at": 0.3,
+     "dur": 0.6
+    },
+    {
+     "do": "to",
+     "target": "#fb, #fh",
+     "at": 0.6,
+     "dur": 1.0,
+     "to": {
+      "fill": "#F1CDB4"
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-b",
+     "at": 0.5
+    },
+    {
+     "cue": "d",
+     "do": "show",
+     "target": "#l-d",
+     "note": "The price: earlier structural degeneration in the young."
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "say": "{a}A patient already on warfarin for atrial fibrillation gains nothing by avoiding a mechanical valve. {b}Age and infection alone do not decide it.",
+   "title": "The other patients",
+   "items": [
+    {
+     "cue": "a",
+     "text": "Already on **warfarin:** no gain from a bioprosthesis"
+    },
+    {
+     "cue": "b",
+     "text": "The deciding fact here: a wish for **pregnancy**"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Warfarin and pregnancy do not go together. {answer}For the young woman who wishes to conceive, choose a bioprosthetic valve.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Warfarin **crosses the placenta**"
+    }
+   ],
+   "answer": "B · **The woman who wishes to conceive**"
+  }
+ ],
+ "look": "plate"
+}

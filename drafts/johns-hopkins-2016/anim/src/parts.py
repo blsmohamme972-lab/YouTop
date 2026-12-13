@@ -116,3 +116,112 @@ def sector(cx, cy, r1, r2, a1, a2):
     """Part of a ring between two radii and two angles (degrees, counter-clockwise from 3 o'clock)."""
     p = lambda r, a: f"{cx + r * math.cos(math.radians(a)):.0f} {cy - r * math.sin(math.radians(a)):.0f}"
     return f"M{p(r2, a1)} A{r2} {r2} 0 0 0 {p(r2, a2)} L{p(r1, a2)} A{r1} {r1} 0 0 1 {p(r1, a1)} Z"
+
+def sarcomere(cx=500, cy=330, half=300, rows=5, gap=55, ident="sc"):
+    """One sarcomere: Z lines with their thin filaments (#<ident>l, #<ident>r: move them with x to shorten or stretch)
+    and the thick filaments with their heads (#<ident>m) in the middle."""
+    ys = [cy + (i - (rows - 1) / 2) * gap for i in range(rows)]; top, bot = ys[0] - 26, ys[-1] + 26
+    def z(x):
+        pts = " ".join(f"L{x + (10 if i % 2 else -10)} {top + i * (bot - top) / 10:.0f}" for i in range(1, 11))
+        return f'<path d="M{x - 10} {top} {pts}" fill="none" stroke="#3F4D94" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>'
+    thin = lambda x0, x1: "".join(f'<path d="M{x0} {y:.0f} L{x1} {y:.0f}" stroke="#C3952E" stroke-width="7" stroke-linecap="round"/>' for y in ys)
+    thick = ""
+    for y in [(a + b) / 2 for a, b in zip(ys, ys[1:])]:
+        thick += f'<path d="M{cx - half * .53:.0f} {y:.0f} L{cx + half * .53:.0f} {y:.0f}" stroke="#7C3A30" stroke-width="19" stroke-linecap="round"/><path d="M{cx - half * .53:.0f} {y - 3:.0f} L{cx + half * .53:.0f} {y - 3:.0f}" stroke="#C97868" stroke-width="9" stroke-linecap="round"/>'
+        for k in range(4):
+            for s in (-1, 1):
+                x = cx + s * (half * .16 + k * half * .11)
+                thick += f'<path d="M{x:.0f} {y - 9:.0f} L{x + s * 8:.0f} {y - 20:.0f} M{x:.0f} {y + 9:.0f} L{x + s * 8:.0f} {y + 20:.0f}" stroke="#7C3A30" stroke-width="5" stroke-linecap="round"/>'
+    return (f'<g id="{ident}m">{thick}</g><g id="{ident}l">{thin(cx - half, cx - half * .22)}{z(cx - half)}</g><g id="{ident}r">{thin(cx + half * .22, cx + half)}{z(cx + half)}</g>')
+
+# The heart from the front, arrested: a cross-clamp on the ascending aorta and a cardioplegia cannula in the root (over atlas.ext()).
+CPG_R = "M428 352 C440 400 452 450 456 482 C402 484 352 524 330 602 C324 642 332 682 352 712"
+CPG_L = "M428 352 C450 420 540 470 648 492 C672 582 676 722 628 872"
+def clamp(ident="clamp"):
+    s = 'fill="none" stroke-linecap="round" stroke-linejoin="round"'
+    d = "M512 262 L372 256 L250 176 M512 276 L372 270 L236 196"
+    return (f'<g id="{ident}"><path d="{d}" {s} stroke="#4E545B" stroke-width="15"/><path d="{d}" {s} stroke="#CBD0D5" stroke-width="8"/>'
+            '<circle cx="236" cy="162" r="17" fill="none" stroke="#4E545B" stroke-width="8"/><circle cx="216" cy="198" r="17" fill="none" stroke="#4E545B" stroke-width="8"/></g>')
+def cannula(ident="cann", kind="gold"):
+    from atlas import tube
+    return f'<g id="{ident}">' + tube("M110 236 C220 250 330 300 426 350", 13, kind, cap="round") + '</g>'
+def cool(ident="cool", color="#7F92D6", o=.3):
+    from atlas import VENT_X
+    return f'<path id="{ident}" d="{VENT_X}" fill="{color}"/>'
+def flows():
+    return f'<path id="fr" d="{CPG_R}" fill="none" stroke="none"/><path id="fl" d="{CPG_L}" fill="none" stroke="none"/>'
+def badge(ident, x, y, text, fill="#2F7D5B", w=None):
+    w = w or 34 + 16 * len(text)
+    return f'<g id="{ident}"><rect x="{x}" y="{y}" width="{w}" height="46" rx="23" fill="{fill}"/><text x="{x + w / 2}" y="{y + 32}" text-anchor="middle" style="fill:#FBF9F4;font-size:26px;font-weight:600">{text}</text></g>'
+
+def af(x0, y, w, n, h=70, seed=3):
+    """Atrial fibrillation: no P waves, a wavy baseline, narrow complexes at irregular intervals."""
+    rnd = random.Random(seed); gaps = [rnd.uniform(.55, 1.6) for _ in range(n)]; k = w / sum(gaps); d = f"M{x0} {y}"
+    for g in gaps:
+        L = g * k - 14; m = max(2, int(L / 9))
+        for i in range(m): d += f" q{L / m / 2:.1f} {(-1) ** i * h * .1:.0f} {L / m:.1f} 0"
+        d += f" l3 {h * .12:.0f} l4 {-h * 1.1:.0f} l4 {h * 1.2:.0f} l3 {-h * .22:.0f}"
+    return d
+
+LIMA = "M700 110 C770 300 730 520 668 640"            # over atlas.ext(): left internal mammary artery to the LAD
+SVG_RCA = "M420 340 C320 400 290 560 340 690"         # a vein graft from the ascending aorta to the distal right coronary artery
+def plaque(ident, x, y, r=12):
+    return f'<ellipse id="{ident}" cx="{x}" cy="{y}" rx="{r}" ry="{r}" fill="#F2D97E" stroke="#7A6520" stroke-width="3.5"/>'
+def clock(cx, cy, r=96, label="", arc=120, ident="clock"):
+    """A clock face with a hand (#<ident>h: rotate it about "cx cy") and a red arc (#<ident>a, draw it) of `arc` degrees from 12 o'clock."""
+    a = math.radians(arc); x, y = cx + (r - 22) * math.sin(a), cy - (r - 22) * math.cos(a)
+    o = f'<g id="{ident}"><circle cx="{cx}" cy="{cy}" r="{r}" fill="#FBF9F4" stroke="#4E545B" stroke-width="7"/>'
+    o += "".join(f'<path d="M{cx + (r - 16) * math.sin(i * math.pi / 6):.0f} {cy - (r - 16) * math.cos(i * math.pi / 6):.0f} L{cx + (r - 4) * math.sin(i * math.pi / 6):.0f} {cy - (r - 4) * math.cos(i * math.pi / 6):.0f}" stroke="#4E545B" stroke-width="5"/>' for i in range(12))
+    o += f'<path id="{ident}a" d="M{cx} {cy - r + 22} A{r - 22} {r - 22} 0 {1 if arc > 180 else 0} 1 {x:.1f} {y:.1f}" fill="none" stroke="#E8472A" stroke-width="14" stroke-linecap="round"/>'
+    o += f'<g id="{ident}h"><path d="M{cx} {cy} L{cx} {cy - r + 26}" stroke="#25282D" stroke-width="8" stroke-linecap="round"/></g><circle cx="{cx}" cy="{cy}" r="10" fill="#25282D"/>'
+    if label: o += f'<text class="s" x="{cx}" y="{cy + r + 36}" text-anchor="middle">{label}</text>'
+    return o + '</g>'
+def stabilizer(ident="stab"):
+    s = 'fill="none" stroke-linecap="round" stroke-linejoin="round"'
+    d = "M634 740 L634 652 C634 620 698 620 698 652 L698 740 M666 628 C740 580 860 548 960 530"
+    return f'<g id="{ident}"><path d="{d}" {s} stroke="#4E545B" stroke-width="17"/><path d="{d}" {s} stroke="#CBD0D5" stroke-width="9"/></g>'
+
+BRAIN = "M250 400 C240 280 340 190 500 190 C660 190 780 270 780 390 C780 460 740 510 680 520 C660 570 600 590 560 570 L548 640 L470 640 L478 552 C400 560 290 520 250 400 Z"
+def brain_small(emboli=True):
+    """A brain above atlas.ext() (use viewBox "-130 -210 1090 1140"); emboli: dots of class em inside it (#emb)."""
+    from atlas import vol
+    gy = "".join(f'<path d="{d}" fill="none" stroke="#A8935F" stroke-width="7" stroke-linecap="round" opacity=".7"/>' for d in ("M320 330 C360 290 400 330 440 290 C470 260 520 300 560 260", "M300 420 C350 390 380 440 430 400 C480 360 520 420 580 370 C620 340 680 380 720 340", "M380 500 C420 470 470 520 520 480 C570 440 620 500 680 450"))
+    emb = "".join(f'<circle class="em" cx="{x}" cy="{y}" r="16" fill="#25282D"/>' for x, y in ((360, 360), (470, 300), (590, 330), (520, 430), (660, 420))) if emboli else ""
+    return f'<g transform="translate(335 -290) scale(.5)">{vol(BRAIN, "tis", "br", lx=.35, ly=.25)}{gy}<g id="emb">{emb}</g></g>'
+
+def staged(o1, o2):
+    """Brain, carotid plaque (#cp), heart, coronary plaque (#lp), a mammary graft (#lima), gauges #gs (stroke) and #gm (infarction),
+    order badges #b1 #b2, rings #pb (brain protected) and #ph (heart protected)."""
+    from atlas import ext, tube, gauge, VENT_X
+    D = 'fill="none" stroke="#2F7D5B" stroke-width="8" stroke-dasharray="10 12"'
+    return (brain_small() + ext() + plaque("cp", 590, 96, 15) + plaque("lp", 664, 566, 12) + '<g id="lima">' + tube(LIMA, 12, "art", cap="round") + '</g>'
+            + f'<ellipse id="pb" cx="592" cy="-90" rx="160" ry="120" {D}/><path id="ph" d="{VENT_X}" {D}/>'
+            + gauge("gs", -112, 560, 96, 300, "#8E5C80", "stroke", .5) + gauge("gm", 4, 560, 96, 300, "#C97868", "infarction", .5)
+            + badge("b1", 770, -160, "1 · " + o1, "#2D6CB0") + badge("b2", 770, -96, "2 · " + o2, "#2D6CB0"))
+STAGED_TABLE = [("CEA, then CABG", "lowest", "highest"), ("CABG, then CEA", "highest", "lowest"), ("Synchronous", "in between", "in between")]
+
+def ta_heart():
+    """Tricuspid atresia on atlas.heart(): a muscular floor (#floor) where the tricuspid valve should be, a small right
+    ventricle without an inlet (#rv), a ventricular septal defect (#vsd) and the way through the atrial septum, which lies
+    behind the aortic root (#asd, dashed). Left atrium #lac, left ventricle #lv."""
+    import atlas as A
+    s = A.heart().replace(A.RVP, "M398 560 C396 610 410 668 436 700 C452 712 462 700 460 680 C456 640 456 580 460 530 C462 490 468 440 478 404 L456 400 C450 440 436 500 398 560 Z")
+    s = s.replace(f'<path d="M290 496 L392 472 L400 508 L292 540 Z" fill="{A.BLUE}"/>', '')
+    a = s.index('<g id="tv">'); b = s.index('</g>', a) + 4; s = s[:a] + s[b:]
+    a = s.index('<path id="band"'); b = s.index('/>', a) + 2; s = s[:a] + s[b:]
+    a = s.index('<path class="muscle-dark" d="M338 690'); b = s.index('</g>', a); s = s[:a] + s[b:]
+    s += '<path id="floor" d="M262 522 C310 512 356 502 398 494" fill="none" stroke="#A9574A" stroke-width="16" stroke-linecap="round"/><path d="M262 522 C310 512 356 502 398 494" fill="none" stroke="#E7A193" stroke-width="9" stroke-linecap="round"/>'
+    s += f'<path id="vsd" d="M452 556 C474 550 498 550 518 556 L514 606 C494 600 474 600 454 606 Z" fill="{A.MIX}"/>'
+    s += '<path id="asd" d="M384 408 C440 386 520 376 584 380" fill="none" stroke="#6B4160" stroke-width="7" stroke-dasharray="4 13" stroke-linecap="round"/>'
+    return s
+
+MEMB = lambda d, i: f'<g id="{i}"><path d="{d}" fill="none" stroke="#8C7A46" stroke-width="11" stroke-linecap="round"/><path d="{d}" fill="none" stroke="#EDE1C6" stroke-width="5" stroke-linecap="round"/></g>'
+def cor_tri():
+    """Subdivided left atrium (cor triatriatum) on atlas.heart(): #mem, a membrane across the left atrium with one opening at
+    about (661, 411); #up, the upper chamber shaded as congested (show it); #way, the surgeon's way through the atrial septum."""
+    import atlas as A
+    s = A.heart()
+    s += '<path id="up" d="M580 330 C636 300 730 308 758 360 C768 390 760 412 742 424 L574 396 C570 372 572 350 580 330 Z" fill="#E9A99C"/>'
+    s += MEMB("M574 396 L646 408 M676 413 L742 424", "mem")
+    s += '<path id="way" d="M330 420 C384 408 520 376 600 372" fill="none" stroke="#25282D" stroke-width="6" stroke-dasharray="4 13" stroke-linecap="round"/>'
+    return s

@@ -1,0 +1,294 @@
+{
+ "id": "jh-q0155",
+ "topic": "Complications of myocardial infarction",
+ "source": "Johns Hopkins · Q31.5",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. In patients with ventricular aneurysms, all of the following are indications for repair, except which?",
+   "text": "LV aneurysm: all are indications for repair, **except:**"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}E. {state}An aneurysm exceeding 15 percent of the left ventricular surface.",
+   "options": [
+    "Symptoms of CHF",
+    "Decreased LVEF <40 percent",
+    "Embolic stroke in the setting of a left ventricular thrombus",
+    "Increase in aneurysm size",
+    "Aneurysm exceeding 15 percent of the LV surface"
+   ],
+   "correct": 4,
+   "statement": "An aneurysm is repaired for what it **does,** not for its **size.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "What the bulge does",
+   "say": "{a}After a large infarction, the scar thins and bulges: an aneurysm. {h}It takes blood without pumping it, so the heart fails, {e}and the ejection fraction falls below 40. {t}Blood lies still inside it and clots. A piece breaks off: an embolic stroke. {g}Or it keeps growing. Each of these is a reason to repair it. {x}Its size alone, 15 percent of the ventricle, is not.",
+   "svg": "<svg viewBox=\"-40 30 1100 960\" xmlns=\"http://www.w3.org/2000/svg\">\n  <defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs>\n  <path id=\"law\" class=\"wall\" d=\"M170 300 L212 164 C240 54 660 54 688 164 L730 300 Z\"/><path id=\"la\" class=\"cavity\" d=\"M208 300 L250 170 C270 96 630 96 650 170 L692 300 Z\"/>\n  <path id=\"lw\" class=\"muscle\" d=\"M176 300 C160 596 318 800 450 810 C582 800 740 596 724 300 Z\"/><path id=\"lc\" class=\"cavity\" d=\"M208 300 C196 566 330 766 450 774 C570 766 704 566 692 300 Z\"/>\n  <g id=\"pa\"><path class=\"muscle-dark\" d=\"M346 690 L360 596 L386 600 L392 706 Z\"/></g><g id=\"pp\"><path class=\"muscle-dark\" d=\"M554 690 L540 596 L514 600 L508 706 Z\"/></g>\n  <path id=\"ca\" class=\"chord\" d=\"M398 404 L302 620\"/><path id=\"cp\" class=\"chord\" d=\"M502 404 L598 620\"/>\n  <path id=\"ant\" class=\"leaflet\" d=\"M208 300 L398 404\"/><path id=\"post\" class=\"leaflet\" d=\"M692 300 L502 404\"/>\n\n  <path id=\"scar\" class=\"neutral\" d=\"M262 610 C320 720 400 772 450 774 C500 772 580 720 638 610 C690 640 560 808 450 810 C340 808 210 640 262 610 Z\"/>\n  <g id=\"thr\"><g><defs><radialGradient id=\"s3k1\" cx=\"0.4\" cy=\"0.3\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#C98A76\"/><stop offset=\".5\" stop-color=\"#A9614F\"/><stop offset=\"1\" stop-color=\"#86463A\"/></radialGradient></defs><path class=\"body\" d=\"M360 790 C400 760 500 760 540 790 C520 846 380 846 360 790 Z\" fill=\"url(#s3k1)\" stroke=\"#633228\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/></g></g>\n  <path id=\"fe\" d=\"M450 780 C440 640 380 460 330 320 C310 240 300 160 300 60\" fill=\"none\" stroke=\"none\"/>\n  <g id=\"b-h\"><rect x=\"770\" y=\"130\" width=\"242\" height=\"46\" rx=\"23\" fill=\"#B4452F\"/><text x=\"891.0\" y=\"162\" text-anchor=\"middle\" style=\"fill:#FBF9F4;font-size:26px;font-weight:600\">heart failure</text></g><g id=\"b-e\"><rect x=\"770\" y=\"200\" width=\"210\" height=\"46\" rx=\"23\" fill=\"#B4452F\"/><text x=\"875.0\" y=\"232\" text-anchor=\"middle\" style=\"fill:#FBF9F4;font-size:26px;font-weight:600\">EF below 40</text></g><g id=\"b-s\"><rect x=\"770\" y=\"270\" width=\"258\" height=\"46\" rx=\"23\" fill=\"#B4452F\"/><text x=\"899.0\" y=\"302\" text-anchor=\"middle\" style=\"fill:#FBF9F4;font-size:26px;font-weight:600\">embolic stroke</text></g><g id=\"b-g\"><rect x=\"770\" y=\"340\" width=\"146\" height=\"46\" rx=\"23\" fill=\"#B4452F\"/><text x=\"843.0\" y=\"372\" text-anchor=\"middle\" style=\"fill:#FBF9F4;font-size:26px;font-weight:600\">growing</text></g>\n  <g id=\"b-x\"><rect x=\"770\" y=\"470\" width=\"258\" height=\"46\" rx=\"23\" fill=\"#8A9099\"/><text x=\"899.0\" y=\"502\" text-anchor=\"middle\" style=\"fill:#FBF9F4;font-size:26px;font-weight:600\">15% of surface</text></g><path id=\"strike\" d=\"M760 494 L1040 494\" stroke=\"#25282D\" stroke-width=\"6\" stroke-linecap=\"round\" fill=\"none\"/>\n  <g id=\"l-x\"><text class=\"s\" x=\"770\" y=\"560\" text-anchor=\"start\">size alone:</text><text class=\"s\" x=\"770\" y=\"590\" text-anchor=\"start\">not a reason</text></g>\n  <g id=\"l-a\"><path class=\"lead\" d=\"M120 850 L330 800\"/><circle class=\"dot\" cx=\"330\" cy=\"800\" r=\"6\"/><text x=\"-20\" y=\"880\" text-anchor=\"start\">aneurysm: a thin,</text><text x=\"-20\" y=\"916\" text-anchor=\"start\">bulging scar</text></g>\n</svg>\n",
+   "hidden": [
+    "#thr",
+    "#b-h",
+    "#b-e",
+    "#b-s",
+    "#b-g",
+    "#b-x",
+    "#l-x",
+    "#l-a"
+   ],
+   "steps": [
+    {
+     "do": "to",
+     "target": "#pa",
+     "dur": 0.01,
+     "to": {
+      "x": -70,
+      "y": 20
+     }
+    },
+    {
+     "do": "to",
+     "target": "#pp",
+     "dur": 0.01,
+     "to": {
+      "x": 70,
+      "y": 20
+     }
+    },
+    {
+     "cue": "a",
+     "do": "to",
+     "target": "#lw",
+     "dur": 1.6,
+     "ease": "power2.inOut",
+     "note": "A left ventricular aneurysm: thinned scar that bulges.",
+     "to": {
+      "attr": {
+       "d": "M176 300 C160 596 300 884 450 904 C600 884 740 596 724 300 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#lc",
+     "dur": 1.6,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M208 300 C196 566 318 850 450 866 C582 850 704 566 692 300 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#la",
+     "dur": 1.6,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M208 300 L250 170 C270 96 630 96 650 170 L692 300 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#law",
+     "dur": 1.6,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M170 300 L212 164 C240 54 660 54 688 164 L730 300 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#ant",
+     "dur": 1.6,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M208 300 L398 404"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#post",
+     "dur": 1.6,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M692 300 L502 404"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#ca",
+     "dur": 1.6,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M398 404 L302 620"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#cp",
+     "dur": 1.6,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M502 404 L598 620"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#pa",
+     "dur": 1.6,
+     "ease": "power2.inOut",
+     "to": {
+      "x": -70,
+      "y": 20
+     }
+    },
+    {
+     "do": "to",
+     "target": "#pp",
+     "dur": 1.6,
+     "ease": "power2.inOut",
+     "to": {
+      "x": 70,
+      "y": 20
+     }
+    },
+    {
+     "cue": "a",
+     "do": "to",
+     "target": "#scar",
+     "dur": 1.6,
+     "ease": "power2.inOut",
+     "to": {
+      "attr": {
+       "d": "M262 610 C320 760 400 862 450 866 C500 862 580 760 638 610 C690 640 584 900 450 904 C316 900 210 640 262 610 Z"
+      }
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-a",
+     "at": 0.8
+    },
+    {
+     "cue": "h",
+     "do": "show",
+     "target": "#b-h",
+     "pop": true,
+     "note": "Indications: symptoms of heart failure, ..."
+    },
+    {
+     "cue": "e",
+     "do": "show",
+     "target": "#b-e",
+     "pop": true,
+     "note": "... an ejection fraction below 40 percent, ..."
+    },
+    {
+     "cue": "t",
+     "do": "show",
+     "target": "#thr",
+     "pop": true,
+     "note": "... embolism from a thrombus in the aneurysm, ..."
+    },
+    {
+     "do": "flow",
+     "path": "#fe",
+     "at": 1.6,
+     "until": "g",
+     "count": 2,
+     "dur": 2.0,
+     "color": "#5A2E22",
+     "r": 10
+    },
+    {
+     "do": "show",
+     "target": "#b-s",
+     "at": 2.0,
+     "pop": true
+    },
+    {
+     "do": "hide",
+     "target": "#l-a",
+     "dur": 0.2
+    },
+    {
+     "cue": "g",
+     "do": "pulse",
+     "target": "#scar",
+     "times": 2,
+     "scale": 1.04,
+     "note": "... or an aneurysm that keeps growing."
+    },
+    {
+     "do": "show",
+     "target": "#b-g",
+     "at": 0.4,
+     "pop": true
+    },
+    {
+     "cue": "x",
+     "do": "show",
+     "target": "#b-x",
+     "pop": true,
+     "note": "Size alone, such as 15 percent of the surface, is not an indication."
+    },
+    {
+     "do": "draw",
+     "target": "#strike",
+     "at": 1.0,
+     "dur": 0.5
+    },
+    {
+     "do": "show",
+     "target": "#l-x",
+     "at": 1.4
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "say": "{a}The scar is excluded with a patch, which restores the shape of the ventricle. {b}Angina and ventricular arrhythmias are further indications.",
+   "title": "The repair",
+   "items": [
+    {
+     "cue": "a",
+     "text": "A **patch** excludes the scar and restores the shape",
+     "icon": "check"
+    },
+    {
+     "cue": "b",
+     "text": "Also: **angina,** ventricular **arrhythmias**"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Failure, a low ejection fraction, emboli and growth are reasons to repair. {answer}An aneurysm exceeding 15 percent of the surface is not, by itself.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Failure · EF below 40 · emboli · growth"
+    }
+   ],
+   "answer": "E · **Size alone (15% of the surface)**"
+  }
+ ],
+ "look": "plate"
+}

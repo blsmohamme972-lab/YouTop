@@ -1,0 +1,206 @@
+{
+ "id": "jh-q0163",
+ "topic": "Aortic root surgery",
+ "source": "Johns Hopkins · Q33.3",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which has been shown to reduce aneurysm growth in Loeys-Dietz syndrome?",
+   "text": "Which reduces **aneurysm growth** in **Loeys-Dietz** syndrome?"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}B. {state}Angiotensin two receptor blockers.",
+   "options": [
+    "Doxycycline",
+    "ARB2 inhibitors",
+    "Beta-blockers",
+    "Diuretics",
+    "ACE inhibitors"
+   ],
+   "correct": 1,
+   "statement": "**Angiotensin II receptor blockers,** such as losartan."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Blocking the signal",
+   "say": "{g}In Loeys-Dietz syndrome the aorta enlarges quickly, and it can dissect while still small. {a}Angiotensin two lands on its receptor in the aortic wall, {t}and drives the TGF beta signalling that weakens it. {b}A receptor blocker, such as losartan, sits on the receptor. The signal stops there, {s}and the aneurysm grows more slowly.",
+   "svg": "<svg viewBox=\"-10 80 1030 860\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><g id=\"roots\"><path class=\"muscle\" d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\"/><path d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" fill=\"url(#hatch)\" stroke=\"none\" opacity=\".55\"/><mask id=\"s3k1\"><path d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" fill=\"#fff\"/><path d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" fill=\"#000\" transform=\"translate(-9 -11)\"/></mask><path class=\"shade\" d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" mask=\"url(#s3k1)\"/></g><path id=\"rooto\" d=\"M376 634 L524 634 L548 890 L378 890 Z\" fill=\"#F7DAD3\"/><g id=\"rootm\"><path d=\"M528 640 C534 720 542 800 550 880\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"16\" stroke-linecap=\"round\"/><path d=\"M528 640 C534 720 542 800 550 880\" fill=\"none\" stroke=\"#F1E6CB\" stroke-width=\"10\" stroke-linecap=\"round\"/></g><g id=\"rootlc\"><path d=\"M572 510 C628 500 668 530 698 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"20\"/><path class=\"body\" d=\"M572 510 C628 500 668 530 698 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"16\"/><path d=\"M572 510 C628 500 668 530 698 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"4.8\" transform=\"translate(-2.2 -2.6)\"/></g><g id=\"rootrc\"><path d=\"M328 510 C272 500 232 530 202 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"20\"/><path class=\"body\" d=\"M328 510 C272 500 232 530 202 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"16\"/><path d=\"M328 510 C272 500 232 530 202 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"4.8\" transform=\"translate(-2.2 -2.6)\"/></g><g id=\"root\"><path d=\"M372 640 C342 610 322 570 322 520 C322 470 360 440 366 410 L366 120 L534 120 L534 410 C540 440 578 470 578 520 C578 570 558 610 528 640 Z\" fill=\"#F7DAD3\" stroke=\"#8C2B21\" stroke-width=\"26\" stroke-linejoin=\"round\"/><path d=\"M372 640 C342 610 322 570 322 520 C322 470 360 440 366 410 L366 120 L534 120 L534 410 C540 440 578 470 578 520 C578 570 558 610 528 640 Z\" fill=\"#F7DAD3\" stroke=\"#D9584A\" stroke-width=\"19\" stroke-linejoin=\"round\"/><path d=\"M372 640 C342 610 322 570 322 520 C322 470 360 440 366 410 L366 120 L534 120 L534 410 C540 440 578 470 578 520 C578 570 558 610 528 640 Z\" fill=\"#F7DAD3\" stroke=\"#F08A7B\" stroke-width=\"5.3\" stroke-linejoin=\"round\" transform=\"translate(-3.0 -1.9)\"/></g><rect class=\"cap\" x=\"326\" y=\"98\" width=\"248\" height=\"24\" fill=\"#F3F0EA\"/><path d=\"M386 641 L514 641\" stroke=\"#F7DAD3\" stroke-width=\"30\"/><g id=\"rootL\"><path d=\"M372 640 C380 564 420 540 446 580\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"15\" stroke-linecap=\"round\"/><path d=\"M372 640 C380 564 420 540 446 580\" fill=\"none\" stroke=\"#F1E6CB\" stroke-width=\"9\" stroke-linecap=\"round\"/></g><g id=\"rootR\"><path d=\"M528 640 C520 564 480 540 454 580\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"15\" stroke-linecap=\"round\"/><path d=\"M528 640 C520 564 480 540 454 580\" fill=\"none\" stroke=\"#F1E6CB\" stroke-width=\"9\" stroke-linecap=\"round\"/></g>\n  <path d=\"M800 300 L800 620\" stroke=\"#8F8A80\" stroke-width=\"10\" stroke-linecap=\"round\"/><text class=\"s\" x=\"812\" y=\"290\">cell of the aortic wall</text>\n  <path id=\"rec\" d=\"M840 410 C800 410 800 490 840 490\" fill=\"none\" stroke=\"#8E5C80\" stroke-width=\"14\" stroke-linecap=\"round\"/>\n  <path id=\"lig\" d=\"M1000 300 C940 360 880 420 828 450\" fill=\"none\" stroke=\"none\"/>\n  <path id=\"sig\" d=\"M790 450 C740 450 700 440 650 420\" fill=\"none\" stroke=\"none\"/>\n  <g id=\"arb\"><path d=\"M822 424 L866 450 L822 476 Z\" fill=\"#2D6CB0\" stroke=\"#1B4575\" stroke-width=\"4\" stroke-linejoin=\"round\"/></g>\n  <g id=\"l-g\"><text class=\"bad\" x=\"10\" y=\"200\" text-anchor=\"start\">Loeys-Dietz:</text><text class=\"bad\" x=\"10\" y=\"236\" text-anchor=\"start\">the aneurysm</text><text class=\"bad\" x=\"10\" y=\"272\" text-anchor=\"start\">grows fast</text></g>\n  <g id=\"l-2\"><path class=\"lead\" d=\"M880 536 L826 486\"/><circle class=\"dot\" cx=\"826\" cy=\"486\" r=\"6\"/><text class=\"s\" x=\"850\" y=\"560\" text-anchor=\"start\">angiotensin II</text><text class=\"s\" x=\"850\" y=\"590\" text-anchor=\"start\">receptor</text></g>\n  <g id=\"l-t\"><text class=\"hl\" x=\"660\" y=\"700\" text-anchor=\"start\">TGF-beta signalling</text><text class=\"hl\" x=\"660\" y=\"734\" text-anchor=\"start\">weakens the wall</text></g>\n  <g id=\"l-b\"><text class=\"good\" x=\"830\" y=\"350\" text-anchor=\"start\">ARB: receptor</text><text class=\"good\" x=\"830\" y=\"384\" text-anchor=\"start\">blocked</text></g>\n  <g id=\"l-s\"><text class=\"good\" x=\"10\" y=\"200\" text-anchor=\"start\">Growth</text><text class=\"good\" x=\"10\" y=\"236\" text-anchor=\"start\">slows</text></g>\n</svg>\n",
+   "hidden": [
+    "#arb",
+    "#l-g",
+    "#l-2",
+    "#l-t",
+    "#l-b",
+    "#l-s"
+   ],
+   "steps": [
+    {
+     "cue": "g",
+     "do": "to",
+     "target": "#root path",
+     "dur": 2.4,
+     "ease": "none",
+     "note": "Loeys-Dietz syndrome: fast growth, dissection at small sizes.",
+     "to": {
+      "attr": {
+       "d": "M372 640 C342 610 300 570 300 520 C300 470 338 440 344 410 L344 120 L556 120 L556 410 C562 440 600 470 600 520 C600 570 558 610 528 640 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#rootlc",
+     "dur": 2.4,
+     "to": {
+      "x": 22
+     }
+    },
+    {
+     "do": "to",
+     "target": "#rootrc",
+     "dur": 2.4,
+     "to": {
+      "x": -22
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-g",
+     "at": 0.3
+    },
+    {
+     "cue": "a",
+     "do": "flow",
+     "path": "#lig",
+     "until": "b",
+     "count": 5,
+     "dur": 1.4,
+     "color": "#8E5C80",
+     "r": 9,
+     "note": "Angiotensin II binds its receptor."
+    },
+    {
+     "do": "show",
+     "target": "#l-2",
+     "at": 0.4
+    },
+    {
+     "cue": "t",
+     "do": "flow",
+     "path": "#sig",
+     "until": "b",
+     "count": 4,
+     "dur": 1.2,
+     "color": "#C98A1B",
+     "r": 7,
+     "note": "It drives TGF-beta signalling in the wall."
+    },
+    {
+     "do": "show",
+     "target": "#l-t",
+     "at": 0.3
+    },
+    {
+     "do": "to",
+     "target": "#root path",
+     "dur": 3.0,
+     "ease": "none",
+     "to": {
+      "attr": {
+       "d": "M372 640 C342 610 276 570 276 520 C276 470 316 440 322 410 L322 120 L578 120 L578 410 C584 440 624 470 624 520 C624 570 558 610 528 640 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#rootlc",
+     "dur": 3.0,
+     "to": {
+      "x": 46
+     }
+    },
+    {
+     "do": "to",
+     "target": "#rootrc",
+     "dur": 3.0,
+     "to": {
+      "x": -46
+     }
+    },
+    {
+     "cue": "b",
+     "do": "show",
+     "target": "#arb",
+     "pop": true,
+     "note": "An angiotensin II receptor blocker (losartan) blocks it at the receptor."
+    },
+    {
+     "do": "show",
+     "target": "#l-b",
+     "at": 0.3
+    },
+    {
+     "do": "hide",
+     "target": "#l-t",
+     "dur": 0.3
+    },
+    {
+     "cue": "s",
+     "do": "to",
+     "target": "#root path",
+     "dur": 3.0,
+     "ease": "none",
+     "note": "Shown to slow aneurysm growth.",
+     "to": {
+      "attr": {
+       "d": "M372 640 C342 610 272 570 272 520 C272 470 312 440 318 410 L318 120 L582 120 L582 410 C588 440 628 470 628 520 C628 570 558 610 528 640 Z"
+      }
+     }
+    },
+    {
+     "do": "hide",
+     "target": "#l-g",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#l-s",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "say": "{a}Beta blockers are widely used, but they are not the book's answer. {b}Doxycycline, diuretics and ACE inhibitors are not either.",
+   "title": "The other drugs",
+   "items": [
+    {
+     "cue": "a",
+     "text": "Beta-blockers: widely used, **not** the answer"
+    },
+    {
+     "cue": "b",
+     "text": "Doxycycline, diuretics, ACE inhibitors: **no**",
+     "icon": "cross"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Block the receptor, and the signal that weakens the wall. {answer}Angiotensin two receptor blockers slow aneurysm growth in Loeys-Dietz syndrome.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Losartan: blocks the **receptor**"
+    }
+   ],
+   "answer": "B · **Angiotensin II receptor blockers**"
+  }
+ ],
+ "look": "plate"
+}
