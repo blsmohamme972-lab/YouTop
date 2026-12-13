@@ -1,0 +1,134 @@
+{
+ "id": "medcos-q0084",
+ "topic": "Left atrial myxoma",
+ "source": "MedCosmos · Q84",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which statements about left atrial myxoma are true?",
+   "text": "**Left atrial myxoma:** which are true?"
+  },
+  {
+   "type": "answer",
+   "say": "The answers are {reveal}A, C and D. {state}The commonest primary cardiac tumour, it can mimic collagen disease, and it grows into the cavity.",
+   "options": [
+    "Most common primary cardiac tumour",
+    "Best diagnosed by catheterization",
+    "Can mimic collagen vascular disease",
+    "Intracavitary growth",
+    "Multicentric origin"
+   ],
+   "correct": [
+    0,
+    2,
+    3
+   ],
+   "statement": "**A, C, D.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "A tumour on a stalk",
+   "say": "{s}Myxoma is the most common primary tumour of the heart. Most arise in the left atrium, from a single stalk near the fossa ovalis. {c}It grows into the cavity, and can swing into the mitral valve and block it. {e}Fragments can break off and embolize.",
+   "svg": "<svg viewBox=\"-200 30 1480 900\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><ellipse cx=\"500\" cy=\"900\" rx=\"300\" ry=\"26\" fill=\"#25282D\" opacity=\".16\" filter=\"url(#soft)\"/><g id=\"svc\"><path d=\"M330 40 L330 262\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#3F4D94\" stroke-width=\"82\"/><mask id=\"s3k1\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M330 40 L330 262\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"76\"/></mask><g mask=\"url(#s3k1)\"><path class=\"dk\" d=\"M330 40 L330 262\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#5B6EBA\" stroke-width=\"76\"/><path class=\"body\" d=\"M330 40 L330 262\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#7F92D6\" stroke-width=\"60.8\" transform=\"translate(-5.3 -6.1)\"/><path class=\"hi\" d=\"M330 40 L330 262\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#AEBBEC\" stroke-width=\"22.8\" transform=\"translate(-11.4 -12.9)\" opacity=\".85\"/></g></g><g id=\"pvs\"><path d=\"M960 300 L796 318 M960 404 L796 392\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"40\"/><mask id=\"s3k2\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M960 300 L796 318 M960 404 L796 392\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"34\"/></mask><g mask=\"url(#s3k2)\"><path class=\"dk\" d=\"M960 300 L796 318 M960 404 L796 392\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"34\"/><path class=\"body\" d=\"M960 300 L796 318 M960 404 L796 392\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"27.2\" transform=\"translate(-2.4 -2.7)\"/><path class=\"hi\" d=\"M960 300 L796 318 M960 404 L796 392\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"10.2\" transform=\"translate(-5.1 -5.8)\" opacity=\".85\"/></g></g><g id=\"body\"><path class=\"wall\" d=\"M300 196 C186 220 146 320 152 430 C160 610 330 790 520 884 C706 790 850 610 856 430 C862 318 820 214 704 196 C628 184 566 196 506 214 C442 196 372 184 300 196 Z\"/><mask id=\"s3k3\"><path d=\"M300 196 C186 220 146 320 152 430 C160 610 330 790 520 884 C706 790 850 610 856 430 C862 318 820 214 704 196 C628 184 566 196 506 214 C442 196 372 184 300 196 Z\" fill=\"#fff\"/><path d=\"M300 196 C186 220 146 320 152 430 C160 610 330 790 520 884 C706 790 850 610 856 430 C862 318 820 214 704 196 C628 184 566 196 506 214 C442 196 372 184 300 196 Z\" fill=\"#000\" transform=\"translate(-9 -11)\"/></mask><path class=\"shade\" d=\"M300 196 C186 220 146 320 152 430 C160 610 330 790 520 884 C706 790 850 610 856 430 C862 318 820 214 704 196 C628 184 566 196 506 214 C442 196 372 184 300 196 Z\" mask=\"url(#s3k3)\"/></g><path id=\"ra\" d=\"M206 300 C210 246 300 236 410 244 L490 254 L490 448 L214 448 C204 402 202 348 206 300 Z\" fill=\"#DDE2F4\" stroke=\"#A9574A\" stroke-width=\"2.5\"/><path id=\"la\" d=\"M510 254 L600 244 C706 236 790 250 798 306 C804 352 800 404 790 448 L510 448 Z\" fill=\"#F7DAD3\" stroke=\"#A9574A\" stroke-width=\"2.5\"/><path id=\"rv\" d=\"M204 496 L466 496 L482 806 C380 766 250 650 204 496 Z\" fill=\"#DDE2F4\" stroke=\"#A9574A\" stroke-width=\"2.5\"/><path id=\"lv\" d=\"M536 496 L786 496 C774 646 664 800 528 852 C518 724 524 600 536 496 Z\" fill=\"#F7DAD3\" stroke=\"#A9574A\" stroke-width=\"2.5\"/><g id=\"tv\"><path class=\"tissue\" style=\"stroke-width:2.5\" d=\"M214 470 C236 520 270 560 300 584 C290 548 270 508 262 470 Z\"/><path class=\"tissue\" style=\"stroke-width:2.5\" d=\"M466 470 C452 520 430 560 404 586 C410 548 420 508 418 470 Z\"/></g><g id=\"mv\"><path id=\"mva1\" class=\"tissue\" style=\"stroke-width:2.5\" d=\"M538 470 C548 520 566 556 596 584 C600 548 606 508 610 470 Z\"/><path id=\"mva2\" class=\"tissue\" style=\"stroke-width:2.5\" d=\"M610 470 C610 508 612 548 616 586 C652 560 660 520 664 470 Z\"/><path class=\"tissue\" style=\"stroke-width:2.5\" d=\"M786 470 C772 520 746 560 716 586 C722 548 734 508 734 470 Z\"/></g><g id=\"h-sv\"><path d=\"M484 258 C496 252 504 252 516 258 L516 300 C504 306 496 306 484 300 Z\" fill=\"#C9B6DA\"/><path d=\"M484 258 C496 252 504 252 516 258 M484 300 C496 306 504 306 516 300\" fill=\"none\" stroke=\"#8C3B30\" stroke-width=\"7\" stroke-linecap=\"round\"/></g><g id=\"h-sec\"><path d=\"M484 320 C496 314 504 314 516 320 L516 392 C504 398 496 398 484 392 Z\" fill=\"#C9B6DA\"/><path d=\"M484 320 C496 314 504 314 516 320 M484 392 C496 398 504 398 516 392\" fill=\"none\" stroke=\"#8C3B30\" stroke-width=\"7\" stroke-linecap=\"round\"/></g><g id=\"h-pri\"><path d=\"M484 408 C496 402 504 402 516 408 L516 448 C504 454 496 454 484 448 Z\" fill=\"#C9B6DA\"/><path d=\"M484 408 C496 402 504 402 516 408 M484 448 C496 454 504 454 516 448\" fill=\"none\" stroke=\"#8C3B30\" stroke-width=\"7\" stroke-linecap=\"round\"/></g><path id=\"h-vsd\" d=\"M462 530 L540 530 L540 586 L462 586 Z\" fill=\"#C9B6DA\"/><path id=\"f-lr\" d=\"M700 330 C620 340 560 356 500 356 C420 356 360 380 330 450 C310 520 320 600 360 680\" fill=\"none\" stroke=\"none\"/><path id=\"f-rl\" d=\"M300 330 C380 340 440 356 500 356 C580 356 640 370 680 400\" fill=\"none\" stroke=\"none\"/><path id=\"f-mr\" d=\"M650 720 C630 640 616 560 614 490 C612 430 640 380 690 330\" fill=\"none\" stroke=\"none\"/><path id=\"f-pri\" d=\"M700 390 C620 410 560 428 500 428 C430 428 380 440 340 470\" fill=\"none\" stroke=\"none\"/>\n  <g id=\"my\"><path d=\"M516 350 C540 350 560 360 570 380\" fill=\"none\" stroke=\"#8C6A48\" stroke-width=\"6\"/>\n    <path d=\"M560 380 C600 350 680 360 700 400 C716 440 690 480 650 486 C610 492 570 470 560 440 C552 420 552 396 560 380 Z\" fill=\"#E8D4A8\" stroke=\"#9A7A44\" stroke-width=\"4\"/>\n    <circle cx=\"620\" cy=\"420\" r=\"9\" fill=\"#F4E6C4\"/><circle cx=\"660\" cy=\"450\" r=\"7\" fill=\"#F4E6C4\"/></g>\n  <path id=\"emb\" d=\"M650 486 C700 560 740 640 760 720\" fill=\"none\" stroke=\"none\"/>\n  <g id=\"l-s\"><path class=\"lead\" d=\"M860 108 L530 352\"/><circle class=\"dot\" cx=\"530\" cy=\"352\" r=\"6\"/><text class=\"good\" x=\"870\" y=\"120\" text-anchor=\"start\">one stalk, near the</text><text class=\"good\" x=\"870\" y=\"156\" text-anchor=\"start\">fossa ovalis, in the</text><text class=\"good\" x=\"870\" y=\"192\" text-anchor=\"start\">left atrium</text></g>\n  <g id=\"l-c\"><path class=\"lead\" d=\"M860 488 L640 486\"/><circle class=\"dot\" cx=\"640\" cy=\"486\" r=\"6\"/><text class=\"good\" x=\"870\" y=\"500\" text-anchor=\"start\">it grows into the</text><text class=\"good\" x=\"870\" y=\"536\" text-anchor=\"start\">cavity: it can block</text><text class=\"good\" x=\"870\" y=\"572\" text-anchor=\"start\">the mitral valve</text></g>\n  <g id=\"l-e\"><path class=\"lead\" d=\"M860 708 L740 680\"/><circle class=\"dot\" cx=\"740\" cy=\"680\" r=\"6\"/><text class=\"bad\" x=\"870\" y=\"720\" text-anchor=\"start\">fragments embolize</text></g>\n</svg>\n",
+   "hidden": [
+    "#h-sv",
+    "#h-sec",
+    "#h-pri",
+    "#h-vsd",
+    "#my",
+    "#l-s",
+    "#l-c",
+    "#l-e"
+   ],
+   "steps": [
+    {
+     "cue": "s",
+     "do": "show",
+     "target": "#my",
+     "dur": 0.8,
+     "note": "Left atrial myxoma on a stalk."
+    },
+    {
+     "do": "show",
+     "target": "#l-s",
+     "at": 0.6
+    },
+    {
+     "cue": "c",
+     "do": "to",
+     "target": "#my",
+     "dur": 0.8,
+     "repeat": 3,
+     "yoyo": true,
+     "note": "Intracavitary: prolapses into the mitral valve.",
+     "to": {
+      "y": 70
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-c",
+     "at": 0.6
+    },
+    {
+     "cue": "e",
+     "do": "flow",
+     "path": "#emb",
+     "count": 3,
+     "dur": 1.4,
+     "color": "#C3952E",
+     "r": 10,
+     "note": "Embolization."
+    },
+    {
+     "do": "show",
+     "target": "#l-e",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "say": "{m}Fever, weight loss, joint pains and a raised sedimentation rate can mimic collagen vascular disease. {d}The diagnosis is made by echocardiography; catheterization can dislodge the tumour. And its origin is single, not multicentric.",
+   "title": "Mimic and diagnosis",
+   "sides": [
+    {
+     "cue": "m",
+     "title": "It can mimic",
+     "tone": "",
+     "lines": [
+      "Fever, weight loss",
+      "Arthralgia",
+      "Raised ESR"
+     ]
+    },
+    {
+     "cue": "d",
+     "title": "Diagnose it",
+     "tone": "good",
+     "lines": [
+      "Echocardiography",
+      "Not catheterization",
+      "Single stalk"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Commonest, on a stalk, into the cavity, a great mimic. {answer}A, C and D.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Myxoma: **echo** for diagnosis"
+    }
+   ],
+   "answer": "A, C, D"
+  }
+ ],
+ "look": "plate"
+}
