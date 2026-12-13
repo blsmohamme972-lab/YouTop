@@ -5,18 +5,22 @@ def _id():
     _k[0] += 1
     return f"k{_k[0]}"
 
-DEFS = '<defs><filter id="soft" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="16"/></filter></defs>'
+DEFS = '<defs><filter id="soft" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="16"/></filter></defs>'      # kept for old sources; new drawings use gradients (a phone draws them faster)
 
 def ground(cx, cy, rx, ry=26):
     """The one soft contact shadow under the object."""
-    return f'<ellipse cx="{cx}" cy="{cy}" rx="{rx}" ry="{ry}" fill="#25282D" opacity=".16" filter="url(#soft)"/>'
+    g = _id()
+    return (f'<defs><radialGradient id="{g}"><stop offset="0" stop-color="#25282D" stop-opacity=".2"/><stop offset=".55" stop-color="#25282D" stop-opacity=".1"/>'
+            f'<stop offset="1" stop-color="#25282D" stop-opacity="0"/></radialGradient></defs><ellipse cx="{cx}" cy="{cy}" rx="{rx * 1.12:.0f}" ry="{ry * 1.9:.0f}" fill="url(#{g})"/>')
 
 def cel(d, cls, ident="", dx=-9, dy=-11, hatch=False, style=""):
-    """A closed shape: flat colour, own-colour outline, and a darker rim on the lower right."""
-    m = _id(); i = f' id="{ident}"' if ident else ""; st = f' style="{style}"' if style else ""
+    """A closed shape: flat colour, own-colour outline, a darker rim on the lower right and a gentle light from the upper left."""
+    m = _id(); g = _id(); i = f' id="{ident}"' if ident else ""; st = f' style="{style}"' if style else ""
     out = f'<g{i}><path class="{cls}"{st} d="{d}"/>'
     if hatch: out += f'<path d="{d}" fill="url(#hatch)" stroke="none" opacity=".55"/>'
-    return out + (f'<mask id="{m}"><path d="{d}" fill="#fff"/><path d="{d}" fill="#000" transform="translate({dx} {dy})"/></mask>'
+    return out + (f'<defs><linearGradient id="{g}" x1=".05" y1="0" x2=".8" y2=".9"><stop offset="0" stop-color="#fff" stop-opacity=".34"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>'
+                  f'<path d="{d}" fill="url(#{g})" stroke="none"/>'
+                  f'<mask id="{m}"><path d="{d}" fill="#fff"/><path d="{d}" fill="#000" transform="translate({dx} {dy})"/></mask>'
                   f'<path class="shade" d="{d}" mask="url(#{m})"/></g>')
 
 PAL = {  # light, base, dark, outline, lumen
@@ -31,15 +35,19 @@ TUBE = {k: (v[1], v[3]) for k, v in PAL.items()}
 BOX = 'maskUnits="userSpaceOnUse" x="-400" y="-400" width="2000" height="2000"'
 
 def tube(d, w, kind="art", ident="", cap="butt", dx=None, dy=None):
-    """A vessel as a lit cylinder: outline, a dark edge, the body and a pale stripe towards the light (upper left).
-    Classes inside: .dk .body .hi (dye all three to change its colour)."""
+    """A vessel as a lit cylinder: outline, a dark edge, the body and pale stripes towards the light (upper left).
+    Classes inside: .dk .body .hi (dye all three to change its colour); morph or draw it with "#id path"."""
     li, ba, dk, ol, _ = PAL[kind]; m = _id(); i = f' id="{ident}"' if ident else ""
     s = f'fill="none" stroke-linecap="{cap}" stroke-linejoin="round"'
+    T = lambda f: f'transform="translate({-w * f * .9:.1f} {-w * f:.1f})"'
     return (f'<g{i}><path d="{d}" {s} stroke="{ol}" stroke-width="{w + 6}"/>'
             f'<mask id="{m}" {BOX}><path d="{d}" {s} stroke="#fff" stroke-width="{w}"/></mask><g mask="url(#{m})">'
             f'<path class="dk" d="{d}" {s} stroke="{dk}" stroke-width="{w}"/>'
-            f'<path class="body" d="{d}" {s} stroke="{ba}" stroke-width="{w * .8:.1f}" transform="translate({-w * .07:.1f} {-w * .08:.1f})"/>'
-            f'<path class="hi" d="{d}" {s} stroke="{li}" stroke-width="{w * .3:.1f}" transform="translate({-w * .15:.1f} {-w * .17:.1f})" opacity=".85"/></g></g>')
+            f'<path class="body" d="{d}" {s} stroke="{ba}" stroke-width="{w * .92:.1f}" {T(.03)} opacity=".55"/>'
+            f'<path class="body" d="{d}" {s} stroke="{ba}" stroke-width="{w * .8:.1f}" {T(.075)}/>'
+            f'<path class="hi" d="{d}" {s} stroke="{li}" stroke-width="{w * .52:.1f}" {T(.115)} opacity=".45"/>'
+            f'<path class="hi" d="{d}" {s} stroke="{li}" stroke-width="{w * .3:.1f}" {T(.16)} opacity=".8"/>'
+            f'<path class="sp" d="{d}" {s} stroke="#fff" stroke-width="{max(1.6, w * .07):.1f}" {T(.205)} opacity=".5"/></g></g>')
 
 def cut(x, y, w, ang=0, kind="art"):
     """The cut end of a vessel of width w at (x, y); ang is the direction of the vessel in degrees (0 = runs left to right)."""
@@ -48,10 +56,16 @@ def cut(x, y, w, ang=0, kind="art"):
             f'<ellipse cx="{x}" cy="{y}" rx="{w * .13:.1f}" ry="{w * .36:.1f}" fill="{lu}"/></g>')
 
 def vol(d, kind="mus", ident="", lx=.3, ly=.25, sw=3.5, r=.95):
-    """A closed shape with volume: lit from the upper left, its own darker outline. Morph with to("#id path", attr={"d": ...})."""
-    li, ba, dk, ol, _ = PAL[kind]; g = _id(); i = f' id="{ident}"' if ident else ""
-    return (f'<g{i}><defs><radialGradient id="{g}" cx="{lx}" cy="{ly}" r="{r}"><stop offset="0" stop-color="{li}"/><stop offset=".5" stop-color="{ba}"/><stop offset="1" stop-color="{dk}"/></radialGradient></defs>'
-            f'<path class="body" d="{d}" fill="url(#{g})" stroke="{ol}" stroke-width="{sw}" stroke-linejoin="round"/></g>')
+    """A closed shape with volume: lit from the upper left, a core shadow on the lower right, a soft highlight, its own
+    darker outline. Morph with to("#id path", attr={"d": ...}); dye with to("#id .body", fill=...)."""
+    li, ba, dk, ol, _ = PAL[kind]; g, h, sh, c = _id(), _id(), _id(), _id(); i = f' id="{ident}"' if ident else ""
+    return (f'<g{i}><defs><radialGradient id="{g}" cx="{lx}" cy="{ly}" r="{r}"><stop offset="0" stop-color="{li}"/><stop offset=".5" stop-color="{ba}"/><stop offset="1" stop-color="{dk}"/></radialGradient>'
+            f'<radialGradient id="{h}" cx="{lx}" cy="{ly - .03:.2f}" r=".36"><stop offset="0" stop-color="#fff" stop-opacity=".5"/><stop offset=".45" stop-color="#fff" stop-opacity=".16"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>'
+            f'<linearGradient id="{sh}" x1=".15" y1=".05" x2=".95" y2=".98"><stop offset=".5" stop-color="{ol}" stop-opacity="0"/><stop offset="1" stop-color="{ol}" stop-opacity=".46"/></linearGradient>'
+            f'<clipPath id="{c}"><path d="{d}"/></clipPath></defs>'
+            f'<path class="body" d="{d}" fill="url(#{g})" stroke="{ol}" stroke-width="{sw}" stroke-linejoin="round"/>'
+            f'<path d="{d}" fill="url(#{sh})" stroke="none"/><path d="{d}" fill="url(#{h})" stroke="none"/>'
+            f'<g clip-path="url(#{c})"><path d="{d}" fill="none" stroke="{dk}" stroke-width="34" opacity=".09"/><path d="{d}" fill="none" stroke="{dk}" stroke-width="16" opacity=".12"/></g></g>')
 
 def gloss(d, w=10, o=.38):
     """A soft highlight drawn along a lit edge."""
