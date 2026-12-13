@@ -1,0 +1,135 @@
+{
+ "id": "shahzad-q0072",
+ "topic": "Contractility",
+ "source": "Shahzad · Q72",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. What is d P d t?",
+   "text": "**dP/dt** is defined as"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}E. {state}The rate of myocardial fibre shortening.",
+   "options": [
+    "Rate of left atrial pressure change with time",
+    "Rate of cardiac index with time",
+    "Rate of myocardial fibre lengthening",
+    "Rate of relaxation of myocardium",
+    "Rate of myocardial fibre shortening"
+   ],
+   "correct": 4,
+   "statement": "dP/dt reflects how fast the **fibres shorten.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "The steepest point",
+   "say": "{p}This is left ventricular pressure through one beat. d P d t is how fast that pressure rises. {s}Its maximum, early in contraction, is the steepest part of the climb. {f}It is used as an index of contractility: how fast the muscle fibres shorten. {n}Normally about sixteen hundred millimetres of mercury per second; under twelve hundred in a diseased ventricle.",
+   "svg": "<svg viewBox=\"40 100 940 820\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><g id=\"ax\"><path d=\"M110 180 L110 800 L920 800\" fill=\"none\" stroke=\"#8F8A80\" stroke-width=\"4\" stroke-linecap=\"round\"/><text class=\"s\" x=\"515.0\" y=\"844\" text-anchor=\"middle\">time</text><text class=\"s\" x=\"88\" y=\"490.0\" text-anchor=\"middle\" transform=\"rotate(-90 88 490.0)\">LV pressure</text></g>\n  <path id=\"lv\" d=\"M120 760 L260 760 C290 758 310 600 340 470 C370 330 440 280 520 290 C580 300 610 420 630 560 C650 700 670 756 700 760 L900 760\" fill=\"none\" stroke=\"#C0392B\" stroke-width=\"7\"/>\n  <path id=\"tan\" d=\"M250 860 L420 160\" stroke=\"#2F7D5B\" stroke-width=\"6\" stroke-dasharray=\"14 8\"/>\n  <circle id=\"pt\" cx=\"328\" cy=\"520\" r=\"14\" fill=\"#2F7D5B\"/>\n  <g id=\"fib\"><rect x=\"640\" y=\"200\" width=\"260\" height=\"60\" rx=\"30\" fill=\"#E7A193\" stroke=\"#A9574A\" stroke-width=\"4\"/><path d=\"M670 230 L870 230\" stroke=\"#C97868\" stroke-width=\"4\" stroke-dasharray=\"8 8\"/></g>\n  <g id=\"l-s\"><text class=\"good\" x=\"440\" y=\"470\" text-anchor=\"start\">the steepest rise:</text><text class=\"good\" x=\"440\" y=\"504\" text-anchor=\"start\">max dP/dt</text></g>\n  <g id=\"l-f\"><text class=\"hl\" x=\"640\" y=\"320\" text-anchor=\"start\">= how fast the</text><text class=\"hl\" x=\"640\" y=\"354\" text-anchor=\"start\">fibres shorten</text></g>\n  <g id=\"l-n\"><text x=\"140\" y=\"906\" text-anchor=\"start\">normal ≈ 1600 mmHg/s; under 1200 in a sick ventricle</text></g>\n</svg>\n",
+   "hidden": [
+    "#lv",
+    "#tan",
+    "#pt",
+    "#fib",
+    "#l-s",
+    "#l-f",
+    "#l-n"
+   ],
+   "steps": [
+    {
+     "cue": "p",
+     "do": "draw",
+     "target": "#lv",
+     "dur": 2.0,
+     "ease": "none",
+     "note": "dP/dt: rate of change of ventricular pressure."
+    },
+    {
+     "cue": "s",
+     "do": "show",
+     "target": "#tan",
+     "dur": 0.6,
+     "note": "Max dP/dt: early in isovolumetric contraction."
+    },
+    {
+     "do": "show",
+     "target": "#pt",
+     "at": 0.3,
+     "pop": true
+    },
+    {
+     "do": "show",
+     "target": "#l-s",
+     "at": 0.4
+    },
+    {
+     "cue": "f",
+     "do": "show",
+     "target": "#fib",
+     "dur": 0.5,
+     "note": "An index of the initial velocity of fibre shortening."
+    },
+    {
+     "do": "to",
+     "target": "#fib",
+     "at": 0.6,
+     "dur": 0.4,
+     "repeat": 5,
+     "yoyo": true,
+     "to": {
+      "scaleX": 0.7,
+      "svgOrigin": "770 230"
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-f",
+     "at": 0.4
+    },
+    {
+     "cue": "n",
+     "do": "show",
+     "target": "#l-n",
+     "note": "Normal max LV dP/dt ≈ 1600 mmHg/s; < 1200 with myocardial disease."
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "Why not the others? {a}It is ventricular, not atrial, pressure. {b}It is not cardiac index. {c}And it measures shortening, not lengthening or relaxation.",
+   "items": [
+    {
+     "cue": "a",
+     "option": "A · left atrial pressure",
+     "why": "**ventricular**"
+    },
+    {
+     "cue": "b",
+     "option": "B · cardiac index",
+     "why": "**pressure** over time"
+    },
+    {
+     "cue": "c",
+     "option": "C, D · lengthening, relaxation",
+     "why": "**shortening**"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}A steep climb means a strong squeeze. {answer}d P d t reflects the rate of myocardial fibre shortening.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Max dP/dt: **contractility**"
+    }
+   ],
+   "answer": "E · **Rate of fibre shortening**"
+  }
+ ],
+ "look": "plate"
+}
