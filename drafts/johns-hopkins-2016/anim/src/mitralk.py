@@ -253,7 +253,7 @@ def _gapd(t0, t1, w):
         t = t0 + (t1 - t0) * i / 6; phi = 375 - 210 * t; k = math.sin(math.pi * i / 6)
         up.append(_edge(G0, phi, _hc(phi) + w * k)); lo.append(_edge(G0, phi, _hc(phi) - w * .45 * k))
     return _sp([up[0] + ("c",)] + up[1:-1] + [up[-1] + ("c",)] + lo[1:-1][::-1])
-GAP = {"shut": _gapd(.3, .7, 0), "central": _gapd(.14, .86, 30), "p2": _gapd(.36, .64, 26), "p3": _gapd(.07, .38, 24), "p1": _gapd(.62, .93, 24)}   # the regurgitant orifice: morph "#mv-gap"
+GAP = {"shut": _gapd(.3, .7, 0), "central": _gapd(.2, .8, 19), "p2": _gapd(.36, .64, 26), "p3": _gapd(.07, .38, 24), "p1": _gapd(.62, .93, 24)}   # the regurgitant orifice: morph "#mv-gap"
 _B = _edge(G0, 269, _hc(269))                 # the middle of the line of coaptation
 def _cleftd(w):
     bx, by = _B
@@ -294,9 +294,10 @@ def _mv_layer(name, var, state):
         return '<g id="cleft-sut">' + "".join(f'<path {SUT} style="stroke-width:4.5" d="M{_n(_B[0] - 13)} {y} L{_n(_B[0] + 15)} {y + 3}"/>' for y in (486, 524, 562, 600, 636)) + '</g>'
     if name == "mac":
         rnd = random.Random(4); F = [204 + 12 * i for i in range(12)]
-        outer = [_off(g, f, 22 + rnd.uniform(-5, 7)) for f in F]; inner = [_edge(g, f, 13 + rnd.uniform(-5, 6)) for f in F][::-1]
+        outer = [_off(g, f, 20 + rnd.uniform(-7, 8)) for f in F]; inner = [_edge(g, f, 12 + rnd.uniform(-7, 8)) for f in F][::-1]
+        nod = "".join(vol(_blob(*_edge(g, f, rnd.uniform(-9, 10)), rnd.uniform(9, 15), 7, i + 3, .25), "bone", sw=2.2) for i, f in enumerate(range(210, 332, 11)))
         fac = " ".join(f"M{_pp(_off(g, f + 5, 12))} L{_pp(_edge(g, f + 8, 6))}" for f in F[:-1])
-        return '<g id="mac">' + vol(_sp(outer + inner), "bone", sw=3, lx=.3, ly=.3) + f'<path d="{fac}" fill="none" stroke="{_c("bone", 3)}" stroke-width="2.2" stroke-linecap="round" opacity=".75"/></g>'
+        return '<g id="mac">' + vol(_sp(outer + inner), "bone", sw=3, lx=.3, ly=.3) + f'<path d="{fac}" fill="none" stroke="{_c("bone", 3)}" stroke-width="2.2" stroke-linecap="round" opacity=".75"/>' + nod + '</g>'
     if name == "veg": return veg(474, 648, 36)
     if name == "perf":
         return f'<g id="perf"><path d="{_blob(556, 468, 27, 9, 3, .16)}" fill="{_c("tis", 2)}" stroke="{_c("tis", 3)}" stroke-width="2.5"/><path d="{_blob(556, 468, 19, 9, 3, .2)}" fill="{dark}" stroke="{_c("tis", 4)}" stroke-width="2"/></g>'

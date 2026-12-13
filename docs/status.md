@@ -6,6 +6,12 @@ Updated 2026-12-13, daytime (Animations, "ten times better and faster": IN PROGR
 
 ## 2026-12-13, DAYTIME: ANIMATIONS "TEN TIMES BETTER AND FASTER" (IN PROGRESS; start here)
 
+**STOPPED BY THE OWNER at 19:45 UTC on 2026-12-13.** They wrote «Stop» and ended the three helper agents that were
+running (`cabgk`, `chdopk`, `mitralk`). Nothing is running. The two-hour alarm is paused (the scheduled task "YouTop
+animations: two-hour alarm", `enabled: false`; it is not deleted) and pull request #206 is no longer watched. **Do not
+continue this work, start an agent or switch the alarm on again until the owner asks.** Nothing was published and no
+APK was built: the phone is as it was. What follows is where the work stood.
+
 The owner: «كمل شغل الانميشن / اريد شغل عشر اضعاف افضل واسرع / Use any way any skill u can use». Read as: finish the
 Animations that are missing, raise their quality at the root, and **the economy rule (one agent, no groups) is lifted for
 this request**: sub-agents in parallel are used, each result checked by an independent reviewer. It is not lifted for
