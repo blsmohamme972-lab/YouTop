@@ -1,0 +1,160 @@
+{
+ "id": "shahzad-q0049",
+ "topic": "Transcatheter valves",
+ "source": "Shahzad · Q49",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which statement about the PARTNER trial, of transcatheter valves in patients unsuitable for surgery, is correct?",
+   "text": "Which is correct about the **PARTNER** trial?"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}E. {state}In the year after TAVI, there was no deterioration in the functioning of the bioprosthetic valve.",
+   "options": [
+    "It recruited 250 patients",
+    "The primary end point was paravalvular leak",
+    "Death at 1 year was the same in the two groups",
+    "NYHA III-IV symptoms at 1 year were the same",
+    "In the year after TAVI, the bioprosthetic valve did not deteriorate"
+   ],
+   "correct": 4,
+   "statement": "At one year, the **valve did not deteriorate.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Ten patients each",
+   "say": "{s}Three hundred and fifty-eight patients judged unfit for surgery were randomised. Standard therapy, including balloon valvuloplasty: half were dead within a year. {t}With a transcatheter valve, under a third. {v}And the new valve held: no stenosis and no leak developed over that year.",
+   "svg": "<svg viewBox=\"0 100 1000 860\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs>\n  <g id=\"ra\"><g id=\"a0\"><g transform=\"translate(130 420) scale(0.680)\"><path d=\"M-13 -92 L-17 -8 M13 -92 L19 -8\" stroke=\"#2A2F3A\" stroke-width=\"26\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-13 -92 L-17 -8 M13 -92 L19 -8\" stroke=\"#4A5266\" stroke-width=\"20\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-32 -4 L-10 -4 M12 -4 L36 -4\" stroke=\"#25282D\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M-34 -148 L-44 -92 M34 -148 L46 -96\" stroke=\"#3F4D94\" stroke-width=\"20\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-34 -148 L-44 -92 M34 -148 L46 -96\" stroke=\"#7F92D6\" stroke-width=\"14\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-32 -152 C-32 -170 32 -170 32 -152 L27 -84 C27 -74 -27 -74 -27 -84 Z\" fill=\"#7F92D6\" stroke=\"#3F4D94\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><path d=\"M-20 -156 C-22 -130 -20 -104 -16 -86\" fill=\"none\" stroke=\"#AEBBEC\" stroke-width=\"8\" stroke-linecap=\"round\" opacity=\".8\"/><circle cx=\"0\" cy=\"-186\" r=\"23\" fill=\"#EBC9A8\" stroke=\"#A8805A\" stroke-width=\"3.5\"/><circle cx=\"-7\" cy=\"-193\" r=\"7\" fill=\"#fff\" opacity=\".4\"/></g></g><g id=\"a1\"><g transform=\"translate(210 420) scale(0.680)\"><path d=\"M-13 -92 L-17 -8 M13 -92 L19 -8\" stroke=\"#2A2F3A\" stroke-width=\"26\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-13 -92 L-17 -8 M13 -92 L19 -8\" stroke=\"#4A5266\" stroke-width=\"20\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-32 -4 L-10 -4 M12 -4 L36 -4\" stroke=\"#25282D\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M-34 -148 L-44 -92 M34 -148 L46 -96\" stroke=\"#3F4D94\" stroke-width=\"20\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-34 -148 L-44 -92 M34 -148 L46 -96\" stroke=\"#7F92D6\" stroke-width=\"14\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-32 -152 C-32 -170 32 -170 32 -152 L27 -84 C27 -74 -27 -74 -27 -84 Z\" fill=\"#7F92D6\" stroke=\"#3F4D94\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><path d=\"M-20 -156 C-22 -130 -20 -104 -16 -86\" fill=\"none\" stroke=\"#AEBBEC\" stroke-width=\"8\" stroke-linecap=\"round\" opacity=\".8\"/><circle cx=\"0\" cy=\"-186\" r=\"23\" fill=\"#EBC9A8\" stroke=\"#A8805A\" stroke-width=\"3.5\"/><circle cx=\"-7\" cy=\"-193\" r=\"7\" fill=\"#fff\" opacity=\".4\"/></g></g><g id=\"a2\"><g transform=\"translate(290 420) scale(0.680)\"><path d=\"M-13 -92 L-17 -8 M13 -92 L19 -8\" stroke=\"#2A2F3A\" stroke-width=\"26\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-13 -92 L-17 -8 M13 -92 L19 -8\" stroke=\"#4A5266\" stroke-width=\"20\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-32 -4 L-10 -4 M12 -4 L36 -4\" stroke=\"#25282D\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M-34 -148 L-44 -92 M34 -148 L46 -96\" stroke=\"#3F4D94\" stroke-width=\"20\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-34 -148 L-44 -92 M34 -148 L46 -96\" stroke=\"#7F92D6\" stroke-width=\"14\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-32 -152 C-32 -170 32 -170 32 -152 L27 -84 C27 -74 -27 -74 -27 -84 Z\" fill=\"#7F92D6\" stroke=\"#3F4D94\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><path d=\"M-20 -156 C-22 -130 -20 -104 -16 -86\" fill=\"none\" stroke=\"#AEBBEC\" stroke-width=\"8\" stroke-linecap=\"round\" opacity=\".8\"/><circle cx=\"0\" cy=\"-186\" r=\"23\" fill=\"#EBC9A8\" stroke=\"#A8805A\" stroke-width=\"3.5\"/><circle cx=\"-7\" cy=\"-193\" r=\"7\" fill=\"#fff\" opacity=\".4\"/></g></g><g id=\"a3\"><g transform=\"translate(370 420) scale(0.680)\"><path d=\"M-13 -92 L-17 -8 M13 -92 L19 -8\" stroke=\"#2A2F3A\" stroke-width=\"26\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-13 -92 L-17 -8 M13 -92 L19 -8\" stroke=\"#4A5266\" stroke-width=\"20\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-32 -4 L-10 -4 M12 -4 L36 -4\" stroke=\"#25282D\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M-34 -148 L-44 -92 M34 -148 L46 -96\" stroke=\"#3F4D94\" stroke-width=\"20\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-34 -148 L-44 -92 M34 -148 L46 -96\" stroke=\"#7F92D6\" stroke-width=\"14\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-32 -152 C-32 -170 32 -170 32 -152 L27 -84 C27 -74 -27 -74 -27 -84 Z\" fill=\"#7F92D6\" stroke=\"#3F4D94\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><path d=\"M-20 -156 C-22 -130 -20 -104 -16 -86\" fill=\"none\" stroke=\"#AEBBEC\" stroke-width=\"8\" stroke-linecap=\"round\" opacity=\".8\"/><circle cx=\"0\" cy=\"-186\" r=\"23\" fill=\"#EBC9A8\" stroke=\"#A8805A\" stroke-width=\"3.5\"/><circle cx=\"-7\" cy=\"-193\" r=\"7\" fill=\"#fff\" opacity=\".4\"/></g></g><g id=\"a4\"><g transform=\"translate(450 420) scale(0.680)\"><path d=\"M-13 -92 L-17 -8 M13 -92 L19 -8\" stroke=\"#2A2F3A\" stroke-width=\"26\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-13 -92 L-17 -8 M13 -92 L19 -8\" stroke=\"#4A5266\" stroke-width=\"20\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-32 -4 L-10 -4 M12 -4 L36 -4\" stroke=\"#25282D\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M-34 -148 L-44 -92 M34 -148 L46 -96\" stroke=\"#3F4D94\" stroke-width=\"20\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-34 -148 L-44 -92 M34 -148 L46 -96\" stroke=\"#7F92D6\" stroke-width=\"14\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-32 -152 C-32 -170 32 -170 32 -152 L27 -84 C27 -74 -27 -74 -27 -84 Z\" fill=\"#7F92D6\" stroke=\"#3F4D94\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><path d=\"M-20 -156 C-22 -130 -20 -104 -16 -86\" fill=\"none\" stroke=\"#AEBBEC\" stroke-width=\"8\" stroke-linecap=\"round\" opacity=\".8\"/><circle cx=\"0\" cy=\"-186\" r=\"23\" fill=\"#EBC9A8\" stroke=\"#A8805A\" stroke-width=\"3.5\"/><circle cx=\"-7\" cy=\"-193\" r=\"7\" fill=\"#fff\" opacity=\".4\"/></g></g><g id=\"a5\"><g transform=\"translate(530 420) scale(0.680)\"><path d=\"M-13 -92 L-17 -8 M13 -92 L19 -8\" stroke=\"#2A2F3A\" stroke-width=\"26\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-13 -92 L-17 -8 M13 -92 L19 -8\" stroke=\"#4A5266\" stroke-width=\"20\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-32 -4 L-10 -4 M12 -4 L36 -4\" stroke=\"#25282D\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M-34 -148 L-44 -92 M34 -148 L46 -96\" stroke=\"#3F4D94\" stroke-width=\"20\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-34 -148 L-44 -92 M34 -148 L46 -96\" stroke=\"#7F92D6\" stroke-width=\"14\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-32 -152 C-32 -170 32 -170 32 -152 L27 -84 C27 -74 -27 -74 -27 -84 Z\" fill=\"#7F92D6\" stroke=\"#3F4D94\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><path d=\"M-20 -156 C-22 -130 -20 -104 -16 -86\" fill=\"none\" stroke=\"#AEBBEC\" stroke-width=\"8\" stroke-linecap=\"round\" opacity=\".8\"/><circle cx=\"0\" cy=\"-186\" r=\"23\" fill=\"#EBC9A8\" stroke=\"#A8805A\" stroke-width=\"3.5\"/><circle cx=\"-7\" cy=\"-193\" r=\"7\" fill=\"#fff\" opacity=\".4\"/></g></g><g id=\"a6\"><g transform=\"translate(610 420) scale(0.680)\"><path d=\"M-13 -92 L-17 -8 M13 -92 L19 -8\" stroke=\"#2A2F3A\" stroke-width=\"26\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-13 -92 L-17 -8 M13 -92 L19 -8\" stroke=\"#4A5266\" stroke-width=\"20\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-32 -4 L-10 -4 M12 -4 L36 -4\" stroke=\"#25282D\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M-34 -148 L-44 -92 M34 -148 L46 -96\" stroke=\"#3F4D94\" stroke-width=\"20\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-34 -148 L-44 -92 M34 -148 L46 -96\" stroke=\"#7F92D6\" stroke-width=\"14\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-32 -152 C-32 -170 32 -170 32 -152 L27 -84 C27 -74 -27 -74 -27 -84 Z\" fill=\"#7F92D6\" stroke=\"#3F4D94\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><path d=\"M-20 -156 C-22 -130 -20 -104 -16 -86\" fill=\"none\" stroke=\"#AEBBEC\" stroke-width=\"8\" stroke-linecap=\"round\" opacity=\".8\"/><circle cx=\"0\" cy=\"-186\" r=\"23\" fill=\"#EBC9A8\" stroke=\"#A8805A\" stroke-width=\"3.5\"/><circle cx=\"-7\" cy=\"-193\" r=\"7\" fill=\"#fff\" opacity=\".4\"/></g></g><g id=\"a7\"><g transform=\"translate(690 420) scale(0.680)\"><path d=\"M-13 -92 L-17 -8 M13 -92 L19 -8\" stroke=\"#2A2F3A\" stroke-width=\"26\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-13 -92 L-17 -8 M13 -92 L19 -8\" stroke=\"#4A5266\" stroke-width=\"20\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-32 -4 L-10 -4 M12 -4 L36 -4\" stroke=\"#25282D\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M-34 -148 L-44 -92 M34 -148 L46 -96\" stroke=\"#3F4D94\" stroke-width=\"20\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-34 -148 L-44 -92 M34 -148 L46 -96\" stroke=\"#7F92D6\" stroke-width=\"14\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-32 -152 C-32 -170 32 -170 32 -152 L27 -84 C27 -74 -27 -74 -27 -84 Z\" fill=\"#7F92D6\" stroke=\"#3F4D94\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><path d=\"M-20 -156 C-22 -130 -20 -104 -16 -86\" fill=\"none\" stroke=\"#AEBBEC\" stroke-width=\"8\" stroke-linecap=\"round\" opacity=\".8\"/><circle cx=\"0\" cy=\"-186\" r=\"23\" fill=\"#EBC9A8\" stroke=\"#A8805A\" stroke-width=\"3.5\"/><circle cx=\"-7\" cy=\"-193\" r=\"7\" fill=\"#fff\" opacity=\".4\"/></g></g><g id=\"a8\"><g transform=\"translate(770 420) scale(0.680)\"><path d=\"M-13 -92 L-17 -8 M13 -92 L19 -8\" stroke=\"#2A2F3A\" stroke-width=\"26\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-13 -92 L-17 -8 M13 -92 L19 -8\" stroke=\"#4A5266\" stroke-width=\"20\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-32 -4 L-10 -4 M12 -4 L36 -4\" stroke=\"#25282D\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M-34 -148 L-44 -92 M34 -148 L46 -96\" stroke=\"#3F4D94\" stroke-width=\"20\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-34 -148 L-44 -92 M34 -148 L46 -96\" stroke=\"#7F92D6\" stroke-width=\"14\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-32 -152 C-32 -170 32 -170 32 -152 L27 -84 C27 -74 -27 -74 -27 -84 Z\" fill=\"#7F92D6\" stroke=\"#3F4D94\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><path d=\"M-20 -156 C-22 -130 -20 -104 -16 -86\" fill=\"none\" stroke=\"#AEBBEC\" stroke-width=\"8\" stroke-linecap=\"round\" opacity=\".8\"/><circle cx=\"0\" cy=\"-186\" r=\"23\" fill=\"#EBC9A8\" stroke=\"#A8805A\" stroke-width=\"3.5\"/><circle cx=\"-7\" cy=\"-193\" r=\"7\" fill=\"#fff\" opacity=\".4\"/></g></g><g id=\"a9\"><g transform=\"translate(850 420) scale(0.680)\"><path d=\"M-13 -92 L-17 -8 M13 -92 L19 -8\" stroke=\"#2A2F3A\" stroke-width=\"26\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-13 -92 L-17 -8 M13 -92 L19 -8\" stroke=\"#4A5266\" stroke-width=\"20\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-32 -4 L-10 -4 M12 -4 L36 -4\" stroke=\"#25282D\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M-34 -148 L-44 -92 M34 -148 L46 -96\" stroke=\"#3F4D94\" stroke-width=\"20\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-34 -148 L-44 -92 M34 -148 L46 -96\" stroke=\"#7F92D6\" stroke-width=\"14\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-32 -152 C-32 -170 32 -170 32 -152 L27 -84 C27 -74 -27 -74 -27 -84 Z\" fill=\"#7F92D6\" stroke=\"#3F4D94\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><path d=\"M-20 -156 C-22 -130 -20 -104 -16 -86\" fill=\"none\" stroke=\"#AEBBEC\" stroke-width=\"8\" stroke-linecap=\"round\" opacity=\".8\"/><circle cx=\"0\" cy=\"-186\" r=\"23\" fill=\"#EBC9A8\" stroke=\"#A8805A\" stroke-width=\"3.5\"/><circle cx=\"-7\" cy=\"-193\" r=\"7\" fill=\"#fff\" opacity=\".4\"/></g></g></g><g id=\"rb\"><g id=\"b0\"><g transform=\"translate(130 760) scale(0.680)\"><path d=\"M-13 -92 L-17 -8 M13 -92 L19 -8\" stroke=\"#2A2F3A\" stroke-width=\"26\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-13 -92 L-17 -8 M13 -92 L19 -8\" stroke=\"#4A5266\" stroke-width=\"20\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-32 -4 L-10 -4 M12 -4 L36 -4\" stroke=\"#25282D\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M-34 -148 L-44 -92 M34 -148 L46 -96\" stroke=\"#6B4160\" stroke-width=\"20\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-34 -148 L-44 -92 M34 -148 L46 -96\" stroke=\"#B07A9E\" stroke-width=\"14\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-32 -152 C-32 -170 32 -170 32 -152 L27 -84 C27 -74 -27 -74 -27 -84 Z\" fill=\"#B07A9E\" stroke=\"#6B4160\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><path d=\"M-20 -156 C-22 -130 -20 -104 -16 -86\" fill=\"none\" stroke=\"#C9A0C4\" stroke-width=\"8\" stroke-linecap=\"round\" opacity=\".8\"/><circle cx=\"0\" cy=\"-186\" r=\"23\" fill=\"#EBC9A8\" stroke=\"#A8805A\" stroke-width=\"3.5\"/><circle cx=\"-7\" cy=\"-193\" r=\"7\" fill=\"#fff\" opacity=\".4\"/></g></g><g id=\"b1\"><g transform=\"translate(210 760) scale(0.680)\"><path d=\"M-13 -92 L-17 -8 M13 -92 L19 -8\" stroke=\"#2A2F3A\" stroke-width=\"26\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-13 -92 L-17 -8 M13 -92 L19 -8\" stroke=\"#4A5266\" stroke-width=\"20\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-32 -4 L-10 -4 M12 -4 L36 -4\" stroke=\"#25282D\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M-34 -148 L-44 -92 M34 -148 L46 -96\" stroke=\"#6B4160\" stroke-width=\"20\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-34 -148 L-44 -92 M34 -148 L46 -96\" stroke=\"#B07A9E\" stroke-width=\"14\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-32 -152 C-32 -170 32 -170 32 -152 L27 -84 C27 -74 -27 -74 -27 -84 Z\" fill=\"#B07A9E\" stroke=\"#6B4160\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><path d=\"M-20 -156 C-22 -130 -20 -104 -16 -86\" fill=\"none\" stroke=\"#C9A0C4\" stroke-width=\"8\" stroke-linecap=\"round\" opacity=\".8\"/><circle cx=\"0\" cy=\"-186\" r=\"23\" fill=\"#EBC9A8\" stroke=\"#A8805A\" stroke-width=\"3.5\"/><circle cx=\"-7\" cy=\"-193\" r=\"7\" fill=\"#fff\" opacity=\".4\"/></g></g><g id=\"b2\"><g transform=\"translate(290 760) scale(0.680)\"><path d=\"M-13 -92 L-17 -8 M13 -92 L19 -8\" stroke=\"#2A2F3A\" stroke-width=\"26\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-13 -92 L-17 -8 M13 -92 L19 -8\" stroke=\"#4A5266\" stroke-width=\"20\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-32 -4 L-10 -4 M12 -4 L36 -4\" stroke=\"#25282D\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M-34 -148 L-44 -92 M34 -148 L46 -96\" stroke=\"#6B4160\" stroke-width=\"20\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-34 -148 L-44 -92 M34 -148 L46 -96\" stroke=\"#B07A9E\" stroke-width=\"14\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-32 -152 C-32 -170 32 -170 32 -152 L27 -84 C27 -74 -27 -74 -27 -84 Z\" fill=\"#B07A9E\" stroke=\"#6B4160\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><path d=\"M-20 -156 C-22 -130 -20 -104 -16 -86\" fill=\"none\" stroke=\"#C9A0C4\" stroke-width=\"8\" stroke-linecap=\"round\" opacity=\".8\"/><circle cx=\"0\" cy=\"-186\" r=\"23\" fill=\"#EBC9A8\" stroke=\"#A8805A\" stroke-width=\"3.5\"/><circle cx=\"-7\" cy=\"-193\" r=\"7\" fill=\"#fff\" opacity=\".4\"/></g></g><g id=\"b3\"><g transform=\"translate(370 760) scale(0.680)\"><path d=\"M-13 -92 L-17 -8 M13 -92 L19 -8\" stroke=\"#2A2F3A\" stroke-width=\"26\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-13 -92 L-17 -8 M13 -92 L19 -8\" stroke=\"#4A5266\" stroke-width=\"20\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-32 -4 L-10 -4 M12 -4 L36 -4\" stroke=\"#25282D\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M-34 -148 L-44 -92 M34 -148 L46 -96\" stroke=\"#6B4160\" stroke-width=\"20\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-34 -148 L-44 -92 M34 -148 L46 -96\" stroke=\"#B07A9E\" stroke-width=\"14\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-32 -152 C-32 -170 32 -170 32 -152 L27 -84 C27 -74 -27 -74 -27 -84 Z\" fill=\"#B07A9E\" stroke=\"#6B4160\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><path d=\"M-20 -156 C-22 -130 -20 -104 -16 -86\" fill=\"none\" stroke=\"#C9A0C4\" stroke-width=\"8\" stroke-linecap=\"round\" opacity=\".8\"/><circle cx=\"0\" cy=\"-186\" r=\"23\" fill=\"#EBC9A8\" stroke=\"#A8805A\" stroke-width=\"3.5\"/><circle cx=\"-7\" cy=\"-193\" r=\"7\" fill=\"#fff\" opacity=\".4\"/></g></g><g id=\"b4\"><g transform=\"translate(450 760) scale(0.680)\"><path d=\"M-13 -92 L-17 -8 M13 -92 L19 -8\" stroke=\"#2A2F3A\" stroke-width=\"26\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-13 -92 L-17 -8 M13 -92 L19 -8\" stroke=\"#4A5266\" stroke-width=\"20\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-32 -4 L-10 -4 M12 -4 L36 -4\" stroke=\"#25282D\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M-34 -148 L-44 -92 M34 -148 L46 -96\" stroke=\"#6B4160\" stroke-width=\"20\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-34 -148 L-44 -92 M34 -148 L46 -96\" stroke=\"#B07A9E\" stroke-width=\"14\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-32 -152 C-32 -170 32 -170 32 -152 L27 -84 C27 -74 -27 -74 -27 -84 Z\" fill=\"#B07A9E\" stroke=\"#6B4160\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><path d=\"M-20 -156 C-22 -130 -20 -104 -16 -86\" fill=\"none\" stroke=\"#C9A0C4\" stroke-width=\"8\" stroke-linecap=\"round\" opacity=\".8\"/><circle cx=\"0\" cy=\"-186\" r=\"23\" fill=\"#EBC9A8\" stroke=\"#A8805A\" stroke-width=\"3.5\"/><circle cx=\"-7\" cy=\"-193\" r=\"7\" fill=\"#fff\" opacity=\".4\"/></g></g><g id=\"b5\"><g transform=\"translate(530 760) scale(0.680)\"><path d=\"M-13 -92 L-17 -8 M13 -92 L19 -8\" stroke=\"#2A2F3A\" stroke-width=\"26\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-13 -92 L-17 -8 M13 -92 L19 -8\" stroke=\"#4A5266\" stroke-width=\"20\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-32 -4 L-10 -4 M12 -4 L36 -4\" stroke=\"#25282D\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M-34 -148 L-44 -92 M34 -148 L46 -96\" stroke=\"#6B4160\" stroke-width=\"20\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-34 -148 L-44 -92 M34 -148 L46 -96\" stroke=\"#B07A9E\" stroke-width=\"14\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-32 -152 C-32 -170 32 -170 32 -152 L27 -84 C27 -74 -27 -74 -27 -84 Z\" fill=\"#B07A9E\" stroke=\"#6B4160\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><path d=\"M-20 -156 C-22 -130 -20 -104 -16 -86\" fill=\"none\" stroke=\"#C9A0C4\" stroke-width=\"8\" stroke-linecap=\"round\" opacity=\".8\"/><circle cx=\"0\" cy=\"-186\" r=\"23\" fill=\"#EBC9A8\" stroke=\"#A8805A\" stroke-width=\"3.5\"/><circle cx=\"-7\" cy=\"-193\" r=\"7\" fill=\"#fff\" opacity=\".4\"/></g></g><g id=\"b6\"><g transform=\"translate(610 760) scale(0.680)\"><path d=\"M-13 -92 L-17 -8 M13 -92 L19 -8\" stroke=\"#2A2F3A\" stroke-width=\"26\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-13 -92 L-17 -8 M13 -92 L19 -8\" stroke=\"#4A5266\" stroke-width=\"20\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-32 -4 L-10 -4 M12 -4 L36 -4\" stroke=\"#25282D\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M-34 -148 L-44 -92 M34 -148 L46 -96\" stroke=\"#6B4160\" stroke-width=\"20\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-34 -148 L-44 -92 M34 -148 L46 -96\" stroke=\"#B07A9E\" stroke-width=\"14\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-32 -152 C-32 -170 32 -170 32 -152 L27 -84 C27 -74 -27 -74 -27 -84 Z\" fill=\"#B07A9E\" stroke=\"#6B4160\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><path d=\"M-20 -156 C-22 -130 -20 -104 -16 -86\" fill=\"none\" stroke=\"#C9A0C4\" stroke-width=\"8\" stroke-linecap=\"round\" opacity=\".8\"/><circle cx=\"0\" cy=\"-186\" r=\"23\" fill=\"#EBC9A8\" stroke=\"#A8805A\" stroke-width=\"3.5\"/><circle cx=\"-7\" cy=\"-193\" r=\"7\" fill=\"#fff\" opacity=\".4\"/></g></g><g id=\"b7\"><g transform=\"translate(690 760) scale(0.680)\"><path d=\"M-13 -92 L-17 -8 M13 -92 L19 -8\" stroke=\"#2A2F3A\" stroke-width=\"26\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-13 -92 L-17 -8 M13 -92 L19 -8\" stroke=\"#4A5266\" stroke-width=\"20\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-32 -4 L-10 -4 M12 -4 L36 -4\" stroke=\"#25282D\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M-34 -148 L-44 -92 M34 -148 L46 -96\" stroke=\"#6B4160\" stroke-width=\"20\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-34 -148 L-44 -92 M34 -148 L46 -96\" stroke=\"#B07A9E\" stroke-width=\"14\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-32 -152 C-32 -170 32 -170 32 -152 L27 -84 C27 -74 -27 -74 -27 -84 Z\" fill=\"#B07A9E\" stroke=\"#6B4160\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><path d=\"M-20 -156 C-22 -130 -20 -104 -16 -86\" fill=\"none\" stroke=\"#C9A0C4\" stroke-width=\"8\" stroke-linecap=\"round\" opacity=\".8\"/><circle cx=\"0\" cy=\"-186\" r=\"23\" fill=\"#EBC9A8\" stroke=\"#A8805A\" stroke-width=\"3.5\"/><circle cx=\"-7\" cy=\"-193\" r=\"7\" fill=\"#fff\" opacity=\".4\"/></g></g><g id=\"b8\"><g transform=\"translate(770 760) scale(0.680)\"><path d=\"M-13 -92 L-17 -8 M13 -92 L19 -8\" stroke=\"#2A2F3A\" stroke-width=\"26\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-13 -92 L-17 -8 M13 -92 L19 -8\" stroke=\"#4A5266\" stroke-width=\"20\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-32 -4 L-10 -4 M12 -4 L36 -4\" stroke=\"#25282D\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M-34 -148 L-44 -92 M34 -148 L46 -96\" stroke=\"#6B4160\" stroke-width=\"20\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-34 -148 L-44 -92 M34 -148 L46 -96\" stroke=\"#B07A9E\" stroke-width=\"14\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-32 -152 C-32 -170 32 -170 32 -152 L27 -84 C27 -74 -27 -74 -27 -84 Z\" fill=\"#B07A9E\" stroke=\"#6B4160\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><path d=\"M-20 -156 C-22 -130 -20 -104 -16 -86\" fill=\"none\" stroke=\"#C9A0C4\" stroke-width=\"8\" stroke-linecap=\"round\" opacity=\".8\"/><circle cx=\"0\" cy=\"-186\" r=\"23\" fill=\"#EBC9A8\" stroke=\"#A8805A\" stroke-width=\"3.5\"/><circle cx=\"-7\" cy=\"-193\" r=\"7\" fill=\"#fff\" opacity=\".4\"/></g></g><g id=\"b9\"><g transform=\"translate(850 760) scale(0.680)\"><path d=\"M-13 -92 L-17 -8 M13 -92 L19 -8\" stroke=\"#2A2F3A\" stroke-width=\"26\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-13 -92 L-17 -8 M13 -92 L19 -8\" stroke=\"#4A5266\" stroke-width=\"20\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-32 -4 L-10 -4 M12 -4 L36 -4\" stroke=\"#25282D\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M-34 -148 L-44 -92 M34 -148 L46 -96\" stroke=\"#6B4160\" stroke-width=\"20\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-34 -148 L-44 -92 M34 -148 L46 -96\" stroke=\"#B07A9E\" stroke-width=\"14\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-32 -152 C-32 -170 32 -170 32 -152 L27 -84 C27 -74 -27 -74 -27 -84 Z\" fill=\"#B07A9E\" stroke=\"#6B4160\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><path d=\"M-20 -156 C-22 -130 -20 -104 -16 -86\" fill=\"none\" stroke=\"#C9A0C4\" stroke-width=\"8\" stroke-linecap=\"round\" opacity=\".8\"/><circle cx=\"0\" cy=\"-186\" r=\"23\" fill=\"#EBC9A8\" stroke=\"#A8805A\" stroke-width=\"3.5\"/><circle cx=\"-7\" cy=\"-193\" r=\"7\" fill=\"#fff\" opacity=\".4\"/></g></g></g>\n  <g id=\"t-a\"><text x=\"60\" y=\"200\" text-anchor=\"start\">Standard therapy</text></g><g id=\"t-b\"><text x=\"60\" y=\"540\" text-anchor=\"start\">TAVI</text></g>\n  <g id=\"d-a\"><text class=\"bad\" x=\"60\" y=\"470\" text-anchor=\"start\">dead at one year: 51%</text></g><g id=\"d-b\"><text class=\"good\" x=\"60\" y=\"810\" text-anchor=\"start\">dead at one year: 31%</text></g>\n  <g id=\"l-v\"><text class=\"good\" x=\"60\" y=\"900\" text-anchor=\"start\">the new valve: no stenosis, no leak at one year</text></g>\n</svg>\n",
+   "hidden": [
+    "#ra",
+    "#rb",
+    "#t-a",
+    "#t-b",
+    "#d-a",
+    "#d-b",
+    "#l-v"
+   ],
+   "steps": [
+    {
+     "cue": "s",
+     "do": "show",
+     "target": "#t-a",
+     "note": "Primary end point: death from any cause."
+    },
+    {
+     "do": "show",
+     "target": "#ra",
+     "at": 0.3,
+     "dur": 0.6
+    },
+    {
+     "do": "to",
+     "target": "#a5, #a6, #a7, #a8, #a9",
+     "at": 1.4,
+     "dur": 1.0,
+     "to": {
+      "opacity": 0.2
+     }
+    },
+    {
+     "do": "show",
+     "target": "#d-a",
+     "at": 1.6
+    },
+    {
+     "cue": "t",
+     "do": "show",
+     "target": "#t-b"
+    },
+    {
+     "do": "show",
+     "target": "#rb",
+     "at": 0.3,
+     "dur": 0.6
+    },
+    {
+     "do": "to",
+     "target": "#b7, #b8, #b9",
+     "at": 1.4,
+     "dur": 1.0,
+     "note": "One-year mortality 30.7% versus 50.7%.",
+     "to": {
+      "opacity": 0.2
+     }
+    },
+    {
+     "do": "show",
+     "target": "#d-b",
+     "at": 1.6
+    },
+    {
+     "cue": "v",
+     "do": "show",
+     "target": "#l-v",
+     "note": "No deterioration of the bioprosthesis on echocardiography at 1 year."
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "say": "{a}Death and symptoms both fell with TAVI. {b}The price, at thirty days, was more major strokes and vascular complications.",
+   "title": "At one year, and the price",
+   "head": [
+    "Outcome",
+    "TAVI",
+    "Standard"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "Death, 1 year",
+      "30.7%",
+      "50.7%"
+     ],
+     "cue": "a"
+    },
+    {
+     "cells": [
+      "NYHA III-IV, 1 year",
+      "25.2%",
+      "58.0%"
+     ],
+     "cue": "a"
+    },
+    {
+     "cells": [
+      "Major stroke, 30 days",
+      "5.0%",
+      "1.1%"
+     ],
+     "cue": "b"
+    },
+    {
+     "cells": [
+      "Major vascular, 30 days",
+      "16.2%",
+      "1.1%"
+     ],
+     "cue": "b"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}TAVI saved lives in patients unfit for surgery. {answer}In the year after TAVI, the bioprosthetic valve did not deteriorate.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "358 patients; death **31%** vs **51%**"
+    }
+   ],
+   "answer": "E · **No valve deterioration** at 1 year"
+  }
+ ],
+ "look": "plate"
+}

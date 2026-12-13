@@ -1,0 +1,131 @@
+{
+ "id": "shahzad-q0054",
+ "topic": "Coronary anatomy",
+ "source": "Shahzad · Q54",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. A man has an occlusion at the origin of the left circumflex artery, and a left dominant coronary circulation. Where has necrosis most likely occurred?",
+   "text": "Occlusion at the origin of the **circumflex,** **left dominant** circulation. Where is the infarct?",
+   "facts": [
+    "Circumflex: occluded at its origin",
+    "Left dominant"
+   ]
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}B. {state}The lateral left ventricular wall, and the posterior portion of the septum.",
+   "options": [
+    "Apex of LV and anterior septum",
+    "Lateral LV wall and posterior septum",
+    "Lateral wall only",
+    "Posterior septum only",
+    "Right ventricular wall"
+   ],
+   "correct": 1,
+   "statement": "**Lateral wall** and **posterior septum.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "A slice of the ventricles",
+   "say": "{c}This is a cross-section of the ventricles. The circumflex supplies the lateral wall, so a block at its origin kills it. {d}In a left dominant heart, about eight percent, the circumflex goes on to give the posterior descending artery, whose septal branches feed the back of the septum. So that dies too. {s}The apex and the anterior septum belong to the L A D, and are spared. In a right dominant heart, the lateral wall alone would be lost.",
+   "svg": "<svg viewBox=\"60 120 940 760\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs>\n  <path d=\"M270 310 C100 400 100 590 280 660 C220 540 220 420 270 310 Z\" fill=\"#DDE2F4\" stroke=\"#A9574A\" stroke-width=\"4\"/>\n  <path id=\"ant\" d=\"M704 296 A260 260 0 0 0 336 296 L414 374 A150 150 0 0 1 626 374 Z\" fill=\"#E7A193\" stroke=\"#A9574A\" stroke-width=\"3\"/><path id=\"as\" d=\"M336 296 A260 260 0 0 0 260 480 L370 480 A150 150 0 0 1 414 374 Z\" fill=\"#E7A193\" stroke=\"#A9574A\" stroke-width=\"3\"/><path id=\"ps\" d=\"M260 480 A260 260 0 0 0 336 664 L414 586 A150 150 0 0 1 370 480 Z\" fill=\"#E7A193\" stroke=\"#A9574A\" stroke-width=\"3\"/><path id=\"inf\" d=\"M336 664 A260 260 0 0 0 704 664 L626 586 A150 150 0 0 1 414 586 Z\" fill=\"#E7A193\" stroke=\"#A9574A\" stroke-width=\"3\"/><path id=\"lat\" d=\"M704 664 A260 260 0 0 0 704 296 L626 374 A150 150 0 0 1 626 586 Z\" fill=\"#E7A193\" stroke=\"#A9574A\" stroke-width=\"3\"/>\n  <circle cx=\"520\" cy=\"480\" r=\"150\" fill=\"#F7DAD3\" stroke=\"#A9574A\" stroke-width=\"3\"/>\n  <text class=\"s\" x=\"520\" y=\"284\" text-anchor=\"middle\">anterior</text><text class=\"s\" x=\"725\" y=\"490\" text-anchor=\"middle\">lateral</text>\n  <text class=\"s\" x=\"520\" y=\"694\" text-anchor=\"middle\">inferior</text><text class=\"s\" x=\"315\" y=\"440\" text-anchor=\"middle\">septum</text>\n  <text class=\"s\" x=\"180\" y=\"490\" text-anchor=\"middle\">RV</text>\n  <g id=\"l-c\"><path class=\"lead\" d=\"M700 196 L760 360\"/><circle class=\"dot\" cx=\"760\" cy=\"360\" r=\"6\"/><text class=\"bad\" x=\"600\" y=\"180\" text-anchor=\"start\">circumflex blocked</text></g>\n  <g id=\"l-d\"><text class=\"bad\" x=\"580\" y=\"820\" text-anchor=\"start\">left dominant: the circumflex</text><text class=\"bad\" x=\"580\" y=\"854\" text-anchor=\"start\">also gives the PDA</text></g>\n  <g id=\"l-s\"><text class=\"good\" x=\"80\" y=\"180\" text-anchor=\"start\">apex, anterior septum:</text><text class=\"good\" x=\"80\" y=\"214\" text-anchor=\"start\">LAD, spared</text></g>\n</svg>\n",
+   "hidden": [
+    "#l-c",
+    "#l-d",
+    "#l-s"
+   ],
+   "steps": [
+    {
+     "cue": "c",
+     "do": "to",
+     "target": "#lat",
+     "dur": 1.2,
+     "note": "Circumflex territory: the lateral (posterolateral) wall.",
+     "to": {
+      "fill": "#6E3A33"
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-c",
+     "at": 0.3
+    },
+    {
+     "cue": "d",
+     "do": "to",
+     "target": "#ps",
+     "dur": 1.2,
+     "note": "Left dominance: the circumflex gives the PDA, supplying the posterior septum.",
+     "to": {
+      "fill": "#6E3A33"
+     }
+    },
+    {
+     "do": "to",
+     "target": "#inf",
+     "at": 0.6,
+     "dur": 1.2,
+     "to": {
+      "fill": "#6E3A33"
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-d",
+     "at": 0.4
+    },
+    {
+     "cue": "s",
+     "do": "pulse",
+     "target": "#ant, #as",
+     "times": 2,
+     "scale": 1.02,
+     "note": "LAD territory spared; right dominance would leave only the lateral wall."
+    },
+    {
+     "do": "show",
+     "target": "#l-s",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "Why not the others? {a}The apex and anterior septum are the L A D's. {c}The lateral wall alone fits a right dominant heart. {e}And the right ventricle is fed by the right coronary.",
+   "items": [
+    {
+     "cue": "a",
+     "option": "A · apex, anterior septum",
+     "why": "the **LAD**"
+    },
+    {
+     "cue": "c",
+     "option": "C · lateral only",
+     "why": "if **right** dominant"
+    },
+    {
+     "cue": "e",
+     "option": "E · RV wall",
+     "why": "the **RCA**"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Dominance decides who feeds the back of the septum. {answer}The lateral left ventricular wall and the posterior septum are lost.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Left dominant: **Cx → PDA**"
+    }
+   ],
+   "answer": "B · **Lateral wall + posterior septum**"
+  }
+ ],
+ "look": "plate"
+}
