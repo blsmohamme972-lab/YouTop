@@ -1,0 +1,6875 @@
+{
+ "lessons": [
+  {
+   "id": "sesat-q0251",
+   "title": "Anomalous left coronary from the right sinus with symptoms: unroof it",
+   "titleAr": "شريان تاجي أيسر شاذ المنشأ من الجيب الأيمن مع أعراض: إزالة سقف المسار",
+   "tags": [
+    "cardiac/congenital",
+    "cardiac/coronary",
+    "d:indications",
+    "q:vignette",
+    "l:2",
+    "x:high-yield"
+   ],
+   "tracks": [
+    {
+     "kind": "story",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "في بغداد، صعد غلام درج القصر ركضًا، وعلى وشاحه وحيد القرن ثمّ الخمسة.",
+       "spot": {
+        "x": 0.62,
+        "y": 0.72,
+        "r": 0.2
+       },
+       "t": 0
+      },
+      {
+       "text": "وكلّما أسرع، جثم عليه ملاك من حجر.",
+       "spot": {
+        "x": 0.55,
+        "y": 0.62,
+        "r": 0.16
+       },
+       "t": 7178
+      },
+      {
+       "text": "وتحت الحوت المنفوخ ثلاث قصاع من الصلصة الحمراء، وشوكة التاج اليسرى تنبت من القصعة الخطأ.",
+       "spot": {
+        "x": 0.18,
+        "y": 0.3,
+        "r": 0.16
+       },
+       "t": 11528
+      },
+      {
+       "text": "ثمّ تمرّ الشوكة في نفق مخفيّ، بين فكّي جنديّ من كسّارات البندق، فيعضّها كلّما ركض الغلام.",
+       "spot": {
+        "x": 0.37,
+        "y": 0.15,
+        "r": 0.14
+       },
+       "t": 19483
+      },
+      {
+       "text": "«قيّدوا قدميه بالسّلاسل!» «بل نادوا حارس المرمى، أو أطعموه الملفوف!» صاح اثنان.",
+       "spot": {
+        "x": 0.1,
+        "y": 0.8,
+        "r": 0.2
+       },
+       "t": 27723
+      },
+      {
+       "text": "لكنّ الحكيم دوبان لم يلتفت إليهما، ورفع بيديه السقف الحجريّ عن النفق.",
+       "spot": {
+        "x": 0.68,
+        "y": 0.3,
+        "r": 0.26
+       },
+       "t": 35176
+      },
+      {
+       "text": "فانفتحت الشوكة واسعةً على قصعتها، وبقي فكّا الجنديّ فارغين.",
+       "spot": {
+        "x": 0.62,
+        "y": 0.15,
+        "r": 0.14
+       },
+       "t": 42156
+      },
+      {
+       "text": "«اركض الآن كما تشاء!» قال دوبان، ثمّ ضرب المثل:",
+       "spot": {
+        "x": 0.68,
+        "y": 0.45,
+        "r": 0.18
+       },
+       "t": 48347
+      },
+      {
+       "text": "«لكلّ داء دواء.»",
+       "quote": "ون بيس، مثل عربيّ",
+       "t": 54457
+      }
+     ],
+     "audio": "gh:books/sesat-13/media/sesat-q0251-story-ar.m4a"
+    },
+    {
+     "kind": "explanation",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "An anomalous left coronary artery arising from the right sinus of Valsalva usually runs between the aorta and the pulmonary artery, often inside the aortic wall, with a slit-like opening.",
+       "spot": {
+        "x": 0.18,
+        "y": 0.3,
+        "r": 0.16
+       },
+       "t": 0
+      },
+      {
+       "text": "During exercise this segment is squeezed, which can cause ischaemia and sudden death in the young.",
+       "spot": {
+        "x": 0.37,
+        "y": 0.15,
+        "r": 0.14
+       },
+       "t": 12809
+      },
+      {
+       "text": "A patient with symptoms and this anatomy should have surgery, and unroofing the segment inside the aortic wall opens the artery widely into the correct sinus: D is the answer.",
+       "spot": {
+        "x": 0.68,
+        "y": 0.3,
+        "r": 0.26
+       },
+       "t": 18839
+      },
+      {
+       "text": "Activity restriction or a beta-blocker leaves the dangerous anatomy in place, and a bypass graft tends to fail because flow through the native artery at rest competes with it.",
+       "spot": {
+        "x": 0.1,
+        "y": 0.8,
+        "r": 0.2
+       },
+       "t": 30172
+      },
+      {
+       "text": "In the picture, Duban lifts the stone roof off the tunnel, so the spike is no longer bitten by the nutcracker and opens wide into its bowl.",
+       "spot": {
+        "x": 0.62,
+        "y": 0.15,
+        "r": 0.14
+       },
+       "t": 40994
+      },
+      {
+       "text": "Memory hook: take the roof off the tunnel, and the nutcracker bites nothing.",
+       "spot": {
+        "x": 0.52,
+        "y": 0.28,
+        "r": 0.18
+       },
+       "t": 49448
+      }
+     ],
+     "audio": "gh:books/sesat-13/media/sesat-q0251-explanation-en.m4a"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "A 15-year-old man presents with exertional chest pain and is found to have an anomalous aortic origin of a coronary artery (AAOCA); specifically, an anomalous left coronary artery originating from the right sinus of Valsalva The recommended treatment is",
+     "options": [
+      "activity restriction with close follow-up",
+      "Coronary Artery Bypass Grafting",
+      "medical treatment with a beta-blocker",
+      "unroofing of the AAOCA"
+     ],
+     "answer": 3,
+     "explain": "An anomalous left coronary artery arising from the right sinus of Valsalva usually runs between the aorta and the pulmonary artery, often inside the aortic wall, with a slit-like opening. During exercise this segment is squeezed, which can cause ischaemia and sudden death in the young. A patient with symptoms and this anatomy should have surgery, and unroofing the segment inside the aortic wall opens the artery widely into the correct sinus: D is the answer. Activity restriction or a beta-blocker leaves the dangerous anatomy in place, and a bypass graft tends to fail because flow through the native artery at rest competes with it. In the picture, Duban lifts the stone roof off the tunnel, so the spike is no longer bitten by the nutcracker and opens wide into its bowl. Memory hook: take the roof off the tunnel, and the nutcracker bites nothing.",
+     "lang": "en",
+     "source": "SESATS 13, Q251",
+     "marks": [
+      3,
+      4,
+      5
+     ],
+     "answerMarks": [
+      1,
+      2
+     ]
+    }
+   ],
+   "image": "gh:books/sesat-13/media/sesat-q0251.webp",
+   "marks": [
+    {
+     "spot": {
+      "x": 0.68,
+      "y": 0.3,
+      "r": 0.22
+     },
+     "what": "Duban lifting the stone roof off the tunnel",
+     "means": "Unroofing of the segment inside the aortic wall (D)"
+    },
+    {
+     "spot": {
+      "x": 0.62,
+      "y": 0.15,
+      "r": 0.11
+     },
+     "what": "Nutcracker's jaws left empty, spike wide open",
+     "means": "Coronary no longer compressed"
+    },
+    {
+     "spot": {
+      "x": 0.37,
+      "y": 0.15,
+      "r": 0.11
+     },
+     "what": "Nutcracker biting the green spike",
+     "means": "Course between the great arteries, squeezed on exertion"
+    },
+    {
+     "spot": {
+      "x": 0.18,
+      "y": 0.3,
+      "r": 0.14
+     },
+     "what": "Spike growing from the wrong salsa bowl",
+     "means": "Left coronary from the right sinus of Valsalva"
+    },
+    {
+     "spot": {
+      "x": 0.55,
+      "y": 0.63,
+      "r": 0.16
+     },
+     "what": "Boy on the steps under a stone angel",
+     "means": "Exertional chest pain (angina)"
+    },
+    {
+     "spot": {
+      "x": 0.62,
+      "y": 0.78,
+      "r": 0.08
+     },
+     "what": "Unicorn and hamsa on his sash",
+     "means": "Age 15"
+    },
+    {
+     "spot": {
+      "x": 0.1,
+      "y": 0.68,
+      "r": 0.12
+     },
+     "what": "Goalkeeper waved away",
+     "means": "Not a beta-blocker"
+    },
+    {
+     "spot": {
+      "x": 0.1,
+      "y": 0.85,
+      "r": 0.13
+     },
+     "what": "Cabbage and ankle chains waved away",
+     "means": "Not CABG, not activity restriction alone"
+    }
+   ]
+  },
+  {
+   "id": "sesat-q0252",
+   "title": "ALCAPA in an infant: re-implant the left coronary into the aorta",
+   "titleAr": "منشأ الشريان التاجي الأيسر من الشريان الرئوي عند الرضيع: إعادة زرعه في الأبهر",
+   "tags": [
+    "cardiac/congenital",
+    "d:technique",
+    "q:next-step",
+    "l:2",
+    "x:high-yield"
+   ],
+   "tracks": [
+    {
+     "kind": "story",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "في قاعة من قصور بغداد، دفع رضيع قارورة الحليب عنه، وهو يلهث.",
+       "spot": {
+        "x": 0.82,
+        "y": 0.52,
+        "r": 0.18
+       },
+       "t": 0
+      },
+      {
+       "text": "وخلفه فندق صغير، غرفته الحمراء شاحبة الجدران، ممطوطة كمنفاخ الحدّاد، والماء يبقبق راجعًا من قلنسوة الأسقف.",
+       "spot": {
+        "x": 0.78,
+        "y": 0.35,
+        "r": 0.2
+       },
+       "t": 6193
+      },
+      {
+       "text": "ذلك أنّ رجلًا ببذلة مخطّطة وقبّعة، كان قد ثبّت شوكة التاج اليسرى على أنبوب الدولارات.",
+       "spot": {
+        "x": 0.1,
+        "y": 0.65,
+        "r": 0.18
+       },
+       "t": 16219
+      },
+      {
+       "text": "«اربطوا الشوكة بخيط!» «بل هاتوا أصيص الزهر!» وثالث أشعل صاروخًا.",
+       "spot": {
+        "x": 0.68,
+        "y": 0.72,
+        "r": 0.24
+       },
+       "t": 23572
+      },
+      {
+       "text": "فأزاحها الحكيم دوبان بكفّه، وسحب صاحب القبّعة خارجًا.",
+       "spot": {
+        "x": 0.12,
+        "y": 0.38,
+        "r": 0.16
+       },
+       "t": 30014
+      },
+      {
+       "text": "ثمّ فكّ دوبان الشوكة عن الأنبوب، وحول جذرها زرّ مدوّر من جداره.",
+       "spot": {
+        "x": 0.2,
+        "y": 0.56,
+        "r": 0.13
+       },
+       "t": 35205
+      },
+      {
+       "text": "وخاطها بزرّها في جنب الحوت المنفوخ.",
+       "spot": {
+        "x": 0.5,
+        "y": 0.2,
+        "r": 0.14
+       },
+       "t": 40939
+      },
+      {
+       "text": "«الآن تشرب الغرفة الحمراء من نبعها!» قال دوبان، ثمّ ضرب المثل:",
+       "spot": {
+        "x": 0.45,
+        "y": 0.45,
+        "r": 0.2
+       },
+       "t": 44224
+      },
+      {
+       "text": "«عادت المياه إلى مجاريها.»",
+       "quote": "ون بيس، مثل عربيّ",
+       "t": 51659
+      }
+     ],
+     "audio": "gh:books/sesat-13/media/sesat-q0252-story-ar.m4a"
+    },
+    {
+     "kind": "explanation",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "In ALCAPA the left coronary artery arises from the pulmonary artery, so once the pulmonary pressure falls after birth the left ventricle receives low-pressure blood and then loses flow backwards into the pulmonary artery.",
+       "spot": {
+        "x": 0.12,
+        "y": 0.45,
+        "r": 0.22
+       },
+       "t": 0
+      },
+      {
+       "text": "The infant presents at two to three months with poor feeding, fast breathing, a dilated and poorly contracting left ventricle and ischaemic mitral regurgitation.",
+       "spot": {
+        "x": 0.78,
+        "y": 0.35,
+        "r": 0.2
+       },
+       "t": 13077
+      },
+      {
+       "text": "The treatment is prompt surgery to restore two coronary arteries from the aorta, by moving the left coronary with a button of pulmonary artery wall into the ascending aorta: C is the answer.",
+       "spot": {
+        "x": 0.5,
+        "y": 0.2,
+        "r": 0.14
+       },
+       "t": 23704
+      },
+      {
+       "text": "Ligation leaves a single coronary system, inotropes alone raise oxygen demand without removing the cause, and transplantation is not needed because the ventricle and the mitral valve usually recover after re-implantation.",
+       "spot": {
+        "x": 0.68,
+        "y": 0.72,
+        "r": 0.24
+       },
+       "t": 35560
+      },
+      {
+       "text": "In the picture, Duban unbolts the spike from the dollar pipe and sews it with its round button into the orca's side, while Al Capone is dragged away.",
+       "spot": {
+        "x": 0.2,
+        "y": 0.56,
+        "r": 0.13
+       },
+       "t": 49927
+      },
+      {
+       "text": "Memory hook: Al Capone's spike goes back to the orca.",
+       "spot": {
+        "x": 0.5,
+        "y": 0.2,
+        "r": 0.14
+       },
+       "t": 59889
+      }
+     ],
+     "audio": "gh:books/sesat-13/media/sesat-q0252-explanation-en.m4a"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "A 3-month-old infant presents with poor feeding and tachypnea_ The evaluation includes an echocardiogram; the key images are shown.\nThe most appropriate management of this patient is",
+     "options": [
+      "ligate the anomalous coronary artery with mitral valvuloplasty.",
+      "list for cardiac transplantation",
+      "re-implant the anomalous coronary artery into the ascending aorta",
+      "use inotropic support and monitor left ventricular function."
+     ],
+     "answer": 2,
+     "explain": "In ALCAPA the left coronary artery arises from the pulmonary artery, so once the pulmonary pressure falls after birth the left ventricle receives low-pressure blood and then loses flow backwards into the pulmonary artery. The infant presents at two to three months with poor feeding, fast breathing, a dilated and poorly contracting left ventricle and ischaemic mitral regurgitation. The treatment is prompt surgery to restore two coronary arteries from the aorta, by moving the left coronary with a button of pulmonary artery wall into the ascending aorta: C is the answer. Ligation leaves a single coronary system, inotropes alone raise oxygen demand without removing the cause, and transplantation is not needed because the ventricle and the mitral valve usually recover after re-implantation. In the picture, Duban unbolts the spike from the dollar pipe and sews it with its round button into the orca's side, while Al Capone is dragged away. Memory hook: Al Capone's spike goes back to the orca.",
+     "lang": "en",
+     "source": "SESATS 13, Q252",
+     "marks": [
+      3,
+      5,
+      6
+     ],
+     "answerMarks": [
+      1,
+      2
+     ]
+    }
+   ],
+   "image": "gh:books/sesat-13/media/sesat-q0252.webp",
+   "marks": [
+    {
+     "spot": {
+      "x": 0.5,
+      "y": 0.2,
+      "r": 0.13
+     },
+     "what": "Duban sewing the spike's button into the orca",
+     "means": "Re-implantation into the ascending aorta (C)"
+    },
+    {
+     "spot": {
+      "x": 0.2,
+      "y": 0.56,
+      "r": 0.11
+     },
+     "what": "Spike unbolted, a round button at its root",
+     "means": "Coronary taken with a button of pulmonary artery wall"
+    },
+    {
+     "spot": {
+      "x": 0.12,
+      "y": 0.38,
+      "r": 0.15
+     },
+     "what": "Al Capone dragged away",
+     "means": "ALCAPA"
+    },
+    {
+     "spot": {
+      "x": 0.1,
+      "y": 0.68,
+      "r": 0.16
+     },
+     "what": "Pipe of green dollar bills with crown spikes",
+     "means": "Pulmonary artery, the wrong origin"
+    },
+    {
+     "spot": {
+      "x": 0.78,
+      "y": 0.34,
+      "r": 0.15
+     },
+     "what": "Grey, floppy red engine room; gurgling mitre",
+     "means": "Ischaemic LV dysfunction and mitral regurgitation"
+    },
+    {
+     "spot": {
+      "x": 0.82,
+      "y": 0.52,
+      "r": 0.15
+     },
+     "what": "Baby pushing the bottle away, panting",
+     "means": "Poor feeding and tachypnoea at 3 months"
+    },
+    {
+     "spot": {
+      "x": 0.62,
+      "y": 0.73,
+      "r": 0.1
+     },
+     "what": "Flowerpot on a string, waved away",
+     "means": "Not ligation, not transplantation"
+    },
+    {
+     "spot": {
+      "x": 0.82,
+      "y": 0.73,
+      "r": 0.1
+     },
+     "what": "Firework rocket waved away",
+     "means": "Not inotropes and watching"
+    }
+   ]
+  },
+  {
+   "id": "sesat-q0253",
+   "title": "Anomalous pulmonary venous return: right ventricular volume overload",
+   "titleAr": "العود الوريدي الرئوي الشاذ الجزئي: زيادة الحمل الحجمي على البطين الأيمن",
+   "tags": [
+    "cardiac/congenital",
+    "d:physiology",
+    "q:recall",
+    "l:2"
+   ],
+   "tracks": [
+    {
+     "kind": "story",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "في حديقة من حدائق بغداد، جلس صبيّ على الأريكة وحده، ورفاقه يلعبون بالكرة.",
+       "spot": {
+        "x": 0.1,
+        "y": 0.25,
+        "r": 0.14
+       },
+       "t": 0
+      },
+      {
+       "text": "أرسل الخفّاش حلقاته إلى الفندق، فلم يجد في جداره ثقبًا.",
+       "spot": {
+        "x": 0.65,
+        "y": 0.18,
+        "r": 0.16
+       },
+       "t": 8351
+      },
+      {
+       "text": "ثمّ قطّعت الهرّة الرغيف الطويل شرائح رقيقة، فبان السرّ.",
+       "spot": {
+        "x": 0.2,
+        "y": 0.85,
+        "r": 0.22
+       },
+       "t": 14330
+      },
+      {
+       "text": "صنبور نحاسيّ على أحد أنابيب الدولارات، يصبّ ماءه في البهو الأزرق بدل الأحمر.",
+       "spot": {
+        "x": 0.82,
+        "y": 0.45,
+        "r": 0.16
+       },
+       "t": 20172
+      },
+      {
+       "text": "«أتزرقّ الشفاه؟ أم يقفز العدّاد إلى الأحمر؟ أم يخفت الفانوس؟» سأل غلام.",
+       "spot": {
+        "x": 0.65,
+        "y": 0.78,
+        "r": 0.14
+       },
+       "t": 27680
+      },
+      {
+       "text": "فرفع ثلاثة فتيان أكفّهم: لا، لا، لا.",
+       "spot": {
+        "x": 0.15,
+        "y": 0.58,
+        "r": 0.2
+       },
+       "t": 35226
+      },
+      {
+       "text": "وإنّما امتلأت غرفة المروحة الزرقاء، كحوض ملئ مرّتين، ففاضت من كلّ جانب.",
+       "spot": {
+        "x": 0.45,
+        "y": 0.45,
+        "r": 0.32
+       },
+       "t": 40956
+      },
+      {
+       "text": "«ماء يدور في الدار مرّتين، يغرقها!» قالت شهرزاد، ثمّ ضربت المثل:",
+       "spot": {
+        "x": 0.88,
+        "y": 0.55,
+        "r": 0.14
+       },
+       "t": 48803
+      },
+      {
+       "text": "«أوّل الغيث قطر ثمّ ينهمر.»",
+       "quote": "ون بيس، مثل عربيّ",
+       "t": 56583
+      }
+     ],
+     "audio": "gh:books/sesat-13/media/sesat-q0253-story-ar.m4a"
+    },
+    {
+     "kind": "explanation",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "The images show partial anomalous pulmonary venous return: a pulmonary vein drains to the systemic venous side instead of the left atrium.",
+       "spot": {
+        "x": 0.82,
+        "y": 0.45,
+        "r": 0.16
+       },
+       "t": 0
+      },
+      {
+       "text": "This is a left-to-right shunt, like an atrial septal defect, so blood that is already oxygenated goes round the right heart and the lungs a second time.",
+       "spot": {
+        "x": 0.42,
+        "y": 0.15,
+        "r": 0.18
+       },
+       "t": 9134
+      },
+      {
+       "text": "The usual result is volume overload, with dilatation of the right atrium and right ventricle: D is the answer.",
+       "spot": {
+        "x": 0.45,
+        "y": 0.45,
+        "r": 0.32
+       },
+       "t": 19037
+      },
+      {
+       "text": "The shunted blood is fully oxygenated, so there is no cyanosis, the systemic output is kept, and pulmonary hypertension is uncommon and late.",
+       "spot": {
+        "x": 0.65,
+        "y": 0.78,
+        "r": 0.14
+       },
+       "t": 26838
+      },
+      {
+       "text": "In the picture, the brass tap on a dollar pipe pours into the blue lobby, and the blue engine room overflows like a tub filled twice.",
+       "spot": {
+        "x": 0.82,
+        "y": 0.45,
+        "r": 0.16
+       },
+       "t": 36567
+      },
+      {
+       "text": "Memory hook: a tap into the blue side floods the blue room.",
+       "spot": {
+        "x": 0.45,
+        "y": 0.45,
+        "r": 0.32
+       },
+       "t": 45112
+      }
+     ],
+     "audio": "gh:books/sesat-13/media/sesat-q0253-explanation-en.m4a"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "A 10-year-old child has a history of tiring more easily than his peers. An echocardiogram demonstrates normal cardiac valves and septal structures. A chest CT and angiogram were obtained (see images).\nThe physiologic abnormality that most commonly results from this anomaly is",
+     "options": [
+      "cyanosis",
+      "low cardiac output",
+      "pulmonary artery hypertension",
+      "right ventricular volume overload"
+     ],
+     "answer": 3,
+     "explain": "The images show partial anomalous pulmonary venous return: a pulmonary vein drains to the systemic venous side instead of the left atrium. This is a left-to-right shunt, like an atrial septal defect, so blood that is already oxygenated goes round the right heart and the lungs a second time. The usual result is volume overload, with dilatation of the right atrium and right ventricle: D is the answer. The shunted blood is fully oxygenated, so there is no cyanosis, the systemic output is kept, and pulmonary hypertension is uncommon and late. In the picture, the brass tap on a dollar pipe pours into the blue lobby, and the blue engine room overflows like a tub filled twice. Memory hook: a tap into the blue side floods the blue room.",
+     "lang": "en",
+     "source": "SESATS 13, Q253",
+     "image": "gh:books/sesat-13/media/figure-q0253.png",
+     "marks": [
+      3,
+      5,
+      6
+     ],
+     "answerMarks": [
+      1,
+      2
+     ]
+    }
+   ],
+   "image": "gh:books/sesat-13/media/sesat-q0253.webp",
+   "marks": [
+    {
+     "spot": {
+      "x": 0.45,
+      "y": 0.45,
+      "r": 0.26
+     },
+     "what": "Blue fan room overflowing like a full tub",
+     "means": "Right ventricular volume overload (D)"
+    },
+    {
+     "spot": {
+      "x": 0.82,
+      "y": 0.45,
+      "r": 0.13
+     },
+     "what": "Brass tap on a dollar pipe, into the blue lobby",
+     "means": "Pulmonary vein draining to the right side"
+    },
+    {
+     "spot": {
+      "x": 0.42,
+      "y": 0.12,
+      "r": 0.16
+     },
+     "what": "Pipes of green dollar bills",
+     "means": "Pulmonary veins"
+    },
+    {
+     "spot": {
+      "x": 0.65,
+      "y": 0.18,
+      "r": 0.12
+     },
+     "what": "Bat sending rings at the hotel",
+     "means": "Echo: normal valves and septum"
+    },
+    {
+     "spot": {
+      "x": 0.2,
+      "y": 0.85,
+      "r": 0.18
+     },
+     "what": "Cat slicing a long loaf",
+     "means": "CT angiogram"
+    },
+    {
+     "spot": {
+      "x": 0.1,
+      "y": 0.25,
+      "r": 0.12
+     },
+     "what": "Child sitting out on the bench",
+     "means": "Tires more easily than his peers"
+    },
+    {
+     "spot": {
+      "x": 0.65,
+      "y": 0.78,
+      "r": 0.12
+     },
+     "what": "Blue-lipped child waved away",
+     "means": "Not cyanosis"
+    },
+    {
+     "spot": {
+      "x": 0.1,
+      "y": 0.55,
+      "r": 0.16
+     },
+     "what": "Gauge and dim lantern waved away",
+     "means": "Not pulmonary hypertension, not low output"
+    }
+   ]
+  },
+  {
+   "id": "sesat-q0254",
+   "title": "Right arch with a Kommerell diverticulum: divide the ligamentum",
+   "titleAr": "قوس أبهري أيمن مع رتج كوميريل: قطع الرباط الشرياني",
+   "tags": [
+    "cardiac/congenital",
+    "d:technique",
+    "q:next-step",
+    "l:2"
+   ],
+   "tracks": [
+    {
+     "kind": "story",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "في قصر من قصور بغداد، بكى رضيع في مهده، ونفسه يصرّ كباب قديم.",
+       "spot": {
+        "x": 0.55,
+        "y": 0.32,
+        "r": 0.16
+       },
+       "t": 0
+      },
+      {
+       "text": "فوقه حوت منفوخ ينحني قوسه إلى اليمين.",
+       "spot": {
+        "x": 0.45,
+        "y": 0.15,
+        "r": 0.3
+       },
+       "t": 6422
+      },
+      {
+       "text": "ومهرّج بقبّعة أجراس يشدّ زعنفته.",
+       "spot": {
+        "x": 0.85,
+        "y": 0.28,
+        "r": 0.15
+       },
+       "t": 10125
+      },
+      {
+       "text": "ومن الخلف، تسلّل أنبوب من فقّاعة علكة ورديّة.",
+       "spot": {
+        "x": 0.1,
+        "y": 0.28,
+        "r": 0.16
+       },
+       "t": 13820
+      },
+      {
+       "text": "وحول الخرطوم الأبيض والأريكة الورديّة، حلقة مفاتيح ذهبيّة، يغلقها حبل يابس من شريط لاصق.",
+       "spot": {
+        "x": 0.5,
+        "y": 0.6,
+        "r": 0.26
+       },
+       "t": 18634
+      },
+      {
+       "text": "«ارفعوا الحوت بالكلاليب!» «بل خيطوا الخرطوم إلى الأمام!» صاح اثنان.",
+       "spot": {
+        "x": 0.2,
+        "y": 0.07,
+        "r": 0.13
+       },
+       "t": 26776
+      },
+      {
+       "text": "لكنّ الأمير استلّ سيفه المعقوف، وقطع الحبل اليابس بضربة واحدة.",
+       "spot": {
+        "x": 0.35,
+        "y": 0.45,
+        "r": 0.22
+       },
+       "t": 32806
+      },
+      {
+       "text": "فانفتحت الحلقة، واستراح الخرطوم والأريكة.",
+       "spot": {
+        "x": 0.5,
+        "y": 0.52,
+        "r": 0.2
+       },
+       "t": 38540
+      },
+      {
+       "text": "«ضربة لا رجوع عنها!» قال الأمير ضاحكًا، ثمّ ضرب المثل:",
+       "spot": {
+        "x": 0.35,
+        "y": 0.3,
+        "r": 0.16
+       },
+       "t": 42559
+      },
+      {
+       "text": "«سبق السيف العذل.»",
+       "quote": "ون بيس، مثل عربيّ",
+       "t": 48646
+      }
+     ],
+     "audio": "gh:books/sesat-13/media/sesat-q0254-story-ar.m4a"
+    },
+    {
+     "kind": "explanation",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "A right aortic arch with an aberrant left subclavian artery arising from a Kommerell diverticulum, closed on the left by the ligamentum arteriosum, forms a vascular ring round the trachea and the oesophagus.",
+       "spot": {
+        "x": 0.5,
+        "y": 0.6,
+        "r": 0.28
+       },
+       "t": 0
+      },
+      {
+       "text": "A ring that causes symptoms, here noisy breathing, is treated by dividing the ligamentum arteriosum through a left thoracotomy, which opens the ring: B is the answer.",
+       "spot": {
+        "x": 0.38,
+        "y": 0.45,
+        "r": 0.22
+       },
+       "t": 13537
+      },
+      {
+       "text": "Many surgeons also resect a large Kommerell diverticulum and move the left subclavian artery onto the left carotid artery, because the diverticulum itself can go on compressing.",
+       "spot": {
+        "x": 0.12,
+        "y": 0.25,
+        "r": 0.15
+       },
+       "t": 24729
+      },
+      {
+       "text": "Aortopexy and suspension of the innominate artery are for innominate artery compression or tracheomalacia, and tracheopexy does not open a ring.",
+       "spot": {
+        "x": 0.2,
+        "y": 0.07,
+        "r": 0.13
+       },
+       "t": 35413
+      },
+      {
+       "text": "In the picture, the curved sword cuts the dried duct-tape cord, and the golden key ring springs open round the ribbed hose and the sofa slide.",
+       "spot": {
+        "x": 0.5,
+        "y": 0.52,
+        "r": 0.2
+       },
+       "t": 45304
+      },
+      {
+       "text": "Memory hook: cut the cord and the ring opens.",
+       "spot": {
+        "x": 0.38,
+        "y": 0.45,
+        "r": 0.22
+       },
+       "t": 55216
+      }
+     ],
+     "audio": "gh:books/sesat-13/media/sesat-q0254-explanation-en.m4a"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "A 6-month-old infant has a history of noisy breathing. A CT scan demonstrates a right aortic arch with origin of the left subclavian artery from a Kommerell diverticulum on the proximal descending aorta (see image).\nThe best next step is.",
+     "options": [
+      "aortopexy",
+      "division of the ligamentum arteriosum",
+      "suspension of the innominate artery",
+      "tracheopexy"
+     ],
+     "answer": 1,
+     "explain": "A right aortic arch with an aberrant left subclavian artery arising from a Kommerell diverticulum, closed on the left by the ligamentum arteriosum, forms a vascular ring round the trachea and the oesophagus. A ring that causes symptoms, here noisy breathing, is treated by dividing the ligamentum arteriosum through a left thoracotomy, which opens the ring: B is the answer. Many surgeons also resect a large Kommerell diverticulum and move the left subclavian artery onto the left carotid artery, because the diverticulum itself can go on compressing. Aortopexy and suspension of the innominate artery are for innominate artery compression or tracheomalacia, and tracheopexy does not open a ring. In the picture, the curved sword cuts the dried duct-tape cord, and the golden key ring springs open round the ribbed hose and the sofa slide. Memory hook: cut the cord and the ring opens.",
+     "lang": "en",
+     "source": "SESATS 13, Q254",
+     "image": "gh:books/sesat-13/media/figure-q0254.png",
+     "marks": [
+      5,
+      6,
+      7
+     ],
+     "answerMarks": [
+      1,
+      2
+     ]
+    }
+   ],
+   "image": "gh:books/sesat-13/media/sesat-q0254.webp",
+   "marks": [
+    {
+     "spot": {
+      "x": 0.38,
+      "y": 0.45,
+      "r": 0.2
+     },
+     "what": "Curved sword cutting the dried tape cord",
+     "means": "Division of the ligamentum arteriosum (B)"
+    },
+    {
+     "spot": {
+      "x": 0.5,
+      "y": 0.55,
+      "r": 0.2
+     },
+     "what": "Golden key ring springing open",
+     "means": "Vascular ring released"
+    },
+    {
+     "spot": {
+      "x": 0.2,
+      "y": 0.78,
+      "r": 0.18
+     },
+     "what": "Ribbed white hose",
+     "means": "Trachea"
+    },
+    {
+     "spot": {
+      "x": 0.78,
+      "y": 0.75,
+      "r": 0.18
+     },
+     "what": "Pink sofa slide",
+     "means": "Oesophagus"
+    },
+    {
+     "spot": {
+      "x": 0.12,
+      "y": 0.25,
+      "r": 0.13
+     },
+     "what": "Pink bubble-gum bulge at the pipe's root",
+     "means": "Kommerell diverticulum"
+    },
+    {
+     "spot": {
+      "x": 0.85,
+      "y": 0.28,
+      "r": 0.13
+     },
+     "what": "Jester pulling the orca's flipper",
+     "means": "Aberrant left subclavian artery"
+    },
+    {
+     "spot": {
+      "x": 0.55,
+      "y": 0.32,
+      "r": 0.13
+     },
+     "what": "Baby crying with a squeaky breath",
+     "means": "Noisy breathing (stridor)"
+    },
+    {
+     "spot": {
+      "x": 0.2,
+      "y": 0.06,
+      "r": 0.1
+     },
+     "what": "Hooks lifting the orca, refused",
+     "means": "Not aortopexy or innominate suspension"
+    }
+   ]
+  },
+  {
+   "id": "sesat-q0255",
+   "title": "Big left SVC with no bridging vein at AVSD repair: cannulate it too",
+   "titleAr": "وريد أجوف علوي أيسر كبير دون وريد جسري: أضف قنية له",
+   "tags": [
+    "cardiac/congenital",
+    "cardiac/cpb",
+    "d:technique",
+    "q:next-step",
+    "l:3"
+   ],
+   "tracks": [
+    {
+     "kind": "story",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "على سطح فندق في بغداد، مدخنتان: واحدة نحيلة، وأخرى أعرض منها مرّتين.",
+       "spot": {
+        "x": 0.75,
+        "y": 0.12,
+        "r": 0.22
+       },
+       "t": 0
+      },
+      {
+       "text": "ولا جسر بينهما، وفي الجدار تحتهما ثغرة كالصّليب.",
+       "spot": {
+        "x": 0.42,
+        "y": 0.28,
+        "r": 0.18
+       },
+       "t": 7936
+      },
+      {
+       "text": "ودخان العريضة ينزل إلى مغسلة فيها تاج أخضر صغير.",
+       "spot": {
+        "x": 0.68,
+        "y": 0.43,
+        "r": 0.14
+       },
+       "t": 13155
+      },
+      {
+       "text": "وفي سلّة قرب العربة، نام رضيع صغير.",
+       "spot": {
+        "x": 0.82,
+        "y": 0.8,
+        "r": 0.14
+       },
+       "t": 18295
+      },
+      {
+       "text": "«اربط العريضة بحبل!» «بل دلّ لها خرطومًا صغيرًا!» وثالث رمى مكعّبًا من الثلج.",
+       "spot": {
+        "x": 0.88,
+        "y": 0.55,
+        "r": 0.16
+       },
+       "t": 22524
+      },
+      {
+       "text": "فردّهم الفتى بكفّه، ووضع مدفعًا نحاسيًّا في المدخنة النحيلة، وثانيًا في العريضة.",
+       "spot": {
+        "x": 0.62,
+        "y": 0.17,
+        "r": 0.14
+       },
+       "t": 30232
+      },
+      {
+       "text": "وثالثًا في أنبوب الصرف الأزرق.",
+       "spot": {
+        "x": 0.4,
+        "y": 0.45,
+        "r": 0.14
+       },
+       "t": 37801
+      },
+      {
+       "text": "ثمّ وصل خراطيمها الثلاثة بعربة البكرات، فدارت.",
+       "spot": {
+        "x": 0.45,
+        "y": 0.7,
+        "r": 0.26
+       },
+       "t": 40909
+      },
+      {
+       "text": "«لكلّ مجرًى مدفعه!» قال الفتى ضاحكًا، ثمّ ضرب المثل:",
+       "spot": {
+        "x": 0.12,
+        "y": 0.62,
+        "r": 0.16
+       },
+       "t": 45614
+      },
+      {
+       "text": "«الثالثة ثابتة.»",
+       "quote": "ون بيس، مثل عربيّ",
+       "t": 51831
+      }
+     ],
+     "audio": "gh:books/sesat-13/media/sesat-q0255-story-ar.m4a"
+    },
+    {
+     "kind": "explanation",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "A persistent left superior caval vein draining to the coronary sinus must be controlled during bypass, or its blood floods the right atrium once the heart is open.",
+       "spot": {
+        "x": 0.68,
+        "y": 0.43,
+        "r": 0.14
+       },
+       "t": 0
+      },
+      {
+       "text": "When a good bridging vein joins it to the right side, the left vein can simply be snared for a while.",
+       "spot": {
+        "x": 0.42,
+        "y": 0.26,
+        "r": 0.16
+       },
+       "t": 10294
+      },
+      {
+       "text": "Here there is no bridging vein and the left vein is the larger one, so tying or occluding it would raise the venous pressure of the left side of the head and the arm and risk injury to the brain.",
+       "spot": {
+        "x": 0.76,
+        "y": 0.12,
+        "r": 0.2
+       },
+       "t": 16366
+      },
+      {
+       "text": "Cardiotomy suction cannot drain so large a vein reliably, and circulatory arrest is not needed for this repair: cannulation of the RSVC, IVC and LSVC, all three caval veins, is the answer (C).",
+       "spot": {
+        "x": 0.45,
+        "y": 0.7,
+        "r": 0.28
+       },
+       "t": 26895
+      },
+      {
+       "text": "In the picture, one brass cannon sits in each chimney and one in the blue drainpipe, all three joined to the roller-pump truck.",
+       "spot": {
+        "x": 0.4,
+        "y": 0.44,
+        "r": 0.14
+       },
+       "t": 41843
+      },
+      {
+       "text": "Memory hook: two chimneys and a drainpipe, three cannons.",
+       "spot": {
+        "x": 0.45,
+        "y": 0.18,
+        "r": 0.36
+       },
+       "t": 49740
+      }
+     ],
+     "audio": "gh:books/sesat-13/media/sesat-q0255-explanation-en.m4a"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "A 4-month-old, 52 kg infant with a complete atrioventricular septal defect is scheduled for surgical repair. Echocardiography demonstrates bilateral superior caval veins with the left superior caval vein (LSVC) draining to the coronary sinus. At surgery, the L SVC is twice the size as the right superior caval vein (RSVC), and there is no bridging vein. The inferior caval vein (IVC) has normal drainage.\nThe best cardiopulmonary bypass management strategy is.",
+     "options": [
+      "cannulation of the RSVC and IVC plus cardiotomy suction drainage of the LSVC",
+      "cannulation of the RSVC and IVC plus ligation of the LSVC",
+      "cannulation of the RSVC; IVC, and LSVC",
+      "single venous cannulation and use of deep hypothermic circulatory arrest"
+     ],
+     "answer": 2,
+     "explain": "A persistent left superior caval vein draining to the coronary sinus must be controlled during bypass, or its blood floods the right atrium once the heart is open. When a good bridging vein joins it to the right side, the left vein can simply be snared for a while. Here there is no bridging vein and the left vein is the larger one, so tying or occluding it would raise the venous pressure of the left side of the head and the arm and risk injury to the brain. Cardiotomy suction cannot drain so large a vein reliably, and circulatory arrest is not needed for this repair: cannulation of the RSVC, IVC and LSVC, all three caval veins, is the answer (C). In the picture, one brass cannon sits in each chimney and one in the blue drainpipe, all three joined to the roller-pump truck. Memory hook: two chimneys and a drainpipe, three cannons.",
+     "lang": "en",
+     "source": "SESATS 13, Q255",
+     "marks": [
+      4,
+      5,
+      6
+     ],
+     "answerMarks": [
+      1,
+      2,
+      3
+     ]
+    }
+   ],
+   "image": "gh:books/sesat-13/media/sesat-q0255.webp",
+   "marks": [
+    {
+     "spot": {
+      "x": 0.15,
+      "y": 0.17,
+      "r": 0.1
+     },
+     "what": "Brass cannon in the narrow chimney",
+     "means": "Cannula in the right SVC"
+    },
+    {
+     "spot": {
+      "x": 0.62,
+      "y": 0.17,
+      "r": 0.1
+     },
+     "what": "Brass cannon in the wide chimney",
+     "means": "Cannula in the left SVC (C)"
+    },
+    {
+     "spot": {
+      "x": 0.4,
+      "y": 0.44,
+      "r": 0.11
+     },
+     "what": "Brass cannon in the blue drainpipe",
+     "means": "Cannula in the IVC"
+    },
+    {
+     "spot": {
+      "x": 0.76,
+      "y": 0.1,
+      "r": 0.16
+     },
+     "what": "Second chimney, twice as wide",
+     "means": "Left SVC twice the size of the right"
+    },
+    {
+     "spot": {
+      "x": 0.42,
+      "y": 0.26,
+      "r": 0.14
+     },
+     "what": "Empty gap, no bridge between the chimneys",
+     "means": "No bridging vein"
+    },
+    {
+     "spot": {
+      "x": 0.68,
+      "y": 0.44,
+      "r": 0.11
+     },
+     "what": "Sink with a little green crown",
+     "means": "Coronary sinus"
+    },
+    {
+     "spot": {
+      "x": 0.45,
+      "y": 0.72,
+      "r": 0.24
+     },
+     "what": "Roller-pump truck with three hoses",
+     "means": "Cardiopulmonary bypass"
+    },
+    {
+     "spot": {
+      "x": 0.88,
+      "y": 0.55,
+      "r": 0.13
+     },
+     "what": "Ice cube waved away",
+     "means": "Not deep hypothermic circulatory arrest"
+    }
+   ]
+  },
+  {
+   "id": "sesat-q0256",
+   "title": "Pulmonary artery sling: look at the airway first (bronchoscopy)",
+   "titleAr": "الحبال الرئوي: افحص الرغامى أولًا بتنظير القصبات",
+   "tags": [
+    "cardiac/congenital",
+    "d:diagnosis",
+    "q:next-step",
+    "l:2",
+    "x:trap"
+   ],
+   "tracks": [
+    {
+     "kind": "story",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "في ليلة من ليالي بغداد، شهق وليد في مهده، يطلب الهواء.",
+       "spot": {
+        "x": 0.15,
+        "y": 0.46,
+        "r": 0.16
+       },
+       "t": 0
+      },
+      {
+       "text": "رفعت شهرزاد لوح الزجاج إلى الضوء، فإذا هو صاف لا شيء فيه.",
+       "spot": {
+        "x": 0.35,
+        "y": 0.26,
+        "r": 0.14
+       },
+       "t": 5550
+      },
+      {
+       "text": "وفي الفندق الصغير، ثقب صغير في الجدار العلويّ.",
+       "spot": {
+        "x": 0.82,
+        "y": 0.45,
+        "r": 0.16
+       },
+       "t": 10650
+      },
+      {
+       "text": "لكنّ أنبوب الدولارات الأيسر، كان يلتفّ كالوشاح حول ظهر الخرطوم الأبيض الكبير.",
+       "spot": {
+        "x": 0.58,
+        "y": 0.23,
+        "r": 0.18
+       },
+       "t": 15027
+      },
+      {
+       "text": "«هاتوا المغناطيس!» «بل صنّارة الصيد!» صاح اثنان.",
+       "spot": {
+        "x": 0.78,
+        "y": 0.65,
+        "r": 0.16
+       },
+       "t": 21568
+      },
+      {
+       "text": "ومدّ ثالث يده إلى الإبرة والخيط، فأوقفته شهرزاد.",
+       "spot": {
+        "x": 0.72,
+        "y": 0.83,
+        "r": 0.16
+       },
+       "t": 26504
+      },
+      {
+       "text": "ونزل المنظار النحاسيّ في جوف الخرطوم، وفي رأسه فانوس.",
+       "spot": {
+        "x": 0.48,
+        "y": 0.48,
+        "r": 0.16
+       },
+       "t": 31631
+      },
+      {
+       "text": "فكشف ضوؤه حلقات مغلقةً كالأساور، وموضعًا ضيّقًا مخنوقًا.",
+       "spot": {
+        "x": 0.35,
+        "y": 0.68,
+        "r": 0.18
+       },
+       "t": 36626
+      },
+      {
+       "text": "«ننظر أوّلًا، ثمّ نعمل!» قالت شهرزاد، ثمّ ضربت المثل:",
+       "spot": {
+        "x": 0.25,
+        "y": 0.2,
+        "r": 0.18
+       },
+       "t": 42569
+      },
+      {
+       "text": "«ليس الخبر كالمعاينة.»",
+       "quote": "ون بيس، مثل عربيّ",
+       "t": 49102
+      }
+     ],
+     "audio": "gh:books/sesat-13/media/sesat-q0256-story-ar.m4a"
+    },
+    {
+     "kind": "explanation",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "A pulmonary artery sling is a left pulmonary artery that arises from the right pulmonary artery and passes between the trachea and the oesophagus to reach the left lung.",
+       "spot": {
+        "x": 0.58,
+        "y": 0.23,
+        "r": 0.18
+       },
+       "t": 0
+      },
+      {
+       "text": "It compresses the lower trachea and the right main bronchus, and about half of these infants also have complete tracheal rings with a long narrow segment.",
+       "spot": {
+        "x": 0.35,
+        "y": 0.68,
+        "r": 0.18
+       },
+       "t": 10435
+      },
+      {
+       "text": "The airway decides the operation, so bronchoscopy to look for complete rings and stenosis is the next step: A is the answer.",
+       "spot": {
+        "x": 0.48,
+        "y": 0.48,
+        "r": 0.18
+       },
+       "t": 19594
+      },
+      {
+       "text": "Repairing the sling without it could leave a fixed tracheal stenosis that should have been reconstructed at the same operation, and catheterisation or MRI add little to the echocardiogram.",
+       "spot": {
+        "x": 0.78,
+        "y": 0.72,
+        "r": 0.22
+       },
+       "t": 27931
+      },
+      {
+       "text": "In the picture, the lantern-tipped telescope goes down inside the ribbed hose and shows rings closed into full circles and a pinched part below the dollar-pipe sling.",
+       "spot": {
+        "x": 0.4,
+        "y": 0.6,
+        "r": 0.26
+       },
+       "t": 39241
+      },
+      {
+       "text": "Memory hook: before untying the sling, look inside the hose.",
+       "spot": {
+        "x": 0.58,
+        "y": 0.15,
+        "r": 0.16
+       },
+       "t": 49472
+      }
+     ],
+     "audio": "gh:books/sesat-13/media/sesat-q0256-explanation-en.m4a"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "A full-term newborn presents with respiratory distress The CXR is normal. Echocardiogram shows a small atrial septal defect and a left pulmonary artery originating from the right pulmonary artery.\nThe best next step in management is.",
+     "options": [
+      "bronchoscopy",
+      "cardiac catheterization",
+      "cardiac MRI",
+      "Pulmonary artery sling repair"
+     ],
+     "answer": 0,
+     "explain": "A pulmonary artery sling is a left pulmonary artery that arises from the right pulmonary artery and passes between the trachea and the oesophagus to reach the left lung. It compresses the lower trachea and the right main bronchus, and about half of these infants also have complete tracheal rings with a long narrow segment. The airway decides the operation, so bronchoscopy to look for complete rings and stenosis is the next step: A is the answer. Repairing the sling without it could leave a fixed tracheal stenosis that should have been reconstructed at the same operation, and catheterisation or MRI add little to the echocardiogram. In the picture, the lantern-tipped telescope goes down inside the ribbed hose and shows rings closed into full circles and a pinched part below the dollar-pipe sling. Memory hook: before untying the sling, look inside the hose.",
+     "lang": "en",
+     "source": "SESATS 13, Q256",
+     "marks": [
+      3,
+      4,
+      5
+     ],
+     "answerMarks": [
+      1,
+      2
+     ]
+    }
+   ],
+   "image": "gh:books/sesat-13/media/sesat-q0256.webp",
+   "marks": [
+    {
+     "spot": {
+      "x": 0.48,
+      "y": 0.48,
+      "r": 0.14
+     },
+     "what": "Lantern-tipped telescope inside the hose",
+     "means": "Bronchoscopy (A)"
+    },
+    {
+     "spot": {
+      "x": 0.35,
+      "y": 0.7,
+      "r": 0.14
+     },
+     "what": "Rings closed into full O rings, a pinched part",
+     "means": "Complete tracheal rings, tracheal stenosis"
+    },
+    {
+     "spot": {
+      "x": 0.58,
+      "y": 0.23,
+      "r": 0.14
+     },
+     "what": "Dollar pipe looped like a scarf round the hose",
+     "means": "Pulmonary artery sling (left PA from the right PA)"
+    },
+    {
+     "spot": {
+      "x": 0.15,
+      "y": 0.46,
+      "r": 0.14
+     },
+     "what": "Newborn gasping in the cradle",
+     "means": "Respiratory distress at birth"
+    },
+    {
+     "spot": {
+      "x": 0.35,
+      "y": 0.26,
+      "r": 0.11
+     },
+     "what": "Clear glass slide held up",
+     "means": "Normal chest X-ray"
+    },
+    {
+     "spot": {
+      "x": 0.82,
+      "y": 0.46,
+      "r": 0.12
+     },
+     "what": "Small hole in the hotel's upper wall",
+     "means": "Small atrial septal defect"
+    },
+    {
+     "spot": {
+      "x": 0.78,
+      "y": 0.65,
+      "r": 0.13
+     },
+     "what": "Magnet and fishing reel set aside",
+     "means": "Not MRI, not catheterisation"
+    },
+    {
+     "spot": {
+      "x": 0.72,
+      "y": 0.83,
+      "r": 0.14
+     },
+     "what": "Needle and thread waiting on the tray",
+     "means": "Sling repair comes after the airway is seen"
+    }
+   ]
+  },
+  {
+   "id": "sesat-q0257",
+   "title": "Small restrictive muscular VSD in an adult: observe",
+   "titleAr": "فتحة صغيرة مقيِّدة في الحاجز البطيني العضلي عند البالغ: المراقبة",
+   "tags": [
+    "cardiac/congenital",
+    "d:indications",
+    "q:next-step",
+    "l:1"
+   ],
+   "tracks": [
+    {
+     "kind": "story",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "في ميناء يكسوه الثلج، جلس فتًى معصوب الركبة، وفي يده لوح التزلّج.",
+       "spot": {
+        "x": 0.22,
+        "y": 0.72,
+        "r": 0.22
+       },
+       "t": 0
+      },
+      {
+       "text": "وبقربه إبريق على الموقد، يصفر صفيرًا طويلًا.",
+       "spot": {
+        "x": 0.08,
+        "y": 0.5,
+        "r": 0.13
+       },
+       "t": 7070
+      },
+      {
+       "text": "بحثوا عن الصفير، فوجدوا في الجدار السميك ثقبًا صغيرًا، يخرج منه خيط ماء رفيع كالإبرة، وبجانبه رسمت الخمسة.",
+       "spot": {
+        "x": 0.46,
+        "y": 0.52,
+        "r": 0.16
+       },
+       "t": 12115
+      },
+      {
+       "text": "وشريط الخيّاط تحت غرفتي المحرّك، يشهد أنّهما لم تكبرا.",
+       "spot": {
+        "x": 0.6,
+        "y": 0.28,
+        "r": 0.2
+       },
+       "t": 23246
+      },
+      {
+       "text": "والبحر خلف السفينة هادئ.",
+       "spot": {
+        "x": 0.9,
+        "y": 0.5,
+        "r": 0.14
+       },
+       "t": 29175
+      },
+      {
+       "text": "«هاتوا النير والدّلوين!» «بل سدّوه بزرّي الكمّ!» وثالث أراد أن يفتح مؤخّرة السفينة.",
+       "spot": {
+        "x": 0.76,
+        "y": 0.76,
+        "r": 0.22
+       },
+       "t": 32018
+      },
+      {
+       "text": "لكنّ الحارس على البرج، رفع فانوسه واكتفى بالنّظر.",
+       "spot": {
+        "x": 0.25,
+        "y": 0.22,
+        "r": 0.22
+       },
+       "t": 40128
+      },
+      {
+       "text": "والخفّاش يعود بين حين وآخر، فيرسل حلقاته إلى الثقب.",
+       "spot": {
+        "x": 0.7,
+        "y": 0.48,
+        "r": 0.13
+       },
+       "t": 45436
+      },
+      {
+       "text": "«ثقب صغير هادئ، نرقبه ولا نمسّه!» قال الحارس، ثمّ ضرب المثل:",
+       "spot": {
+        "x": 0.25,
+        "y": 0.22,
+        "r": 0.22
+       },
+       "t": 51167
+      },
+      {
+       "text": "«لكلّ حادث حديث.»",
+       "quote": "ون بيس، مثل عربيّ",
+       "t": 58909
+      }
+     ],
+     "audio": "gh:books/sesat-13/media/sesat-q0257-story-ar.m4a"
+    },
+    {
+     "kind": "explanation",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "A small muscular ventricular septal defect with a jet of 5 m/s is restrictive: the high velocity means the left ventricle keeps a pressure about 100 mmHg above the right.",
+       "spot": {
+        "x": 0.48,
+        "y": 0.52,
+        "r": 0.16
+       },
+       "t": 0
+      },
+      {
+       "text": "With no chamber enlargement and a normal right ventricular pressure, the shunt is too small to matter.",
+       "spot": {
+        "x": 0.6,
+        "y": 0.28,
+        "r": 0.2
+       },
+       "t": 12846
+      },
+      {
+       "text": "Such a defect needs no closure, only observation with an echocardiogram from time to time: C is the answer.",
+       "spot": {
+        "x": 0.25,
+        "y": 0.22,
+        "r": 0.22
+       },
+       "t": 19273
+      },
+      {
+       "text": "Closure by device or surgery is kept for defects that enlarge the left heart, raise the pulmonary pressure or have caused endocarditis, and a catheter to measure the shunt would add nothing here.",
+       "spot": {
+        "x": 0.75,
+        "y": 0.78,
+        "r": 0.22
+       },
+       "t": 27394
+      },
+      {
+       "text": "In the picture, the watchman on the tower only watches the needle-fine squirt through the tiny hole, and the bat comes back now and then.",
+       "spot": {
+        "x": 0.25,
+        "y": 0.22,
+        "r": 0.22
+       },
+       "t": 39293
+      },
+      {
+       "text": "Memory hook: a tiny loud hole gets a watchman, not a builder.",
+       "spot": {
+        "x": 0.5,
+        "y": 0.52,
+        "r": 0.14
+       },
+       "t": 47824
+      }
+     ],
+     "audio": "gh:books/sesat-13/media/sesat-q0257-explanation-en.m4a"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "A 22-year-old man injured his left knee while snowboarding. The subsequent physical examination incidentally revealed a holosystolic murmur best heard along the left sternal border. A transthoracic echocardiogram showed a mid-muscular ventricular septa' defect (VSD) with a peak systolic velocity of 5 m/sec and no chamber enlargement His estimated right ventricular systolic pressure is normal based on the tricuspid regurgitation jet.\nThe best management is.",
+     "options": [
+      "cardiac catheterization to obtain a Qp:Qs",
+      "device closure of the VSD",
+      "observation and echocardiographic follow-up",
+      "surgical closure of the VSD"
+     ],
+     "answer": 2,
+     "explain": "A small muscular ventricular septal defect with a jet of 5 m/s is restrictive: the high velocity means the left ventricle keeps a pressure about 100 mmHg above the right. With no chamber enlargement and a normal right ventricular pressure, the shunt is too small to matter. Such a defect needs no closure, only observation with an echocardiogram from time to time: C is the answer. Closure by device or surgery is kept for defects that enlarge the left heart, raise the pulmonary pressure or have caused endocarditis, and a catheter to measure the shunt would add nothing here. In the picture, the watchman on the tower only watches the needle-fine squirt through the tiny hole, and the bat comes back now and then. Memory hook: a tiny loud hole gets a watchman, not a builder.",
+     "lang": "en",
+     "source": "SESATS 13, Q257",
+     "marks": [
+      3,
+      4,
+      5
+     ],
+     "answerMarks": [
+      1,
+      2
+     ]
+    }
+   ],
+   "image": "gh:books/sesat-13/media/sesat-q0257.webp",
+   "marks": [
+    {
+     "spot": {
+      "x": 0.25,
+      "y": 0.22,
+      "r": 0.18
+     },
+     "what": "Watchman with a lantern, only watching",
+     "means": "Observation (C)"
+    },
+    {
+     "spot": {
+      "x": 0.7,
+      "y": 0.48,
+      "r": 0.11
+     },
+     "what": "Bat coming back now and then",
+     "means": "Echocardiographic follow-up"
+    },
+    {
+     "spot": {
+      "x": 0.51,
+      "y": 0.53,
+      "r": 0.09
+     },
+     "what": "Tiny hole with a needle-fine squirt",
+     "means": "Small restrictive muscular VSD"
+    },
+    {
+     "spot": {
+      "x": 0.42,
+      "y": 0.5,
+      "r": 0.1
+     },
+     "what": "Blue hamsa hand painted beside the hole",
+     "means": "Jet velocity 5 m/s"
+    },
+    {
+     "spot": {
+      "x": 0.6,
+      "y": 0.28,
+      "r": 0.18
+     },
+     "what": "Tailor's tape under both engine rooms",
+     "means": "No chamber enlargement"
+    },
+    {
+     "spot": {
+      "x": 0.22,
+      "y": 0.72,
+      "r": 0.18
+     },
+     "what": "Snowboarder with a bandaged knee",
+     "means": "Incidental finding in a 22-year-old"
+    },
+    {
+     "spot": {
+      "x": 0.08,
+      "y": 0.5,
+      "r": 0.11
+     },
+     "what": "Hissing kettle",
+     "means": "Holosystolic murmur"
+    },
+    {
+     "spot": {
+      "x": 0.75,
+      "y": 0.78,
+      "r": 0.2
+     },
+     "what": "Yoke and cufflinks waved away",
+     "means": "No Qp:Qs catheterisation, no device closure"
+    }
+   ]
+  },
+  {
+   "id": "sesat-q0258",
+   "title": "Coarctation with multiple muscular VSDs in a sick neonate: repair the coarctation and band the PA",
+   "titleAr": "تضيّق برزخ الأبهر مع فتحات عضلية متعددة: إصلاح التضيّق وربط الشريان الرئوي",
+   "tags": [
+    "cardiac/congenital",
+    "d:indications",
+    "q:next-step",
+    "l:3"
+   ],
+   "tracks": [
+    {
+     "kind": "story",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "في بغداد، كادت أنوار فندق الأيّل تنطفئ كلّها، ثمّ عادت تضيء واحدًا واحدًا.",
+       "spot": {
+        "x": 0.1,
+        "y": 0.35,
+        "r": 0.18
+       },
+       "t": 0
+      },
+      {
+       "text": "وفي المهد وليد صغير، ومروحة الغرفة الحمراء تدور بضعف.",
+       "spot": {
+        "x": 0.12,
+        "y": 0.58,
+        "r": 0.22
+       },
+       "t": 6856
+      },
+      {
+       "text": "كان حبل يخنق خصر الحوت المنفوخ.",
+       "spot": {
+        "x": 0.55,
+        "y": 0.33,
+        "r": 0.2
+       },
+       "t": 12060
+      },
+      {
+       "text": "والجدار السفليّ مثقوب كالغربال.",
+       "spot": {
+        "x": 0.45,
+        "y": 0.65,
+        "r": 0.22
+       },
+       "t": 15079
+      },
+      {
+       "text": "«سدّوا الثقوب بأزرار الكمّ!» «بل هاتوا النابض اللولبيّ، أو القربة الجلديّة!» صاح اثنان.",
+       "spot": {
+        "x": 0.5,
+        "y": 0.87,
+        "r": 0.28
+       },
+       "t": 18137
+      },
+      {
+       "text": "فأزاحتها كفّ واحدة، وقصّ الحكيم دوبان الحبل عن خصر الحوت.",
+       "spot": {
+        "x": 0.38,
+        "y": 0.36,
+        "r": 0.16
+       },
+       "t": 25934
+      },
+      {
+       "text": "وشدّ فتاه حزامًا من جلد حول أنبوب الدولارات.",
+       "spot": {
+        "x": 0.52,
+        "y": 0.52,
+        "r": 0.18
+       },
+       "t": 31219
+      },
+      {
+       "text": "أمّا الثقوب، فوضعت بجانبها ساعة رمليّة ليوم آخر.",
+       "spot": {
+        "x": 0.85,
+        "y": 0.65,
+        "r": 0.14
+       },
+       "t": 35087
+      },
+      {
+       "text": "«نصلح اليوم ما نقدر عليه!» قال دوبان، ثمّ ضرب المثل:",
+       "spot": {
+        "x": 0.35,
+        "y": 0.28,
+        "r": 0.16
+       },
+       "t": 40363
+      },
+      {
+       "text": "«ما لا يدرك كلّه لا يترك جلّه.»",
+       "quote": "ون بيس، مثل عربيّ",
+       "t": 46610
+      }
+     ],
+     "audio": "gh:books/sesat-13/media/sesat-q0258-story-ar.m4a"
+    },
+    {
+     "kind": "explanation",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "A neonate in shock from severe coarctation is first resuscitated, with prostaglandin to reopen the duct, ventilation and inotropes, and is then operated on.",
+       "spot": {
+        "x": 0.1,
+        "y": 0.38,
+        "r": 0.2
+       },
+       "t": 0
+      },
+      {
+       "text": "Several large muscular defects in the anterior and apical septum are very hard to close in a 3.5 kg neonate, and trying needs a long run of bypass in a heart that already contracts poorly.",
+       "spot": {
+        "x": 0.45,
+        "y": 0.65,
+        "r": 0.22
+       },
+       "t": 11044
+      },
+      {
+       "text": "The safer plan is to repair the coarctation through a left thoracotomy without bypass and to place a pulmonary artery band that limits the flow to the lungs: C is the answer.",
+       "spot": {
+        "x": 0.45,
+        "y": 0.42,
+        "r": 0.28
+       },
+       "t": 23838
+      },
+      {
+       "text": "The defects are dealt with later, when many muscular defects have become smaller or closed; balloon angioplasty of a neonatal coarctation often recurs, and stents and septal devices are too large for this child.",
+       "spot": {
+        "x": 0.85,
+        "y": 0.65,
+        "r": 0.14
+       },
+       "t": 34660
+      },
+      {
+       "text": "In the picture, Duban cuts the rope off the orca's waist while the belt is buckled round the dollar pipe, and the hourglass stands beside the sieve wall.",
+       "spot": {
+        "x": 0.38,
+        "y": 0.36,
+        "r": 0.16
+       },
+       "t": 49230
+      },
+      {
+       "text": "Memory hook: cut the rope, buckle the belt, leave the sieve for later.",
+       "spot": {
+        "x": 0.52,
+        "y": 0.52,
+        "r": 0.18
+       },
+       "t": 58324
+      }
+     ],
+     "audio": "gh:books/sesat-13/media/sesat-q0258-explanation-en.m4a"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "A 3-week-old; 3.5 kg neonate presents to the emergency department in cardiogenic shock. An echocardiogram shows severe coarctation of the aorta with several large muscular anterior and apical ventricular septa' defects (VSDs) and moderate-to-severely depressed left ventricular function. After successful resuscitation of the neonate in the intensive care unit,\nThe most appropriate next step is",
+     "options": [
+      "balloon angioplasty with device closure of VSDs",
+      "coarctation repair and closure of VSDs",
+      "coarctation repair and pulmonary artery band",
+      "transcatheter coarctation stent"
+     ],
+     "answer": 2,
+     "explain": "A neonate in shock from severe coarctation is first resuscitated, with prostaglandin to reopen the duct, ventilation and inotropes, and is then operated on. Several large muscular defects in the anterior and apical septum are very hard to close in a 3.5 kg neonate, and trying needs a long run of bypass in a heart that already contracts poorly. The safer plan is to repair the coarctation through a left thoracotomy without bypass and to place a pulmonary artery band that limits the flow to the lungs: C is the answer. The defects are dealt with later, when many muscular defects have become smaller or closed; balloon angioplasty of a neonatal coarctation often recurs, and stents and septal devices are too large for this child. In the picture, Duban cuts the rope off the orca's waist while the belt is buckled round the dollar pipe, and the hourglass stands beside the sieve wall. Memory hook: cut the rope, buckle the belt, leave the sieve for later.",
+     "lang": "en",
+     "source": "SESATS 13, Q258",
+     "marks": [
+      3,
+      5,
+      6
+     ],
+     "answerMarks": [
+      1,
+      2
+     ]
+    }
+   ],
+   "image": "gh:books/sesat-13/media/sesat-q0258.webp",
+   "marks": [
+    {
+     "spot": {
+      "x": 0.38,
+      "y": 0.36,
+      "r": 0.14
+     },
+     "what": "Duban cutting the rope off the orca's waist",
+     "means": "Coarctation repair (C)"
+    },
+    {
+     "spot": {
+      "x": 0.52,
+      "y": 0.52,
+      "r": 0.15
+     },
+     "what": "Leather belt buckled round the dollar pipe",
+     "means": "Pulmonary artery band"
+    },
+    {
+     "spot": {
+      "x": 0.45,
+      "y": 0.65,
+      "r": 0.2
+     },
+     "what": "Lower wall riddled with holes like a sieve",
+     "means": "Multiple large muscular VSDs"
+    },
+    {
+     "spot": {
+      "x": 0.85,
+      "y": 0.65,
+      "r": 0.13
+     },
+     "what": "Hourglass beside the holes",
+     "means": "VSDs dealt with later"
+    },
+    {
+     "spot": {
+      "x": 0.12,
+      "y": 0.48,
+      "r": 0.13
+     },
+     "what": "Red engine room's fan turning weakly",
+     "means": "Depressed left ventricular function"
+    },
+    {
+     "spot": {
+      "x": 0.1,
+      "y": 0.32,
+      "r": 0.14
+     },
+     "what": "Hart hotel's lights flickering back on",
+     "means": "Cardiogenic shock, resuscitated"
+    },
+    {
+     "spot": {
+      "x": 0.12,
+      "y": 0.68,
+      "r": 0.13
+     },
+     "what": "Tiny newborn in the cradle",
+     "means": "3-week-old neonate"
+    },
+    {
+     "spot": {
+      "x": 0.5,
+      "y": 0.87,
+      "r": 0.26
+     },
+     "what": "Cufflinks, Slinky and bladder waved away",
+     "means": "No device, no stent, no balloon"
+    }
+   ]
+  },
+  {
+   "id": "sesat-q0259",
+   "title": "Down syndrome with complete AVSD, desaturating asleep: repair now",
+   "titleAr": "متلازمة داون مع قناة أذينية بطينية كاملة وهبوط الإشباع أثناء النوم: الإصلاح الآن",
+   "tags": [
+    "cardiac/congenital",
+    "d:indications",
+    "q:next-step",
+    "l:3",
+    "x:trap"
+   ],
+   "tracks": [
+    {
+     "kind": "story",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "على حبل الغسيل، ثلاثة قمصان متشابهة، على كلّ منها التنّين ثمّ وحيد القرن.",
+       "spot": {
+        "x": 0.25,
+        "y": 0.14,
+        "r": 0.22
+       },
+       "t": 0
+      },
+      {
+       "text": "وفي المهد رضيعة نائمة، في شفتيها زرقة خفيفة.",
+       "spot": {
+        "x": 0.15,
+        "y": 0.25,
+        "r": 0.14
+       },
+       "t": 7502
+      },
+      {
+       "text": "صارت تثقل على الميزان النحاسيّ، ففرح أهلها، لكنّ الجرس فوقه دقّ محذّرًا.",
+       "spot": {
+        "x": 0.78,
+        "y": 0.2,
+        "r": 0.2
+       },
+       "t": 12433
+      },
+      {
+       "text": "فقطع الخشب تتكدّس في أنبوب الدولارات، والسّاعة الرمليّة تكاد تفرغ.",
+       "spot": {
+        "x": 0.85,
+        "y": 0.45,
+        "r": 0.16
+       },
+       "t": 19893
+      },
+      {
+       "text": "والفندق متّزن على الأرجوحة، وفي وسطه ثغرة كالصّليب.",
+       "spot": {
+        "x": 0.5,
+        "y": 0.62,
+        "r": 0.26
+       },
+       "t": 26116
+      },
+      {
+       "text": "«الصنّارة أوّلًا!» «بل الحزام، أو زرّي الكمّ!» صاح اثنان.",
+       "spot": {
+        "x": 0.5,
+        "y": 0.85,
+        "r": 0.3
+       },
+       "t": 31747
+      },
+      {
+       "text": "فأزاحها الحكيم دوبان بكفّه، وخاط رقعتين في الثغرة.",
+       "spot": {
+        "x": 0.45,
+        "y": 0.48,
+        "r": 0.16
+       },
+       "t": 37893
+      },
+      {
+       "text": "وربط نفق الشريط الفضّيّ بحبل من حرير، قبل أن تسقط آخر حبّة رمل.",
+       "spot": {
+        "x": 0.58,
+        "y": 0.53,
+        "r": 0.14
+       },
+       "t": 43006
+      },
+      {
+       "text": "«الآن، لا غدًا!» قال دوبان، ثمّ ضرب المثل:",
+       "spot": {
+        "x": 0.5,
+        "y": 0.32,
+        "r": 0.18
+       },
+       "t": 49471
+      },
+      {
+       "text": "«الوقت كالسّيف، إن لم تقطعه قطعك.»",
+       "quote": "ون بيس، مثل عربيّ",
+       "t": 55518
+      }
+     ],
+     "audio": "gh:books/sesat-13/media/sesat-q0259-story-ar.m4a"
+    },
+    {
+     "kind": "explanation",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "A complete atrioventricular septal defect is repaired at about three to six months, before high flow and pressure damage the lung vessels, and children with trisomy 21 develop this damage earlier than others.",
+       "spot": {
+        "x": 0.25,
+        "y": 0.14,
+        "r": 0.22
+       },
+       "t": 0
+      },
+      {
+       "text": "In this infant, better weight gain and saturations in the high 80s during sleep are not good news: they suggest that the pulmonary vascular resistance is rising and the left-to-right shunt is falling.",
+       "spot": {
+        "x": 0.78,
+        "y": 0.2,
+        "r": 0.2
+       },
+       "t": 13349
+      },
+      {
+       "text": "At four months she is still operable and waiting only adds risk, so complete repair with ligation of the duct is the next step: D is the answer.",
+       "spot": {
+        "x": 0.5,
+        "y": 0.5,
+        "r": 0.22
+       },
+       "t": 25612
+      },
+      {
+       "text": "Banding is kept for hearts that cannot yet be repaired, closing the duct alone leaves the large shunt, and catheterisation is not needed while the flow is still left to right.",
+       "spot": {
+        "x": 0.5,
+        "y": 0.85,
+        "r": 0.3
+       },
+       "t": 34954
+      },
+      {
+       "text": "In the picture, Duban sews two patches into the cross-shaped hole and ties the duct-tape tunnel with a silk cord before the hourglass runs out, while blocks pile up in the dollar pipe.",
+       "spot": {
+        "x": 0.45,
+        "y": 0.48,
+        "r": 0.18
+       },
+       "t": 45438
+      },
+      {
+       "text": "Memory hook: when the bell rings on the scale, patch the cross and tie the tunnel now.",
+       "spot": {
+        "x": 0.78,
+        "y": 0.12,
+        "r": 0.14
+       },
+       "t": 56791
+      }
+     ],
+     "audio": "gh:books/sesat-13/media/sesat-q0259-explanation-en.m4a"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "A 4-month-old infant with trisomy 21 has a balanced Rastelli type C complete atrioventricular septal defect (AVSD) and patent arterial duct (PDA) with left-to-right flow She has mild left-sided atrioventricular valve regurgitation. Her saturations are in the high 80s when she sleeps Previously, she had poor feeding and growth. However, over the last month she has demonstrated improved weight gain.\nThe best next step is",
+     "options": [
+      "cardiac catheterization to determine operability.",
+      "device closure of the PDA",
+      "pulmonary artery banding and PDA ligation.",
+      "repair of complete AVSD and ligation of the PDA"
+     ],
+     "answer": 3,
+     "explain": "A complete atrioventricular septal defect is repaired at about three to six months, before high flow and pressure damage the lung vessels, and children with trisomy 21 develop this damage earlier than others. In this infant, better weight gain and saturations in the high 80s during sleep are not good news: they suggest that the pulmonary vascular resistance is rising and the left-to-right shunt is falling. At four months she is still operable and waiting only adds risk, so complete repair with ligation of the duct is the next step: D is the answer. Banding is kept for hearts that cannot yet be repaired, closing the duct alone leaves the large shunt, and catheterisation is not needed while the flow is still left to right. In the picture, Duban sews two patches into the cross-shaped hole and ties the duct-tape tunnel with a silk cord before the hourglass runs out, while blocks pile up in the dollar pipe. Memory hook: when the bell rings on the scale, patch the cross and tie the tunnel now.",
+     "lang": "en",
+     "source": "SESATS 13, Q259",
+     "marks": [
+      4,
+      6,
+      7
+     ],
+     "answerMarks": [
+      1,
+      2
+     ]
+    }
+   ],
+   "image": "gh:books/sesat-13/media/sesat-q0259.webp",
+   "marks": [
+    {
+     "spot": {
+      "x": 0.45,
+      "y": 0.48,
+      "r": 0.13
+     },
+     "what": "Duban sewing patches into the cross hole",
+     "means": "Complete AVSD repair (D)"
+    },
+    {
+     "spot": {
+      "x": 0.58,
+      "y": 0.53,
+      "r": 0.11
+     },
+     "what": "Silk cord tying off the duct-tape tunnel",
+     "means": "PDA ligation"
+    },
+    {
+     "spot": {
+      "x": 0.15,
+      "y": 0.4,
+      "r": 0.12
+     },
+     "what": "Hourglass running out",
+     "means": "Operate now"
+    },
+    {
+     "spot": {
+      "x": 0.25,
+      "y": 0.14,
+      "r": 0.2
+     },
+     "what": "Three shirts with a dragon and a unicorn",
+     "means": "Trisomy 21"
+    },
+    {
+     "spot": {
+      "x": 0.85,
+      "y": 0.45,
+      "r": 0.13
+     },
+     "what": "Wooden blocks piling up in the dollar pipe",
+     "means": "Rising pulmonary vascular resistance"
+    },
+    {
+     "spot": {
+      "x": 0.15,
+      "y": 0.25,
+      "r": 0.12
+     },
+     "what": "Sleeping baby with faintly blue lips",
+     "means": "Saturations in the high 80s asleep"
+    },
+    {
+     "spot": {
+      "x": 0.78,
+      "y": 0.2,
+      "r": 0.16
+     },
+     "what": "Heavier baby on the scale, bell ringing",
+     "means": "Better weight gain is a warning (less shunt)"
+    },
+    {
+     "spot": {
+      "x": 0.5,
+      "y": 0.85,
+      "r": 0.28
+     },
+     "what": "Fishing rod, belt and cufflinks waved away",
+     "means": "No catheterisation, banding or device"
+    }
+   ]
+  },
+  {
+   "id": "sesat-q0260",
+   "title": "Cyanosis with a secundum ASD and normal pulmonary pressure: a stiff right ventricle",
+   "titleAr": "زرقة مع فتحة أذينية ثانوية وضغط رئوي طبيعي: بطين أيمن متصلّب",
+   "tags": [
+    "cardiac/congenital",
+    "d:physiology",
+    "q:recall",
+    "l:3",
+    "x:trap"
+   ],
+   "tracks": [
+    {
+     "kind": "story",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "في قصر أزرق من قصور بغداد، وقفت فتاة زرقاء الشفتين والأنامل، وعلى سوارها الفضّيّ كمان ثمّ كمان.",
+       "spot": {
+        "x": 0.2,
+        "y": 0.55,
+        "r": 0.2
+       },
+       "t": 0
+      },
+      {
+       "text": "وعلى الأرض بطاقة موعد قديمة باهتة.",
+       "spot": {
+        "x": 0.6,
+        "y": 0.9,
+        "r": 0.16
+       },
+       "t": 8800
+      },
+      {
+       "text": "والجرس فوقها ساكن لا يرنّ.",
+       "spot": {
+        "x": 0.18,
+        "y": 0.12,
+        "r": 0.13
+       },
+       "t": 12060
+      },
+      {
+       "text": "وفي الجدار العلويّ ساعة يدور عقرب ثوانيها، وتحتها ثقب.",
+       "spot": {
+        "x": 0.55,
+        "y": 0.15,
+        "r": 0.16
+       },
+       "t": 14796
+      },
+      {
+       "text": "«أهي قطع الخشب في الأنابيب؟ أم العقد المتشابكة؟ أم الماء الرماديّ؟» سأل غلام، فجرفها الماء كلّها.",
+       "spot": {
+        "x": 0.8,
+        "y": 0.68,
+        "r": 0.2
+       },
+       "t": 19828
+      },
+      {
+       "text": "وكان السرّ في الغرفة الزرقاء: تورّمت جدرانها عضلًا أحمر سميكًا، وصارت خزانةً من فولاذ صلب، لا تلين ولا تمتلئ.",
+       "spot": {
+        "x": 0.6,
+        "y": 0.47,
+        "r": 0.3
+       },
+       "t": 29607
+      },
+      {
+       "text": "فارتدّ الماء من البهو الأزرق، وانسكب من ثقب الساعة إلى البهو الأحمر.",
+       "spot": {
+        "x": 0.56,
+        "y": 0.27,
+        "r": 0.16
+       },
+       "t": 39319
+      },
+      {
+       "text": "«خزانة صلبة لا تقبل الماء، فيمضي حيث لا نريد!» قالت شهرزاد، ثمّ أنشدت:",
+       "spot": {
+        "x": 0.2,
+        "y": 0.48,
+        "r": 0.16
+       },
+       "t": 44825
+      },
+      {
+       "text": "«ما كلّ ما يتمنّى المرء يدركه، تجري الرياح بما لا تشتهي السفن.»",
+       "quote": "ون بيس، المتنبّي",
+       "t": 52681
+      }
+     ],
+     "audio": "gh:books/sesat-13/media/sesat-q0260-story-ar.m4a"
+    },
+    {
+     "kind": "explanation",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Blood crosses an atrial septal defect toward the ventricle that fills more easily: normally that is the thin, compliant right ventricle, so the shunt runs left to right.",
+       "spot": {
+        "x": 0.55,
+        "y": 0.2,
+        "r": 0.18
+       },
+       "t": 0
+      },
+      {
+       "text": "Here the right ventricle is hypertrophied and stiff, so blood from the right atrium crosses the defect into the left atrium and the patient becomes cyanosed: D is the answer.",
+       "spot": {
+        "x": 0.6,
+        "y": 0.47,
+        "r": 0.3
+       },
+       "t": 10021
+      },
+      {
+       "text": "The tricuspid regurgitant jet of 35 mmHg shows that the right ventricular and pulmonary artery pressures are far below systemic, so this is not Eisenmenger syndrome from a high pulmonary vascular resistance.",
+       "spot": {
+        "x": 0.82,
+        "y": 0.12,
+        "r": 0.13
+       },
+       "t": 21368
+      },
+      {
+       "text": "Pulmonary arteriovenous malformations and desaturated pulmonary venous blood come from disease of the lungs, and the lung fields are clear.",
+       "spot": {
+        "x": 0.8,
+        "y": 0.68,
+        "r": 0.2
+       },
+       "t": 34716
+      },
+      {
+       "text": "In the picture, the blue engine room has become a thick steel vault that will not fill, so the water spills through the clock hole from the blue lobby into the red one.",
+       "spot": {
+        "x": 0.56,
+        "y": 0.27,
+        "r": 0.16
+       },
+       "t": 44136
+      },
+      {
+       "text": "Memory hook: a vault that will not fill sends the water back through the clock.",
+       "spot": {
+        "x": 0.6,
+        "y": 0.47,
+        "r": 0.3
+       },
+       "t": 53961
+      }
+     ],
+     "audio": "gh:books/sesat-13/media/sesat-q0260-explanation-en.m4a"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "A 25-year-old woman had a heart murmur as a child and was lost to follow-up She now presents with cyanosis and has no murmur on exam. Her ECG shows prominent S waves in V1 and V2; and the CXR shows prominent central pulmonary vascular markings with otherwise clear lung fields. Her oxygen saturation is 88% An echocardiogram shows a secundum atrial septal defect; right ventricular hypertrophy, and a tricuspid regurgitant jet of 35 mmHg.\nThe most likely mechanism for the cyanosis is",
+     "options": [
+      "elevated pulmonary vascular resistance",
+      "pulmonary arteriovenous malformations",
+      "pulmonary venous desaturation",
+      "reduced right ventricular compliance"
+     ],
+     "answer": 3,
+     "explain": "Blood crosses an atrial septal defect toward the ventricle that fills more easily: normally that is the thin, compliant right ventricle, so the shunt runs left to right. Here the right ventricle is hypertrophied and stiff, so blood from the right atrium crosses the defect into the left atrium and the patient becomes cyanosed: D is the answer. The tricuspid regurgitant jet of 35 mmHg shows that the right ventricular and pulmonary artery pressures are far below systemic, so this is not Eisenmenger syndrome from a high pulmonary vascular resistance. Pulmonary arteriovenous malformations and desaturated pulmonary venous blood come from disease of the lungs, and the lung fields are clear. In the picture, the blue engine room has become a thick steel vault that will not fill, so the water spills through the clock hole from the blue lobby into the red one. Memory hook: a vault that will not fill sends the water back through the clock.",
+     "lang": "en",
+     "source": "SESATS 13, Q260",
+     "marks": [
+      3,
+      4,
+      7
+     ],
+     "answerMarks": [
+      1,
+      2
+     ]
+    }
+   ],
+   "image": "gh:books/sesat-13/media/sesat-q0260.webp",
+   "marks": [
+    {
+     "spot": {
+      "x": 0.6,
+      "y": 0.47,
+      "r": 0.24
+     },
+     "what": "Blue room turned into a stiff steel vault",
+     "means": "Reduced right ventricular compliance (D)"
+    },
+    {
+     "spot": {
+      "x": 0.56,
+      "y": 0.27,
+      "r": 0.12
+     },
+     "what": "Water spilling through the clock hole",
+     "means": "Right-to-left shunt across the ASD"
+    },
+    {
+     "spot": {
+      "x": 0.55,
+      "y": 0.14,
+      "r": 0.13
+     },
+     "what": "Clock with a sweeping second hand",
+     "means": "Secundum atrial septal defect"
+    },
+    {
+     "spot": {
+      "x": 0.2,
+      "y": 0.48,
+      "r": 0.13
+     },
+     "what": "Woman with blue lips and fingertips",
+     "means": "Cyanosis"
+    },
+    {
+     "spot": {
+      "x": 0.22,
+      "y": 0.63,
+      "r": 0.08
+     },
+     "what": "Two violins on her silver bracelet",
+     "means": "Oxygen saturation 88%"
+    },
+    {
+     "spot": {
+      "x": 0.18,
+      "y": 0.12,
+      "r": 0.11
+     },
+     "what": "Bell hanging silent",
+     "means": "No murmur"
+    },
+    {
+     "spot": {
+      "x": 0.35,
+      "y": 0.35,
+      "r": 0.13
+     },
+     "what": "Walls swollen into thick red muscle",
+     "means": "Right ventricular hypertrophy"
+    },
+    {
+     "spot": {
+      "x": 0.8,
+      "y": 0.68,
+      "r": 0.16
+     },
+     "what": "Blocks, knots and grey water washed away",
+     "means": "Not high PVR, AVMs or venous desaturation"
+    }
+   ]
+  },
+  {
+   "id": "sesat-q0261",
+   "title": "Mild desaturation with a left SVC: unroofed coronary sinus",
+   "titleAr": "هبوط إشباع خفيف مع وريد أجوف علوي أيسر: الجيب التاجي غير المسقوف",
+   "tags": [
+    "cardiac/congenital",
+    "d:diagnosis",
+    "q:vignette",
+    "l:3"
+   ],
+   "tracks": [
+    {
+     "kind": "story",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "في دكّان حلّاق ببغداد، جلس صبيّ ينتظر المقصّ، وفي شفتيه زرقة خفيفة.",
+       "spot": {
+        "x": 0.85,
+        "y": 0.55,
+        "r": 0.18
+       },
+       "t": 0
+      },
+      {
+       "text": "وعلى إصبعه مشبك مضيء، رسم عليه السعدان ثمّ وحيد القرن.",
+       "spot": {
+        "x": 0.76,
+        "y": 0.65,
+        "r": 0.12
+       },
+       "t": 7988
+      },
+      {
+       "text": "والفندق الصغير خلفه منتفخ قليلًا.",
+       "spot": {
+        "x": 0.65,
+        "y": 0.3,
+        "r": 0.28
+       },
+       "t": 14050
+      },
+      {
+       "text": "«أهو تمثال الرخام؟ أم قطعة اللحم المشويّ؟ أم الساعة ذات الملزمة؟» سأل صبيّ الحلّاق.",
+       "spot": {
+        "x": 0.12,
+        "y": 0.7,
+        "r": 0.24
+       },
+       "t": 17978
+      },
+      {
+       "text": "فردّها الحلّاق بكفّيه، وأشار إلى المغسلة.",
+       "spot": {
+        "x": 0.3,
+        "y": 0.4,
+        "r": 0.22
+       },
+       "t": 26723
+      },
+      {
+       "text": "كان دخان المدخنة الثانية ينزل إلى مغسلة عليها تاج أخضر.",
+       "spot": {
+        "x": 0.55,
+        "y": 0.58,
+        "r": 0.18
+       },
+       "t": 31265
+      },
+      {
+       "text": "ومجرى المغسلة فقد سقفه على طوله.",
+       "spot": {
+        "x": 0.5,
+        "y": 0.75,
+        "r": 0.16
+       },
+       "t": 37186
+      },
+      {
+       "text": "فتسلّل الدخان الرماديّ إلى البهو الأحمر.",
+       "spot": {
+        "x": 0.58,
+        "y": 0.22,
+        "r": 0.18
+       },
+       "t": 40999
+      },
+      {
+       "text": "«تتبّعوا الدخان تجدوا الثغرة!» قال الحلّاق، ثمّ ضرب المثل:",
+       "spot": {
+        "x": 0.28,
+        "y": 0.35,
+        "r": 0.2
+       },
+       "t": 45142
+      },
+      {
+       "text": "«لا دخان بلا نار.»",
+       "quote": "ون بيس، مثل عربيّ",
+       "t": 51522
+      }
+     ],
+     "audio": "gh:books/sesat-13/media/sesat-q0261-story-ar.m4a"
+    },
+    {
+     "kind": "explanation",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "A resting saturation of 91% in a well child means a small right-to-left shunt.",
+       "spot": {
+        "x": 0.85,
+        "y": 0.55,
+        "r": 0.18
+       },
+       "t": 0
+      },
+      {
+       "text": "In an unroofed coronary sinus the wall between the coronary sinus and the left atrium is missing, and it nearly always comes with a persistent left superior caval vein.",
+       "spot": {
+        "x": 0.5,
+        "y": 0.75,
+        "r": 0.16
+       },
+       "t": 6084
+      },
+      {
+       "text": "The left caval vein then drains blue blood straight into the left atrium, which causes mild cyanosis, while the opening at the mouth of the coronary sinus lets blood shunt left to right and enlarges the heart a little: A is the answer.",
+       "spot": {
+        "x": 0.58,
+        "y": 0.22,
+        "r": 0.18
+       },
+       "t": 16970
+      },
+      {
+       "text": "A sinus venosus defect, a primum defect and a secundum defect with mild pulmonary stenosis all shunt left to right, so the saturation stays normal.",
+       "spot": {
+        "x": 0.12,
+        "y": 0.7,
+        "r": 0.24
+       },
+       "t": 31593
+      },
+      {
+       "text": "In the picture, the second chimney's smoke runs down to the crowned sink, whose drain has lost its roof, and slips into the red lobby.",
+       "spot": {
+        "x": 0.55,
+        "y": 0.58,
+        "r": 0.18
+       },
+       "t": 41949
+      },
+      {
+       "text": "Memory hook: a second chimney and a roofless drain put smoke in the red lobby.",
+       "spot": {
+        "x": 0.6,
+        "y": 0.1,
+        "r": 0.14
+       },
+       "t": 50399
+      }
+     ],
+     "audio": "gh:books/sesat-13/media/sesat-q0261-explanation-en.m4a"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "A 4-year-old child scheduled for routine tonsillectomy has an arterial oxygen saturation of 91%. The patient's CXR is unremarkable except for mild cardiomegaly.\nThe most likely defect is",
+     "options": [
+      "coronary sinus atrial septal defect with left superior caval vein",
+      "inferior sinus venosus defect with partial anomalous pulmonary venous return",
+      "primum atrial septal defect with left atrioventricular valve regurgitation",
+      "secundum atrial septal defect with pulmonary valve stenosis"
+     ],
+     "answer": 0,
+     "explain": "A resting saturation of 91% in a well child means a small right-to-left shunt. In an unroofed coronary sinus the wall between the coronary sinus and the left atrium is missing, and it nearly always comes with a persistent left superior caval vein. The left caval vein then drains blue blood straight into the left atrium, which causes mild cyanosis, while the opening at the mouth of the coronary sinus lets blood shunt left to right and enlarges the heart a little: A is the answer. A sinus venosus defect, a primum defect and a secundum defect with mild pulmonary stenosis all shunt left to right, so the saturation stays normal. In the picture, the second chimney's smoke runs down to the crowned sink, whose drain has lost its roof, and slips into the red lobby. Memory hook: a second chimney and a roofless drain put smoke in the red lobby.",
+     "lang": "en",
+     "source": "SESATS 13, Q261",
+     "marks": [
+      5,
+      6,
+      7
+     ],
+     "answerMarks": [
+      1,
+      2
+     ]
+    }
+   ],
+   "image": "gh:books/sesat-13/media/sesat-q0261.webp",
+   "marks": [
+    {
+     "spot": {
+      "x": 0.5,
+      "y": 0.75,
+      "r": 0.13
+     },
+     "what": "Sink's drain with its roof missing",
+     "means": "Unroofed coronary sinus (A)"
+    },
+    {
+     "spot": {
+      "x": 0.6,
+      "y": 0.1,
+      "r": 0.12
+     },
+     "what": "Second chimney, smoke running down to the sink",
+     "means": "Persistent left superior caval vein"
+    },
+    {
+     "spot": {
+      "x": 0.55,
+      "y": 0.58,
+      "r": 0.14
+     },
+     "what": "Sink with a little green crown",
+     "means": "Coronary sinus"
+    },
+    {
+     "spot": {
+      "x": 0.58,
+      "y": 0.22,
+      "r": 0.14
+     },
+     "what": "Grey smoke slipping into the red lobby",
+     "means": "Blue blood entering the left atrium"
+    },
+    {
+     "spot": {
+      "x": 0.76,
+      "y": 0.65,
+      "r": 0.1
+     },
+     "what": "Finger clip with a monkey and a unicorn",
+     "means": "Oxygen saturation 91%"
+    },
+    {
+     "spot": {
+      "x": 0.85,
+      "y": 0.52,
+      "r": 0.13
+     },
+     "what": "Child with faintly blue lips",
+     "means": "Mild cyanosis"
+    },
+    {
+     "spot": {
+      "x": 0.8,
+      "y": 0.8,
+      "r": 0.13
+     },
+     "what": "Barber's scissors on the tray",
+     "means": "Before tonsillectomy"
+    },
+    {
+     "spot": {
+      "x": 0.1,
+      "y": 0.7,
+      "r": 0.22
+     },
+     "what": "Venus, prime rib and clamped clock waved away",
+     "means": "Not sinus venosus, primum, or secundum with PS"
+    }
+   ]
+  },
+  {
+   "id": "sesat-q0263",
+   "title": "Mid-ventricular HCM in a child with a modest gradient: beta-blockers first",
+   "titleAr": "اعتلال عضلة القلب الضخامي في منتصف البطين عند طفل مع ممال متوسط: حاصرات بيتا أولًا",
+   "tags": [
+    "cardiac/congenital",
+    "d:indications",
+    "q:next-step",
+    "l:2"
+   ],
+   "tracks": [
+    {
+     "kind": "story",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "في ساحة من ساحات بغداد، وقف تلميذ يلهث، ويداه على ركبتيه.",
+       "spot": {
+        "x": 0.15,
+        "y": 0.37,
+        "r": 0.16
+       },
+       "t": 0
+      },
+      {
+       "text": "كان الجدار السفليّ للفندق قد انتفخ في وسطه، كعضلة مصارع ضخمة.",
+       "spot": {
+        "x": 0.58,
+        "y": 0.38,
+        "r": 0.3
+       },
+       "t": 6434
+      },
+      {
+       "text": "والماء يمرّ من جانبها في جدول معتدل، وعلى الجدار لوحة فيها الثعلب ثمّ الصفّارة.",
+       "spot": {
+        "x": 0.75,
+        "y": 0.27,
+        "r": 0.14
+       },
+       "t": 12692
+      },
+      {
+       "text": "وقبّعة النجوم معلّقة على وتدها، لا صاحب لها.",
+       "spot": {
+        "x": 0.9,
+        "y": 0.28,
+        "r": 0.12
+       },
+       "t": 19888
+      },
+      {
+       "text": "«اسقوها من القارورة!» «بل هاتوا الحارس ذا البذلة السوداء، أو الإزميل!» صاح اثنان.",
+       "spot": {
+        "x": 0.8,
+        "y": 0.78,
+        "r": 0.26
+       },
+       "t": 25060
+      },
+      {
+       "text": "فطارت الثلاثة بعيدًا، وبقيت السكاكين في درج مغلق.",
+       "spot": {
+        "x": 0.88,
+        "y": 0.58,
+        "r": 0.14
+       },
+       "t": 32140
+      },
+      {
+       "text": "وتقدّم حارس المرمى، فضغط بقفّازه العريض على العضلة المنتفخة حتّى هدأت.",
+       "spot": {
+        "x": 0.45,
+        "y": 0.45,
+        "r": 0.26
+       },
+       "t": 37528
+      },
+      {
+       "text": "وعازف العود يعزف لحنًا بطيئًا.",
+       "spot": {
+        "x": 0.1,
+        "y": 0.62,
+        "r": 0.18
+       },
+       "t": 44565
+      },
+      {
+       "text": "«باللّين أوّلًا، والسّكّين آخرًا!» قال العازف، ثمّ ضرب المثل:",
+       "spot": {
+        "x": 0.1,
+        "y": 0.55,
+        "r": 0.16
+       },
+       "t": 47993
+      },
+      {
+       "text": "«آخر الدواء الكيّ.»",
+       "quote": "ون بيس، مثل عربيّ",
+       "t": 54920
+      }
+     ],
+     "audio": "gh:books/sesat-13/media/sesat-q0263-story-ar.m4a"
+    },
+    {
+     "kind": "explanation",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Hypertrophic cardiomyopathy with obstruction is treated first with medicine, and a beta-blocker is the first choice.",
+       "spot": {
+        "x": 0.45,
+        "y": 0.45,
+        "r": 0.26
+       },
+       "t": 0
+      },
+      {
+       "text": "It slows the heart, lengthens filling and reduces the force of contraction, which lowers the gradient and relieves breathlessness on exertion.",
+       "spot": {
+        "x": 0.1,
+        "y": 0.62,
+        "r": 0.18
+       },
+       "t": 7754
+      },
+      {
+       "text": "This child has a gradient of only 30 mmHg, no systolic anterior motion of the mitral valve and has not yet tried any drug, so beta-blockade is the next step: C is the answer.",
+       "spot": {
+        "x": 0.75,
+        "y": 0.27,
+        "r": 0.14
+       },
+       "t": 16784
+      },
+      {
+       "text": "Septal myectomy is kept for severe symptoms that persist on full medical treatment with a gradient of 50 mmHg or more, alcohol septal ablation is avoided in children, and a defibrillator is for those at high risk of sudden death, not for breathlessness.",
+       "spot": {
+        "x": 0.8,
+        "y": 0.78,
+        "r": 0.26
+       },
+       "t": 30267
+      },
+      {
+       "text": "In the picture, the goalkeeper calms the bulging wall with his blocker pad while the lute plays slowly and the knives stay in a closed drawer.",
+       "spot": {
+        "x": 0.45,
+        "y": 0.45,
+        "r": 0.26
+       },
+       "t": 47526
+      },
+      {
+       "text": "Memory hook: the goalkeeper first, the knives stay in the drawer.",
+       "spot": {
+        "x": 0.88,
+        "y": 0.58,
+        "r": 0.14
+       },
+       "t": 55900
+      }
+     ],
+     "audio": "gh:books/sesat-13/media/sesat-q0263-explanation-en.m4a"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "A 12-year-old child is evaluated for dyspnea on exertion. An echocardiogram reveals mild mitral insufficiency and mid-ventricular septal hypertrophy without systolic anterior motion of the mitral valve. The mean left ventricular outflow tract gradient is 30 mmHg The aortic valve functions normally and has a Z-score of -0.8. The best next treatment option is",
+     "options": [
+      "alcohol ablation of septal perforators",
+      "automated implantable cardioverter-defibrillator implantation",
+      "beta-blockade",
+      "septal myectomy"
+     ],
+     "answer": 2,
+     "explain": "Hypertrophic cardiomyopathy with obstruction is treated first with medicine, and a beta-blocker is the first choice. It slows the heart, lengthens filling and reduces the force of contraction, which lowers the gradient and relieves breathlessness on exertion. This child has a gradient of only 30 mmHg, no systolic anterior motion of the mitral valve and has not yet tried any drug, so beta-blockade is the next step: C is the answer. Septal myectomy is kept for severe symptoms that persist on full medical treatment with a gradient of 50 mmHg or more, alcohol septal ablation is avoided in children, and a defibrillator is for those at high risk of sudden death, not for breathlessness. In the picture, the goalkeeper calms the bulging wall with his blocker pad while the lute plays slowly and the knives stay in a closed drawer. Memory hook: the goalkeeper first, the knives stay in the drawer.",
+     "lang": "en",
+     "source": "SESATS 13, Q263",
+     "marks": [
+      3,
+      4,
+      6
+     ],
+     "answerMarks": [
+      1,
+      2
+     ]
+    }
+   ],
+   "image": "gh:books/sesat-13/media/sesat-q0263.webp",
+   "marks": [
+    {
+     "spot": {
+      "x": 0.45,
+      "y": 0.45,
+      "r": 0.2
+     },
+     "what": "Goalkeeper pressing his blocker pad on the wall",
+     "means": "Beta-blockade (C)"
+    },
+    {
+     "spot": {
+      "x": 0.1,
+      "y": 0.62,
+      "r": 0.15
+     },
+     "what": "Lute playing a slow tune",
+     "means": "Slower rate, longer filling"
+    },
+    {
+     "spot": {
+      "x": 0.62,
+      "y": 0.38,
+      "r": 0.22
+     },
+     "what": "Wall bulging in its middle like a biceps",
+     "means": "Mid-ventricular septal hypertrophy (HCM)"
+    },
+    {
+     "spot": {
+      "x": 0.75,
+      "y": 0.27,
+      "r": 0.11
+     },
+     "what": "Painting of a fox and a whistle",
+     "means": "Mean gradient 30 mmHg"
+    },
+    {
+     "spot": {
+      "x": 0.9,
+      "y": 0.28,
+      "r": 0.1
+     },
+     "what": "Star-spangled hat on its peg, nobody under it",
+     "means": "No systolic anterior motion (SAM)"
+    },
+    {
+     "spot": {
+      "x": 0.15,
+      "y": 0.37,
+      "r": 0.13
+     },
+     "what": "Schoolboy stopping to catch his breath",
+     "means": "Dyspnoea on exertion at 12"
+    },
+    {
+     "spot": {
+      "x": 0.88,
+      "y": 0.58,
+      "r": 0.12
+     },
+     "what": "Knives kept in a closed drawer",
+     "means": "Medicine before surgery"
+    },
+    {
+     "spot": {
+      "x": 0.8,
+      "y": 0.8,
+      "r": 0.22
+     },
+     "what": "Whisky, bodyguard and chisel waved away",
+     "means": "No alcohol ablation, ICD or myectomy"
+    }
+   ]
+  },
+  {
+   "id": "sesat-q0264",
+   "title": "Junctional ectopic tachycardia after tetralogy repair: amiodarone",
+   "titleAr": "تسرّع القلب الوصلي المنتبذ بعد إصلاح رباعية فالو: الأميودارون",
+   "tags": [
+    "cardiac/congenital",
+    "cardiac/arrhythmia",
+    "d:pharmacology",
+    "q:next-step",
+    "l:2",
+    "x:high-yield"
+   ],
+   "tracks": [
+    {
+     "kind": "story",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "في ليلة مقمرة ببغداد، سحب الطوف ذو الجذوع الأربعة إلى الشاطئ لتوّه.",
+       "spot": {
+        "x": 0.25,
+        "y": 0.85,
+        "r": 0.24
+       },
+       "t": 0
+      },
+      {
+       "text": "ورفعت الممرّضة مصباحها فوق مهد الرضيع.",
+       "spot": {
+        "x": 0.18,
+        "y": 0.27,
+        "r": 0.18
+       },
+       "t": 6023
+      },
+      {
+       "text": "فجأةً أخذت العقدة في رأس حزمة الأغصان تقدح الشرر وحدها، ومنصّة العازفين في الأعلى خالية.",
+       "spot": {
+        "x": 0.7,
+        "y": 0.5,
+        "r": 0.2
+       },
+       "t": 10108
+      },
+      {
+       "text": "وقفز عدّاد السرعة إلى الأحمر، وعليه وحيد القرن ثمّ السعدان ثمّ الخمسة.",
+       "spot": {
+        "x": 0.85,
+        "y": 0.13,
+        "r": 0.16
+       },
+       "t": 17689
+      },
+      {
+       "text": "أسرع الطبّال في قرعه، فهبطت إبرة المقياس.",
+       "spot": {
+        "x": 0.87,
+        "y": 0.38,
+        "r": 0.2
+       },
+       "t": 23948
+      },
+      {
+       "text": "ووضعت المناشف الباردة على العربة الجامحة، فتمهّلت قليلًا.",
+       "spot": {
+        "x": 0.65,
+        "y": 0.78,
+        "r": 0.2
+       },
+       "t": 28231
+      },
+      {
+       "text": "«أيقظوا الأسد في عرينه!» صاح غلام، فردّته كفّ.",
+       "spot": {
+        "x": 0.1,
+        "y": 0.68,
+        "r": 0.16
+       },
+       "t": 33792
+      },
+      {
+       "text": "ثمّ أطلق الحكيم دوبان حزام رصاصه النحاسيّ على العقدة المشتعلة، فخمد شررها.",
+       "spot": {
+        "x": 0.35,
+        "y": 0.48,
+        "r": 0.26
+       },
+       "t": 38758
+      },
+      {
+       "text": "«عقدة تشتعل وحدها، لا يخمدها إلّا النحاس!» قال دوبان، ثمّ ضرب المثل:",
+       "spot": {
+        "x": 0.28,
+        "y": 0.38,
+        "r": 0.16
+       },
+       "t": 45318
+      },
+      {
+       "text": "«لا يفلّ الحديد إلّا الحديد.»",
+       "quote": "ون بيس، مثل عربيّ",
+       "t": 54063
+      }
+     ],
+     "audio": "gh:books/sesat-13/media/sesat-q0264-story-ar.m4a"
+    },
+    {
+     "kind": "explanation",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "A narrow tachycardia that speeds up steadily, with no visible P waves, in the first day after tetralogy repair is junctional ectopic tachycardia, an automatic focus near the atrioventricular node.",
+       "spot": {
+        "x": 0.7,
+        "y": 0.5,
+        "r": 0.2
+       },
+       "t": 0
+      },
+      {
+       "text": "It slows a little with cooling, and because the atria no longer contract before the ventricles the blood pressure falls.",
+       "spot": {
+        "x": 0.65,
+        "y": 0.78,
+        "r": 0.2
+       },
+       "t": 13593
+      },
+      {
+       "text": "It is automatic and not a re-entry circuit, so adenosine does not stop it; esmolol would depress the ventricle further, and lidocaine acts on ventricular arrhythmias.",
+       "spot": {
+        "x": 0.1,
+        "y": 0.68,
+        "r": 0.16
+       },
+       "t": 20898
+      },
+      {
+       "text": "Treatment is cooling to about 34 to 35 degrees, sedation, less inotrope and intravenous amiodarone, and then atrial pacing just above the slowed rate to bring the atria and ventricles back in step: B is the answer.",
+       "spot": {
+        "x": 0.35,
+        "y": 0.48,
+        "r": 0.26
+       },
+       "t": 31807
+      },
+      {
+       "text": "In the picture, Duban fires his brass ammo at the knot that sparks by itself, while cool wet towels slow the runaway cart.",
+       "spot": {
+        "x": 0.5,
+        "y": 0.5,
+        "r": 0.36
+       },
+       "t": 46057
+      },
+      {
+       "text": "Memory hook: a knot that sparks by itself gets cool towels and ammo.",
+       "spot": {
+        "x": 0.7,
+        "y": 0.5,
+        "r": 0.2
+       },
+       "t": 55128
+      }
+     ],
+     "audio": "gh:books/sesat-13/media/sesat-q0264-explanation-en.m4a"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "A 6-month-old infant underwent repair of tetralogy of Fallot. Twelve hours after; he is tachycardic. With a heart rate of 195 bpm. The heart rate had increased steadily over 30 minutes from 155 bpm. There is no P wave on the ECG; and his systolic blood pressure has dropped from 80 mmHg to 60 mmHg. His heart rate slows to 185 bpm with systemic cooling to 34 C°. Atrial pacing at 190 bpm results in a lower blood pressure. The best drug to treat this arrhythmia is.",
+     "options": [
+      "adenosine",
+      "amiodarone",
+      "esmolol",
+      "lidocaine"
+     ],
+     "answer": 1,
+     "explain": "A narrow tachycardia that speeds up steadily, with no visible P waves, in the first day after tetralogy repair is junctional ectopic tachycardia, an automatic focus near the atrioventricular node. It slows a little with cooling, and because the atria no longer contract before the ventricles the blood pressure falls. It is automatic and not a re-entry circuit, so adenosine does not stop it; esmolol would depress the ventricle further, and lidocaine acts on ventricular arrhythmias. Treatment is cooling to about 34 to 35 degrees, sedation, less inotrope and intravenous amiodarone, and then atrial pacing just above the slowed rate to bring the atria and ventricles back in step: B is the answer. In the picture, Duban fires his brass ammo at the knot that sparks by itself, while cool wet towels slow the runaway cart. Memory hook: a knot that sparks by itself gets cool towels and ammo.",
+     "lang": "en",
+     "source": "SESATS 13, Q264",
+     "marks": [
+      2,
+      3,
+      4
+     ],
+     "answerMarks": [
+      1
+     ]
+    }
+   ],
+   "image": "gh:books/sesat-13/media/sesat-q0264.webp",
+   "marks": [
+    {
+     "spot": {
+      "x": 0.35,
+      "y": 0.48,
+      "r": 0.22
+     },
+     "what": "Duban firing brass ammo at the knot",
+     "means": "Amiodarone (B)"
+    },
+    {
+     "spot": {
+      "x": 0.7,
+      "y": 0.5,
+      "r": 0.15
+     },
+     "what": "Knot sparking by itself atop the branches",
+     "means": "Junctional ectopic tachycardia"
+    },
+    {
+     "spot": {
+      "x": 0.85,
+      "y": 0.13,
+      "r": 0.14
+     },
+     "what": "Tachometer: unicorn, monkey, hamsa",
+     "means": "Heart rate 195 per minute"
+    },
+    {
+     "spot": {
+      "x": 0.5,
+      "y": 0.17,
+      "r": 0.14
+     },
+     "what": "Empty bandstand upstairs",
+     "means": "No P waves"
+    },
+    {
+     "spot": {
+      "x": 0.87,
+      "y": 0.35,
+      "r": 0.16
+     },
+     "what": "Drummer speeding up, gauge sinking",
+     "means": "Atrial pacing lowers the pressure"
+    },
+    {
+     "spot": {
+      "x": 0.68,
+      "y": 0.78,
+      "r": 0.16
+     },
+     "what": "Cool wet towels on the runaway cart",
+     "means": "Cooling to 34 degrees slows it"
+    },
+    {
+     "spot": {
+      "x": 0.25,
+      "y": 0.85,
+      "r": 0.2
+     },
+     "what": "Raft of four logs just pulled ashore",
+     "means": "Tetralogy of Fallot repaired 12 hours ago"
+    },
+    {
+     "spot": {
+      "x": 0.08,
+      "y": 0.68,
+      "r": 0.13
+     },
+     "what": "Lion in its den waved away",
+     "means": "Not adenosine"
+    }
+   ]
+  },
+  {
+   "id": "sesat-q0265",
+   "title": "A serious harm event: the hospital must do a root cause analysis",
+   "titleAr": "حدث ضار خطير: على المستشفى إجراء تحليل السبب الجذري",
+   "tags": [
+    "cardiac/congenital",
+    "d:evidence",
+    "q:recall",
+    "l:1"
+   ],
+   "tracks": [
+    {
+     "kind": "story",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "في قصر الخليفة، وقف حطّاب بقميص أحمر عند مهد وليد صغير.",
+       "spot": {
+        "x": 0.1,
+        "y": 0.48,
+        "r": 0.2
+       },
+       "t": 0
+      },
+      {
+       "text": "وفي الفندق الصغير، ارتجف الولد الخشبيّ ذو الأنف الطويل ارتجافًا شديدًا.",
+       "spot": {
+        "x": 0.15,
+        "y": 0.3,
+        "r": 0.13
+       },
+       "t": 6384
+      },
+      {
+       "text": "فجيء بصندوق الخياشيم الحمراء ومدفعه النحاسيّ.",
+       "spot": {
+        "x": 0.25,
+        "y": 0.63,
+        "r": 0.18
+       },
+       "t": 13359
+      },
+      {
+       "text": "لكنّ في جنب المدفع شقًّا، تسلّلت منه فقاقيع الصابون، وصعدت إلى الفانوس الكبير، فضربه البرق.",
+       "spot": {
+        "x": 0.4,
+        "y": 0.25,
+        "r": 0.24
+       },
+       "t": 18176
+      },
+      {
+       "text": "كتب الكاتب ما جرى في الكتاب الكبير.",
+       "spot": {
+        "x": 0.15,
+        "y": 0.82,
+        "r": 0.2
+       },
+       "t": 27833
+      },
+      {
+       "text": "وسمع الوالدان الخبر مطرقين.",
+       "spot": {
+        "x": 0.72,
+        "y": 0.82,
+        "r": 0.22
+       },
+       "t": 31385
+      },
+      {
+       "text": "«أرسلوا الفرسان الثلاثة بالرّسائل!» قال الحاجب.",
+       "spot": {
+        "x": 0.88,
+        "y": 0.25,
+        "r": 0.13
+       },
+       "t": 34758
+      },
+      {
+       "text": "فردّهم الخليفة بكفّه، وجلس مع مجلس الشيوخ حول المائدة، يحفرون حول الشجرة الساقطة حتّى بلغوا جذرها.",
+       "spot": {
+        "x": 0.7,
+        "y": 0.45,
+        "r": 0.28
+       },
+       "t": 39086
+      },
+      {
+       "text": "«لا نقوم حتّى نعرف من أين بدأ الشقّ!» قال الخليفة، ثمّ ضرب المثل:",
+       "spot": {
+        "x": 0.6,
+        "y": 0.28,
+        "r": 0.16
+       },
+       "t": 49421
+      },
+      {
+       "text": "«معظم النار من مستصغر الشرر.»",
+       "quote": "ون بيس، مثل عربيّ",
+       "t": 56927
+      }
+     ],
+     "audio": "gh:books/sesat-13/media/sesat-q0265-story-ar.m4a"
+    },
+    {
+     "kind": "explanation",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "A cracked cannula with air embolism and severe brain injury is a sentinel event: an unexpected event that causes death or serious lasting harm and is not the natural course of the illness.",
+       "spot": {
+        "x": 0.45,
+        "y": 0.45,
+        "r": 0.26
+       },
+       "t": 0
+      },
+      {
+       "text": "The team's duties are to care for the patient, record the event truthfully, tell the family, and then find out why it happened.",
+       "spot": {
+        "x": 0.45,
+        "y": 0.82,
+        "r": 0.4
+       },
+       "t": 12459
+      },
+      {
+       "text": "A hospital committee must carry out a thorough root cause analysis and draw up a plan that prevents a repeat: A is the answer.",
+       "spot": {
+        "x": 0.7,
+        "y": 0.45,
+        "r": 0.28
+       },
+       "t": 20444
+      },
+      {
+       "text": "Reporting to the Joint Commission is encouraged but voluntary, a device problem is reported by the hospital and not by the care team, and the National Practitioner Data Bank records malpractice payments, not events.",
+       "spot": {
+        "x": 0.88,
+        "y": 0.25,
+        "r": 0.13
+       },
+       "t": 28665
+      },
+      {
+       "text": "In the picture, the caliph's council digs round the fallen tree to find its root, the cracked brass cannon lies on the table, and the three messengers are waved away.",
+       "spot": {
+        "x": 0.7,
+        "y": 0.45,
+        "r": 0.28
+       },
+       "t": 42197
+      },
+      {
+       "text": "Memory hook: after the harm, dig to the root.",
+       "spot": {
+        "x": 0.75,
+        "y": 0.5,
+        "r": 0.16
+       },
+       "t": 52260
+      }
+     ],
+     "audio": "gh:books/sesat-13/media/sesat-q0265-explanation-en.m4a"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "A neonate undergoes a Norwood procedure with a systemic-to-pulmonary artery shunt On the first postoperative night; he has sudden onset of ventricular fibrillation. He is placed on ECMO support but subsequently sustains a severe neurologic injury A crack in the venous cannula is found, and cerebral air embolism is suspected. The event IS documented, and the family is informed.\nThe obligation of the care team is to",
+     "options": [
+      "convene a hospital-based committee to undertake a root cause analysis",
+      "notify the Joint Commission within 30 days of occurrence",
+      "report the event to the Food and Drug Administration",
+      "report the event to the National Practitioner Data Bank"
+     ],
+     "answer": 0,
+     "explain": "A cracked cannula with air embolism and severe brain injury is a sentinel event: an unexpected event that causes death or serious lasting harm and is not the natural course of the illness. The team's duties are to care for the patient, record the event truthfully, tell the family, and then find out why it happened. A hospital committee must carry out a thorough root cause analysis and draw up a plan that prevents a repeat: A is the answer. Reporting to the Joint Commission is encouraged but voluntary, a device problem is reported by the hospital and not by the care team, and the National Practitioner Data Bank records malpractice payments, not events. In the picture, the caliph's council digs round the fallen tree to find its root, the cracked brass cannon lies on the table, and the three messengers are waved away. Memory hook: after the harm, dig to the root.",
+     "lang": "en",
+     "source": "SESATS 13, Q265",
+     "marks": [
+      2,
+      3,
+      7
+     ],
+     "answerMarks": [
+      1
+     ]
+    }
+   ],
+   "image": "gh:books/sesat-13/media/sesat-q0265.webp",
+   "marks": [
+    {
+     "spot": {
+      "x": 0.7,
+      "y": 0.45,
+      "r": 0.24
+     },
+     "what": "Council of elders digging to the tree's root",
+     "means": "Root cause analysis by a hospital committee (A)"
+    },
+    {
+     "spot": {
+      "x": 0.48,
+      "y": 0.5,
+      "r": 0.14
+     },
+     "what": "Cracked brass cannon on the table",
+     "means": "Crack in the venous ECMO cannula"
+    },
+    {
+     "spot": {
+      "x": 0.3,
+      "y": 0.35,
+      "r": 0.14
+     },
+     "what": "Soap bubbles rising to the head lantern",
+     "means": "Cerebral air embolism"
+    },
+    {
+     "spot": {
+      "x": 0.22,
+      "y": 0.63,
+      "r": 0.13
+     },
+     "what": "Red fish gills in a clear box",
+     "means": "ECMO"
+    },
+    {
+     "spot": {
+      "x": 0.15,
+      "y": 0.3,
+      "r": 0.11
+     },
+     "what": "Pinocchio trembling in the hotel",
+     "means": "Ventricular fibrillation"
+    },
+    {
+     "spot": {
+      "x": 0.08,
+      "y": 0.42,
+      "r": 0.13
+     },
+     "what": "Woodcutter in red flannel by the cot",
+     "means": "After a Norwood procedure"
+    },
+    {
+     "spot": {
+      "x": 0.15,
+      "y": 0.82,
+      "r": 0.16
+     },
+     "what": "Scribe writing in the big book",
+     "means": "Event documented, family informed"
+    },
+    {
+     "spot": {
+      "x": 0.88,
+      "y": 0.25,
+      "r": 0.12
+     },
+     "what": "Three messengers on horses waved away",
+     "means": "Not the Joint Commission, FDA or NPDB"
+    }
+   ]
+  },
+  {
+   "id": "sesat-q0266",
+   "title": "Fontan conversion for arrhythmias: always add a Maze",
+   "titleAr": "تحويل فونتان بسبب اضطرابات النظم: أضف عملية المتاهة دائمًا",
+   "tags": [
+    "cardiac/congenital",
+    "cardiac/arrhythmia",
+    "d:technique",
+    "q:recall",
+    "l:2"
+   ],
+   "tracks": [
+    {
+     "kind": "story",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "في فناء الفندق، وقف شابّ يقبض على معصمه، ونبضه يعدو.",
+       "spot": {
+        "x": 0.55,
+        "y": 0.7,
+        "r": 0.2
+       },
+       "t": 0
+      },
+      {
+       "text": "عند باب الجناح الأزرق، رمح ثلاثيّ ملحوم لا يفتح.",
+       "spot": {
+        "x": 0.12,
+        "y": 0.28,
+        "r": 0.14
+       },
+       "t": 5504
+      },
+      {
+       "text": "والبهو الأزرق انتفخ حتّى صار قبّةً عظيمة، ترفرف حولها رايات كأسنان المنشار.",
+       "spot": {
+        "x": 0.5,
+        "y": 0.15,
+        "r": 0.3
+       },
+       "t": 10298
+      },
+      {
+       "text": "وكم مرّة أيقظوا العربة بأسلاك الشرر، حتّى تكوّمت الأسلاك على الأرض.",
+       "spot": {
+        "x": 0.82,
+        "y": 0.8,
+        "r": 0.22
+       },
+       "t": 17201
+      },
+      {
+       "text": "«نجمّد العقدة بعصا الثلج!» قال غلام، فلم يصغ إليه أحد.",
+       "spot": {
+        "x": 0.12,
+        "y": 0.63,
+        "r": 0.18
+       },
+       "t": 23275
+      },
+      {
+       "text": "شرع البنّاء يبني للنّافورة القديمة مجرًى جديدًا مستقيمًا.",
+       "spot": {
+        "x": 0.72,
+        "y": 0.45,
+        "r": 0.24
+       },
+       "t": 28884
+      },
+      {
+       "text": "ومعه في اليوم نفسه، غرس البستانيّ متاهةً من الشجيرات الخضراء على أرض البهو الأزرق.",
+       "spot": {
+        "x": 0.35,
+        "y": 0.45,
+        "r": 0.26
+       },
+       "t": 33773
+      },
+      {
+       "text": "ومروحة الغرفة الحمراء الوحيدة تدور بقوّة.",
+       "spot": {
+        "x": 0.85,
+        "y": 0.15,
+        "r": 0.14
+       },
+       "t": 40369
+      },
+      {
+       "text": "«مجرًى جديد ومتاهة معه، في يوم واحد!» قال البنّاء، ثمّ ضرب المثل:",
+       "spot": {
+        "x": 0.75,
+        "y": 0.38,
+        "r": 0.16
+       },
+       "t": 44151
+      },
+      {
+       "text": "«عصفوران بحجر واحد.»",
+       "quote": "ون بيس، مثل عربيّ",
+       "t": 51682
+      }
+     ],
+     "audio": "gh:books/sesat-13/media/sesat-q0266-story-ar.m4a"
+    },
+    {
+     "kind": "explanation",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "In an old atriopulmonary Fontan the right atrium stretches enormously, flow becomes slow, and the scarred atrium breeds atrial flutter and other atrial tachycardias.",
+       "spot": {
+        "x": 0.5,
+        "y": 0.15,
+        "r": 0.3
+       },
+       "t": 0
+      },
+      {
+       "text": "Fontan conversion takes down the old connection, reduces the giant atrium and builds an extracardiac total cavopulmonary connection.",
+       "spot": {
+        "x": 0.72,
+        "y": 0.45,
+        "r": 0.24
+       },
+       "t": 12036
+      },
+      {
+       "text": "Conversion alone does not cure the arrhythmia, so it is combined with arrhythmia surgery, a Cox-Maze procedure done by cryoablation, and usually an atrial pacemaker: A is the answer.",
+       "spot": {
+        "x": 0.35,
+        "y": 0.45,
+        "r": 0.26
+       },
+       "t": 21205
+      },
+      {
+       "text": "Ablating the atrioventricular node would leave the atria in arrhythmia and make him dependent on a pacemaker, and a biventricular pacemaker or a defibrillator does not treat atrial arrhythmia in a ventricle that works well.",
+       "spot": {
+        "x": 0.12,
+        "y": 0.63,
+        "r": 0.18
+       },
+       "t": 33284
+      },
+      {
+       "text": "In the picture, the mason rebuilds the fountain's channel while the gardener plants a hedge maze across the giant blue dome with its sawtooth bunting.",
+       "spot": {
+        "x": 0.5,
+        "y": 0.4,
+        "r": 0.36
+       },
+       "t": 46750
+      },
+      {
+       "text": "Memory hook: a new channel for the fountain, and a maze with it.",
+       "spot": {
+        "x": 0.5,
+        "y": 0.3,
+        "r": 0.22
+       },
+       "t": 56150
+      }
+     ],
+     "audio": "gh:books/sesat-13/media/sesat-q0266-explanation-en.m4a"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "A 30-year-old man with tricuspid atresia who underwent an atriopulmonary Fontan in childhood presents with recurrent tachyarrhythmias requiring cardioversion. His left ventricular function is preserved; and his right atrium is massively dilated.\nFontan conversion is recommended and must be combined with",
+     "options": [
+      "Cox-Maze procedure",
+      "cryoablation of the atrioventricular node",
+      "placement of a biventricular pacemaker",
+      "placement of an automatic implantable cardioverter defibrillator"
+     ],
+     "answer": 0,
+     "explain": "In an old atriopulmonary Fontan the right atrium stretches enormously, flow becomes slow, and the scarred atrium breeds atrial flutter and other atrial tachycardias. Fontan conversion takes down the old connection, reduces the giant atrium and builds an extracardiac total cavopulmonary connection. Conversion alone does not cure the arrhythmia, so it is combined with arrhythmia surgery, a Cox-Maze procedure done by cryoablation, and usually an atrial pacemaker: A is the answer. Ablating the atrioventricular node would leave the atria in arrhythmia and make him dependent on a pacemaker, and a biventricular pacemaker or a defibrillator does not treat atrial arrhythmia in a ventricle that works well. In the picture, the mason rebuilds the fountain's channel while the gardener plants a hedge maze across the giant blue dome with its sawtooth bunting. Memory hook: a new channel for the fountain, and a maze with it.",
+     "lang": "en",
+     "source": "SESATS 13, Q266",
+     "marks": [
+      3,
+      5,
+      6
+     ],
+     "answerMarks": [
+      1,
+      2
+     ]
+    }
+   ],
+   "image": "gh:books/sesat-13/media/sesat-q0266.webp",
+   "marks": [
+    {
+     "spot": {
+      "x": 0.35,
+      "y": 0.45,
+      "r": 0.2
+     },
+     "what": "Gardener planting a green hedge maze",
+     "means": "Cox-Maze procedure (A)"
+    },
+    {
+     "spot": {
+      "x": 0.75,
+      "y": 0.42,
+      "r": 0.2
+     },
+     "what": "Mason building a new straight channel",
+     "means": "Fontan conversion"
+    },
+    {
+     "spot": {
+      "x": 0.5,
+      "y": 0.15,
+      "r": 0.24
+     },
+     "what": "Giant blue dome with sawtooth bunting",
+     "means": "Massive right atrium with atrial flutter"
+    },
+    {
+     "spot": {
+      "x": 0.12,
+      "y": 0.28,
+      "r": 0.12
+     },
+     "what": "Trident door welded shut",
+     "means": "Tricuspid atresia"
+    },
+    {
+     "spot": {
+      "x": 0.82,
+      "y": 0.28,
+      "r": 0.12
+     },
+     "what": "Stone fountain with an old plaque",
+     "means": "Atriopulmonary Fontan in childhood"
+    },
+    {
+     "spot": {
+      "x": 0.85,
+      "y": 0.78,
+      "r": 0.18
+     },
+     "what": "Car jump-started again and again",
+     "means": "Repeated cardioversions"
+    },
+    {
+     "spot": {
+      "x": 0.85,
+      "y": 0.15,
+      "r": 0.12
+     },
+     "what": "Single red fan humming strongly",
+     "means": "Preserved left ventricular function"
+    },
+    {
+     "spot": {
+      "x": 0.12,
+      "y": 0.63,
+      "r": 0.14
+     },
+     "what": "Ice wand on the knot, refused",
+     "means": "Not cryoablation of the AV node"
+    }
+   ]
+  },
+  {
+   "id": "sesat-q0267",
+   "title": "Biventricular pacing in children: best for chronic right ventricular pacing",
+   "titleAr": "التنظيم ثنائي البطين عند الأطفال: أفضل نتيجة عند التنظيم المزمن للبطين الأيمن",
+   "tags": [
+    "cardiac/congenital",
+    "cardiac/arrhythmia",
+    "d:evidence",
+    "q:recall",
+    "l:2"
+   ],
+   "tracks": [
+    {
+     "kind": "story",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "في قلعة على شطّ دجلة، رفع الجسر المتحرّك بين البهو وغرفتي المراوح، ولم ينزل بعدها أبدًا.",
+       "spot": {
+        "x": 0.45,
+        "y": 0.25,
+        "r": 0.26
+       },
+       "t": 0
+      },
+      {
+       "text": "فجلس في الغرفة الزرقاء طبّال يقرع طبله وحده سنين طويلة، حتّى شابت لحيته وتشقّق طبله.",
+       "spot": {
+        "x": 0.25,
+        "y": 0.55,
+        "r": 0.24
+       },
+       "t": 8586
+      },
+      {
+       "text": "ومروحة الغرفة الحمراء تتأخّر عن أختها.",
+       "spot": {
+        "x": 0.65,
+        "y": 0.4,
+        "r": 0.2
+       },
+       "t": 16932
+      },
+      {
+       "text": "وعلى الشرفة طفل شاحب يتّكئ على الوسائد.",
+       "spot": {
+        "x": 0.92,
+        "y": 0.25,
+        "r": 0.12
+       },
+       "t": 20937
+      },
+      {
+       "text": "«من ينفعه الطبّال الثاني أكثر؟ صاحب الستارة؟ أم صاحب الطوف؟ أم صاحب المنفاخ الممطوط؟» سأل غلام.",
+       "spot": {
+        "x": 0.88,
+        "y": 0.7,
+        "r": 0.18
+       },
+       "t": 25021
+      },
+      {
+       "text": "فأزيحت الثلاثة جانبًا.",
+       "spot": {
+        "x": 0.1,
+        "y": 0.72,
+        "r": 0.15
+       },
+       "t": 35323
+      },
+      {
+       "text": "ودخل طبّال شابّ إلى الغرفة الحمراء، فقرع الاثنان طبليهما في لحظة واحدة.",
+       "spot": {
+        "x": 0.7,
+        "y": 0.55,
+        "r": 0.24
+       },
+       "t": 38111
+      },
+      {
+       "text": "فدارت المروحتان معًا، كمجدافين في زورق واحد.",
+       "spot": {
+        "x": 0.45,
+        "y": 0.87,
+        "r": 0.26
+       },
+       "t": 45103
+      },
+      {
+       "text": "«قرعت وحدي طويلًا، والآن جاء الرفيق!» قال الطبّال العجوز، ثمّ ضرب المثل:",
+       "spot": {
+        "x": 0.25,
+        "y": 0.5,
+        "r": 0.18
+       },
+       "t": 50090
+      },
+      {
+       "text": "«المرء قليل بنفسه، كثير بإخوانه.»",
+       "quote": "ون بيس، مثل عربيّ",
+       "t": 58507
+      }
+     ],
+     "audio": "gh:books/sesat-13/media/sesat-q0267-story-ar.m4a"
+    },
+    {
+     "kind": "explanation",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Pacing the right ventricle alone for years makes the two ventricles contract out of step, and in some children with complete heart block this weakens the left ventricle.",
+       "spot": {
+        "x": 0.25,
+        "y": 0.55,
+        "r": 0.24
+       },
+       "t": 0
+      },
+      {
+       "text": "Adding a left ventricular lead, which makes the pacing biventricular, puts the ventricles back in step.",
+       "spot": {
+        "x": 0.7,
+        "y": 0.55,
+        "r": 0.24
+       },
+       "t": 10042
+      },
+      {
+       "text": "Among children, this group has shown the best and most consistent response to resynchronisation, often with ventricular function returning towards normal: A is the answer.",
+       "spot": {
+        "x": 0.48,
+        "y": 0.5,
+        "r": 0.4
+       },
+       "t": 17155
+      },
+      {
+       "text": "The response is less predictable in idiopathic dilated cardiomyopathy and in bundle branch block after congenital heart surgery, and right bundle branch block after tetralogy repair mainly concerns the right ventricle.",
+       "spot": {
+        "x": 0.88,
+        "y": 0.7,
+        "r": 0.18
+       },
+       "t": 28591
+      },
+      {
+       "text": "In the picture, a second drummer joins the old lone drummer of the blue room, the two strike together and both fans turn in step under the raised drawbridge.",
+       "spot": {
+        "x": 0.45,
+        "y": 0.25,
+        "r": 0.26
+       },
+       "t": 42574
+      },
+      {
+       "text": "Memory hook: the old lone drummer gains most from a second drummer.",
+       "spot": {
+        "x": 0.45,
+        "y": 0.87,
+        "r": 0.26
+       },
+       "t": 51964
+      }
+     ],
+     "audio": "gh:books/sesat-13/media/sesat-q0267-explanation-en.m4a"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "While biventricular pacing is sometimes effective in improving ventricular performance in children with heart failure, it has been shown to be most effective for",
+     "options": [
+      "chronic right ventricular pacing for complete heart block",
+      "idiopathic dilated cardiomyopathy",
+      "left bundle branch block after resection of subaortic stenosis",
+      "right bundle branch block after repair of tetralogy of Fallot"
+     ],
+     "answer": 0,
+     "explain": "Pacing the right ventricle alone for years makes the two ventricles contract out of step, and in some children with complete heart block this weakens the left ventricle. Adding a left ventricular lead, which makes the pacing biventricular, puts the ventricles back in step. Among children, this group has shown the best and most consistent response to resynchronisation, often with ventricular function returning towards normal: A is the answer. The response is less predictable in idiopathic dilated cardiomyopathy and in bundle branch block after congenital heart surgery, and right bundle branch block after tetralogy repair mainly concerns the right ventricle. In the picture, a second drummer joins the old lone drummer of the blue room, the two strike together and both fans turn in step under the raised drawbridge. Memory hook: the old lone drummer gains most from a second drummer.",
+     "lang": "en",
+     "source": "SESATS 13, Q267",
+     "marks": [
+      1,
+      4
+     ],
+     "answerMarks": [
+      2,
+      3
+     ]
+    }
+   ],
+   "image": "gh:books/sesat-13/media/sesat-q0267.webp",
+   "marks": [
+    {
+     "spot": {
+      "x": 0.7,
+      "y": 0.55,
+      "r": 0.2
+     },
+     "what": "Second drummer joining in the red room",
+     "means": "Biventricular pacing (resynchronisation)"
+    },
+    {
+     "spot": {
+      "x": 0.25,
+      "y": 0.55,
+      "r": 0.2
+     },
+     "what": "Old lone drummer of the blue room",
+     "means": "Chronic right ventricular pacing (A)"
+    },
+    {
+     "spot": {
+      "x": 0.45,
+      "y": 0.25,
+      "r": 0.22
+     },
+     "what": "Drawbridge raised for good",
+     "means": "Complete heart block"
+    },
+    {
+     "spot": {
+      "x": 0.65,
+      "y": 0.4,
+      "r": 0.16
+     },
+     "what": "Red fan lagging behind",
+     "means": "Ventricles out of step, weak left ventricle"
+    },
+    {
+     "spot": {
+      "x": 0.45,
+      "y": 0.87,
+      "r": 0.22
+     },
+     "what": "Two rowers pulling together",
+     "means": "Ventricles back in step"
+    },
+    {
+     "spot": {
+      "x": 0.1,
+      "y": 0.72,
+      "r": 0.13
+     },
+     "what": "Accordion waved away",
+     "means": "Less so in dilated cardiomyopathy"
+    },
+    {
+     "spot": {
+      "x": 0.9,
+      "y": 0.65,
+      "r": 0.12
+     },
+     "what": "Shower curtain waved away",
+     "means": "Less so in LBBB after subaortic resection"
+    },
+    {
+     "spot": {
+      "x": 0.85,
+      "y": 0.76,
+      "r": 0.12
+     },
+     "what": "Raft of four logs waved away",
+     "means": "Less so in RBBB after tetralogy repair"
+    }
+   ]
+  },
+  {
+   "id": "sesat-q0269",
+   "title": "Congenitally corrected TGA with few symptoms: watch with an echo in 6 months",
+   "titleAr": "تبدّل الشرايين الكبيرة المصحَّح خلقيًا مع أعراض قليلة: إيكو بعد ٦ أشهر",
+   "tags": [
+    "cardiac/congenital",
+    "d:indications",
+    "q:next-step",
+    "l:3"
+   ],
+   "tracks": [
+    {
+     "kind": "story",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "في بهو من بغداد، وقف الفندق الصغير أمام مرآة كبيرة، فإذا غرفه وأبوابه قد تبادلت أماكنها.",
+       "spot": {
+        "x": 0.82,
+        "y": 0.18,
+        "r": 0.22
+       },
+       "t": 0
+      },
+      {
+       "text": "دخل فتًى للمرّة الأولى، ووقّع في كتاب الزوّار، ولم يشك إلّا لهاثًا خفيفًا على الدرج.",
+       "spot": {
+        "x": 0.15,
+        "y": 0.7,
+        "r": 0.2
+       },
+       "t": 9666
+      },
+      {
+       "text": "في الجدار ثقب ضئيل، وعلى أنبوب الدولارات ملزمة رخوة، والماء يرجع قليلًا من الرمح الثلاثيّ في الجانب الأحمر.",
+       "spot": {
+        "x": 0.12,
+        "y": 0.35,
+        "r": 0.2
+       },
+       "t": 18238
+      },
+      {
+       "text": "ونير السقّاء يكاد يستوي، وعلى دلائه وحيد القرن ثمّ النقطة الذهبيّة ثمّ التنّين.",
+       "spot": {
+        "x": 0.78,
+        "y": 0.58,
+        "r": 0.22
+       },
+       "t": 28181
+      },
+      {
+       "text": "«نقلب الغرف كلّها اليوم!» «بل نسدّ الثقب!» قال اثنان.",
+       "spot": {
+        "x": 0.3,
+        "y": 0.18,
+        "r": 0.22
+       },
+       "t": 36037
+      },
+      {
+       "text": "لكنّ الخفّاش ضحك، وعلّق حلقاته على عود مجثمه.",
+       "spot": {
+        "x": 0.58,
+        "y": 0.38,
+        "r": 0.18
+       },
+       "t": 41500
+      },
+      {
+       "text": "وعلى المجثم صورة الستّ بثوبها الذهبيّ، موعدًا لعودته.",
+       "spot": {
+        "x": 0.42,
+        "y": 0.62,
+        "r": 0.16
+       },
+       "t": 46958
+      },
+      {
+       "text": "«سأعود في الموعد، وأنظر من جديد!» قال الخفّاش، ثمّ أنشد:",
+       "spot": {
+        "x": 0.4,
+        "y": 0.38,
+        "r": 0.18
+       },
+       "t": 52719
+      },
+      {
+       "text": "«قد يدرك المتأنّي بعض حاجته، وقد يكون مع المستعجل الزلل.»",
+       "quote": "ون بيس، القطامي",
+       "t": 59948
+      }
+     ],
+     "audio": "gh:books/sesat-13/media/sesat-q0269-story-ar.m4a"
+    },
+    {
+     "kind": "explanation",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "In congenitally corrected transposition the morphologic right ventricle and the tricuspid valve carry the systemic circulation, and their slow failure is what decides the outcome.",
+       "spot": {
+        "x": 0.82,
+        "y": 0.18,
+        "r": 0.22
+       },
+       "t": 0
+      },
+      {
+       "text": "He has almost no symptoms, a small shunt of 1.2 to 1 and only moderate regurgitation of the systemic valve, so nothing needs an operation now, not even closing the defect: A is the answer, repeat the echocardiogram in 6 months.",
+       "spot": {
+        "x": 0.78,
+        "y": 0.58,
+        "r": 0.22
+       },
+       "t": 11458
+      },
+      {
+       "text": "Follow-up watches for worsening tricuspid regurgitation or a falling systemic ventricle, which are the signals to replace the valve before the ventricle fails.",
+       "spot": {
+        "x": 0.12,
+        "y": 0.25,
+        "r": 0.14
+       },
+       "t": 27173
+      },
+      {
+       "text": "A double switch, a Senning with an arterial switch or with a Rastelli, needs a morphologic left ventricle that is ready for systemic pressure and gives poor results when first done in adults.",
+       "spot": {
+        "x": 0.3,
+        "y": 0.18,
+        "r": 0.22
+       },
+       "t": 37241
+      },
+      {
+       "text": "In the picture, the bat hangs its rings on the perch painted with the Sitt, beside the nearly level yoke and the hotel in its mirror.",
+       "spot": {
+        "x": 0.45,
+        "y": 0.5,
+        "r": 0.26
+       },
+       "t": 49176
+      },
+      {
+       "text": "Memory hook: mirror hotel, few symptoms: the bat comes back in six.",
+       "spot": {
+        "x": 0.42,
+        "y": 0.62,
+        "r": 0.16
+       },
+       "t": 57324
+      }
+     ],
+     "audio": "gh:books/sesat-13/media/sesat-q0269-explanation-en.m4a"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "A 27-year-old man presents for the first time with congenitally corrected transposition of the great arteries, a restrictive ventricular septal defect (VSD); and mild pulmonary stenosis. His echocardiogram demonstrates trace right (mitral morphology) and moderate left (tricuspid morphology) atrioventricular valve regurgitation as well as low normal function of the subpulmonary (morphologic left) ventricle. He is largely asymptomatic and only recently has noticed mild exercise intolerance. Cardiac catheterization results are shown.\nPARAMETER | VALUE\nMixed venous saturation | 62%\nQp:Qs | 1.2:1\nRight ventricle pressure | 100/12 mmHg\nLeft ventricle pressure | 55/8 mmHg\nPulmonary artery pressure | 20/6 mmHg\nThe best next step is",
+     "options": [
+      "repeat echocardiogram in 6 months",
+      "Senning and arterial switch operation",
+      "Senning and Rastelli operation",
+      "VSD closure"
+     ],
+     "answer": 0,
+     "explain": "In congenitally corrected transposition the morphologic right ventricle and the tricuspid valve carry the systemic circulation, and their slow failure is what decides the outcome. He has almost no symptoms, a small shunt of 1.2 to 1 and only moderate regurgitation of the systemic valve, so nothing needs an operation now, not even closing the defect: A is the answer, repeat the echocardiogram in 6 months. Follow-up watches for worsening tricuspid regurgitation or a falling systemic ventricle, which are the signals to replace the valve before the ventricle fails. A double switch, a Senning with an arterial switch or with a Rastelli, needs a morphologic left ventricle that is ready for systemic pressure and gives poor results when first done in adults. In the picture, the bat hangs its rings on the perch painted with the Sitt, beside the nearly level yoke and the hotel in its mirror. Memory hook: mirror hotel, few symptoms: the bat comes back in six.",
+     "lang": "en",
+     "source": "SESATS 13, Q269",
+     "marks": [
+      3,
+      4,
+      6
+     ],
+     "answerMarks": [
+      1,
+      2
+     ]
+    }
+   ],
+   "image": "gh:books/sesat-13/media/sesat-q0269.webp",
+   "marks": [
+    {
+     "spot": {
+      "x": 0.58,
+      "y": 0.38,
+      "r": 0.14
+     },
+     "what": "Bat hanging up its rings on the perch",
+     "means": "Repeat echocardiogram (A)"
+    },
+    {
+     "spot": {
+      "x": 0.42,
+      "y": 0.62,
+      "r": 0.13
+     },
+     "what": "The Sitt in a golden gown on the perch",
+     "means": "In 6 months"
+    },
+    {
+     "spot": {
+      "x": 0.82,
+      "y": 0.18,
+      "r": 0.18
+     },
+     "what": "Hotel in the mirror, rooms swapped",
+     "means": "Congenitally corrected transposition"
+    },
+    {
+     "spot": {
+      "x": 0.12,
+      "y": 0.25,
+      "r": 0.12
+     },
+     "what": "Trident leaking on the red side",
+     "means": "Moderate systemic (tricuspid) valve regurgitation"
+    },
+    {
+     "spot": {
+      "x": 0.12,
+      "y": 0.45,
+      "r": 0.13
+     },
+     "what": "Loose iron clamp on the dollar pipe",
+     "means": "Mild pulmonary stenosis"
+    },
+    {
+     "spot": {
+      "x": 0.78,
+      "y": 0.58,
+      "r": 0.2
+     },
+     "what": "Level yoke: unicorn, golden drop, dragon",
+     "means": "Qp:Qs 1.2 to 1"
+    },
+    {
+     "spot": {
+      "x": 0.15,
+      "y": 0.7,
+      "r": 0.16
+     },
+     "what": "Young man signing the visitor's book",
+     "means": "First visit, almost no symptoms"
+    },
+    {
+     "spot": {
+      "x": 0.8,
+      "y": 0.78,
+      "r": 0.14
+     },
+     "what": "Scroll on the table",
+     "means": "Catheterisation results"
+    }
+   ]
+  },
+  {
+   "id": "sesat-q0270",
+   "title": "A failing atriopulmonary Fontan with a weak ventricle: list for transplant",
+   "titleAr": "فونتان فاشل مع بطين ضعيف: الإدراج لزرع القلب",
+   "tags": [
+    "cardiac/congenital",
+    "cardiac/heart-failure",
+    "d:indications",
+    "q:next-step",
+    "l:2"
+   ],
+   "tracks": [
+    {
+     "kind": "story",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "في فناء الفندق، رفرفت رايات المنشار، وعلى الشرفة رجل بطنه منتفخ كالجرّة.",
+       "spot": {
+        "x": 0.2,
+        "y": 0.22,
+        "r": 0.24
+       },
+       "t": 0
+      },
+      {
+       "text": "ماء النافورة يكاد لا يتحرّك، وقد علاه الطحلب الأخضر.",
+       "spot": {
+        "x": 0.88,
+        "y": 0.5,
+        "r": 0.18
+       },
+       "t": 6882
+      },
+      {
+       "text": "ومروحة الغرفة الوحيدة تدور ببطء، والماء يرجع من بابها.",
+       "spot": {
+        "x": 0.15,
+        "y": 0.43,
+        "r": 0.18
+       },
+       "t": 11721
+      },
+      {
+       "text": "والمقياس يشير عاليًا، وعليه وحيد القرن ثمّ السعدان.",
+       "spot": {
+        "x": 0.22,
+        "y": 0.53,
+        "r": 0.13
+       },
+       "t": 16871
+      },
+      {
+       "text": "«ابنوا المجرى واغرسوا المتاهة!» «بل اثقبوا الحوض!» وثالث جاء بالمشعل والطّبّال.",
+       "spot": {
+        "x": 0.5,
+        "y": 0.8,
+        "r": 0.34
+       },
+       "t": 21957
+      },
+      {
+       "text": "فردّهم رجلان بكفّيهما: فات أوان ذلك.",
+       "spot": {
+        "x": 0.42,
+        "y": 0.78,
+        "r": 0.22
+       },
+       "t": 28751
+      },
+      {
+       "text": "ورفع البستانيّ عاليًا أصيصًا من فخّار، فيه نبتة خضراء جديدة بجذورها.",
+       "spot": {
+        "x": 0.62,
+        "y": 0.32,
+        "r": 0.24
+       },
+       "t": 32924
+      },
+      {
+       "text": "«دار تعب كلّ ما فيها، تحتاج إلى غرس جديد!» قال البستانيّ، ثمّ ضرب المثل:",
+       "spot": {
+        "x": 0.45,
+        "y": 0.45,
+        "r": 0.2
+       },
+       "t": 39329
+      },
+      {
+       "text": "«لا يصلح العطّار ما أفسد الدهر.»",
+       "quote": "ون بيس، مثل عربيّ",
+       "t": 47451
+      }
+     ],
+     "audio": "gh:books/sesat-13/media/sesat-q0270-story-ar.m4a"
+    },
+    {
+     "kind": "explanation",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Fontan conversion with a Maze helps the patient whose problems are atrial arrhythmia and a giant right atrium while the ventricle still works well.",
+       "spot": {
+        "x": 0.15,
+        "y": 0.68,
+        "r": 0.2
+       },
+       "t": 0
+      },
+      {
+       "text": "This man also has a failing ventricle: moderate systolic dysfunction, valve regurgitation, an end-diastolic pressure of 19 mmHg and ascites, in a circuit that is not obstructed.",
+       "spot": {
+        "x": 0.18,
+        "y": 0.48,
+        "r": 0.22
+       },
+       "t": 8957
+      },
+      {
+       "text": "Rebuilding the circuit cannot help when the pump itself is failing, and conversion carries a high risk in this setting, so he should be listed for heart transplantation: B is the answer.",
+       "spot": {
+        "x": 0.62,
+        "y": 0.32,
+        "r": 0.24
+       },
+       "t": 22524
+      },
+      {
+       "text": "A fenestration would lower his saturation without correcting the ventricle, and ablation with a pacemaker treats only the rhythm.",
+       "spot": {
+        "x": 0.65,
+        "y": 0.8,
+        "r": 0.3
+       },
+       "t": 33311
+      },
+      {
+       "text": "In the picture, the gardener lifts a new heart-shaped plant in a terracotta flowerpot beside the stagnant, scummy fountain, while the maze, the drilled basin and the blowtorch are waved away.",
+       "spot": {
+        "x": 0.88,
+        "y": 0.5,
+        "r": 0.18
+       },
+       "t": 41417
+      },
+      {
+       "text": "Memory hook: weak fan and high gauge: bring the flowerpot.",
+       "spot": {
+        "x": 0.62,
+        "y": 0.32,
+        "r": 0.24
+       },
+       "t": 54557
+      }
+     ],
+     "audio": "gh:books/sesat-13/media/sesat-q0270-explanation-en.m4a"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "A 30-year-old man with tricuspid atresia underwent an atriopulmonary Fontan procedure at 6 years of age He now presents with atrial flutter/fibrillation and ascites An echocardiogram shows moderate systolic ventricular dysfunction with moderate atrioventricular valve insufficiency. At cardiac catheterization, there is slow transit through an unobstructed Fontan circuit with a left ventricular end-diastolic pressure of 19 mmHg.\nThe best next step is",
+     "options": [
+      "Fontan conversion with Maze procedure",
+      "listing for heart transplant",
+      "percutaneous Fontan fenestration",
+      "transcatheter ablation with pacemaker"
+     ],
+     "answer": 1,
+     "explain": "Fontan conversion with a Maze helps the patient whose problems are atrial arrhythmia and a giant right atrium while the ventricle still works well. This man also has a failing ventricle: moderate systolic dysfunction, valve regurgitation, an end-diastolic pressure of 19 mmHg and ascites, in a circuit that is not obstructed. Rebuilding the circuit cannot help when the pump itself is failing, and conversion carries a high risk in this setting, so he should be listed for heart transplantation: B is the answer. A fenestration would lower his saturation without correcting the ventricle, and ablation with a pacemaker treats only the rhythm. In the picture, the gardener lifts a new heart-shaped plant in a terracotta flowerpot beside the stagnant, scummy fountain, while the maze, the drilled basin and the blowtorch are waved away. Memory hook: weak fan and high gauge: bring the flowerpot.",
+     "lang": "en",
+     "source": "SESATS 13, Q270",
+     "marks": [
+      2,
+      3,
+      4
+     ],
+     "answerMarks": [
+      1
+     ]
+    }
+   ],
+   "image": "gh:books/sesat-13/media/sesat-q0270.webp",
+   "marks": [
+    {
+     "spot": {
+      "x": 0.65,
+      "y": 0.32,
+      "r": 0.2
+     },
+     "what": "Gardener lifting a heart plant in a flowerpot",
+     "means": "Listing for heart transplantation (B)"
+    },
+    {
+     "spot": {
+      "x": 0.88,
+      "y": 0.5,
+      "r": 0.15
+     },
+     "what": "Fountain barely moving, green scum",
+     "means": "Slow, failing Fontan circuit"
+    },
+    {
+     "spot": {
+      "x": 0.18,
+      "y": 0.42,
+      "r": 0.13
+     },
+     "what": "Single fan turning slowly, door gurgling",
+     "means": "Ventricular dysfunction, AV valve regurgitation"
+    },
+    {
+     "spot": {
+      "x": 0.22,
+      "y": 0.53,
+      "r": 0.11
+     },
+     "what": "Gauge with a unicorn and a monkey",
+     "means": "End-diastolic pressure 19 mmHg"
+    },
+    {
+     "spot": {
+      "x": 0.18,
+      "y": 0.25,
+      "r": 0.15
+     },
+     "what": "Man's belly swollen like a water jar",
+     "means": "Ascites"
+    },
+    {
+     "spot": {
+      "x": 0.4,
+      "y": 0.15,
+      "r": 0.22
+     },
+     "what": "Sawtooth bunting",
+     "means": "Atrial flutter and fibrillation"
+    },
+    {
+     "spot": {
+      "x": 0.12,
+      "y": 0.72,
+      "r": 0.18
+     },
+     "what": "Hedge maze and mason waved away",
+     "means": "Not Fontan conversion with Maze"
+    },
+    {
+     "spot": {
+      "x": 0.65,
+      "y": 0.8,
+      "r": 0.28
+     },
+     "what": "Drilled basin, blowtorch and drummer refused",
+     "means": "Not fenestration, not ablation with pacemaker"
+    }
+   ]
+  },
+  {
+   "id": "sesat-q0271",
+   "title": "Free conduit regurgitation after truncus repair, RV not yet too big: yearly MRI",
+   "titleAr": "قلس حر في القناة بعد إصلاح الجذع الشرياني مع بطين أيمن غير متضخم كثيرًا: رنين سنوي",
+   "tags": [
+    "cardiac/congenital",
+    "d:indications",
+    "q:next-step",
+    "l:3"
+   ],
+   "tracks": [
+    {
+     "kind": "story",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "على مرج أخضر في بغداد، ركض شابّ بحصانه يضرب الكرة بالصّولجان، ومهده القديم على طرف الملعب.",
+       "spot": {
+        "x": 0.25,
+        "y": 0.78,
+        "r": 0.26
+       },
+       "t": 0
+      },
+      {
+       "text": "خلفه فندق يخرج من غرفتيه جذع شجرة واحد غليظ، رقّع منذ زمن.",
+       "spot": {
+        "x": 0.42,
+        "y": 0.38,
+        "r": 0.2
+       },
+       "t": 8958
+      },
+      {
+       "text": "ومن الغرفة الزرقاء زلّاقة ماء شفّافة ملتوية، بابها من خزانة الجليد.",
+       "spot": {
+        "x": 0.35,
+        "y": 0.63,
+        "r": 0.22
+       },
+       "t": 15738
+      },
+      {
+       "text": "والزّلّاقة واسعة لا ملزمة عليها، لكنّ الماء يرجع فيها كلّه.",
+       "spot": {
+        "x": 0.68,
+        "y": 0.55,
+        "r": 0.2
+       },
+       "t": 22422
+      },
+      {
+       "text": "شريط الخيّاط حول الغرفة الزرقاء، عليه وحيد القرن ثمّ الثعلب ثمّ الصفّارة: لم تكبر كثيرًا بعد.",
+       "spot": {
+        "x": 0.48,
+        "y": 0.55,
+        "r": 0.14
+       },
+       "t": 28478
+      },
+      {
+       "text": "والثّور في دولابه يعدو بقوّة.",
+       "spot": {
+        "x": 0.18,
+        "y": 0.5,
+        "r": 0.2
+       },
+       "t": 36775
+      },
+      {
+       "text": "«نبني زلّاقةً جديدةً اليوم!» قال نجّار، فغطّيت زلّاقته بالقماش الأحمر.",
+       "spot": {
+        "x": 0.88,
+        "y": 0.58,
+        "r": 0.16
+       },
+       "t": 39938
+      },
+      {
+       "text": "وإنّما جاءت قافلة الجمال كعادتها كلّ عام، تحمل المغناطيس الأحمر العظيم، فطنّ فوق الفندق.",
+       "spot": {
+        "x": 0.55,
+        "y": 0.15,
+        "r": 0.34
+       },
+       "t": 47099
+      },
+      {
+       "text": "«نقيس كلّ عام، ولا نهدم قبل الأوان!» قال قائد القافلة، ثمّ ضرب المثل:",
+       "spot": {
+        "x": 0.5,
+        "y": 0.25,
+        "r": 0.3
+       },
+       "t": 55314
+      },
+      {
+       "text": "«قدّر لرجلك قبل الخطو موضعها.»",
+       "quote": "ون بيس، مثل عربيّ",
+       "t": 63472
+      }
+     ],
+     "audio": "gh:books/sesat-13/media/sesat-q0271-story-ar.m4a"
+    },
+    {
+     "kind": "explanation",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "After truncus repair the conduit from the right ventricle to the pulmonary arteries always fails in time, and free regurgitation slowly enlarges the right ventricle.",
+       "spot": {
+        "x": 0.68,
+        "y": 0.55,
+        "r": 0.2
+       },
+       "t": 0
+      },
+      {
+       "text": "The question is when to replace it: in a patient without symptoms the usual thresholds are a right ventricular end-diastolic volume of about 150 to 160 ml/m² or more, a falling ejection fraction, or a falling exercise capacity.",
+       "spot": {
+        "x": 0.48,
+        "y": 0.55,
+        "r": 0.14
+       },
+       "t": 10687
+      },
+      {
+       "text": "This man has no symptoms, a volume of 130 ml/m², an ejection fraction of 50% and a good oxygen uptake, so nothing is replaced yet, by surgery or by catheter.",
+       "spot": {
+        "x": 0.25,
+        "y": 0.78,
+        "r": 0.26
+       },
+       "t": 27868
+      },
+      {
+       "text": "He is followed by annual surveillance MRI, which measures right ventricular volume and function precisely and shows when the threshold is reached, as exercise testing cannot: B is the answer.",
+       "spot": {
+        "x": 0.55,
+        "y": 0.12,
+        "r": 0.3
+       },
+       "t": 41260
+      },
+      {
+       "text": "In the picture, the yearly caravan brings the giant magnet back over the hotel, while the tape round the blue room shows it is not yet too big and the ox runs well.",
+       "spot": {
+        "x": 0.5,
+        "y": 0.25,
+        "r": 0.3
+       },
+       "t": 53613
+      },
+      {
+       "text": "Memory hook: the magnet comes back every year until the tape runs out.",
+       "spot": {
+        "x": 0.55,
+        "y": 0.12,
+        "r": 0.3
+       },
+       "t": 64165
+      }
+     ],
+     "audio": "gh:books/sesat-13/media/sesat-q0271-explanation-en.m4a"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "A 20-year-old man underwent repair of a common arterial trunk type I in infancy and a right ventricle- to-pulmonary artery conduit replacement with a 22 mm pulmonary homograft at 12 years of age. He is now asymptomatic and has free Insufficiency of his conduit without stenosis. Cardiac MRI demonstrates right ventricular ejection fraction (EF) of 50%, left ventricular EF of 55%, and right ventricular end-diastolic volume of 130 ml/m² Exercise stress test shows a VO2 max of 38 cc/kg/min.\nThe best management option is",
+     "options": [
+      "annual surveillance exercise testing",
+      "annual surveillance MRI",
+      "surgical conduit replacement",
+      "percutaneous pulmonary valve replacement"
+     ],
+     "answer": 1,
+     "explain": "After truncus repair the conduit from the right ventricle to the pulmonary arteries always fails in time, and free regurgitation slowly enlarges the right ventricle. The question is when to replace it: in a patient without symptoms the usual thresholds are a right ventricular end-diastolic volume of about 150 to 160 ml/m² or more, a falling ejection fraction, or a falling exercise capacity. This man has no symptoms, a volume of 130 ml/m², an ejection fraction of 50% and a good oxygen uptake, so nothing is replaced yet, by surgery or by catheter. He is followed by annual surveillance MRI, which measures right ventricular volume and function precisely and shows when the threshold is reached, as exercise testing cannot: B is the answer. In the picture, the yearly caravan brings the giant magnet back over the hotel, while the tape round the blue room shows it is not yet too big and the ox runs well. Memory hook: the magnet comes back every year until the tape runs out.",
+     "lang": "en",
+     "source": "SESATS 13, Q271",
+     "marks": [
+      3,
+      4,
+      7
+     ],
+     "answerMarks": [
+      1,
+      2
+     ]
+    }
+   ],
+   "image": "gh:books/sesat-13/media/sesat-q0271.webp",
+   "marks": [
+    {
+     "spot": {
+      "x": 0.55,
+      "y": 0.12,
+      "r": 0.26
+     },
+     "what": "Giant red magnet humming over the hotel",
+     "means": "Cardiac MRI (B)"
+    },
+    {
+     "spot": {
+      "x": 0.5,
+      "y": 0.25,
+      "r": 0.24
+     },
+     "what": "Yearly caravan of camels carrying it",
+     "means": "Every year (surveillance)"
+    },
+    {
+     "spot": {
+      "x": 0.68,
+      "y": 0.55,
+      "r": 0.16
+     },
+     "what": "Clear waterslide, wide open, water running back",
+     "means": "Homograft conduit with free regurgitation, no stenosis"
+    },
+    {
+     "spot": {
+      "x": 0.48,
+      "y": 0.55,
+      "r": 0.11
+     },
+     "what": "Tape with a unicorn, a fox and a whistle",
+     "means": "RV end-diastolic volume 130 ml/m², not yet too big"
+    },
+    {
+     "spot": {
+      "x": 0.42,
+      "y": 0.38,
+      "r": 0.14
+     },
+     "what": "One patched tree trunk from both rooms",
+     "means": "Common arterial trunk, repaired in infancy"
+    },
+    {
+     "spot": {
+      "x": 0.18,
+      "y": 0.5,
+      "r": 0.16
+     },
+     "what": "Ox in a mask galloping in the wheel",
+     "means": "Good VO2 max on exercise testing"
+    },
+    {
+     "spot": {
+      "x": 0.25,
+      "y": 0.78,
+      "r": 0.18
+     },
+     "what": "Young man playing polo",
+     "means": "No symptoms"
+    },
+    {
+     "spot": {
+      "x": 0.88,
+      "y": 0.58,
+      "r": 0.13
+     },
+     "what": "New waterslide left under its cloth",
+     "means": "No conduit replacement yet"
+    }
+   ]
+  },
+  {
+   "id": "sesat-q0272",
+   "title": "Leaky quadricuspid truncal valve: excise the small leaflet and tighten the annulus",
+   "titleAr": "صمام جذعي رباعي الشرفات راشح: استئصال الشرفة الناقصة ورأب الحلقة",
+   "tags": [
+    "cardiac/congenital",
+    "d:technique",
+    "q:next-step",
+    "l:3"
+   ],
+   "tracks": [
+    {
+     "kind": "story",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "في بيت من خشب الأرز، نام وليد صغير في مهده.",
+       "spot": {
+        "x": 0.15,
+        "y": 0.62,
+        "r": 0.16
+       },
+       "t": 0
+      },
+      {
+       "text": "وبجانبه جذع شجرة واحد غليظ، يخرج من الغرفتين معًا، وقد رقّع الثقب تحته ومدّت الزلّاقة الشفّافة.",
+       "spot": {
+        "x": 0.45,
+        "y": 0.85,
+        "r": 0.3
+       },
+       "t": 4425
+      },
+      {
+       "text": "انزلق الخفّاش في الأريكة الورديّة خلف الفندق، ونظر.",
+       "spot": {
+        "x": 0.82,
+        "y": 0.58,
+        "r": 0.14
+       },
+       "t": 13306
+      },
+      {
+       "text": "في فم الجذع باب من أربع بتلات، واحدة منها صغيرة مجعّدة، والماء يرجع من عندها.",
+       "spot": {
+        "x": 0.58,
+        "y": 0.42,
+        "r": 0.22
+       },
+       "t": 17902
+      },
+      {
+       "text": "«هاتوا الوردة الحمراء!» «بل خزانة الجليد، أو شريط القماش!» صاح اثنان.",
+       "spot": {
+        "x": 0.1,
+        "y": 0.4,
+        "r": 0.2
+       },
+       "t": 25316
+      },
+      {
+       "text": "فردّت الثلاثة، وقطع الحكيم دوبان البتلة المجعّدة بسكّينه المعقوفة.",
+       "spot": {
+        "x": 0.45,
+        "y": 0.46,
+        "r": 0.16
+       },
+       "t": 32289
+      },
+      {
+       "text": "ثمّ شدّ الطوق النحاسيّ حول فم الباب.",
+       "spot": {
+        "x": 0.62,
+        "y": 0.27,
+        "r": 0.14
+       },
+       "t": 38269
+      },
+      {
+       "text": "فانطبقت البتلات الثلاث الباقية، ولم ترجع قطرة.",
+       "spot": {
+        "x": 0.6,
+        "y": 0.4,
+        "r": 0.18
+       },
+       "t": 41485
+      },
+      {
+       "text": "«ثلاث تغلق خير من أربع تسيل!» قال دوبان، ثمّ ضرب المثل:",
+       "spot": {
+        "x": 0.4,
+        "y": 0.25,
+        "r": 0.2
+       },
+       "t": 45853
+      },
+      {
+       "text": "«خير الكلام ما قلّ ودلّ.»",
+       "quote": "ون بيس، مثل عربيّ",
+       "t": 52948
+      }
+     ],
+     "audio": "gh:books/sesat-13/media/sesat-q0272-story-ar.m4a"
+    },
+    {
+     "kind": "explanation",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "The truncal valve is often abnormal, and a quadricuspid valve with one small deficient leaflet leaks because the leaflets do not meet in the centre.",
+       "spot": {
+        "x": 0.58,
+        "y": 0.42,
+        "r": 0.22
+       },
+       "t": 0
+      },
+      {
+       "text": "Moderate regurgitation left behind after truncus repair strains a newborn heart that has just been operated on, so it is dealt with before leaving the operating room.",
+       "spot": {
+        "x": 0.15,
+        "y": 0.62,
+        "r": 0.16
+       },
+       "t": 8808
+      },
+      {
+       "text": "The repair is to excise the small leaflet and narrow the annulus there, which turns the valve into a competent valve of three leaflets: B is the answer.",
+       "spot": {
+        "x": 0.45,
+        "y": 0.46,
+        "r": 0.16
+       },
+       "t": 18694
+      },
+      {
+       "text": "A homograft root replacement in a newborn is a large operation with early reoperation, a Ross procedure is impossible because there is no separate pulmonary valve, and leaflet extension with patch material does not last in a growing child.",
+       "spot": {
+        "x": 0.1,
+        "y": 0.4,
+        "r": 0.2
+       },
+       "t": 28519
+      },
+      {
+       "text": "In the picture, Duban cuts out the small crumpled petal and tightens the brass collar, and the three remaining petals close tight.",
+       "spot": {
+        "x": 0.62,
+        "y": 0.27,
+        "r": 0.14
+       },
+       "t": 43667
+      },
+      {
+       "text": "Memory hook: four petals leak, three petals and a tight collar close.",
+       "spot": {
+        "x": 0.6,
+        "y": 0.4,
+        "r": 0.18
+       },
+       "t": 51770
+      }
+     ],
+     "audio": "gh:books/sesat-13/media/sesat-q0272-explanation-en.m4a"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "A 6-day-old newborn has common arterial trunk and a quadricuspid truncal valve with moderate insufficiency from a deficient leaflet. He has just separated from bypass after a repair that includes a ventricular septal defect (VSD) closure and right ventricle-to-pulmonary artery conduit in the operating room, the post repair transesophageal echocardiogram shows no residual VSD, good biventricular function, and no right ventricular outflow tract obstruction. The function of the truncal\nvalve is shown (see video).\nThe best next step is",
+     "options": [
+      "homograft root replacement",
+      "leaflet excision and annuloplasty",
+      "leaflet extension",
+      "Ross procedure"
+     ],
+     "answer": 1,
+     "explain": "The truncal valve is often abnormal, and a quadricuspid valve with one small deficient leaflet leaks because the leaflets do not meet in the centre. Moderate regurgitation left behind after truncus repair strains a newborn heart that has just been operated on, so it is dealt with before leaving the operating room. The repair is to excise the small leaflet and narrow the annulus there, which turns the valve into a competent valve of three leaflets: B is the answer. A homograft root replacement in a newborn is a large operation with early reoperation, a Ross procedure is impossible because there is no separate pulmonary valve, and leaflet extension with patch material does not last in a growing child. In the picture, Duban cuts out the small crumpled petal and tightens the brass collar, and the three remaining petals close tight. Memory hook: four petals leak, three petals and a tight collar close.",
+     "lang": "en",
+     "source": "SESATS 13, Q272",
+     "marks": [
+      3,
+      4,
+      6
+     ],
+     "answerMarks": [
+      1,
+      2
+     ]
+    }
+   ],
+   "image": "gh:books/sesat-13/media/sesat-q0272.webp",
+   "marks": [
+    {
+     "spot": {
+      "x": 0.45,
+      "y": 0.46,
+      "r": 0.13
+     },
+     "what": "Duban cutting out the small crumpled petal",
+     "means": "Leaflet excision (B)"
+    },
+    {
+     "spot": {
+      "x": 0.62,
+      "y": 0.27,
+      "r": 0.11
+     },
+     "what": "Brass collar being tightened",
+     "means": "Annuloplasty"
+    },
+    {
+     "spot": {
+      "x": 0.6,
+      "y": 0.4,
+      "r": 0.16
+     },
+     "what": "Door of four petals, one small, leaking",
+     "means": "Quadricuspid truncal valve, moderate regurgitation"
+    },
+    {
+     "spot": {
+      "x": 0.5,
+      "y": 0.68,
+      "r": 0.22
+     },
+     "what": "One thick tree trunk",
+     "means": "Common arterial trunk"
+    },
+    {
+     "spot": {
+      "x": 0.48,
+      "y": 0.85,
+      "r": 0.24
+     },
+     "what": "Patch and clear waterslide below",
+     "means": "VSD closed, RV-to-PA conduit placed"
+    },
+    {
+     "spot": {
+      "x": 0.82,
+      "y": 0.58,
+      "r": 0.12
+     },
+     "what": "Bat inside the pink sofa slide",
+     "means": "Transoesophageal echocardiogram"
+    },
+    {
+     "spot": {
+      "x": 0.15,
+      "y": 0.62,
+      "r": 0.13
+     },
+     "what": "Newborn in a cedar cradle",
+     "means": "6-day-old newborn"
+    },
+    {
+     "spot": {
+      "x": 0.08,
+      "y": 0.4,
+      "r": 0.16
+     },
+     "what": "Rose, freezer and cloth strip waved away",
+     "means": "No Ross, homograft root or leaflet extension"
+    }
+   ]
+  },
+  {
+   "id": "sesat-q0274",
+   "title": "Coronary artery fistula with a large heart: close the fistula with a patch",
+   "titleAr": "ناسور شرياني تاجي مع قلب متضخم: إغلاق الناسور برقعة",
+   "tags": [
+    "cardiac/congenital",
+    "d:technique",
+    "q:vignette",
+    "l:2"
+   ],
+   "tracks": [
+    {
+     "kind": "story",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "في حديقة ببغداد، رمت طفلة حبل القفز من يدها، وجلست على الدرج تلهث.",
+       "spot": {
+        "x": 0.22,
+        "y": 0.72,
+        "r": 0.24
+       },
+       "t": 0
+      },
+      {
+       "text": "رفعت المرأة لوح الفانوس، فإذا الفندق فيه منتفخ كبير.",
+       "spot": {
+        "x": 0.65,
+        "y": 0.7,
+        "r": 0.2
+       },
+       "t": 6851
+      },
+      {
+       "text": "وبجانب الفندق خلّاطة تهدر بلا انقطاع.",
+       "spot": {
+        "x": 0.8,
+        "y": 0.45,
+        "r": 0.16
+       },
+       "t": 11850
+      },
+      {
+       "text": "أرسل الخفّاش حلقاته، فوجد قبضةً قد ثقبت الشوكة الخضراء، والماء يهرب من الثقب إلى غرفة المحرّك.",
+       "spot": {
+        "x": 0.78,
+        "y": 0.2,
+        "r": 0.2
+       },
+       "t": 15594
+      },
+      {
+       "text": "«أصلحوا فم الحوت!» «بل ركّبوا له أسنانًا جديدة، أو رقّعوا الجدار السفليّ!» صاح اثنان.",
+       "spot": {
+        "x": 0.1,
+        "y": 0.35,
+        "r": 0.22
+       },
+       "t": 23784
+      },
+      {
+       "text": "فردّهم الحكيم دوبان بكفّه: لا عيب في الفم ولا في الجدار.",
+       "spot": {
+        "x": 0.25,
+        "y": 0.4,
+        "r": 0.18
+       },
+       "t": 31693
+      },
+      {
+       "text": "ثمّ خاط رقعةً مدوّرةً من الجلد على الثقب نفسه.",
+       "spot": {
+        "x": 0.68,
+        "y": 0.32,
+        "r": 0.14
+       },
+       "t": 36685
+      },
+      {
+       "text": "فانقطع هرب الماء، وسكتت الخلّاطة.",
+       "spot": {
+        "x": 0.55,
+        "y": 0.48,
+        "r": 0.18
+       },
+       "t": 40768
+      },
+      {
+       "text": "«نسدّ الثقب من حيث يهرب الماء!» قال دوبان، ثمّ ضرب المثل:",
+       "spot": {
+        "x": 0.45,
+        "y": 0.28,
+        "r": 0.18
+       },
+       "t": 44277
+      },
+      {
+       "text": "«الباب الّذي يأتيك منه الريح، سدّه واسترح.»",
+       "quote": "ون بيس، مثل عربيّ",
+       "t": 51275
+      }
+     ],
+     "audio": "gh:books/sesat-13/media/sesat-q0274-story-ar.m4a"
+    },
+    {
+     "kind": "explanation",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "A fistula here is an abnormal channel that lets blood escape from the aortic root or a coronary artery straight into a heart chamber.",
+       "spot": {
+        "x": 0.78,
+        "y": 0.2,
+        "r": 0.2
+       },
+       "t": 0
+      },
+      {
+       "text": "The printed aortogram shows a channel with an aneurysm (A) that leaves the aorta beside the right coronary sinus and empties into the ventricle, so blood runs back into the heart as in severe aortic regurgitation, and the heart enlarges.",
+       "spot": {
+        "x": 0.55,
+        "y": 0.48,
+        "r": 0.18
+       },
+       "t": 8187
+      },
+      {
+       "text": "The aortic valve itself is normal and the septum is intact, so the valve is neither repaired nor replaced, and there is no ventricular septal defect to close.",
+       "spot": {
+        "x": 0.1,
+        "y": 0.35,
+        "r": 0.22
+       },
+       "t": 23982
+      },
+      {
+       "text": "The operation is to close the mouth of the channel with a patch, early, before the ventricle and the valve are damaged: C is the answer.",
+       "spot": {
+        "x": 0.68,
+        "y": 0.32,
+        "r": 0.14
+       },
+       "t": 33916
+      },
+      {
+       "text": "In the picture, a fist has punched a hole through the green spike, water rushes away, and Duban sews a round leather patch over the hole.",
+       "spot": {
+        "x": 0.68,
+        "y": 0.32,
+        "r": 0.16
+       },
+       "t": 42487
+      },
+      {
+       "text": "Memory hook: do not mend the orca's mouth, patch the hole.",
+       "spot": {
+        "x": 0.12,
+        "y": 0.22,
+        "r": 0.14
+       },
+       "t": 52020
+      }
+     ],
+     "audio": "gh:books/sesat-13/media/sesat-q0274-explanation-en.m4a"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "A 7-year-old girl presents with a history of increasing exercise intolerance and general fatigue. A CXR demonstrates an enlarged cardiac silhouette; therefore, an echocardiogram is obtained (see videos). The patient's echocardiographic finding warrants surgical intervention.\nThe best operative technique is",
+     "options": [
+      "aortic valve repair",
+      "aortic valve replacement",
+      "patch closure of fistula.",
+      "patch closure of ventricular septal defect."
+     ],
+     "answer": 2,
+     "explain": "A fistula here is an abnormal channel that lets blood escape from the aortic root or a coronary artery straight into a heart chamber. The printed aortogram shows a channel with an aneurysm (A) that leaves the aorta beside the right coronary sinus and empties into the ventricle, so blood runs back into the heart as in severe aortic regurgitation, and the heart enlarges. The aortic valve itself is normal and the septum is intact, so the valve is neither repaired nor replaced, and there is no ventricular septal defect to close. The operation is to close the mouth of the channel with a patch, early, before the ventricle and the valve are damaged: C is the answer. In the picture, a fist has punched a hole through the green spike, water rushes away, and Duban sews a round leather patch over the hole. Memory hook: do not mend the orca's mouth, patch the hole. The book's echo videos are not available. From the printed aortogram and the wrong options, the lesion is most likely an aortico-left ventricular tunnel; the picture draws the fistula as coming from a coronary artery (a green crown spike). The operation asked for is the same.",
+     "lang": "en",
+     "source": "SESATS 13, Q274",
+     "image": "gh:books/sesat-13/media/figure-q0274.png",
+     "marks": [
+      5,
+      6,
+      7
+     ],
+     "answerMarks": [
+      1,
+      2
+     ]
+    }
+   ],
+   "image": "gh:books/sesat-13/media/sesat-q0274.webp",
+   "marks": [
+    {
+     "spot": {
+      "x": 0.68,
+      "y": 0.32,
+      "r": 0.12
+     },
+     "what": "Duban sewing a round leather patch on the hole",
+     "means": "Patch closure of the fistula (C)"
+    },
+    {
+     "spot": {
+      "x": 0.82,
+      "y": 0.2,
+      "r": 0.12
+     },
+     "what": "Fist punching a hole through the green spike",
+     "means": "Fistula: a channel from the arterial side into the heart"
+    },
+    {
+     "spot": {
+      "x": 0.55,
+      "y": 0.48,
+      "r": 0.15
+     },
+     "what": "Water rushing away through the hole",
+     "means": "Blood running back into the heart"
+    },
+    {
+     "spot": {
+      "x": 0.8,
+      "y": 0.45,
+      "r": 0.14
+     },
+     "what": "Cement mixer roaring nonstop",
+     "means": "Loud murmur"
+    },
+    {
+     "spot": {
+      "x": 0.65,
+      "y": 0.7,
+      "r": 0.16
+     },
+     "what": "Swollen hotel on the lantern slide",
+     "means": "Enlarged cardiac silhouette"
+    },
+    {
+     "spot": {
+      "x": 0.22,
+      "y": 0.72,
+      "r": 0.2
+     },
+     "what": "Girl out of breath, skipping rope dropped",
+     "means": "Exercise intolerance and fatigue"
+    },
+    {
+     "spot": {
+      "x": 0.25,
+      "y": 0.08,
+      "r": 0.14
+     },
+     "what": "Bat sending rings at the hole",
+     "means": "Echocardiogram"
+    },
+    {
+     "spot": {
+      "x": 0.1,
+      "y": 0.35,
+      "r": 0.22
+     },
+     "what": "Orca tools, dentures and wall patch refused",
+     "means": "Not aortic valve repair, replacement or VSD closure"
+    }
+   ]
+  },
+  {
+   "id": "sesat-q0275",
+   "title": "Tetralogy with absent pulmonary valve: the danger is the airway",
+   "titleAr": "رباعية فالو مع غياب الصمام الرئوي: الخطر على المجاري الهوائية",
+   "tags": [
+    "cardiac/congenital",
+    "d:complications",
+    "q:recall",
+    "l:2",
+    "x:high-yield"
+   ],
+   "tracks": [
+    {
+     "kind": "story",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "في قصر على شلّال، جلست أمّ حامل بطرحة من اللؤلؤ، تنظر إلى جنينها النائم في كرة من زجاج.",
+       "spot": {
+        "x": 0.12,
+        "y": 0.52,
+        "r": 0.24
+       },
+       "t": 0
+      },
+      {
+       "text": "وعلى حافّة الشلّال طوف من أربعة جذوع، عليه صبيّ أزرق الشفتين.",
+       "spot": {
+        "x": 0.75,
+        "y": 0.72,
+        "r": 0.22
+       },
+       "t": 8836
+      },
+      {
+       "text": "وحيث يخرج أنبوب الدولارات من الفندق، إطار باب ذهبيّ فارغ، لا باب فيه.",
+       "spot": {
+        "x": 0.8,
+        "y": 0.3,
+        "r": 0.14
+       },
+       "t": 14991
+      },
+      {
+       "text": "«ممّ نخاف يوم يولد؟ من الجسر المرفوع؟ أم من زحام العربات الصفراء؟ أم من الماء الراجع؟» سأل غلام.",
+       "spot": {
+        "x": 0.68,
+        "y": 0.4,
+        "r": 0.16
+       },
+       "t": 21730
+      },
+      {
+       "text": "فلوّح الحرّاس بأيديهم: ليس من هذه.",
+       "spot": {
+        "x": 0.92,
+        "y": 0.42,
+        "r": 0.14
+       },
+       "t": 31825
+      },
+      {
+       "text": "وإنّما انتفخ فرعا أنبوب الدولارات، حتّى صارا بالونين ورديّين عظيمين.",
+       "spot": {
+        "x": 0.35,
+        "y": 0.18,
+        "r": 0.36
+       },
+       "t": 35719
+      },
+      {
+       "text": "فسحقا تحتهما الخرطوم الأبيض وفرعيه.",
+       "spot": {
+        "x": 0.42,
+        "y": 0.53,
+        "r": 0.22
+       },
+       "t": 42091
+      },
+      {
+       "text": "وشهق الوليد على وسادته يطلب الهواء.",
+       "spot": {
+        "x": 0.82,
+        "y": 0.55,
+        "r": 0.14
+       },
+       "t": 45884
+      },
+      {
+       "text": "«ما أجمل لونهما، وما أثقلهما على النفس!» قالت الأمّ، ثمّ ضربت المثل:",
+       "spot": {
+        "x": 0.15,
+        "y": 0.55,
+        "r": 0.18
+       },
+       "t": 49675
+      },
+      {
+       "text": "«ليس كلّ ما يلمع ذهبًا.»",
+       "quote": "ون بيس، مثل عربيّ",
+       "t": 57344
+      }
+     ],
+     "audio": "gh:books/sesat-13/media/sesat-q0275-story-ar.m4a"
+    },
+    {
+     "kind": "explanation",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "In tetralogy of Fallot with absent pulmonary valve the valve is only a rudimentary ring, and the to-and-fro flow before birth blows the pulmonary arteries up into aneurysms.",
+       "spot": {
+        "x": 0.8,
+        "y": 0.3,
+        "r": 0.14
+       },
+       "t": 0
+      },
+      {
+       "text": "These huge central pulmonary arteries compress the trachea and both main bronchi, and the airways under them are soft.",
+       "spot": {
+        "x": 0.35,
+        "y": 0.18,
+        "r": 0.36
+       },
+       "t": 11194
+      },
+      {
+       "text": "The newborn who needs urgent surgery is the one with air trapping and respiratory failure, so the reason is airway compromise: A is the answer.",
+       "spot": {
+        "x": 0.82,
+        "y": 0.55,
+        "r": 0.14
+       },
+       "t": 18679
+      },
+      {
+       "text": "Heart block is not part of this anomaly, and the regurgitation and heart failure are usually tolerated; the repair closes the septal defect and reduces the pulmonary arteries to free the airway.",
+       "spot": {
+        "x": 0.72,
+        "y": 0.4,
+        "r": 0.22
+       },
+       "t": 27815
+      },
+      {
+       "text": "In the picture, two huge pink balloons on the dollar-bill pipes squash the ribbed hose and its two branches flat, and the newborn gasps.",
+       "spot": {
+        "x": 0.42,
+        "y": 0.53,
+        "r": 0.22
+       },
+       "t": 40138
+      },
+      {
+       "text": "Memory hook: empty doorframe, giant balloons, flat hose.",
+       "spot": {
+        "x": 0.35,
+        "y": 0.18,
+        "r": 0.36
+       },
+       "t": 48750
+      }
+     ],
+     "audio": "gh:books/sesat-13/media/sesat-q0275-explanation-en.m4a"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "During a prenatal consult for a mother at 34 weeks gestation with a fetus diagnosed with tetralogy of Fallot and absent pulmonary valve, you relay that the most likely reason for urgent neonatal surgical intervention following delivery would be",
+     "options": [
+      "Airway compromise",
+      "congenital heart block",
+      "heart failure",
+      "pulmonary insufficiency"
+     ],
+     "answer": 0,
+     "explain": "In tetralogy of Fallot with absent pulmonary valve the valve is only a rudimentary ring, and the to-and-fro flow before birth blows the pulmonary arteries up into aneurysms. These huge central pulmonary arteries compress the trachea and both main bronchi, and the airways under them are soft. The newborn who needs urgent surgery is the one with air trapping and respiratory failure, so the reason is airway compromise: A is the answer. Heart block is not part of this anomaly, and the regurgitation and heart failure are usually tolerated; the repair closes the septal defect and reduces the pulmonary arteries to free the airway. In the picture, two huge pink balloons on the dollar-bill pipes squash the ribbed hose and its two branches flat, and the newborn gasps. Memory hook: empty doorframe, giant balloons, flat hose.",
+     "lang": "en",
+     "source": "SESATS 13, Q275",
+     "marks": [
+      4,
+      5,
+      6
+     ],
+     "answerMarks": [
+      1,
+      2
+     ]
+    }
+   ],
+   "image": "gh:books/sesat-13/media/sesat-q0275.webp",
+   "marks": [
+    {
+     "spot": {
+      "x": 0.35,
+      "y": 0.18,
+      "r": 0.3
+     },
+     "what": "Two huge pink balloons on the dollar pipes",
+     "means": "Aneurysmal pulmonary arteries"
+    },
+    {
+     "spot": {
+      "x": 0.42,
+      "y": 0.53,
+      "r": 0.18
+     },
+     "what": "Ribbed hose and its branches squashed flat",
+     "means": "Airway compromise (A)"
+    },
+    {
+     "spot": {
+      "x": 0.82,
+      "y": 0.55,
+      "r": 0.13
+     },
+     "what": "Newborn gasping on a cushion",
+     "means": "Respiratory failure after birth"
+    },
+    {
+     "spot": {
+      "x": 0.8,
+      "y": 0.3,
+      "r": 0.12
+     },
+     "what": "Empty golden doorframe, no door",
+     "means": "Absent pulmonary valve"
+    },
+    {
+     "spot": {
+      "x": 0.75,
+      "y": 0.72,
+      "r": 0.18
+     },
+     "what": "Raft of four logs with a blue-lipped boy",
+     "means": "Tetralogy of Fallot"
+    },
+    {
+     "spot": {
+      "x": 0.12,
+      "y": 0.5,
+      "r": 0.22
+     },
+     "what": "Mother and the baby in a glass globe",
+     "means": "Prenatal diagnosis at 34 weeks"
+    },
+    {
+     "spot": {
+      "x": 0.68,
+      "y": 0.4,
+      "r": 0.14
+     },
+     "what": "Raised drawbridge waved away",
+     "means": "Not heart block"
+    },
+    {
+     "spot": {
+      "x": 0.92,
+      "y": 0.42,
+      "r": 0.12
+     },
+     "what": "Jam of yellow taxis waved away",
+     "means": "Not heart failure"
+    }
+   ]
+  },
+  {
+   "id": "sesat-q0276",
+   "title": "Qp:Qs after a Norwood: (aortic - venous) / (pulmonary vein - pulmonary artery) = 2:1",
+   "titleAr": "نسبة الجريان الرئوي إلى الجهازي بعد عملية نوروود: ٢ إلى ١",
+   "tags": [
+    "cardiac/congenital",
+    "d:physiology",
+    "q:numbers",
+    "l:3",
+    "x:high-yield"
+   ],
+   "tracks": [
+    {
+     "kind": "story",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "في خان من خانات بغداد، كان حطّاب بقميص أحمر قد وصل أنبوب الدولارات الكبير بالحوت.",
+       "spot": {
+        "x": 0.12,
+        "y": 0.32,
+        "r": 0.22
+       },
+       "t": 0
+      },
+      {
+       "text": "وفي الفندق الصغير، فرس نهر صغير محشور في الجناح الأحمر الضامر.",
+       "spot": {
+        "x": 0.22,
+        "y": 0.18,
+        "r": 0.14
+       },
+       "t": 6955
+      },
+      {
+       "text": "وخرطوم يصل زعنفة الحوت بأنبوب الدولارات.",
+       "spot": {
+        "x": 0.3,
+        "y": 0.35,
+        "r": 0.14
+       },
+       "t": 12728
+      },
+      {
+       "text": "الرضيعة تلهث في مهدها، ولوح الفانوس ضبابيّ، والدّولارات مبتلّة تقطر.",
+       "spot": {
+        "x": 0.8,
+        "y": 0.25,
+        "r": 0.24
+       },
+       "t": 16504
+      },
+      {
+       "text": "ومدخنة الجناح الأزرق تنفث دخانًا رماديًّا.",
+       "spot": {
+        "x": 0.55,
+        "y": 0.08,
+        "r": 0.14
+       },
+       "t": 23147
+      },
+      {
+       "text": "حمل السقّاء نيره، فمال إلى جهة دلو الدولارات حتّى فاض.",
+       "spot": {
+        "x": 0.45,
+        "y": 0.52,
+        "r": 0.3
+       },
+       "t": 27147
+      },
+      {
+       "text": "وحرّك التاجر خرز معداده، ثمّ ابتسم.",
+       "spot": {
+        "x": 0.78,
+        "y": 0.82,
+        "r": 0.22
+       },
+       "t": 31996
+      },
+      {
+       "text": "على دلو الدولارات التنّين، وعلى دلو الحوت وحيد القرن.",
+       "spot": {
+        "x": 0.22,
+        "y": 0.72,
+        "r": 0.16
+       },
+       "t": 36047
+      },
+      {
+       "text": "«للدّولارات سهمان، وللحوت سهم واحد!» قال التاجر، ثمّ ضرب المثل:",
+       "spot": {
+        "x": 0.82,
+        "y": 0.75,
+        "r": 0.18
+       },
+       "t": 40833
+      },
+      {
+       "text": "«كلّ إناء بما فيه ينضح.»",
+       "quote": "ون بيس، مثل عربيّ",
+       "t": 48121
+      }
+     ],
+     "audio": "gh:books/sesat-13/media/sesat-q0276-story-ar.m4a"
+    },
+    {
+     "kind": "explanation",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "After a Norwood operation one ventricle feeds both circulations and all the blood mixes, so the aortic and the pulmonary artery saturations are the same: here 80%.",
+       "spot": {
+        "x": 0.4,
+        "y": 0.28,
+        "r": 0.22
+       },
+       "t": 0
+      },
+      {
+       "text": "The flow ratio comes from the Fick principle: Qp:Qs equals the aortic minus the mixed venous saturation, divided by the pulmonary venous minus the pulmonary artery saturation.",
+       "spot": {
+        "x": 0.78,
+        "y": 0.82,
+        "r": 0.22
+       },
+       "t": 11857
+      },
+      {
+       "text": "That is 80 minus 50, over 95 minus 80, which is 30 over 15: 2 to 1, and C is the answer.",
+       "spot": {
+        "x": 0.78,
+        "y": 0.82,
+        "r": 0.22
+       },
+       "t": 24491
+      },
+      {
+       "text": "Twice as much blood goes to the lungs as to the body, which explains the hazy film and the fast breathing: this is pulmonary overcirculation, and more oxygen would make it worse.",
+       "spot": {
+        "x": 0.8,
+        "y": 0.25,
+        "r": 0.24
+       },
+       "t": 33027
+      },
+      {
+       "text": "In the picture, the yoke tips to the bucket of dollar bills, painted with a dragon, while the orca's bucket carries a unicorn and the merchant slides his abacus.",
+       "spot": {
+        "x": 0.45,
+        "y": 0.55,
+        "r": 0.34
+       },
+       "t": 44452
+      },
+      {
+       "text": "Memory hook: dragon for the lungs, unicorn for the body.",
+       "spot": {
+        "x": 0.22,
+        "y": 0.72,
+        "r": 0.16
+       },
+       "t": 54751
+      }
+     ],
+     "audio": "gh:books/sesat-13/media/sesat-q0276-explanation-en.m4a"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "An infant with hypoplastic left heart syndrome is status post Norwood operation with a modified Blalock-Thomas-Taussig shunt She is extubated on high-flow nasal cannula oxygen with an FiO2 of 30%. The CXR shows diffuse haziness, and the infant is tachypneic_ The pulse oximetry reading is 80% and the superior vena cava saturation is 50%. Given a pulmonary vein saturation of 95%, the approximate ratio of pulmonary-to- systemic blood flow is.",
+     "options": [
+      "1:1",
+      "1:2",
+      "2:1",
+      "3:1"
+     ],
+     "answer": 2,
+     "explain": "After a Norwood operation one ventricle feeds both circulations and all the blood mixes, so the aortic and the pulmonary artery saturations are the same: here 80%. The flow ratio comes from the Fick principle: Qp:Qs equals the aortic minus the mixed venous saturation, divided by the pulmonary venous minus the pulmonary artery saturation. That is 80 minus 50, over 95 minus 80, which is 30 over 15: 2 to 1, and C is the answer. Twice as much blood goes to the lungs as to the body, which explains the hazy film and the fast breathing: this is pulmonary overcirculation, and more oxygen would make it worse. In the picture, the yoke tips to the bucket of dollar bills, painted with a dragon, while the orca's bucket carries a unicorn and the merchant slides his abacus. Memory hook: dragon for the lungs, unicorn for the body.",
+     "lang": "en",
+     "source": "SESATS 13, Q276",
+     "marks": [
+      5,
+      6,
+      7
+     ],
+     "answerMarks": [
+      1,
+      2,
+      3
+     ]
+    }
+   ],
+   "image": "gh:books/sesat-13/media/sesat-q0276.webp",
+   "marks": [
+    {
+     "spot": {
+      "x": 0.45,
+      "y": 0.52,
+      "r": 0.26
+     },
+     "what": "Yoke tipped down on the dollar side",
+     "means": "Qp:Qs 2 to 1 (C)"
+    },
+    {
+     "spot": {
+      "x": 0.22,
+      "y": 0.72,
+      "r": 0.14
+     },
+     "what": "Dragon on the bucket of dollar bills",
+     "means": "2 parts to the lungs (Qp)"
+    },
+    {
+     "spot": {
+      "x": 0.75,
+      "y": 0.58,
+      "r": 0.14
+     },
+     "what": "Unicorn on the orca's bucket",
+     "means": "1 part to the body (Qs)"
+    },
+    {
+     "spot": {
+      "x": 0.78,
+      "y": 0.82,
+      "r": 0.18
+     },
+     "what": "Merchant sliding his abacus",
+     "means": "(80 - 50) / (95 - 80)"
+    },
+    {
+     "spot": {
+      "x": 0.12,
+      "y": 0.32,
+      "r": 0.18
+     },
+     "what": "Woodcutter joining the dollar pipe to the orca",
+     "means": "Norwood operation"
+    },
+    {
+     "spot": {
+      "x": 0.3,
+      "y": 0.35,
+      "r": 0.11
+     },
+     "what": "Hose from the flipper to the dollar pipe",
+     "means": "Modified BT shunt"
+    },
+    {
+     "spot": {
+      "x": 0.55,
+      "y": 0.08,
+      "r": 0.12
+     },
+     "what": "Blue wing's chimney puffing grey smoke",
+     "means": "SVC saturation 50%"
+    },
+    {
+     "spot": {
+      "x": 0.82,
+      "y": 0.25,
+      "r": 0.2
+     },
+     "what": "Panting baby and a foggy slide",
+     "means": "Tachypnoea, hazy chest film: overcirculation"
+    }
+   ]
+  },
+  {
+   "id": "sesat-q0277",
+   "title": "Supravalvular mitral ring in a toddler: resect it",
+   "titleAr": "حلقة فوق الصمام التاجي عند طفل صغير: استئصال الحلقة",
+   "tags": [
+    "cardiac/congenital",
+    "cardiac/mitral-tricuspid",
+    "d:technique",
+    "q:next-step",
+    "l:2"
+   ],
+   "tracks": [
+    {
+     "kind": "story",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "في غرفة صفراء، دفعت طفلة صغيرة صحنها، وهي تلهث.",
+       "spot": {
+        "x": 0.1,
+        "y": 0.22,
+        "r": 0.16
+       },
+       "t": 0
+      },
+      {
+       "text": "وفوق البهو الأحمر هدير خافت، كرعد بعيد.",
+       "spot": {
+        "x": 0.65,
+        "y": 0.1,
+        "r": 0.26
+       },
+       "t": 6229
+      },
+      {
+       "text": "أرسل الخفّاش حلقاته، فإذا البهو الأحمر منتفخ، وعلى جداره لوحة فيها وحيد القرن ثمّ القبّعة.",
+       "spot": {
+        "x": 0.8,
+        "y": 0.25,
+        "r": 0.18
+       },
+       "t": 10855
+      },
+      {
+       "text": "وفي أرض البهو شبكة من حديد مدوّرة، مشدودة فوق قلنسوة الأسقف، والماء ينعصر من ثقوبها الصغيرة.",
+       "spot": {
+        "x": 0.5,
+        "y": 0.58,
+        "r": 0.3
+       },
+       "t": 20310
+      },
+      {
+       "text": "والقلنسوة نفسها سليمة لا عيب فيها.",
+       "spot": {
+        "x": 0.65,
+        "y": 0.85,
+        "r": 0.18
+       },
+       "t": 30248
+      },
+      {
+       "text": "«نادوا حارس المرمى وانتظروا!» «بل الرجل الحديديّ، أو القربة الجلديّة!» صاح اثنان.",
+       "spot": {
+        "x": 0.15,
+        "y": 0.42,
+        "r": 0.22
+       },
+       "t": 34178
+      },
+      {
+       "text": "فأزاحهم الحكيم دوبان بكفّه، وقطع الشبكة بسكّينه المعقوفة قطعًا مدوّرًا.",
+       "spot": {
+        "x": 0.62,
+        "y": 0.48,
+        "r": 0.24
+       },
+       "t": 41848
+      },
+      {
+       "text": "فانهمر الماء حرًّا إلى القلنسوة.",
+       "spot": {
+        "x": 0.65,
+        "y": 0.7,
+        "r": 0.16
+       },
+       "t": 49490
+      },
+      {
+       "text": "«القلنسوة بريئة، والعيب في الشبكة فوقها!» قال دوبان، ثمّ أنشد:",
+       "spot": {
+        "x": 0.58,
+        "y": 0.35,
+        "r": 0.16
+       },
+       "t": 52806
+      },
+      {
+       "text": "«السيف أصدق إنباءً من الكتب، في حدّه الحدّ بين الجدّ واللّعب.»",
+       "quote": "ون بيس، أبو تمّام",
+       "t": 60831
+      }
+     ],
+     "audio": "gh:books/sesat-13/media/sesat-q0277-story-ar.m4a"
+    },
+    {
+     "kind": "explanation",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "A supravalvular mitral ring is a shelf of fibrous tissue on the atrial side of the mitral valve, just above the annulus, that narrows the inflow like mitral stenosis.",
+       "spot": {
+        "x": 0.5,
+        "y": 0.58,
+        "r": 0.3
+       },
+       "t": 0
+      },
+      {
+       "text": "It causes a diastolic murmur, a large left atrium and congested lungs with poor feeding, and a mean gradient of 14 mmHg is severe in a small child.",
+       "spot": {
+        "x": 0.8,
+        "y": 0.25,
+        "r": 0.18
+       },
+       "t": 10972
+      },
+      {
+       "text": "At operation the ring is peeled off the annulus and the leaflets, which relieves the obstruction and keeps the child's own valve: C is the answer.",
+       "spot": {
+        "x": 0.62,
+        "y": 0.48,
+        "r": 0.24
+       },
+       "t": 22320
+      },
+      {
+       "text": "A beta-blocker and waiting leaves a severe fixed obstruction, balloon valvuloplasty does not work on a congenital ring, and replacing the valve in an 8 kg child is the last resort.",
+       "spot": {
+        "x": 0.15,
+        "y": 0.42,
+        "r": 0.22
+       },
+       "t": 31765
+      },
+      {
+       "text": "In the picture, Duban cuts out the round iron grille stretched above the mitre, and the water falls freely onto a mitre that is itself sound.",
+       "spot": {
+        "x": 0.65,
+        "y": 0.7,
+        "r": 0.18
+       },
+       "t": 43846
+      },
+      {
+       "text": "Memory hook: the mitre is innocent, cut out the grille above it.",
+       "spot": {
+        "x": 0.65,
+        "y": 0.85,
+        "r": 0.18
+       },
+       "t": 52624
+      }
+     ],
+     "audio": "gh:books/sesat-13/media/sesat-q0277-explanation-en.m4a"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "An 18-month-old, 8 kg child presents to clinic with increased fatigue and dyspnea with feeding. Examination reveals a new diastolic murmur A transthoracic echocardiogram reveals an enlarged left atrium and a mean inflow gradient across the mitral valve of 14 mmHg.\nThe most appropriate management is",
+     "options": [
+      "beta-blocker therapy with repeat echocardiogram in 3-6 months",
+      "mitral valve replacement",
+      "surgical resection of supravalvular mitral ring",
+      "transcatheter balloon mitral valvuloplasty"
+     ],
+     "answer": 2,
+     "explain": "A supravalvular mitral ring is a shelf of fibrous tissue on the atrial side of the mitral valve, just above the annulus, that narrows the inflow like mitral stenosis. It causes a diastolic murmur, a large left atrium and congested lungs with poor feeding, and a mean gradient of 14 mmHg is severe in a small child. At operation the ring is peeled off the annulus and the leaflets, which relieves the obstruction and keeps the child's own valve: C is the answer. A beta-blocker and waiting leaves a severe fixed obstruction, balloon valvuloplasty does not work on a congenital ring, and replacing the valve in an 8 kg child is the last resort. In the picture, Duban cuts out the round iron grille stretched above the mitre, and the water falls freely onto a mitre that is itself sound. Memory hook: the mitre is innocent, cut out the grille above it.",
+     "lang": "en",
+     "source": "SESATS 13, Q277",
+     "marks": [
+      4,
+      5,
+      6
+     ],
+     "answerMarks": [
+      1,
+      2
+     ]
+    }
+   ],
+   "image": "gh:books/sesat-13/media/sesat-q0277.webp",
+   "marks": [
+    {
+     "spot": {
+      "x": 0.62,
+      "y": 0.48,
+      "r": 0.2
+     },
+     "what": "Duban cutting out the round iron grille",
+     "means": "Resection of the supravalvular mitral ring (C)"
+    },
+    {
+     "spot": {
+      "x": 0.5,
+      "y": 0.58,
+      "r": 0.24
+     },
+     "what": "Grille stretched across the lobby floor",
+     "means": "Supravalvular mitral ring"
+    },
+    {
+     "spot": {
+      "x": 0.65,
+      "y": 0.85,
+      "r": 0.15
+     },
+     "what": "Mitre below, itself sound",
+     "means": "Normal mitral valve leaflets"
+    },
+    {
+     "spot": {
+      "x": 0.85,
+      "y": 0.25,
+      "r": 0.13
+     },
+     "what": "Painting of a unicorn and a graduation cap",
+     "means": "Mean inflow gradient 14 mmHg"
+    },
+    {
+     "spot": {
+      "x": 0.65,
+      "y": 0.1,
+      "r": 0.22
+     },
+     "what": "Thunder over the swollen red lobby",
+     "means": "Diastolic murmur, enlarged left atrium"
+    },
+    {
+     "spot": {
+      "x": 0.1,
+      "y": 0.22,
+      "r": 0.14
+     },
+     "what": "Toddler pushing the bowl away",
+     "means": "Dyspnoea with feeding"
+    },
+    {
+     "spot": {
+      "x": 0.52,
+      "y": 0.2,
+      "r": 0.11
+     },
+     "what": "Bat sending rings",
+     "means": "Echocardiogram"
+    },
+    {
+     "spot": {
+      "x": 0.15,
+      "y": 0.42,
+      "r": 0.2
+     },
+     "what": "Goalkeeper, robot and bladder waved away",
+     "means": "No beta-blocker, valve replacement or balloon"
+    }
+   ]
+  },
+  {
+   "id": "sesat-q0278",
+   "title": "Right heart enlargement after ASD closure: a missed anomalous pulmonary vein",
+   "titleAr": "تضخم القلب الأيمن بعد إغلاق الفتحة الأذينية: وريد رئوي شاذ لم يُصلح",
+   "tags": [
+    "cardiac/congenital",
+    "d:diagnosis",
+    "q:vignette",
+    "l:2",
+    "x:trap"
+   ],
+   "tracks": [
+    {
+     "kind": "story",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "في بغداد، وضعت امرأة يدها على صدرها الخافق، ورايات المنشار ترفرف حول البهو الأزرق.",
+       "spot": {
+        "x": 0.2,
+        "y": 0.55,
+        "r": 0.22
+       },
+       "t": 0
+      },
+      {
+       "text": "في صغرها، فتح غطاء الصندوق من جنبه، ورقّع الجدار العلويّ.",
+       "spot": {
+        "x": 0.12,
+        "y": 0.85,
+        "r": 0.2
+       },
+       "t": 7283
+      },
+      {
+       "text": "والرّقعة ما زالت محكمة، لا يمرّ منها شيء.",
+       "spot": {
+        "x": 0.72,
+        "y": 0.28,
+        "r": 0.12
+       },
+       "t": 12778
+      },
+      {
+       "text": "لكنّ البهو الأزرق وغرفة مروحته منتفخان، والمروحة تدور بمشقّة.",
+       "spot": {
+        "x": 0.85,
+        "y": 0.42,
+        "r": 0.18
+       },
+       "t": 16891
+      },
+      {
+       "text": "«أهي الندوب القديمة؟ أم هبّة ريح عابرة؟ أم المقياس الأحمر؟» سأل غلام.",
+       "spot": {
+        "x": 0.65,
+        "y": 0.85,
+        "r": 0.3
+       },
+       "t": 22954
+      },
+      {
+       "text": "فردّتها المرأة بكفّها.",
+       "spot": {
+        "x": 0.4,
+        "y": 0.75,
+        "r": 0.14
+       },
+       "t": 30403
+      },
+      {
+       "text": "ثمّ أزاحت يد الستارة القرمزيّة.",
+       "spot": {
+        "x": 0.08,
+        "y": 0.35,
+        "r": 0.14
+       },
+       "t": 32780
+      },
+      {
+       "text": "فإذا خلفها صنبور نحاسيّ منسيّ على أحد أنابيب الدولارات، ما زال يصبّ في البهو الأزرق.",
+       "spot": {
+        "x": 0.48,
+        "y": 0.25,
+        "r": 0.26
+       },
+       "t": 35863
+      },
+      {
+       "text": "«كان يصبّ كلّ هذه السنين، ولم يره أحد!» قالت المرأة، ثمّ ضربت المثل:",
+       "spot": {
+        "x": 0.2,
+        "y": 0.52,
+        "r": 0.18
+       },
+       "t": 42556
+      },
+      {
+       "text": "«وراء الأكمة ما وراءها.»",
+       "quote": "ون بيس، مثل عربيّ",
+       "t": 49952
+      }
+     ],
+     "audio": "gh:books/sesat-13/media/sesat-q0278-story-ar.m4a"
+    },
+    {
+     "kind": "explanation",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "After a successful closure of an atrial septal defect the right heart should shrink back towards normal.",
+       "spot": {
+        "x": 0.72,
+        "y": 0.28,
+        "r": 0.12
+       },
+       "t": 0
+      },
+      {
+       "text": "A right atrium and ventricle that are still enlarged decades later, with no residual shunt at the patch, mean that another left-to-right shunt is still feeding the right side.",
+       "spot": {
+        "x": 0.85,
+        "y": 0.42,
+        "r": 0.18
+       },
+       "t": 6536
+      },
+      {
+       "text": "The usual one is a partial anomalous pulmonary venous connection that was missed at the first operation, which is easier to miss through a small thoracotomy: D is the answer.",
+       "spot": {
+        "x": 0.48,
+        "y": 0.25,
+        "r": 0.26
+       },
+       "t": 16924
+      },
+      {
+       "text": "The stretched right atrium then produces atrial flutter; scarring alone could explain flutter but not the enlarged ventricle, and pulmonary hypertension from childhood would have shown long before.",
+       "spot": {
+        "x": 0.65,
+        "y": 0.85,
+        "r": 0.3
+       },
+       "t": 27614
+      },
+      {
+       "text": "In the picture, a forgotten brass tap hidden behind the crimson curtain still pours into the swollen blue lobby, beside the tight old patch.",
+       "spot": {
+        "x": 0.48,
+        "y": 0.25,
+        "r": 0.26
+       },
+       "t": 39601
+      },
+      {
+       "text": "Memory hook: tight patch, big blue rooms: look behind the curtain for the tap.",
+       "spot": {
+        "x": 0.08,
+        "y": 0.35,
+        "r": 0.14
+       },
+       "t": 49381
+      }
+     ],
+     "audio": "gh:books/sesat-13/media/sesat-q0278-explanation-en.m4a"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "A 42-year-old woman presents with new onset atrial flutter She has a history of uneventful atrial septal defect (ASD) closure via a right inframammary anterior thoracotomy at age 6. She is evaluated via electrophysiology for potential cardioversion. On echocardiogram, she is noted to have an enlarged right atrium and right ventricle with no residual shunting across the ASD.\nThe most likely cause for the arrhythmia and right heart enlargement is",
+     "options": [
+      "atrial scarring from the prior ASD repair",
+      "paroxysmal atrial flutter",
+      "pulmonary hypertension from childhood",
+      "unrepaired partial anomalous pulmonary venous return"
+     ],
+     "answer": 3,
+     "explain": "After a successful closure of an atrial septal defect the right heart should shrink back towards normal. A right atrium and ventricle that are still enlarged decades later, with no residual shunt at the patch, mean that another left-to-right shunt is still feeding the right side. The usual one is a partial anomalous pulmonary venous connection that was missed at the first operation, which is easier to miss through a small thoracotomy: D is the answer. The stretched right atrium then produces atrial flutter; scarring alone could explain flutter but not the enlarged ventricle, and pulmonary hypertension from childhood would have shown long before. In the picture, a forgotten brass tap hidden behind the crimson curtain still pours into the swollen blue lobby, beside the tight old patch. Memory hook: tight patch, big blue rooms: look behind the curtain for the tap.",
+     "lang": "en",
+     "source": "SESATS 13, Q278",
+     "marks": [
+      3,
+      4,
+      5
+     ],
+     "answerMarks": [
+      1,
+      2
+     ]
+    }
+   ],
+   "image": "gh:books/sesat-13/media/sesat-q0278.webp",
+   "marks": [
+    {
+     "spot": {
+      "x": 0.45,
+      "y": 0.18,
+      "r": 0.2
+     },
+     "what": "Forgotten brass tap still pouring",
+     "means": "Unrepaired partial anomalous pulmonary venous return (D)"
+    },
+    {
+     "spot": {
+      "x": 0.08,
+      "y": 0.35,
+      "r": 0.13
+     },
+     "what": "Crimson curtain pulled aside",
+     "means": "Missed at the first operation"
+    },
+    {
+     "spot": {
+      "x": 0.72,
+      "y": 0.28,
+      "r": 0.11
+     },
+     "what": "Neat old patch on the upper wall",
+     "means": "ASD closed at age 6, no residual shunt"
+    },
+    {
+     "spot": {
+      "x": 0.88,
+      "y": 0.42,
+      "r": 0.14
+     },
+     "what": "Blue fan room swollen, fan labouring",
+     "means": "Enlarged right ventricle"
+    },
+    {
+     "spot": {
+      "x": 0.5,
+      "y": 0.48,
+      "r": 0.22
+     },
+     "what": "Flooded blue lobby with sawtooth bunting",
+     "means": "Enlarged right atrium, atrial flutter"
+    },
+    {
+     "spot": {
+      "x": 0.12,
+      "y": 0.85,
+      "r": 0.18
+     },
+     "what": "Chest with its side lid open",
+     "means": "Right anterior thoracotomy"
+    },
+    {
+     "spot": {
+      "x": 0.2,
+      "y": 0.55,
+      "r": 0.18
+     },
+     "what": "Woman holding her fluttering chest",
+     "means": "New atrial flutter at 42"
+    },
+    {
+     "spot": {
+      "x": 0.65,
+      "y": 0.85,
+      "r": 0.26
+     },
+     "what": "Gauge, scars and gust waved away",
+     "means": "Not pulmonary hypertension, scarring or chance"
+    }
+   ]
+  },
+  {
+   "id": "sesat-q0280",
+   "title": "Cannot wean after truncus repair: bronchoscopy for airway compression",
+   "titleAr": "تعذّر فصل التنفس الاصطناعي بعد إصلاح الجذع الشرياني: تنظير القصبات",
+   "tags": [
+    "cardiac/congenital",
+    "d:complications",
+    "q:next-step",
+    "l:2"
+   ],
+   "tracks": [
+    {
+     "kind": "story",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "في ليلة من ليالي بغداد، رقد طفل على الوسائد، وعلى صدره ضماد جديد.",
+       "spot": {
+        "x": 0.48,
+        "y": 0.18,
+        "r": 0.18
+       },
+       "t": 0
+      },
+      {
+       "text": "قبل أسبوعين، أصلح جذع الشجرة الغليظ الخارج من الغرفتين.",
+       "spot": {
+        "x": 0.6,
+        "y": 0.62,
+        "r": 0.24
+       },
+       "t": 6489
+      },
+      {
+       "text": "كلّما رفعت الممرّضة المنفاخ الكبير عن الخرطوم الأبيض، اضطرّت أن تعيده.",
+       "spot": {
+        "x": 0.15,
+        "y": 0.3,
+        "r": 0.26
+       },
+       "t": 11668
+      },
+      {
+       "text": "ولوح الفانوس معتم في جانبه الأيسر.",
+       "spot": {
+        "x": 0.78,
+        "y": 0.17,
+        "r": 0.14
+       },
+       "t": 17673
+      },
+      {
+       "text": "«نخيط أرض السفينة ونشدّها!» «بل سكّين التقشير، أو صنّارة الصيد!» قال اثنان.",
+       "spot": {
+        "x": 0.45,
+        "y": 0.85,
+        "r": 0.36
+       },
+       "t": 20881
+      },
+      {
+       "text": "فردّتها امرأتان بكفّيهما، ونزل المنظار ذو الفانوس في جوف الخرطوم.",
+       "spot": {
+        "x": 0.55,
+        "y": 0.42,
+        "r": 0.2
+       },
+       "t": 28539
+      },
+      {
+       "text": "فكشف ضوؤه الفرع الأيسر مسحوقًا، وكيس النقود تحته فارغًا متدلّيًا.",
+       "spot": {
+        "x": 0.2,
+        "y": 0.58,
+        "r": 0.3
+       },
+       "t": 34528
+      },
+      {
+       "text": "«الآن عرفنا لماذا لا يستغني عن المنفاخ!» قالت الممرّضة، ثمّ ضربت المثل:",
+       "spot": {
+        "x": 0.15,
+        "y": 0.22,
+        "r": 0.16
+       },
+       "t": 40734
+      },
+      {
+       "text": "«عند جهينة الخبر اليقين.»",
+       "quote": "ون بيس، مثل عربيّ",
+       "t": 48099
+      }
+     ],
+     "audio": "gh:books/sesat-13/media/sesat-q0280-story-ar.m4a"
+    },
+    {
+     "kind": "explanation",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "In the Van Praagh classification a common arterial trunk type 4 comes with an interrupted aortic arch, so the repair includes an arch reconstruction and a conduit that lie directly on the left main bronchus.",
+       "spot": {
+        "x": 0.6,
+        "y": 0.62,
+        "r": 0.24
+       },
+       "t": 0
+      },
+      {
+       "text": "The film shows a white, airless left chest with the stomach bubble pulled up: the left lung has collapsed.",
+       "spot": {
+        "x": 0.78,
+        "y": 0.17,
+        "r": 0.14
+       },
+       "t": 13507
+      },
+      {
+       "text": "A child who cannot leave the ventilator two weeks after this repair, with that film, most likely has the left main bronchus compressed or blocked, and bronchoscopy shows it directly and guides the treatment: A is the answer.",
+       "spot": {
+        "x": 0.55,
+        "y": 0.42,
+        "r": 0.2
+       },
+       "t": 20807
+      },
+      {
+       "text": "A paralysed diaphragm is first proved by ultrasound before any plication, decortication is for a lung trapped under a thick peel, and catheterisation does not examine the airway.",
+       "spot": {
+        "x": 0.45,
+        "y": 0.85,
+        "r": 0.36
+       },
+       "t": 34931
+      },
+      {
+       "text": "In the picture, the lantern-tipped telescope goes down the ribbed hose and finds the left branch squashed and the money sack hanging flat, while the bellows cannot be taken away.",
+       "spot": {
+        "x": 0.2,
+        "y": 0.58,
+        "r": 0.3
+       },
+       "t": 46645
+      },
+      {
+       "text": "Memory hook: cannot leave the bellows: look down the hose.",
+       "spot": {
+        "x": 0.15,
+        "y": 0.3,
+        "r": 0.26
+       },
+       "t": 58189
+      }
+     ],
+     "audio": "gh:books/sesat-13/media/sesat-q0280-explanation-en.m4a"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "A 37 kg term child underwent repair of a common arterial trunk type IV 2 weeks ago Although his initial recovery was uneventful, he cannot be weaned from positive-pressure ventilation. His CXR is shown.\nThe best next step in management is",
+     "options": [
+      "bronchoscopy",
+      "cardiac catheterization",
+      "decortication of left hemithorax",
+      "plication of left hemidiaphragm"
+     ],
+     "answer": 0,
+     "explain": "In the Van Praagh classification a common arterial trunk type 4 comes with an interrupted aortic arch, so the repair includes an arch reconstruction and a conduit that lie directly on the left main bronchus. The film shows a white, airless left chest with the stomach bubble pulled up: the left lung has collapsed. A child who cannot leave the ventilator two weeks after this repair, with that film, most likely has the left main bronchus compressed or blocked, and bronchoscopy shows it directly and guides the treatment: A is the answer. A paralysed diaphragm is first proved by ultrasound before any plication, decortication is for a lung trapped under a thick peel, and catheterisation does not examine the airway. In the picture, the lantern-tipped telescope goes down the ribbed hose and finds the left branch squashed and the money sack hanging flat, while the bellows cannot be taken away. Memory hook: cannot leave the bellows: look down the hose.",
+     "lang": "en",
+     "source": "SESATS 13, Q280",
+     "image": "gh:books/sesat-13/media/figure-q0280.png",
+     "marks": [
+      3,
+      4,
+      5
+     ],
+     "answerMarks": [
+      1,
+      2
+     ]
+    }
+   ],
+   "image": "gh:books/sesat-13/media/sesat-q0280.webp",
+   "marks": [
+    {
+     "spot": {
+      "x": 0.55,
+      "y": 0.42,
+      "r": 0.16
+     },
+     "what": "Lantern-tipped telescope inside the hose",
+     "means": "Bronchoscopy (A)"
+    },
+    {
+     "spot": {
+      "x": 0.2,
+      "y": 0.58,
+      "r": 0.24
+     },
+     "what": "Left branch squashed, money sack flat",
+     "means": "Left main bronchus compressed, collapsed left lung"
+    },
+    {
+     "spot": {
+      "x": 0.15,
+      "y": 0.3,
+      "r": 0.22
+     },
+     "what": "Bellows that cannot be taken away",
+     "means": "Cannot be weaned from the ventilator"
+    },
+    {
+     "spot": {
+      "x": 0.78,
+      "y": 0.17,
+      "r": 0.12
+     },
+     "what": "Lantern slide dark on one side",
+     "means": "Opaque left chest on the film"
+    },
+    {
+     "spot": {
+      "x": 0.6,
+      "y": 0.62,
+      "r": 0.2
+     },
+     "what": "Tree trunk rising from both rooms",
+     "means": "Common arterial trunk, repaired 2 weeks ago"
+    },
+    {
+     "spot": {
+      "x": 0.48,
+      "y": 0.18,
+      "r": 0.14
+     },
+     "what": "Child with a fresh bandage",
+     "means": "Recent operation"
+    },
+    {
+     "spot": {
+      "x": 0.4,
+      "y": 0.8,
+      "r": 0.2
+     },
+     "what": "Deck being stitched, refused",
+     "means": "Not plication of the diaphragm"
+    },
+    {
+     "spot": {
+      "x": 0.45,
+      "y": 0.9,
+      "r": 0.2
+     },
+     "what": "Peeling knife and fishing reel refused",
+     "means": "Not decortication, not catheterisation"
+    }
+   ]
+  }
+ ]
+}
