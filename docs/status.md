@@ -119,7 +119,7 @@ film at a time (the economy rule stands), the plate look and the volume drawing 
 - **Johns Hopkins is complete (2026-12-13): every one of its 197 cardiac lessons has an Animation** (202 lessons
   with one in all). Made in this stretch: `jh-q0111`, 112, 113, 115-123, 125-148, 152-160, 162-164, 166-173, 175-177,
   344, 346, 353, 359, 362, 365, 368, 374, 379-382, 392 (72 films).
-- **Next: the other books.** Shahzad started 2026-12-13; published: `shahzad-q0024`, 30-45, 49, 51, 53-59, 64-109 (72 of 116). Then
+- **Next: the other books.** Shahzad started 2026-12-13; published: `shahzad-q0024`, 30-45, 49, 51, 53-59, 64-112, 115-119 (80 of 116). Then
   MedCosmos 151, SESAT 13 195, SESATS 12 68. The kit now writes for any book: sources in `anim/src/l/<key>/<n>.py`,
   run with `run.py <key>:<n>` and read with `show.py <key>:<n>` (keys in `sb.BOOKS`: jh, shahzad, medcos, sesat,
   sesats12); each book's storyboards go to `drafts/<book id>/anim/`. Also new: `parts.axes()`, `torsade()`, `vf()`.

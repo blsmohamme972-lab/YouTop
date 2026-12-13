@@ -1,0 +1,161 @@
+{
+ "id": "shahzad-q0118",
+ "topic": "Grading aortic stenosis",
+ "source": "Shahzad · Q118",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Which criterion is characteristic of severe aortic stenosis?",
+   "text": "Which criterion marks **severe aortic stenosis?**"
+  },
+  {
+   "type": "answer",
+   "say": "The correct answer is {reveal}C. {state}A valve area index below 0.6 square centimetres per square metre.",
+   "options": [
+    "Jet velocity 3.5 m/s",
+    "Mean gradient 35 mmHg",
+    "Valve area index < 0.6 cm²/m²",
+    "Valve area index < 1.6 cm²/m²",
+    "Valve area 1.2 cm²"
+   ],
+   "correct": 2,
+   "statement": "**Index under 0.6 cm²/m².**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "The opening shrinks, the jet speeds up",
+   "say": "{m}As the opening narrows to a moderate stenosis, between 1 and 1.5 square centimetres, the jet speeds to 3 to 4 metres a second. {s}When the area falls below 1 square centimetre, or below 0.6 per square metre of body surface, the stenosis is severe: the jet is faster than 4 metres a second, and the mean gradient over 40.",
+   "svg": "<svg viewBox=\"-190 60 1120 880\" xmlns=\"http://www.w3.org/2000/svg\">\n  <path d=\"M182 324 A222 222 0 0 1 618 324 A222 222 0 0 1 400 702 A222 222 0 0 1 182 324 Z\" fill=\"#F3D3C7\" stroke=\"#A9574A\" stroke-width=\"10\"/>\n  <path d=\"M400 450 L260 370 M400 450 L540 370 M400 450 L400 610\" stroke=\"#C9B67E\" stroke-width=\"14\" stroke-linecap=\"round\"/>\n  <ellipse id=\"ori\" cx=\"400\" cy=\"450\" rx=\"150\" ry=\"150\" fill=\"#C0392B\" opacity=\".75\"/>\n  <text x=\"400\" y=\"830\" text-anchor=\"middle\" class=\"mono\">THE VALVE FROM ABOVE</text>\n  <rect x=\"800\" y=\"300\" width=\"90\" height=\"340\" rx=\"10\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"3\"/><rect id=\"jvf\" x=\"806\" y=\"536\" width=\"78\" height=\"98\" rx=\"6\" fill=\"#C0392B\"/><text class=\"s\" x=\"845.0\" y=\"674\" text-anchor=\"middle\">jet velocity</text>\n  <g id=\"l-m\"><text class=\"hl\" x=\"-170\" y=\"110\" text-anchor=\"start\">Moderate: area 1.0-1.5,</text><text class=\"hl\" x=\"-170\" y=\"146\" text-anchor=\"start\">jet 3-4 m/s,</text><text class=\"hl\" x=\"-170\" y=\"182\" text-anchor=\"start\">gradient 25-40</text></g>\n  <g id=\"l-s\"><text class=\"bad\" x=\"-170\" y=\"110\" text-anchor=\"start\">Severe: area under 1.0,</text><text class=\"bad\" x=\"-170\" y=\"146\" text-anchor=\"start\">index under 0.6 per m²,</text><text class=\"bad\" x=\"-170\" y=\"182\" text-anchor=\"start\">jet over 4, gradient over 40</text></g>\n</svg>\n",
+   "hidden": [
+    "#l-m",
+    "#l-s"
+   ],
+   "steps": [
+    {
+     "cue": "m",
+     "do": "to",
+     "target": "#ori",
+     "dur": 1.8,
+     "note": "Moderate AS (ACC/AHA 2006 cut-offs).",
+     "to": {
+      "attr": {
+       "rx": 95,
+       "ry": 95
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#jvf",
+     "at": 0.3,
+     "dur": 1.8,
+     "to": {
+      "attr": {
+       "y": 437,
+       "height": 197
+      }
+     }
+    },
+    {
+     "do": "show",
+     "target": "#l-m",
+     "at": 0.3
+    },
+    {
+     "cue": "s",
+     "do": "to",
+     "target": "#ori",
+     "dur": 1.8,
+     "note": "Severe AS: AVA < 1.0 cm², AVAi < 0.6 cm²/m², Vmax > 4 m/s, mean gradient > 40 mmHg.",
+     "to": {
+      "attr": {
+       "rx": 55,
+       "ry": 55
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#jvf",
+     "at": 0.3,
+     "dur": 1.8,
+     "to": {
+      "attr": {
+       "y": 332,
+       "height": 302
+      }
+     }
+    },
+    {
+     "do": "hide",
+     "target": "#l-m",
+     "dur": 0.2
+    },
+    {
+     "do": "show",
+     "target": "#l-s",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "say": "{a}Every other option falls in the moderate range. {b}Only an index below 0.6 marks a severe stenosis.",
+   "title": "Moderate and severe",
+   "head": [
+    "",
+    "Moderate",
+    "Severe"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "Jet velocity, m/s",
+      "3.0-4.0",
+      "> 4.0"
+     ],
+     "cue": "a"
+    },
+    {
+     "cells": [
+      "Mean gradient, mmHg",
+      "25-40",
+      "> 40"
+     ]
+    },
+    {
+     "cells": [
+      "Valve area, cm²",
+      "1.0-1.5",
+      "< 1.0"
+     ]
+    },
+    {
+     "cells": [
+      "Area index, cm²/m²",
+      "",
+      "**< 0.6**"
+     ],
+     "cue": "b",
+     "hi": true
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Severe means an area under 1, an index under 0.6, a jet over 4, a gradient over 40. {answer}A valve area index under 0.6.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Severe AS: **AVAi < 0.6**"
+    }
+   ],
+   "answer": "C · **Index < 0.6 cm²/m²**"
+  }
+ ],
+ "look": "plate"
+}
