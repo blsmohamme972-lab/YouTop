@@ -281,14 +281,15 @@ def cmd_make(args):
                 else:
                     continue
                 # A published media file never changes under the same name: a remake gets a new name.
+                # (A rebuilt lesson whose kept recording IS the published file keeps its name: nothing was remade.)
+                sig = hashlib.sha256(json.dumps(plan, ensure_ascii=False, sort_keys=True).encode()).hexdigest()
                 published = subprocess.run(["git", "cat-file", "-e", f"origin/content:books/{book}/media/{name}"], cwd=ROOT, capture_output=True).returncode == 0
-                if published:
+                if published and not same_as_published(stores, f"{lesson['id']}-{track['kind']}", sig, f"books/{book}/media/{name}"):
                     stem, k = name[:-4], 2
                     while subprocess.run(["git", "cat-file", "-e", f"origin/content:books/{book}/media/{stem}-v{k}.m4a"], cwd=ROOT, capture_output=True).returncode == 0:
                         k += 1
                     name = f"{stem}-v{k}.m4a"
                 out = book_dir / "media" / name
-                sig = hashlib.sha256(json.dumps(plan, ensure_ascii=False, sort_keys=True).encode()).hexdigest()
                 saved = reuse(stores, f"{lesson['id']}-{track['kind']}", sig, out)
                 if saved:
                     starts, seconds = saved["starts"], saved["seconds"]
@@ -304,6 +305,21 @@ def cmd_make(args):
             path.write_text(json.dumps(chapter, ensure_ascii=False) + "\n", encoding="utf-8")
     for lid in wanted:
         print(f"warning: {lid} is not a lesson in {book_dir} (build it first)")
+
+
+def same_as_published(stores, key, sig, path):
+    """True when the kept recording of exactly this plan is, byte for byte, the file already published at path."""
+    for store in stores:
+        meta = store / f"{key}.json"
+        if not meta.is_file():
+            continue
+        saved = json.loads(meta.read_text(encoding="utf-8"))
+        audio = store / saved["file"]
+        if saved.get("sig") == sig and audio.is_file():
+            mine = subprocess.run(["git", "hash-object", str(audio)], cwd=ROOT, capture_output=True, text=True).stdout.strip()
+            theirs = subprocess.run(["git", "rev-parse", f"origin/content:{path}"], cwd=ROOT, capture_output=True, text=True).stdout.strip()
+            return bool(mine) and mine == theirs
+    return False
 
 
 def reuse(stores, key, sig, out):

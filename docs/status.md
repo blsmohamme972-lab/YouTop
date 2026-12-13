@@ -1,6 +1,6 @@
 # Where the work stands
 
-Updated 2026-12-12 (the night of "complete what is missing": see the first section; before that, 2026-12-03: Animations: thirty more with a better drawing kit, 130 in all, see the first section; the second fifty in the plate look; the first fifty written and published; before that, 2026-11-26: pictures-first production line; a style and quotation source per hundred lessons; SESAT 13 pictures checked; SESATS 12 prompts 1-100 with 100 new symbols). Whoever works on YouTop next: read `CLAUDE.md`, then this, then
+Updated 2026-12-13 (the night of "complete what is missing": see the first section; before that, 2026-12-03: Animations: thirty more with a better drawing kit, 130 in all, see the first section; the second fifty in the plate look; the first fifty written and published; before that, 2026-11-26: pictures-first production line; a style and quotation source per hundred lessons; SESAT 13 pictures checked; SESATS 12 prompts 1-100 with 100 new symbols). Whoever works on YouTop next: read `CLAUDE.md`, then this, then
 `docs/content-guide.md` and the `youtop-lessons` skill. Rewrite this file whenever the state changes (it replaces the
 `status-<n>.txt` files in the Drive folder "YouTop private", which stop at 7).
 
@@ -24,12 +24,97 @@ stands), works through them in this order; this section is rewritten as each par
    - The local `.content` worktree of an old session can be on a history the `content` branch no longer has
      ("refusing to merge unrelated histories" from `publish.py --export`): remove it (`git worktree remove .content`,
      `git branch -D content`) and export again.
-2. **SESAT 13, second hundred** (101-125 adult, 251-328 congenital): pictures are in the Drive folder for 101-116, 118-121,
-   124, 125, 251-261, 263-267, 269-272, 274-312, 314-328 (96 of 103; missing 117, 122, 123, 262, 268, 273, 313). These
-   lessons have only their prompts: story, quotation, explanation, voice, spots and circles are being written to the
-   real pictures, ten at a time, each ten published when done. Progress is noted here.
-3. **SESATS 12**: 76 pictures are in its folder (among 1-116). Same work after SESAT 13.
-4. Then the open Redo notes (65 issues, #111-#193) that need new picture prompts.
+2. **SESAT 13, second hundred** (101-125 adult, 251-328 congenital): every lesson whose picture arrived is written to
+   its real picture (story, quotation, explanation, voice lines, spots, circles). **All published (2026-12-13): 101-116,
+   118-121, 124, 125, 251-261, 263-267, 269-272, 274-312 without 302, 314-328 (95 lessons; the book has 195, every one
+   with picture, circles and voice).** Texts: `drafts/sesat-13/batch-02xx/…03xx/`; spots and circles:
+   `drafts/sesat-13/pictures-2026-12-12/`.
+   - **Waiting for the owner:** no picture at all for **117, 122, 123, 262, 268, 273, 313**; **302's picture is a flat
+     line sketch, not a painting** (ask for it again with the same prompt). Their prompts are in the batch files.
+   - The Drive folder holds several pictures twice under the same name (two different files). Used: the painting, not
+     the sketch, for 279, 282, 283, 284, 289, 314, 319; the second copy for 300, 311 and 318; the first copy elsewhere.
+   - Notes kept in the lessons (`note:`): 107, 121, 274, 283 (timing of surgery, guidelines differ), 317 (some centres
+     would replace a 5.5 cm neo-aortic root). The book's key is kept everywhere.
+   - Voices changed in `content/voices.json`: the third narrator and `old-man` (the two that sounded worst) are now
+     `en-US-AvaMultilingualNeural` and `en-US-AndrewMultilingualNeural`.
+   - A batch with a lesson that has no story yet cannot be built whole: copy the batch file without those lessons
+     (split on `== N`, keep the blocks that have `story:`) into `.content-work/work/<book>/<batch>/batch.txt` and build
+     that. `build` writes no prompts file for a batch with gaps.
+   - `voice.py make` on a rebuilt batch used to give already published, unchanged recordings a `-v2` name; it now keeps
+     the published name when the kept recording is the published file, byte for byte.
+   - Not done: `voice.py check` (no speech recogniser in the session), a second agent's check (economy rule), any run
+     on a phone. The circles of all 95 lessons were looked at on contact sheets.
+3. **SESATS 12** (a new book on the phone; ligne-claire comic, al-Mutanabbi's Aleppo, the healer al-Razi): 76 pictures
+   were in its folder. **All 68 lessons of 1-100 that have a picture are written to their real pictures** (story,
+   quotation, explanation, spots, circles): 1, 3, 4, 5, 8, 9, 15, 17, 18, 19, 22, 23, 25, 26, 28, 29, 32, 35, 37, 38, 39,
+   41, 43, 44, 46, 47, 49-59, 61, 63-66, 68-74, 77-85, 87-91, 93, 94, 98, 99, 100. Built in `.content-work`, circles looked
+   at on contact sheets, voices recorded with `voice.py make`. **SESATS 12 published (2026-12-13, `content` commit
+   `fbadf73`): 68 lessons, each with picture, circles and two recordings; the catalog now lists five books.**
+   - Texts: `drafts/sesats-12/batch-00xx/` (`voice.txt`, `texts.txt`, `batch.txt`); spots and circles of all 68:
+     `drafts/sesats-12/pictures-2026-12-12/`. Question figures (18, 52, 56, 69, 70, 71) were cut from the PDF by the
+     tools and **not looked at**.
+   - Every quotation is a genuine line of al-Mutanabbi (`source: المتنبّي`), at most three uses each, twenty lessons
+     apart. Used three times already (do not use again in 101-200 without the 20-lesson gap): الرأي قبل شجاعة الشجعان;
+     ومن صحب الدنيا; أبلغ ما يطلب النجاح; إذا غامرت; ووضع الندى; على قدر أهل العزم; خذ ما تراه; إذا رأيت نيوب الليث;
+     ما كلّ ما يتمنّى; وما انتفاع أخي الدنيا; ومن يجعل الضرغام; ولم أر في عيوب الناس.
+   - **Waiting for the owner:** no picture yet for 2, 6, 7, 10-14, 16, 20, 21, 24, 27, 30, 31, 33, 34, 36, 40, 42, 45, 48,
+     60, 62, 67, 75, 76, 86, 92, 95, 96, 97 (32 lessons; their prompts are in the batch files). Pictures 102, 103, 107-110,
+     114, 116 (claymation) are in the Drive folder and their prompts are now here (`drafts/sesats-12/batch-0101-0110`,
+     `batch-0111-0120`; see "BRANCH JOINED" below): these eight can be written to their pictures next.
+4. **Redo notes from the app: new picture prompts handed over (2026-12-13).** 65 open issues (#111-#193): 63 lessons
+   sent back with Redo (28 Shahzad, 19 MedCosmos, 16 Johns Hopkins) and one GOOD.
+   - 13 lessons already had prompts from 2026-11-22 (`drafts/redo-2026-11-22/`; no pictures have arrived for them).
+   - **50 lessons got new prompts under rules 1-8** (`symbols.py check`: 0 problems): `drafts/redo-2026-12-13/`
+     (`batch-<book>.txt` with the table of elements in `#` lines, `image-prompts-redo-2026-12-13.json` and
+     **`redo-prompts-50.txt` = the file for the owner**; each prompt starts with the book's name and the number,
+     because 42 and 45 exist in two books). **The owner was first sent an earlier file (`redo-prompts-all-63.txt`,
+     removed) written before rule 8 was on this branch: sides were shown by position. The corrected file was sent
+     afterwards; if a picture arrives without doves and bangles it was made from the first file: use it if its sides
+     read clearly, otherwise ask again with the corrected prompt.**
+   - **The 13 older prompts (`drafts/redo-2026-11-22/`) are NOT yet corrected to rule 8** (the merged checker finds
+     about 50 problems in them, mostly Shahzad 37, 39, 44, 54, 70: directions by position, recurring concepts added
+     since, too few one-off symbols). Correct them before the owner draws them, and send them again. Shahzad 30, 42, 45, 68, 71, 77, 78,
+     82, 94, 96, 97, 99, 102, 103, 105, 106, 107, 109; MedCosmos 7, 18, 19, 23, 27, 31, 33, 35, 39, 40, 42, 43, 45, 51,
+     56, 57, 62; Johns Hopkins 129, 130, 132, 134, 137, 138, 152, 153, 155, 156, 159, 173, 207, 209, 343.
+   - What the owner's notes asked, and what was done: Shahzad 30 "long cute girl (long QT)" → the **torsades symbol is
+     now a very tall, long-limbed cute ballerina**; Shahzad 45 a level banana scale; Shahzad 71 the tear drawn low on
+     the front climb, not on the arch; Shahzad 77 the oval opening; Shahzad 105 a windmill for milrinone; MedCosmos 42
+     "where is the OLD child" → a grey-bearded schoolboy on a scooter; MedCosmos 18, 27, 57 and Johns Hopkins 156, 173,
+     207, 343 (picture not understood, "stupid", "worst", "confusing") → new, simpler ideas with one clear centre;
+     Johns Hopkins 209 "money is the axis" → two equal chests of gold coins on a level balance (never dollar bills:
+     those are the lungs).
+   - **Two new recurring symbols** (audited, approved): `urinary-catheter` = a yellow FOAL (Foley) on a yellow tube;
+     `nosocomial-infection` = green germs with very BIG NOSES. With the joined branch the list has 569 approved symbols.
+   - **Next, when the pictures arrive:** for each lesson write the story to the new picture (`voice.txt`), keep or fix
+     the explanation as its note says (the notes are in the issues; `explanation`, `english`, `question`, `answer`,
+     `tags`, `voice`, `spotlight`, `circles` are ticked on some), `batch.py build` (masters of Shahzad and MedCosmos
+     are in Drive "YouTop private": **the Drive connector must be signed in again by the owner first**),
+     `batch.py pictures <book> <folder> --replace <letter>`, spots, marks, `voice.py make`, then **publish with
+     `--redone <book>/<chapter>/<lesson>` for every one**, comment on its issue with the footer and close it. No issue
+     was closed tonight: none is finished until its new picture exists.
+   - **GOOD: MedCosmos 15** (`medcos-q0015`). The owner likes that lesson as it is: look at its picture and story
+     before writing the redone MedCosmos lessons, and make them like it.
+
+## BRANCH JOINED (2026-12-13): `sesats-12-second-hundred` (work of 2026-11-26/29 that was never merged)
+
+A session of 2026-11-26/29 left 14 commits on the branch `sesats-12-second-hundred` and never merged them. They are
+now part of this branch and `main`:
+
+- **Rule 8 (the owner, 2026-11-26): a side or a direction is a marker, never a position.** right = white dove, left =
+  golden bangle, anterior = little anteater, posterior = little possum, superior = tiny caped superhero, inferior =
+  little mole, medial = silver medal on a blue ribbon, lateral = little zebra, proximal = leather waterskin, distal =
+  lone camel. It is in `CLAUDE.md`, the skill and `docs/content-guide.md`, and `symbols.py check` / `batch.py prompts`
+  refuse a prompt that names a direction without its marker. The story names the marker.
+- **SESATS 12 prompts 101-125 and 249-313** (`drafts/sesats-12/batch-0101-0110` … `batch-0304-0313`,
+  `image-prompts-101-313-so-far.json`): claymation, al-Jahiz's Basra, the physician Hunayn ibn Ishaq. 314-323 remain to
+  be written. No stories yet for any of them; pictures 102, 103, 107-110, 114, 116 have arrived.
+- **103 recurring symbols** joined to the list (the direction family and others): `symbols.py audit` gives 569
+  approved, 4 rejected, no two alike.
+- Where both sides had changed a batch file (SESAT 13 `0101-0110`, `0251-0260`, `0271-0280`, `0301-0310`; SESATS 12
+  `0051-0060`, `0061-0070`) the written stories of this branch were kept; the other side had only reworded prompts of
+  pictures that are already drawn.
+- `drafts/prompts-missing-all-2026-11-29.txt` (242 prompts of that date) is older than tonight's lists above; for what
+  is still missing, trust the lists in the night's section.
 
 ## ANIMATIONS, THIRTY MORE WITH BETTER DRAWINGS (the owner, 2026-12-03): done and published
 
