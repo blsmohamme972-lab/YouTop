@@ -281,3 +281,81 @@ def heart4(state="normal", valves="open", pv=True, shadow=True, T=None, pre=""):
     for i in _CH: o += f'<path id="{i}" class="chord" fill="none" style="stroke-width:{2.4 * sc:.1f}" d="{V["#" + i]}"/>'
     for i in ("mva", "mvp", "tvs", "tva"): o += leaf(i, V[f"#{i} path"], 7 * sc)
     return o
+
+# ------------------------------------------------------------------------------------------------ 5. the pericardium
+SEROUS, BLOODY, PUS = C("fat", 0), C("art", 0), C("fat", 1)        # fills for "#fluid"
+_PERI = dict(normal=(8, 7), small=(40, 7), large=(92, 8), thick=(4, 30))        # state: (width of the space, thickness of the sac)
+_PN = 40
+def _hull_pts():
+    pts = [(p[0], p[1]) for p in _VENT[:15] + _ATR[:15]] + [(-236, -8), (250, -6), (244, 26), (-228, 22)]
+    H = hull(pts)
+    j = min(range(len(H)), key=lambda i: (abs(H[i][0] - 0) + (H[i][1] + 300)))       # begin at the roof, above the atrial septum
+    H = H[j:] + H[:j]
+    for _ in range(3):                      # cut the corners: a sac has none
+        H = [q for a, b in zip(H, H[1:] + H[:1]) for q in ((a[0] * .75 + b[0] * .25, a[1] * .75 + b[1] * .25), (a[0] * .25 + b[0] * .75, a[1] * .25 + b[1] * .75))]
+    return resample(H, _PN)
+def _peri_pts(state, extra=0.0):
+    """The line in the middle of the sac's wall (design units), n points from the roof clockwise."""
+    gap, th = _PERI[state]
+    w = lambda f: (gap * (.32 + .8 * math.sin(math.pi * f) ** .7) if gap > 12 else gap) + th / 2 + extra
+    return grow(_hull_pts(), w)
+def peri_d(state="normal", T=None):
+    """Path data of the pericardium in one state (normal, small, large, thick): keys sac (the line in the middle of its wall),
+    phrR, phrL (the phrenic nerves that run down its two sides), and w (the thickness of the wall)."""
+    T = T or h4T(); gap, th = _PERI[state]; n = _PN
+    out = _peri_pts(state, th / 2 + 9)
+    R = [out[i % n] for i in range(int(n * .90), int(n * .60), -1)]; L = [out[i] for i in range(int(n * .10), int(n * .43))]
+    R = [(R[0][0] - 22, R[0][1] - 96), (R[0][0] - 12, R[0][1] - 44)] + R; L = [(L[0][0] + 6, L[0][1] - 100), (L[0][0] + 10, L[0][1] - 46)] + L
+    return dict(sac=smooth(tp(_peri_pts(state), T)), phrR=smooth(tp(R, T), closed=False), phrL=smooth(tp(L, T), closed=False), w=th)
+def peri_to(state, T=None):
+    """What to change to bring peri() to a state: {selector: attr}. In a film:
+    [to(sel, attr=a, dur=1.6) for sel, a in clink.peri_to("large").items()]  (add h4_to("tamponade") for the squeezed heart)."""
+    d = peri_d(state, T); w = d["w"] * (T or h4T())(1, 0)[0] / (T or h4T())(1, 0)[0]; s = H4_S if T is None else 1
+    return {"#fluid": {"d": d["sac"]}, "#sac .o": {"d": d["sac"], "stroke-width": round(d["w"] * s + 6, 1)}, "#sac .b": {"d": d["sac"], "stroke-width": round(d["w"] * s, 1)},
+            "#sac .h": {"d": d["sac"], "stroke-width": round(max(1.5, d["w"] * s * .25), 1)}, "#phrR path": {"d": d["phrR"]}, "#phrL path": {"d": d["phrL"]}}
+
+def peri(state="normal", heart=None, fluid=SEROUS, valves="open", nerves=True, calc=False, mets=False, fibrin=False, kind="tis", T=None):
+    """The pericardium round the heart in four-chamber section (heart4: the right heart on the left of the picture, apex down
+    and to the patient's left). viewBox "70 70 840 900" (large effusions reach y 960).
+    state: "normal" (a thin sac with a film of fluid), "small", "large" (effusions), "thick" (a rigid shell against the heart).
+    heart: the state of heart4() inside (default normal; "tamponade" = right atrium and right ventricle pushed in; septL/septR
+    for the bouncing septum of constriction; "restrictive" for stiff walls with a normal sac).
+    Ids: #sac (the fibrous sac: paths .o outline .b body .h highlight) #fluid (the space: dye it with SEROUS, BLOODY or PUS)
+    #phrR #phrL (right and left phrenic nerves, outside the sac) and every id of heart4().
+    calc=True adds #calc (plates of calcium in the shell: use with "thick"); mets=True adds #mets (tumour nodules on the sac);
+    fibrin=True adds #fibrin (shaggy red strands in the space: an inflamed, rough pericardium; kind="art" makes the sac red).
+    Morph a state with peri_to(state); the heart with h4_to(); the valves with h4_valves().
+    Points: PERI (space_apex space_r space_l sac_r sac_l phr_r phr_l tap: where a needle enters from below)."""
+    T = T or h4T(); d = peri_d(state, T); sc = math.hypot(T(1, 0)[0] - T(0, 0)[0], T(1, 0)[1] - T(0, 0)[1]); th = d["w"] * sc
+    li, ba, dk, ol, _ = PAL[kind]; S = 'fill="none" stroke-linejoin="round"'
+    sac = (f'<path id="fluid" d="{d["sac"]}" fill="{fluid}"/>'
+           f'<g id="sac"><path class="o" d="{d["sac"]}" {S} stroke="{ol}" stroke-width="{th + 6:.1f}"/><path class="b" d="{d["sac"]}" {S} stroke="{ba}" stroke-width="{th:.1f}"/>'
+           f'<path class="h" d="{d["sac"]}" {S} stroke="{li}" stroke-width="{max(1.5, th * .25):.1f}" transform="translate(-2 -2)"/></g>')
+    n = _PN; mid = _peri_pts(state)
+    if calc:
+        rnd = random.Random(5); pl = ""
+        for f0, ln in ((.10, 3), (.22, 4), (.36, 3), (.47, 4), (.60, 3), (.72, 4), (.86, 3)):
+            i0 = int(f0 * n); seg = [mid[(i0 + j) % n] for j in range(ln)]
+            wv = lambda t: (d["w"] * (.5 + .22 * math.sin(math.pi * t)) + rnd.uniform(-2, 2))
+            pl += flat(smooth(tp(stroke_outline(seg, wv), T)), "bone", i=0, sw=2.5)
+        sac += G("calc", pl)
+    if mets:
+        inn = _peri_pts(state, -d["w"] / 2 - 4); rnd = random.Random(8); nod = ""
+        for f0 in (.13, .2, .31, .38, .52, .58, .69, .8, .88):
+            x, y = T(*inn[int(f0 * n)]); nod += vol(lump(x, y, rnd.uniform(10, 19) * sc, 4, .08, int(f0 * 100), sx=1.15, rot=rnd.uniform(0, 180)), "mix", sw=2.5)
+        sac += G("mets", nod)
+    if fibrin:
+        inn = _peri_pts(state, -d["w"] / 2); hp = _hull_pts(); rnd = random.Random(11); st = ""
+        for i in range(n * 3):
+            f = i / (n * 3); a = inn[int(f * n) % n]; b = inn[(int(f * n) + 1) % n]; t = (f * n) % 1; hx = hp[int(f * n) % n]
+            px, py = a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t; L = rnd.uniform(.25, .7)
+            qx, qy = px + (hx[0] - px) * L + rnd.uniform(-5, 5), py + (hx[1] - py) * L + rnd.uniform(-5, 5)
+            st += f"M{_n(T(px, py)[0])} {_n(T(px, py)[1])} L{_n(T(qx, qy)[0])} {_n(T(qx, qy)[1])} "
+        sac += G("fibrin", line(st, C("art", 2), 3.2 * sc, 'opacity=".85"'))
+    ner = (band(d["phrR"], "gold", 6 * sc, "phrR") + band(d["phrL"], "gold", 6 * sc, "phrL")) if nerves else ""
+    gy = {"large": 500, "small": 486}.get(state, 474)
+    return ground(*T(34, gy), 270 * sc) + heart4(heart or "normal", valves, T=T, pre=sac + ner, shadow=False)
+
+PERI = {k: tuple(round(c) for c in h4T()(*p)) for k, p in dict(space_apex=(60, 500), space_r=(-270, 150), space_l=(292, 150), sac_r=(-296, 60), sac_l=(318, 60),
+                                                             phr_r=(-262, -150), phr_l=(262, -150), tap=(-150, 560)).items()}
+"""Points of peri("large") on the page."""

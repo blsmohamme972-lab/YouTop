@@ -46,6 +46,21 @@ anything else.
   (clinical scenes, pericardium, tumours). **A module file in the repository may be half written if the session ended
   early: run `python3 sheet.py <module> out.png` and look before trusting it.**
 
+**The usage limit (learned the hard way, 2026-12-13):** eleven sub-agents started together used up the owner's
+5-hour usage allowance in about twenty minutes; everything stopped from 14:20 to 18:40 UTC and all eleven ended with
+"You've hit your 5-hour limit". **Never run more than two or three sub-agents at once**, give writers the cheaper model
+where the work allows it, and keep the orchestrating session lean. A stopped agent keeps its context: continue it with
+SendMessage after the limit resets. The owner then asked for an alarm every two hours («منبة كل ساعتين ، اكمل»): the
+scheduled task "YouTop animations: two-hour alarm" wakes the session to continue and report; stop it (update_trigger,
+enabled false) when the 247 films are published and the APK is sent.
+
+State of the kit modules when the limit hit (all unfinished, none looked at yet): `cabgk`, `chdopk`, `clink`, `ecgk`,
+`mcsk`, `avk`, `mitralk` have a first part written; `aortak`, `perfk`, `cpbk`, `chdk` have nothing yet.
+
+Checked on all 485 published films with `regress.js` (old player against new): no issue in any film with either; with
+the new player no film's smallest letters became smaller, 115 films' became larger, 134 old drawings are framed closer
+(an old film's frame only ever closes in, and only when nothing it shows lies outside its author's frame).
+
 **Still to do, in order:**
 1. Finish the player: figure marks that move on a library picture (`trace`, `flow`, `area`) and a grid tool to read
    coordinates off a picture; ship `MorphSVGPlugin` with the app (`sync-app.sh`, `app.html`, `anim.py page`); decide

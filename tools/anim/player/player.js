@@ -474,15 +474,20 @@
     return box;
   }
   /** The frame for a drawing that paints the box `b`, given the frame `v` its author wrote: a margin round the
-      paint, never a sliver, never a detail blown up; null where the author's frame is as good. */
-  function frameFor(b, v) {
-    if (!b || b[2] > v[2] * 1.6 || b[3] > v[3] * 1.6) return null;      // paint far outside the frame: leave it as it is
+      paint, never a sliver, never a detail blown up; null where the author's frame stays. A film made to the
+      present standard ("std": 3) is framed freely, and checked as framed. An older film was checked in its
+      author's frame: that frame only ever closes in, and only when nothing the film shows lies outside it, so
+      no letter of an old film becomes smaller and nothing that hung over an edge hangs further. */
+  function frameFor(b, v, free) {
+    if (!b) return null;
+    if (free ? (b[2] > v[2] * 1.6 || b[3] > v[3] * 1.6) : (b[0] < v[0] - 2 || b[1] < v[1] - 2 || b[0] + b[2] > v[0] + v[2] + 2 || b[1] + b[3] > v[1] + v[3] + 2)) return null;
     const m = Math.max(16, 0.035 * Math.max(b[2], b[3]));
     let x = b[0] - m, y = b[1] - m, w = b[2] + 2 * m, h = b[3] + 2 * m;
     const widen = W => { x -= (W - w) / 2; w = W; }, heighten = H => { y -= (H - h) / 2; h = H; };
     if (w < 0.55 * v[2]) widen(0.55 * v[2]);
     if (h < 0.4 * v[3]) heighten(0.4 * v[3]);
     if (w / h > 2.1) heighten(w / 2.1);
+    if (!free) { const x1 = Math.min(x + w, v[0] + v[2]), y1 = Math.min(y + h, v[1] + v[3]); x = Math.max(x, v[0]); y = Math.max(y, v[1]); w = x1 - x; h = y1 - y; }
     const inside = x >= v[0] - 1 && y >= v[1] - 1 && x + w <= v[0] + v[2] + 1 && y + h <= v[1] + v[3] + 1;
     if (inside && w * h > 0.92 * v[2] * v[3]) return null;
     return [x, y, w, h].map(n => Math.round(n * 10) / 10);
@@ -515,7 +520,7 @@
         if (dry || spec.fit === false) return;
         const t0 = performance.now();
         let box = four(spec.view);
-        if (!box) { try { box = frameFor(everShown(spec, s), vb0); } catch (e) { box = null; } }
+        if (!box) { try { box = frameFor(everShown(spec, s), vb0, (B.std || 0) >= 3); } catch (e) { box = null; } }
         if (box) { vb = box; art.setAttribute("viewBox", vb.join(" ")); }
         FITS.push({ from: vb0, to: box, ms: Math.round(performance.now() - t0) });
       },

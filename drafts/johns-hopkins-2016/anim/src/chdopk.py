@@ -15,7 +15,7 @@ another order or timing. Flow paths (ids f-...) are invisible and always present
 """
 import math, re
 from atlas import (tube, cut, vol, cel, artery, gloss, ground, wall3, leaf, PAL, DEFS, RED, BLUE, MIX, STITCH, PATCH,
-                   LEAF, _id, ring, VENT_X)
+                   LEAF, BOX, _id, ring, VENT_X)
 
 SAT = {"red": "#D9584A", "blue": "#5B6EBA", "mix": "#8E5C80", "air": "#7FB6C9", "current": "#E6B94F"}     # colours for flow(): oxygenated, deoxygenated, mixed
 
@@ -110,10 +110,14 @@ def vt(d, w, kind="art", ident="", cap="butt", n=7, o=1):
     d: its centre line (one subpath of M, L, C, Q); w: a width or stops [(s, width), ...] with s from 0 to 1 along it.
     Classes inside: .dk .body .hi (dye them with fill, see dye()); shapes .v0 to .v5 (morph with vt_to(ident, d, w))."""
     li, ba, dk, ol, _ = PAL[kind]; c = _id(); i = f' id="{ident}"' if ident else ""; D = vt_d(d, w, cap, n)
-    return (f'<g{i}><path class="ol v0" d="{D[0]}" fill="{ol}"/><clipPath id="{c}"><path class="v1" d="{D[1]}"/></clipPath><g clip-path="url(#{c})">'
+    return (f'<g{i}><path class="ol v0" d="{D[0]}" fill="{ol}"/><mask id="{c}" {BOX}><path class="v1" d="{D[1]}" fill="#fff"/></mask><g mask="url(#{c})">'
             f'<path class="dk v1" d="{D[1]}" fill="{dk}"/><path class="body v2" d="{D[2]}" fill="{ba}"/>'
             f'<path class="hi v3" d="{D[3]}" fill="{li}" opacity=".5"/><path class="hi v4" d="{D[4]}" fill="{li}" opacity=".85"/>'
             f'<path class="sp v5" d="{D[5]}" fill="#fff" opacity=".5"/></g></g>')
+def over(svg, x, y, w, h):
+    """A second copy of a vessel, shown only inside a box, to lay it in front of what it crosses (leaves no seam)."""
+    m = _id()
+    return f'<mask id="{m}" {BOX}><rect x="{x}" y="{y}" width="{w}" height="{h}" fill="#fff"/></mask><g mask="url(#{m})">{svg}</g>'
 
 def _ext(P, wf, e=.6):
     """Stations with one more before the start and after the end, so that inner stripes run past the cut ends."""
