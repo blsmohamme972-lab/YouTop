@@ -1,0 +1,135 @@
+{
+ "id": "sesat-q0009",
+ "topic": "A dissection at the cannula",
+ "source": "SESAT 13 · Q9",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. During bypass grafting, the aortic cannula was hard to place. On bypass, the arterial line pressure stays above three hundred, and a purple haematoma grows around the cannula. What is the best next step?",
+   "text": "Haematoma and **high line pressure** at the cannula?"
+  },
+  {
+   "type": "answer",
+   "say": "The answer is {reveal}B. {state}A new arterial cannula in the right axillary artery.",
+   "options": [
+    "New cannula elsewhere in the ascending aorta",
+    "New cannula in the right axillary artery",
+    "Remove it, convert to off-pump",
+    "Larger cannula, same site"
+   ],
+   "correct": 1,
+   "statement": "**B.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Pumping into the wrong channel",
+   "say": "{c}The cannula sits in the distal ascending aorta. {d}A line pressure that stays high, and a spreading purple haematoma, mean the cannula has dissected the aorta. Pumping now drives blood into the false lumen and extends the tear. {a}So inflow moves to the right axillary artery. It feeds the true lumen, flowing forwards, and allows brain perfusion if the arch must be repaired.",
+   "svg": "<svg viewBox=\"60 0 1300 980\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><g id=\"br\"><g><path d=\"M420 190 L390 110 C360 70 280 60 160 70\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"40\"/><mask id=\"s3k1\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M420 190 L390 110 C360 70 280 60 160 70\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"34\"/></mask><g mask=\"url(#s3k1)\"><path class=\"dk\" d=\"M420 190 L390 110 C360 70 280 60 160 70\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"34\"/><path class=\"body\" d=\"M420 190 L390 110 C360 70 280 60 160 70\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"27.2\" transform=\"translate(-2.4 -2.7)\"/><path class=\"hi\" d=\"M420 190 L390 110 C360 70 280 60 160 70\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"10.2\" transform=\"translate(-5.1 -5.8)\" opacity=\".85\"/></g></g><g><path d=\"M510 150 L510 40\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"36\"/><mask id=\"s3k2\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M510 150 L510 40\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"30\"/></mask><g mask=\"url(#s3k2)\"><path class=\"dk\" d=\"M510 150 L510 40\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"30\"/><path class=\"body\" d=\"M510 150 L510 40\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"24.0\" transform=\"translate(-2.1 -2.4)\"/><path class=\"hi\" d=\"M510 150 L510 40\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"9.0\" transform=\"translate(-4.5 -5.1)\" opacity=\".85\"/></g></g><g><path d=\"M600 168 L640 100 C680 60 760 50 860 60\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"38\"/><mask id=\"s3k3\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M600 168 L640 100 C680 60 760 50 860 60\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"32\"/></mask><g mask=\"url(#s3k3)\"><path class=\"dk\" d=\"M600 168 L640 100 C680 60 760 50 860 60\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"32\"/><path class=\"body\" d=\"M600 168 L640 100 C680 60 760 50 860 60\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"25.6\" transform=\"translate(-2.2 -2.6)\"/><path class=\"hi\" d=\"M600 168 L640 100 C680 60 760 50 860 60\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"9.6\" transform=\"translate(-4.8 -5.4)\" opacity=\".85\"/></g></g><g><path d=\"M690 860 L800 860\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"32\"/><mask id=\"s3k4\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M690 860 L800 860\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"26\"/></mask><g mask=\"url(#s3k4)\"><path class=\"dk\" d=\"M690 860 L800 860\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"26\"/><path class=\"body\" d=\"M690 860 L800 860\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"20.8\" transform=\"translate(-1.8 -2.1)\"/><path class=\"hi\" d=\"M690 860 L800 860\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"7.8\" transform=\"translate(-3.9 -4.4)\" opacity=\".85\"/></g></g></g><g id=\"ao\"><path d=\"M360 640 L360 300 C360 110 680 110 680 300 L680 950\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"90\"/><mask id=\"s3k5\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M360 640 L360 300 C360 110 680 110 680 300 L680 950\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"84\"/></mask><g mask=\"url(#s3k5)\"><path class=\"dk\" d=\"M360 640 L360 300 C360 110 680 110 680 300 L680 950\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"84\"/><path class=\"body\" d=\"M360 640 L360 300 C360 110 680 110 680 300 L680 950\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"67.2\" transform=\"translate(-5.9 -6.7)\"/><path class=\"hi\" d=\"M360 640 L360 300 C360 110 680 110 680 300 L680 950\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"25.2\" transform=\"translate(-12.6 -14.3)\" opacity=\".85\"/></g></g>\n  <g id=\"can\"><g><path d=\"M150 360 C240 340 300 320 352 300\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#9A7420\" stroke-width=\"20\"/><mask id=\"s3k6\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M150 360 C240 340 300 320 352 300\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"14\"/></mask><g mask=\"url(#s3k6)\"><path class=\"dk\" d=\"M150 360 C240 340 300 320 352 300\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#C3952E\" stroke-width=\"14\"/><path class=\"body\" d=\"M150 360 C240 340 300 320 352 300\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#E6B94F\" stroke-width=\"11.2\" transform=\"translate(-1.0 -1.1)\"/><path class=\"hi\" d=\"M150 360 C240 340 300 320 352 300\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#F6DC93\" stroke-width=\"4.2\" transform=\"translate(-2.1 -2.4)\" opacity=\".85\"/></g></g></g>\n  <ellipse id=\"hem\" cx=\"370\" cy=\"300\" rx=\"70\" ry=\"54\" fill=\"#6E3C7A\" fill-opacity=\".75\"/>\n  <path id=\"flap\" d=\"M374 620 L374 320 C380 150 660 150 666 320 L666 700\" fill=\"none\" stroke=\"#FBF9F4\" stroke-width=\"6\" stroke-dasharray=\"14 8\"/>\n  <g id=\"p300\"><rect x=\"80\" y=\"440\" width=\"330\" height=\"46\" rx=\"23\" fill=\"#C0392B\"/><text x=\"245.0\" y=\"472\" text-anchor=\"middle\" style=\"fill:#FBF9F4;font-size:26px;font-weight:600\">line pressure > 300</text></g>\n  <g id=\"axc\"><g><path d=\"M60 150 C100 110 130 84 160 72\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#9A7420\" stroke-width=\"20\"/><mask id=\"s3k7\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M60 150 C100 110 130 84 160 72\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"14\"/></mask><g mask=\"url(#s3k7)\"><path class=\"dk\" d=\"M60 150 C100 110 130 84 160 72\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#C3952E\" stroke-width=\"14\"/><path class=\"body\" d=\"M60 150 C100 110 130 84 160 72\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#E6B94F\" stroke-width=\"11.2\" transform=\"translate(-1.0 -1.1)\"/><path class=\"hi\" d=\"M60 150 C100 110 130 84 160 72\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#F6DC93\" stroke-width=\"4.2\" transform=\"translate(-2.1 -2.4)\" opacity=\".85\"/></g></g></g>\n  <path id=\"tf\" d=\"M160 70 C280 60 360 70 390 110 L420 190 C520 130 660 160 680 320 L680 940\" fill=\"none\" stroke=\"none\"/>\n  <g id=\"l-d\"><path class=\"lead\" d=\"M850 328 L420 300\"/><circle class=\"dot\" cx=\"420\" cy=\"300\" r=\"6\"/><text class=\"bad\" x=\"860\" y=\"340\" text-anchor=\"start\">a purple haematoma and</text><text class=\"bad\" x=\"860\" y=\"376\" text-anchor=\"start\">high line pressure:</text><text class=\"bad\" x=\"860\" y=\"412\" text-anchor=\"start\">an aortic dissection</text></g>\n  <g id=\"l-a\"><path class=\"lead\" d=\"M850 148 L200 70\"/><circle class=\"dot\" cx=\"200\" cy=\"70\" r=\"6\"/><text class=\"good\" x=\"860\" y=\"160\" text-anchor=\"start\">right axillary artery:</text><text class=\"good\" x=\"860\" y=\"196\" text-anchor=\"start\">flow into the true lumen</text></g>\n</svg>\n",
+   "hidden": [
+    "#can",
+    "#hem",
+    "#flap",
+    "#p300",
+    "#axc",
+    "#l-d",
+    "#l-a"
+   ],
+   "steps": [
+    {
+     "cue": "c",
+     "do": "show",
+     "target": "#can",
+     "dur": 0.6
+    },
+    {
+     "cue": "d",
+     "do": "show",
+     "target": "#hem",
+     "pop": true
+    },
+    {
+     "do": "show",
+     "target": "#p300",
+     "at": 0.4,
+     "pop": true
+    },
+    {
+     "do": "draw",
+     "target": "#flap",
+     "at": 0.8,
+     "dur": 1.6,
+     "note": "An iatrogenic dissection."
+    },
+    {
+     "do": "show",
+     "target": "#l-d",
+     "at": 0.8
+    },
+    {
+     "cue": "a",
+     "do": "hide",
+     "target": "#can",
+     "dur": 0.4
+    },
+    {
+     "do": "show",
+     "target": "#axc",
+     "at": 0.4,
+     "dur": 0.6
+    },
+    {
+     "do": "flow",
+     "path": "#tf",
+     "at": 0.8,
+     "count": 4,
+     "dur": 2.4,
+     "color": "#C0392B",
+     "r": 10
+    },
+    {
+     "do": "show",
+     "target": "#l-a",
+     "at": 0.8,
+     "note": "Right axillary inflow."
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{a}Another site in the ascending aorta, {d}or a larger cannula at the same site, keeps pumping into dissected aorta. {c}And going off-pump does not treat the dissection, which needs repair.",
+   "items": [
+    {
+     "cue": "a",
+     "option": "Another ascending site",
+     "why": "Still **dissected aorta.**"
+    },
+    {
+     "cue": "d",
+     "option": "Larger cannula, same site",
+     "why": "**Worse.**"
+    },
+    {
+     "cue": "c",
+     "option": "Convert to off-pump",
+     "why": "Dissection **untreated.**"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Cannula dissection: move inflow to the right axillary artery. {answer}B.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Cannula dissection: **right axillary**"
+    }
+   ],
+   "answer": "B"
+  }
+ ],
+ "look": "plate"
+}
