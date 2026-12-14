@@ -1,0 +1,248 @@
+{
+ "id": "sesat-q0054",
+ "std": 3,
+ "topic": "A low ACT after a full dose of heparin",
+ "source": "SESAT 13 · Q54",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. During coronary surgery, four hundred and fifty units per kilo of heparin are given. Before cannulation the ACT is only three hundred seconds. The best next step?",
+   "text": "CABG; **450 IU/kg of unfractionated heparin** given after sternotomy. Before cannulation the **ACT is 300 seconds.**",
+   "ask": "The best next step?"
+  },
+  {
+   "type": "answer",
+   "say": "The answer is {reveal}D. {state}Recheck the ACT.",
+   "options": [
+    "Give additional 150 IU/kg of unfractionated heparin",
+    "Give fresh frozen plasma and recheck ACT",
+    "Proceed with CABG",
+    "Recheck ACT"
+   ],
+   "correct": 3,
+   "statement": "**Recheck the ACT** first."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "An ACT that does not fit",
+   "say": "{h}A full dose of heparin {e}should take the ACT above four hundred and eighty seconds. {m}Three hundred does not fit: first make sure the value is real.",
+   "svg": "<svg viewBox=\"0 0 1000 720\" xmlns=\"http://www.w3.org/2000/svg\">\n<rect x=\"330\" y=\"124\" width=\"230\" height=\"52\" rx=\"8\" fill=\"#F4F1EA\" stroke=\"#25282D\" stroke-width=\"4\"/><rect id=\"plg\" x=\"360\" y=\"130\" width=\"192\" height=\"40\" fill=\"#7FBF9A\"/><path d=\"M560 150 L640 150\" stroke=\"#4E545B\" stroke-width=\"5\" stroke-linecap=\"round\"/><g id=\"rod\"><rect x=\"348\" y=\"128\" width=\"12\" height=\"44\" rx=\"3\" fill=\"#25282D\"/><path d=\"M348 150 L133 150 M133 122 L133 178\" stroke=\"#25282D\" stroke-width=\"7\" stroke-linecap=\"round\" fill=\"none\"/></g><text class=\"big\" x=\"500\" y=\"70\" text-anchor=\"middle\">heparin 450 IU/kg</text><text x=\"500\" y=\"330\" text-anchor=\"middle\">activated clotting time, seconds</text><g id=\"sc\"><rect x=\"140\" y=\"505\" width=\"432\" height=\"30\" fill=\"#D63C20\"/><text x=\"356\" y=\"581\" text-anchor=\"middle\">too low for bypass</text><rect x=\"572\" y=\"505\" width=\"288\" height=\"30\" fill=\"#2E7D66\"/><text x=\"716\" y=\"581\" text-anchor=\"middle\">480 or more</text><path d=\"M410 495 L410 545\" stroke=\"#4E545B\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"410\" y=\"481\" text-anchor=\"middle\">300</text><path d=\"M572 495 L572 545\" stroke=\"#4E545B\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"572\" y=\"481\" text-anchor=\"middle\">480</text></g><g id=\"sc-m\" transform=\"translate(108 0)\"><circle cx=\"140\" cy=\"520\" r=\"24\" fill=\"#FBF9F4\" stroke=\"#25282D\" stroke-width=\"8\"/></g><circle id=\"exp\" cx=\"716\" cy=\"520\" r=\"24\" fill=\"none\" stroke=\"#FBF9F4\" stroke-width=\"6\" stroke-dasharray=\"8 6\" opacity=\"0\"/><text id=\"t-exp\" x=\"716\" y=\"440\" text-anchor=\"middle\">expected</text><text id=\"t-ms\" x=\"410\" y=\"420\" text-anchor=\"middle\">measured</text>\n</svg>\n",
+   "hidden": [],
+   "steps": [
+    {
+     "cue": "h",
+     "do": "to",
+     "target": "#plg",
+     "dur": 1.4,
+     "to": {
+      "attr": {
+       "x": 540,
+       "width": 12
+      }
+     }
+    },
+    {
+     "cue": "h",
+     "do": "to",
+     "target": "#rod",
+     "dur": 1.4,
+     "note": "A full dose of heparin.",
+     "to": {
+      "x": 180
+     }
+    },
+    {
+     "cue": "e",
+     "do": "to",
+     "target": "#exp",
+     "dur": 0.5,
+     "to": {
+      "opacity": 1
+     }
+    },
+    {
+     "cue": "e",
+     "do": "show",
+     "target": "#t-exp",
+     "note": "Expected: above 480 seconds."
+    },
+    {
+     "cue": "m",
+     "do": "to",
+     "target": "#sc-m",
+     "dur": 1.6,
+     "to": {
+      "x": 270.0
+     }
+    },
+    {
+     "cue": "m",
+     "do": "show",
+     "target": "#t-ms",
+     "at": 1.2
+    },
+    {
+     "cue": "m",
+     "do": "note",
+     "note": "300 does not fit: is the value real?"
+    }
+   ]
+  },
+  {
+   "type": "draw",
+   "title": "Recheck, then heparin, then antithrombin",
+   "say": "{a}First, repeat the ACT on a fresh sample. {b}If it is truly low, give more heparin. {c}If it still does not rise, suspect heparin resistance: heparin works only through antithrombin, {d}so give antithrombin or plasma.",
+   "svg": "<svg viewBox=\"0 0 1000 780\" xmlns=\"http://www.w3.org/2000/svg\">\n<g id=\"r1\"><circle cx=\"110\" cy=\"110\" r=\"34\" fill=\"#25282D\"/><text x=\"110\" y=\"125\" text-anchor=\"middle\" class=\"big\" style=\"fill:#FBF9F4\">1</text><text class=\"big\" x=\"170\" y=\"125\" text-anchor=\"start\">Recheck the ACT</text></g><g id=\"r2\"><circle cx=\"110\" cy=\"240\" r=\"34\" fill=\"#25282D\"/><text x=\"110\" y=\"255\" text-anchor=\"middle\" class=\"big\" style=\"fill:#FBF9F4\">2</text><text class=\"big\" x=\"170\" y=\"255\" text-anchor=\"start\">Still low: more heparin</text></g><g id=\"r3\"><circle cx=\"110\" cy=\"370\" r=\"34\" fill=\"#25282D\"/><text x=\"110\" y=\"385\" text-anchor=\"middle\" class=\"big\" style=\"fill:#FBF9F4\">3</text><text class=\"big\" x=\"170\" y=\"385\" text-anchor=\"start\">Still low: antithrombin</text></g><g id=\"at\"><ellipse cx=\"470\" cy=\"620\" rx=\"52\" ry=\"38\" fill=\"#7F92D6\" stroke=\"#3F4D94\" stroke-width=\"4\"/><text x=\"470\" y=\"720\" text-anchor=\"middle\">antithrombin</text></g><g id=\"hep\"><path d=\"M150 620 q14 -24 28 0 t28 0 t28 0 t28 0\" fill=\"none\" stroke=\"#2E7D66\" stroke-width=\"11\" stroke-linecap=\"round\"/><text x=\"206\" y=\"570\" text-anchor=\"middle\">heparin</text></g><g id=\"thr\"><circle cx=\"800\" cy=\"620\" r=\"46\" fill=\"#D9584A\" stroke=\"#8C2B21\" stroke-width=\"4\"/><path d=\"M800 620 L750 594 L750 646 Z\" fill=\"#F3F0EA\"/><text x=\"800\" y=\"720\" text-anchor=\"middle\">thrombin</text></g><path id=\"thr-x\" d=\"M768 588 L832 652 M832 588 L768 652\" stroke=\"#25282D\" stroke-width=\"10\" stroke-linecap=\"round\"/>\n</svg>\n",
+   "hidden": [],
+   "steps": [
+    {
+     "cue": "a",
+     "do": "show",
+     "target": "#r1",
+     "note": "First: repeat it on a fresh sample."
+    },
+    {
+     "cue": "b",
+     "do": "show",
+     "target": "#r2",
+     "note": "Truly low: give more heparin."
+    },
+    {
+     "cue": "c",
+     "do": "show",
+     "target": "#r3"
+    },
+    {
+     "cue": "c",
+     "do": "show",
+     "target": "#hep",
+     "at": 0.3
+    },
+    {
+     "cue": "c",
+     "do": "show",
+     "target": "#thr",
+     "at": 0.3
+    },
+    {
+     "cue": "c",
+     "do": "to",
+     "target": "#hep",
+     "dur": 1.4,
+     "at": 1.2,
+     "to": {
+      "x": 480
+     }
+    },
+    {
+     "cue": "c",
+     "do": "to",
+     "target": "#hep",
+     "dur": 1.0,
+     "at": 3.0,
+     "note": "Heparin alone cannot block thrombin.",
+     "to": {
+      "x": 0
+     }
+    },
+    {
+     "cue": "d",
+     "do": "show",
+     "target": "#at"
+    },
+    {
+     "cue": "d",
+     "do": "to",
+     "target": "#hep",
+     "dur": 0.9,
+     "at": 0.5,
+     "to": {
+      "x": 264
+     }
+    },
+    {
+     "cue": "d",
+     "do": "to",
+     "target": "#hep",
+     "dur": 1.2,
+     "at": 1.6,
+     "to": {
+      "x": 494
+     }
+    },
+    {
+     "cue": "d",
+     "do": "to",
+     "target": "#at",
+     "dur": 1.2,
+     "at": 1.6,
+     "to": {
+      "x": 230
+     }
+    },
+    {
+     "cue": "d",
+     "do": "to",
+     "target": "#thr circle",
+     "dur": 0.5,
+     "at": 2.8,
+     "to": {
+      "fill": "#BBB5A9"
+     }
+    },
+    {
+     "cue": "d",
+     "do": "show",
+     "target": "#thr-x",
+     "at": 2.8
+    },
+    {
+     "cue": "d",
+     "do": "note",
+     "note": "With antithrombin, thrombin is blocked."
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{a}More heparin before confirming the value risks overdose. {b}Plasma is for proven heparin resistance. {c}Going on bypass with an ACT of three hundred risks clot in the circuit.",
+   "items": [
+    {
+     "cue": "a",
+     "option": 0,
+     "why": "Confirm the value **first.**"
+    },
+    {
+     "cue": "b",
+     "option": 1,
+     "why": "Only for proven **heparin resistance.**"
+    },
+    {
+     "cue": "c",
+     "option": 2,
+     "why": "**Clot** in the circuit."
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}An ACT that does not fit the dose: check it again. {b}Then heparin, then antithrombin. {answer}Recheck the ACT.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "An ACT that does not fit: **repeat it**"
+    },
+    {
+     "cue": "b",
+     "text": "Then **more heparin,** then **antithrombin**"
+    }
+   ],
+   "answer": "**Recheck the ACT**"
+  }
+ ],
+ "look": "plate"
+}

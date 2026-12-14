@@ -10,7 +10,7 @@ Updated 2026-12-13, daytime (Animations, "ten times better and faster": IN PROGR
 بالمال دون تقليل الجودة ، ابدا دون توقف»: make the animations, **alone** (no helper agents, no workflows: the economy rule
 is back), save money without lowering quality, and do not stop. So: one agent, films in batches of six (see `KIT.md`,
 "Writing a film to standard 3"), few and large steps. The two-hour alarm is on again and its text says "alone".
-**Progress: 82 of the 247 films are written to the new standard and pass the preview (SESAT 13: 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 57, 70, 72, 73, 75, 76, 81, 82, 89, 91, 99, 100, 102, 103, 105, 107, 119, 124; SESATS 12: 4, 5, 22, 23, 25, 26, 28, 32, 35, 37, 38, 39, 41, 43, 44, 46, 47, 49, 50, 51, 52, 53, 54, 55, 56, 72, 94, 100); none is published yet; no APK yet.**
+**Progress: 91 of the 247 films are written to the new standard and pass the preview (SESAT 13: 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 70, 72, 73, 75, 76, 81, 82, 89, 91, 99, 100, 102, 103, 105, 107, 119, 124 [63 films]; SESATS 12: 4, 5, 22, 23, 25, 26, 28, 32, 35, 37, 38, 39, 41, 43, 44, 46, 47, 49, 50, 51, 52, 53, 54, 55, 56, 72, 94, 100 [28 films]); none is published yet; no APK yet.**
 Next: the other coronary lessons, then mitral, aortic valve, aorta, bypass,
 congenital, the rest; the APK (2.9.3) before the first films are published, because the old app does not know the new
 steps (camera, beat, spotlight, note).

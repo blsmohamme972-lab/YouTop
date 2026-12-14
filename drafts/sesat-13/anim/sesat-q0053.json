@@ -1,0 +1,311 @@
+{
+ "id": "sesat-q0053",
+ "std": 3,
+ "topic": "Marfan syndrome, pregnant, with a growing root",
+ "source": "SESAT 13 · Q53",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. A woman with Marfan syndrome is thirty-two weeks pregnant. Her aortic root has grown from thirty-eight to forty-two millimetres. The best recommendation?",
+   "text": "27 years old, **Marfan syndrome,** **32 weeks pregnant.** Aortic root **38 mm** before pregnancy, now **42 mm** on CT angiography.",
+   "ask": "The best recommendation for management?"
+  },
+  {
+   "type": "answer",
+   "say": "The answer is {reveal}A. {state}Elective caesarean section at term, followed by aortic root replacement.",
+   "options": [
+    "Elective cesarean section at term followed by aortic root replacement",
+    "Immediate cesarean section and aortic root replacement",
+    "Immediate termination of pregnancy",
+    "Vaginal delivery at term followed by aortic root replacement"
+   ],
+   "correct": 0,
+   "statement": "**Elective caesarean at term,** then aortic root replacement."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "A root that grows in pregnancy",
+   "say": "{n}In Marfan syndrome the wall of the root is weak. {g}Pregnancy softens it further and adds volume: her root has grown from thirty-eight to forty-two millimetres. {r}Above forty, or growing, the risk of dissection climbs.",
+   "svg": "<svg viewBox=\"60 60 780 1130\" xmlns=\"http://www.w3.org/2000/svg\">\n<g id=\"rk-s\"><path class=\"muscle\" d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\"/><path d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" fill=\"url(#hatch)\" stroke=\"none\" opacity=\".55\"/><defs><linearGradient id=\"s3k2\" x1=\".05\" y1=\"0\" x2=\".8\" y2=\".9\"><stop offset=\"0\" stop-color=\"#fff\" stop-opacity=\".34\"/><stop offset=\".5\" stop-color=\"#fff\" stop-opacity=\"0\"/></linearGradient></defs><path d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" fill=\"url(#s3k2)\" stroke=\"none\"/><mask id=\"s3k1\"><path d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" fill=\"#fff\"/><path d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" fill=\"#000\" transform=\"translate(-9 -11)\"/></mask><path class=\"shade\" d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" mask=\"url(#s3k1)\"/></g><path id=\"rk-o\" d=\"M376 634 L524 634 L548 890 L378 890 Z\" fill=\"#F7DAD3\"/><g id=\"rk-m\"><path d=\"M528 640 C534 720 542 800 550 880\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"16\" stroke-linecap=\"round\"/><path d=\"M528 640 C534 720 542 800 550 880\" fill=\"none\" stroke=\"#F1E6CB\" stroke-width=\"10\" stroke-linecap=\"round\"/></g><g id=\"rk-lc\"><path d=\"M572 510 C628 500 668 530 698 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"20\"/><path class=\"body\" d=\"M572 510 C628 500 668 530 698 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"16\"/><path d=\"M572 510 C628 500 668 530 698 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"4.8\" transform=\"translate(-2.2 -2.6)\"/></g><g id=\"rk-rc\"><path d=\"M328 510 C272 500 232 530 202 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"20\"/><path class=\"body\" d=\"M328 510 C272 500 232 530 202 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"16\"/><path d=\"M328 510 C272 500 232 530 202 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"4.8\" transform=\"translate(-2.2 -2.6)\"/></g><g id=\"rk\"><path d=\"M372 640 C342 610 322 570 322 520 C322 470 360 440 366 410 L366 120 L534 120 L534 410 C540 440 578 470 578 520 C578 570 558 610 528 640 Z\" fill=\"#F7DAD3\" stroke=\"#8C2B21\" stroke-width=\"26\" stroke-linejoin=\"round\"/><path d=\"M372 640 C342 610 322 570 322 520 C322 470 360 440 366 410 L366 120 L534 120 L534 410 C540 440 578 470 578 520 C578 570 558 610 528 640 Z\" fill=\"#F7DAD3\" stroke=\"#D9584A\" stroke-width=\"19\" stroke-linejoin=\"round\"/><path d=\"M372 640 C342 610 322 570 322 520 C322 470 360 440 366 410 L366 120 L534 120 L534 410 C540 440 578 470 578 520 C578 570 558 610 528 640 Z\" fill=\"#F7DAD3\" stroke=\"#F08A7B\" stroke-width=\"5.3\" stroke-linejoin=\"round\" transform=\"translate(-3.0 -1.9)\"/></g><rect class=\"cap\" x=\"240\" y=\"96\" width=\"420\" height=\"26\" fill=\"#F3F0EA\"/><path id=\"rk-gap\" d=\"M386 641 L514 641\" stroke=\"#F7DAD3\" stroke-width=\"30\"/><path id=\"rk-jet\" d=\"M444.9 595.7 C442.5 598.9 442.1 608.5 440.5 615.0 C438.9 621.5 437.2 628.2 435.5 634.9 C433.9 641.7 432.2 648.6 430.6 655.6 C429.1 662.6 427.5 669.7 426.2 676.9 C424.9 684.1 423.6 691.5 422.7 698.9 C421.7 706.4 420.9 713.9 420.5 721.6 C420.0 729.2 419.8 737.0 420.1 744.8 C420.3 752.6 420.9 760.5 422.0 768.5 C423.0 776.4 424.5 784.5 426.5 792.6 C428.5 800.6 430.9 808.8 433.9 816.9 C436.9 825.1 440.1 833.3 444.4 841.5 C448.8 849.7 455.6 866.4 460.0 866.0 C464.4 865.6 467.8 847.8 470.5 839.1 C473.3 830.3 475.0 821.8 476.7 813.4 C478.3 805.0 479.4 796.8 480.3 788.7 C481.1 780.6 481.5 772.7 481.6 764.8 C481.7 757.0 481.4 749.4 480.9 741.8 C480.4 734.2 479.5 726.8 478.5 719.4 C477.5 712.1 476.3 704.8 475.0 697.7 C473.7 690.5 472.2 683.4 470.7 676.4 C469.2 669.4 467.6 662.5 466.1 655.7 C464.6 648.9 463.1 642.1 461.7 635.4 C460.3 628.7 458.9 622.1 457.8 615.6 C456.7 609.1 457.2 599.6 455.1 596.3 C452.9 593.0 447.3 592.6 444.9 595.7 Z\" fill=\"#D9584A\" opacity=\"0\"/><g id=\"rk-L\"><path d=\"M372 640 C380 564 420 540 446 580\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"15\" stroke-linecap=\"round\"/><path d=\"M372 640 C380 564 420 540 446 580\" fill=\"none\" stroke=\"#F1E6CB\" stroke-width=\"9\" stroke-linecap=\"round\"/></g><g id=\"rk-R\"><path d=\"M528 640 C520 564 480 540 454 580\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"15\" stroke-linecap=\"round\"/><path d=\"M528 640 C520 564 480 540 454 580\" fill=\"none\" stroke=\"#F1E6CB\" stroke-width=\"9\" stroke-linecap=\"round\"/></g><g id=\"sc\"><rect x=\"130\" y=\"1055\" width=\"320\" height=\"30\" fill=\"#2E7D66\"/><text x=\"290\" y=\"1131\" text-anchor=\"middle\">under 40 mm</text><rect x=\"450\" y=\"1055\" width=\"320\" height=\"30\" fill=\"#D63C20\"/><text x=\"610\" y=\"1131\" text-anchor=\"middle\">over 40 mm: more risk</text><path d=\"M386 1045 L386 1095\" stroke=\"#4E545B\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"386\" y=\"1031\" text-anchor=\"middle\">38</text><path d=\"M514 1045 L514 1095\" stroke=\"#4E545B\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"514\" y=\"1031\" text-anchor=\"middle\">42</text></g><g id=\"sc-m\" transform=\"translate(256 0)\"><circle cx=\"130\" cy=\"1070\" r=\"24\" fill=\"#FBF9F4\" stroke=\"#25282D\" stroke-width=\"8\"/></g>\n</svg>\n",
+   "hidden": [],
+   "steps": [
+    {
+     "do": "to",
+     "target": "#rk-L path",
+     "dur": 0.42,
+     "until": "g",
+     "loop": true,
+     "to": {
+      "attr": {
+       "d": "M372 640 C366 590 374 540 392 490"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#rk-R path",
+     "dur": 0.42,
+     "until": "g",
+     "loop": true,
+     "to": {
+      "attr": {
+       "d": "M528 640 C534 590 526 540 508 490"
+      }
+     }
+    },
+    {
+     "cue": "n",
+     "do": "note",
+     "note": "In Marfan syndrome the root's wall is weak."
+    },
+    {
+     "cue": "g",
+     "do": "to",
+     "target": "#rk path",
+     "dur": 2.6,
+     "to": {
+      "attr": {
+       "d": "M370 640 C340 610 260 570 260 520 C260 470 352 440 358 410 L358 120 L542 120 L542 410 C548 440 640 470 640 520 C640 570 560 610 530 640 Z"
+      }
+     }
+    },
+    {
+     "cue": "g",
+     "do": "to",
+     "target": "#rk-s path",
+     "dur": 2.6,
+     "to": {
+      "attr": {
+       "d": "M220 890 L220 700 C220 660 310 644 370 636 L376 890 Z"
+      }
+     }
+    },
+    {
+     "cue": "g",
+     "do": "to",
+     "target": "#rk-o",
+     "dur": 2.6,
+     "to": {
+      "attr": {
+       "d": "M374 634 L526 634 L550 890 L376 890 Z"
+      }
+     }
+    },
+    {
+     "cue": "g",
+     "do": "to",
+     "target": "#rk-m path",
+     "dur": 2.6,
+     "to": {
+      "attr": {
+       "d": "M530 640 C536 720 544 800 552 880"
+      }
+     }
+    },
+    {
+     "cue": "g",
+     "do": "to",
+     "target": "#rk-gap",
+     "dur": 2.6,
+     "to": {
+      "attr": {
+       "d": "M384 641 L516 641"
+      }
+     }
+    },
+    {
+     "cue": "g",
+     "do": "to",
+     "target": "#rk-lc path",
+     "dur": 2.6,
+     "to": {
+      "attr": {
+       "d": "M634 510 C690 500 730 530 760 580"
+      }
+     }
+    },
+    {
+     "cue": "g",
+     "do": "to",
+     "target": "#rk-rc path",
+     "dur": 2.6,
+     "to": {
+      "attr": {
+       "d": "M266 510 C210 500 170 530 140 580"
+      }
+     }
+    },
+    {
+     "cue": "g",
+     "do": "to",
+     "target": "#rk-L path",
+     "dur": 2.6,
+     "to": {
+      "attr": {
+       "d": "M370 640 C378 564 420 540 446 580"
+      }
+     }
+    },
+    {
+     "cue": "g",
+     "do": "to",
+     "target": "#rk-R path",
+     "dur": 2.6,
+     "to": {
+      "attr": {
+       "d": "M530 640 C522 564 480 540 454 580"
+      }
+     }
+    },
+    {
+     "cue": "g",
+     "do": "to",
+     "target": "#sc-m",
+     "dur": 2.6,
+     "note": "38 to 42 mm: the root has grown.",
+     "to": {
+      "x": 384.0
+     }
+    },
+    {
+     "cue": "r",
+     "do": "to",
+     "target": "#rk-L path",
+     "dur": 0.42,
+     "loop": true,
+     "to": {
+      "attr": {
+       "d": "M370 640 C364 590 372 540 390 490"
+      }
+     }
+    },
+    {
+     "cue": "r",
+     "do": "to",
+     "target": "#rk-R path",
+     "dur": 0.42,
+     "loop": true,
+     "to": {
+      "attr": {
+       "d": "M530 640 C536 590 528 540 510 490"
+      }
+     }
+    },
+    {
+     "cue": "r",
+     "do": "pulse",
+     "target": "#rk",
+     "times": 2,
+     "note": "Over 40 mm, or growing: dissection risk."
+    }
+   ]
+  },
+  {
+   "type": "draw",
+   "title": "Reach term, avoid labour, then replace the root",
+   "say": "{b}Until term she stays on a beta-blocker, with echo surveillance. {c}A planned caesarean spares the aorta the pressure surges of labour, and lets the baby mature. {a}After delivery the root is replaced.",
+   "svg": "<svg viewBox=\"0 0 1000 860\" xmlns=\"http://www.w3.org/2000/svg\">\n<g id=\"tl\"><path d=\"M120 230 L880 230\" stroke=\"#4E545B\" stroke-width=\"8\" stroke-linecap=\"round\" fill=\"none\"/><g id=\"tl-t0\"><path d=\"M120 212 L120 248\" stroke=\"#4E545B\" stroke-width=\"6\" stroke-linecap=\"round\"/><text x=\"120\" y=\"194\" text-anchor=\"middle\">32 weeks</text><text x=\"120\" y=\"292\" text-anchor=\"middle\">now</text></g><g id=\"tl-t1\"><path d=\"M591 212 L591 248\" stroke=\"#4E545B\" stroke-width=\"6\" stroke-linecap=\"round\"/><text x=\"591\" y=\"194\" text-anchor=\"middle\">term</text><text x=\"591\" y=\"292\" text-anchor=\"middle\">caesarean</text></g><g id=\"tl-t2\"><path d=\"M880 212 L880 248\" stroke=\"#4E545B\" stroke-width=\"6\" stroke-linecap=\"round\"/><text x=\"880\" y=\"194\" text-anchor=\"middle\">after</text><text x=\"880\" y=\"292\" text-anchor=\"middle\">new root</text></g></g><g id=\"tl-m\"><circle cx=\"120\" cy=\"230\" r=\"20\" fill=\"#FBF9F4\" stroke=\"#D63C20\" stroke-width=\"8\"/></g><path id=\"sb\" d=\"M120 430 L591.2 430\" stroke=\"#5563B8\" stroke-width=\"30\" stroke-linecap=\"round\" fill=\"none\"/><text id=\"sb-x\" x=\"107\" y=\"401\" text-anchor=\"start\">beta-blocker, echo watch</text><text id=\"t-lb\" x=\"300\" y=\"600\" text-anchor=\"middle\">labour: pressure surges</text><path id=\"lb\" d=\"M130 770 C150 770 160 660 185 660 C210 660 220 770 245 770 C265 770 275 660 300 660 C325 660 335 770 360 770 C380 770 390 660 415 660 C440 660 450 770 475 770\" fill=\"none\" stroke=\"#D63C20\" stroke-width=\"7\" stroke-linecap=\"round\"/><text id=\"t-cs\" x=\"720\" y=\"600\" text-anchor=\"middle\">caesarean: steady</text><path id=\"cs\" d=\"M560 750 L880 750\" fill=\"none\" stroke=\"#2E7D66\" stroke-width=\"7\" stroke-linecap=\"round\"/>\n</svg>\n",
+   "hidden": [],
+   "steps": [
+    {
+     "cue": "b",
+     "do": "to",
+     "target": "#tl-m",
+     "dur": 4.0,
+     "ease": "none",
+     "to": {
+      "x": 471.2
+     }
+    },
+    {
+     "cue": "b",
+     "do": "show",
+     "target": "#sb-x"
+    },
+    {
+     "cue": "b",
+     "do": "draw",
+     "target": "#sb",
+     "dur": 2.0,
+     "note": "Until term: beta-blocker and echo watch."
+    },
+    {
+     "cue": "c",
+     "do": "show",
+     "target": "#t-lb"
+    },
+    {
+     "cue": "c",
+     "do": "draw",
+     "target": "#lb",
+     "dur": 1.6
+    },
+    {
+     "cue": "c",
+     "do": "show",
+     "target": "#t-cs",
+     "at": 1.2
+    },
+    {
+     "cue": "c",
+     "do": "draw",
+     "target": "#cs",
+     "dur": 1.0,
+     "at": 1.2,
+     "note": "Caesarean spares the aorta labour's surges."
+    },
+    {
+     "cue": "a",
+     "do": "to",
+     "target": "#tl-m",
+     "dur": 1.2,
+     "note": "After delivery: replace the root.",
+     "to": {
+      "x": 760
+     }
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{b}Delivery now means prematurity without a pressing maternal need. {c}Ending the pregnancy is not indicated. {d}Labour would stress a growing root.",
+   "items": [
+    {
+     "cue": "b",
+     "option": 1,
+     "why": "**Prematurity** without need."
+    },
+    {
+     "cue": "c",
+     "option": 2,
+     "why": "**Not indicated.**"
+    },
+    {
+     "cue": "d",
+     "option": 3,
+     "why": "Labour **stresses** a growing root."
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}A growing Marfan root is at risk in pregnancy. {b}Avoid labour; reach term. {answer}Elective caesarean at term, then root replacement.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Marfan root over 40 mm or growing: **at risk**"
+    },
+    {
+     "cue": "b",
+     "text": "**Avoid labour;** let the baby reach term"
+    }
+   ],
+   "answer": "**Elective caesarean at term,** then root replacement"
+  }
+ ],
+ "look": "plate"
+}

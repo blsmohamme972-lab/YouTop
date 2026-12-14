@@ -1,0 +1,193 @@
+{
+ "id": "sesat-q0062",
+ "std": 3,
+ "topic": "Screening the family of an aneurysm patient",
+ "source": "SESAT 13 · Q62",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. A woman of seventy-two has a new six-centimetre ascending aortic aneurysm with a trileaflet valve. Her family asks about screening. What do you recommend?",
+   "text": "72 years old: a new **6 cm ascending aortic aneurysm,** **trileaflet** aortic valve. Her family asks about screening for aneurysms.",
+   "ask": "What do you recommend?"
+  },
+  {
+   "type": "answer",
+   "say": "The answer is {reveal}B. {state}Every first-degree relative should have an echocardiogram.",
+   "options": [
+    "All first-degree relatives should undergo CT scanning of the chest and abdomen",
+    "All first-degree relatives should undergo echocardiogram",
+    "Screening is unnecessary for families of patients with sporadic aneurysm",
+    "The patient's children should undergo genetic testing for Marfan syndrome"
+   ],
+   "correct": 1,
+   "statement": "**An echocardiogram** for every first-degree relative."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "An aneurysm that runs in families",
+   "say": "{p}Her aneurysm looks sporadic: no syndrome, a normal three-leaflet valve. {o}Yet about one in five such patients has a first-degree relative with an aneurysm too. {f}So her siblings and her children should all be screened.",
+   "svg": "<svg viewBox=\"0 0 1000 800\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M200 200 L200 150 L640 150 L640 200 M420 150 L420 200 M640 300 L640 450 M440 500 L440 450 L840 450 L840 500 M640 450 L640 500\" fill=\"none\" stroke=\"#25282D\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect  x=\"152\" y=\"202\" width=\"96\" height=\"96\" fill=\"#FBF9F4\" stroke=\"#25282D\" stroke-width=\"5\"/><rect id=\"aff\" x=\"152\" y=\"202\" width=\"96\" height=\"96\" fill=\"#D9584A\" stroke=\"#25282D\" stroke-width=\"5\" opacity=\"0\"/><circle  cx=\"420\" cy=\"250\" r=\"50\" fill=\"#FBF9F4\" stroke=\"#25282D\" stroke-width=\"5\"/><g id=\"pt\"><circle  cx=\"640\" cy=\"250\" r=\"50\" fill=\"#D9584A\" stroke=\"#25282D\" stroke-width=\"5\"/></g><rect  x=\"392\" y=\"502\" width=\"96\" height=\"96\" fill=\"#FBF9F4\" stroke=\"#25282D\" stroke-width=\"5\"/><circle  cx=\"640\" cy=\"550\" r=\"50\" fill=\"#FBF9F4\" stroke=\"#25282D\" stroke-width=\"5\"/><rect  x=\"792\" y=\"502\" width=\"96\" height=\"96\" fill=\"#FBF9F4\" stroke=\"#25282D\" stroke-width=\"5\"/><g id=\"fd\" opacity=\"0\"><circle cx=\"200\" cy=\"250\" r=\"72\" fill=\"none\" stroke=\"#C9951C\" stroke-width=\"7\" stroke-dasharray=\"14 9\"/><circle cx=\"420\" cy=\"250\" r=\"72\" fill=\"none\" stroke=\"#C9951C\" stroke-width=\"7\" stroke-dasharray=\"14 9\"/><circle cx=\"440\" cy=\"550\" r=\"72\" fill=\"none\" stroke=\"#C9951C\" stroke-width=\"7\" stroke-dasharray=\"14 9\"/><circle cx=\"640\" cy=\"550\" r=\"72\" fill=\"none\" stroke=\"#C9951C\" stroke-width=\"7\" stroke-dasharray=\"14 9\"/><circle cx=\"840\" cy=\"550\" r=\"72\" fill=\"none\" stroke=\"#C9951C\" stroke-width=\"7\" stroke-dasharray=\"14 9\"/></g><text x=\"716\" y=\"262\" text-anchor=\"start\">patient</text><text x=\"310\" y=\"112\" text-anchor=\"middle\">siblings</text><text x=\"640\" y=\"668\" text-anchor=\"middle\">children</text><text id=\"t15\" x=\"500\" y=\"760\" text-anchor=\"middle\">1 in 5: a close relative has one too</text>\n</svg>\n",
+   "hidden": [],
+   "steps": [
+    {
+     "cue": "p",
+     "do": "pulse",
+     "target": "#pt",
+     "times": 2,
+     "note": "No syndrome, a three-leaflet valve."
+    },
+    {
+     "cue": "o",
+     "do": "to",
+     "target": "#aff",
+     "dur": 0.8,
+     "to": {
+      "opacity": 1
+     }
+    },
+    {
+     "cue": "o",
+     "do": "show",
+     "target": "#t15",
+     "note": "About 1 in 5 has an affected relative."
+    },
+    {
+     "cue": "f",
+     "do": "to",
+     "target": "#fd",
+     "dur": 0.6,
+     "note": "Screen her siblings and her children.",
+     "to": {
+      "opacity": 1
+     }
+    }
+   ]
+  },
+  {
+   "type": "draw",
+   "title": "Why an echocardiogram",
+   "say": "{e}An echocardiogram shows the root and the ascending aorta, where these aneurysms usually lie, {m}measures them, {r}and uses no radiation.",
+   "svg": "<svg viewBox=\"60 80 780 860\" xmlns=\"http://www.w3.org/2000/svg\">\n<g id=\"rk-s\"><path class=\"muscle\" d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\"/><path d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" fill=\"url(#hatch)\" stroke=\"none\" opacity=\".55\"/><defs><linearGradient id=\"s4k2\" x1=\".05\" y1=\"0\" x2=\".8\" y2=\".9\"><stop offset=\"0\" stop-color=\"#fff\" stop-opacity=\".34\"/><stop offset=\".5\" stop-color=\"#fff\" stop-opacity=\"0\"/></linearGradient></defs><path d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" fill=\"url(#s4k2)\" stroke=\"none\"/><mask id=\"s4k1\"><path d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" fill=\"#fff\"/><path d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" fill=\"#000\" transform=\"translate(-9 -11)\"/></mask><path class=\"shade\" d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" mask=\"url(#s4k1)\"/></g><path id=\"rk-o\" d=\"M376 634 L524 634 L548 890 L378 890 Z\" fill=\"#F7DAD3\"/><g id=\"rk-m\"><path d=\"M528 640 C534 720 542 800 550 880\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"16\" stroke-linecap=\"round\"/><path d=\"M528 640 C534 720 542 800 550 880\" fill=\"none\" stroke=\"#F1E6CB\" stroke-width=\"10\" stroke-linecap=\"round\"/></g><g id=\"rk-lc\"><path d=\"M572 510 C628 500 668 530 698 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"20\"/><path class=\"body\" d=\"M572 510 C628 500 668 530 698 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"16\"/><path d=\"M572 510 C628 500 668 530 698 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"4.8\" transform=\"translate(-2.2 -2.6)\"/></g><g id=\"rk-rc\"><path d=\"M328 510 C272 500 232 530 202 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"20\"/><path class=\"body\" d=\"M328 510 C272 500 232 530 202 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"16\"/><path d=\"M328 510 C272 500 232 530 202 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"4.8\" transform=\"translate(-2.2 -2.6)\"/></g><g id=\"rk\"><path d=\"M372 640 C342 610 322 570 322 520 C322 470 360 440 366 410 L366 120 L534 120 L534 410 C540 440 578 470 578 520 C578 570 558 610 528 640 Z\" fill=\"#F7DAD3\" stroke=\"#8C2B21\" stroke-width=\"26\" stroke-linejoin=\"round\"/><path d=\"M372 640 C342 610 322 570 322 520 C322 470 360 440 366 410 L366 120 L534 120 L534 410 C540 440 578 470 578 520 C578 570 558 610 528 640 Z\" fill=\"#F7DAD3\" stroke=\"#D9584A\" stroke-width=\"19\" stroke-linejoin=\"round\"/><path d=\"M372 640 C342 610 322 570 322 520 C322 470 360 440 366 410 L366 120 L534 120 L534 410 C540 440 578 470 578 520 C578 570 558 610 528 640 Z\" fill=\"#F7DAD3\" stroke=\"#F08A7B\" stroke-width=\"5.3\" stroke-linejoin=\"round\" transform=\"translate(-3.0 -1.9)\"/></g><rect class=\"cap\" x=\"240\" y=\"96\" width=\"420\" height=\"26\" fill=\"#F3F0EA\"/><path id=\"rk-gap\" d=\"M386 641 L514 641\" stroke=\"#F7DAD3\" stroke-width=\"30\"/><path id=\"rk-jet\" d=\"M444.9 595.7 C442.5 598.9 442.1 608.5 440.5 615.0 C438.9 621.5 437.2 628.2 435.5 634.9 C433.9 641.7 432.2 648.6 430.6 655.6 C429.1 662.6 427.5 669.7 426.2 676.9 C424.9 684.1 423.6 691.5 422.7 698.9 C421.7 706.4 420.9 713.9 420.5 721.6 C420.0 729.2 419.8 737.0 420.1 744.8 C420.3 752.6 420.9 760.5 422.0 768.5 C423.0 776.4 424.5 784.5 426.5 792.6 C428.5 800.6 430.9 808.8 433.9 816.9 C436.9 825.1 440.1 833.3 444.4 841.5 C448.8 849.7 455.6 866.4 460.0 866.0 C464.4 865.6 467.8 847.8 470.5 839.1 C473.3 830.3 475.0 821.8 476.7 813.4 C478.3 805.0 479.4 796.8 480.3 788.7 C481.1 780.6 481.5 772.7 481.6 764.8 C481.7 757.0 481.4 749.4 480.9 741.8 C480.4 734.2 479.5 726.8 478.5 719.4 C477.5 712.1 476.3 704.8 475.0 697.7 C473.7 690.5 472.2 683.4 470.7 676.4 C469.2 669.4 467.6 662.5 466.1 655.7 C464.6 648.9 463.1 642.1 461.7 635.4 C460.3 628.7 458.9 622.1 457.8 615.6 C456.7 609.1 457.2 599.6 455.1 596.3 C452.9 593.0 447.3 592.6 444.9 595.7 Z\" fill=\"#D9584A\" opacity=\"0\"/><g id=\"rk-L\"><path d=\"M372 640 C380 564 420 540 446 580\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"15\" stroke-linecap=\"round\"/><path d=\"M372 640 C380 564 420 540 446 580\" fill=\"none\" stroke=\"#F1E6CB\" stroke-width=\"9\" stroke-linecap=\"round\"/></g><g id=\"rk-R\"><path d=\"M528 640 C520 564 480 540 454 580\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"15\" stroke-linecap=\"round\"/><path d=\"M528 640 C520 564 480 540 454 580\" fill=\"none\" stroke=\"#F1E6CB\" stroke-width=\"9\" stroke-linecap=\"round\"/></g><g id=\"echo\" opacity=\"0\"><path d=\"M126 470 L800 190 A730 730 0 0 1 800 750 Z\" fill=\"#5563B8\" opacity=\".13\"/><path d=\"M126 470 L800 190 M126 470 L800 750\" stroke=\"#5563B8\" stroke-width=\"3\" fill=\"none\" opacity=\".7\"/></g><path id=\"ray\" d=\"M126 470 L800 190\" stroke=\"#5563B8\" stroke-width=\"5\" stroke-linecap=\"round\" opacity=\"0\"/><g id=\"probe\" opacity=\"0\"><rect x=\"62\" y=\"428\" width=\"60\" height=\"84\" rx=\"14\" fill=\"#4E545B\"/><rect x=\"112\" y=\"446\" width=\"14\" height=\"48\" rx=\"5\" fill=\"#C8CCD2\"/></g><g id=\"cal1\" opacity=\"0\"><path d=\"M330 520 L570 520 M330 500 L330 540 M570 500 L570 540\" stroke=\"#FBF9F4\" stroke-width=\"9\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M330 520 L570 520 M330 500 L330 540 M570 500 L570 540\" stroke=\"#25282D\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/></g><g id=\"cal2\" opacity=\"0\"><path d=\"M372 270 L528 270 M372 250 L372 290 M528 250 L528 290\" stroke=\"#FBF9F4\" stroke-width=\"9\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M372 270 L528 270 M372 250 L372 290 M528 250 L528 290\" stroke=\"#25282D\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/></g><text id=\"t-nr\" x=\"700\" y=\"170\" text-anchor=\"middle\">no radiation</text>\n</svg>\n",
+   "hidden": [],
+   "steps": [
+    {
+     "do": "to",
+     "target": "#rk-L path",
+     "dur": 0.42,
+     "loop": true,
+     "to": {
+      "attr": {
+       "d": "M372 640 C366 590 374 540 392 490"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#rk-R path",
+     "dur": 0.42,
+     "loop": true,
+     "to": {
+      "attr": {
+       "d": "M528 640 C534 590 526 540 508 490"
+      }
+     }
+    },
+    {
+     "cue": "e",
+     "do": "show",
+     "target": "#probe"
+    },
+    {
+     "cue": "e",
+     "do": "show",
+     "target": "#echo",
+     "at": 0.3
+    },
+    {
+     "cue": "e",
+     "do": "to",
+     "target": "#ray",
+     "dur": 0.3,
+     "at": 0.3,
+     "to": {
+      "opacity": 0.9
+     }
+    },
+    {
+     "cue": "e",
+     "do": "to",
+     "target": "#ray",
+     "repeat": 13,
+     "yoyo": true,
+     "dur": 1.1,
+     "ease": "sine.inOut",
+     "at": 0.4,
+     "note": "Echo shows the root and ascending aorta.",
+     "to": {
+      "rotation": 44.6,
+      "svgOrigin": "126 470"
+     }
+    },
+    {
+     "cue": "m",
+     "do": "show",
+     "target": "#cal1"
+    },
+    {
+     "cue": "m",
+     "do": "show",
+     "target": "#cal2",
+     "at": 0.6,
+     "note": "It measures them."
+    },
+    {
+     "cue": "r",
+     "do": "show",
+     "target": "#t-nr",
+     "note": "No radiation."
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{a}CT for every relative adds radiation and cost. {c}An aneurysm cannot be called sporadic before the family is checked. {d}A Marfan test alone would miss most familial genes.",
+   "items": [
+    {
+     "cue": "a",
+     "option": 0,
+     "why": "Adds **radiation** and cost."
+    },
+    {
+     "cue": "c",
+     "option": 2,
+     "why": "Not sporadic until the **family is checked.**"
+    },
+    {
+     "cue": "d",
+     "option": 3,
+     "why": "Misses most **familial genes.**"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}One in five patients with a thoracic aneurysm has an affected first-degree relative. {b}Screen them all. {answer}An echocardiogram for every first-degree relative.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "**1 in 5** has an affected first-degree relative"
+    },
+    {
+     "cue": "b",
+     "text": "**Screen** siblings and children"
+    }
+   ],
+   "answer": "**Echocardiogram for all first-degree relatives**"
+  }
+ ],
+ "look": "plate"
+}

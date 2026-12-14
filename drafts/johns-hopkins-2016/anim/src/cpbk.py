@@ -87,3 +87,32 @@ def _hf():
     import cabgk
     return cabgk.heart_front()
 SHEET += [("heart_front + veins_front(cath)", lambda: _hf() + veins_front(True).replace('id="cv-cool" opacity="0"', 'id="cv-cool"'), "0 0 1000 950")]
+
+
+# ---- venous drainage through one femoral cannula, and what retraction of the left atrium does to it (viewBox VB_VD) ----
+VB_VD = "0 0 1000 1000"
+VD = dict(svc=("M400 96 C400 170 400 250 400 336", "M400 96 C400 180 394 262 466 344"), ivc=("M400 970 C400 880 400 720 400 612", "M400 970 C400 880 394 700 466 604"),
+          can="M404 1000 C404 900 404 700 408 540", scan="M760 150 C640 150 480 176 412 196 C402 176 400 158 400 140",
+          f_ivc="M408 560 C406 700 404 860 404 990", f_svc="M400 100 C400 200 400 300 404 380 C408 440 408 500 408 556", f_svc2="M400 100 L400 190 C460 178 620 152 760 150", f_low="M400 960 C398 860 398 720 402 620")
+VDP = dict(svc=(400, 220), ivc=(400, 800), ra=(430, 470), la=(650, 470), can=(404, 900), kink=(440, 336), scan=(600, 160), ret=(800, 330))
+def venous_drain(kink=False):
+    """Venous drainage on bypass through ONE long cannula passed up from the femoral vein (a diagram, not anatomy): the superior vena cava #vd-svc
+    (with both innominate veins) above, the right atrium #vd-ra with the left atrium #vd-la behind it (one group, #vd-heart: move it with x), the
+    inferior vena cava #vd-ivc below, and in it the cannula #vd-can with its holes in the atrium. The retractor #vd-ret (hidden) lifts the left atrium.
+    To kink the veins as the heart is pulled over: to("#vd-heart", x=66) with to("#vd-svc path", attr={"d": VD["svc"][1]}) and the same for #vd-ivc.
+    Hidden: #vd-svc-big (the vena cava above the kink swollen with dammed blood) #vd-scan (a second cannula, in the superior vena cava).
+    Flows: #f-vd-svc (head and arms, down the vena cava, into the cannula's holes) #f-vd-low (legs, up the inferior vena cava) #f-vd-ivc (down the
+    cannula to the pump) #f-vd-svc2 (down the vena cava and out through the second cannula). Points: VDP. kink=True draws the kinked state."""
+    k = 1 if kink else 0; st = PAL["steel"]
+    cann = lambda d, w=18: f'<path d="{d}" fill="none" stroke="{st[4]}" stroke-width="{w}" stroke-linecap="round"/><path d="{d}" fill="none" stroke="#F4F1EA" stroke-width="{w - 7}" stroke-linecap="round"/>'
+    o = tube("M400 110 C380 70 330 44 262 30", 30, "ven", cap="round") + tube("M400 110 C430 70 500 44 574 30", 30, "ven", cap="round")
+    o += tube(VD["svc"][k], 46, "ven", "vd-svc") + f'<g id="vd-svc-big" opacity="0">{tube("M400 96 C400 170 398 240 404 290", 70, "ven", cap="round")}{tube("M400 110 C380 70 330 44 262 30", 42, "ven", cap="round")}{tube("M400 110 C430 70 500 44 574 30", 42, "ven", cap="round")}</g>'
+    o += tube(VD["ivc"][k], 50, "ven", "vd-ivc")
+    o += f'<g id="vd-heart"{" transform=" + chr(34) + "translate(66 0)" + chr(34) if kink else ""}>' + vol("M560 372 C640 330 760 350 780 440 C796 520 740 590 650 590 C590 590 548 560 540 500 C534 450 540 400 560 372 Z", "atr", "vd-la", sw=3.5)
+    o += vol("M400 330 C470 318 548 372 552 468 C556 560 492 622 400 614 C330 606 292 540 296 462 C300 388 340 340 400 330 Z", "ven", "vd-ra", sw=3.5) + '</g>'
+    o += f'<g id="vd-can">{cann(VD["can"])}' + "".join(f'<circle cx="{406 + (3 if i % 2 else -3)}" cy="{556 + i * 22}" r="3.4" fill="{st[4]}"/>' for i in range(5)) + '</g>'
+    o += f'<g id="vd-scan" opacity="0">{cann(VD["scan"], 16)}</g>'
+    o += (f'<g id="vd-ret" opacity="0"><path d="M930 250 C880 280 820 320 772 372" fill="none" stroke="{st[4]}" stroke-width="20" stroke-linecap="round"/><path d="M930 250 C880 280 820 320 772 372" fill="none" stroke="{st[1]}" stroke-width="12" stroke-linecap="round"/>'
+          f'<path d="M772 372 C750 400 720 430 700 470" fill="none" stroke="{st[4]}" stroke-width="30" stroke-linecap="round"/><path d="M772 372 C750 400 720 430 700 470" fill="none" stroke="{st[1]}" stroke-width="21" stroke-linecap="round"/></g>')
+    return o + "".join(f'<path id="f-vd-{n}" d="{VD["f_" + n]}" fill="none" stroke="none"/>' for n in ("ivc", "svc", "svc2", "low"))
+SHEET += [("venous_drain()", lambda: venous_drain(), VB_VD), ("kinked, dammed, second cannula", lambda: venous_drain(True).replace('opacity="0"', 'opacity="1"'), VB_VD)]

@@ -50,3 +50,13 @@ VB_R = "100 40 820 920"
 SHEET = [("tricuspid jet", lambda: heart() + tr_jet(), VB_R), ("tricuspid bioprosthesis", lambda: heart().replace('<g id="tv">', '<g id="tv" opacity="0">') + tv_prosthesis(on=True), VB_R),
          ("mechanical", lambda: heart().replace('<g id="tv">', '<g id="tv" opacity="0">') + tv_prosthesis("mech", on=True), "200 380 330 370"),
          ("echo sector", lambda: heart() + tr_jet() + echo_fan(on=True), "100 40 820 960")]
+
+
+PAC = "M252 44 C252 200 258 330 282 430 C300 500 330 560 372 640 C410 700 462 650 486 548 C504 450 514 360 538 300 C552 262 600 244 664 240"
+def pa_cath(on=False, d=PAC, ident="pac"):
+    """A pulmonary artery (Swan-Ganz) catheter laid over heart(): down the superior vena cava, through the right atrium and the tricuspid valve,
+    round the right ventricle and up into the pulmonary artery, its balloon #pac-bal at the tip. #pac (hidden unless on=True);
+    with on=True and the balloon hidden, drw("#pac-line, #pac-core") floats it in."""
+    return (f'<g id="{ident}" opacity="{1 if on else 0}"><path id="{ident}-line" d="{d}" fill="none" stroke="#7A6520" stroke-width="10" stroke-linecap="round"/><path id="{ident}-core" d="{d}" fill="none" stroke="#F2D97E" stroke-width="6" stroke-linecap="round"/>'
+            f'<ellipse id="{ident}-bal" cx="664" cy="240" rx="17" ry="13" fill="#FBEDB5" stroke="#7A6520" stroke-width="3"/></g>')
+SHEET += [("heart() + pa_cath", lambda: heart() + pa_cath(True), VB_R)]

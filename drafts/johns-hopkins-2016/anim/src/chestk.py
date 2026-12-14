@@ -92,3 +92,15 @@ def _allon(s):
     return s.replace('opacity="0"', 'opacity="1"')
 SHEET += [("chest + pa_tree", lambda: chest(veins=False) + pa_tree(), VB_CH), ("clots, dead branches, wedges", lambda: chest(veins=False) + _allon(pa_tree()), VB_CH),
           ("vq: ventilation | perfusion", lambda: vq("v", 160, 160, .46) + vq("q", 520, 160, .46, (1, 2, 3)), "150 130 700 400")]
+
+
+ICD_LEAD = "M690 250 C650 200 580 190 522 214 C478 234 466 300 470 380 C474 470 520 560 590 624 C616 646 634 656 652 664"
+def icd(on=False, ident="icd"):
+    """An implanted defibrillator laid over chest(): the can under the PATIENT'S left collar bone (the picture's right), its lead through the veins into
+    the right ventricle with the shock coil at its end. #icd (all; hidden unless on=True), #icd-flash (a flash over the heart, hidden: the shock)."""
+    st = PAL["steel"]
+    o = f'<g id="{ident}" opacity="{1 if on else 0}"><path d="{ICD_LEAD}" fill="none" stroke="{st[4]}" stroke-width="8" stroke-linecap="round"/><path d="{ICD_LEAD}" fill="none" stroke="{st[1]}" stroke-width="4" stroke-linecap="round"/>'
+    o += f'<path d="{_part(ICD_LEAD.replace(" C", "|").split("|")[0] and "M520 560 C546 590 590 630 652 664", 0, 1)}" fill="none" stroke="{st[3]}" stroke-width="12" stroke-linecap="round" stroke-dasharray="3 5"/>'
+    o += f'<rect x="668" y="214" width="104" height="80" rx="30" fill="{st[1]}" stroke="{st[4]}" stroke-width="4"/><rect x="684" y="206" width="52" height="20" rx="8" fill="{st[0]}" stroke="{st[4]}" stroke-width="3"/><path d="M690 262 L750 262" stroke="{st[3]}" stroke-width="4" stroke-linecap="round"/></g>'
+    return o + f'<path id="{ident}-flash" d="M474 392 C444 430 434 520 446 600 C452 650 482 680 532 694 C592 710 652 708 680 680 C696 648 668 580 640 520 C612 460 584 404 556 380 C532 362 494 366 474 392 Z" fill="#FFE27A" opacity="0"/>'
+SHEET += [("chest + icd", lambda: chest(veins=False) + icd(True), VB_CH)]
