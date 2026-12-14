@@ -1,0 +1,202 @@
+{
+ "id": "sesat-q0101",
+ "std": 3,
+ "topic": "Dental work after a tissue valve",
+ "source": "SESAT 13 · Q101",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. A man with a bioprosthetic aortic valve needs a deep dental cleaning. He has no allergies. Which antibiotic regimen do you recommend?",
+   "text": "Bioprosthetic aortic valve, 2 years ago. The dentist plans a **deep cleaning.** No drug allergies. Antibiotic, and **which regimen?**",
+   "ask": "Which regimen?"
+  },
+  {
+   "type": "answer",
+   "say": "The answer is {reveal}B. {state}Amoxicillin, two grams, thirty to sixty minutes before.",
+   "options": [
+    "Amoxicillin 2 g before the procedure and 2 more doses every 8 hours after",
+    "Amoxicillin 2 g, 30 to 60 minutes before the procedure",
+    "Azithromycin 500 mg, 30 to 60 minutes before the procedure",
+    "No antibiotic prophylaxis is needed"
+   ],
+   "correct": 1,
+   "statement": "**Amoxicillin 2 g,** once, 30 to 60 minutes before."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Why the mouth matters",
+   "say": "{s}Deep cleaning scrapes under the gum margin, {b}where streptococci live. {t}The gum tears, and bacteria enter the blood. {v}A prosthetic valve is where they settle: it carries the highest risk of endocarditis.",
+   "svg": "<svg viewBox=\"200 110 600 640\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><g id=\"th-bone\"><defs><radialGradient id=\"s3k1\" cx=\"0.4\" cy=\"0.1\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#FBF6EA\"/><stop offset=\".5\" stop-color=\"#EFE6D2\"/><stop offset=\"1\" stop-color=\"#D8CBB0\"/></radialGradient><radialGradient id=\"s3k2\" cx=\"0.4\" cy=\"0.07\" r=\".36\"><stop offset=\"0\" stop-color=\"#fff\" stop-opacity=\".5\"/><stop offset=\".45\" stop-color=\"#fff\" stop-opacity=\".16\"/><stop offset=\"1\" stop-color=\"#fff\" stop-opacity=\"0\"/></radialGradient><linearGradient id=\"s3k3\" x1=\".15\" y1=\".05\" x2=\".95\" y2=\".98\"><stop offset=\".5\" stop-color=\"#A39679\" stop-opacity=\"0\"/><stop offset=\"1\" stop-color=\"#A39679\" stop-opacity=\".46\"/></linearGradient><clipPath id=\"s3k4\"><path d=\"M200 500 L390 490 C396 560 404 640 416 700 C424 730 444 730 452 700 C462 620 474 540 500 496 C526 540 538 620 548 700 C556 730 576 730 584 700 C596 640 604 560 610 490 L800 500 L800 760 L200 760 Z\"/></clipPath></defs><path class=\"body\" d=\"M200 500 L390 490 C396 560 404 640 416 700 C424 730 444 730 452 700 C462 620 474 540 500 496 C526 540 538 620 548 700 C556 730 576 730 584 700 C596 640 604 560 610 490 L800 500 L800 760 L200 760 Z\" fill=\"url(#s3k1)\" stroke=\"#A39679\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><path d=\"M200 500 L390 490 C396 560 404 640 416 700 C424 730 444 730 452 700 C462 620 474 540 500 496 C526 540 538 620 548 700 C556 730 576 730 584 700 C596 640 604 560 610 490 L800 500 L800 760 L200 760 Z\" fill=\"url(#s3k3)\" stroke=\"none\"/><path d=\"M200 500 L390 490 C396 560 404 640 416 700 C424 730 444 730 452 700 C462 620 474 540 500 496 C526 540 538 620 548 700 C556 730 576 730 584 700 C596 640 604 560 610 490 L800 500 L800 760 L200 760 Z\" fill=\"url(#s3k2)\" stroke=\"none\"/><g clip-path=\"url(#s3k4)\"><path d=\"M200 500 L390 490 C396 560 404 640 416 700 C424 730 444 730 452 700 C462 620 474 540 500 496 C526 540 538 620 548 700 C556 730 576 730 584 700 C596 640 604 560 610 490 L800 500 L800 760 L200 760 Z\" fill=\"none\" stroke=\"#D8CBB0\" stroke-width=\"34\" opacity=\".09\"/><path d=\"M200 500 L390 490 C396 560 404 640 416 700 C424 730 444 730 452 700 C462 620 474 540 500 496 C526 540 538 620 548 700 C556 730 576 730 584 700 C596 640 604 560 610 490 L800 500 L800 760 L200 760 Z\" fill=\"none\" stroke=\"#D8CBB0\" stroke-width=\"16\" opacity=\".12\"/></g></g><g id=\"th-tooth\"><path d=\"M392 372 C372 300 372 210 410 170 C440 146 470 176 500 172 C530 176 560 146 590 170 C628 210 628 300 608 372 C612 440 604 560 584 690 C578 716 556 716 550 690 C540 610 528 520 500 478 C472 520 460 610 450 690 C444 716 422 716 416 690 C396 560 388 440 392 372 Z\" fill=\"#EDE1C6\" stroke=\"#A8935F\" stroke-width=\"3.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M456 300 C456 264 478 252 500 264 C524 252 544 264 544 300 C548 360 556 440 562 560 C564 600 568 646 562 664 C554 640 546 560 534 480 C524 430 512 402 500 400 C488 402 476 430 466 480 C454 560 446 640 438 664 C432 646 436 600 438 560 C444 440 452 360 456 300 Z\" fill=\"#E79A8F\" stroke=\"#B5645A\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M392 372 C372 300 372 210 410 170 C440 146 470 176 500 172 C530 176 560 146 590 170 C628 210 628 300 608 372 L582 364 C598 300 596 236 574 206 C556 190 530 212 500 208 C470 212 444 190 426 206 C404 236 402 300 418 364 Z\" fill=\"#FBFAF5\" stroke=\"#A8935F\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g id=\"th-gum-l\"><defs><radialGradient id=\"s3k5\" cx=\"0.4\" cy=\"0.2\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#F1CEC6\"/><stop offset=\".5\" stop-color=\"#DFAEA4\"/><stop offset=\"1\" stop-color=\"#C08A7F\"/></radialGradient><radialGradient id=\"s3k6\" cx=\"0.4\" cy=\"0.17\" r=\".36\"><stop offset=\"0\" stop-color=\"#fff\" stop-opacity=\".5\"/><stop offset=\".45\" stop-color=\"#fff\" stop-opacity=\".16\"/><stop offset=\"1\" stop-color=\"#fff\" stop-opacity=\"0\"/></radialGradient><linearGradient id=\"s3k7\" x1=\".15\" y1=\".05\" x2=\".95\" y2=\".98\"><stop offset=\".5\" stop-color=\"#96584E\" stop-opacity=\"0\"/><stop offset=\"1\" stop-color=\"#96584E\" stop-opacity=\".46\"/></linearGradient><clipPath id=\"s3k8\"><path d=\"M200 440 C270 420 330 410 366 382 C376 364 384 350 394 352 C400 372 398 400 396 440 C396 470 394 480 390 502 L200 522 Z\"/></clipPath></defs><path class=\"body\" d=\"M200 440 C270 420 330 410 366 382 C376 364 384 350 394 352 C400 372 398 400 396 440 C396 470 394 480 390 502 L200 522 Z\" fill=\"url(#s3k5)\" stroke=\"#96584E\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><path d=\"M200 440 C270 420 330 410 366 382 C376 364 384 350 394 352 C400 372 398 400 396 440 C396 470 394 480 390 502 L200 522 Z\" fill=\"url(#s3k7)\" stroke=\"none\"/><path d=\"M200 440 C270 420 330 410 366 382 C376 364 384 350 394 352 C400 372 398 400 396 440 C396 470 394 480 390 502 L200 522 Z\" fill=\"url(#s3k6)\" stroke=\"none\"/><g clip-path=\"url(#s3k8)\"><path d=\"M200 440 C270 420 330 410 366 382 C376 364 384 350 394 352 C400 372 398 400 396 440 C396 470 394 480 390 502 L200 522 Z\" fill=\"none\" stroke=\"#C08A7F\" stroke-width=\"34\" opacity=\".09\"/><path d=\"M200 440 C270 420 330 410 366 382 C376 364 384 350 394 352 C400 372 398 400 396 440 C396 470 394 480 390 502 L200 522 Z\" fill=\"none\" stroke=\"#C08A7F\" stroke-width=\"16\" opacity=\".12\"/></g></g><g id=\"th-gum-r\"><defs><radialGradient id=\"s3k9\" cx=\"0.6\" cy=\"0.2\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#F1CEC6\"/><stop offset=\".5\" stop-color=\"#DFAEA4\"/><stop offset=\"1\" stop-color=\"#C08A7F\"/></radialGradient><radialGradient id=\"s3k10\" cx=\"0.6\" cy=\"0.17\" r=\".36\"><stop offset=\"0\" stop-color=\"#fff\" stop-opacity=\".5\"/><stop offset=\".45\" stop-color=\"#fff\" stop-opacity=\".16\"/><stop offset=\"1\" stop-color=\"#fff\" stop-opacity=\"0\"/></radialGradient><linearGradient id=\"s3k11\" x1=\".15\" y1=\".05\" x2=\".95\" y2=\".98\"><stop offset=\".5\" stop-color=\"#96584E\" stop-opacity=\"0\"/><stop offset=\"1\" stop-color=\"#96584E\" stop-opacity=\".46\"/></linearGradient><clipPath id=\"s3k12\"><path d=\"M800 440 C730 420 670 410 634 382 C624 364 616 350 606 352 C600 372 602 400 604 440 C604 470 606 480 610 502 L800 522 Z\"/></clipPath></defs><path class=\"body\" d=\"M800 440 C730 420 670 410 634 382 C624 364 616 350 606 352 C600 372 602 400 604 440 C604 470 606 480 610 502 L800 522 Z\" fill=\"url(#s3k9)\" stroke=\"#96584E\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><path d=\"M800 440 C730 420 670 410 634 382 C624 364 616 350 606 352 C600 372 602 400 604 440 C604 470 606 480 610 502 L800 522 Z\" fill=\"url(#s3k11)\" stroke=\"none\"/><path d=\"M800 440 C730 420 670 410 634 382 C624 364 616 350 606 352 C600 372 602 400 604 440 C604 470 606 480 610 502 L800 522 Z\" fill=\"url(#s3k10)\" stroke=\"none\"/><g clip-path=\"url(#s3k12)\"><path d=\"M800 440 C730 420 670 410 634 382 C624 364 616 350 606 352 C600 372 602 400 604 440 C604 470 606 480 610 502 L800 522 Z\" fill=\"none\" stroke=\"#C08A7F\" stroke-width=\"34\" opacity=\".09\"/><path d=\"M800 440 C730 420 670 410 634 382 C624 364 616 350 606 352 C600 372 602 400 604 440 C604 470 606 480 610 502 L800 522 Z\" fill=\"none\" stroke=\"#C08A7F\" stroke-width=\"16\" opacity=\".12\"/></g></g><g id=\"th-vein\"><path d=\"M384 380 C352 410 300 428 264 462 C238 488 224 524 212 566\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#3F4D94\" stroke-width=\"17\"/><mask id=\"s3k13\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M384 380 C352 410 300 428 264 462 C238 488 224 524 212 566\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"11\"/></mask><g mask=\"url(#s3k13)\"><path class=\"dk\" d=\"M384 380 C352 410 300 428 264 462 C238 488 224 524 212 566\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#5B6EBA\" stroke-width=\"11\"/><path class=\"body\" d=\"M384 380 C352 410 300 428 264 462 C238 488 224 524 212 566\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#7F92D6\" stroke-width=\"10.1\" transform=\"translate(-0.3 -0.3)\" opacity=\".55\"/><path class=\"body\" d=\"M384 380 C352 410 300 428 264 462 C238 488 224 524 212 566\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#7F92D6\" stroke-width=\"8.8\" transform=\"translate(-0.7 -0.8)\"/><path class=\"hi\" d=\"M384 380 C352 410 300 428 264 462 C238 488 224 524 212 566\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#AEBBEC\" stroke-width=\"5.7\" transform=\"translate(-1.1 -1.3)\" opacity=\".45\"/><path class=\"hi\" d=\"M384 380 C352 410 300 428 264 462 C238 488 224 524 212 566\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#AEBBEC\" stroke-width=\"3.3\" transform=\"translate(-1.6 -1.8)\" opacity=\".8\"/><path class=\"sp\" d=\"M384 380 C352 410 300 428 264 462 C238 488 224 524 212 566\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"1.6\" transform=\"translate(-2.0 -2.3)\" opacity=\".5\"/></g></g><path id=\"f-th\" d=\"M384 380 C352 410 300 428 264 462 C238 488 224 524 212 566\" fill=\"none\" stroke=\"none\"/><g id=\"th-bugs\"><circle cx=\"390\" cy=\"338\" r=\"5.5\" fill=\"#6B4FA0\" stroke=\"#3E2C66\" stroke-width=\"1.5\"/><circle cx=\"383\" cy=\"329\" r=\"5.5\" fill=\"#6B4FA0\" stroke=\"#3E2C66\" stroke-width=\"1.5\"/><circle cx=\"376\" cy=\"320\" r=\"5.5\" fill=\"#6B4FA0\" stroke=\"#3E2C66\" stroke-width=\"1.5\"/><circle cx=\"369\" cy=\"311\" r=\"5.5\" fill=\"#6B4FA0\" stroke=\"#3E2C66\" stroke-width=\"1.5\"/><circle cx=\"398\" cy=\"356\" r=\"5.5\" fill=\"#6B4FA0\" stroke=\"#3E2C66\" stroke-width=\"1.5\"/><circle cx=\"406\" cy=\"348\" r=\"5.5\" fill=\"#6B4FA0\" stroke=\"#3E2C66\" stroke-width=\"1.5\"/><circle cx=\"414\" cy=\"340\" r=\"5.5\" fill=\"#6B4FA0\" stroke=\"#3E2C66\" stroke-width=\"1.5\"/><circle cx=\"422\" cy=\"332\" r=\"5.5\" fill=\"#6B4FA0\" stroke=\"#3E2C66\" stroke-width=\"1.5\"/><circle cx=\"382\" cy=\"362\" r=\"5.5\" fill=\"#6B4FA0\" stroke=\"#3E2C66\" stroke-width=\"1.5\"/><circle cx=\"373\" cy=\"367\" r=\"5.5\" fill=\"#6B4FA0\" stroke=\"#3E2C66\" stroke-width=\"1.5\"/><circle cx=\"364\" cy=\"372\" r=\"5.5\" fill=\"#6B4FA0\" stroke=\"#3E2C66\" stroke-width=\"1.5\"/><circle cx=\"355\" cy=\"377\" r=\"5.5\" fill=\"#6B4FA0\" stroke=\"#3E2C66\" stroke-width=\"1.5\"/></g><path id=\"th-cut\" d=\"M392 360 C386 368 384 378 388 388 C394 380 398 370 396 360 Z\" fill=\"#B8322A\" stroke=\"#7A1E19\" stroke-width=\"2\" opacity=\"0\"/><g id=\"th-tool\" opacity=\"0\"><g><path d=\"M236 120 L350 316\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#767D86\" stroke-width=\"22\"/><mask id=\"s3k14\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M236 120 L350 316\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"16\"/></mask><g mask=\"url(#s3k14)\"><path class=\"dk\" d=\"M236 120 L350 316\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#A2A9B1\" stroke-width=\"16\"/><path class=\"body\" d=\"M236 120 L350 316\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#CBD0D5\" stroke-width=\"14.7\" transform=\"translate(-0.4 -0.5)\" opacity=\".55\"/><path class=\"body\" d=\"M236 120 L350 316\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#CBD0D5\" stroke-width=\"12.8\" transform=\"translate(-1.1 -1.2)\"/><path class=\"hi\" d=\"M236 120 L350 316\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#EEF1F4\" stroke-width=\"8.3\" transform=\"translate(-1.7 -1.8)\" opacity=\".45\"/><path class=\"hi\" d=\"M236 120 L350 316\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#EEF1F4\" stroke-width=\"4.8\" transform=\"translate(-2.3 -2.6)\" opacity=\".8\"/><path class=\"sp\" d=\"M236 120 L350 316\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"1.6\" transform=\"translate(-3.0 -3.3)\" opacity=\".5\"/></g></g><path d=\"M350 316 C362 338 376 348 392 358\" fill=\"none\" stroke=\"#767D86\" stroke-width=\"6\" stroke-linecap=\"round\"/></g><g id=\"l-g\"><path class=\"lead\" d=\"M650 208 L690 420\"/><circle class=\"dot\" cx=\"690\" cy=\"420\" r=\"6\"/><text x=\"660\" y=\"220\" text-anchor=\"start\">gum</text></g><g id=\"l-v\"><path class=\"lead\" d=\"M216 628 L228 520\"/><circle class=\"dot\" cx=\"228\" cy=\"520\" r=\"6\"/><text x=\"226\" y=\"640\" text-anchor=\"start\">vein:</text><text x=\"226\" y=\"676\" text-anchor=\"start\">to the</text><text x=\"226\" y=\"712\" text-anchor=\"start\">new valve</text></g>\n</svg>\n",
+   "hidden": [],
+   "steps": [
+    {
+     "cue": "s",
+     "do": "show",
+     "target": "#th-tool"
+    },
+    {
+     "cue": "s",
+     "do": "to",
+     "target": "#th-tool",
+     "until": "t",
+     "dur": 0.3,
+     "loop": true,
+     "to": {
+      "x": 5,
+      "y": -7
+     }
+    },
+    {
+     "cue": "s",
+     "do": "note",
+     "note": "Deep cleaning scrapes under the gum."
+    },
+    {
+     "cue": "b",
+     "do": "pulse",
+     "target": "#th-bugs",
+     "times": 2,
+     "note": "Streptococci live at the gum margin."
+    },
+    {
+     "cue": "t",
+     "do": "show",
+     "target": "#th-cut"
+    },
+    {
+     "cue": "t",
+     "do": "flow",
+     "path": "#f-th",
+     "color": "#6B4FA0",
+     "r": 7,
+     "count": 6,
+     "dur": 1.6,
+     "note": "The gum tears: bacteria enter the blood."
+    },
+    {
+     "cue": "v",
+     "do": "show",
+     "target": "#l-v",
+     "note": "A prosthetic valve: the highest risk."
+    }
+   ]
+  },
+  {
+   "type": "draw",
+   "title": "One dose, timed",
+   "say": "{p}So one dose of amoxicillin, two grams by mouth, is given thirty to sixty minutes before: {l}the blood level is at its peak just as the bacteria arrive. {n}Nothing is needed afterwards.",
+   "svg": "<svg viewBox=\"0 150 960 600\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M70 520 L890 520\" stroke=\"#25282D\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M872 506 L890 520 L872 534\" fill=\"none\" stroke=\"#25282D\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path id=\"curve\" d=\"M220 520 C290 520 380 240 520 240 C640 240 760 400 890 470\" fill=\"none\" stroke=\"#2E7D66\" stroke-width=\"8\" stroke-linecap=\"round\"/><text id=\"t-cv\" x=\"520\" y=\"206\" text-anchor=\"middle\">amoxicillin in the blood</text><g id=\"amox\" transform=\"translate(220 440)\"><g class=\"pl\"><g transform=\"rotate(-28) scale(1.2)\"><g><defs><radialGradient id=\"s4k31\" cx=\"0.3\" cy=\"0.25\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#F6DC93\"/><stop offset=\".5\" stop-color=\"#E6B94F\"/><stop offset=\"1\" stop-color=\"#C3952E\"/></radialGradient><radialGradient id=\"s4k32\" cx=\"0.3\" cy=\"0.22\" r=\".36\"><stop offset=\"0\" stop-color=\"#fff\" stop-opacity=\".5\"/><stop offset=\".45\" stop-color=\"#fff\" stop-opacity=\".16\"/><stop offset=\"1\" stop-color=\"#fff\" stop-opacity=\"0\"/></radialGradient><linearGradient id=\"s4k33\" x1=\".15\" y1=\".05\" x2=\".95\" y2=\".98\"><stop offset=\".5\" stop-color=\"#9A7420\" stop-opacity=\"0\"/><stop offset=\"1\" stop-color=\"#9A7420\" stop-opacity=\".46\"/></linearGradient><clipPath id=\"s4k34\"><path d=\"M0 -25 L-36 -25 C-70 -25 -70 25 -36 25 L0 25 Z\"/></clipPath></defs><path class=\"body\" d=\"M0 -25 L-36 -25 C-70 -25 -70 25 -36 25 L0 25 Z\" fill=\"url(#s4k31)\" stroke=\"#9A7420\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M0 -25 L-36 -25 C-70 -25 -70 25 -36 25 L0 25 Z\" fill=\"url(#s4k33)\" stroke=\"none\"/><path d=\"M0 -25 L-36 -25 C-70 -25 -70 25 -36 25 L0 25 Z\" fill=\"url(#s4k32)\" stroke=\"none\"/><g clip-path=\"url(#s4k34)\"><path d=\"M0 -25 L-36 -25 C-70 -25 -70 25 -36 25 L0 25 Z\" fill=\"none\" stroke=\"#C3952E\" stroke-width=\"34\" opacity=\".09\"/><path d=\"M0 -25 L-36 -25 C-70 -25 -70 25 -36 25 L0 25 Z\" fill=\"none\" stroke=\"#C3952E\" stroke-width=\"16\" opacity=\".12\"/></g></g><g><defs><radialGradient id=\"s4k35\" cx=\"0.3\" cy=\"0.25\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#F2EFE9\"/><stop offset=\".5\" stop-color=\"#DDD8CF\"/><stop offset=\"1\" stop-color=\"#BBB5A9\"/></radialGradient><radialGradient id=\"s4k36\" cx=\"0.3\" cy=\"0.22\" r=\".36\"><stop offset=\"0\" stop-color=\"#fff\" stop-opacity=\".5\"/><stop offset=\".45\" stop-color=\"#fff\" stop-opacity=\".16\"/><stop offset=\"1\" stop-color=\"#fff\" stop-opacity=\"0\"/></radialGradient><linearGradient id=\"s4k37\" x1=\".15\" y1=\".05\" x2=\".95\" y2=\".98\"><stop offset=\".5\" stop-color=\"#8F8A80\" stop-opacity=\"0\"/><stop offset=\"1\" stop-color=\"#8F8A80\" stop-opacity=\".46\"/></linearGradient><clipPath id=\"s4k38\"><path d=\"M0 -25 L36 -25 C70 -25 70 25 36 25 L0 25 Z\"/></clipPath></defs><path class=\"body\" d=\"M0 -25 L36 -25 C70 -25 70 25 36 25 L0 25 Z\" fill=\"url(#s4k35)\" stroke=\"#8F8A80\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M0 -25 L36 -25 C70 -25 70 25 36 25 L0 25 Z\" fill=\"url(#s4k37)\" stroke=\"none\"/><path d=\"M0 -25 L36 -25 C70 -25 70 25 36 25 L0 25 Z\" fill=\"url(#s4k36)\" stroke=\"none\"/><g clip-path=\"url(#s4k38)\"><path d=\"M0 -25 L36 -25 C70 -25 70 25 36 25 L0 25 Z\" fill=\"none\" stroke=\"#BBB5A9\" stroke-width=\"34\" opacity=\".09\"/><path d=\"M0 -25 L36 -25 C70 -25 70 25 36 25 L0 25 Z\" fill=\"none\" stroke=\"#BBB5A9\" stroke-width=\"16\" opacity=\".12\"/></g></g></g></g></g><g id=\"tkA\"><path d=\"M220 504 L220 536\" stroke=\"#25282D\" stroke-width=\"6\" stroke-linecap=\"round\"/><text x=\"220\" y=\"582\" text-anchor=\"middle\">amoxicillin 2 g</text><text x=\"220\" y=\"622\" text-anchor=\"middle\">one dose</text></g><g id=\"tkB\"><path d=\"M520 504 L520 536\" stroke=\"#25282D\" stroke-width=\"6\" stroke-linecap=\"round\"/><text x=\"520\" y=\"582\" text-anchor=\"middle\">deep cleaning</text><text x=\"520\" y=\"622\" text-anchor=\"middle\">30 to 60 min later</text></g><g id=\"tkC\"><path d=\"M800 504 L800 536\" stroke=\"#25282D\" stroke-width=\"6\" stroke-linecap=\"round\"/><text x=\"800\" y=\"582\" text-anchor=\"middle\">afterwards</text><text x=\"800\" y=\"622\" text-anchor=\"middle\">no more doses</text></g><g id=\"bugsT\" transform=\"translate(0 140)\"><circle cx=\"470\" cy=\"352\" r=\"11\" fill=\"#6B4FA0\" stroke=\"#3E2C66\" stroke-width=\"2\"/><circle cx=\"490\" cy=\"337\" r=\"11\" fill=\"#6B4FA0\" stroke=\"#3E2C66\" stroke-width=\"2\"/><circle cx=\"510\" cy=\"346\" r=\"11\" fill=\"#6B4FA0\" stroke=\"#3E2C66\" stroke-width=\"2\"/><circle cx=\"530\" cy=\"331\" r=\"11\" fill=\"#6B4FA0\" stroke=\"#3E2C66\" stroke-width=\"2\"/><circle cx=\"550\" cy=\"340\" r=\"11\" fill=\"#6B4FA0\" stroke=\"#3E2C66\" stroke-width=\"2\"/><circle cx=\"570\" cy=\"325\" r=\"11\" fill=\"#6B4FA0\" stroke=\"#3E2C66\" stroke-width=\"2\"/></g><g id=\"late\"><g id=\"pilA\" transform=\"translate(745 694)\"><g class=\"pl\"><g transform=\"rotate(-28) scale(1.0)\"><g><defs><radialGradient id=\"s4k15\" cx=\"0.3\" cy=\"0.25\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#F6DC93\"/><stop offset=\".5\" stop-color=\"#E6B94F\"/><stop offset=\"1\" stop-color=\"#C3952E\"/></radialGradient><radialGradient id=\"s4k16\" cx=\"0.3\" cy=\"0.22\" r=\".36\"><stop offset=\"0\" stop-color=\"#fff\" stop-opacity=\".5\"/><stop offset=\".45\" stop-color=\"#fff\" stop-opacity=\".16\"/><stop offset=\"1\" stop-color=\"#fff\" stop-opacity=\"0\"/></radialGradient><linearGradient id=\"s4k17\" x1=\".15\" y1=\".05\" x2=\".95\" y2=\".98\"><stop offset=\".5\" stop-color=\"#9A7420\" stop-opacity=\"0\"/><stop offset=\"1\" stop-color=\"#9A7420\" stop-opacity=\".46\"/></linearGradient><clipPath id=\"s4k18\"><path d=\"M0 -25 L-36 -25 C-70 -25 -70 25 -36 25 L0 25 Z\"/></clipPath></defs><path class=\"body\" d=\"M0 -25 L-36 -25 C-70 -25 -70 25 -36 25 L0 25 Z\" fill=\"url(#s4k15)\" stroke=\"#9A7420\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M0 -25 L-36 -25 C-70 -25 -70 25 -36 25 L0 25 Z\" fill=\"url(#s4k17)\" stroke=\"none\"/><path d=\"M0 -25 L-36 -25 C-70 -25 -70 25 -36 25 L0 25 Z\" fill=\"url(#s4k16)\" stroke=\"none\"/><g clip-path=\"url(#s4k18)\"><path d=\"M0 -25 L-36 -25 C-70 -25 -70 25 -36 25 L0 25 Z\" fill=\"none\" stroke=\"#C3952E\" stroke-width=\"34\" opacity=\".09\"/><path d=\"M0 -25 L-36 -25 C-70 -25 -70 25 -36 25 L0 25 Z\" fill=\"none\" stroke=\"#C3952E\" stroke-width=\"16\" opacity=\".12\"/></g></g><g><defs><radialGradient id=\"s4k19\" cx=\"0.3\" cy=\"0.25\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#F2EFE9\"/><stop offset=\".5\" stop-color=\"#DDD8CF\"/><stop offset=\"1\" stop-color=\"#BBB5A9\"/></radialGradient><radialGradient id=\"s4k20\" cx=\"0.3\" cy=\"0.22\" r=\".36\"><stop offset=\"0\" stop-color=\"#fff\" stop-opacity=\".5\"/><stop offset=\".45\" stop-color=\"#fff\" stop-opacity=\".16\"/><stop offset=\"1\" stop-color=\"#fff\" stop-opacity=\"0\"/></radialGradient><linearGradient id=\"s4k21\" x1=\".15\" y1=\".05\" x2=\".95\" y2=\".98\"><stop offset=\".5\" stop-color=\"#8F8A80\" stop-opacity=\"0\"/><stop offset=\"1\" stop-color=\"#8F8A80\" stop-opacity=\".46\"/></linearGradient><clipPath id=\"s4k22\"><path d=\"M0 -25 L36 -25 C70 -25 70 25 36 25 L0 25 Z\"/></clipPath></defs><path class=\"body\" d=\"M0 -25 L36 -25 C70 -25 70 25 36 25 L0 25 Z\" fill=\"url(#s4k19)\" stroke=\"#8F8A80\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M0 -25 L36 -25 C70 -25 70 25 36 25 L0 25 Z\" fill=\"url(#s4k21)\" stroke=\"none\"/><path d=\"M0 -25 L36 -25 C70 -25 70 25 36 25 L0 25 Z\" fill=\"url(#s4k20)\" stroke=\"none\"/><g clip-path=\"url(#s4k22)\"><path d=\"M0 -25 L36 -25 C70 -25 70 25 36 25 L0 25 Z\" fill=\"none\" stroke=\"#BBB5A9\" stroke-width=\"34\" opacity=\".09\"/><path d=\"M0 -25 L36 -25 C70 -25 70 25 36 25 L0 25 Z\" fill=\"none\" stroke=\"#BBB5A9\" stroke-width=\"16\" opacity=\".12\"/></g></g></g></g></g><g id=\"pilB\" transform=\"translate(855 694)\"><g class=\"pl\"><g transform=\"rotate(-28) scale(1.0)\"><g><defs><radialGradient id=\"s4k23\" cx=\"0.3\" cy=\"0.25\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#F6DC93\"/><stop offset=\".5\" stop-color=\"#E6B94F\"/><stop offset=\"1\" stop-color=\"#C3952E\"/></radialGradient><radialGradient id=\"s4k24\" cx=\"0.3\" cy=\"0.22\" r=\".36\"><stop offset=\"0\" stop-color=\"#fff\" stop-opacity=\".5\"/><stop offset=\".45\" stop-color=\"#fff\" stop-opacity=\".16\"/><stop offset=\"1\" stop-color=\"#fff\" stop-opacity=\"0\"/></radialGradient><linearGradient id=\"s4k25\" x1=\".15\" y1=\".05\" x2=\".95\" y2=\".98\"><stop offset=\".5\" stop-color=\"#9A7420\" stop-opacity=\"0\"/><stop offset=\"1\" stop-color=\"#9A7420\" stop-opacity=\".46\"/></linearGradient><clipPath id=\"s4k26\"><path d=\"M0 -25 L-36 -25 C-70 -25 -70 25 -36 25 L0 25 Z\"/></clipPath></defs><path class=\"body\" d=\"M0 -25 L-36 -25 C-70 -25 -70 25 -36 25 L0 25 Z\" fill=\"url(#s4k23)\" stroke=\"#9A7420\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M0 -25 L-36 -25 C-70 -25 -70 25 -36 25 L0 25 Z\" fill=\"url(#s4k25)\" stroke=\"none\"/><path d=\"M0 -25 L-36 -25 C-70 -25 -70 25 -36 25 L0 25 Z\" fill=\"url(#s4k24)\" stroke=\"none\"/><g clip-path=\"url(#s4k26)\"><path d=\"M0 -25 L-36 -25 C-70 -25 -70 25 -36 25 L0 25 Z\" fill=\"none\" stroke=\"#C3952E\" stroke-width=\"34\" opacity=\".09\"/><path d=\"M0 -25 L-36 -25 C-70 -25 -70 25 -36 25 L0 25 Z\" fill=\"none\" stroke=\"#C3952E\" stroke-width=\"16\" opacity=\".12\"/></g></g><g><defs><radialGradient id=\"s4k27\" cx=\"0.3\" cy=\"0.25\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#F2EFE9\"/><stop offset=\".5\" stop-color=\"#DDD8CF\"/><stop offset=\"1\" stop-color=\"#BBB5A9\"/></radialGradient><radialGradient id=\"s4k28\" cx=\"0.3\" cy=\"0.22\" r=\".36\"><stop offset=\"0\" stop-color=\"#fff\" stop-opacity=\".5\"/><stop offset=\".45\" stop-color=\"#fff\" stop-opacity=\".16\"/><stop offset=\"1\" stop-color=\"#fff\" stop-opacity=\"0\"/></radialGradient><linearGradient id=\"s4k29\" x1=\".15\" y1=\".05\" x2=\".95\" y2=\".98\"><stop offset=\".5\" stop-color=\"#8F8A80\" stop-opacity=\"0\"/><stop offset=\"1\" stop-color=\"#8F8A80\" stop-opacity=\".46\"/></linearGradient><clipPath id=\"s4k30\"><path d=\"M0 -25 L36 -25 C70 -25 70 25 36 25 L0 25 Z\"/></clipPath></defs><path class=\"body\" d=\"M0 -25 L36 -25 C70 -25 70 25 36 25 L0 25 Z\" fill=\"url(#s4k27)\" stroke=\"#8F8A80\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M0 -25 L36 -25 C70 -25 70 25 36 25 L0 25 Z\" fill=\"url(#s4k29)\" stroke=\"none\"/><path d=\"M0 -25 L36 -25 C70 -25 70 25 36 25 L0 25 Z\" fill=\"url(#s4k28)\" stroke=\"none\"/><g clip-path=\"url(#s4k30)\"><path d=\"M0 -25 L36 -25 C70 -25 70 25 36 25 L0 25 Z\" fill=\"none\" stroke=\"#BBB5A9\" stroke-width=\"34\" opacity=\".09\"/><path d=\"M0 -25 L36 -25 C70 -25 70 25 36 25 L0 25 Z\" fill=\"none\" stroke=\"#BBB5A9\" stroke-width=\"16\" opacity=\".12\"/></g></g></g></g></g><path d=\"M715 672 L775 716 M715 716 L775 672\" fill=\"none\" stroke=\"#D63C20\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M825 672 L885 716 M825 716 L885 672\" fill=\"none\" stroke=\"#D63C20\" stroke-width=\"8\" stroke-linecap=\"round\"/></g>\n</svg>\n",
+   "hidden": [],
+   "steps": [
+    {
+     "cue": "p",
+     "do": "show",
+     "target": "#amox"
+    },
+    {
+     "cue": "p",
+     "do": "show",
+     "target": "#tkA",
+     "note": "One dose: amoxicillin 2 g by mouth."
+    },
+    {
+     "cue": "p",
+     "do": "draw",
+     "target": "#curve",
+     "dur": 3.0,
+     "at": 0.8
+    },
+    {
+     "cue": "p",
+     "do": "show",
+     "target": "#t-cv",
+     "at": 1.2
+    },
+    {
+     "cue": "l",
+     "do": "show",
+     "target": "#tkB"
+    },
+    {
+     "cue": "l",
+     "do": "show",
+     "target": "#bugsT"
+    },
+    {
+     "cue": "l",
+     "do": "to",
+     "target": "#bugsT",
+     "dur": 1.0,
+     "at": 0.3,
+     "to": {
+      "x": 0,
+      "y": 0
+     }
+    },
+    {
+     "cue": "l",
+     "do": "to",
+     "target": "#bugsT",
+     "dur": 1.2,
+     "at": 1.8,
+     "note": "Peak level just as the bacteria arrive.",
+     "to": {
+      "opacity": 0.12
+     }
+    },
+    {
+     "cue": "n",
+     "do": "show",
+     "target": "#tkC"
+    },
+    {
+     "cue": "n",
+     "do": "show",
+     "target": "#late",
+     "note": "Nothing is needed afterwards."
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{a}Extra doses afterwards add nothing. {c}Azithromycin is for penicillin allergy. {d}And giving nothing ignores a prosthetic valve.",
+   "items": [
+    {
+     "cue": "a",
+     "option": 0,
+     "why": "Doses afterwards **add nothing.**"
+    },
+    {
+     "cue": "c",
+     "option": 2,
+     "why": "Only for **penicillin allergy.**"
+    },
+    {
+     "cue": "d",
+     "option": 3,
+     "why": "A prosthetic valve is **highest risk.**"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Prosthetic valve, work on the gums: prophylaxis. {b}One dose before, nothing after. {answer}Amoxicillin two grams, thirty to sixty minutes before.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Prosthetic valve + gum work: **prophylaxis**"
+    },
+    {
+     "cue": "b",
+     "text": "**One dose** before, nothing after"
+    }
+   ],
+   "answer": "**Amoxicillin 2 g, 30 to 60 min before**"
+  }
+ ],
+ "look": "plate"
+}

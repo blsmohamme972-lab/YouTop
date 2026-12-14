@@ -1,0 +1,242 @@
+{
+ "id": "sesat-q0113",
+ "std": 3,
+ "topic": "Bleeding that will not stop",
+ "source": "SESAT 13 · Q113",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. After arch replacement under circulatory arrest, a patient bleeds diffusely. Heparin is reversed, platelets and clotting factors are corrected, there is no surgical bleeding, and topical agents have failed. The next step?",
+   "text": "After root, ascending and arch replacement with circulatory arrest: **diffuse bleeding.** Heparin reversed, platelets given, labs corrected, **no surgical bleeding,** topical agents failed.",
+   "ask": "The best next step?"
+  },
+  {
+   "type": "answer",
+   "say": "The answer is {reveal}A. {state}Low-dose recombinant activated factor seven.",
+   "options": [
+    "Administer low-dose recombinant activated factor VII",
+    "Return to cardiopulmonary bypass and warm the patient to 38 °C",
+    "Transfuse cryoprecipitate",
+    "Transfuse fresh frozen plasma"
+   ],
+   "correct": 0,
+   "statement": "**Low-dose recombinant factor VIIa.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Everything standard has been done",
+   "say": "{h}Heparin has been reversed, {p}platelets given, {l}the laboratory values corrected, {s}no surgical bleeder found, {t}and topical agents tried. {o}And the field still oozes.",
+   "svg": "<svg viewBox=\"0 90 960 600\" xmlns=\"http://www.w3.org/2000/svg\">\n<g id=\"rowA\"><rect x=\"50\" y=\"130\" width=\"52\" height=\"52\" rx=\"11\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"4\"/><path d=\"M61 156 L73 169 L93 141\" fill=\"none\" stroke=\"#2E7D66\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text class=\"big\" x=\"122\" y=\"170\" text-anchor=\"start\">heparin reversed</text></g><g id=\"rowB\"><rect x=\"50\" y=\"220\" width=\"52\" height=\"52\" rx=\"11\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"4\"/><path d=\"M61 246 L73 259 L93 231\" fill=\"none\" stroke=\"#2E7D66\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text class=\"big\" x=\"122\" y=\"260\" text-anchor=\"start\">platelets given</text></g><g id=\"rowC\"><rect x=\"50\" y=\"310\" width=\"52\" height=\"52\" rx=\"11\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"4\"/><path d=\"M61 336 L73 349 L93 321\" fill=\"none\" stroke=\"#2E7D66\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text class=\"big\" x=\"122\" y=\"350\" text-anchor=\"start\">labs corrected</text></g><g id=\"rowD\"><rect x=\"50\" y=\"400\" width=\"52\" height=\"52\" rx=\"11\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"4\"/><path d=\"M61 426 L73 439 L93 411\" fill=\"none\" stroke=\"#2E7D66\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text class=\"big\" x=\"122\" y=\"440\" text-anchor=\"start\">no surgical bleeder</text></g><g id=\"rowE\"><rect x=\"50\" y=\"490\" width=\"52\" height=\"52\" rx=\"11\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"4\"/><path d=\"M61 516 L73 529 L93 501\" fill=\"none\" stroke=\"#2E7D66\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text class=\"big\" x=\"122\" y=\"530\" text-anchor=\"start\">topical agents tried</text></g><g id=\"field\"><path class=\"muscle\" d=\"M670 150 C750 130 860 130 940 150 L940 420 C860 440 750 440 670 420 Z\"/><path d=\"M670 150 C750 130 860 130 940 150 L940 420 C860 440 750 440 670 420 Z\" fill=\"url(#hatch)\" stroke=\"none\" opacity=\".55\"/><defs><linearGradient id=\"s3k2\" x1=\".05\" y1=\"0\" x2=\".8\" y2=\".9\"><stop offset=\"0\" stop-color=\"#fff\" stop-opacity=\".34\"/><stop offset=\".5\" stop-color=\"#fff\" stop-opacity=\"0\"/></linearGradient></defs><path d=\"M670 150 C750 130 860 130 940 150 L940 420 C860 440 750 440 670 420 Z\" fill=\"url(#s3k2)\" stroke=\"none\"/><mask id=\"s3k1\"><path d=\"M670 150 C750 130 860 130 940 150 L940 420 C860 440 750 440 670 420 Z\" fill=\"#fff\"/><path d=\"M670 150 C750 130 860 130 940 150 L940 420 C860 440 750 440 670 420 Z\" fill=\"#000\" transform=\"translate(-9 -11)\"/></mask><path class=\"shade\" d=\"M670 150 C750 130 860 130 940 150 L940 420 C860 440 750 440 670 420 Z\" mask=\"url(#s3k1)\"/></g><ellipse id=\"pool\" cx=\"805\" cy=\"640\" rx=\"110\" ry=\"20\" fill=\"#9E2A22\"/><path id=\"f-oa\" d=\"M725 400 L725 632\" fill=\"none\" stroke=\"none\"/><path id=\"f-ob\" d=\"M805 410 L805 636\" fill=\"none\" stroke=\"none\"/><path id=\"f-oc\" d=\"M885 400 L885 630\" fill=\"none\" stroke=\"none\"/>\n</svg>\n",
+   "hidden": [],
+   "steps": [
+    {
+     "do": "flow",
+     "path": "#f-oa",
+     "color": "#B8322A",
+     "r": 7,
+     "count": 2,
+     "dur": 1.8
+    },
+    {
+     "do": "flow",
+     "path": "#f-ob",
+     "color": "#B8322A",
+     "r": 7,
+     "count": 2,
+     "dur": 2.1
+    },
+    {
+     "do": "flow",
+     "path": "#f-oc",
+     "color": "#B8322A",
+     "r": 7,
+     "count": 2,
+     "dur": 1.6
+    },
+    {
+     "cue": "h",
+     "do": "show",
+     "target": "#rowA",
+     "note": "Heparin reversed,"
+    },
+    {
+     "cue": "p",
+     "do": "show",
+     "target": "#rowB",
+     "note": "platelets given,"
+    },
+    {
+     "cue": "l",
+     "do": "show",
+     "target": "#rowC",
+     "note": "laboratory values corrected,"
+    },
+    {
+     "cue": "s",
+     "do": "show",
+     "target": "#rowD",
+     "note": "no surgical bleeder,"
+    },
+    {
+     "cue": "t",
+     "do": "show",
+     "target": "#rowE",
+     "note": "topical agents tried."
+    },
+    {
+     "cue": "o",
+     "do": "to",
+     "target": "#pool",
+     "dur": 1.6,
+     "note": "And the field still oozes.",
+     "to": {
+      "scaleX": 1.3,
+      "scaleY": 1.3,
+      "svgOrigin": "805 640"
+     }
+    }
+   ]
+  },
+  {
+   "type": "draw",
+   "title": "A burst of thrombin",
+   "say": "{f}Activated factor seven binds tissue factor at the wound, {b}and sets off a burst of thrombin on the platelets. {c}Fibrin forms, and the oozing stops. {r}But it can clot vessels and grafts too, so the dose is kept low.",
+   "svg": "<svg viewBox=\"0 40 960 640\" xmlns=\"http://www.w3.org/2000/svg\">\n<rect x=\"30\" y=\"110\" width=\"900\" height=\"220\" fill=\"#F5D3CC\"/><g><path class=\"tissue\" d=\"M30 70 L930 70 L930 110 L30 110 Z\"/><defs><linearGradient id=\"s4k4\" x1=\".05\" y1=\"0\" x2=\".8\" y2=\".9\"><stop offset=\"0\" stop-color=\"#fff\" stop-opacity=\".34\"/><stop offset=\".5\" stop-color=\"#fff\" stop-opacity=\"0\"/></linearGradient></defs><path d=\"M30 70 L930 70 L930 110 L30 110 Z\" fill=\"url(#s4k4)\" stroke=\"none\"/><mask id=\"s4k3\"><path d=\"M30 70 L930 70 L930 110 L30 110 Z\" fill=\"#fff\"/><path d=\"M30 70 L930 70 L930 110 L30 110 Z\" fill=\"#000\" transform=\"translate(-9 -11)\"/></mask><path class=\"shade\" d=\"M30 70 L930 70 L930 110 L30 110 Z\" mask=\"url(#s4k3)\"/></g><g><path class=\"tissue\" d=\"M30 330 L350 330 L350 420 L30 420 Z\"/><defs><linearGradient id=\"s4k6\" x1=\".05\" y1=\"0\" x2=\".8\" y2=\".9\"><stop offset=\"0\" stop-color=\"#fff\" stop-opacity=\".34\"/><stop offset=\".5\" stop-color=\"#fff\" stop-opacity=\"0\"/></linearGradient></defs><path d=\"M30 330 L350 330 L350 420 L30 420 Z\" fill=\"url(#s4k6)\" stroke=\"none\"/><mask id=\"s4k5\"><path d=\"M30 330 L350 330 L350 420 L30 420 Z\" fill=\"#fff\"/><path d=\"M30 330 L350 330 L350 420 L30 420 Z\" fill=\"#000\" transform=\"translate(-9 -11)\"/></mask><path class=\"shade\" d=\"M30 330 L350 330 L350 420 L30 420 Z\" mask=\"url(#s4k5)\"/></g><g><path class=\"tissue\" d=\"M610 330 L930 330 L930 420 L610 420 Z\"/><defs><linearGradient id=\"s4k8\" x1=\".05\" y1=\"0\" x2=\".8\" y2=\".9\"><stop offset=\"0\" stop-color=\"#fff\" stop-opacity=\".34\"/><stop offset=\".5\" stop-color=\"#fff\" stop-opacity=\"0\"/></linearGradient></defs><path d=\"M610 330 L930 330 L930 420 L610 420 Z\" fill=\"url(#s4k8)\" stroke=\"none\"/><mask id=\"s4k7\"><path d=\"M610 330 L930 330 L930 420 L610 420 Z\" fill=\"#fff\"/><path d=\"M610 330 L930 330 L930 420 L610 420 Z\" fill=\"#000\" transform=\"translate(-9 -11)\"/></mask><path class=\"shade\" d=\"M610 330 L930 330 L930 420 L610 420 Z\" mask=\"url(#s4k7)\"/></g><g id=\"tfs\"><rect x=\"341\" y=\"338\" width=\"18\" height=\"20\" rx=\"3\" fill=\"#E0A526\" stroke=\"#8C6510\" stroke-width=\"2.5\"/><rect x=\"601\" y=\"338\" width=\"18\" height=\"20\" rx=\"3\" fill=\"#E0A526\" stroke=\"#8C6510\" stroke-width=\"2.5\"/><rect x=\"341\" y=\"365\" width=\"18\" height=\"20\" rx=\"3\" fill=\"#E0A526\" stroke=\"#8C6510\" stroke-width=\"2.5\"/><rect x=\"601\" y=\"365\" width=\"18\" height=\"20\" rx=\"3\" fill=\"#E0A526\" stroke=\"#8C6510\" stroke-width=\"2.5\"/><rect x=\"341\" y=\"392\" width=\"18\" height=\"20\" rx=\"3\" fill=\"#E0A526\" stroke=\"#8C6510\" stroke-width=\"2.5\"/><rect x=\"601\" y=\"392\" width=\"18\" height=\"20\" rx=\"3\" fill=\"#E0A526\" stroke=\"#8C6510\" stroke-width=\"2.5\"/></g><ellipse id=\"pool\" cx=\"480\" cy=\"640\" rx=\"130\" ry=\"20\" fill=\"#9E2A22\"/><g id=\"plts\"><ellipse cx=\"400\" cy=\"352\" rx=\"26\" ry=\"16\" fill=\"#F3E3A8\" stroke=\"#A8935F\" stroke-width=\"3\"/><ellipse cx=\"452\" cy=\"370\" rx=\"26\" ry=\"16\" fill=\"#F3E3A8\" stroke=\"#A8935F\" stroke-width=\"3\"/><ellipse cx=\"508\" cy=\"350\" rx=\"26\" ry=\"16\" fill=\"#F3E3A8\" stroke=\"#A8935F\" stroke-width=\"3\"/><ellipse cx=\"560\" cy=\"372\" rx=\"26\" ry=\"16\" fill=\"#F3E3A8\" stroke=\"#A8935F\" stroke-width=\"3\"/><ellipse cx=\"426\" cy=\"396\" rx=\"26\" ry=\"16\" fill=\"#F3E3A8\" stroke=\"#A8935F\" stroke-width=\"3\"/><ellipse cx=\"482\" cy=\"404\" rx=\"26\" ry=\"16\" fill=\"#F3E3A8\" stroke=\"#A8935F\" stroke-width=\"3\"/><ellipse cx=\"536\" cy=\"398\" rx=\"26\" ry=\"16\" fill=\"#F3E3A8\" stroke=\"#A8935F\" stroke-width=\"3\"/><ellipse cx=\"480\" cy=\"334\" rx=\"26\" ry=\"16\" fill=\"#F3E3A8\" stroke=\"#A8935F\" stroke-width=\"3\"/></g><g id=\"fsev\" transform=\"translate(-230 -120)\"><circle cx=\"372\" cy=\"346\" r=\"16\" fill=\"#4F6FD0\" stroke=\"#27407F\" stroke-width=\"3\"/><circle cx=\"372\" cy=\"386\" r=\"16\" fill=\"#4F6FD0\" stroke=\"#27407F\" stroke-width=\"3\"/><circle cx=\"588\" cy=\"346\" r=\"16\" fill=\"#4F6FD0\" stroke=\"#27407F\" stroke-width=\"3\"/><circle cx=\"588\" cy=\"386\" r=\"16\" fill=\"#4F6FD0\" stroke=\"#27407F\" stroke-width=\"3\"/><circle cx=\"480\" cy=\"318\" r=\"16\" fill=\"#4F6FD0\" stroke=\"#27407F\" stroke-width=\"3\"/></g><g id=\"thr\"><path d=\"M424 296 L431 311 L446 318 L431 325 L424 340 L417 325 L402 318 L417 311 Z\" fill=\"#F4C542\" stroke=\"#8C6510\" stroke-width=\"2.5\"/><path d=\"M540 294 L547 309 L562 316 L547 323 L540 338 L533 323 L518 316 L533 309 Z\" fill=\"#F4C542\" stroke=\"#8C6510\" stroke-width=\"2.5\"/><path d=\"M392 402 L399 417 L414 424 L399 431 L392 446 L385 431 L370 424 L385 417 Z\" fill=\"#F4C542\" stroke=\"#8C6510\" stroke-width=\"2.5\"/><path d=\"M572 404 L579 419 L594 426 L579 433 L572 448 L565 433 L550 426 L565 419 Z\" fill=\"#F4C542\" stroke=\"#8C6510\" stroke-width=\"2.5\"/><path d=\"M482 418 L489 433 L504 440 L489 447 L482 462 L475 447 L460 440 L475 433 Z\" fill=\"#F4C542\" stroke=\"#8C6510\" stroke-width=\"2.5\"/></g><path id=\"fib\" d=\"M356 340 L604 384 M356 380 L604 344 M360 412 L600 398 M390 334 L570 414 M570 334 L390 414\" fill=\"none\" stroke=\"#6B4A2A\" stroke-width=\"6\" stroke-linecap=\"round\"/><text id=\"t-sv\" class=\"big\" x=\"60\" y=\"160\" text-anchor=\"start\">factor VIIa</text><text x=\"890\" y=\"160\" text-anchor=\"end\">blood</text><g id=\"l-tf\"><path class=\"lead\" d=\"M284 508 L348 404\"/><circle class=\"dot\" cx=\"348\" cy=\"404\" r=\"6\"/><text x=\"50\" y=\"520\" text-anchor=\"start\">tissue factor</text><text x=\"50\" y=\"556\" text-anchor=\"start\">at the wound</text></g><g id=\"gft\"><g><path d=\"M690 490 L920 490\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8F8A80\" stroke-width=\"76\"/><mask id=\"s4k9\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M690 490 L920 490\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"70\"/></mask><g mask=\"url(#s4k9)\"><path class=\"dk\" d=\"M690 490 L920 490\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9D4C8\" stroke-width=\"70\"/><path class=\"body\" d=\"M690 490 L920 490\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F4F1EA\" stroke-width=\"64.4\" transform=\"translate(-1.9 -2.1)\" opacity=\".55\"/><path class=\"body\" d=\"M690 490 L920 490\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F4F1EA\" stroke-width=\"56.0\" transform=\"translate(-4.7 -5.2)\"/><path class=\"hi\" d=\"M690 490 L920 490\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#FFFFFF\" stroke-width=\"36.4\" transform=\"translate(-7.2 -8.1)\" opacity=\".45\"/><path class=\"hi\" d=\"M690 490 L920 490\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#FFFFFF\" stroke-width=\"21.0\" transform=\"translate(-10.1 -11.2)\" opacity=\".8\"/><path class=\"sp\" d=\"M690 490 L920 490\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"4.9\" transform=\"translate(-12.9 -14.3)\" opacity=\".5\"/></g></g></g><ellipse id=\"clot\" cx=\"805\" cy=\"490\" rx=\"46\" ry=\"22\" fill=\"#7A1E19\" stroke=\"#4E0F0B\" stroke-width=\"3\"/><g id=\"t-cl\"><text x=\"805\" y=\"574\" text-anchor=\"middle\">a graft can</text><text x=\"805\" y=\"612\" text-anchor=\"middle\">clot too</text></g><text id=\"t-low\" class=\"big\" x=\"805\" y=\"666\" text-anchor=\"middle\">low dose</text><path id=\"f-lk\" d=\"M150 220 C300 220 440 250 480 330 L480 430 L480 630\" fill=\"none\" stroke=\"none\"/>\n</svg>\n",
+   "hidden": [],
+   "steps": [
+    {
+     "do": "flow",
+     "path": "#f-lk",
+     "color": "#B8322A",
+     "r": 8,
+     "count": 4,
+     "dur": 2.4,
+     "until": "c"
+    },
+    {
+     "cue": "f",
+     "do": "show",
+     "target": "#fsev"
+    },
+    {
+     "cue": "f",
+     "do": "show",
+     "target": "#t-sv"
+    },
+    {
+     "cue": "f",
+     "do": "to",
+     "target": "#fsev",
+     "dur": 1.6,
+     "at": 0.3,
+     "to": {
+      "x": 0,
+      "y": 0
+     }
+    },
+    {
+     "cue": "f",
+     "do": "show",
+     "target": "#l-tf",
+     "at": 1.6,
+     "note": "VIIa binds tissue factor at the wound,"
+    },
+    {
+     "cue": "b",
+     "do": "show",
+     "target": "#thr"
+    },
+    {
+     "cue": "b",
+     "do": "pulse",
+     "target": "#thr",
+     "times": 3,
+     "at": 0.2,
+     "note": "a burst of thrombin on the platelets."
+    },
+    {
+     "cue": "c",
+     "do": "draw",
+     "target": "#fib",
+     "dur": 1.6
+    },
+    {
+     "cue": "c",
+     "do": "to",
+     "target": "#plts",
+     "dur": 1.2,
+     "note": "Fibrin forms, and the oozing stops.",
+     "to": {
+      "scale": 0.94,
+      "svgOrigin": "480 366"
+     }
+    },
+    {
+     "cue": "r",
+     "do": "show",
+     "target": "#gft"
+    },
+    {
+     "cue": "r",
+     "do": "show",
+     "target": "#clot",
+     "at": 0.6
+    },
+    {
+     "cue": "r",
+     "do": "show",
+     "target": "#t-cl",
+     "at": 0.6
+    },
+    {
+     "cue": "r",
+     "do": "show",
+     "target": "#t-low",
+     "at": 1.6,
+     "note": "It can clot grafts too: keep the dose low."
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{c}More cryoprecipitate {d}or plasma adds nothing once the values are corrected. {b}Going back on bypass to rewarm means more heparin, and more bleeding.",
+   "items": [
+    {
+     "cue": "c",
+     "option": 2,
+     "why": "Values are **already corrected.**"
+    },
+    {
+     "cue": "d",
+     "option": 3,
+     "why": "Adds **nothing** more."
+    },
+    {
+     "cue": "b",
+     "option": 1,
+     "why": "More heparin: **more bleeding.**"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Refractory non-surgical bleeding, with everything corrected: {b}a rescue drug, at a low dose. {answer}Recombinant activated factor seven.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Refractory **non-surgical** bleeding"
+    },
+    {
+     "cue": "b",
+     "text": "A rescue drug, at a **low dose**"
+    }
+   ],
+   "answer": "**Low-dose recombinant factor VIIa**"
+  }
+ ],
+ "look": "plate"
+}
