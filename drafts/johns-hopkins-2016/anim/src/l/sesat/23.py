@@ -1,36 +1,35 @@
 from sb import *
 from atlas import *
-from aorta import aorta, INN
-from parts import badge
+from propk import *
+from aok import *
 
-svg = SVG("0 0 1360 1000", DEFS + tube("M220 700 L220 190", 64, "ven", "svc") + aorta() + f"""
-  <path id="flap" d="M374 640 L374 320 C380 150 660 150 666 320 L666 940" fill="none" stroke="#2C2F34" stroke-width="5" stroke-dasharray="14 8"/>
-  <path id="x1" d="M150 50 L190 90 M190 50 L150 90" stroke="#2C2F34" stroke-width="9" stroke-linecap="round"/>
-  <path id="x2" d="M380 120 L420 160 M420 120 L380 160" stroke="#2C2F34" stroke-width="9" stroke-linecap="round"/>
-  <g id="fem">{tube("M760 990 C720 970 700 960 690 945", 14, "gold", cap="round")}</g>
-  <path id="up" d="M680 940 L680 320 C680 160 380 160 370 320 L366 620" fill="none" stroke="none"/>
-  <path id="rcp" d="M220 700 L220 200" fill="none" stroke="none"/>
-  {badge("dhca", 900, 820, "deep hypothermic arrest", "#2D6CB0", 380)}
-  {lab("l-x", 900, 140, ["right axillary dissected,", "innominate from the", "false lumen"], (410, 140), "bad")}
-  {lab("l-f", 900, 620, ["femoral artery:", "quick inflow"], (720, 960), "good")}
-  {lab("l-r", 900, 400, ["retrograde cerebral", "perfusion through the SVC"], (230, 300), "good")}
-""")
+base = lambda: on(aorta(brain=True), *FLA, "ao-eff")
+dis = SVG(VB_AO, base() + lab("l-in", 384, 262, "innominate", AOP["inn"], anchor="end") + lab("l-ax", 196, 92, ["right", "axillary"], AOP["ax"], frm=(262, 132)))
+plan = SVG(VB_AO, on(base(), "ao-fl-inn", "ao-fl-rsc") + lab("l-f", 540, 960, ["femoral", "artery"], AOP["feml"], anchor="end") + txt(206, 880, "18 °C", cls="big", anchor="start", ident="t-c"))
 
-save(23, "When the usual route is dissected", "23", [
- Q("The question. A sixty-one-year-old with an acute type A dissection, tamponade and a cool right arm goes to theatre. The innominate artery arises from the false lumen, and the axillary artery is dissected. What is the best management?", "Type A, **axillary and innominate dissected**: cannulation?"),
- A("The answer is {reveal}B. {state}Femoral cannulation, deep hypothermic arrest, and retrograde cerebral perfusion.", ["Central cannulation, DHCA, RCP", "Femoral cannulation, DHCA, RCP", "Left axillary, moderate cooling, ACP", "Right axillary, DHCA, RCP"], 1, "**B**."),
+save(23, "Where to cannulate a dissected aorta", "23", [
+ Q("The question. A type A dissection with tamponade. The innominate artery arises from the false lumen, and the right axillary artery is found dissected. The best cannulation and brain protection?",
+   "Acute **type A dissection** to the iliac bifurcation; pericardial effusion with contrast. Cool right arm: **innominate artery from the false lumen**. At operation: **the axillary artery is dissected**.", ask="The best management option?"),
+ A("The answer is {reveal}B. {state}Femoral artery cannulation, deep hypothermic arrest, and retrograde cerebral perfusion.",
+   ["Central aortic cannulation with DHCA and retrograde cerebral perfusion", "Femoral artery cannulation with DHCA and retrograde cerebral perfusion", "Left axillary cannulation, moderate hypothermic arrest, antegrade cerebral perfusion", "Right axillary artery cannulation with DHCA and retrograde cerebral perfusion"], 1,
+   "**Femoral cannulation**, deep hypothermic arrest, **retrograde cerebral perfusion**."),
  DIV,
- D("Another way in, another way to the brain",
-   "{x}The usual first choice, the right axillary artery, is dissected, and the innominate artery arises from the false lumen. {f}So arterial inflow comes from the femoral artery, quick to reach in a patient with tamponade. {c}The body is cooled deeply for circulatory arrest. {r}And the brain is protected by retrograde perfusion through the superior vena cava, without touching the dissected head vessels.",
-   svg,
-   [drw("#flap", "x", dur=1.2), show("#x1", at=0.8, pop=True), show("#x2", at=1.0, pop=True), show("#l-x", at=1.0),
-    show("#fem", "f", dur=0.6), flow("#up", at=0.6, count=4, dur=2.2, color="#C0392B", r=10), show("#l-f", at=0.6, note="Femoral inflow."),
-    show("#dhca", "c", pop=True, note="Deep hypothermic arrest."),
-    flow("#rcp", "r", count=4, dur=2.0, color="#2D6CB0", r=10, note="Retrograde cerebral perfusion."), show("#l-r", at=0.4)],
-   hidden=["#flap", "#x1", "#x2", "#fem", "#dhca", "#l-x", "#l-f", "#l-r"]),
- WN("{a}Cannulating a leaking, dissected aorta with tamponade is dangerous. {d}The right axillary is itself dissected. {c}And the left axillary would not reliably reach the brain through a dissected innominate.",
-    [W("a", "Central cannulation", "**Dangerous** here."), W("d", "Right axillary", "**Dissected**."), W("c", "Left axillary, ACP", "Brain **not reliably** reached.")]),
- R("Take home. {a}Axillary dissected: femoral inflow, deep cooling, retrograde brain perfusion. {answer}B.",
-   [("a", "Axillary dissected: **femoral + DHCA + RCP**")],
-   "B"),
+ D("The usual route is torn",
+   "{d}The false channel runs from the root to the iliac arteries. {i}It feeds the innominate artery, {x}and the right axillary artery, the usual choice, is dissected too.",
+   dis,
+   [beat("#ao-heart", scale=.97, bpm=104), flow("#f-ao-fl-a", "d", color="#C9B1DE", r=6, count=5, dur=2.6, note="A false channel from the root to the iliacs."),
+    to("#ao-fl-inn", "i", opacity=1, dur=.8, note="It feeds the innominate artery."), show("#l-in", "i"),
+    to("#ao-fl-rsc", "x", opacity=1, dur=.8, note="The right axillary artery is dissected too."), show("#l-ax", "x")]),
+ D("Femoral inflow, the brain from behind",
+   "{f}So the cannula goes into the femoral artery. {c}The patient is cooled deeply and the circulation stopped. {r}The brain is perfused backwards through the superior vena cava, away from the torn vessels.",
+   plan,
+   [beat("#ao-heart", scale=.97, bpm=104, until="c"), show("#ao-can-fem", "f"), show("#l-f", "f"), flow("#f-ao-fem", "f", at=.4, color="#D9584A", r=7, count=5, dur=2.4, note="Arterial inflow through the femoral artery."),
+    show("#t-c", "c", note="Deep hypothermia, then circulatory arrest."),
+    show("#ao-svc", "r"), show("#ao-can-rcp", "r", at=.4), flow("#f-ao-rcp", "r", at=.8, color="#D9584A", r=6, count=5, dur=2.2, note="Retrograde cerebral perfusion via the SVC."),
+    pulse("#ao-brain", "r", at=2.0, times=2)]),
+ WN("{a}Cannulating a leaking aorta in tamponade is dangerous. {c}Left axillary flow may not reach a brain fed by the false lumen. {d}The right axillary artery is dissected.",
+    [W("a", 0, "A leaking aorta with **tamponade**: dangerous."), W("c", 2, "May **not reach** the brain."), W("d", 3, "That artery is **dissected**.")]),
+ R("Take home. {a}Axillary and innominate dissected: go femoral. {b}Protect the brain through the veins. {answer}Femoral cannulation, deep arrest, retrograde perfusion.",
+   [("a", "Axillary and innominate dissected: **femoral inflow**"), ("b", "Brain: **retrograde perfusion** through the SVC")],
+   "**Femoral cannulation, DHCA, retrograde cerebral perfusion**"),
 ])

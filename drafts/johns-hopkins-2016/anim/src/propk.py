@@ -57,15 +57,15 @@ def renew(ident, ks, cue=None, gap=.3, at=0, note=None):
     if note and out: out[0]["note"] = note
     return out
 
-def scale(ident, x, y, w, zones, ticks, h=30):
+def scale(ident, x, y, w, zones, ticks, h=30, start=0.0):
     """A scale from (x, y) to (x + w, y) in coloured zones, with a marker. zones: (from, to, colour key, text under it), fractions 0..1;
-    ticks: (fraction, text above). The marker #<ident>-m (a ring) starts at the left end: move it with to("#<ident>-m", x=fraction * w)."""
+    ticks: (fraction, text above). The marker #<ident>-m (a ring) starts at the fraction `start`: move it with to("#<ident>-m", x=fraction * w)."""
     o = f'<g id="{ident}">'
     for a, b, col, t in zones:
         o += f'<rect x="{x + a * w:.0f}" y="{y - h / 2:.0f}" width="{(b - a) * w:.0f}" height="{h}" fill="{COL.get(col, col)}"/>' + (txt(x + (a + b) / 2 * w, y + h / 2 + 46, t) if t else "")
     for f, t in ticks:
         o += f'<path d="M{x + f * w:.0f} {y - h / 2 - 10:.0f} L{x + f * w:.0f} {y + h / 2 + 10:.0f}" stroke="{GREY}" stroke-width="5" stroke-linecap="round"/>' + txt(x + f * w, y - h / 2 - 24, t)
-    return o + f'</g><g id="{ident}-m"><circle cx="{x}" cy="{y}" r="24" fill="{PAPER}" stroke="{INK}" stroke-width="8"/></g>'
+    return o + f'</g><g id="{ident}-m"' + (f' transform="translate({start * w:.0f} 0)"' if start else "") + f'><circle cx="{x}" cy="{y}" r="24" fill="{PAPER}" stroke="{INK}" stroke-width="8"/></g>'
 
 
 def timeline(ident, x, y, w, ticks, sw=8):

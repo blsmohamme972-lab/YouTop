@@ -15,6 +15,8 @@ LVS = {  # o: outer wall; c: cavity; ph: posterior mitral hinge; k: how far the 
                 ph=(762, 446), k=.78, pm=[(534, 662), (672, 632)], b=[((440, 752), (492, 812)), ((704, 690), (660, 770))]),
     "lvh": dict(o=[(296, 400), (262, 570), (346, 812), (500, 902), (662, 832), (840, 650), (834, 440)], c=[(392, 560), (452, 750), (505, 820), (590, 772), (742, 620)],
                 ph=(762, 446), k=.8, pm=[(528, 662), (670, 630)], b=[((436, 740), (484, 798)), ((696, 684), (650, 760))]),
+    "small": dict(o=[(300, 400), (270, 570), (350, 810), (500, 900), (660, 830), (836, 650), (832, 440)], c=[(392, 556), (450, 744), (505, 812), (588, 762), (738, 618)],
+                  ph=(762, 446), k=.74, pm=[(528, 660), (668, 630)], b=[((440, 736), (488, 790)), ((694, 682), (650, 756))]),
     "dysk": dict(o=[(300, 400), (270, 570), (350, 810), (500, 900), (660, 830), (836, 650), (832, 440)], c=[(372, 560), (430, 760), (505, 838), (604, 782), (774, 622)],
                  ph=(770, 448), k=.86, pm=[(524, 668), (694, 654)], b=[((428, 752), (484, 812)), ((724, 696), (682, 776))])}
 RING_PH = (716, 440)        # where an annuloplasty ring holds the posterior annulus
@@ -109,7 +111,7 @@ def lax(mv="open", av="closed", lv="normal", la="normal", sys=False, thick=False
     "barlow" (both leaflets billow above the annulus and do not meet: myxomatous disease with excess tissue).
     av (AVS): "closed", "open", "stenosis" (thick cusps, a small opening; use calc=True), "leak" (the cusps do not meet).
     lv (LVS): "normal", "dilated" (thin, large, papillary muscles moved out and down), "hcm" (a septal bulge under the aortic valve),
-    "lvh" (thick walls, a small cavity), "dysk" (the basal inferior wall is scar: thin, bulging out in systole and taking its papillary
+    "lvh" (thick walls, a small cavity), "small" (an underfilled ventricle that squeezes hard: a narrow cavity), "dysk" (the basal inferior wall is scar: thin, bulging out in systole and taking its papillary
     muscle with it; scar=True draws the scar #lx-scar). la: "normal", "big". sys=True draws the cavity squeezed.
     "spared" (mv): what is left of the leaflets after a chordal-sparing replacement, folded to the annulus with their chords (lx_mvr()).
     ring=True: the posterior annulus held in by an annuloplasty ring (draw the ring itself with lx_ring()). torn=True: a papillary
@@ -211,6 +213,38 @@ def lx_mvr_beat(cue=None, until=None, dur=.45, kind="bio", ph=(762, 446), ident=
     if until: k["until"] = until
     return [loop(s_, cue, attr={"d": d}, dur=dur, **k) for s_, d in lx_mvr_d("closed", kind, ph, ident).items() if s_.split("-mvr-")[1][0] in only]
 
+def _pv2(h0, h1):
+    L = math.hypot(h1[0] - h0[0], h1[1] - h0[1]); ux, uy = (h1[0] - h0[0]) / L, (h1[1] - h0[1]) / L
+    return lambda u, v: (h0[0] + ux * u * L - uy * v, h0[1] + uy * u * L + ux * v)
+
+def lx_avr_d(state="closed", kind="bio", ident="lx"):
+    """Path data of the cusps (or discs) of lx_avr() in one state, "closed" (diastole) or "open": {selector: d}."""
+    G = _pv2(AV_R, AV_L)
+    if kind == "mech": K = [(.30, 3), (.36, 30)] if state == "open" else [(.09, 12), (.49, 3)]; f = lambda m: "M" + " L".join(_f(G(m(u), v)) for u, v in K)
+    else: K = [(.12, 4), (.16, 13), (.20, 25), (.215, 36)] if state == "open" else [(.12, 4), (.24, 5), (.42, 12), (.492, 24)]; f = lambda m: "M{} C{} {} {}".format(*[_f(G(m(u), v)) for u, v in K])
+    return {f"#{ident}-avr-a path": f(lambda u: u), f"#{ident}-avr-p path": f(lambda u: 1 - u)}
+
+def lx_avr(kind="bio", on=False, ident="lx"):
+    """A prosthesis in the aortic position over lax(), hidden until show("#lx-avr") (on=True: there from the start); hide the native
+    cusps #lx-ac1, #lx-ac2 with it. kind "bio" (a ring, two posts, two cusps) or "mech" (a ring, two discs). It is drawn closed, as
+    lax() stands in diastole: lx_avr_beat() opens it in each systole."""
+    G = _pv2(AV_R, AV_L); D = lx_avr_d("closed", kind, ident); ti = PAL["tis"]; S = 'fill="none" stroke-linecap="round" stroke-linejoin="round"'
+    o = f'<g id="{ident}-avr" opacity="{1 if on else 0}">'
+    if kind == "bio":
+        for u0, u1 in ((.12, .17), (.88, .83)): o += "".join(f'<path d="M{_f(G(u0, 3))} L{_f(G(u1, 40))}" {S} stroke="{c}" stroke-width="{w}"/>' for c, w in ((EDGE, 8), (CLOTH, 4.5)))
+    for k in ("a", "p"):
+        d = D[f"#{ident}-avr-{k} path"]
+        o += f'<g id="{ident}-avr-{k}">' + (f'<path d="{d}" {S} stroke="#2E3138" stroke-width="6.5"/>' if kind == "mech" else f'<path d="{d}" {S} stroke="{ti[3]}" stroke-width="8"/><path d="{d}" {S} stroke="{ti[0]}" stroke-width="4.2"/>') + '</g>'
+    for u in (.03, .97): x, y = G(u, -1); o += f'<circle cx="{x:.0f}" cy="{y:.0f}" r="11" fill="{CLOTH}" stroke="{EDGE}" stroke-width="3"/>'
+    return o + '</g>'
+
+def lx_avr_beat(cue=None, until=None, dur=.45, kind="bio", ident="lx", **kw):
+    """The steps that open lx_avr() in each systole: give them the same cue and until as lax_beat()."""
+    from sb import loop
+    k = dict(kw)
+    if until: k["until"] = until
+    return [loop(s_, cue, attr={"d": d}, dur=dur, **k) for s_, d in lx_avr_d("open", kind, ident).items()]
+
 def lx_ring(on=False, ident="lx"):
     """An annuloplasty ring cut across, over lax(ring=True) or after lax_to(cue, ring=True, ...): #lx-ring, hidden until shown."""
     x0, y0 = A_H[0] + 8, A_H[1] - 8; x1, y1 = RING_PH[0] + 2, RING_PH[1] - 10
@@ -295,5 +329,8 @@ SHEET = [("lax() diastole", lambda: lax(), VB), ("systole", lambda: lax("closed"
          ("bioprosthesis, systole", lambda: lax("spared", "open", sys=True) + lx_mvr(on=True).replace(lx_mvr_d()["#lx-mvr-a path"], lx_mvr_d("closed")["#lx-mvr-a path"]).replace(lx_mvr_d()["#lx-mvr-p path"], lx_mvr_d("closed")["#lx-mvr-p path"]), VB),
          ("mechanical, diastole", lambda: lax("spared") + lx_mvr("mech", on=True), VB),
          ("groove, mac, stitch", lambda: lax() + lx_groove(mac=True), "520 220 440 516"),
+         ("small ventricle, SAM", lambda: lax("sam", "open", "small", sys=True, ring=True, jet="mrp") + lx_ring(True), VB),
+         ("aortic bioprosthesis (diastole)", lambda: lax().replace('<g id="lx-ac1">', '<g id="lx-ac1" opacity="0">').replace('<g id="lx-ac2">', '<g id="lx-ac2" opacity="0">') + lx_avr(on=True), VB),
+         ("aortic mechanical, open", lambda: lax("closed", "open", sys=True).replace('<g id="lx-ac1">', '<g id="lx-ac1" opacity="0">').replace('<g id="lx-ac2">', '<g id="lx-ac2" opacity="0">') + lx_avr("mech", on=True).replace(lx_avr_d("closed", "mech")["#lx-avr-a path"], lx_avr_d("open", "mech")["#lx-avr-a path"]).replace(lx_avr_d("closed", "mech")["#lx-avr-p path"], lx_avr_d("open", "mech")["#lx-avr-p path"]), "280 250 330 330"),
          ("barlow, systole", lambda: lax("barlow", "open", sys=True, jet="mr", la="big"), VB),
          ("bioprosthesis stiff with thrombus", lambda: lax("spared", la="big") + lx_mvr(on=True, state="stiff") + lx_bioclot(), VB)]
