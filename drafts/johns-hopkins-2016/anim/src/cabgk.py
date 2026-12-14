@@ -381,7 +381,7 @@ def graft(name, kind=None, ident=None):
 # ================================================================ a coronary artery cut lengthwise (blood runs left to right)
 AL_STATES = dict(normal={}, plaque=dict(tu=40, tl=62, core=.7), tight=dict(tu=78, tl=106, core=1), rupture=dict(tu=78, tl=106, core=1, th=34),
                  occluded=dict(tu=78, tl=106, core=1, th=50), stent=dict(tu=12, tl=14, core=.12), restenosis=dict(tu=12, tl=14, core=.12, nu=52, nl=64),
-                 scad=dict(hem=150), aneurysm=dict(bulge=104))
+                 scad=dict(hem=150), aneurysm=dict(bulge=104), spasm=dict(bulge=-86))
 def _ell(cx, cy, rx, ry):
     k = .5523; f = lambda *v: " ".join(f"{x:.0f}" for x in v)
     return (f"M{f(cx + rx, cy)} C{f(cx + rx, cy - k * ry, cx + k * rx, cy - ry, cx, cy - ry)} C{f(cx - k * rx, cy - ry, cx - rx, cy - k * ry, cx - rx, cy)}"
@@ -420,7 +420,7 @@ def artery_long(state="normal", ident="al", wire=False):
     an aneurysm reaches y 30-570: use "0 20 1000 560").
     state (AL_STATES): "normal", "plaque", "tight", "rupture" (the cap torn, thrombus on it), "occluded" (thrombus fills the lumen), "stent"
     (the plaque pressed flat under a stent), "restenosis" (new tissue grown inside the stent), "scad" (spontaneous dissection: blood in the
-    wall squeezes the true lumen; no plaque), "aneurysm".
+    wall squeezes the true lumen; no plaque), "aneurysm", "spasm" (the wall drawn in, no plaque).
     To animate from one state to another: show the parts the new state needs (along_vis(state) gives the selectors to show and to hide),
     then morph every part with along_to(state).
     Ids: #<ident>-wu #<ident>-wl (upper and lower wall: adventitia, media, intima; morph "#<ident>-wu path") #<ident>-lum (blood)

@@ -646,6 +646,7 @@
               paths.push(path);
               for (let j = 0; j < count; j++) {
                 const c = svg("circle", { r: st.r || 9, fill: st.color || "#EF4444", opacity: 0 });
+                if (st.ring) { c.setAttribute("stroke", st.ring); c.setAttribute("stroke-width", 2.5); }   // a bubble: a pale drop with an outline
                 path.parentNode.insertBefore(c, path.nextSibling);
                 const t0 = t + j * trip / count, reps = Math.max(0, Math.floor((t1 - t0) / trip) - 1);
                 if (t0 + trip > t1 + 0.01) continue;

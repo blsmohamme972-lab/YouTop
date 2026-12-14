@@ -38,6 +38,17 @@ def grow(ident, i, cue=None, dur=1.1, **kw):
     return [to(f"#{ident}{i}b", cue, attr={"width": round(BARS[ident][i])}, dur=dur, **kw), show(f"#{ident}{i}v", at=dur * .7)]
 
 
+def scale(ident, x, y, w, zones, ticks, h=30):
+    """A scale from (x, y) to (x + w, y) in coloured zones, with a marker. zones: (from, to, colour key, text under it), fractions 0..1;
+    ticks: (fraction, text above). The marker #<ident>-m (a ring) starts at the left end: move it with to("#<ident>-m", x=fraction * w)."""
+    o = f'<g id="{ident}">'
+    for a, b, col, t in zones:
+        o += f'<rect x="{x + a * w:.0f}" y="{y - h / 2:.0f}" width="{(b - a) * w:.0f}" height="{h}" fill="{COL.get(col, col)}"/>' + (txt(x + (a + b) / 2 * w, y + h / 2 + 46, t) if t else "")
+    for f, t in ticks:
+        o += f'<path d="M{x + f * w:.0f} {y - h / 2 - 10:.0f} L{x + f * w:.0f} {y + h / 2 + 10:.0f}" stroke="{GREY}" stroke-width="5" stroke-linecap="round"/>' + txt(x + f * w, y - h / 2 - 24, t)
+    return o + f'</g><g id="{ident}-m"><circle cx="{x}" cy="{y}" r="24" fill="{PAPER}" stroke="{INK}" stroke-width="8"/></g>'
+
+
 def timeline(ident, x, y, w, ticks, sw=8):
     """A time line from (x, y) to (x + w, y). ticks: (fraction 0..1, text above, small text below); either text may be "".
     Ids: #<ident> (the line and every tick) #<ident>-t<i> (one tick with its texts) #<ident>-m (a ring that marks "now", drawn

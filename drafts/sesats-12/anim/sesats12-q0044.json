@@ -1,0 +1,266 @@
+{
+ "id": "sesats12-q0044",
+ "std": 3,
+ "topic": "Two antiplatelet drugs after CABG",
+ "source": "SESATS 12 · Q44",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Three years after a stent, a woman has a non-ST elevation infarction, then bypass surgery with two mammary arteries and a vein graft. The strongest reason to add a P2Y12 inhibitor to aspirin?",
+   "text": "A drug-eluting stent **3 years ago.** Now a **non-ST elevation MI,** then CABG: two mammary arteries, and a vein graft to a diffusely diseased RCA.",
+   "ask": "The strongest indication for a P2Y12 inhibitor with aspirin?"
+  },
+  {
+   "type": "answer",
+   "say": "The answer is {reveal}B. {state}The recent non-ST elevation myocardial infarction.",
+   "options": [
+    "Previous percutaneous coronary intervention",
+    "Recent non-ST segment elevation MI",
+    "Diffusely diseased right coronary artery",
+    "Use of saphenous vein graft as a conduit"
+   ],
+   "correct": 1,
+   "statement": "The **recent non-ST elevation MI.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "An acute coronary syndrome",
+   "say": "{r}In an acute coronary syndrome a plaque tears and platelets pile onto it. {y}For a year the risk of another event stays high, {d}and two antiplatelet drugs lower death, infarction and stroke, whatever the treatment, surgery included.",
+   "svg": "<svg viewBox=\"0 0 1000 720\" xmlns=\"http://www.w3.org/2000/svg\">\n<path id=\"al-lum\" d=\"M60 168 C250 168 330 168 500 168 C670 168 750 168 940 168 L940 432 C750 432 670 432 500 432 C330 432 250 432 60 432 Z\" fill=\"#F7DAD3\"/><g id=\"al-wu\"><path d=\"M60 168 C250 168 330 168 500 168 C670 168 750 168 940 168\" fill=\"none\" stroke-linecap=\"butt\" stroke=\"#A8935F\" stroke-width=\"22\" transform=\"translate(0 -20)\"/><path d=\"M60 168 C250 168 330 168 500 168 C670 168 750 168 940 168\" fill=\"none\" stroke-linecap=\"butt\" stroke=\"#EDE1C6\" stroke-width=\"17\" transform=\"translate(0 -20)\"/><path d=\"M60 168 C250 168 330 168 500 168 C670 168 750 168 940 168\" fill=\"none\" stroke-linecap=\"butt\" stroke=\"#8C2B21\" stroke-width=\"38\"/><path d=\"M60 168 C250 168 330 168 500 168 C670 168 750 168 940 168\" fill=\"none\" stroke-linecap=\"butt\" stroke=\"#D9584A\" stroke-width=\"32\"/><path d=\"M60 168 C250 168 330 168 500 168 C670 168 750 168 940 168\" fill=\"none\" stroke-linecap=\"butt\" stroke=\"#F08A7B\" stroke-width=\"9\" opacity=\".7\" transform=\"translate(0 -6)\"/><path d=\"M60 168 C250 168 330 168 500 168 C670 168 750 168 940 168\" fill=\"none\" stroke-linecap=\"butt\" stroke=\"#8C7A46\" stroke-width=\"8\" transform=\"translate(0 17)\"/><path d=\"M60 168 C250 168 330 168 500 168 C670 168 750 168 940 168\" fill=\"none\" stroke-linecap=\"butt\" stroke=\"#F4E9D2\" stroke-width=\"5\" transform=\"translate(0 17)\"/></g><g id=\"al-wl\"><path d=\"M60 432 C250 432 330 432 500 432 C670 432 750 432 940 432\" fill=\"none\" stroke-linecap=\"butt\" stroke=\"#A8935F\" stroke-width=\"22\" transform=\"translate(0 20)\"/><path d=\"M60 432 C250 432 330 432 500 432 C670 432 750 432 940 432\" fill=\"none\" stroke-linecap=\"butt\" stroke=\"#EDE1C6\" stroke-width=\"17\" transform=\"translate(0 20)\"/><path d=\"M60 432 C250 432 330 432 500 432 C670 432 750 432 940 432\" fill=\"none\" stroke-linecap=\"butt\" stroke=\"#8C2B21\" stroke-width=\"38\"/><path d=\"M60 432 C250 432 330 432 500 432 C670 432 750 432 940 432\" fill=\"none\" stroke-linecap=\"butt\" stroke=\"#D9584A\" stroke-width=\"32\"/><path d=\"M60 432 C250 432 330 432 500 432 C670 432 750 432 940 432\" fill=\"none\" stroke-linecap=\"butt\" stroke=\"#F08A7B\" stroke-width=\"9\" opacity=\".7\" transform=\"translate(0 -6)\"/><path d=\"M60 432 C250 432 330 432 500 432 C670 432 750 432 940 432\" fill=\"none\" stroke-linecap=\"butt\" stroke=\"#8C7A46\" stroke-width=\"8\" transform=\"translate(0 -17)\"/><path d=\"M60 432 C250 432 330 432 500 432 C670 432 750 432 940 432\" fill=\"none\" stroke-linecap=\"butt\" stroke=\"#F4E9D2\" stroke-width=\"5\" transform=\"translate(0 -17)\"/></g><path id=\"al-hem\" d=\"M230 186 C340 186 380 186 500 186 C620 186 660 186 770 186 Z\" fill=\"#B03D31\" stroke=\"#6E1D16\" stroke-width=\"3\" opacity=\"0\"/><g id=\"al-flap\" opacity=\"0\"><path d=\"M230 186 C340 186 380 186 500 186 C620 186 660 186 770 186\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M230 186 C340 186 380 186 500 186 C620 186 660 186 770 186\" fill=\"none\" stroke=\"#F4E9D2\" stroke-width=\"8\" stroke-linecap=\"round\"/></g><path id=\"al-pu\" d=\"M290 186 C380 186 410 264 500 264 C590 264 620 186 710 186 Z\" fill=\"#F2D97E\" stroke=\"#9A7420\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path id=\"al-pl\" d=\"M290 414 C380 414 410 308 500 308 C590 308 620 414 710 414 Z\" fill=\"#F2D97E\" stroke=\"#9A7420\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path id=\"al-core\" d=\"M618 367 C618 353 565 341 500 341 C435 341 382 353 382 367 C382 382 435 394 500 394 C565 394 618 382 618 367 Z\" fill=\"#FBEDB5\" stroke=\"#C3952E\" stroke-width=\"2.5\" stroke-dasharray=\"3 6\"/><path id=\"al-mesh\" d=\"M304 206 L332 394 L360 206 L388 394 L416 206 L444 394 L472 206 L500 394 L528 206 L556 394 L584 206 L612 394 L640 206 L668 394 L696 206 M304 394 L332 206 L360 394 L388 206 L416 394 L444 206 L472 394 L500 206 L528 394 L556 206 L584 394 L612 206 L640 394 L668 206 L696 394\" fill=\"none\" stroke=\"#767D86\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-opacity=\".55\" opacity=\"0\"/><path id=\"al-nu\" d=\"M300 204 C360 204 420 204 500 204 C580 204 640 204 700 204 Z\" fill=\"#F4C6BA\" stroke=\"#A9574A\" stroke-width=\"3\" stroke-linejoin=\"round\" opacity=\"0\"/><path id=\"al-nl\" d=\"M300 396 C360 396 420 396 500 396 C580 396 640 396 700 396 Z\" fill=\"#F4C6BA\" stroke=\"#A9574A\" stroke-width=\"3\" stroke-linejoin=\"round\" opacity=\"0\"/><g id=\"al-stent\" opacity=\"0\"><rect x=\"298\" y=\"194\" width=\"12\" height=\"12\" rx=\"3\" fill=\"#CBD0D5\" stroke=\"#4E545B\" stroke-width=\"2.2\"/><rect x=\"298\" y=\"394\" width=\"12\" height=\"12\" rx=\"3\" fill=\"#CBD0D5\" stroke=\"#4E545B\" stroke-width=\"2.2\"/><rect x=\"326\" y=\"194\" width=\"12\" height=\"12\" rx=\"3\" fill=\"#CBD0D5\" stroke=\"#4E545B\" stroke-width=\"2.2\"/><rect x=\"326\" y=\"394\" width=\"12\" height=\"12\" rx=\"3\" fill=\"#CBD0D5\" stroke=\"#4E545B\" stroke-width=\"2.2\"/><rect x=\"354\" y=\"194\" width=\"12\" height=\"12\" rx=\"3\" fill=\"#CBD0D5\" stroke=\"#4E545B\" stroke-width=\"2.2\"/><rect x=\"354\" y=\"394\" width=\"12\" height=\"12\" rx=\"3\" fill=\"#CBD0D5\" stroke=\"#4E545B\" stroke-width=\"2.2\"/><rect x=\"382\" y=\"194\" width=\"12\" height=\"12\" rx=\"3\" fill=\"#CBD0D5\" stroke=\"#4E545B\" stroke-width=\"2.2\"/><rect x=\"382\" y=\"394\" width=\"12\" height=\"12\" rx=\"3\" fill=\"#CBD0D5\" stroke=\"#4E545B\" stroke-width=\"2.2\"/><rect x=\"410\" y=\"194\" width=\"12\" height=\"12\" rx=\"3\" fill=\"#CBD0D5\" stroke=\"#4E545B\" stroke-width=\"2.2\"/><rect x=\"410\" y=\"394\" width=\"12\" height=\"12\" rx=\"3\" fill=\"#CBD0D5\" stroke=\"#4E545B\" stroke-width=\"2.2\"/><rect x=\"438\" y=\"194\" width=\"12\" height=\"12\" rx=\"3\" fill=\"#CBD0D5\" stroke=\"#4E545B\" stroke-width=\"2.2\"/><rect x=\"438\" y=\"394\" width=\"12\" height=\"12\" rx=\"3\" fill=\"#CBD0D5\" stroke=\"#4E545B\" stroke-width=\"2.2\"/><rect x=\"466\" y=\"194\" width=\"12\" height=\"12\" rx=\"3\" fill=\"#CBD0D5\" stroke=\"#4E545B\" stroke-width=\"2.2\"/><rect x=\"466\" y=\"394\" width=\"12\" height=\"12\" rx=\"3\" fill=\"#CBD0D5\" stroke=\"#4E545B\" stroke-width=\"2.2\"/><rect x=\"494\" y=\"194\" width=\"12\" height=\"12\" rx=\"3\" fill=\"#CBD0D5\" stroke=\"#4E545B\" stroke-width=\"2.2\"/><rect x=\"494\" y=\"394\" width=\"12\" height=\"12\" rx=\"3\" fill=\"#CBD0D5\" stroke=\"#4E545B\" stroke-width=\"2.2\"/><rect x=\"522\" y=\"194\" width=\"12\" height=\"12\" rx=\"3\" fill=\"#CBD0D5\" stroke=\"#4E545B\" stroke-width=\"2.2\"/><rect x=\"522\" y=\"394\" width=\"12\" height=\"12\" rx=\"3\" fill=\"#CBD0D5\" stroke=\"#4E545B\" stroke-width=\"2.2\"/><rect x=\"550\" y=\"194\" width=\"12\" height=\"12\" rx=\"3\" fill=\"#CBD0D5\" stroke=\"#4E545B\" stroke-width=\"2.2\"/><rect x=\"550\" y=\"394\" width=\"12\" height=\"12\" rx=\"3\" fill=\"#CBD0D5\" stroke=\"#4E545B\" stroke-width=\"2.2\"/><rect x=\"578\" y=\"194\" width=\"12\" height=\"12\" rx=\"3\" fill=\"#CBD0D5\" stroke=\"#4E545B\" stroke-width=\"2.2\"/><rect x=\"578\" y=\"394\" width=\"12\" height=\"12\" rx=\"3\" fill=\"#CBD0D5\" stroke=\"#4E545B\" stroke-width=\"2.2\"/><rect x=\"606\" y=\"194\" width=\"12\" height=\"12\" rx=\"3\" fill=\"#CBD0D5\" stroke=\"#4E545B\" stroke-width=\"2.2\"/><rect x=\"606\" y=\"394\" width=\"12\" height=\"12\" rx=\"3\" fill=\"#CBD0D5\" stroke=\"#4E545B\" stroke-width=\"2.2\"/><rect x=\"634\" y=\"194\" width=\"12\" height=\"12\" rx=\"3\" fill=\"#CBD0D5\" stroke=\"#4E545B\" stroke-width=\"2.2\"/><rect x=\"634\" y=\"394\" width=\"12\" height=\"12\" rx=\"3\" fill=\"#CBD0D5\" stroke=\"#4E545B\" stroke-width=\"2.2\"/><rect x=\"662\" y=\"194\" width=\"12\" height=\"12\" rx=\"3\" fill=\"#CBD0D5\" stroke=\"#4E545B\" stroke-width=\"2.2\"/><rect x=\"662\" y=\"394\" width=\"12\" height=\"12\" rx=\"3\" fill=\"#CBD0D5\" stroke=\"#4E545B\" stroke-width=\"2.2\"/><rect x=\"690\" y=\"194\" width=\"12\" height=\"12\" rx=\"3\" fill=\"#CBD0D5\" stroke=\"#4E545B\" stroke-width=\"2.2\"/><rect x=\"690\" y=\"394\" width=\"12\" height=\"12\" rx=\"3\" fill=\"#CBD0D5\" stroke=\"#4E545B\" stroke-width=\"2.2\"/></g><g id=\"al-tear\" opacity=\"0\"><path d=\"M478 310 L522 308\" stroke=\"#6E1D16\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M480 312 C474 304 470 296 472 286 M520 310 C528 302 532 294 530 284\" fill=\"none\" stroke=\"#9A7420\" stroke-width=\"6\" stroke-linecap=\"round\"/></g><path id=\"al-th\" d=\"M452 316 C452 314 496 314 530 314 C574 314 610 314 664 314 C620 322 560 318 452 316 Z\" fill=\"#8C2B21\" stroke=\"#6E1D16\" stroke-width=\"3\" stroke-linejoin=\"round\" opacity=\"0\"/><path id=\"f-al\" d=\"M70 288 L930 288\" fill=\"none\" stroke=\"none\"/><path id=\"f-al-in\" d=\"M70 300 C200 300 360 296 452 290\" fill=\"none\" stroke=\"none\"/><path id=\"f-al-hem\" d=\"M150 240 C230 226 300 222 380 250 C440 270 520 300 600 270\" fill=\"none\" stroke=\"none\"/><text id=\"t-r\" x=\"500\" y=\"80\" text-anchor=\"middle\">a torn plaque, covered in platelets</text><g id=\"asp\" transform=\"translate(330 560)\"><g class=\"pl\"><g transform=\"rotate(-28) scale(1.0)\"><g><defs><radialGradient id=\"s3k1\" cx=\"0.3\" cy=\"0.25\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#F2EFE9\"/><stop offset=\".5\" stop-color=\"#DDD8CF\"/><stop offset=\"1\" stop-color=\"#BBB5A9\"/></radialGradient><radialGradient id=\"s3k2\" cx=\"0.3\" cy=\"0.22\" r=\".36\"><stop offset=\"0\" stop-color=\"#fff\" stop-opacity=\".5\"/><stop offset=\".45\" stop-color=\"#fff\" stop-opacity=\".16\"/><stop offset=\"1\" stop-color=\"#fff\" stop-opacity=\"0\"/></radialGradient><linearGradient id=\"s3k3\" x1=\".15\" y1=\".05\" x2=\".95\" y2=\".98\"><stop offset=\".5\" stop-color=\"#8F8A80\" stop-opacity=\"0\"/><stop offset=\"1\" stop-color=\"#8F8A80\" stop-opacity=\".46\"/></linearGradient><clipPath id=\"s3k4\"><path d=\"M36 0 C36 -20 20 -36 0 -36 C-20 -36 -36 -20 -36 0 C-36 20 -20 36 0 36 C20 36 36 20 36 0 Z\"/></clipPath></defs><path class=\"body\" d=\"M36 0 C36 -20 20 -36 0 -36 C-20 -36 -36 -20 -36 0 C-36 20 -20 36 0 36 C20 36 36 20 36 0 Z\" fill=\"url(#s3k1)\" stroke=\"#8F8A80\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M36 0 C36 -20 20 -36 0 -36 C-20 -36 -36 -20 -36 0 C-36 20 -20 36 0 36 C20 36 36 20 36 0 Z\" fill=\"url(#s3k3)\" stroke=\"none\"/><path d=\"M36 0 C36 -20 20 -36 0 -36 C-20 -36 -36 -20 -36 0 C-36 20 -20 36 0 36 C20 36 36 20 36 0 Z\" fill=\"url(#s3k2)\" stroke=\"none\"/><g clip-path=\"url(#s3k4)\"><path d=\"M36 0 C36 -20 20 -36 0 -36 C-20 -36 -36 -20 -36 0 C-36 20 -20 36 0 36 C20 36 36 20 36 0 Z\" fill=\"none\" stroke=\"#BBB5A9\" stroke-width=\"34\" opacity=\".09\"/><path d=\"M36 0 C36 -20 20 -36 0 -36 C-20 -36 -36 -20 -36 0 C-36 20 -20 36 0 36 C20 36 36 20 36 0 Z\" fill=\"none\" stroke=\"#BBB5A9\" stroke-width=\"16\" opacity=\".12\"/></g></g><path d=\"M-24 -9 L24 9\" stroke=\"#8F8A80\" stroke-width=\"3\" stroke-linecap=\"round\" opacity=\".55\"/></g></g></g><text id=\"t-asp\" x=\"330\" y=\"650\" text-anchor=\"middle\">aspirin</text><g id=\"pp\" transform=\"translate(670 560)\"><g class=\"pl\"><g transform=\"rotate(-28) scale(1.0)\"><g><defs><radialGradient id=\"s3k5\" cx=\"0.3\" cy=\"0.25\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#AEBBEC\"/><stop offset=\".5\" stop-color=\"#7F92D6\"/><stop offset=\"1\" stop-color=\"#5B6EBA\"/></radialGradient><radialGradient id=\"s3k6\" cx=\"0.3\" cy=\"0.22\" r=\".36\"><stop offset=\"0\" stop-color=\"#fff\" stop-opacity=\".5\"/><stop offset=\".45\" stop-color=\"#fff\" stop-opacity=\".16\"/><stop offset=\"1\" stop-color=\"#fff\" stop-opacity=\"0\"/></radialGradient><linearGradient id=\"s3k7\" x1=\".15\" y1=\".05\" x2=\".95\" y2=\".98\"><stop offset=\".5\" stop-color=\"#3F4D94\" stop-opacity=\"0\"/><stop offset=\"1\" stop-color=\"#3F4D94\" stop-opacity=\".46\"/></linearGradient><clipPath id=\"s3k8\"><path d=\"M0 -25 L-36 -25 C-70 -25 -70 25 -36 25 L0 25 Z\"/></clipPath></defs><path class=\"body\" d=\"M0 -25 L-36 -25 C-70 -25 -70 25 -36 25 L0 25 Z\" fill=\"url(#s3k5)\" stroke=\"#3F4D94\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M0 -25 L-36 -25 C-70 -25 -70 25 -36 25 L0 25 Z\" fill=\"url(#s3k7)\" stroke=\"none\"/><path d=\"M0 -25 L-36 -25 C-70 -25 -70 25 -36 25 L0 25 Z\" fill=\"url(#s3k6)\" stroke=\"none\"/><g clip-path=\"url(#s3k8)\"><path d=\"M0 -25 L-36 -25 C-70 -25 -70 25 -36 25 L0 25 Z\" fill=\"none\" stroke=\"#5B6EBA\" stroke-width=\"34\" opacity=\".09\"/><path d=\"M0 -25 L-36 -25 C-70 -25 -70 25 -36 25 L0 25 Z\" fill=\"none\" stroke=\"#5B6EBA\" stroke-width=\"16\" opacity=\".12\"/></g></g><g><defs><radialGradient id=\"s3k9\" cx=\"0.3\" cy=\"0.25\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#F2EFE9\"/><stop offset=\".5\" stop-color=\"#DDD8CF\"/><stop offset=\"1\" stop-color=\"#BBB5A9\"/></radialGradient><radialGradient id=\"s3k10\" cx=\"0.3\" cy=\"0.22\" r=\".36\"><stop offset=\"0\" stop-color=\"#fff\" stop-opacity=\".5\"/><stop offset=\".45\" stop-color=\"#fff\" stop-opacity=\".16\"/><stop offset=\"1\" stop-color=\"#fff\" stop-opacity=\"0\"/></radialGradient><linearGradient id=\"s3k11\" x1=\".15\" y1=\".05\" x2=\".95\" y2=\".98\"><stop offset=\".5\" stop-color=\"#8F8A80\" stop-opacity=\"0\"/><stop offset=\"1\" stop-color=\"#8F8A80\" stop-opacity=\".46\"/></linearGradient><clipPath id=\"s3k12\"><path d=\"M0 -25 L36 -25 C70 -25 70 25 36 25 L0 25 Z\"/></clipPath></defs><path class=\"body\" d=\"M0 -25 L36 -25 C70 -25 70 25 36 25 L0 25 Z\" fill=\"url(#s3k9)\" stroke=\"#8F8A80\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M0 -25 L36 -25 C70 -25 70 25 36 25 L0 25 Z\" fill=\"url(#s3k11)\" stroke=\"none\"/><path d=\"M0 -25 L36 -25 C70 -25 70 25 36 25 L0 25 Z\" fill=\"url(#s3k10)\" stroke=\"none\"/><g clip-path=\"url(#s3k12)\"><path d=\"M0 -25 L36 -25 C70 -25 70 25 36 25 L0 25 Z\" fill=\"none\" stroke=\"#BBB5A9\" stroke-width=\"34\" opacity=\".09\"/><path d=\"M0 -25 L36 -25 C70 -25 70 25 36 25 L0 25 Z\" fill=\"none\" stroke=\"#BBB5A9\" stroke-width=\"16\" opacity=\".12\"/></g></g></g></g></g><text id=\"t-pp\" x=\"670\" y=\"650\" text-anchor=\"middle\">P2Y12 inhibitor</text>\n</svg>\n",
+   "hidden": [],
+   "steps": [
+    {
+     "do": "flow",
+     "path": "#f-al",
+     "until": "r",
+     "count": 5,
+     "dur": 2.6,
+     "r": 7,
+     "color": "#D9584A"
+    },
+    {
+     "cue": "r",
+     "do": "show",
+     "target": "#al-tear, #al-th",
+     "dur": 0.5
+    },
+    {
+     "do": "to",
+     "target": "#al-wu path",
+     "dur": 1.2,
+     "to": {
+      "attr": {
+       "d": "M60 168 C250 168 330 168 500 168 C670 168 750 168 940 168"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#al-wl path",
+     "dur": 1.2,
+     "to": {
+      "attr": {
+       "d": "M60 432 C250 432 330 432 500 432 C670 432 750 432 940 432"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#al-lum",
+     "dur": 1.2,
+     "to": {
+      "attr": {
+       "d": "M60 168 C250 168 330 168 500 168 C670 168 750 168 940 168 L940 432 C750 432 670 432 500 432 C330 432 250 432 60 432 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#al-pu",
+     "dur": 1.2,
+     "to": {
+      "attr": {
+       "d": "M290 186 C380 186 410 264 500 264 C590 264 620 186 710 186 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#al-pl",
+     "dur": 1.2,
+     "to": {
+      "attr": {
+       "d": "M290 414 C380 414 410 308 500 308 C590 308 620 414 710 414 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#al-core",
+     "dur": 1.2,
+     "to": {
+      "attr": {
+       "d": "M618 367 C618 353 565 341 500 341 C435 341 382 353 382 367 C382 382 435 394 500 394 C565 394 618 382 618 367 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#al-th",
+     "dur": 1.2,
+     "to": {
+      "attr": {
+       "d": "M452 316 C452 277 496 274 530 274 C574 274 610 281 664 305 C620 322 560 318 452 316 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#al-hem",
+     "dur": 1.2,
+     "to": {
+      "attr": {
+       "d": "M230 186 C340 186 380 186 500 186 C620 186 660 186 770 186 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#al-flap path",
+     "dur": 1.2,
+     "to": {
+      "attr": {
+       "d": "M230 186 C340 186 380 186 500 186 C620 186 660 186 770 186"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#al-nu",
+     "dur": 1.2,
+     "to": {
+      "attr": {
+       "d": "M300 204 C360 204 420 204 500 204 C580 204 640 204 700 204 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#al-nl",
+     "dur": 1.2,
+     "to": {
+      "attr": {
+       "d": "M300 396 C360 396 420 396 500 396 C580 396 640 396 700 396 Z"
+      }
+     }
+    },
+    {
+     "cue": "r",
+     "do": "show",
+     "target": "#t-r",
+     "at": 0.8
+    },
+    {
+     "cue": "y",
+     "do": "note",
+     "note": "For a year the risk stays high."
+    },
+    {
+     "cue": "d",
+     "do": "show",
+     "target": "#asp, #t-asp, #pp, #t-pp",
+     "pop": true,
+     "stagger": 0.15,
+     "note": "Two drugs: fewer deaths, infarctions, strokes."
+    }
+   ]
+  },
+  {
+   "type": "draw",
+   "title": "Twelve months",
+   "say": "{a}Aspirin is for life. {p}The second drug restarts once the bleeding risk has passed, and continues for twelve months. {s}Her stent, three years old, is long past needing one.",
+   "svg": "<svg viewBox=\"0 40 1000 780\" xmlns=\"http://www.w3.org/2000/svg\">\n<path id=\"as\" d=\"M110 230 L890 230\" stroke=\"#5563B8\" stroke-width=\"30\" stroke-linecap=\"round\" fill=\"none\"/><text id=\"as-x\" x=\"97\" y=\"201\" text-anchor=\"start\">aspirin: for life</text><path id=\"pp\" d=\"M150 400 L890 400\" stroke=\"#2E7D66\" stroke-width=\"30\" stroke-linecap=\"round\" fill=\"none\"/><text id=\"pp-x\" x=\"137\" y=\"371\" text-anchor=\"start\">P2Y12 inhibitor: 12 months</text><g id=\"tl\"><path d=\"M110 600 L890 600\" stroke=\"#4E545B\" stroke-width=\"8\" stroke-linecap=\"round\" fill=\"none\"/><g id=\"tl-t0\"><path d=\"M110 582 L110 618\" stroke=\"#4E545B\" stroke-width=\"6\" stroke-linecap=\"round\"/><text x=\"110\" y=\"564\" text-anchor=\"middle\">surgery</text></g><g id=\"tl-t1\"><path d=\"M500 582 L500 618\" stroke=\"#4E545B\" stroke-width=\"6\" stroke-linecap=\"round\"/><text x=\"500\" y=\"564\" text-anchor=\"middle\">6 months</text></g><g id=\"tl-t2\"><path d=\"M890 582 L890 618\" stroke=\"#4E545B\" stroke-width=\"6\" stroke-linecap=\"round\"/><text x=\"890\" y=\"564\" text-anchor=\"middle\">12 months</text></g></g><g id=\"tl-m\"><circle cx=\"110\" cy=\"600\" r=\"20\" fill=\"#FBF9F4\" stroke=\"#D63C20\" stroke-width=\"8\"/></g><text id=\"t-st\" x=\"500\" y=\"750\" text-anchor=\"middle\">Her stent is 3 years old: nothing more needed</text>\n</svg>\n",
+   "hidden": [],
+   "steps": [
+    {
+     "cue": "a",
+     "do": "draw",
+     "target": "#as",
+     "dur": 1.2
+    },
+    {
+     "cue": "a",
+     "do": "show",
+     "target": "#as-x"
+    },
+    {
+     "cue": "p",
+     "do": "draw",
+     "target": "#pp",
+     "dur": 1.8
+    },
+    {
+     "cue": "p",
+     "do": "show",
+     "target": "#pp-x"
+    },
+    {
+     "cue": "p",
+     "do": "to",
+     "target": "#tl-m",
+     "dur": 2.0,
+     "to": {
+      "x": 780
+     }
+    },
+    {
+     "cue": "s",
+     "do": "show",
+     "target": "#t-st",
+     "note": "The old stent no longer needs it."
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{a}The stent is three years old. {b}Diffuse disease in the right coronary and {c}a vein graft are not proven reasons.",
+   "items": [
+    {
+     "cue": "a",
+     "option": 0,
+     "why": "Three years ago: **long past** its period."
+    },
+    {
+     "cue": "b",
+     "option": 2,
+     "why": "**Not a proven** reason."
+    },
+    {
+     "cue": "c",
+     "option": 3,
+     "why": "A vein graft alone: **not proven.**"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}After bypass surgery: aspirin for life. {b}After an acute coronary syndrome, add a second drug for twelve months. {answer}The recent non-ST elevation infarction.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "After CABG: **aspirin for life**"
+    },
+    {
+     "cue": "b",
+     "text": "After an ACS: a second drug for **12 months**"
+    }
+   ],
+   "answer": "The **recent non-ST elevation MI**"
+  }
+ ],
+ "look": "plate"
+}
