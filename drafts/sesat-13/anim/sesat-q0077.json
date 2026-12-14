@@ -1,0 +1,314 @@
+{
+ "id": "sesat-q0077",
+ "std": 3,
+ "topic": "Clearing the nose before the cut",
+ "source": "SESAT 13 · Q77",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Two weeks after coronary bypass, the lower end of a woman's sternal incision is red, draining and open. What best prevents this?",
+   "text": "2 weeks after CABG: **redness, drainage** and an **open area** at the lower end of the sternal incision.",
+   "ask": "Best prevented by?"
+  },
+  {
+   "type": "answer",
+   "say": "The answer is {reveal}D. {state}Mupirocin in the nose, and antimicrobial soap for the skin.",
+   "options": [
+    "Adding aminoglycoside to vancomycin for prophylaxis",
+    "Antibiotic prophylaxis with vancomycin in preference to cephalosporin",
+    "Continuing intravenous antibiotic prophylaxis while mediastinal tubes are in place",
+    "Intranasal mupirocin and topical skin decontamination with antimicrobial soap"
+   ],
+   "correct": 3,
+   "statement": "**Nasal mupirocin** and **antimicrobial soap** for the skin."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Where the bacteria come from",
+   "say": "{n}Up to one in three people carry Staphylococcus aureus in the nose. {s}It spreads over the skin, {w}and at surgery enters the wound. {i}Most sternal infections are the patient's own strain.",
+   "svg": "<svg viewBox=\"130 -160 760 940\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M452 60 L452 150 L548 150 L548 60 Z\" fill=\"#E9BFA4\" stroke=\"#B0805E\" stroke-width=\"5\"/><path d=\"M300 140 C380 110 620 110 700 140 C760 170 790 260 790 360 L784 760 L216 760 L210 360 C210 260 240 170 300 140 Z\" fill=\"#F0C9B0\" stroke=\"#B0805E\" stroke-width=\"5\"/><path d=\"M260 210 C340 236 420 236 480 222 M520 222 C580 236 660 236 740 210\" fill=\"none\" stroke=\"#C99A7C\" stroke-width=\"9\" stroke-linecap=\"round\"/><ellipse cx=\"500\" cy=\"-30\" rx=\"96\" ry=\"116\" fill=\"#F0C9B0\" stroke=\"#B0805E\" stroke-width=\"5\"/><path d=\"M452 -62 C462 -72 478 -72 488 -62 M512 -62 C522 -72 538 -72 548 -62\" fill=\"none\" stroke=\"#7A5A45\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M500 -46 C494 -14 476 6 484 18 C492 26 508 26 516 18 C524 6 506 -14 500 -46 Z\" fill=\"#E6B79B\" stroke=\"#B0805E\" stroke-width=\"4\"/><path d=\"M474 50 C490 60 510 60 526 50\" fill=\"none\" stroke=\"#A8664E\" stroke-width=\"5\" stroke-linecap=\"round\"/><ellipse id=\"glow\" cx=\"500\" cy=\"545\" rx=\"44\" ry=\"80\" fill=\"#D63C20\" opacity=\"0\"/><path id=\"incis\" d=\"M500 262 L500 600\" fill=\"none\" stroke=\"#9E2F25\" stroke-width=\"7\" stroke-linecap=\"round\"/><g id=\"bugs\"><g id=\"bugA\"><circle cx=\"480\" cy=\"1\" r=\"8\" fill=\"#E3A92B\" stroke=\"#8A6410\" stroke-width=\"2.5\"/><circle cx=\"496\" cy=\"1\" r=\"8\" fill=\"#E3A92B\" stroke=\"#8A6410\" stroke-width=\"2.5\"/><circle cx=\"488\" cy=\"14\" r=\"8\" fill=\"#E3A92B\" stroke=\"#8A6410\" stroke-width=\"2.5\"/><circle cx=\"488\" cy=\"-11\" r=\"8\" fill=\"#E3A92B\" stroke=\"#8A6410\" stroke-width=\"2.5\"/></g><g id=\"bugB\"><circle cx=\"504\" cy=\"1\" r=\"8\" fill=\"#E3A92B\" stroke=\"#8A6410\" stroke-width=\"2.5\"/><circle cx=\"520\" cy=\"1\" r=\"8\" fill=\"#E3A92B\" stroke=\"#8A6410\" stroke-width=\"2.5\"/><circle cx=\"512\" cy=\"14\" r=\"8\" fill=\"#E3A92B\" stroke=\"#8A6410\" stroke-width=\"2.5\"/><circle cx=\"512\" cy=\"-11\" r=\"8\" fill=\"#E3A92B\" stroke=\"#8A6410\" stroke-width=\"2.5\"/></g><g id=\"bugC\"><circle cx=\"486\" cy=\"15\" r=\"8\" fill=\"#E3A92B\" stroke=\"#8A6410\" stroke-width=\"2.5\"/><circle cx=\"502\" cy=\"15\" r=\"8\" fill=\"#E3A92B\" stroke=\"#8A6410\" stroke-width=\"2.5\"/><circle cx=\"494\" cy=\"28\" r=\"8\" fill=\"#E3A92B\" stroke=\"#8A6410\" stroke-width=\"2.5\"/><circle cx=\"494\" cy=\"3\" r=\"8\" fill=\"#E3A92B\" stroke=\"#8A6410\" stroke-width=\"2.5\"/></g><g id=\"bugD\"><circle cx=\"500\" cy=\"-13\" r=\"8\" fill=\"#E3A92B\" stroke=\"#8A6410\" stroke-width=\"2.5\"/><circle cx=\"516\" cy=\"-13\" r=\"8\" fill=\"#E3A92B\" stroke=\"#8A6410\" stroke-width=\"2.5\"/><circle cx=\"508\" cy=\"0\" r=\"8\" fill=\"#E3A92B\" stroke=\"#8A6410\" stroke-width=\"2.5\"/><circle cx=\"508\" cy=\"-25\" r=\"8\" fill=\"#E3A92B\" stroke=\"#8A6410\" stroke-width=\"2.5\"/></g></g><g id=\"l-n\"><path class=\"lead\" d=\"M630 -82 L526 6\"/><circle class=\"dot\" cx=\"526\" cy=\"6\" r=\"6\"/><text x=\"640\" y=\"-70\" text-anchor=\"start\">Staph. aureus</text><text x=\"640\" y=\"-34\" text-anchor=\"start\">in the nose</text></g><g id=\"l-w\"><path class=\"lead\" d=\"M614 638 L510 596\"/><circle class=\"dot\" cx=\"510\" cy=\"596\" r=\"6\"/><text x=\"624\" y=\"650\" text-anchor=\"start\">sternal</text><text x=\"624\" y=\"686\" text-anchor=\"start\">wound</text></g>\n</svg>\n",
+   "hidden": [],
+   "steps": [
+    {
+     "cue": "n",
+     "do": "show",
+     "target": "#bugs"
+    },
+    {
+     "cue": "n",
+     "do": "show",
+     "target": "#l-n",
+     "note": "Staph. aureus lives in up to 1 nose in 3."
+    },
+    {
+     "cue": "s",
+     "do": "to",
+     "target": "#bugA",
+     "dur": 1.8,
+     "to": {
+      "x": -120,
+      "y": 324
+     }
+    },
+    {
+     "cue": "s",
+     "do": "to",
+     "target": "#bugB",
+     "dur": 1.8,
+     "at": 0.15,
+     "to": {
+      "x": 118,
+      "y": 344
+     }
+    },
+    {
+     "cue": "s",
+     "do": "to",
+     "target": "#bugC",
+     "dur": 2.0,
+     "at": 0.3,
+     "to": {
+      "x": -60,
+      "y": 480
+     }
+    },
+    {
+     "cue": "s",
+     "do": "to",
+     "target": "#bugD",
+     "dur": 2.0,
+     "at": 0.45,
+     "note": "From the nose it spreads over the skin.",
+     "to": {
+      "x": 72,
+      "y": 458
+     }
+    },
+    {
+     "cue": "w",
+     "do": "draw",
+     "target": "#incis",
+     "dur": 0.8
+    },
+    {
+     "cue": "w",
+     "do": "show",
+     "target": "#l-w"
+    },
+    {
+     "cue": "w",
+     "do": "to",
+     "target": "#bugC",
+     "dur": 1.0,
+     "at": 0.7,
+     "to": {
+      "x": 6,
+      "y": 500
+     }
+    },
+    {
+     "cue": "w",
+     "do": "to",
+     "target": "#bugD",
+     "dur": 1.0,
+     "at": 0.9,
+     "note": "At surgery it enters the wound.",
+     "to": {
+      "x": -8,
+      "y": 572
+     }
+    },
+    {
+     "cue": "i",
+     "do": "to",
+     "target": "#glow",
+     "dur": 1.0,
+     "note": "Usually the patient's own strain.",
+     "to": {
+      "opacity": 0.5
+     }
+    }
+   ]
+  },
+  {
+   "type": "draw",
+   "title": "Clear them before the cut",
+   "say": "{m}Mupirocin ointment in the nose, {b}and a chlorhexidine wash of the skin, clear the bacteria before surgery. {r}The wound starts clean. {t}The intravenous antibiotic stops within forty-eight hours.",
+   "svg": "<svg viewBox=\"130 -160 760 940\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M452 60 L452 150 L548 150 L548 60 Z\" fill=\"#E9BFA4\" stroke=\"#B0805E\" stroke-width=\"5\"/><path d=\"M300 140 C380 110 620 110 700 140 C760 170 790 260 790 360 L784 760 L216 760 L210 360 C210 260 240 170 300 140 Z\" fill=\"#F0C9B0\" stroke=\"#B0805E\" stroke-width=\"5\"/><path d=\"M260 210 C340 236 420 236 480 222 M520 222 C580 236 660 236 740 210\" fill=\"none\" stroke=\"#C99A7C\" stroke-width=\"9\" stroke-linecap=\"round\"/><ellipse cx=\"500\" cy=\"-30\" rx=\"96\" ry=\"116\" fill=\"#F0C9B0\" stroke=\"#B0805E\" stroke-width=\"5\"/><path d=\"M452 -62 C462 -72 478 -72 488 -62 M512 -62 C522 -72 538 -72 548 -62\" fill=\"none\" stroke=\"#7A5A45\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M500 -46 C494 -14 476 6 484 18 C492 26 508 26 516 18 C524 6 506 -14 500 -46 Z\" fill=\"#E6B79B\" stroke=\"#B0805E\" stroke-width=\"4\"/><path d=\"M474 50 C490 60 510 60 526 50\" fill=\"none\" stroke=\"#A8664E\" stroke-width=\"5\" stroke-linecap=\"round\"/><path id=\"incis\" d=\"M500 262 L500 600\" fill=\"none\" stroke=\"#9E2F25\" stroke-width=\"7\" stroke-linecap=\"round\"/><g id=\"nosebugs\"><g id=\"nbA\"><circle cx=\"480\" cy=\"1\" r=\"8\" fill=\"#E3A92B\" stroke=\"#8A6410\" stroke-width=\"2.5\"/><circle cx=\"496\" cy=\"1\" r=\"8\" fill=\"#E3A92B\" stroke=\"#8A6410\" stroke-width=\"2.5\"/><circle cx=\"488\" cy=\"14\" r=\"8\" fill=\"#E3A92B\" stroke=\"#8A6410\" stroke-width=\"2.5\"/><circle cx=\"488\" cy=\"-11\" r=\"8\" fill=\"#E3A92B\" stroke=\"#8A6410\" stroke-width=\"2.5\"/></g><g id=\"nbB\"><circle cx=\"504\" cy=\"1\" r=\"8\" fill=\"#E3A92B\" stroke=\"#8A6410\" stroke-width=\"2.5\"/><circle cx=\"520\" cy=\"1\" r=\"8\" fill=\"#E3A92B\" stroke=\"#8A6410\" stroke-width=\"2.5\"/><circle cx=\"512\" cy=\"14\" r=\"8\" fill=\"#E3A92B\" stroke=\"#8A6410\" stroke-width=\"2.5\"/><circle cx=\"512\" cy=\"-11\" r=\"8\" fill=\"#E3A92B\" stroke=\"#8A6410\" stroke-width=\"2.5\"/></g></g><g id=\"skA\"><circle cx=\"360\" cy=\"325\" r=\"8\" fill=\"#E3A92B\" stroke=\"#8A6410\" stroke-width=\"2.5\"/><circle cx=\"376\" cy=\"325\" r=\"8\" fill=\"#E3A92B\" stroke=\"#8A6410\" stroke-width=\"2.5\"/><circle cx=\"368\" cy=\"338\" r=\"8\" fill=\"#E3A92B\" stroke=\"#8A6410\" stroke-width=\"2.5\"/><circle cx=\"368\" cy=\"313\" r=\"8\" fill=\"#E3A92B\" stroke=\"#8A6410\" stroke-width=\"2.5\"/></g><g id=\"skB\"><circle cx=\"622\" cy=\"345\" r=\"8\" fill=\"#E3A92B\" stroke=\"#8A6410\" stroke-width=\"2.5\"/><circle cx=\"638\" cy=\"345\" r=\"8\" fill=\"#E3A92B\" stroke=\"#8A6410\" stroke-width=\"2.5\"/><circle cx=\"630\" cy=\"358\" r=\"8\" fill=\"#E3A92B\" stroke=\"#8A6410\" stroke-width=\"2.5\"/><circle cx=\"630\" cy=\"333\" r=\"8\" fill=\"#E3A92B\" stroke=\"#8A6410\" stroke-width=\"2.5\"/></g><g id=\"skC\"><circle cx=\"426\" cy=\"495\" r=\"8\" fill=\"#E3A92B\" stroke=\"#8A6410\" stroke-width=\"2.5\"/><circle cx=\"442\" cy=\"495\" r=\"8\" fill=\"#E3A92B\" stroke=\"#8A6410\" stroke-width=\"2.5\"/><circle cx=\"434\" cy=\"508\" r=\"8\" fill=\"#E3A92B\" stroke=\"#8A6410\" stroke-width=\"2.5\"/><circle cx=\"434\" cy=\"483\" r=\"8\" fill=\"#E3A92B\" stroke=\"#8A6410\" stroke-width=\"2.5\"/></g><g id=\"skD\"><circle cx=\"572\" cy=\"445\" r=\"8\" fill=\"#E3A92B\" stroke=\"#8A6410\" stroke-width=\"2.5\"/><circle cx=\"588\" cy=\"445\" r=\"8\" fill=\"#E3A92B\" stroke=\"#8A6410\" stroke-width=\"2.5\"/><circle cx=\"580\" cy=\"458\" r=\"8\" fill=\"#E3A92B\" stroke=\"#8A6410\" stroke-width=\"2.5\"/><circle cx=\"580\" cy=\"433\" r=\"8\" fill=\"#E3A92B\" stroke=\"#8A6410\" stroke-width=\"2.5\"/></g><rect id=\"wash\" x=\"232\" y=\"250\" width=\"536\" height=\"80\" rx=\"34\" fill=\"#5563B8\" opacity=\"0\"/><g id=\"swab\"><path d=\"M880 64 L716 22\" stroke=\"#8F8A80\" stroke-width=\"8\" stroke-linecap=\"round\"/><circle cx=\"706\" cy=\"20\" r=\"15\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"4\"/></g><text id=\"t-mu\" x=\"724\" y=\"-84\" text-anchor=\"start\">mupirocin</text><text id=\"t-so\" x=\"392\" y=\"-84\" text-anchor=\"end\">antiseptic soap</text><path id=\"tick\" d=\"M562 500 L598 544 L670 440\" fill=\"none\" stroke=\"#2E7D66\" stroke-width=\"16\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>\n",
+   "hidden": [],
+   "steps": [
+    {
+     "cue": "m",
+     "do": "show",
+     "target": "#t-mu"
+    },
+    {
+     "cue": "m",
+     "do": "to",
+     "target": "#swab",
+     "dur": 1.0,
+     "to": {
+      "x": -180
+     }
+    },
+    {
+     "cue": "m",
+     "do": "to",
+     "target": "#nosebugs",
+     "dur": 0.5,
+     "at": 1.1,
+     "note": "Mupirocin ointment clears the nose.",
+     "to": {
+      "opacity": 0
+     }
+    },
+    {
+     "cue": "m",
+     "do": "to",
+     "target": "#swab",
+     "dur": 0.8,
+     "at": 1.9,
+     "to": {
+      "x": 0
+     }
+    },
+    {
+     "cue": "b",
+     "do": "show",
+     "target": "#t-so"
+    },
+    {
+     "cue": "b",
+     "do": "to",
+     "target": "#wash",
+     "dur": 0.3,
+     "to": {
+      "opacity": 0.3
+     }
+    },
+    {
+     "cue": "b",
+     "do": "to",
+     "target": "#wash",
+     "dur": 2.4,
+     "at": 0.3,
+     "ease": "none",
+     "to": {
+      "y": 420
+     }
+    },
+    {
+     "cue": "b",
+     "do": "to",
+     "target": "#skA",
+     "dur": 0.3,
+     "at": 0.7,
+     "to": {
+      "opacity": 0
+     }
+    },
+    {
+     "cue": "b",
+     "do": "to",
+     "target": "#skB",
+     "dur": 0.3,
+     "at": 0.8,
+     "to": {
+      "opacity": 0
+     }
+    },
+    {
+     "cue": "b",
+     "do": "to",
+     "target": "#skD",
+     "dur": 0.3,
+     "at": 1.4,
+     "to": {
+      "opacity": 0
+     }
+    },
+    {
+     "cue": "b",
+     "do": "to",
+     "target": "#skC",
+     "dur": 0.3,
+     "at": 1.7,
+     "to": {
+      "opacity": 0
+     }
+    },
+    {
+     "cue": "b",
+     "do": "to",
+     "target": "#wash",
+     "dur": 0.4,
+     "at": 2.8,
+     "note": "Antiseptic soap clears the skin.",
+     "to": {
+      "opacity": 0
+     }
+    },
+    {
+     "cue": "r",
+     "do": "draw",
+     "target": "#incis",
+     "dur": 0.9
+    },
+    {
+     "cue": "r",
+     "do": "draw",
+     "target": "#tick",
+     "dur": 0.5,
+     "at": 0.9,
+     "note": "The wound starts clean."
+    },
+    {
+     "cue": "t",
+     "do": "note",
+     "note": "The IV antibiotic stops within 48 hours."
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{c}Antibiotics kept on while the drains are in only breed resistance. {b}Vancomycin instead of a cephalosporin, {a}or an added aminoglycoside, protects no better.",
+   "items": [
+    {
+     "cue": "c",
+     "option": 2,
+     "why": "Only breeds **resistance.**"
+    },
+    {
+     "cue": "b",
+     "option": 1,
+     "why": "Protects **no better** for most patients."
+    },
+    {
+     "cue": "a",
+     "option": 0,
+     "why": "Adds **nothing** to prevention."
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Sternal infection usually comes from the patient's own staphylococci. {b}Clear them before surgery. {answer}Nasal mupirocin and an antiseptic wash.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Usually the patient's **own staphylococci**"
+    },
+    {
+     "cue": "b",
+     "text": "Clear them **before surgery:** nose and skin"
+    }
+   ],
+   "answer": "**Nasal mupirocin** and **antiseptic soap**"
+  }
+ ],
+ "look": "plate"
+}
