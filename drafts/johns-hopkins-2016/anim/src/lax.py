@@ -33,6 +33,7 @@ MVS = {  # anterior and posterior leaflet: two control points, the knee (where t
     "spared": ([(486, 426), (490, 440), (494, 452), (498, 464)], [(760, 470), (756, 494), (750, 516), (744, 536)])}
 AVS = {"closed": ("C382 392 404 384 424 392", "C468 394 446 386 426 392"), "open": ("C374 380 378 350 384 328", "C474 382 468 352 462 330"),
        "stenosis": ("C384 380 400 362 412 350", "C466 382 450 362 438 352"), "leak": ("C380 396 396 392 408 398", "C470 398 454 394 442 400")}
+AVS.update({"caught": (AVS["closed"][0], "C474 400 468 392 462 388"), "caught-open": (AVS["open"][0], "C474 400 468 392 462 388")})      # a cusp held by a stitch
 LAS = {"normal": "C478 300 508 150 640 142 C780 134 834 270", "big": "C464 270 496 84 654 78 C842 72 900 256"}
 JETS = {"mr": ((0, 400), (654, 226), 44), "mrp": ((14, 424), (812, 300), 36), "mra": ((-16, 404), (522, 246), 38), "ar": ((432, 560), (496, 740), 32), "as": ((414, 230), (394, 104), 19)}     # each jet: the point it bends at (x from its origin), its end, its half width
 JB = {"closed": (664, 498), "tethered": (663, 580), "prolapse": (656, 452), "flail": (668, 478), "rupture": (668, 478), "flail-a": (652, 482), "sam": (592, 512), "restricted": (634, 582), "dilated": (667, 466), "open": (664, 498), "spared": (664, 498)}     # where a mitral jet starts
@@ -57,15 +58,18 @@ def _smooth(pts):
         d += f" C{p1[0] + (p2[0] - p0[0]) / 6:.1f} {p1[1] + (p2[1] - p0[1]) / 6:.1f} {p2[0] - (p3[0] - p1[0]) / 6:.1f} {p2[1] - (p3[1] - p1[1]) / 6:.1f} {p2[0]:.1f} {p2[1]:.1f}"
     return d + " Z"
 
-def _jet(b, name):
-    """A plume that leaves b, bends and widens: a jet of blood."""
-    (cx, cy), e, w = JETS[name]; c = (b[0] + cx, cy) if name.startswith("mr") else (cx, cy); L, R = [], []
+def plume_d(b, c, e, w):
+    """The outline of a plume that leaves b, bends near c, ends at e and is w wide on each side at its widest: a jet of blood."""
+    L, R = [], []
     for k in range(13):
         t = k / 12; x = (1 - t) ** 2 * b[0] + 2 * t * (1 - t) * c[0] + t * t * e[0]; y = (1 - t) ** 2 * b[1] + 2 * t * (1 - t) * c[1] + t * t * e[1]
         tx = 2 * (1 - t) * (c[0] - b[0]) + 2 * t * (e[0] - c[0]); ty = 2 * (1 - t) * (c[1] - b[1]) + 2 * t * (e[1] - c[1]); m = math.hypot(tx, ty) or 1
         h = w * (.17 * (1 - t) + .95 * math.sin(math.pi * t ** 1.45) ** .8) if 0 < t < 1 else (w * .17 if t == 0 else 0)
         L.append((x - ty / m * h, y + tx / m * h)); R.append((x + ty / m * h, y - tx / m * h))
     return _smooth(L + R[-2::-1])
+
+def _jet(b, name):
+    (cx, cy), e, w = JETS[name]; c = (b[0] + cx, cy) if name.startswith("mr") else (cx, cy); return plume_d(b, c, e, w)
 
 def jet_line(b, name):
     (cx, cy), e, w = JETS[name]; c = (b[0] + cx, cy) if name.startswith("mr") else (cx, cy)
@@ -178,11 +182,13 @@ def lx_mvr_d(state="open", kind="bio", ph=(762, 446), ident="lx"):
     else: K = [(.12, 10), (.16, 30), (.20, 60), (.215, 88)] if state == "open" else [(.12, 10), (.24, 12), (.42, 30), (.492, 58)]; f = lambda m: "M{} C{} {} {}".format(*[_f(G(m(u), v)) for u, v in K])
     return {f"#{ident}-mvr-a path": f(lambda u: u), f"#{ident}-mvr-p path": f(lambda u: 1 - u)}
 
-def lx_mvr(kind="bio", on=False, ph=(762, 446), ident="lx"):
+def lx_mvr(kind="bio", on=False, ph=(762, 446), ident="lx", stuck=None):
     """A prosthesis in the mitral position over lax(), hidden until show("#lx-mvr") (on=True: there from the start). kind "bio": a sewing
     ring, two stent posts and two cusps; "mech": a ring and two tilting discs. It is drawn open (diastole): lx_mvr_beat() closes it in
-    systole. With it, put the native valve in state "spared" (lax_to(cue, mv="spared")) or hide #lx-al, #lx-pl and the chords."""
+    systole. stuck="a" (or "p"): that disc or cusp stands closed (leave it out of lx_mvr_beat with only=("p",)); lx_clot() lays a
+    thrombus on disc "a". With it, put the native valve in state "spared" (lax_to(cue, mv="spared")) or hide #lx-al, #lx-pl and the chords."""
     G = _pv(ph); D = lx_mvr_d("open", kind, ph, ident); ti = PAL["tis"]; S = 'fill="none" stroke-linecap="round" stroke-linejoin="round"'
+    if stuck: D[f"#{ident}-mvr-{stuck} path"] = lx_mvr_d("closed", kind, ph, ident)[f"#{ident}-mvr-{stuck} path"]
     o = f'<g id="{ident}-mvr" opacity="{1 if on else 0}">'
     if kind == "bio":
         for u0, u1 in ((.12, .17), (.88, .83)): o += "".join(f'<path d="M{_f(G(u0, 6))} L{_f(G(u1, 94))}" {S} stroke="{c}" stroke-width="{w}"/>' for c, w in ((EDGE, 14), (CLOTH, 8)))
@@ -192,12 +198,12 @@ def lx_mvr(kind="bio", on=False, ph=(762, 446), ident="lx"):
     for u in (.05, .95): x, y = G(u, -2); o += f'<circle cx="{x:.0f}" cy="{y:.0f}" r="17" fill="{CLOTH}" stroke="{EDGE}" stroke-width="3.5"/><path d="M{x - 8:.0f} {y - 5:.0f} L{x + 8:.0f} {y + 5:.0f} M{x - 8:.0f} {y + 5:.0f} L{x + 8:.0f} {y - 5:.0f}" stroke="{EDGE}" stroke-width="2" fill="none"/>'
     return o + '</g>'
 
-def lx_mvr_beat(cue=None, until=None, dur=.45, kind="bio", ph=(762, 446), ident="lx", **kw):
+def lx_mvr_beat(cue=None, until=None, dur=.45, kind="bio", ph=(762, 446), ident="lx", only=("a", "p"), **kw):
     """The steps that close lx_mvr() in each systole: give them the same cue and until as lax_beat()."""
     from sb import loop
     k = dict(kw)
     if until: k["until"] = until
-    return [loop(s_, cue, attr={"d": d}, dur=dur, **k) for s_, d in lx_mvr_d("closed", kind, ph, ident).items()]
+    return [loop(s_, cue, attr={"d": d}, dur=dur, **k) for s_, d in lx_mvr_d("closed", kind, ph, ident).items() if s_.split("-mvr-")[1][0] in only]
 
 def lx_ring(on=False, ident="lx"):
     """An annuloplasty ring cut across, over lax(ring=True) or after lax_to(cue, ring=True, ...): #lx-ring, hidden until shown."""
@@ -222,6 +228,36 @@ def lx_feeders(which=("fd1a", "fd1b", "fd2"), ident="lx"):
     F = {"fd1a": "M330 684 C368 700 404 726 446 762", "fd1b": "M404 902 C426 872 446 840 462 806", "fd2": "M880 742 C830 742 770 736 700 722"}
     o = "".join(f'<g id="{ident}-{k}">' + artery(d, 7) + f'</g><path id="f-{ident}-{k}" d="{d}" fill="none" stroke="none"/>' for k, d in F.items() if k in which)
     return o + f'<g id="{ident}-occ" opacity="0"><circle cx="812" cy="741" r="15" fill="#2B2B2B"/><path d="M804 733 L820 749 M804 749 L820 733" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/></g>'
+
+def lx_clot(ph=(762, 446), ident="lx-clot"):
+    """A thrombus on disc "a" of a mechanical prosthesis that stands closed (lx_mvr("mech", stuck="a")): #lx-clot."""
+    x, y = _pv(ph)(.30, 1); C = [(x - 9, y - 3, 11), (x + 8, y - 5, 12), (x + 1, y + 5, 10)]
+    return (f'<g id="{ident}">' + "".join(f'<circle cx="{a:.0f}" cy="{b:.0f}" r="{r + 2.5}" fill="#3D0E0E"/>' for a, b, r in C) + "".join(f'<circle cx="{a:.0f}" cy="{b:.0f}" r="{r}" fill="#7A2323"/>' for a, b, r in C) + '</g>')
+
+def lx_leaf_pt(which="pl", t=.7, mv="open", lv="normal", ring=False):
+    """A point on a mitral leaflet ("al" or "pl") at fraction t from its hinge, in mitral state mv."""
+    a, p = _leaf(mv, lv, ring); h = A_H if which == "al" else (RING_PH if ring else LVS[lv]["ph"]); q = a if which == "al" else p; u = 1 - t
+    return tuple(u ** 3 * h[k] + 3 * u * u * t * q[0][k] + 3 * u * t * t * q[1][k] + t ** 3 * q[2][k] for k in (0, 1))
+
+def lx_veg(which="pl", t=.7, r=19, lv="normal", ident="lx-veg"):
+    """A vegetation on a mitral leaflet of lax() (drawn in diastole): #lx-veg. lx_ride() keeps it on the leaflet while the heart beats."""
+    x, y = lx_leaf_pt(which, t, "open", lv); C = [(x - r * .45, y - r * .35, r * .7), (x + r * .45, y - r * .2, r * .75), (x, y + r * .45, r * .7)]
+    return (f'<g id="{ident}">' + "".join(f'<circle cx="{a:.0f}" cy="{b:.0f}" r="{q + 3:.0f}" fill="#8F7E2E"/>' for a, b, q in C) + "".join(f'<circle cx="{a:.0f}" cy="{b:.0f}" r="{q:.0f}" fill="#DCCB78"/>' for a, b, q in C) + '</g>')
+
+def lx_ride(sel="#lx-veg", which="pl", t=.7, mv="closed", cue=None, until=None, dur=.45, lv="normal", **kw):
+    """The step that keeps what is drawn on a leaflet (lx_veg) on it during lax_beat(mv, ...): same cue, until and dur."""
+    from sb import loop
+    (x0, y0), (x1, y1) = lx_leaf_pt(which, t, "open", lv), lx_leaf_pt(which, t, mv, lv); k = dict(kw)
+    if until: k["until"] = until
+    return loop(sel, cue, x=round(x1 - x0, 1), y=round(y1 - y0, 1), dur=dur, **k)
+
+def lx_abscess(ident="lx-abs"):
+    """An abscess in the posterior mitral annulus of lax(): #lx-abs."""
+    return f'<path id="{ident}" d="M776 440 C782 424 806 420 820 430 C832 440 830 458 816 464 C800 470 780 462 776 440 Z" fill="#C6CC55" stroke="#70761F" stroke-width="3.5" stroke-dasharray="7 5" stroke-linejoin="round"/>'
+
+def lx_bite(ident="lx-bite"):
+    """A ring stitch at the anterior annulus that has caught the aortic cusp next to it (aortic state "caught"): #lx-bite."""
+    return f'<path id="{ident}" d="M502 398 C490 382 468 378 461 392 C456 404 470 414 486 410" fill="none" stroke="#2F6FA8" stroke-width="4.5" stroke-linecap="round"/>'
 
 def lx_fit(body, x=140, y=-10, k=.78):
     """lax() (with what lies over it) made smaller, to leave room for a chart under it: it then lies in x 150k+x .. 960k+x and
