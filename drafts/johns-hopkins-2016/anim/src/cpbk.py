@@ -116,3 +116,58 @@ def venous_drain(kink=False):
           f'<path d="M772 372 C750 400 720 430 700 470" fill="none" stroke="{st[4]}" stroke-width="30" stroke-linecap="round"/><path d="M772 372 C750 400 720 430 700 470" fill="none" stroke="{st[1]}" stroke-width="21" stroke-linecap="round"/></g>')
     return o + "".join(f'<path id="f-vd-{n}" d="{VD["f_" + n]}" fill="none" stroke="none"/>' for n in ("ivc", "svc", "svc2", "low"))
 SHEET += [("venous_drain()", lambda: venous_drain(), VB_VD), ("kinked, dammed, second cannula", lambda: venous_drain(True).replace('opacity="0"', 'opacity="1"'), VB_VD)]
+
+
+# ---------------------------------------------------------------- bicaval cannulation (a diagram, not anatomy)
+VB_BC = "0 0 1000 1000"
+BC = dict(svc="M540 40 L540 330", ivc="M540 614 L540 990",
+          ra="M540 330 C610 318 688 372 692 468 C696 560 632 622 540 614 C470 606 432 540 436 462 C440 388 480 340 540 330 Z",
+          la="M700 372 C780 330 900 350 920 440 C936 520 880 590 790 590 C730 590 688 560 680 500 C674 450 680 400 700 372 Z",
+          hep1="M534 706 C490 728 450 764 420 816", hep2="M546 710 C590 734 620 772 640 818",
+          cs="M200 330 C320 330 420 372 480 396 C530 414 544 330 542 200",
+          ci=("M200 560 C320 560 420 524 484 522 C536 520 542 590 542 650 C542 668 542 684 542 700", "M200 560 C320 560 420 524 484 522 C536 520 548 610 534 690 C520 722 476 756 440 790"),
+          lsvc="M940 40 L940 400 C940 560 860 640 740 630 C680 626 640 610 604 590", bridge="M940 120 C800 76 680 76 560 120",
+          cl="M1000 330 C980 330 950 320 942 290 C938 260 938 230 938 200")
+BCP = dict(svc=(540, 150), ivc=(540, 900), ra=(564, 470), la=(800, 470), hep=(440, 790), res=(110, 810), y=(200, 445), cs=(360, 356), ci=(360, 546), lsvc=(940, 250),
+           sinus=(740, 630), tape_s=(540, 290), tape_i=(540, 652), bridge=(750, 84), cl=(960, 322))
+RES = (40, 690, 140, 240)
+def res_set(frac):
+    """The attr that sets the level of the reservoir of bicaval(): to("#bc-resf", attr=res_set(.2))."""
+    x, y, w, h = RES; return {"y": round(y + 8 + (h - 16) * (1 - frac)), "height": round((h - 16) * frac)}
+
+def bicaval(hep=False, lsvc=False, deep=False, level=.7):
+    """Venous drainage on bypass through TWO cannulas, one in each vena cava, passed through the wall of the right atrium (a diagram): the superior
+    vena cava #bc-svc, the right atrium #bc-ra with the left atrium #bc-la behind it, the inferior vena cava #bc-ivc; the cannulas #bc-cs (tip up in
+    the superior vena cava) and #bc-ci (tip in the inferior one), joined by a Y to the venous line #bc-line, which falls to the reservoir #bc-res
+    (its level #bc-resf: res_set()). hep=True adds both hepatic veins #bc-hep under the atrium; deep=True draws the lower cannula pushed too far, into
+    a hepatic vein (or morph it: to("#bc-ci path", attr={"d": BC["ci"][1]})). lsvc=True adds a persistent LEFT superior vena cava #bc-lsvc, which runs
+    behind the left atrium into the coronary sinus and so into the right atrium.
+    Hidden: #bc-ra-big (the right atrium distended) #bc-tape-s #bc-tape-i (tapes snugged round each vena cava) #bc-flood (blood welling up in the
+    opened right atrium); with lsvc: #bc-bridge (an innominate vein that joins the two superior venae cavae) #bc-clamp-l (a clamp on the left one)
+    #bc-lsvc-big (the left one swollen above a clamp) #bc-can-l (a third cannula, in the left one).
+    Flows: #f-bc-svc #f-bc-ivc (each vena cava into its cannula) #f-bc-low (up the inferior vena cava only) #f-bc-hep #f-bc-line (to the reservoir)
+    #f-bc-lsvc (down the left vena cava, through the coronary sinus, into the right atrium) #f-bc-lcan (into the third cannula) #f-bc-bridge (across
+    the innominate vein to the right). Points: BCP. viewBox VB_BC."""
+    st = PAL["steel"]; k = 1 if deep else 0
+    cann = lambda d, w=18: f'<path d="{d}" fill="none" stroke="{st[4]}" stroke-width="{w}" stroke-linecap="round" stroke-linejoin="round"/><path d="{d}" fill="none" stroke="#F4F1EA" stroke-width="{w - 7}" stroke-linecap="round" stroke-linejoin="round"/>'
+    tape = lambda i, x, y: (f'<g id="{i}" opacity="0"><path d="M{x - 36} {y} L{x + 36} {y}" stroke="#25282D" stroke-width="10" stroke-linecap="round"/><path d="M{x + 36} {y} L{x + 104} {y - 26}" stroke="#25282D" stroke-width="5" stroke-linecap="round"/>'
+                            f'<rect x="{x + 52}" y="{y - 30}" width="36" height="16" rx="5" fill="#C8CCD2" stroke="#25282D" stroke-width="3" transform="rotate(-21 {x + 70} {y - 22})"/></g>')
+    o = ""
+    if lsvc:
+        o += tube(BC["lsvc"], 36, "ven", "bc-lsvc") + f'<g id="bc-lsvc-big" opacity="0">{tube("M940 40 L940 196", 58, "ven", cap="round")}</g><g id="bc-bridge" opacity="0">{tube(BC["bridge"], 28, "ven")}</g>'
+    o += tube(BC["svc"], 46, "ven", "bc-svc") + tube(BC["ivc"], 50, "ven", "bc-ivc")
+    if hep: o += '<g id="bc-hep">' + tube(BC["hep1"], 30, "ven", cap="round") + tube(BC["hep2"], 26, "ven", cap="round") + '</g>'
+    o += vol(BC["la"], "atr", "bc-la", sw=3.5) + vol(BC["ra"], "ven", "bc-ra", sw=3.5)
+    o += f'<g id="bc-ra-big" opacity="0" transform="translate(564 470) scale(1.17) translate(-564 -470)">{vol(BC["ra"], "ven", sw=3.5)}</g>'
+    o += '<ellipse id="bc-flood" cx="566" cy="520" rx="104" ry="70" fill="#3E4A9A" opacity="0"/>'
+    o += f'<g id="bc-line">{cann("M200 330 L200 560 M200 445 L110 445 L110 690", 20)}</g><g id="bc-cs">{cann(BC["cs"])}</g><g id="bc-ci">{cann(BC["ci"][k])}</g>'
+    o += tape("bc-tape-s", *BCP["tape_s"]) + tape("bc-tape-i", *BCP["tape_i"])
+    if lsvc:
+        o += f'<g id="bc-can-l" opacity="0">{cann(BC["cl"], 16)}</g><g id="bc-clamp-l" opacity="0"><path d="M896 218 L984 218 M896 236 L984 236" stroke="{st[4]}" stroke-width="9" stroke-linecap="round"/></g>'
+    x, y, w, h = RES
+    o += (f'<g id="bc-res"><rect x="{x}" y="{y}" width="{w}" height="{h}" rx="16" fill="#FBF9F4" stroke="#8F8A80" stroke-width="4"/>'
+          f'<rect id="bc-resf" x="{x + 8}" y="{res_set(level)["y"]}" width="{w - 16}" height="{res_set(level)["height"]}" rx="8" fill="#5B6EBA"/></g>')
+    F = dict(svc="M540 40 L542 200 C544 330 530 414 480 396 C420 372 320 330 200 330", ivc="M540 990 L542 700 C542 684 542 668 542 650 C542 590 536 520 484 522 C420 524 320 560 200 560",
+             low="M540 990 L540 730", hep="M420 816 C450 764 490 728 534 706", line="M200 445 L110 445 L110 690",
+             lsvc=BC["lsvc"] + " C590 570 575 540 560 500", lcan="M940 40 L938 200 C938 230 938 260 942 290 C950 320 980 330 1000 330", bridge="M940 40 L940 120 C800 76 680 76 560 120 L542 200")
+    return o + "".join(f'<path id="f-bc-{n}" d="{d}" fill="none" stroke="none"/>' for n, d in F.items())
