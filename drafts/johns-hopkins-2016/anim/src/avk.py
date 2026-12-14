@@ -194,6 +194,16 @@ def valve_top(state="closed", kind="normal", view="surgeon", c=TOP_C, R=TOP_R, i
         o += (f'<g id="{ident}-{k}"><path class="body" d="{d}" fill="{fill}" stroke="{T_[3]}" stroke-width="3.5" stroke-linejoin="round"/></g>')
     return o
 
+def beat_steps(state="open", kind="normal", cue=None, until=None, dur=.4, view="surgeon", ident="av", root="normal", note=None, **kw):
+    """The steps that make valve_top() open to `state` and close again, beat after beat, from a cue (or the start) until another."""
+    from sb import loop
+    k = dict(kw)
+    if until: k["until"] = until
+    out = [loop(sel, cue, attr={"d": d}, dur=dur, **k) for sel, d in top_d(state, kind, view, ident=ident, root=root).items() if "wall" not in sel and "lumen" not in sel]
+    if note and out: out[0]["note"] = note
+    return out
+
+
 SHEET = [
     ("valve_top closed (surgeon)", lambda: valve_top(), "40 90 920 780"),
     ("valve_top open", lambda: valve_top("open"), "40 90 920 780"),

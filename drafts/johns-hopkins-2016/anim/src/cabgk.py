@@ -572,7 +572,7 @@ BACK = {}; BW = {}
 
 
 
-def sew(name, cue=None, ident=None, dur=1.2, until=None, at=None, blood=True, r=7):
+def sew(name, cue=None, ident=None, dur=1.2, until=None, at=None, blood=True, r=7, note=None):
     """The film's steps that sew one graft of graft() in: its mouth on the aorta appears, the conduit is drawn from its source, the
     distal anastomosis appears, and blood runs down it until the cue `until` (or the scene's end). What they show starts hidden."""
     from sb import drw, show, flow
@@ -582,6 +582,7 @@ def sew(name, cue=None, ident=None, dur=1.2, until=None, at=None, blood=True, r=
     if name.endswith("-seq"): st.append(show(f"#{i}-a1", at=dur * .6, pop=True))
     st.append(show(f"#{i}-a", at=dur * .9, pop=True))
     if blood: st.append(flow(f"#f-{i}", at=dur, color="#D9584A", r=r, **({"until": until} if until else {})))
+    if note: st[0]["note"] = note
     return st
 
 

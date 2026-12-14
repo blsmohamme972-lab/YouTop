@@ -38,6 +38,25 @@ def grow(ident, i, cue=None, dur=1.1, **kw):
     return [to(f"#{ident}{i}b", cue, attr={"width": round(BARS[ident][i])}, dur=dur, **kw), show(f"#{ident}{i}v", at=dur * .7)]
 
 
+def platelets(ident, x, y, n=10, gap=82, r=27, cols=None):
+    """A row (or rows of `cols`) of platelets, all blocked by a drug (grey, struck through), the first at (x, y). Platelet i is
+    #<ident><i>; its fresh replacement #<ident><i>n lies over it and appears with renew(ident, [i, ...], cue)."""
+    o = ""; cols = cols or n; go = PAL["gold"]
+    for i in range(n):
+        cx, cy = x + (i % cols) * gap, y + (i // cols) * gap
+        o += (f'<g id="{ident}{i}"><ellipse cx="{cx}" cy="{cy}" rx="{r}" ry="{r * .72:.0f}" fill="#CFCAC0" stroke="#8F8A80" stroke-width="3"/>'
+              f'<path d="M{cx - r * .5:.0f} {cy + r * .4:.0f} L{cx + r * .5:.0f} {cy - r * .4:.0f}" stroke="#6A665E" stroke-width="4" stroke-linecap="round"/></g>'
+              f'<g id="{ident}{i}n" opacity="0"><ellipse cx="{cx}" cy="{cy}" rx="{r}" ry="{r * .72:.0f}" fill="{go[0]}" stroke="{go[3]}" stroke-width="3"/>'
+              f'<ellipse cx="{cx - r * .3:.0f}" cy="{cy - r * .22:.0f}" rx="{r * .3:.0f}" ry="{r * .15:.0f}" fill="#FFF8E0"/></g>')
+    return o
+
+def renew(ident, ks, cue=None, gap=.3, at=0, note=None):
+    """The steps that replace the platelets numbered ks by fresh ones, one after the other."""
+    from sb import show
+    out = [show(f"#{ident}{k}n", cue, at=at + j * gap, pop=True) for j, k in enumerate(ks)]
+    if note and out: out[0]["note"] = note
+    return out
+
 def scale(ident, x, y, w, zones, ticks, h=30):
     """A scale from (x, y) to (x + w, y) in coloured zones, with a marker. zones: (from, to, colour key, text under it), fractions 0..1;
     ticks: (fraction, text above). The marker #<ident>-m (a ring) starts at the left end: move it with to("#<ident>-m", x=fraction * w)."""
