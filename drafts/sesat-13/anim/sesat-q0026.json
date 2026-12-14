@@ -1,0 +1,523 @@
+{
+ "id": "sesat-q0026",
+ "std": 3,
+ "topic": "Marfan root with good cusps: reimplantation",
+ "source": "SESAT 13 · Q26",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. A young man with Marfan syndrome has an acute type A dissection, a five point eight centimetre root, and a normal valve that leaks mildly. The best operation?",
+   "text": "Marfan syndrome, 26 years old. **Acute type A dissection;** **root 5.8 cm,** ascending 4.8 cm, arch 3.8 cm. **Trileaflet valve,** mild-moderate regurgitation.",
+   "ask": "The most appropriate management?"
+  },
+  {
+   "type": "answer",
+   "say": "The answer is {reveal}A. {state}Valve-sparing root replacement by reimplantation, with the ascending aorta and hemi-arch.",
+   "options": [
+    "Ascending and hemi-arch replacement, valve-sparing root replacement by re-implantation",
+    "Ascending and hemi-arch replacement, valve-sparing root replacement by remodeling",
+    "Supracoronary ascending and hemi-arch replacement with aortic valve resuspension",
+    "Supracoronary ascending and hemi-arch replacement with mechanical aortic valve replacement"
+   ],
+   "correct": 0,
+   "statement": "**Valve-sparing root replacement by reimplantation,** with ascending and hemi-arch."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Good cusps in a sick root",
+   "say": "{m}In Marfan syndrome the whole root is abnormal. {d}As it widens, the normal cusps are pulled apart, {l}and the valve leaks.",
+   "svg": "<svg viewBox=\"60 80 780 860\" xmlns=\"http://www.w3.org/2000/svg\">\n<g id=\"rk-s\"><path class=\"muscle\" d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\"/><path d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" fill=\"url(#hatch)\" stroke=\"none\" opacity=\".55\"/><defs><linearGradient id=\"s3k2\" x1=\".05\" y1=\"0\" x2=\".8\" y2=\".9\"><stop offset=\"0\" stop-color=\"#fff\" stop-opacity=\".34\"/><stop offset=\".5\" stop-color=\"#fff\" stop-opacity=\"0\"/></linearGradient></defs><path d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" fill=\"url(#s3k2)\" stroke=\"none\"/><mask id=\"s3k1\"><path d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" fill=\"#fff\"/><path d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" fill=\"#000\" transform=\"translate(-9 -11)\"/></mask><path class=\"shade\" d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" mask=\"url(#s3k1)\"/></g><path id=\"rk-o\" d=\"M376 634 L524 634 L548 890 L378 890 Z\" fill=\"#F7DAD3\"/><g id=\"rk-m\"><path d=\"M528 640 C534 720 542 800 550 880\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"16\" stroke-linecap=\"round\"/><path d=\"M528 640 C534 720 542 800 550 880\" fill=\"none\" stroke=\"#F1E6CB\" stroke-width=\"10\" stroke-linecap=\"round\"/></g><g id=\"rk-lc\"><path d=\"M572 510 C628 500 668 530 698 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"20\"/><path class=\"body\" d=\"M572 510 C628 500 668 530 698 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"16\"/><path d=\"M572 510 C628 500 668 530 698 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"4.8\" transform=\"translate(-2.2 -2.6)\"/></g><g id=\"rk-rc\"><path d=\"M328 510 C272 500 232 530 202 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"20\"/><path class=\"body\" d=\"M328 510 C272 500 232 530 202 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"16\"/><path d=\"M328 510 C272 500 232 530 202 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"4.8\" transform=\"translate(-2.2 -2.6)\"/></g><g id=\"rk\"><path d=\"M372 640 C342 610 322 570 322 520 C322 470 360 440 366 410 L366 120 L534 120 L534 410 C540 440 578 470 578 520 C578 570 558 610 528 640 Z\" fill=\"#F7DAD3\" stroke=\"#8C2B21\" stroke-width=\"26\" stroke-linejoin=\"round\"/><path d=\"M372 640 C342 610 322 570 322 520 C322 470 360 440 366 410 L366 120 L534 120 L534 410 C540 440 578 470 578 520 C578 570 558 610 528 640 Z\" fill=\"#F7DAD3\" stroke=\"#D9584A\" stroke-width=\"19\" stroke-linejoin=\"round\"/><path d=\"M372 640 C342 610 322 570 322 520 C322 470 360 440 366 410 L366 120 L534 120 L534 410 C540 440 578 470 578 520 C578 570 558 610 528 640 Z\" fill=\"#F7DAD3\" stroke=\"#F08A7B\" stroke-width=\"5.3\" stroke-linejoin=\"round\" transform=\"translate(-3.0 -1.9)\"/></g><rect class=\"cap\" x=\"240\" y=\"96\" width=\"420\" height=\"26\" fill=\"#F3F0EA\"/><path id=\"rk-gap\" d=\"M386 641 L514 641\" stroke=\"#F7DAD3\" stroke-width=\"30\"/><path id=\"rk-jet\" d=\"M444.9 595.7 C442.5 598.9 442.1 608.5 440.5 615.0 C438.9 621.5 437.2 628.2 435.5 634.9 C433.9 641.7 432.2 648.6 430.6 655.6 C429.1 662.6 427.5 669.7 426.2 676.9 C424.9 684.1 423.6 691.5 422.7 698.9 C421.7 706.4 420.9 713.9 420.5 721.6 C420.0 729.2 419.8 737.0 420.1 744.8 C420.3 752.6 420.9 760.5 422.0 768.5 C423.0 776.4 424.5 784.5 426.5 792.6 C428.5 800.6 430.9 808.8 433.9 816.9 C436.9 825.1 440.1 833.3 444.4 841.5 C448.8 849.7 455.6 866.4 460.0 866.0 C464.4 865.6 467.8 847.8 470.5 839.1 C473.3 830.3 475.0 821.8 476.7 813.4 C478.3 805.0 479.4 796.8 480.3 788.7 C481.1 780.6 481.5 772.7 481.6 764.8 C481.7 757.0 481.4 749.4 480.9 741.8 C480.4 734.2 479.5 726.8 478.5 719.4 C477.5 712.1 476.3 704.8 475.0 697.7 C473.7 690.5 472.2 683.4 470.7 676.4 C469.2 669.4 467.6 662.5 466.1 655.7 C464.6 648.9 463.1 642.1 461.7 635.4 C460.3 628.7 458.9 622.1 457.8 615.6 C456.7 609.1 457.2 599.6 455.1 596.3 C452.9 593.0 447.3 592.6 444.9 595.7 Z\" fill=\"#D9584A\" opacity=\"0\"/><g id=\"rk-L\"><path d=\"M372 640 C380 564 420 540 446 580\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"15\" stroke-linecap=\"round\"/><path d=\"M372 640 C380 564 420 540 446 580\" fill=\"none\" stroke=\"#F1E6CB\" stroke-width=\"9\" stroke-linecap=\"round\"/></g><g id=\"rk-R\"><path d=\"M528 640 C520 564 480 540 454 580\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"15\" stroke-linecap=\"round\"/><path d=\"M528 640 C520 564 480 540 454 580\" fill=\"none\" stroke=\"#F1E6CB\" stroke-width=\"9\" stroke-linecap=\"round\"/></g><g id=\"l-s\"><path class=\"lead\" d=\"M690 458 L646 520\"/><circle class=\"dot\" cx=\"646\" cy=\"520\" r=\"6\"/><text x=\"700\" y=\"470\" text-anchor=\"start\">sinus</text></g><g id=\"l-a\"><path class=\"lead\" d=\"M196 588 L350 640\"/><circle class=\"dot\" cx=\"350\" cy=\"640\" r=\"6\"/><text x=\"186\" y=\"600\" text-anchor=\"end\">annulus</text></g>\n</svg>\n",
+   "hidden": [],
+   "steps": [
+    {
+     "do": "to",
+     "target": "#rk-L path",
+     "dur": 0.42,
+     "until": "d",
+     "loop": true,
+     "to": {
+      "attr": {
+       "d": "M372 640 C366 590 374 540 392 490"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#rk-R path",
+     "dur": 0.42,
+     "until": "d",
+     "loop": true,
+     "to": {
+      "attr": {
+       "d": "M528 640 C534 590 526 540 508 490"
+      }
+     }
+    },
+    {
+     "cue": "m",
+     "do": "note",
+     "note": "Marfan: the whole root is abnormal."
+    },
+    {
+     "cue": "d",
+     "do": "to",
+     "target": "#rk path",
+     "dur": 2.0,
+     "to": {
+      "attr": {
+       "d": "M350 640 C320 610 254 570 254 520 C254 470 318 440 324 410 L324 120 L576 120 L576 410 C582 440 646 470 646 520 C646 570 580 610 550 640 Z"
+      }
+     },
+     "note": "It widens; the cusps are pulled apart."
+    },
+    {
+     "cue": "d",
+     "do": "to",
+     "target": "#rk-s path",
+     "dur": 2.0,
+     "to": {
+      "attr": {
+       "d": "M200 890 L200 700 C200 660 290 644 350 636 L356 890 Z"
+      }
+     }
+    },
+    {
+     "cue": "d",
+     "do": "to",
+     "target": "#rk-o",
+     "dur": 2.0,
+     "to": {
+      "attr": {
+       "d": "M354 634 L546 634 L570 890 L356 890 Z"
+      }
+     }
+    },
+    {
+     "cue": "d",
+     "do": "to",
+     "target": "#rk-m path",
+     "dur": 2.0,
+     "to": {
+      "attr": {
+       "d": "M550 640 C556 720 564 800 572 880"
+      }
+     }
+    },
+    {
+     "cue": "d",
+     "do": "to",
+     "target": "#rk-gap",
+     "dur": 2.0,
+     "to": {
+      "attr": {
+       "d": "M364 641 L536 641"
+      }
+     }
+    },
+    {
+     "cue": "d",
+     "do": "to",
+     "target": "#rk-lc path",
+     "dur": 2.0,
+     "to": {
+      "attr": {
+       "d": "M640 510 C696 500 736 530 766 580"
+      }
+     }
+    },
+    {
+     "cue": "d",
+     "do": "to",
+     "target": "#rk-rc path",
+     "dur": 2.0,
+     "to": {
+      "attr": {
+       "d": "M260 510 C204 500 164 530 134 580"
+      }
+     }
+    },
+    {
+     "cue": "d",
+     "do": "to",
+     "target": "#rk-L path",
+     "dur": 2.0,
+     "to": {
+      "attr": {
+       "d": "M350 640 C358 564 398 540 424 580"
+      }
+     }
+    },
+    {
+     "cue": "d",
+     "do": "to",
+     "target": "#rk-R path",
+     "dur": 2.0,
+     "to": {
+      "attr": {
+       "d": "M550 640 C542 564 502 540 476 580"
+      }
+     }
+    },
+    {
+     "cue": "d",
+     "do": "show",
+     "target": "#l-s",
+     "at": 2.0
+    },
+    {
+     "cue": "d",
+     "do": "show",
+     "target": "#l-a",
+     "at": 2.0
+    },
+    {
+     "cue": "l",
+     "do": "to",
+     "target": "#rk-L path",
+     "dur": 0.42,
+     "loop": true,
+     "to": {
+      "attr": {
+       "d": "M350 640 C344 590 352 540 370 490"
+      }
+     },
+     "note": "The valve leaks."
+    },
+    {
+     "cue": "l",
+     "do": "to",
+     "target": "#rk-R path",
+     "dur": 0.42,
+     "loop": true,
+     "to": {
+      "attr": {
+       "d": "M550 640 C556 590 548 540 530 490"
+      }
+     }
+    },
+    {
+     "cue": "l",
+     "do": "to",
+     "target": "#rk-jet",
+     "dur": 0.01,
+     "to": {
+      "opacity": 0.8
+     }
+    },
+    {
+     "cue": "l",
+     "do": "to",
+     "target": "#rk-jet",
+     "dur": 0.42,
+     "loop": true,
+     "to": {
+      "opacity": 0
+     }
+    }
+   ]
+  },
+  {
+   "type": "draw",
+   "title": "The valve goes inside a graft",
+   "say": "{c}The sinuses are cut away; the cusps are kept. {g}The valve is sewn inside a graft that reaches below the annulus, {f}so the annulus cannot widen later.",
+   "svg": "<svg viewBox=\"60 80 780 860\" xmlns=\"http://www.w3.org/2000/svg\">\n<g id=\"rk-s\"><path class=\"muscle\" d=\"M200 890 L200 700 C200 660 290 644 350 636 L356 890 Z\"/><path d=\"M200 890 L200 700 C200 660 290 644 350 636 L356 890 Z\" fill=\"url(#hatch)\" stroke=\"none\" opacity=\".55\"/><defs><linearGradient id=\"s4k4\" x1=\".05\" y1=\"0\" x2=\".8\" y2=\".9\"><stop offset=\"0\" stop-color=\"#fff\" stop-opacity=\".34\"/><stop offset=\".5\" stop-color=\"#fff\" stop-opacity=\"0\"/></linearGradient></defs><path d=\"M200 890 L200 700 C200 660 290 644 350 636 L356 890 Z\" fill=\"url(#s4k4)\" stroke=\"none\"/><mask id=\"s4k3\"><path d=\"M200 890 L200 700 C200 660 290 644 350 636 L356 890 Z\" fill=\"#fff\"/><path d=\"M200 890 L200 700 C200 660 290 644 350 636 L356 890 Z\" fill=\"#000\" transform=\"translate(-9 -11)\"/></mask><path class=\"shade\" d=\"M200 890 L200 700 C200 660 290 644 350 636 L356 890 Z\" mask=\"url(#s4k3)\"/></g><path id=\"rk-o\" d=\"M354 634 L546 634 L570 890 L356 890 Z\" fill=\"#F7DAD3\"/><g id=\"rk-m\"><path d=\"M550 640 C556 720 564 800 572 880\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"16\" stroke-linecap=\"round\"/><path d=\"M550 640 C556 720 564 800 572 880\" fill=\"none\" stroke=\"#F1E6CB\" stroke-width=\"10\" stroke-linecap=\"round\"/></g><g id=\"rk-lc\"><path d=\"M640 510 C696 500 736 530 766 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"20\"/><path class=\"body\" d=\"M640 510 C696 500 736 530 766 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"16\"/><path d=\"M640 510 C696 500 736 530 766 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"4.8\" transform=\"translate(-2.2 -2.6)\"/></g><g id=\"rk-rc\"><path d=\"M260 510 C204 500 164 530 134 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"20\"/><path class=\"body\" d=\"M260 510 C204 500 164 530 134 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"16\"/><path d=\"M260 510 C204 500 164 530 134 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"4.8\" transform=\"translate(-2.2 -2.6)\"/></g><g id=\"rk\"><path d=\"M350 640 C320 610 254 570 254 520 C254 470 318 440 324 410 L324 120 L576 120 L576 410 C582 440 646 470 646 520 C646 570 580 610 550 640 Z\" fill=\"#F7DAD3\" stroke=\"#8C2B21\" stroke-width=\"26\" stroke-linejoin=\"round\"/><path d=\"M350 640 C320 610 254 570 254 520 C254 470 318 440 324 410 L324 120 L576 120 L576 410 C582 440 646 470 646 520 C646 570 580 610 550 640 Z\" fill=\"#F7DAD3\" stroke=\"#D9584A\" stroke-width=\"19\" stroke-linejoin=\"round\"/><path d=\"M350 640 C320 610 254 570 254 520 C254 470 318 440 324 410 L324 120 L576 120 L576 410 C582 440 646 470 646 520 C646 570 580 610 550 640 Z\" fill=\"#F7DAD3\" stroke=\"#F08A7B\" stroke-width=\"5.3\" stroke-linejoin=\"round\" transform=\"translate(-3.0 -1.9)\"/></g><rect class=\"cap\" x=\"240\" y=\"96\" width=\"420\" height=\"26\" fill=\"#F3F0EA\"/><path id=\"rk-gap\" d=\"M364 641 L536 641\" stroke=\"#F7DAD3\" stroke-width=\"30\"/><g id=\"rk-g-reimplant\" opacity=\"0\"><path d=\"M358 636 L358 120 L542 120 L542 636 Z\" fill=\"#F7DAD3\"/><path d=\"M358 674 L358 120 L542 120 L542 674\" fill=\"none\" stroke=\"#8F8A80\" stroke-width=\"26\" stroke-linejoin=\"round\"/><path d=\"M358 674 L358 120 L542 120 L542 674\" fill=\"none\" stroke=\"#F4F1EA\" stroke-width=\"19\" stroke-linejoin=\"round\"/><path d=\"M358 674 L358 120 L542 120 L542 674\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"5.3\" stroke-linejoin=\"round\" transform=\"translate(-3.0 -1.9)\"/><path d=\"M350 142 L366 142\" stroke=\"#A39C8E\" stroke-width=\"2.4\" opacity=\".85\"/><path d=\"M350 164 L366 164\" stroke=\"#A39C8E\" stroke-width=\"2.4\" opacity=\".85\"/><path d=\"M350 186 L366 186\" stroke=\"#A39C8E\" stroke-width=\"2.4\" opacity=\".85\"/><path d=\"M350 208 L366 208\" stroke=\"#A39C8E\" stroke-width=\"2.4\" opacity=\".85\"/><path d=\"M350 230 L366 230\" stroke=\"#A39C8E\" stroke-width=\"2.4\" opacity=\".85\"/><path d=\"M350 252 L366 252\" stroke=\"#A39C8E\" stroke-width=\"2.4\" opacity=\".85\"/><path d=\"M350 274 L366 274\" stroke=\"#A39C8E\" stroke-width=\"2.4\" opacity=\".85\"/><path d=\"M350 296 L366 296\" stroke=\"#A39C8E\" stroke-width=\"2.4\" opacity=\".85\"/><path d=\"M350 318 L366 318\" stroke=\"#A39C8E\" stroke-width=\"2.4\" opacity=\".85\"/><path d=\"M350 340 L366 340\" stroke=\"#A39C8E\" stroke-width=\"2.4\" opacity=\".85\"/><path d=\"M350 362 L366 362\" stroke=\"#A39C8E\" stroke-width=\"2.4\" opacity=\".85\"/><path d=\"M350 384 L366 384\" stroke=\"#A39C8E\" stroke-width=\"2.4\" opacity=\".85\"/><path d=\"M350 406 L366 406\" stroke=\"#A39C8E\" stroke-width=\"2.4\" opacity=\".85\"/><path d=\"M350 428 L366 428\" stroke=\"#A39C8E\" stroke-width=\"2.4\" opacity=\".85\"/><path d=\"M350 450 L366 450\" stroke=\"#A39C8E\" stroke-width=\"2.4\" opacity=\".85\"/><path d=\"M350 472 L366 472\" stroke=\"#A39C8E\" stroke-width=\"2.4\" opacity=\".85\"/><path d=\"M350 494 L366 494\" stroke=\"#A39C8E\" stroke-width=\"2.4\" opacity=\".85\"/><path d=\"M350 516 L366 516\" stroke=\"#A39C8E\" stroke-width=\"2.4\" opacity=\".85\"/><path d=\"M350 538 L366 538\" stroke=\"#A39C8E\" stroke-width=\"2.4\" opacity=\".85\"/><path d=\"M350 560 L366 560\" stroke=\"#A39C8E\" stroke-width=\"2.4\" opacity=\".85\"/><path d=\"M350 582 L366 582\" stroke=\"#A39C8E\" stroke-width=\"2.4\" opacity=\".85\"/><path d=\"M350 604 L366 604\" stroke=\"#A39C8E\" stroke-width=\"2.4\" opacity=\".85\"/><path d=\"M350 626 L366 626\" stroke=\"#A39C8E\" stroke-width=\"2.4\" opacity=\".85\"/><path d=\"M350 648 L366 648\" stroke=\"#A39C8E\" stroke-width=\"2.4\" opacity=\".85\"/><path d=\"M534 142 L550 142\" stroke=\"#A39C8E\" stroke-width=\"2.4\" opacity=\".85\"/><path d=\"M534 164 L550 164\" stroke=\"#A39C8E\" stroke-width=\"2.4\" opacity=\".85\"/><path d=\"M534 186 L550 186\" stroke=\"#A39C8E\" stroke-width=\"2.4\" opacity=\".85\"/><path d=\"M534 208 L550 208\" stroke=\"#A39C8E\" stroke-width=\"2.4\" opacity=\".85\"/><path d=\"M534 230 L550 230\" stroke=\"#A39C8E\" stroke-width=\"2.4\" opacity=\".85\"/><path d=\"M534 252 L550 252\" stroke=\"#A39C8E\" stroke-width=\"2.4\" opacity=\".85\"/><path d=\"M534 274 L550 274\" stroke=\"#A39C8E\" stroke-width=\"2.4\" opacity=\".85\"/><path d=\"M534 296 L550 296\" stroke=\"#A39C8E\" stroke-width=\"2.4\" opacity=\".85\"/><path d=\"M534 318 L550 318\" stroke=\"#A39C8E\" stroke-width=\"2.4\" opacity=\".85\"/><path d=\"M534 340 L550 340\" stroke=\"#A39C8E\" stroke-width=\"2.4\" opacity=\".85\"/><path d=\"M534 362 L550 362\" stroke=\"#A39C8E\" stroke-width=\"2.4\" opacity=\".85\"/><path d=\"M534 384 L550 384\" stroke=\"#A39C8E\" stroke-width=\"2.4\" opacity=\".85\"/><path d=\"M534 406 L550 406\" stroke=\"#A39C8E\" stroke-width=\"2.4\" opacity=\".85\"/><path d=\"M534 428 L550 428\" stroke=\"#A39C8E\" stroke-width=\"2.4\" opacity=\".85\"/><path d=\"M534 450 L550 450\" stroke=\"#A39C8E\" stroke-width=\"2.4\" opacity=\".85\"/><path d=\"M534 472 L550 472\" stroke=\"#A39C8E\" stroke-width=\"2.4\" opacity=\".85\"/><path d=\"M534 494 L550 494\" stroke=\"#A39C8E\" stroke-width=\"2.4\" opacity=\".85\"/><path d=\"M534 516 L550 516\" stroke=\"#A39C8E\" stroke-width=\"2.4\" opacity=\".85\"/><path d=\"M534 538 L550 538\" stroke=\"#A39C8E\" stroke-width=\"2.4\" opacity=\".85\"/><path d=\"M534 560 L550 560\" stroke=\"#A39C8E\" stroke-width=\"2.4\" opacity=\".85\"/><path d=\"M534 582 L550 582\" stroke=\"#A39C8E\" stroke-width=\"2.4\" opacity=\".85\"/><path d=\"M534 604 L550 604\" stroke=\"#A39C8E\" stroke-width=\"2.4\" opacity=\".85\"/><path d=\"M534 626 L550 626\" stroke=\"#A39C8E\" stroke-width=\"2.4\" opacity=\".85\"/><path d=\"M534 648 L550 648\" stroke=\"#A39C8E\" stroke-width=\"2.4\" opacity=\".85\"/><path d=\"M341 670 L375 670\" stroke=\"#25282D\" stroke-width=\"4.5\" stroke-dasharray=\"5 6\" fill=\"none\"/><path d=\"M525 670 L559 670\" stroke=\"#25282D\" stroke-width=\"4.5\" stroke-dasharray=\"5 6\" fill=\"none\"/><rect x=\"240\" y=\"96\" width=\"420\" height=\"26\" fill=\"#F3F0EA\"/></g><path id=\"rk-jet\" d=\"M444.9 595.7 C442.5 598.9 442.1 608.5 440.5 615.0 C438.9 621.5 437.2 628.2 435.5 634.9 C433.9 641.7 432.2 648.6 430.6 655.6 C429.1 662.6 427.5 669.7 426.2 676.9 C424.9 684.1 423.6 691.5 422.7 698.9 C421.7 706.4 420.9 713.9 420.5 721.6 C420.0 729.2 419.8 737.0 420.1 744.8 C420.3 752.6 420.9 760.5 422.0 768.5 C423.0 776.4 424.5 784.5 426.5 792.6 C428.5 800.6 430.9 808.8 433.9 816.9 C436.9 825.1 440.1 833.3 444.4 841.5 C448.8 849.7 455.6 866.4 460.0 866.0 C464.4 865.6 467.8 847.8 470.5 839.1 C473.3 830.3 475.0 821.8 476.7 813.4 C478.3 805.0 479.4 796.8 480.3 788.7 C481.1 780.6 481.5 772.7 481.6 764.8 C481.7 757.0 481.4 749.4 480.9 741.8 C480.4 734.2 479.5 726.8 478.5 719.4 C477.5 712.1 476.3 704.8 475.0 697.7 C473.7 690.5 472.2 683.4 470.7 676.4 C469.2 669.4 467.6 662.5 466.1 655.7 C464.6 648.9 463.1 642.1 461.7 635.4 C460.3 628.7 458.9 622.1 457.8 615.6 C456.7 609.1 457.2 599.6 455.1 596.3 C452.9 593.0 447.3 592.6 444.9 595.7 Z\" fill=\"#D9584A\" opacity=\"0\"/><g id=\"rk-L\"><path d=\"M350 640 C358 564 398 540 424 580\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"15\" stroke-linecap=\"round\"/><path d=\"M350 640 C358 564 398 540 424 580\" fill=\"none\" stroke=\"#F1E6CB\" stroke-width=\"9\" stroke-linecap=\"round\"/></g><g id=\"rk-R\"><path d=\"M550 640 C542 564 502 540 476 580\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"15\" stroke-linecap=\"round\"/><path d=\"M550 640 C542 564 502 540 476 580\" fill=\"none\" stroke=\"#F1E6CB\" stroke-width=\"9\" stroke-linecap=\"round\"/></g><g id=\"l-g\"><path class=\"lead\" d=\"M690 288 L542 330\"/><circle class=\"dot\" cx=\"542\" cy=\"330\" r=\"6\"/><text x=\"700\" y=\"300\" text-anchor=\"start\">graft</text></g><g id=\"l-n\"><path class=\"lead\" d=\"M196 588 L358 652\"/><circle class=\"dot\" cx=\"358\" cy=\"652\" r=\"6\"/><text x=\"186\" y=\"600\" text-anchor=\"end\">annulus,</text><text x=\"186\" y=\"636\" text-anchor=\"end\">held</text></g>\n</svg>\n",
+   "hidden": [],
+   "steps": [
+    {
+     "cue": "c",
+     "do": "to",
+     "target": "#rk",
+     "dur": 1.0,
+     "note": "The sinuses are cut away; the cusps stay.",
+     "to": {
+      "opacity": 0.3
+     }
+    },
+    {
+     "cue": "g",
+     "do": "to",
+     "target": "#rk path",
+     "dur": 1.4,
+     "to": {
+      "attr": {
+       "d": "M372 640 C342 610 356 570 356 520 C356 470 354 440 360 410 L360 120 L540 120 L540 410 C546 440 544 470 544 520 C544 570 558 610 528 640 Z"
+      }
+     }
+    },
+    {
+     "cue": "g",
+     "do": "to",
+     "target": "#rk-s path",
+     "dur": 1.4,
+     "to": {
+      "attr": {
+       "d": "M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z"
+      }
+     }
+    },
+    {
+     "cue": "g",
+     "do": "to",
+     "target": "#rk-o",
+     "dur": 1.4,
+     "to": {
+      "attr": {
+       "d": "M376 634 L524 634 L548 890 L378 890 Z"
+      }
+     }
+    },
+    {
+     "cue": "g",
+     "do": "to",
+     "target": "#rk-m path",
+     "dur": 1.4,
+     "to": {
+      "attr": {
+       "d": "M528 640 C534 720 542 800 550 880"
+      }
+     }
+    },
+    {
+     "cue": "g",
+     "do": "to",
+     "target": "#rk-gap",
+     "dur": 1.4,
+     "to": {
+      "attr": {
+       "d": "M386 641 L514 641"
+      }
+     }
+    },
+    {
+     "cue": "g",
+     "do": "to",
+     "target": "#rk-lc path",
+     "dur": 1.4,
+     "to": {
+      "attr": {
+       "d": "M538 510 C594 500 634 530 664 580"
+      }
+     }
+    },
+    {
+     "cue": "g",
+     "do": "to",
+     "target": "#rk-rc path",
+     "dur": 1.4,
+     "to": {
+      "attr": {
+       "d": "M362 510 C306 500 266 530 236 580"
+      }
+     }
+    },
+    {
+     "cue": "g",
+     "do": "to",
+     "target": "#rk-L path",
+     "dur": 1.4,
+     "to": {
+      "attr": {
+       "d": "M372 640 C380 564 420 540 446 580"
+      }
+     }
+    },
+    {
+     "cue": "g",
+     "do": "to",
+     "target": "#rk-R path",
+     "dur": 1.4,
+     "to": {
+      "attr": {
+       "d": "M528 640 C520 564 480 540 454 580"
+      }
+     }
+    },
+    {
+     "cue": "g",
+     "do": "to",
+     "target": "#rk",
+     "dur": 0.8,
+     "to": {
+      "opacity": 0
+     }
+    },
+    {
+     "cue": "g",
+     "do": "to",
+     "target": "#rk-g-reimplant",
+     "dur": 1.0,
+     "at": 0.5,
+     "note": "The valve is sewn inside a graft.",
+     "to": {
+      "opacity": 1
+     }
+    },
+    {
+     "cue": "g",
+     "do": "show",
+     "target": "#l-g",
+     "at": 1.2
+    },
+    {
+     "cue": "f",
+     "do": "show",
+     "target": "#l-n"
+    },
+    {
+     "cue": "f",
+     "do": "to",
+     "target": "#rk-L path",
+     "dur": 0.42,
+     "loop": true,
+     "to": {
+      "attr": {
+       "d": "M372 640 C366 590 374 540 392 490"
+      }
+     },
+     "note": "The annulus is held: it cannot widen."
+    },
+    {
+     "cue": "f",
+     "do": "to",
+     "target": "#rk-R path",
+     "dur": 0.42,
+     "loop": true,
+     "to": {
+      "attr": {
+       "d": "M528 640 C534 590 526 540 508 490"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "type": "draw",
+   "title": "Why not remodelling",
+   "say": "{r}Remodelling sews the graft above the annulus, {w}which stays free to widen: the leak returns.",
+   "svg": "<svg viewBox=\"60 80 780 860\" xmlns=\"http://www.w3.org/2000/svg\">\n<g id=\"rk-s\"><path class=\"muscle\" d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\"/><path d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" fill=\"url(#hatch)\" stroke=\"none\" opacity=\".55\"/><defs><linearGradient id=\"s5k6\" x1=\".05\" y1=\"0\" x2=\".8\" y2=\".9\"><stop offset=\"0\" stop-color=\"#fff\" stop-opacity=\".34\"/><stop offset=\".5\" stop-color=\"#fff\" stop-opacity=\"0\"/></linearGradient></defs><path d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" fill=\"url(#s5k6)\" stroke=\"none\"/><mask id=\"s5k5\"><path d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" fill=\"#fff\"/><path d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" fill=\"#000\" transform=\"translate(-9 -11)\"/></mask><path class=\"shade\" d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" mask=\"url(#s5k5)\"/></g><path id=\"rk-o\" d=\"M376 634 L524 634 L548 890 L378 890 Z\" fill=\"#F7DAD3\"/><g id=\"rk-m\"><path d=\"M528 640 C534 720 542 800 550 880\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"16\" stroke-linecap=\"round\"/><path d=\"M528 640 C534 720 542 800 550 880\" fill=\"none\" stroke=\"#F1E6CB\" stroke-width=\"10\" stroke-linecap=\"round\"/></g><g id=\"rk-lc\"><path d=\"M564 510 C620 500 660 530 690 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"20\"/><path class=\"body\" d=\"M564 510 C620 500 660 530 690 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"16\"/><path d=\"M564 510 C620 500 660 530 690 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"4.8\" transform=\"translate(-2.2 -2.6)\"/></g><g id=\"rk-rc\"><path d=\"M336 510 C280 500 240 530 210 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"20\"/><path class=\"body\" d=\"M336 510 C280 500 240 530 210 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"16\"/><path d=\"M336 510 C280 500 240 530 210 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"4.8\" transform=\"translate(-2.2 -2.6)\"/></g><g id=\"rk\" opacity=\"0\"><path d=\"M372 640 C342 610 330 570 330 520 C330 470 352 440 358 410 L358 120 L542 120 L542 410 C548 440 570 470 570 520 C570 570 558 610 528 640 Z\" fill=\"#F7DAD3\" stroke=\"#8C2B21\" stroke-width=\"26\" stroke-linejoin=\"round\"/><path d=\"M372 640 C342 610 330 570 330 520 C330 470 352 440 358 410 L358 120 L542 120 L542 410 C548 440 570 470 570 520 C570 570 558 610 528 640 Z\" fill=\"#F7DAD3\" stroke=\"#D9584A\" stroke-width=\"19\" stroke-linejoin=\"round\"/><path d=\"M372 640 C342 610 330 570 330 520 C330 470 352 440 358 410 L358 120 L542 120 L542 410 C548 440 570 470 570 520 C570 570 558 610 528 640 Z\" fill=\"#F7DAD3\" stroke=\"#F08A7B\" stroke-width=\"5.3\" stroke-linejoin=\"round\" transform=\"translate(-3.0 -1.9)\"/></g><rect class=\"cap\" x=\"240\" y=\"96\" width=\"420\" height=\"26\" fill=\"#F3F0EA\"/><path id=\"rk-gap\" d=\"M386 641 L514 641\" stroke=\"#F7DAD3\" stroke-width=\"30\"/><g id=\"rk-g-remodel\" opacity=\"1\"><path d=\"M352 594 C324 544 330 456 358 406 L358 120 L542 120 L542 406 C570 456 576 544 548 594 L528 640 L372 640 Z\" fill=\"#F7DAD3\"/><path d=\"M372 640 C358 626 351 610 352 594\" fill=\"none\" stroke=\"#8C2B21\" stroke-width=\"26\" stroke-linejoin=\"round\"/><path d=\"M372 640 C358 626 351 610 352 594\" fill=\"none\" stroke=\"#D9584A\" stroke-width=\"19\" stroke-linejoin=\"round\"/><path d=\"M372 640 C358 626 351 610 352 594\" fill=\"none\" stroke=\"#F08A7B\" stroke-width=\"5.3\" stroke-linejoin=\"round\" transform=\"translate(-3.0 -1.9)\"/><path d=\"M528 640 C542 626 549 610 548 594\" fill=\"none\" stroke=\"#8C2B21\" stroke-width=\"26\" stroke-linejoin=\"round\"/><path d=\"M528 640 C542 626 549 610 548 594\" fill=\"none\" stroke=\"#D9584A\" stroke-width=\"19\" stroke-linejoin=\"round\"/><path d=\"M528 640 C542 626 549 610 548 594\" fill=\"none\" stroke=\"#F08A7B\" stroke-width=\"5.3\" stroke-linejoin=\"round\" transform=\"translate(-3.0 -1.9)\"/><path d=\"M352 594 C324 544 330 456 358 406 L358 120 L542 120 L542 406 C570 456 576 544 548 594\" fill=\"none\" stroke=\"#8F8A80\" stroke-width=\"26\" stroke-linejoin=\"round\"/><path d=\"M352 594 C324 544 330 456 358 406 L358 120 L542 120 L542 406 C570 456 576 544 548 594\" fill=\"none\" stroke=\"#F4F1EA\" stroke-width=\"19\" stroke-linejoin=\"round\"/><path d=\"M352 594 C324 544 330 456 358 406 L358 120 L542 120 L542 406 C570 456 576 544 548 594\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"5.3\" stroke-linejoin=\"round\" transform=\"translate(-3.0 -1.9)\"/><path d=\"M350 142 L366 142\" stroke=\"#A39C8E\" stroke-width=\"2.4\" opacity=\".85\"/><path d=\"M350 164 L366 164\" stroke=\"#A39C8E\" stroke-width=\"2.4\" opacity=\".85\"/><path d=\"M350 186 L366 186\" stroke=\"#A39C8E\" stroke-width=\"2.4\" opacity=\".85\"/><path d=\"M350 208 L366 208\" stroke=\"#A39C8E\" stroke-width=\"2.4\" opacity=\".85\"/><path d=\"M350 230 L366 230\" stroke=\"#A39C8E\" stroke-width=\"2.4\" opacity=\".85\"/><path d=\"M350 252 L366 252\" stroke=\"#A39C8E\" stroke-width=\"2.4\" opacity=\".85\"/><path d=\"M350 274 L366 274\" stroke=\"#A39C8E\" stroke-width=\"2.4\" opacity=\".85\"/><path d=\"M350 296 L366 296\" stroke=\"#A39C8E\" stroke-width=\"2.4\" opacity=\".85\"/><path d=\"M350 318 L366 318\" stroke=\"#A39C8E\" stroke-width=\"2.4\" opacity=\".85\"/><path d=\"M350 340 L366 340\" stroke=\"#A39C8E\" stroke-width=\"2.4\" opacity=\".85\"/><path d=\"M350 362 L366 362\" stroke=\"#A39C8E\" stroke-width=\"2.4\" opacity=\".85\"/><path d=\"M350 384 L366 384\" stroke=\"#A39C8E\" stroke-width=\"2.4\" opacity=\".85\"/><path d=\"M534 142 L550 142\" stroke=\"#A39C8E\" stroke-width=\"2.4\" opacity=\".85\"/><path d=\"M534 164 L550 164\" stroke=\"#A39C8E\" stroke-width=\"2.4\" opacity=\".85\"/><path d=\"M534 186 L550 186\" stroke=\"#A39C8E\" stroke-width=\"2.4\" opacity=\".85\"/><path d=\"M534 208 L550 208\" stroke=\"#A39C8E\" stroke-width=\"2.4\" opacity=\".85\"/><path d=\"M534 230 L550 230\" stroke=\"#A39C8E\" stroke-width=\"2.4\" opacity=\".85\"/><path d=\"M534 252 L550 252\" stroke=\"#A39C8E\" stroke-width=\"2.4\" opacity=\".85\"/><path d=\"M534 274 L550 274\" stroke=\"#A39C8E\" stroke-width=\"2.4\" opacity=\".85\"/><path d=\"M534 296 L550 296\" stroke=\"#A39C8E\" stroke-width=\"2.4\" opacity=\".85\"/><path d=\"M534 318 L550 318\" stroke=\"#A39C8E\" stroke-width=\"2.4\" opacity=\".85\"/><path d=\"M534 340 L550 340\" stroke=\"#A39C8E\" stroke-width=\"2.4\" opacity=\".85\"/><path d=\"M534 362 L550 362\" stroke=\"#A39C8E\" stroke-width=\"2.4\" opacity=\".85\"/><path d=\"M534 384 L550 384\" stroke=\"#A39C8E\" stroke-width=\"2.4\" opacity=\".85\"/><path d=\"M335 594 L369 594\" stroke=\"#25282D\" stroke-width=\"4.5\" stroke-dasharray=\"5 6\" fill=\"none\"/><path d=\"M531 594 L565 594\" stroke=\"#25282D\" stroke-width=\"4.5\" stroke-dasharray=\"5 6\" fill=\"none\"/><g id=\"rk-arrows\" opacity=\"0\" fill=\"none\" stroke=\"#D63C20\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M338 628 L290 628 M306 612 L290 628 L306 644\"/><path d=\"M562 628 L610 628 M594 612 L610 628 L594 644\"/></g><rect x=\"240\" y=\"96\" width=\"420\" height=\"26\" fill=\"#F3F0EA\"/></g><path id=\"rk-jet\" d=\"M444.9 595.7 C442.5 598.9 442.1 608.5 440.5 615.0 C438.9 621.5 437.2 628.2 435.5 634.9 C433.9 641.7 432.2 648.6 430.6 655.6 C429.1 662.6 427.5 669.7 426.2 676.9 C424.9 684.1 423.6 691.5 422.7 698.9 C421.7 706.4 420.9 713.9 420.5 721.6 C420.0 729.2 419.8 737.0 420.1 744.8 C420.3 752.6 420.9 760.5 422.0 768.5 C423.0 776.4 424.5 784.5 426.5 792.6 C428.5 800.6 430.9 808.8 433.9 816.9 C436.9 825.1 440.1 833.3 444.4 841.5 C448.8 849.7 455.6 866.4 460.0 866.0 C464.4 865.6 467.8 847.8 470.5 839.1 C473.3 830.3 475.0 821.8 476.7 813.4 C478.3 805.0 479.4 796.8 480.3 788.7 C481.1 780.6 481.5 772.7 481.6 764.8 C481.7 757.0 481.4 749.4 480.9 741.8 C480.4 734.2 479.5 726.8 478.5 719.4 C477.5 712.1 476.3 704.8 475.0 697.7 C473.7 690.5 472.2 683.4 470.7 676.4 C469.2 669.4 467.6 662.5 466.1 655.7 C464.6 648.9 463.1 642.1 461.7 635.4 C460.3 628.7 458.9 622.1 457.8 615.6 C456.7 609.1 457.2 599.6 455.1 596.3 C452.9 593.0 447.3 592.6 444.9 595.7 Z\" fill=\"#D9584A\" opacity=\"0\"/><g id=\"rk-L\"><path d=\"M372 640 C380 564 420 540 446 580\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"15\" stroke-linecap=\"round\"/><path d=\"M372 640 C380 564 420 540 446 580\" fill=\"none\" stroke=\"#F1E6CB\" stroke-width=\"9\" stroke-linecap=\"round\"/></g><g id=\"rk-R\"><path d=\"M528 640 C520 564 480 540 454 580\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"15\" stroke-linecap=\"round\"/><path d=\"M528 640 C520 564 480 540 454 580\" fill=\"none\" stroke=\"#F1E6CB\" stroke-width=\"9\" stroke-linecap=\"round\"/></g><g id=\"l-f\"><path class=\"lead\" d=\"M196 554 L368 634\"/><circle class=\"dot\" cx=\"368\" cy=\"634\" r=\"6\"/><text x=\"186\" y=\"566\" text-anchor=\"end\">annulus,</text><text x=\"186\" y=\"602\" text-anchor=\"end\">free</text></g>\n</svg>\n",
+   "hidden": [],
+   "steps": [
+    {
+     "do": "to",
+     "target": "#rk-L path",
+     "dur": 0.42,
+     "until": "w",
+     "loop": true,
+     "to": {
+      "attr": {
+       "d": "M372 640 C366 590 374 540 392 490"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#rk-R path",
+     "dur": 0.42,
+     "until": "w",
+     "loop": true,
+     "to": {
+      "attr": {
+       "d": "M528 640 C534 590 526 540 508 490"
+      }
+     }
+    },
+    {
+     "cue": "r",
+     "do": "note",
+     "note": "Remodelling: sewn above the annulus."
+    },
+    {
+     "cue": "r",
+     "do": "show",
+     "target": "#l-f",
+     "at": 0.8
+    },
+    {
+     "cue": "w",
+     "do": "to",
+     "target": "#rk-arrows",
+     "dur": 0.5,
+     "note": "The free annulus widens; the leak returns.",
+     "to": {
+      "opacity": 1
+     }
+    },
+    {
+     "cue": "w",
+     "do": "to",
+     "target": "#rk-L path",
+     "dur": 1.2,
+     "at": 0.6,
+     "to": {
+      "attr": {
+       "d": "M358 640 C366 564 406 540 432 580"
+      }
+     }
+    },
+    {
+     "cue": "w",
+     "do": "to",
+     "target": "#rk-R path",
+     "dur": 1.2,
+     "at": 0.6,
+     "to": {
+      "attr": {
+       "d": "M542 640 C534 564 494 540 468 580"
+      }
+     }
+    },
+    {
+     "cue": "w",
+     "do": "to",
+     "target": "#rk-jet",
+     "dur": 0.5,
+     "at": 1.6,
+     "to": {
+      "opacity": 0.8
+     }
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{b}So remodelling fails in Marfan syndrome. {c}A supracoronary graft leaves the diseased root. {d}A mechanical valve sacrifices a good valve.",
+   "items": [
+    {
+     "cue": "b",
+     "option": 1,
+     "why": "The annulus **dilates** later."
+    },
+    {
+     "cue": "c",
+     "option": 2,
+     "why": "Leaves the **diseased root.**"
+    },
+    {
+     "cue": "d",
+     "option": 3,
+     "why": "Sacrifices a **good valve.**"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}A Marfan root with good cusps: keep the valve, {b}and hold the annulus inside the graft. {answer}Reimplantation.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Marfan root, good cusps: **spare the valve**"
+    },
+    {
+     "cue": "b",
+     "text": "Reimplantation **holds the annulus**"
+    }
+   ],
+   "answer": "**Valve-sparing reimplantation,** ascending, hemi-arch"
+  }
+ ],
+ "look": "plate"
+}

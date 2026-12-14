@@ -1,0 +1,238 @@
+{
+ "id": "sesat-q0033",
+ "std": 3,
+ "topic": "Cold blood cardioplegia: dissolved oxygen",
+ "source": "SESAT 13 · Q33",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. During aerobic arrest with cold blood cardioplegia, what most determines the delivery of oxygen to the heart muscle?",
+   "text": "**Blood cardioplegia,** aerobic arrest, a **cold** heart.",
+   "ask": "Oxygen delivery is most determined by:"
+  },
+  {
+   "type": "answer",
+   "say": "The answer is {reveal}B. {state}The dissolved oxygen content of the blood cardioplegia.",
+   "options": [
+    "A rightward shift in the oxygen dissociation curve",
+    "The dissolved oxygen content in blood cardioplegia",
+    "The hematocrit of the blood cardioplegia",
+    "The pressure of blood cardioplegia delivery"
+   ],
+   "correct": 1,
+   "statement": "**The dissolved oxygen** in the cardioplegia."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Cold haemoglobin holds on",
+   "say": "{w}At body temperature, haemoglobin gives up much of its oxygen at the tension of the tissue. {c}Cold shifts the curve to the left: {h}haemoglobin now holds its oxygen tightly, and releases almost none.",
+   "svg": "<svg viewBox=\"40 60 920 700\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M150 130 L150 620 L890 620\" fill=\"none\" stroke=\"#4E545B\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M150 620 l0 14\" stroke=\"#4E545B\" stroke-width=\"5\" stroke-linecap=\"round\"/><text class=\"s\" x=\"150\" y=\"672\" text-anchor=\"middle\">0</text><path d=\"M294 620 l0 14\" stroke=\"#4E545B\" stroke-width=\"5\" stroke-linecap=\"round\"/><text class=\"s\" x=\"294\" y=\"672\" text-anchor=\"middle\">20</text><path d=\"M438 620 l0 14\" stroke=\"#4E545B\" stroke-width=\"5\" stroke-linecap=\"round\"/><text class=\"s\" x=\"438\" y=\"672\" text-anchor=\"middle\">40</text><path d=\"M582 620 l0 14\" stroke=\"#4E545B\" stroke-width=\"5\" stroke-linecap=\"round\"/><text class=\"s\" x=\"582\" y=\"672\" text-anchor=\"middle\">60</text><path d=\"M726 620 l0 14\" stroke=\"#4E545B\" stroke-width=\"5\" stroke-linecap=\"round\"/><text class=\"s\" x=\"726\" y=\"672\" text-anchor=\"middle\">80</text><path d=\"M870 620 l0 14\" stroke=\"#4E545B\" stroke-width=\"5\" stroke-linecap=\"round\"/><text class=\"s\" x=\"870\" y=\"672\" text-anchor=\"middle\">100</text><path d=\"M150 390 l-14 0\" stroke=\"#4E545B\" stroke-width=\"5\" stroke-linecap=\"round\"/><text class=\"s\" x=\"126\" y=\"401\" text-anchor=\"end\">50%</text><path d=\"M150 160 l-14 0\" stroke=\"#4E545B\" stroke-width=\"5\" stroke-linecap=\"round\"/><text class=\"s\" x=\"126\" y=\"171\" text-anchor=\"end\">100%</text><path d=\"M150 160 L870 160\" stroke=\"#4E545B\" stroke-width=\"2\" stroke-dasharray=\"4 10\" opacity=\".5\"/><path id=\"oc-tis\" d=\"M366 620 L366 160\" stroke=\"#5563B8\" stroke-width=\"5\" stroke-dasharray=\"10 10\" fill=\"none\"/><path id=\"oc-rel\" d=\"M366 160 L366 358\" stroke=\"#2E7D66\" stroke-width=\"18\" stroke-linecap=\"butt\" fill=\"none\"/><path id=\"oc-curve\" d=\"M150.0 620.0 L164.4 619.6 L178.8 617.4 L193.2 612.2 L207.6 603.4 L222.0 590.5 L236.4 573.7 L250.8 553.2 L265.2 529.9 L279.6 504.7 L294.0 478.4 L308.4 452.0 L322.8 426.3 L337.2 401.7 L351.6 378.7 L366.0 357.5 L380.4 338.2 L394.8 320.6 L409.2 304.9 L423.6 290.8 L438.0 278.3 L452.4 267.1 L466.8 257.1 L481.2 248.2 L495.6 240.3 L510.0 233.3 L524.4 227.0 L538.8 221.3 L553.2 216.3 L567.6 211.8 L582.0 207.7 L596.4 204.1 L610.8 200.8 L625.2 197.8 L639.6 195.1 L654.0 192.6 L668.4 190.4 L682.8 188.4 L697.2 186.5 L711.6 184.8 L726.0 183.3 L740.4 181.8 L754.8 180.5 L769.2 179.3 L783.6 178.2 L798.0 177.2 L812.4 176.2 L826.8 175.3 L841.2 174.5 L855.6 173.7 L870.0 173.0\" fill=\"none\" stroke=\"#D63C20\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle id=\"oc-dot\" cx=\"366\" cy=\"358\" r=\"17\" fill=\"#FBF9F4\" stroke=\"#25282D\" stroke-width=\"7\"/><text x=\"510\" y=\"742\" text-anchor=\"middle\">oxygen tension (mmHg)</text><text x=\"150\" y=\"112\" text-anchor=\"start\">saturation</text><text id=\"t-w\" class=\"big\" x=\"780\" y=\"252\" text-anchor=\"middle\">37 °C</text><text id=\"t-c\" class=\"big\" x=\"430\" y=\"132\" text-anchor=\"middle\">cold</text><g id=\"l-r\"><path class=\"lead\" d=\"M426 308 L370 268\"/><circle class=\"dot\" cx=\"370\" cy=\"268\" r=\"6\"/><text x=\"436\" y=\"320\" text-anchor=\"start\">given up</text><text x=\"436\" y=\"356\" text-anchor=\"start\">to the tissue</text></g><g id=\"l-n\"><path class=\"lead\" d=\"M426 238 L372 169\"/><circle class=\"dot\" cx=\"372\" cy=\"169\" r=\"6\"/><text x=\"436\" y=\"250\" text-anchor=\"start\">almost none</text></g>\n</svg>\n",
+   "hidden": [],
+   "steps": [
+    {
+     "cue": "w",
+     "do": "pulse",
+     "target": "#oc-rel",
+     "times": 2,
+     "note": "At 37 °C haemoglobin gives up oxygen."
+    },
+    {
+     "cue": "w",
+     "do": "show",
+     "target": "#l-r"
+    },
+    {
+     "cue": "c",
+     "do": "hide",
+     "target": "#l-r"
+    },
+    {
+     "cue": "c",
+     "do": "hide",
+     "target": "#t-w"
+    },
+    {
+     "cue": "c",
+     "do": "to",
+     "target": "#oc-curve",
+     "dur": 2.0,
+     "note": "Cold shifts the curve to the left.",
+     "to": {
+      "attr": {
+       "d": "M150.0 620.0 L164.4 612.2 L178.8 573.7 L193.2 504.7 L207.6 426.3 L222.0 357.5 L236.4 304.9 L250.8 267.1 L265.2 240.3 L279.6 221.3 L294.0 207.7 L308.4 197.8 L322.8 190.4 L337.2 184.8 L351.6 180.5 L366.0 177.2 L380.4 174.5 L394.8 172.4 L409.2 170.6 L423.6 169.2 L438.0 168.1 L452.4 167.1 L466.8 166.3 L481.2 165.6 L495.6 165.0 L510.0 164.4 L524.4 164.0 L538.8 163.6 L553.2 163.3 L567.6 163.0 L582.0 162.7 L596.4 162.5 L610.8 162.3 L625.2 162.1 L639.6 161.9 L654.0 161.8 L668.4 161.7 L682.8 161.6 L697.2 161.4 L711.6 161.3 L726.0 161.3 L740.4 161.2 L754.8 161.1 L769.2 161.0 L783.6 161.0 L798.0 160.9 L812.4 160.9 L826.8 160.8 L841.2 160.8 L855.6 160.7 L870.0 160.7"
+      }
+     }
+    },
+    {
+     "cue": "c",
+     "do": "to",
+     "target": "#oc-dot",
+     "dur": 2.0,
+     "to": {
+      "attr": {
+       "cy": 177
+      }
+     }
+    },
+    {
+     "cue": "c",
+     "do": "to",
+     "target": "#oc-rel",
+     "dur": 2.0,
+     "to": {
+      "attr": {
+       "d": "M366 160 L366 177"
+      }
+     }
+    },
+    {
+     "cue": "c",
+     "do": "show",
+     "target": "#t-c",
+     "at": 1.6
+    },
+    {
+     "cue": "h",
+     "do": "show",
+     "target": "#l-n"
+    },
+    {
+     "cue": "h",
+     "do": "pulse",
+     "target": "#oc-dot",
+     "times": 2,
+     "note": "Haemoglobin now holds its oxygen."
+    }
+   ]
+  },
+  {
+   "type": "draw",
+   "title": "What is dissolved goes in",
+   "say": "{d}But oxygen also travels dissolved in the fluid. {s}Cold makes it more soluble, and a high oxygen tension loads more. {m}Free of haemoglobin, it diffuses straight into the arrested muscle.",
+   "svg": "<svg viewBox=\"40 40 920 760\" xmlns=\"http://www.w3.org/2000/svg\">\n<g id=\"cap-mus0\"><path class=\"muscle\" d=\"M40 128 L960 128 L960 176 L40 176 Z\"/><path d=\"M40 128 L960 128 L960 176 L40 176 Z\" fill=\"url(#hatch)\" stroke=\"none\" opacity=\".55\"/><defs><linearGradient id=\"s4k2\" x1=\".05\" y1=\"0\" x2=\".8\" y2=\".9\"><stop offset=\"0\" stop-color=\"#fff\" stop-opacity=\".34\"/><stop offset=\".5\" stop-color=\"#fff\" stop-opacity=\"0\"/></linearGradient></defs><path d=\"M40 128 L960 128 L960 176 L40 176 Z\" fill=\"url(#s4k2)\" stroke=\"none\"/><mask id=\"s4k1\"><path d=\"M40 128 L960 128 L960 176 L40 176 Z\" fill=\"#fff\"/><path d=\"M40 128 L960 128 L960 176 L40 176 Z\" fill=\"#000\" transform=\"translate(-9 -11)\"/></mask><path class=\"shade\" d=\"M40 128 L960 128 L960 176 L40 176 Z\" mask=\"url(#s4k1)\"/></g><g id=\"cap-mus\"><path class=\"muscle\" d=\"M40 424 L960 424 L960 800 L40 800 Z\"/><path d=\"M40 424 L960 424 L960 800 L40 800 Z\" fill=\"url(#hatch)\" stroke=\"none\" opacity=\".55\"/><defs><linearGradient id=\"s4k4\" x1=\".05\" y1=\"0\" x2=\".8\" y2=\".9\"><stop offset=\"0\" stop-color=\"#fff\" stop-opacity=\".34\"/><stop offset=\".5\" stop-color=\"#fff\" stop-opacity=\"0\"/></linearGradient></defs><path d=\"M40 424 L960 424 L960 800 L40 800 Z\" fill=\"url(#s4k4)\" stroke=\"none\"/><mask id=\"s4k3\"><path d=\"M40 424 L960 424 L960 800 L40 800 Z\" fill=\"#fff\"/><path d=\"M40 424 L960 424 L960 800 L40 800 Z\" fill=\"#000\" transform=\"translate(-9 -11)\"/></mask><path class=\"shade\" d=\"M40 424 L960 424 L960 800 L40 800 Z\" mask=\"url(#s4k3)\"/></g><defs><clipPath id=\"cap-clip\"><rect x=\"40\" y=\"184\" width=\"920\" height=\"232\"/></clipPath></defs><rect x=\"40\" y=\"180\" width=\"920\" height=\"240\" fill=\"#F6E3BC\"/><path d=\"M40 180 L960 180 M40 420 L960 420\" stroke=\"#B03D31\" stroke-width=\"9\" fill=\"none\"/><g clip-path=\"url(#cap-clip)\"><g id=\"cap-cells\"><ellipse cx=\"-150\" cy=\"280\" rx=\"66\" ry=\"42\" fill=\"#D9584A\" stroke=\"#8C2B21\" stroke-width=\"4\"/><ellipse cx=\"-150\" cy=\"280\" rx=\"32\" ry=\"17\" fill=\"#C2463A\"/><circle cx=\"-190\" cy=\"266\" r=\"10\" fill=\"#FFFFFF\" stroke=\"#2D6CB0\" stroke-width=\"3.5\"/><circle cx=\"-112\" cy=\"262\" r=\"10\" fill=\"#FFFFFF\" stroke=\"#2D6CB0\" stroke-width=\"3.5\"/><circle cx=\"-184\" cy=\"298\" r=\"10\" fill=\"#FFFFFF\" stroke=\"#2D6CB0\" stroke-width=\"3.5\"/><circle cx=\"-108\" cy=\"294\" r=\"10\" fill=\"#FFFFFF\" stroke=\"#2D6CB0\" stroke-width=\"3.5\"/><ellipse cx=\"70\" cy=\"322\" rx=\"66\" ry=\"42\" fill=\"#D9584A\" stroke=\"#8C2B21\" stroke-width=\"4\"/><ellipse cx=\"70\" cy=\"322\" rx=\"32\" ry=\"17\" fill=\"#C2463A\"/><circle cx=\"30\" cy=\"308\" r=\"10\" fill=\"#FFFFFF\" stroke=\"#2D6CB0\" stroke-width=\"3.5\"/><circle cx=\"108\" cy=\"304\" r=\"10\" fill=\"#FFFFFF\" stroke=\"#2D6CB0\" stroke-width=\"3.5\"/><circle cx=\"36\" cy=\"340\" r=\"10\" fill=\"#FFFFFF\" stroke=\"#2D6CB0\" stroke-width=\"3.5\"/><circle cx=\"112\" cy=\"336\" r=\"10\" fill=\"#FFFFFF\" stroke=\"#2D6CB0\" stroke-width=\"3.5\"/><ellipse cx=\"290\" cy=\"280\" rx=\"66\" ry=\"42\" fill=\"#D9584A\" stroke=\"#8C2B21\" stroke-width=\"4\"/><ellipse cx=\"290\" cy=\"280\" rx=\"32\" ry=\"17\" fill=\"#C2463A\"/><circle cx=\"250\" cy=\"266\" r=\"10\" fill=\"#FFFFFF\" stroke=\"#2D6CB0\" stroke-width=\"3.5\"/><circle cx=\"328\" cy=\"262\" r=\"10\" fill=\"#FFFFFF\" stroke=\"#2D6CB0\" stroke-width=\"3.5\"/><circle cx=\"256\" cy=\"298\" r=\"10\" fill=\"#FFFFFF\" stroke=\"#2D6CB0\" stroke-width=\"3.5\"/><circle cx=\"332\" cy=\"294\" r=\"10\" fill=\"#FFFFFF\" stroke=\"#2D6CB0\" stroke-width=\"3.5\"/><ellipse cx=\"510\" cy=\"322\" rx=\"66\" ry=\"42\" fill=\"#D9584A\" stroke=\"#8C2B21\" stroke-width=\"4\"/><ellipse cx=\"510\" cy=\"322\" rx=\"32\" ry=\"17\" fill=\"#C2463A\"/><circle cx=\"470\" cy=\"308\" r=\"10\" fill=\"#FFFFFF\" stroke=\"#2D6CB0\" stroke-width=\"3.5\"/><circle cx=\"548\" cy=\"304\" r=\"10\" fill=\"#FFFFFF\" stroke=\"#2D6CB0\" stroke-width=\"3.5\"/><circle cx=\"476\" cy=\"340\" r=\"10\" fill=\"#FFFFFF\" stroke=\"#2D6CB0\" stroke-width=\"3.5\"/><circle cx=\"552\" cy=\"336\" r=\"10\" fill=\"#FFFFFF\" stroke=\"#2D6CB0\" stroke-width=\"3.5\"/><ellipse cx=\"730\" cy=\"280\" rx=\"66\" ry=\"42\" fill=\"#D9584A\" stroke=\"#8C2B21\" stroke-width=\"4\"/><ellipse cx=\"730\" cy=\"280\" rx=\"32\" ry=\"17\" fill=\"#C2463A\"/><circle cx=\"690\" cy=\"266\" r=\"10\" fill=\"#FFFFFF\" stroke=\"#2D6CB0\" stroke-width=\"3.5\"/><circle cx=\"768\" cy=\"262\" r=\"10\" fill=\"#FFFFFF\" stroke=\"#2D6CB0\" stroke-width=\"3.5\"/><circle cx=\"696\" cy=\"298\" r=\"10\" fill=\"#FFFFFF\" stroke=\"#2D6CB0\" stroke-width=\"3.5\"/><circle cx=\"772\" cy=\"294\" r=\"10\" fill=\"#FFFFFF\" stroke=\"#2D6CB0\" stroke-width=\"3.5\"/><ellipse cx=\"950\" cy=\"322\" rx=\"66\" ry=\"42\" fill=\"#D9584A\" stroke=\"#8C2B21\" stroke-width=\"4\"/><ellipse cx=\"950\" cy=\"322\" rx=\"32\" ry=\"17\" fill=\"#C2463A\"/><circle cx=\"910\" cy=\"308\" r=\"10\" fill=\"#FFFFFF\" stroke=\"#2D6CB0\" stroke-width=\"3.5\"/><circle cx=\"988\" cy=\"304\" r=\"10\" fill=\"#FFFFFF\" stroke=\"#2D6CB0\" stroke-width=\"3.5\"/><circle cx=\"916\" cy=\"340\" r=\"10\" fill=\"#FFFFFF\" stroke=\"#2D6CB0\" stroke-width=\"3.5\"/><circle cx=\"992\" cy=\"336\" r=\"10\" fill=\"#FFFFFF\" stroke=\"#2D6CB0\" stroke-width=\"3.5\"/><ellipse cx=\"1170\" cy=\"280\" rx=\"66\" ry=\"42\" fill=\"#D9584A\" stroke=\"#8C2B21\" stroke-width=\"4\"/><ellipse cx=\"1170\" cy=\"280\" rx=\"32\" ry=\"17\" fill=\"#C2463A\"/><circle cx=\"1130\" cy=\"266\" r=\"10\" fill=\"#FFFFFF\" stroke=\"#2D6CB0\" stroke-width=\"3.5\"/><circle cx=\"1208\" cy=\"262\" r=\"10\" fill=\"#FFFFFF\" stroke=\"#2D6CB0\" stroke-width=\"3.5\"/><circle cx=\"1136\" cy=\"298\" r=\"10\" fill=\"#FFFFFF\" stroke=\"#2D6CB0\" stroke-width=\"3.5\"/><circle cx=\"1212\" cy=\"294\" r=\"10\" fill=\"#FFFFFF\" stroke=\"#2D6CB0\" stroke-width=\"3.5\"/></g></g><g id=\"cap-dis\"><circle cx=\"150\" cy=\"214\" r=\"8\" fill=\"#BFE0FF\" stroke=\"#2D6CB0\" stroke-width=\"3\"/><circle cx=\"300\" cy=\"396\" r=\"8\" fill=\"#BFE0FF\" stroke=\"#2D6CB0\" stroke-width=\"3\"/><circle cx=\"372\" cy=\"222\" r=\"8\" fill=\"#BFE0FF\" stroke=\"#2D6CB0\" stroke-width=\"3\"/><circle cx=\"520\" cy=\"390\" r=\"8\" fill=\"#BFE0FF\" stroke=\"#2D6CB0\" stroke-width=\"3\"/><circle cx=\"600\" cy=\"212\" r=\"8\" fill=\"#BFE0FF\" stroke=\"#2D6CB0\" stroke-width=\"3\"/><circle cx=\"746\" cy=\"392\" r=\"8\" fill=\"#BFE0FF\" stroke=\"#2D6CB0\" stroke-width=\"3\"/><circle cx=\"838\" cy=\"218\" r=\"8\" fill=\"#BFE0FF\" stroke=\"#2D6CB0\" stroke-width=\"3\"/><circle cx=\"916\" cy=\"384\" r=\"8\" fill=\"#BFE0FF\" stroke=\"#2D6CB0\" stroke-width=\"3\"/><circle cx=\"86\" cy=\"388\" r=\"8\" fill=\"#BFE0FF\" stroke=\"#2D6CB0\" stroke-width=\"3\"/></g><path id=\"f-cap-1\" d=\"M210 330 C216 430 232 540 256 690\" fill=\"none\" stroke=\"none\"/><path id=\"f-cap-2\" d=\"M420 250 C430 410 446 540 470 716\" fill=\"none\" stroke=\"none\"/><path id=\"f-cap-3\" d=\"M640 340 C640 450 660 560 678 680\" fill=\"none\" stroke=\"none\"/><path id=\"f-cap-4\" d=\"M830 270 C836 410 846 560 862 730\" fill=\"none\" stroke=\"none\"/><g id=\"dis2\" opacity=\"0\"><circle cx=\"230\" cy=\"226\" r=\"8\" fill=\"#BFE0FF\" stroke=\"#2D6CB0\" stroke-width=\"3\"/><circle cx=\"450\" cy=\"400\" r=\"8\" fill=\"#BFE0FF\" stroke=\"#2D6CB0\" stroke-width=\"3\"/><circle cx=\"690\" cy=\"224\" r=\"8\" fill=\"#BFE0FF\" stroke=\"#2D6CB0\" stroke-width=\"3\"/><circle cx=\"880\" cy=\"300\" r=\"8\" fill=\"#BFE0FF\" stroke=\"#2D6CB0\" stroke-width=\"3\"/><circle cx=\"560\" cy=\"232\" r=\"8\" fill=\"#BFE0FF\" stroke=\"#2D6CB0\" stroke-width=\"3\"/><circle cx=\"120\" cy=\"300\" r=\"8\" fill=\"#BFE0FF\" stroke=\"#2D6CB0\" stroke-width=\"3\"/><circle cx=\"330\" cy=\"300\" r=\"8\" fill=\"#BFE0FF\" stroke=\"#2D6CB0\" stroke-width=\"3\"/><circle cx=\"780\" cy=\"396\" r=\"8\" fill=\"#BFE0FF\" stroke=\"#2D6CB0\" stroke-width=\"3\"/></g><g id=\"lg-h\"><circle cx=\"104\" cy=\"78\" r=\"10\" fill=\"#FFFFFF\" stroke=\"#2D6CB0\" stroke-width=\"3\"/><text x=\"128\" y=\"90\" text-anchor=\"start\">on haemoglobin: held</text></g><g id=\"lg-d\"><circle cx=\"586\" cy=\"78\" r=\"8\" fill=\"#BFE0FF\" stroke=\"#2D6CB0\" stroke-width=\"3\"/><text x=\"608\" y=\"90\" text-anchor=\"start\">dissolved: free</text></g>\n</svg>\n",
+   "hidden": [],
+   "steps": [
+    {
+     "do": "to",
+     "target": "#cap-cells",
+     "dur": 4.0,
+     "ease": "none",
+     "repeat": 2,
+     "to": {
+      "x": 220
+     }
+    },
+    {
+     "cue": "d",
+     "do": "show",
+     "target": "#lg-h"
+    },
+    {
+     "cue": "d",
+     "do": "show",
+     "target": "#lg-d",
+     "at": 0.4
+    },
+    {
+     "cue": "d",
+     "do": "pulse",
+     "target": "#cap-dis",
+     "at": 0.6,
+     "times": 2,
+     "note": "Oxygen also travels dissolved in the fluid."
+    },
+    {
+     "cue": "s",
+     "do": "to",
+     "target": "#dis2",
+     "dur": 1.2,
+     "note": "Cold and a high oxygen tension: more of it.",
+     "to": {
+      "opacity": 1
+     }
+    },
+    {
+     "cue": "m",
+     "do": "flow",
+     "path": "#f-cap-1",
+     "color": "#7FB6F0",
+     "r": 8,
+     "count": 3,
+     "dur": 2.2,
+     "note": "It diffuses straight into the muscle."
+    },
+    {
+     "cue": "m",
+     "do": "flow",
+     "path": "#f-cap-2",
+     "at": 0.3,
+     "color": "#7FB6F0",
+     "r": 8,
+     "count": 3,
+     "dur": 2.4
+    },
+    {
+     "cue": "m",
+     "do": "flow",
+     "path": "#f-cap-3",
+     "at": 0.6,
+     "color": "#7FB6F0",
+     "r": 8,
+     "count": 3,
+     "dur": 2.1
+    },
+    {
+     "cue": "m",
+     "do": "flow",
+     "path": "#f-cap-4",
+     "at": 0.2,
+     "color": "#7FB6F0",
+     "r": 8,
+     "count": 3,
+     "dur": 2.5
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{a}A rightward shift would help, but cold shifts the curve to the left. {c}The haematocrit {d}and the delivery pressure matter less than the dissolved fraction.",
+   "items": [
+    {
+     "cue": "a",
+     "option": 0,
+     "why": "Cold shifts it to the **left.**"
+    },
+    {
+     "cue": "c",
+     "option": 2,
+     "why": "Matters **less.**"
+    },
+    {
+     "cue": "d",
+     "option": 3,
+     "why": "Matters **less.**"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}In the cold, haemoglobin keeps its oxygen. {b}The arrested heart lives on what is dissolved. {answer}The dissolved oxygen content.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Cold: the curve shifts **left,** haemoglobin holds on"
+    },
+    {
+     "cue": "b",
+     "text": "Dissolved oxygen **diffuses** into the muscle"
+    }
+   ],
+   "answer": "**Dissolved oxygen content**"
+  }
+ ],
+ "look": "plate"
+}

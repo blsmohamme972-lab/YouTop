@@ -28,3 +28,41 @@ def tooth(ident="th"):
 
 VB_TH = "200 110 600 640"
 SHEET = [("tooth()", lambda: tooth(), VB_TH), ("tooth with the scaler", lambda: tooth().replace('id="th-tool" opacity="0"', 'id="th-tool"').replace('opacity="0"/>', '/>'), VB_TH)]
+
+
+SKIN, SKIN_D, SKIN_O = "#EBC3A1", "#D9A882", "#8A5A3C"
+UVULA = {"normal": "M222 204 C220 240 226 276 236 286 C239 288 240 288 240 288 C240 288 241 288 244 286 C254 276 260 240 258 204 Z",
+         "bifid": "M220 204 C216 240 218 276 228 288 C236 284 240 258 240 232 C240 258 244 284 252 288 C262 276 264 240 260 204 Z"}
+
+def face(ident="fc", at=(0, 0), s=1.0):
+    """A face from the front, the eyes at a normal distance: #fc-eye-a (the picture's left) and #fc-eye-b; move them apart with
+    to("#fc-eye-a", x=-30) and to("#fc-eye-b", x=30) for wide-set eyes. #fc-mouth. Box about 60..420 by 40..610 (before at and s)."""
+    eye = lambda cx, i: (f'<g id="{ident}-eye-{i}"><path d="M{cx - 38} 224 C{cx - 18} 210 {cx + 18} 210 {cx + 38} 224" fill="none" stroke="#4A3327" stroke-width="8" stroke-linecap="round"/>'
+                         f'<ellipse cx="{cx}" cy="262" rx="30" ry="16" fill="#FDFBF7" stroke="{SKIN_O}" stroke-width="4"/><circle cx="{cx}" cy="262" r="12" fill="#4A6FA5"/><circle cx="{cx}" cy="262" r="5.5" fill="#1E2126"/></g>')
+    o = f'<g id="{ident}" transform="translate({at[0]} {at[1]}) scale({s})">'
+    o += f'<path d="M190 500 L184 612 L296 612 L290 500 Z" fill="{SKIN_D}" stroke="{SKIN_O}" stroke-width="4" stroke-linejoin="round"/>'
+    o += "".join(f'<ellipse cx="{x}" cy="292" rx="20" ry="38" fill="{SKIN_D}" stroke="{SKIN_O}" stroke-width="4"/>' for x in (80, 400))
+    o += f'<path d="M240 64 C132 64 82 168 86 290 C90 424 152 528 240 532 C328 528 390 424 394 290 C398 168 348 64 240 64 Z" fill="{SKIN}" stroke="{SKIN_O}" stroke-width="5"/>'
+    o += '<path d="M88 268 C62 130 150 38 240 38 C330 38 418 130 392 268 C378 180 326 130 240 126 C154 130 102 180 88 268 Z" fill="#4A3327"/>'
+    o += eye(180, "a") + eye(300, "b")
+    o += f'<path d="M240 290 C230 332 218 362 224 376 C234 390 250 388 258 378" fill="none" stroke="{SKIN_O}" stroke-width="5" stroke-linecap="round"/>'
+    return o + f'<path id="{ident}-mouth" d="M192 446 C220 468 260 468 288 446" fill="none" stroke="#9A4A3F" stroke-width="7" stroke-linecap="round"/></g>'
+
+def throat(ident="thr", at=(0, 0), s=1.0, bifid=False):
+    """An open mouth from the front: lips, teeth, tongue, the soft palate with the opening of the throat and the uvula #thr-uv (one
+    path: morph it with morph("#thr-uv", UVULA["bifid"])). Box about 20..460 by 60..540 (before at and s)."""
+    import math
+    o = f'<g id="{ident}" transform="translate({at[0]} {at[1]}) scale({s})">'
+    o += '<ellipse cx="240" cy="300" rx="218" ry="234" fill="#C96B63" stroke="#8E3F3A" stroke-width="5"/><ellipse cx="240" cy="300" rx="184" ry="200" fill="#7A1F26"/>'
+    o += '<path d="M64 270 C72 150 158 102 240 102 C322 102 408 150 416 270 C366 218 302 198 240 198 C178 198 114 218 64 270 Z" fill="#D98B86"/>'
+    o += '<path d="M146 304 C146 232 194 206 240 206 C286 206 334 232 334 304 C334 360 292 388 240 388 C188 388 146 360 146 304 Z" fill="#3D0E12" stroke="#B4524E" stroke-width="12"/>'
+    o += f'<path id="{ident}-uv" d="{UVULA["bifid" if bifid else "normal"]}" fill="#E58D8D" stroke="#8E3F3A" stroke-width="4" stroke-linejoin="round"/>'
+    def teeth(a0, a1, n):
+        out = ""
+        for k in range(n):
+            a = math.radians(a0 + (a1 - a0) * k / (n - 1)); x, y = 240 + 172 * math.cos(a), 300 + 188 * math.sin(a)
+            out += f'<rect x="{x - 19:.0f}" y="{y - 22:.0f}" width="38" height="44" rx="11" fill="#FDFBF4" stroke="#B9AE93" stroke-width="3" transform="rotate({math.degrees(a) - 90:.0f} {x:.0f} {y:.0f})"/>'
+        return out
+    o += teeth(212, 328, 8) + teeth(38, 142, 7)
+    o += '<path d="M92 424 C106 352 178 332 240 332 C302 332 374 352 388 424 C376 478 312 500 240 500 C168 500 104 478 92 424 Z" fill="#E88F8F" stroke="#A14848" stroke-width="4"/><path d="M240 348 L240 474" stroke="#C96B6B" stroke-width="4" opacity=".7" stroke-linecap="round"/>'
+    return o + '</g>'
