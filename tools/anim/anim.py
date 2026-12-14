@@ -319,7 +319,7 @@ def check(board, base, published=None, timing=None):
             for st in d.get("steps", []):
                 used.append(st.get("cue"))
                 used.append(st.get("until"))
-                if st.get("do") not in ("show", "hide", "draw", "to", "pulse", "flow", "cam", "beat", "spot"):
+                if st.get("do") not in ("show", "hide", "draw", "to", "pulse", "flow", "cam", "beat", "spot", "note"):
                     bad.append(f"{where}: unknown step \"do\": {st.get('do')}")
         for key, lim, most in (("items", 150, 5), ("steps", 90, 5), ("lines", 130, 3)):
             if k == "draw" or (key == "steps" and k != "chain"):

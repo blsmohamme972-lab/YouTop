@@ -37,3 +37,43 @@ written here: `l/<n>.py` (Johns Hopkins) and `l/<book key>/<n>.py`. Rules for wh
 
 Look at every drawing at full size, compare it with the textbook figure, and redraw until it could be printed in an
 atlas. Then look at it at phone size (a third of that): it must still read.
+
+## Writing a film to standard 3 (since 2026-12-14; copy `l/sesat/43.py`, `l/sesat/45.py`, `l/sesat/72.py`)
+
+    export YOUTOP_IMAGES=<image library> YOUTOP_EXPORT=<publish.py --export folder> YOUTOP_SHEETS=<folder> YOUTOP_COMPACT=1
+    python3 show.py sesat:43                 # the lesson: question, options, answer, explanation
+    python3 run.py sesat:43                  # builds l/sesat/43.py, previews it; RESULT: ok, and ONE small sheet <sheets>/sesat-43-c1.png
+                                             # (every moment of its drawings, four a row). Without YOUTOP_COMPACT: the full sheets.
+
+One agent makes them in batches of six: read six lessons, write six sources, run them together
+(`printf '%s\n' 30 37 42 | xargs -P 3 -I{} sh -c 'python3 run.py sesat:{} > log-{} 2>&1'`), look at the six small sheets, fix.
+
+- **Shape**: `Q` (the deciding facts in 25 to 35 spoken words; `text` with `**marks**`; `ask`), `A` ("The answer is {reveal}C.
+  {state}<the answer as a sentence>."; every option in the lesson's order, shortened to 90 letters at most; the index;
+  the statement), `DIV`, **two scenes that show something** (`D` a drawing, `F` a library picture with marks), `WN`
+  (`W(cue, option number, why in eight words)` for every wrong option), `R` (two lines and the answer).
+  150 to 165 spoken words in all give 62 to 75 seconds.
+- **The first drawing shows the patient's anatomy or problem** on a kit drawing; **the second shows the mechanism, the
+  test, the operation or the evidence**: another kit drawing, a chart from `propk`, or a book picture with `trace`,
+  `flow` and `area` marks (`tools/anim/figs.py` finds it, `tools/anim/grid.py` gives the points).
+- **Labels are short tags** (a number, one or two words) put with `lab()` at the part; whole sentences go under the
+  drawing with `note=` on a step or `note(text, cue)`. Never class `s` text in a drawing wider than 950 units (it falls
+  under 28 px on the phone and the preview refuses it). A drawing scene must be at least 540 px high: stack things.
+- **Things move**: `sew()` (cabgk: a graft is drawn and blood runs down it), `flow()`, `beat()`, `cam()` to a part and
+  back, `spot()`, `to(attr=...)` for a level, a width, a shape, `drw()` for a band or a line, `grow()` (propk bars),
+  `to("#<timeline>-m", x=...)`, `go()` (chdopk: from one stage of an operation to the next).
+
+### The modules (run `python3 sheet.py <module> out.png` to see one)
+
+| module | what it draws |
+|---|---|
+| `atlas.py` | primitives; `heart()` frontal section and its congenital variants; `ext()` whole heart; `root()`, `root_top()`; `coarct()`; `short_axis()`; `conduction()`; `kidney()`; `mapcas()` |
+| `cabgk.py` | `heart_front()` with the whole coronary tree; `stenosis`, `beyond`, `stent`; `graft()` + `sew()`; `artery_long()` (plaque, rupture, stent, dissection...), `artery_cross()`, `ffr()`; `roots()` (coronary anomalies, ALCAPA) |
+| `chdopk.py` | `single()` (HLHS, Norwood with BT shunt or Sano, Glenn, Fontan in its forms, failure, conversion) and `switch()` (arterial switch step by step); `go()` takes one state to the next |
+| `mitralk.py` | `mitral()` from the opened left atrium: closed, open, prolapse, flail, Barlow, cleft, calcified annulus, vegetation, perforation; `veg()` |
+| `avk.py` | `valve_top()` the aortic valve from above, closed and open (unfinished) |
+| `mcsk.py` | `hf()` the heart in frontal section with moving walls (unfinished: no devices yet) |
+| `ecgk.py` | `strip()` rhythm strips on paper, `ecg()` path data of many rhythms |
+| `clink.py` | `heart4()` four-chamber section with states, `peri()` the pericardium (effusion, constriction) |
+| `propk.py` | `bars()` + `grow()`, `timeline()`, `span()`, `pill()`, `bag()`, `stab()`; `chest_axial()` (a CT slice with sternum, heart, a mammary graft and a saw); `sternum_wall()` (the mammary arteries and the sternum's blood supply) |
+| `parts.py` | older small parts: `clock`, `badge`, `axes`, `lv_long`, rhythm paths, `brain_small`, `sarcomere` |

@@ -682,6 +682,7 @@
                 KEYS.push({ t: Math.min(t + (dur || 0.8) + 0.4, s.end - 0.4), label: `${where}: spotlight ${st.target}` });
               } else { if (st.target) ISSUES.push(`${w}: nothing to light`); line.to(shade, { opacity: 0, duration: dur || 0.5, ease: "power2.in" }, t); spotOn = false; }
             }
+          } else if (st.do === "note") {      // nothing moves: the step only carries its note
           } else if (st.do) { if (!dry) ISSUES.push(`${w}: unknown "do": "${st.do}"`); }
           const hit = st.note && !dry ? notes.find(([x]) => x === st) : null;
           if (hit) {

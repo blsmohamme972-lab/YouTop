@@ -36,5 +36,8 @@ def sheet(ks, name, per, crop=None, w=None):
     for i, im in enumerate(ims): sh.paste(im, ((i % per) * (W + 8), (i // per) * (H + 8)))
     sh.save(name); print(name, sh.size)
 sheet(plain, '%s/%s-p.png' % (SHEETS, tag), 4, crop=(120, 900), w=400)
-for i in range(0, len(art), 6):
-    sheet(art[i:i + 6], '%s/%s-a%d.png' % (SHEETS, tag, i // 6 + 1), 3, crop=(150, 800))
+if os.environ.get('YOUTOP_COMPACT'):
+    for i in range(0, len(art), 12): sheet(art[i:i + 12], '%s/%s-c%d.png' % (SHEETS, tag, i // 12 + 1), 4, crop=(150, 800), w=400)
+else:
+    for i in range(0, len(art), 6):
+        sheet(art[i:i + 6], '%s/%s-a%d.png' % (SHEETS, tag, i // 6 + 1), 3, crop=(150, 800))

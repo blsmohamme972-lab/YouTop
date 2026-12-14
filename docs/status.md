@@ -6,11 +6,14 @@ Updated 2026-12-13, daytime (Animations, "ten times better and faster": IN PROGR
 
 ## 2026-12-13, DAYTIME: ANIMATIONS "TEN TIMES BETTER AND FASTER" (IN PROGRESS; start here)
 
-**STOPPED BY THE OWNER at 19:45 UTC on 2026-12-13.** They wrote «Stop» and ended the three helper agents that were
-running (`cabgk`, `chdopk`, `mitralk`). Nothing is running. The two-hour alarm is paused (the scheduled task "YouTop
-animations: two-hour alarm", `enabled: false`; it is not deleted) and pull request #206 is no longer watched. **Do not
-continue this work, start an agent or switch the alarm on again until the owner asks.** Nothing was published and no
-APK was built: the phone is as it was. What follows is where the work stood.
+**The owner's order now (2026-12-14, after stopping the helpers the evening before):** «اصنع الانميشنات اعمل وحيدا ، اقتصد
+بالمال دون تقليل الجودة ، ابدا دون توقف»: make the animations, **alone** (no helper agents, no workflows: the economy rule
+is back), save money without lowering quality, and do not stop. So: one agent, films in batches of six (see `KIT.md`,
+"Writing a film to standard 3"), few and large steps. The two-hour alarm is on again and its text says "alone".
+**Progress: 6 of the 247 films are written to the new standard and pass the preview (SESAT 13: 30, 37, 42, 43, 45, 72);
+none is published yet; no APK yet.** Next: the other coronary lessons, then mitral, aortic valve, aorta, bypass,
+congenital, the rest; the APK (2.9.3) before the first films are published, because the old app does not know the new
+steps (camera, beat, spotlight, note).
 
 The owner: «كمل شغل الانميشن / اريد شغل عشر اضعاف افضل واسرع / Use any way any skill u can use». Read as: finish the
 Animations that are missing, raise their quality at the root, and **the economy rule (one agent, no groups) is lifted for

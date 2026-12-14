@@ -50,8 +50,8 @@ def morph(t, d, cue=None, **kw):
     """One outline becomes another, whatever their commands (path data, or "#id" of another path in the drawing)."""
     return to(t, cue, morphSVG=d, **kw)
 def note(text, cue=None):
-    """A note alone (no motion): a show of nothing is not allowed, so it rides on a harmless step."""
-    raise NotImplementedError
+    """A note alone: the sentence under the drawing changes and nothing moves."""
+    return _st("note", None, cue, {"note": text})
 def SVG(vb, body):
     return '<svg viewBox="%s" xmlns="http://www.w3.org/2000/svg">\n%s\n</svg>\n' % (vb, body.strip('\n'))
 def D(title, say, svg, steps, hidden=None, view=None, fit=None):

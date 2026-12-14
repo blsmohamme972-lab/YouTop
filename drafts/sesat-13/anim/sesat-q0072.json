@@ -1,0 +1,195 @@
+{
+ "id": "sesat-q0072",
+ "std": 3,
+ "topic": "Antiplatelets before CABG",
+ "source": "SESAT 13 · Q72",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. A man on aspirin three hundred and twenty-five milligrams and clopidogrel, with a drug-eluting stent placed two years ago, will have elective bypass surgery in a few weeks. What should he do with his antiplatelet drugs?",
+   "text": "Elective CABG in a few weeks. A drug-eluting stent **2 years ago.** Aspirin **325 mg** and clopidogrel **75 mg** daily.",
+   "ask": "What about his antiplatelet drugs?"
+  },
+  {
+   "type": "answer",
+   "say": "The answer is {reveal}C. {state}Stop clopidogrel five days before surgery and lower aspirin to eighty-one milligrams.",
+   "options": [
+    "Stop both aspirin and clopidogrel 5 days before",
+    "Stop clopidogrel 3 days before, continue aspirin",
+    "Stop clopidogrel 5 days before, aspirin down to 81 mg",
+    "Take both until the day of surgery"
+   ],
+   "correct": 2,
+   "statement": "Stop clopidogrel **5 days** before; lower aspirin to **81 mg.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "The week before surgery",
+   "say": "{c}Clopidogrel within five days of surgery means more bleeding, more transfusion and more re-exploration: stop it five days ahead. {a}Aspirin goes on, because it protects the stent and the new grafts, {l}but at a low dose, which bleeds less.",
+   "svg": "<svg viewBox=\"0 60 1000 800\" xmlns=\"http://www.w3.org/2000/svg\">\n<g id=\"p-clo\" transform=\"translate(250 170)\"><g class=\"pl\"><g transform=\"rotate(-28) scale(1.0)\"><g><defs><radialGradient id=\"s3k1\" cx=\"0.3\" cy=\"0.25\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#F08A7B\"/><stop offset=\".5\" stop-color=\"#D9584A\"/><stop offset=\"1\" stop-color=\"#B03D31\"/></radialGradient><radialGradient id=\"s3k2\" cx=\"0.3\" cy=\"0.22\" r=\".36\"><stop offset=\"0\" stop-color=\"#fff\" stop-opacity=\".5\"/><stop offset=\".45\" stop-color=\"#fff\" stop-opacity=\".16\"/><stop offset=\"1\" stop-color=\"#fff\" stop-opacity=\"0\"/></radialGradient><linearGradient id=\"s3k3\" x1=\".15\" y1=\".05\" x2=\".95\" y2=\".98\"><stop offset=\".5\" stop-color=\"#8C2B21\" stop-opacity=\"0\"/><stop offset=\"1\" stop-color=\"#8C2B21\" stop-opacity=\".46\"/></linearGradient><clipPath id=\"s3k4\"><path d=\"M0 -25 L-36 -25 C-70 -25 -70 25 -36 25 L0 25 Z\"/></clipPath></defs><path class=\"body\" d=\"M0 -25 L-36 -25 C-70 -25 -70 25 -36 25 L0 25 Z\" fill=\"url(#s3k1)\" stroke=\"#8C2B21\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M0 -25 L-36 -25 C-70 -25 -70 25 -36 25 L0 25 Z\" fill=\"url(#s3k3)\" stroke=\"none\"/><path d=\"M0 -25 L-36 -25 C-70 -25 -70 25 -36 25 L0 25 Z\" fill=\"url(#s3k2)\" stroke=\"none\"/><g clip-path=\"url(#s3k4)\"><path d=\"M0 -25 L-36 -25 C-70 -25 -70 25 -36 25 L0 25 Z\" fill=\"none\" stroke=\"#B03D31\" stroke-width=\"34\" opacity=\".09\"/><path d=\"M0 -25 L-36 -25 C-70 -25 -70 25 -36 25 L0 25 Z\" fill=\"none\" stroke=\"#B03D31\" stroke-width=\"16\" opacity=\".12\"/></g></g><g><defs><radialGradient id=\"s3k5\" cx=\"0.3\" cy=\"0.25\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#F2EFE9\"/><stop offset=\".5\" stop-color=\"#DDD8CF\"/><stop offset=\"1\" stop-color=\"#BBB5A9\"/></radialGradient><radialGradient id=\"s3k6\" cx=\"0.3\" cy=\"0.22\" r=\".36\"><stop offset=\"0\" stop-color=\"#fff\" stop-opacity=\".5\"/><stop offset=\".45\" stop-color=\"#fff\" stop-opacity=\".16\"/><stop offset=\"1\" stop-color=\"#fff\" stop-opacity=\"0\"/></radialGradient><linearGradient id=\"s3k7\" x1=\".15\" y1=\".05\" x2=\".95\" y2=\".98\"><stop offset=\".5\" stop-color=\"#8F8A80\" stop-opacity=\"0\"/><stop offset=\"1\" stop-color=\"#8F8A80\" stop-opacity=\".46\"/></linearGradient><clipPath id=\"s3k8\"><path d=\"M0 -25 L36 -25 C70 -25 70 25 36 25 L0 25 Z\"/></clipPath></defs><path class=\"body\" d=\"M0 -25 L36 -25 C70 -25 70 25 36 25 L0 25 Z\" fill=\"url(#s3k5)\" stroke=\"#8F8A80\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M0 -25 L36 -25 C70 -25 70 25 36 25 L0 25 Z\" fill=\"url(#s3k7)\" stroke=\"none\"/><path d=\"M0 -25 L36 -25 C70 -25 70 25 36 25 L0 25 Z\" fill=\"url(#s3k6)\" stroke=\"none\"/><g clip-path=\"url(#s3k8)\"><path d=\"M0 -25 L36 -25 C70 -25 70 25 36 25 L0 25 Z\" fill=\"none\" stroke=\"#BBB5A9\" stroke-width=\"34\" opacity=\".09\"/><path d=\"M0 -25 L36 -25 C70 -25 70 25 36 25 L0 25 Z\" fill=\"none\" stroke=\"#BBB5A9\" stroke-width=\"16\" opacity=\".12\"/></g></g></g></g></g><text x=\"250\" y=\"262\" text-anchor=\"middle\">clopidogrel</text><g id=\"p-asp\" transform=\"translate(700 170)\"><g class=\"pl\"><g transform=\"rotate(-28) scale(1.0)\"><g><defs><radialGradient id=\"s3k9\" cx=\"0.3\" cy=\"0.25\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#F2EFE9\"/><stop offset=\".5\" stop-color=\"#DDD8CF\"/><stop offset=\"1\" stop-color=\"#BBB5A9\"/></radialGradient><radialGradient id=\"s3k10\" cx=\"0.3\" cy=\"0.22\" r=\".36\"><stop offset=\"0\" stop-color=\"#fff\" stop-opacity=\".5\"/><stop offset=\".45\" stop-color=\"#fff\" stop-opacity=\".16\"/><stop offset=\"1\" stop-color=\"#fff\" stop-opacity=\"0\"/></radialGradient><linearGradient id=\"s3k11\" x1=\".15\" y1=\".05\" x2=\".95\" y2=\".98\"><stop offset=\".5\" stop-color=\"#8F8A80\" stop-opacity=\"0\"/><stop offset=\"1\" stop-color=\"#8F8A80\" stop-opacity=\".46\"/></linearGradient><clipPath id=\"s3k12\"><path d=\"M36 0 C36 -20 20 -36 0 -36 C-20 -36 -36 -20 -36 0 C-36 20 -20 36 0 36 C20 36 36 20 36 0 Z\"/></clipPath></defs><path class=\"body\" d=\"M36 0 C36 -20 20 -36 0 -36 C-20 -36 -36 -20 -36 0 C-36 20 -20 36 0 36 C20 36 36 20 36 0 Z\" fill=\"url(#s3k9)\" stroke=\"#8F8A80\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M36 0 C36 -20 20 -36 0 -36 C-20 -36 -36 -20 -36 0 C-36 20 -20 36 0 36 C20 36 36 20 36 0 Z\" fill=\"url(#s3k11)\" stroke=\"none\"/><path d=\"M36 0 C36 -20 20 -36 0 -36 C-20 -36 -36 -20 -36 0 C-36 20 -20 36 0 36 C20 36 36 20 36 0 Z\" fill=\"url(#s3k10)\" stroke=\"none\"/><g clip-path=\"url(#s3k12)\"><path d=\"M36 0 C36 -20 20 -36 0 -36 C-20 -36 -36 -20 -36 0 C-36 20 -20 36 0 36 C20 36 36 20 36 0 Z\" fill=\"none\" stroke=\"#BBB5A9\" stroke-width=\"34\" opacity=\".09\"/><path d=\"M36 0 C36 -20 20 -36 0 -36 C-20 -36 -36 -20 -36 0 C-36 20 -20 36 0 36 C20 36 36 20 36 0 Z\" fill=\"none\" stroke=\"#BBB5A9\" stroke-width=\"16\" opacity=\".12\"/></g></g><path d=\"M-24 -9 L24 9\" stroke=\"#8F8A80\" stroke-width=\"3\" stroke-linecap=\"round\" opacity=\".55\"/></g></g></g><text x=\"700\" y=\"262\" text-anchor=\"middle\">aspirin</text><path id=\"s-clo\" d=\"M110 420 L332.8571428571429 420\" stroke=\"#5563B8\" stroke-width=\"30\" stroke-linecap=\"round\" fill=\"none\"/><text id=\"s-clo-x\" x=\"97\" y=\"391\" text-anchor=\"start\">clopidogrel 75 mg</text><path id=\"s-asp\" d=\"M110 560 L332.8571428571429 560\" stroke=\"#D63C20\" stroke-width=\"34\" stroke-linecap=\"round\" fill=\"none\"/><text id=\"s-asp-x\" x=\"95\" y=\"529\" text-anchor=\"start\">aspirin 325 mg</text><path id=\"s-asp2\" d=\"M366.8571428571429 560 L890 560\" stroke=\"#D63C20\" stroke-width=\"16\" stroke-linecap=\"round\" fill=\"none\"/><text id=\"s-asp2-x\" x=\"600\" y=\"538\" text-anchor=\"start\">81 mg</text><g id=\"tl\"><path d=\"M110 720 L890 720\" stroke=\"#4E545B\" stroke-width=\"8\" stroke-linecap=\"round\" fill=\"none\"/><g id=\"tl-t0\"><path d=\"M110 702 L110 738\" stroke=\"#4E545B\" stroke-width=\"6\" stroke-linecap=\"round\"/><text x=\"110\" y=\"684\" text-anchor=\"middle\">7 days</text><text x=\"110\" y=\"782\" text-anchor=\"middle\">before</text></g><g id=\"tl-t1\"><path d=\"M333 702 L333 738\" stroke=\"#4E545B\" stroke-width=\"6\" stroke-linecap=\"round\"/><text x=\"333\" y=\"684\" text-anchor=\"middle\">5 days</text></g><g id=\"tl-t2\"><path d=\"M890 702 L890 738\" stroke=\"#4E545B\" stroke-width=\"6\" stroke-linecap=\"round\"/><text x=\"890\" y=\"684\" text-anchor=\"middle\">CABG</text></g></g><g id=\"tl-m\"><circle cx=\"110\" cy=\"720\" r=\"20\" fill=\"#FBF9F4\" stroke=\"#D63C20\" stroke-width=\"8\"/></g>\n</svg>\n",
+   "hidden": [],
+   "steps": [
+    {
+     "cue": "c",
+     "do": "draw",
+     "target": "#s-clo",
+     "dur": 1.0
+    },
+    {
+     "do": "show",
+     "target": "#s-clo-x"
+    },
+    {
+     "do": "to",
+     "target": "#tl-m",
+     "dur": 1.3,
+     "to": {
+      "x": 223
+     }
+    },
+    {
+     "do": "to",
+     "target": "#p-clo",
+     "at": 1.3,
+     "note": "Within 5 days: more bleeding and re-exploration.",
+     "to": {
+      "opacity": 0.25
+     }
+    },
+    {
+     "cue": "a",
+     "do": "draw",
+     "target": "#s-asp",
+     "dur": 0.8
+    },
+    {
+     "do": "show",
+     "target": "#s-asp-x"
+    },
+    {
+     "cue": "l",
+     "do": "draw",
+     "target": "#s-asp2",
+     "dur": 1.3
+    },
+    {
+     "do": "show",
+     "target": "#s-asp2-x"
+    },
+    {
+     "do": "to",
+     "target": "#p-asp .pl",
+     "dur": 0.9,
+     "to": {
+      "scale": 0.62,
+      "transformOrigin": "50% 50%"
+     }
+    },
+    {
+     "do": "to",
+     "target": "#tl-m",
+     "dur": 1.4,
+     "note": "Low-dose aspirin protects the stent and the grafts.",
+     "to": {
+      "x": 780
+     }
+    }
+   ]
+  },
+  {
+   "type": "draw",
+   "title": "Is the stent safe without clopidogrel?",
+   "say": "{s}His stent is two years old, {h}long healed. {k}Pausing clopidogrel no longer risks stent thrombosis.",
+   "svg": "<svg viewBox=\"0 20 1000 800\" xmlns=\"http://www.w3.org/2000/svg\">\n<path id=\"al-lum\" d=\"M60 168 C250 168 330 168 500 168 C670 168 750 168 940 168 L940 432 C750 432 670 432 500 432 C330 432 250 432 60 432 Z\" fill=\"#F7DAD3\"/><g id=\"al-wu\"><path d=\"M60 168 C250 168 330 168 500 168 C670 168 750 168 940 168\" fill=\"none\" stroke-linecap=\"butt\" stroke=\"#A8935F\" stroke-width=\"22\" transform=\"translate(0 -20)\"/><path d=\"M60 168 C250 168 330 168 500 168 C670 168 750 168 940 168\" fill=\"none\" stroke-linecap=\"butt\" stroke=\"#EDE1C6\" stroke-width=\"17\" transform=\"translate(0 -20)\"/><path d=\"M60 168 C250 168 330 168 500 168 C670 168 750 168 940 168\" fill=\"none\" stroke-linecap=\"butt\" stroke=\"#8C2B21\" stroke-width=\"38\"/><path d=\"M60 168 C250 168 330 168 500 168 C670 168 750 168 940 168\" fill=\"none\" stroke-linecap=\"butt\" stroke=\"#D9584A\" stroke-width=\"32\"/><path d=\"M60 168 C250 168 330 168 500 168 C670 168 750 168 940 168\" fill=\"none\" stroke-linecap=\"butt\" stroke=\"#F08A7B\" stroke-width=\"9\" opacity=\".7\" transform=\"translate(0 -6)\"/><path d=\"M60 168 C250 168 330 168 500 168 C670 168 750 168 940 168\" fill=\"none\" stroke-linecap=\"butt\" stroke=\"#8C7A46\" stroke-width=\"8\" transform=\"translate(0 17)\"/><path d=\"M60 168 C250 168 330 168 500 168 C670 168 750 168 940 168\" fill=\"none\" stroke-linecap=\"butt\" stroke=\"#F4E9D2\" stroke-width=\"5\" transform=\"translate(0 17)\"/></g><g id=\"al-wl\"><path d=\"M60 432 C250 432 330 432 500 432 C670 432 750 432 940 432\" fill=\"none\" stroke-linecap=\"butt\" stroke=\"#A8935F\" stroke-width=\"22\" transform=\"translate(0 20)\"/><path d=\"M60 432 C250 432 330 432 500 432 C670 432 750 432 940 432\" fill=\"none\" stroke-linecap=\"butt\" stroke=\"#EDE1C6\" stroke-width=\"17\" transform=\"translate(0 20)\"/><path d=\"M60 432 C250 432 330 432 500 432 C670 432 750 432 940 432\" fill=\"none\" stroke-linecap=\"butt\" stroke=\"#8C2B21\" stroke-width=\"38\"/><path d=\"M60 432 C250 432 330 432 500 432 C670 432 750 432 940 432\" fill=\"none\" stroke-linecap=\"butt\" stroke=\"#D9584A\" stroke-width=\"32\"/><path d=\"M60 432 C250 432 330 432 500 432 C670 432 750 432 940 432\" fill=\"none\" stroke-linecap=\"butt\" stroke=\"#F08A7B\" stroke-width=\"9\" opacity=\".7\" transform=\"translate(0 -6)\"/><path d=\"M60 432 C250 432 330 432 500 432 C670 432 750 432 940 432\" fill=\"none\" stroke-linecap=\"butt\" stroke=\"#8C7A46\" stroke-width=\"8\" transform=\"translate(0 -17)\"/><path d=\"M60 432 C250 432 330 432 500 432 C670 432 750 432 940 432\" fill=\"none\" stroke-linecap=\"butt\" stroke=\"#F4E9D2\" stroke-width=\"5\" transform=\"translate(0 -17)\"/></g><path id=\"al-hem\" d=\"M230 186 C340 186 380 186 500 186 C620 186 660 186 770 186 Z\" fill=\"#B03D31\" stroke=\"#6E1D16\" stroke-width=\"3\" opacity=\"0\"/><g id=\"al-flap\" opacity=\"0\"><path d=\"M230 186 C340 186 380 186 500 186 C620 186 660 186 770 186\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M230 186 C340 186 380 186 500 186 C620 186 660 186 770 186\" fill=\"none\" stroke=\"#F4E9D2\" stroke-width=\"8\" stroke-linecap=\"round\"/></g><path id=\"al-pu\" d=\"M290 186 C380 186 410 198 500 198 C590 198 620 186 710 186 Z\" fill=\"#F2D97E\" stroke=\"#9A7420\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path id=\"al-pl\" d=\"M290 414 C380 414 410 400 500 400 C590 400 620 414 710 414 Z\" fill=\"#F2D97E\" stroke=\"#9A7420\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path id=\"al-core\" d=\"M503 408 C503 408 502 407 500 407 C498 407 497 408 497 408 C497 408 498 408 500 408 C502 408 503 408 503 408 Z\" fill=\"#FBEDB5\" stroke=\"#C3952E\" stroke-width=\"2.5\" stroke-dasharray=\"3 6\"/><path id=\"al-mesh\" d=\"M304 206 L332 394 L360 206 L388 394 L416 206 L444 394 L472 206 L500 394 L528 206 L556 394 L584 206 L612 394 L640 206 L668 394 L696 206 M304 394 L332 206 L360 394 L388 206 L416 394 L444 206 L472 394 L500 206 L528 394 L556 206 L584 394 L612 206 L640 394 L668 206 L696 394\" fill=\"none\" stroke=\"#767D86\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-opacity=\".55\"/><path id=\"al-nu\" d=\"M300 204 C360 204 420 204 500 204 C580 204 640 204 700 204 Z\" fill=\"#F4C6BA\" stroke=\"#A9574A\" stroke-width=\"3\" stroke-linejoin=\"round\" opacity=\"0\"/><path id=\"al-nl\" d=\"M300 396 C360 396 420 396 500 396 C580 396 640 396 700 396 Z\" fill=\"#F4C6BA\" stroke=\"#A9574A\" stroke-width=\"3\" stroke-linejoin=\"round\" opacity=\"0\"/><g id=\"al-stent\"><rect x=\"298\" y=\"194\" width=\"12\" height=\"12\" rx=\"3\" fill=\"#CBD0D5\" stroke=\"#4E545B\" stroke-width=\"2.2\"/><rect x=\"298\" y=\"394\" width=\"12\" height=\"12\" rx=\"3\" fill=\"#CBD0D5\" stroke=\"#4E545B\" stroke-width=\"2.2\"/><rect x=\"326\" y=\"194\" width=\"12\" height=\"12\" rx=\"3\" fill=\"#CBD0D5\" stroke=\"#4E545B\" stroke-width=\"2.2\"/><rect x=\"326\" y=\"394\" width=\"12\" height=\"12\" rx=\"3\" fill=\"#CBD0D5\" stroke=\"#4E545B\" stroke-width=\"2.2\"/><rect x=\"354\" y=\"194\" width=\"12\" height=\"12\" rx=\"3\" fill=\"#CBD0D5\" stroke=\"#4E545B\" stroke-width=\"2.2\"/><rect x=\"354\" y=\"394\" width=\"12\" height=\"12\" rx=\"3\" fill=\"#CBD0D5\" stroke=\"#4E545B\" stroke-width=\"2.2\"/><rect x=\"382\" y=\"194\" width=\"12\" height=\"12\" rx=\"3\" fill=\"#CBD0D5\" stroke=\"#4E545B\" stroke-width=\"2.2\"/><rect x=\"382\" y=\"394\" width=\"12\" height=\"12\" rx=\"3\" fill=\"#CBD0D5\" stroke=\"#4E545B\" stroke-width=\"2.2\"/><rect x=\"410\" y=\"194\" width=\"12\" height=\"12\" rx=\"3\" fill=\"#CBD0D5\" stroke=\"#4E545B\" stroke-width=\"2.2\"/><rect x=\"410\" y=\"394\" width=\"12\" height=\"12\" rx=\"3\" fill=\"#CBD0D5\" stroke=\"#4E545B\" stroke-width=\"2.2\"/><rect x=\"438\" y=\"194\" width=\"12\" height=\"12\" rx=\"3\" fill=\"#CBD0D5\" stroke=\"#4E545B\" stroke-width=\"2.2\"/><rect x=\"438\" y=\"394\" width=\"12\" height=\"12\" rx=\"3\" fill=\"#CBD0D5\" stroke=\"#4E545B\" stroke-width=\"2.2\"/><rect x=\"466\" y=\"194\" width=\"12\" height=\"12\" rx=\"3\" fill=\"#CBD0D5\" stroke=\"#4E545B\" stroke-width=\"2.2\"/><rect x=\"466\" y=\"394\" width=\"12\" height=\"12\" rx=\"3\" fill=\"#CBD0D5\" stroke=\"#4E545B\" stroke-width=\"2.2\"/><rect x=\"494\" y=\"194\" width=\"12\" height=\"12\" rx=\"3\" fill=\"#CBD0D5\" stroke=\"#4E545B\" stroke-width=\"2.2\"/><rect x=\"494\" y=\"394\" width=\"12\" height=\"12\" rx=\"3\" fill=\"#CBD0D5\" stroke=\"#4E545B\" stroke-width=\"2.2\"/><rect x=\"522\" y=\"194\" width=\"12\" height=\"12\" rx=\"3\" fill=\"#CBD0D5\" stroke=\"#4E545B\" stroke-width=\"2.2\"/><rect x=\"522\" y=\"394\" width=\"12\" height=\"12\" rx=\"3\" fill=\"#CBD0D5\" stroke=\"#4E545B\" stroke-width=\"2.2\"/><rect x=\"550\" y=\"194\" width=\"12\" height=\"12\" rx=\"3\" fill=\"#CBD0D5\" stroke=\"#4E545B\" stroke-width=\"2.2\"/><rect x=\"550\" y=\"394\" width=\"12\" height=\"12\" rx=\"3\" fill=\"#CBD0D5\" stroke=\"#4E545B\" stroke-width=\"2.2\"/><rect x=\"578\" y=\"194\" width=\"12\" height=\"12\" rx=\"3\" fill=\"#CBD0D5\" stroke=\"#4E545B\" stroke-width=\"2.2\"/><rect x=\"578\" y=\"394\" width=\"12\" height=\"12\" rx=\"3\" fill=\"#CBD0D5\" stroke=\"#4E545B\" stroke-width=\"2.2\"/><rect x=\"606\" y=\"194\" width=\"12\" height=\"12\" rx=\"3\" fill=\"#CBD0D5\" stroke=\"#4E545B\" stroke-width=\"2.2\"/><rect x=\"606\" y=\"394\" width=\"12\" height=\"12\" rx=\"3\" fill=\"#CBD0D5\" stroke=\"#4E545B\" stroke-width=\"2.2\"/><rect x=\"634\" y=\"194\" width=\"12\" height=\"12\" rx=\"3\" fill=\"#CBD0D5\" stroke=\"#4E545B\" stroke-width=\"2.2\"/><rect x=\"634\" y=\"394\" width=\"12\" height=\"12\" rx=\"3\" fill=\"#CBD0D5\" stroke=\"#4E545B\" stroke-width=\"2.2\"/><rect x=\"662\" y=\"194\" width=\"12\" height=\"12\" rx=\"3\" fill=\"#CBD0D5\" stroke=\"#4E545B\" stroke-width=\"2.2\"/><rect x=\"662\" y=\"394\" width=\"12\" height=\"12\" rx=\"3\" fill=\"#CBD0D5\" stroke=\"#4E545B\" stroke-width=\"2.2\"/><rect x=\"690\" y=\"194\" width=\"12\" height=\"12\" rx=\"3\" fill=\"#CBD0D5\" stroke=\"#4E545B\" stroke-width=\"2.2\"/><rect x=\"690\" y=\"394\" width=\"12\" height=\"12\" rx=\"3\" fill=\"#CBD0D5\" stroke=\"#4E545B\" stroke-width=\"2.2\"/></g><g id=\"al-tear\" opacity=\"0\"><path d=\"M478 310 L522 308\" stroke=\"#6E1D16\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M480 312 C474 304 470 296 472 286 M520 310 C528 302 532 294 530 284\" fill=\"none\" stroke=\"#9A7420\" stroke-width=\"6\" stroke-linecap=\"round\"/></g><path id=\"al-th\" d=\"M452 408 C452 406 496 406 530 406 C574 406 610 406 664 406 C620 414 560 410 452 408 Z\" fill=\"#8C2B21\" stroke=\"#6E1D16\" stroke-width=\"3\" stroke-linejoin=\"round\" opacity=\"0\"/><path id=\"f-al\" d=\"M70 288 L930 288\" fill=\"none\" stroke=\"none\"/><path id=\"f-al-in\" d=\"M70 300 C200 300 360 296 452 290\" fill=\"none\" stroke=\"none\"/><path id=\"f-al-hem\" d=\"M150 240 C230 226 300 222 380 250 C440 270 520 300 600 270\" fill=\"none\" stroke=\"none\"/><text id=\"l-st\" x=\"500\" y=\"84\" text-anchor=\"middle\">drug-eluting stent</text><path id=\"s-need\" d=\"M110 600 L500 600\" stroke=\"#5563B8\" stroke-width=\"30\" stroke-linecap=\"round\" fill=\"none\"/><text id=\"s-need-x\" x=\"97\" y=\"571\" text-anchor=\"start\">clopidogrel needed</text><g id=\"t2\"><path d=\"M110 720 L890 720\" stroke=\"#4E545B\" stroke-width=\"8\" stroke-linecap=\"round\" fill=\"none\"/><g id=\"t2-t0\"><path d=\"M110 702 L110 738\" stroke=\"#4E545B\" stroke-width=\"6\" stroke-linecap=\"round\"/><text x=\"110\" y=\"684\" text-anchor=\"middle\">stent</text></g><g id=\"t2-t1\"><path d=\"M500 702 L500 738\" stroke=\"#4E545B\" stroke-width=\"6\" stroke-linecap=\"round\"/><text x=\"500\" y=\"684\" text-anchor=\"middle\">1 year</text></g><g id=\"t2-t2\"><path d=\"M890 702 L890 738\" stroke=\"#4E545B\" stroke-width=\"6\" stroke-linecap=\"round\"/><text x=\"890\" y=\"684\" text-anchor=\"middle\">2 years</text><text x=\"890\" y=\"782\" text-anchor=\"middle\">today</text></g></g><g id=\"t2-m\"><circle cx=\"110\" cy=\"720\" r=\"20\" fill=\"#FBF9F4\" stroke=\"#D63C20\" stroke-width=\"8\"/></g>\n</svg>\n",
+   "hidden": [],
+   "steps": [
+    {
+     "cue": "s",
+     "do": "flow",
+     "path": "#f-al",
+     "count": 6,
+     "dur": 2.0,
+     "r": 8,
+     "color": "#D9584A"
+    },
+    {
+     "cue": "s",
+     "do": "show",
+     "target": "#l-st"
+    },
+    {
+     "cue": "s",
+     "do": "draw",
+     "target": "#s-need",
+     "dur": 1.0,
+     "at": 0.3
+    },
+    {
+     "do": "show",
+     "target": "#s-need-x"
+    },
+    {
+     "cue": "h",
+     "do": "to",
+     "target": "#t2-m",
+     "dur": 1.4,
+     "to": {
+      "x": 780
+     }
+    },
+    {
+     "do": "pulse",
+     "target": "#al-stent",
+     "at": 1.2,
+     "times": 2
+    },
+    {
+     "cue": "k",
+     "do": "note",
+     "note": "Two years on: no stent thrombosis from a pause."
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{a}Stopping both invites ischaemia. {b}Three days is too short. {c}Taking both to the day of surgery means bleeding.",
+   "items": [
+    {
+     "cue": "a",
+     "option": 0,
+     "why": "No aspirin: **ischaemic** events."
+    },
+    {
+     "cue": "b",
+     "option": 1,
+     "why": "Three days is **too short.**"
+    },
+    {
+     "cue": "c",
+     "option": 3,
+     "why": "Clopidogrel on board: **bleeding.**"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Clopidogrel: stop five days before. {b}Aspirin: continue, eighty-one milligrams. {answer}Stop clopidogrel five days ahead and keep low-dose aspirin.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Clopidogrel: stop **5 days** before"
+    },
+    {
+     "cue": "b",
+     "text": "Aspirin: continue at **81 mg**"
+    }
+   ],
+   "answer": "Stop clopidogrel **5 days** before, aspirin **81 mg**"
+  }
+ ],
+ "look": "plate"
+}

@@ -571,6 +571,19 @@ BACK = {}; BW = {}
 
 
 
+
+def sew(name, cue=None, ident=None, dur=1.2, until=None, at=None, blood=True, r=7):
+    """The film's steps that sew one graft of graft() in: its mouth on the aorta appears, the conduit is drawn from its source, the
+    distal anastomosis appears, and blood runs down it until the cue `until` (or the scene's end). What they show starts hidden."""
+    from sb import drw, show, flow
+    i = ident or "g-" + name; k = {} if at is None else {"at": at}
+    st = [drw(f"#{i} path", cue, dur=dur, **k)]
+    if name.startswith(("ao-", "y-")): st.append(show(f"#{i}-p", pop=True))
+    if name.endswith("-seq"): st.append(show(f"#{i}-a1", at=dur * .6, pop=True))
+    st.append(show(f"#{i}-a", at=dur * .9, pop=True))
+    if blood: st.append(flow(f"#f-{i}", at=dur, color="#D9584A", r=r, **({"until": until} if until else {})))
+    return st
+
 SHEET = [
     ("heart_front()", lambda: heart_front(), "0 0 1000 950"),
     ("heart_front(dom='left')", lambda: heart_front("left"), "0 0 1000 950"),
