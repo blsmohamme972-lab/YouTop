@@ -1,0 +1,266 @@
+{
+ "id": "sesat-q0090",
+ "std": 3,
+ "topic": "Transcatheter or surgical aortic valve",
+ "source": "SESAT 13 · Q90",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. A woman of eighty, at intermediate risk, has severe symptomatic aortic stenosis. Compared with surgical valve replacement, the transcatheter valve has a higher rate of what?",
+   "text": "Age 80, intermediate risk, severe symptomatic aortic stenosis. **Transcatheter** compared with **surgical** valve replacement.",
+   "ask": "TAVR has a higher rate of?"
+  },
+  {
+   "type": "answer",
+   "say": "The answer is {reveal}D. {state}Significant leak around the valve.",
+   "options": [
+    "Acute kidney injury",
+    "Major life-threatening bleeding",
+    "Postoperative atrial fibrillation",
+    "Significant perivalvular leak"
+   ],
+   "correct": 3,
+   "statement": "**Significant paravalvular leak.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Pressed in, not sewn in",
+   "say": "{c}Surgery cuts out the calcified valve and sews a new one to a clean annulus. {x}A transcatheter valve is only pressed outwards, against the old leaflets and their calcium. {g}Where a nodule holds the frame off the wall, a gap remains, {l}and blood leaks back around the valve.",
+   "svg": "<svg viewBox=\"60 80 780 860\" xmlns=\"http://www.w3.org/2000/svg\">\n<g id=\"rk-s\"><path class=\"muscle\" d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\"/><path d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" fill=\"url(#hatch)\" stroke=\"none\" opacity=\".55\"/><defs><linearGradient id=\"s3k2\" x1=\".05\" y1=\"0\" x2=\".8\" y2=\".9\"><stop offset=\"0\" stop-color=\"#fff\" stop-opacity=\".34\"/><stop offset=\".5\" stop-color=\"#fff\" stop-opacity=\"0\"/></linearGradient></defs><path d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" fill=\"url(#s3k2)\" stroke=\"none\"/><mask id=\"s3k1\"><path d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" fill=\"#fff\"/><path d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" fill=\"#000\" transform=\"translate(-9 -11)\"/></mask><path class=\"shade\" d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" mask=\"url(#s3k1)\"/></g><path id=\"rk-o\" d=\"M376 634 L524 634 L548 890 L378 890 Z\" fill=\"#F7DAD3\"/><g id=\"rk-m\"><path d=\"M528 640 C534 720 542 800 550 880\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"16\" stroke-linecap=\"round\"/><path d=\"M528 640 C534 720 542 800 550 880\" fill=\"none\" stroke=\"#F1E6CB\" stroke-width=\"10\" stroke-linecap=\"round\"/></g><g id=\"rk-lc\"><path d=\"M572 510 C628 500 668 530 698 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"20\"/><path class=\"body\" d=\"M572 510 C628 500 668 530 698 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"16\"/><path d=\"M572 510 C628 500 668 530 698 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"4.8\" transform=\"translate(-2.2 -2.6)\"/></g><g id=\"rk-rc\"><path d=\"M328 510 C272 500 232 530 202 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"20\"/><path class=\"body\" d=\"M328 510 C272 500 232 530 202 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"16\"/><path d=\"M328 510 C272 500 232 530 202 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"4.8\" transform=\"translate(-2.2 -2.6)\"/></g><g id=\"rk\"><path d=\"M372 640 C342 610 322 570 322 520 C322 470 360 440 366 410 L366 120 L534 120 L534 410 C540 440 578 470 578 520 C578 570 558 610 528 640 Z\" fill=\"#F7DAD3\" stroke=\"#8C2B21\" stroke-width=\"26\" stroke-linejoin=\"round\"/><path d=\"M372 640 C342 610 322 570 322 520 C322 470 360 440 366 410 L366 120 L534 120 L534 410 C540 440 578 470 578 520 C578 570 558 610 528 640 Z\" fill=\"#F7DAD3\" stroke=\"#D9584A\" stroke-width=\"19\" stroke-linejoin=\"round\"/><path d=\"M372 640 C342 610 322 570 322 520 C322 470 360 440 366 410 L366 120 L534 120 L534 410 C540 440 578 470 578 520 C578 570 558 610 528 640 Z\" fill=\"#F7DAD3\" stroke=\"#F08A7B\" stroke-width=\"5.3\" stroke-linejoin=\"round\" transform=\"translate(-3.0 -1.9)\"/></g><rect class=\"cap\" x=\"240\" y=\"96\" width=\"420\" height=\"26\" fill=\"#F3F0EA\"/><path id=\"rk-gap\" d=\"M386 641 L514 641\" stroke=\"#F7DAD3\" stroke-width=\"30\"/><path id=\"rk-jet\" d=\"M444.9 595.7 C442.5 598.9 442.1 608.5 440.5 615.0 C438.9 621.5 437.2 628.2 435.5 634.9 C433.9 641.7 432.2 648.6 430.6 655.6 C429.1 662.6 427.5 669.7 426.2 676.9 C424.9 684.1 423.6 691.5 422.7 698.9 C421.7 706.4 420.9 713.9 420.5 721.6 C420.0 729.2 419.8 737.0 420.1 744.8 C420.3 752.6 420.9 760.5 422.0 768.5 C423.0 776.4 424.5 784.5 426.5 792.6 C428.5 800.6 430.9 808.8 433.9 816.9 C436.9 825.1 440.1 833.3 444.4 841.5 C448.8 849.7 455.6 866.4 460.0 866.0 C464.4 865.6 467.8 847.8 470.5 839.1 C473.3 830.3 475.0 821.8 476.7 813.4 C478.3 805.0 479.4 796.8 480.3 788.7 C481.1 780.6 481.5 772.7 481.6 764.8 C481.7 757.0 481.4 749.4 480.9 741.8 C480.4 734.2 479.5 726.8 478.5 719.4 C477.5 712.1 476.3 704.8 475.0 697.7 C473.7 690.5 472.2 683.4 470.7 676.4 C469.2 669.4 467.6 662.5 466.1 655.7 C464.6 648.9 463.1 642.1 461.7 635.4 C460.3 628.7 458.9 622.1 457.8 615.6 C456.7 609.1 457.2 599.6 455.1 596.3 C452.9 593.0 447.3 592.6 444.9 595.7 Z\" fill=\"#D9584A\" opacity=\"0\"/><g id=\"rk-L\"><path d=\"M372 640 C380 564 420 540 446 580\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"15\" stroke-linecap=\"round\"/><path d=\"M372 640 C380 564 420 540 446 580\" fill=\"none\" stroke=\"#F1E6CB\" stroke-width=\"9\" stroke-linecap=\"round\"/></g><g id=\"rk-R\"><path d=\"M528 640 C520 564 480 540 454 580\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"15\" stroke-linecap=\"round\"/><path d=\"M528 640 C520 564 480 540 454 580\" fill=\"none\" stroke=\"#F1E6CB\" stroke-width=\"9\" stroke-linecap=\"round\"/></g><g id=\"frame\" opacity=\"0\"><rect x=\"384\" y=\"470\" width=\"116\" height=\"220\" fill=\"#FBF9F4\" fill-opacity=\".3\"/><path d=\"M388 470 L496 498 L388 525 L496 552 L388 580 L496 608 L388 635 L496 662 L388 690\" fill=\"none\" stroke=\"#5F6670\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M496 470 L388 498 L496 525 L388 552 L496 580 L388 608 L496 635 L388 662 L496 690\" fill=\"none\" stroke=\"#5F6670\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M384 470 L384 690 M500 470 L500 690\" stroke=\"#5F6670\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\"/><g id=\"tvL\"><path d=\"M388 552 C406 560 430 584 442 610\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M388 552 C406 560 430 584 442 610\" fill=\"none\" stroke=\"#F1E6CB\" stroke-width=\"7\" stroke-linecap=\"round\"/></g><g id=\"tvR\"><path d=\"M496 552 C478 560 454 584 442 610\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M496 552 C478 560 454 584 442 610\" fill=\"none\" stroke=\"#F1E6CB\" stroke-width=\"7\" stroke-linecap=\"round\"/></g></g><circle id=\"nodL\" cx=\"402\" cy=\"566\" r=\"13\" fill=\"#F1E3A6\" stroke=\"#A8935F\" stroke-width=\"3\"/><circle id=\"nodR\" cx=\"498\" cy=\"566\" r=\"13\" fill=\"#F1E3A6\" stroke=\"#A8935F\" stroke-width=\"3\"/><path id=\"f-pvl\" d=\"M556 486 C534 512 510 540 507 590 C505 640 506 700 486 820\" fill=\"none\" stroke=\"none\"/><g id=\"l-gap\"><path class=\"lead\" d=\"M630 688 L513 630\"/><circle class=\"dot\" cx=\"513\" cy=\"630\" r=\"6\"/><text x=\"640\" y=\"700\" text-anchor=\"start\">gap</text></g>\n</svg>\n",
+   "hidden": [],
+   "steps": [
+    {
+     "do": "to",
+     "target": "#frame",
+     "dur": 0.01,
+     "to": {
+      "scaleX": 0.22,
+      "svgOrigin": "442 580"
+     }
+    },
+    {
+     "cue": "c",
+     "do": "pulse",
+     "target": "#nodL, #nodR",
+     "times": 2,
+     "note": "Surgery: valve cut out, a new one sewn in."
+    },
+    {
+     "cue": "x",
+     "do": "to",
+     "target": "#frame",
+     "dur": 0.3,
+     "to": {
+      "opacity": 1
+     }
+    },
+    {
+     "cue": "x",
+     "do": "to",
+     "target": "#frame",
+     "dur": 1.4,
+     "at": 0.2,
+     "to": {
+      "scaleX": 1,
+      "svgOrigin": "442 580"
+     }
+    },
+    {
+     "cue": "x",
+     "do": "to",
+     "target": "#rk-L path",
+     "dur": 1.4,
+     "at": 0.2,
+     "to": {
+      "attr": {
+       "d": "M372 640 C374 600 376 560 380 500"
+      }
+     }
+    },
+    {
+     "cue": "x",
+     "do": "to",
+     "target": "#rk-R path",
+     "dur": 1.4,
+     "at": 0.2,
+     "to": {
+      "attr": {
+       "d": "M528 640 C538 600 540 560 532 500"
+      }
+     }
+    },
+    {
+     "cue": "x",
+     "do": "to",
+     "target": "#nodL",
+     "dur": 1.4,
+     "at": 0.2,
+     "to": {
+      "x": -24,
+      "y": 14
+     }
+    },
+    {
+     "cue": "x",
+     "do": "to",
+     "target": "#nodR",
+     "dur": 1.4,
+     "at": 0.2,
+     "note": "TAVR: pressed against leaflets and calcium.",
+     "to": {
+      "x": 29,
+      "y": 12
+     }
+    },
+    {
+     "cue": "g",
+     "do": "to",
+     "target": "#tvL path",
+     "dur": 0.45,
+     "loop": true,
+     "to": {
+      "attr": {
+       "d": "M388 552 C394 528 398 500 400 474"
+      }
+     }
+    },
+    {
+     "cue": "g",
+     "do": "to",
+     "target": "#tvR path",
+     "dur": 0.45,
+     "loop": true,
+     "to": {
+      "attr": {
+       "d": "M496 552 C490 528 486 500 484 474"
+      }
+     }
+    },
+    {
+     "cue": "g",
+     "do": "show",
+     "target": "#l-gap",
+     "note": "A nodule holds the frame off: a gap."
+    },
+    {
+     "cue": "l",
+     "do": "flow",
+     "path": "#f-pvl",
+     "color": "#A32E22",
+     "r": 5,
+     "count": 4,
+     "dur": 1.4,
+     "note": "Blood leaks back around the valve."
+    }
+   ]
+  },
+  {
+   "type": "draw",
+   "title": "A leak that matters",
+   "say": "{m}This matters: even a moderate leak is linked to more late deaths. {s}Newer valves carry an outer skirt that swells into the gaps: {r}the leak is smaller, but not gone.",
+   "svg": "<svg viewBox=\"60 80 780 860\" xmlns=\"http://www.w3.org/2000/svg\">\n<g id=\"rk-s\"><path class=\"muscle\" d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\"/><path d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" fill=\"url(#hatch)\" stroke=\"none\" opacity=\".55\"/><defs><linearGradient id=\"s4k4\" x1=\".05\" y1=\"0\" x2=\".8\" y2=\".9\"><stop offset=\"0\" stop-color=\"#fff\" stop-opacity=\".34\"/><stop offset=\".5\" stop-color=\"#fff\" stop-opacity=\"0\"/></linearGradient></defs><path d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" fill=\"url(#s4k4)\" stroke=\"none\"/><mask id=\"s4k3\"><path d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" fill=\"#fff\"/><path d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" fill=\"#000\" transform=\"translate(-9 -11)\"/></mask><path class=\"shade\" d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" mask=\"url(#s4k3)\"/></g><path id=\"rk-o\" d=\"M376 634 L524 634 L548 890 L378 890 Z\" fill=\"#F7DAD3\"/><g id=\"rk-m\"><path d=\"M528 640 C534 720 542 800 550 880\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"16\" stroke-linecap=\"round\"/><path d=\"M528 640 C534 720 542 800 550 880\" fill=\"none\" stroke=\"#F1E6CB\" stroke-width=\"10\" stroke-linecap=\"round\"/></g><g id=\"rk-lc\"><path d=\"M572 510 C628 500 668 530 698 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"20\"/><path class=\"body\" d=\"M572 510 C628 500 668 530 698 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"16\"/><path d=\"M572 510 C628 500 668 530 698 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"4.8\" transform=\"translate(-2.2 -2.6)\"/></g><g id=\"rk-rc\"><path d=\"M328 510 C272 500 232 530 202 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"20\"/><path class=\"body\" d=\"M328 510 C272 500 232 530 202 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"16\"/><path d=\"M328 510 C272 500 232 530 202 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"4.8\" transform=\"translate(-2.2 -2.6)\"/></g><g id=\"rk\"><path d=\"M372 640 C342 610 322 570 322 520 C322 470 360 440 366 410 L366 120 L534 120 L534 410 C540 440 578 470 578 520 C578 570 558 610 528 640 Z\" fill=\"#F7DAD3\" stroke=\"#8C2B21\" stroke-width=\"26\" stroke-linejoin=\"round\"/><path d=\"M372 640 C342 610 322 570 322 520 C322 470 360 440 366 410 L366 120 L534 120 L534 410 C540 440 578 470 578 520 C578 570 558 610 528 640 Z\" fill=\"#F7DAD3\" stroke=\"#D9584A\" stroke-width=\"19\" stroke-linejoin=\"round\"/><path d=\"M372 640 C342 610 322 570 322 520 C322 470 360 440 366 410 L366 120 L534 120 L534 410 C540 440 578 470 578 520 C578 570 558 610 528 640 Z\" fill=\"#F7DAD3\" stroke=\"#F08A7B\" stroke-width=\"5.3\" stroke-linejoin=\"round\" transform=\"translate(-3.0 -1.9)\"/></g><rect class=\"cap\" x=\"240\" y=\"96\" width=\"420\" height=\"26\" fill=\"#F3F0EA\"/><path id=\"rk-gap\" d=\"M386 641 L514 641\" stroke=\"#F7DAD3\" stroke-width=\"30\"/><path id=\"rk-jet\" d=\"M444.9 595.7 C442.5 598.9 442.1 608.5 440.5 615.0 C438.9 621.5 437.2 628.2 435.5 634.9 C433.9 641.7 432.2 648.6 430.6 655.6 C429.1 662.6 427.5 669.7 426.2 676.9 C424.9 684.1 423.6 691.5 422.7 698.9 C421.7 706.4 420.9 713.9 420.5 721.6 C420.0 729.2 419.8 737.0 420.1 744.8 C420.3 752.6 420.9 760.5 422.0 768.5 C423.0 776.4 424.5 784.5 426.5 792.6 C428.5 800.6 430.9 808.8 433.9 816.9 C436.9 825.1 440.1 833.3 444.4 841.5 C448.8 849.7 455.6 866.4 460.0 866.0 C464.4 865.6 467.8 847.8 470.5 839.1 C473.3 830.3 475.0 821.8 476.7 813.4 C478.3 805.0 479.4 796.8 480.3 788.7 C481.1 780.6 481.5 772.7 481.6 764.8 C481.7 757.0 481.4 749.4 480.9 741.8 C480.4 734.2 479.5 726.8 478.5 719.4 C477.5 712.1 476.3 704.8 475.0 697.7 C473.7 690.5 472.2 683.4 470.7 676.4 C469.2 669.4 467.6 662.5 466.1 655.7 C464.6 648.9 463.1 642.1 461.7 635.4 C460.3 628.7 458.9 622.1 457.8 615.6 C456.7 609.1 457.2 599.6 455.1 596.3 C452.9 593.0 447.3 592.6 444.9 595.7 Z\" fill=\"#D9584A\" opacity=\"0\"/><g id=\"rk-L\"><path d=\"M372 640 C374 600 376 560 380 500\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"15\" stroke-linecap=\"round\"/><path d=\"M372 640 C374 600 376 560 380 500\" fill=\"none\" stroke=\"#F1E6CB\" stroke-width=\"9\" stroke-linecap=\"round\"/></g><g id=\"rk-R\"><path d=\"M528 640 C538 600 540 560 532 500\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"15\" stroke-linecap=\"round\"/><path d=\"M528 640 C538 600 540 560 532 500\" fill=\"none\" stroke=\"#F1E6CB\" stroke-width=\"9\" stroke-linecap=\"round\"/></g><g id=\"frame\"><rect x=\"384\" y=\"470\" width=\"116\" height=\"220\" fill=\"#FBF9F4\" fill-opacity=\".3\"/><path d=\"M388 470 L496 498 L388 525 L496 552 L388 580 L496 608 L388 635 L496 662 L388 690\" fill=\"none\" stroke=\"#5F6670\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M496 470 L388 498 L496 525 L388 552 L496 580 L388 608 L496 635 L388 662 L496 690\" fill=\"none\" stroke=\"#5F6670\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M384 470 L384 690 M500 470 L500 690\" stroke=\"#5F6670\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\"/><g id=\"tvL\"><path d=\"M388 552 C406 560 430 584 442 610\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M388 552 C406 560 430 584 442 610\" fill=\"none\" stroke=\"#F1E6CB\" stroke-width=\"7\" stroke-linecap=\"round\"/></g><g id=\"tvR\"><path d=\"M496 552 C478 560 454 584 442 610\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M496 552 C478 560 454 584 442 610\" fill=\"none\" stroke=\"#F1E6CB\" stroke-width=\"7\" stroke-linecap=\"round\"/></g></g><circle id=\"nodL\" cx=\"378\" cy=\"580\" r=\"13\" fill=\"#F1E3A6\" stroke=\"#A8935F\" stroke-width=\"3\"/><circle id=\"nodR\" cx=\"527\" cy=\"578\" r=\"13\" fill=\"#F1E3A6\" stroke=\"#A8935F\" stroke-width=\"3\"/><path id=\"f-pvl\" d=\"M556 486 C534 512 510 540 507 590 C505 640 506 700 486 820\" fill=\"none\" stroke=\"none\"/><g id=\"l-gap\"><path class=\"lead\" d=\"M630 688 L513 630\"/><circle class=\"dot\" cx=\"513\" cy=\"630\" r=\"6\"/><text x=\"640\" y=\"700\" text-anchor=\"start\">gap</text></g><rect id=\"skirtR\" x=\"500\" y=\"592\" width=\"5\" height=\"62\" rx=\"2.5\" fill=\"#EADFC6\" stroke=\"#8C7A46\" stroke-width=\"2.5\"/>\n</svg>\n",
+   "hidden": [],
+   "steps": [
+    {
+     "do": "to",
+     "target": "#tvL path",
+     "dur": 0.45,
+     "loop": true,
+     "to": {
+      "attr": {
+       "d": "M388 552 C394 528 398 500 400 474"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#tvR path",
+     "dur": 0.45,
+     "loop": true,
+     "to": {
+      "attr": {
+       "d": "M496 552 C490 528 486 500 484 474"
+      }
+     }
+    },
+    {
+     "do": "flow",
+     "path": "#f-pvl",
+     "color": "#A32E22",
+     "r": 5,
+     "count": 4,
+     "dur": 1.4,
+     "until": "s"
+    },
+    {
+     "cue": "m",
+     "do": "note",
+     "note": "Even a moderate leak: more late deaths."
+    },
+    {
+     "cue": "s",
+     "do": "to",
+     "target": "#skirtR",
+     "dur": 1.2,
+     "note": "Newer valves: an outer skirt fills the gap.",
+     "to": {
+      "attr": {
+       "width": 22
+      }
+     }
+    },
+    {
+     "cue": "r",
+     "do": "flow",
+     "path": "#f-pvl",
+     "color": "#A32E22",
+     "r": 3,
+     "count": 1,
+     "dur": 1.9,
+     "note": "A smaller leak, but not gone."
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{a}Kidney injury, {b}major bleeding {c}and new atrial fibrillation are all commoner after surgery, not after the transcatheter valve.",
+   "items": [
+    {
+     "cue": "a",
+     "option": 0,
+     "why": "Commoner after **surgery.**"
+    },
+    {
+     "cue": "b",
+     "option": 1,
+     "why": "Far commoner after **open surgery.**"
+    },
+    {
+     "cue": "c",
+     "option": 2,
+     "why": "Also commoner after **surgery.**"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}A transcatheter valve is pressed in, not sewn in. {b}Its price is leak around the valve. {answer}Significant paravalvular leak.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "TAVR is **pressed in,** not sewn in"
+    },
+    {
+     "cue": "b",
+     "text": "Its price: **leak around the valve**"
+    }
+   ],
+   "answer": "**Significant paravalvular leak**"
+  }
+ ],
+ "look": "plate"
+}
