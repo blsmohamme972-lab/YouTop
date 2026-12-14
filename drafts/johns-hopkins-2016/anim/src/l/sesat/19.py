@@ -1,30 +1,44 @@
 from sb import *
 from atlas import *
-from parts import lv_long, LVN, badge
+from cabgk import *
+from propk import *
+from lax import *
 
-FLAIL = "M600 300 C570 200 520 170 486 186"
-svg = SVG("100 40 1300 880", DEFS + lv_long(LVN) + f"""
-  <path id="jet" d="M470 320 C420 260 370 200 320 150" fill="none" stroke="#7F92D6" stroke-width="20" stroke-linecap="round" opacity=".8"/>
-  <g id="bio"><path d="M300 300 L330 400 L570 400 L600 300 Z" fill="#F3DDC8" stroke="#B08A64" stroke-width="6"/><path d="M330 400 L350 440 M450 400 L450 446 M570 400 L550 440" stroke="#8C6A48" stroke-width="8" stroke-linecap="round"/><path d="M296 300 L604 300" stroke="#8F8A80" stroke-width="16" stroke-linecap="round"/></g>
-  {badge("cabg", 900, 640, "CABG: LAD and right coronary", "#2F7D5B", 440)}
-  {lab("l-r", 900, 260, ["a papillary muscle torn", "in infarcted muscle:", "the leaflet flails"], (520, 420), "bad")}
-  {lab("l-v", 900, 480, ["chordal-sparing", "replacement"], (580, 380), "good")}
-""")
+DUSK = "#8E8494"; RD = "#D9584A"
+tear = SVG(VB, lax(sysmv="rupture") + lx_feeders(("fd2",)) + lx_names() + lab("l-pm", 800, 870, ["papillary", "muscle"], LXP["pm2"]))
+fix = SVG(VB, lax(torn=True, sysmv="rupture") + lx_mvr() + lx_names())
+cabg = SVG("0 0 1000 950", heart_front() + stenosis("lad", .25, "tight") + stenosis("rca", .3, "occluded") + beyond("rca", .3) + graft("lima") + graft("ao-rca"))
 
-save(19, "A torn papillary muscle", "19", [
- Q("The question. A sixty-year-old diabetic has acute pulmonary oedema from severe mitral regurgitation due to a ruptured papillary muscle. The right coronary is occluded and the LAD severely narrowed. What is best?", "**Papillary muscle rupture** + 2-vessel CAD?"),
- A("The answer is {reveal}A. {state}Chordal-sparing mitral valve replacement and bypass grafting.", ["Chordal-sparing MVR and CABG", "Neochords and undersized ring", "Stent the right coronary", "Percutaneous repair and IABP"], 0, "**A**."),
+save(19, "Papillary muscle rupture", "19", [
+ Q("The question. A diabetic woman is in pulmonary oedema, with severe mitral regurgitation from a ruptured papillary muscle. Her right coronary artery is occluded and the left anterior descending narrowed. The best next management?",
+   "Acute **pulmonary oedema**. Echo: severe mitral regurgitation from a **ruptured papillary muscle**. Occluded right coronary artery, severe LAD stenosis.", ask="The best next management?"),
+ A("The answer is {reveal}A. {state}Chordal-sparing mitral valve replacement, with bypass grafting.",
+   ["Chordal-sparing mitral valve replacement and coronary artery bypass grafting", "Mitral valve repair with construction of neochords and undersized mitral annuloplasty",
+    "Percutaneous coronary intervention with a drug-eluting stent to right coronary artery", "Percutaneous mitral valve repair and placement of intra-aortic balloon pump"], 0,
+   "**Chordal-sparing mitral valve replacement** and CABG."),
  DIV,
- D("Replace, spare, and graft",
-   "{r}The papillary muscle has torn, in infarcted muscle. Its chords no longer hold the leaflet, which flails into the atrium. {v}Repair in dead tissue is unreliable, so the valve is replaced, keeping the remaining chordae to preserve the ventricle. {c}And grafts to the LAD and the right coronary, at the same operation, improve survival.",
-   svg,
-   [to("#pp", "r", y=-120, x=-30, dur=1.2), to("#post", attr={"d": FLAIL}, dur=1.2), to("#cp", attr={"d": "M486 186 L520 470"}, dur=1.2), show("#jet", at=1.0, dur=0.6, note="Flail leaflet: acute MR."), show("#l-r", at=0.6),
-    hide("#jet", "v", dur=0.4), hide("#post", at=0.2, dur=0.3), hide("#ant", at=0.2, dur=0.3), show("#bio", at=0.5, dur=0.8, note="Chordal-sparing replacement."), show("#l-v", at=0.6),
-    show("#cabg", "c", pop=True, note="With CABG.")],
-   hidden=["#jet", "#bio", "#cabg", "#l-r", "#l-v"]),
- WN("{b}Neochords and a ring in infarcted tissue are unreliable. {c}A stent alone, {d}or a percutaneous repair with a balloon pump, does not fix the torn support of the valve.",
-    [W("b", "Neochords and ring", "**Unreliable** in dead muscle."), W("c", "Stent the RCA", "Valve **untreated**."), W("d", "Percutaneous repair, IABP", "Torn support **not fixed**.")]),
- R("Take home. {a}Papillary rupture: chordal-sparing replacement with grafts. {answer}A.",
-   [("a", "Papillary rupture: **MVR + CABG**")],
-   "A"),
+ D("A muscle torn through",
+   "{n}A papillary muscle lives on small arteries. {i}The occluded right coronary artery starved this one: {r}it died and tore. {f}Its leaflet flails into the atrium, {j}and blood pours back.",
+   tear,
+   [*lax_beat(until="r"), flow("#f-lx-fd2", until="i", color=RD, r=6, count=3, dur=1.0),
+    show("#lx-occ", "i"), to("#lx-pm2, #lx-pmh", "i", fill=DUSK, dur=1.0, note="No flow: the muscle dies."),
+    *lax_to("r", torn=True, dur=.5, note="It tears through."), show("#lx-pmh", "r"),
+    *lax_beat("rupture", cue="f", torn=True, jet="mra", note="The leaflet flails into the atrium."),
+    flow("#f-lx-mra", "j", color="#C7392B", r=8, count=4, dur=.9), note("Torrential regurgitation: pulmonary oedema.", "j")]),
+ D("Replace it, keep the chords",
+   "Dead muscle holds no stitch. {v}So the valve is replaced, {c}and the remaining chords are kept to preserve the ventricle's shape.",
+   fix,
+   [to("#lx-pm2, #lx-pmh", fill=DUSK, dur=.01), *lax_beat("rupture", torn=True, jet="mra", until="v", note="Dead muscle holds no stitch: a repair fails."),
+    hide("#lx-pl, #lx-pmh, #lx-c3, #lx-c4", "v", dur=.4), *lax_to("v", mv="spared", torn=True, dur=.6, only=("al path", "c1", "c2")), show("#lx-mvr", "v", note="A new valve."),
+    *lax_beat("spared", cue="c", torn=True), *lx_mvr_beat("c"), flow("#f-lx-out", "c", color=RD, r=8, count=4, dur=1.2),
+    pulse("#lx-c1, #lx-c2", "c", times=2, note="Chords kept: the ventricle keeps its shape.")]),
+ D("And graft both arteries",
+   "{l}The left anterior descending {r}and the right coronary artery are grafted as well.",
+   cabg,
+   [to("#laa", opacity=.25, dur=.01), *sew("lima", "l", note="Mammary artery to the LAD."), *sew("ao-rca", "r", note="Vein to the right coronary artery."), hide("#by-rca", "r", at=1.2)]),
+ WN("{b}New chords and a ring need healthy muscle. {c}A stent leaves the valve torn. {d}A clip with a balloon pump does not restore its support.",
+    [W("b", 1, "Needs **healthy muscle** to hold."), W("c", 2, "The valve stays **torn**."), W("d", 3, "Does not **restore the support**.")]),
+ R("Take home. {a}Papillary muscle rupture: replace the valve, sparing the chords. {b}Graft the coronaries too. {answer}Chordal-sparing replacement with bypass grafting.",
+   [("a", "Papillary muscle rupture: **replace**, spare the chords"), ("b", "**Graft** the coronaries at the same operation")],
+   "**Chordal-sparing MVR and CABG**"),
 ])
