@@ -30,13 +30,14 @@ MVS = {  # anterior and posterior leaflet: two control points, the knee (where t
     "sam": ([(528, 452), (556, 492), (512, 526), (430, 548)], [(736, 462), (690, 488), (640, 506), (596, 528)]),
     "restricted": ([(516, 490), (566, 548), (600, 566), (608, 592)], [(752, 494), (722, 540), (676, 562), (660, 590)]),
     "dilated": ([(548, 436), (600, 452), (628, 462), (646, 470)], [(740, 458), (716, 464), (700, 468), (688, 472)]),
-    "spared": ([(486, 426), (490, 440), (494, 452), (498, 464)], [(760, 470), (756, 494), (750, 516), (744, 536)])}
+    "spared": ([(486, 426), (490, 440), (494, 452), (498, 464)], [(760, 470), (756, 494), (750, 516), (744, 536)]),
+    "barlow": ([(536, 394), (598, 380), (638, 410), (650, 452)], [(748, 404), (712, 388), (682, 414), (664, 454)])}
 AVS = {"closed": ("C382 392 404 384 424 392", "C468 394 446 386 426 392"), "open": ("C374 380 378 350 384 328", "C474 382 468 352 462 330"),
        "stenosis": ("C384 380 400 362 412 350", "C466 382 450 362 438 352"), "leak": ("C380 396 396 392 408 398", "C470 398 454 394 442 400")}
 AVS.update({"caught": (AVS["closed"][0], "C474 400 468 392 462 388"), "caught-open": (AVS["open"][0], "C474 400 468 392 462 388")})      # a cusp held by a stitch
 LAS = {"normal": "C478 300 508 150 640 142 C780 134 834 270", "big": "C464 270 496 84 654 78 C842 72 900 256"}
 JETS = {"mr": ((0, 400), (654, 226), 44), "mrp": ((14, 424), (812, 300), 36), "mra": ((-16, 404), (522, 246), 38), "ar": ((432, 560), (496, 740), 32), "as": ((414, 230), (394, 104), 19)}     # each jet: the point it bends at (x from its origin), its end, its half width
-JB = {"closed": (664, 498), "tethered": (663, 580), "prolapse": (656, 452), "flail": (668, 478), "rupture": (668, 478), "flail-a": (652, 482), "sam": (592, 512), "restricted": (634, 582), "dilated": (667, 466), "open": (664, 498), "spared": (664, 498)}     # where a mitral jet starts
+JB = {"closed": (664, 498), "tethered": (663, 580), "prolapse": (656, 452), "flail": (668, 478), "rupture": (668, 478), "flail-a": (652, 482), "sam": (592, 512), "restricted": (634, 582), "dilated": (667, 466), "open": (664, 498), "spared": (664, 498), "barlow": (657, 450)}     # where a mitral jet starts
 LXP = dict(la=(650, 270), lv=(585, 700), ao=(400, 180), sept=(336, 640), wall=(748, 700), rv=(256, 600), apex=(505, 872), lvot=(428, 492), mv=(640, 470), av=(425, 392), pv=(884, 196))
 
 def _f(p): return f"{p[0]:.0f} {p[1]:.0f}"
@@ -84,9 +85,9 @@ def lax_d(mv="open", av="closed", lv="normal", la="normal", sys=False, ident="lx
     al = f"M{_f(A_H)} C{_f(a[0])} {_f(a[1])} {_f(a[2])} L{_f(a[3])}"; pl = f"M{_f(ph)} C{_f(p[0])} {_f(p[1])} {_f(p[2])} L{_f(p[3])}"
     h1, h3 = pm1, pm2; head = circle_d(pm2[0], pm2[1] + 6, 20); T = lambda q: f"M{_f(q)} L{_f((q[0] + 10, q[1] + 42))}"; U = lambda q: f"M{_f((q[0] - 4, q[1] - 46))} L{_f(q)}"
     c1, c2, c3, c4 = f"M{_f(a[3])} L{_f(h1)}", f"M{_f(a[2])} L{_f(h1)}", f"M{_f(p[3])} L{_f(h3)}", f"M{_f(p[2])} L{_f(h3)}"
-    if mv == "flail": c3, c4 = T(p[3]), U(h3)              # torn chords: one hangs from the leaflet's edge, a stub stays on the muscle
+    if mv == "flail" or torn == "chord": c3, c4 = T(p[3]), U(h3)              # torn chords: one hangs from the leaflet's edge, a stub stays on the muscle
     if mv == "flail-a": c1, c2 = T(a[3]), U(h1)
-    if torn or mv == "rupture":       # a papillary muscle torn through: its head hangs on the leaflet by its chords, a stump stays on the wall
+    if torn is True or mv == "rupture":       # a papillary muscle torn through: its head hangs on the leaflet by its chords, a stump stays on the wall
         m = _mid(b3, b4); pm2 = (m[0] - 34, m[1] - 34); h3 = (p[3][0] + 26, p[3][1] + 62) if p[3][1] < p[0][1] else (p[3][0] - 16, p[3][1] + 60)
         head = circle_d(h3[0], h3[1] + 4, 22); c3, c4 = f"M{_f(p[3])} L{_f(h3)}", f"M{_f(p[2])} L{_f(h3)}"
     P1 = f"M{_f(b1)} C{_f((b1[0] + 20, b1[1] - 50))} {_f((pm1[0] - 26, pm1[1] + 30))} {_f(pm1)} C{_f((pm1[0] + 22, pm1[1] + 26))} {_f((b2[0] + 16, b2[1] - 50))} {_f(b2)} Z"
@@ -105,6 +106,7 @@ def lax(mv="open", av="closed", lv="normal", la="normal", sys=False, thick=False
     "flail-a" (the anterior leaflet flail, its chords torn); "sam" (the anterior
     leaflet drawn against the septum in systole); "restricted" (rheumatic: thick doming leaflets, a small opening; use thick=True);
     "dilated" (a wide annulus: flat leaflets that do not meet).
+    "barlow" (both leaflets billow above the annulus and do not meet: myxomatous disease with excess tissue).
     av (AVS): "closed", "open", "stenosis" (thick cusps, a small opening; use calc=True), "leak" (the cusps do not meet).
     lv (LVS): "normal", "dilated" (thin, large, papillary muscles moved out and down), "hcm" (a septal bulge under the aortic valve),
     "lvh" (thick walls, a small cavity), "dysk" (the basal inferior wall is scar: thin, bulging out in systole and taking its papillary
@@ -112,6 +114,8 @@ def lax(mv="open", av="closed", lv="normal", la="normal", sys=False, thick=False
     "spared" (mv): what is left of the leaflets after a chordal-sparing replacement, folded to the annulus with their chords (lx_mvr()).
     ring=True: the posterior annulus held in by an annuloplasty ring (draw the ring itself with lx_ring()). torn=True: a papillary
     muscle torn through in any mitral state (the head hangs on the posterior leaflet: #lx-pmh).
+    torn="chord": the chords of the posterior leaflet are torn in every state (a flail leaflet that beats: lax(torn="chord"),
+    lax_beat("flail", torn="chord")).
     Jets are in the drawing, hidden: #lx-jet-mr (straight up into the atrium) -mrp (towards the back wall, right) -mra (towards the
     aorta, left) -ar (down into the ventricle) -as (a fine jet up the aorta); jet="mrp" shows one. They start where the leaflets of
     state `sysmv` (default: mv) meet.
@@ -137,7 +141,7 @@ def lax(mv="open", av="closed", lv="normal", la="normal", sys=False, thick=False
     for n in JETS: o += f'<path id="{i}-jet-{n}" d="{_jet(JO[n], n)}" fill="#C7392B" opacity="{.82 if jet == n else 0}"/>'
     o += f'<path id="{i}-pm1" d="{D[f"#{i}-pm1"]}" fill="{mu[2]}" stroke="{mu[3]}" stroke-width="3.5" stroke-linejoin="round"/><path id="{i}-pm2" d="{D[f"#{i}-pm2"]}" fill="{mu[2]}" stroke="{mu[3]}" stroke-width="3.5" stroke-linejoin="round"/>'
     o += "".join(f'<path id="{i}-c{k}" d="{D[f"#{i}-c{k}"]}" fill="none" stroke="{ti[3]}" stroke-width="3" stroke-linecap="round"/>' for k in (1, 2, 3, 4))
-    o += f'<path id="{i}-pmh" d="{D[f"#{i}-pmh"]}" fill="{mu[2]}" stroke="{mu[3]}" stroke-width="3.5" opacity="{1 if torn or mv == "rupture" else 0}"/>'
+    o += f'<path id="{i}-pmh" d="{D[f"#{i}-pmh"]}" fill="{mu[2]}" stroke="{mu[3]}" stroke-width="3.5" opacity="{1 if torn is True or mv == "rupture" else 0}"/>'
     lw = (26, 19) if thick else (15, 9); cw = (20, 14) if calc else (12, 7); cc = "#E9E2CC" if calc else ti[0]
     for k in ("al", "pl"): o += f'<g id="{i}-{k}"><path d="{D[f"#{i}-{k} path"]}" {S} stroke="{ti[3]}" stroke-width="{lw[0]}"/><path d="{D[f"#{i}-{k} path"]}" {S} stroke="{ti[0]}" stroke-width="{lw[1]}"/></g>'
     for k in ("ac1", "ac2"): o += f'<g id="{i}-{k}"><path d="{D[f"#{i}-{k} path"]}" {S} stroke="{ti[3]}" stroke-width="{cw[0]}"/><path d="{D[f"#{i}-{k} path"]}" {S} stroke="{cc}" stroke-width="{cw[1]}"/></g>'
@@ -179,15 +183,17 @@ def _pv(ph):
 def lx_mvr_d(state="open", kind="bio", ph=(762, 446), ident="lx"):
     G = _pv(ph)
     if kind == "mech": K = [(.30, 8), (.36, 76)] if state == "open" else [(.09, 30), (.49, 8)]; f = lambda m: "M" + " L".join(_f(G(m(u), v)) for u, v in K)
-    else: K = [(.12, 10), (.16, 30), (.20, 60), (.215, 88)] if state == "open" else [(.12, 10), (.24, 12), (.42, 30), (.492, 58)]; f = lambda m: "M{} C{} {} {}".format(*[_f(G(m(u), v)) for u, v in K])
+    else: K = {"open": [(.12, 10), (.16, 30), (.20, 60), (.215, 88)], "stiff": [(.12, 10), (.20, 24), (.30, 50), (.37, 76)]}.get(state, [(.12, 10), (.24, 12), (.42, 30), (.492, 58)]); f = lambda m: "M{} C{} {} {}".format(*[_f(G(m(u), v)) for u, v in K])
     return {f"#{ident}-mvr-a path": f(lambda u: u), f"#{ident}-mvr-p path": f(lambda u: 1 - u)}
 
-def lx_mvr(kind="bio", on=False, ph=(762, 446), ident="lx", stuck=None):
+def lx_mvr(kind="bio", on=False, ph=(762, 446), ident="lx", stuck=None, state="open"):
     """A prosthesis in the mitral position over lax(), hidden until show("#lx-mvr") (on=True: there from the start). kind "bio": a sewing
     ring, two stent posts and two cusps; "mech": a ring and two tilting discs. It is drawn open (diastole): lx_mvr_beat() closes it in
     systole. stuck="a" (or "p"): that disc or cusp stands closed (leave it out of lx_mvr_beat with only=("p",)); lx_clot() lays a
-    thrombus on disc "a". With it, put the native valve in state "spared" (lax_to(cue, mv="spared")) or hide #lx-al, #lx-pl and the chords."""
-    G = _pv(ph); D = lx_mvr_d("open", kind, ph, ident); ti = PAL["tis"]; S = 'fill="none" stroke-linecap="round" stroke-linejoin="round"'
+    thrombus on disc "a". With it, put the native valve in state "spared" (lax_to(cue, mv="spared")) or hide #lx-al, #lx-pl and the chords.
+    state="stiff" (bio): the cusps are thick and open only a little (lx_bioclot() lays the thrombus on them; free them with
+    to(selector, attr={"d": lx_mvr_d("open")[selector]}))."""
+    G = _pv(ph); D = lx_mvr_d(state, kind, ph, ident); ti = PAL["tis"]; S = 'fill="none" stroke-linecap="round" stroke-linejoin="round"'
     if stuck: D[f"#{ident}-mvr-{stuck} path"] = lx_mvr_d("closed", kind, ph, ident)[f"#{ident}-mvr-{stuck} path"]
     o = f'<g id="{ident}-mvr" opacity="{1 if on else 0}">'
     if kind == "bio":
@@ -232,6 +238,11 @@ def lx_feeders(which=("fd1a", "fd1b", "fd2"), ident="lx"):
 def lx_clot(ph=(762, 446), ident="lx-clot"):
     """A thrombus on disc "a" of a mechanical prosthesis that stands closed (lx_mvr("mech", stuck="a")): #lx-clot."""
     x, y = _pv(ph)(.30, 1); C = [(x - 9, y - 3, 11), (x + 8, y - 5, 12), (x + 1, y + 5, 10)]
+    return (f'<g id="{ident}">' + "".join(f'<circle cx="{a:.0f}" cy="{b:.0f}" r="{r + 2.5}" fill="#3D0E0E"/>' for a, b, r in C) + "".join(f'<circle cx="{a:.0f}" cy="{b:.0f}" r="{r}" fill="#7A2323"/>' for a, b, r in C) + '</g>')
+
+def lx_bioclot(ph=(762, 446), ident="lx-bclot"):
+    """Thrombus in the pockets between the cusps of a bioprosthesis and its posts, on the ventricular side (lx_mvr(state="stiff")): #lx-bclot."""
+    G = _pv(ph); C = [G(u, v) + (r,) for u, v, r in ((.165, 36, 10), (.19, 54, 12), (.225, 72, 11), (.835, 36, 10), (.81, 54, 12), (.775, 72, 11))]
     return (f'<g id="{ident}">' + "".join(f'<circle cx="{a:.0f}" cy="{b:.0f}" r="{r + 2.5}" fill="#3D0E0E"/>' for a, b, r in C) + "".join(f'<circle cx="{a:.0f}" cy="{b:.0f}" r="{r}" fill="#7A2323"/>' for a, b, r in C) + '</g>')
 
 def lx_leaf_pt(which="pl", t=.7, mv="open", lv="normal", ring=False):
@@ -283,4 +294,6 @@ SHEET = [("lax() diastole", lambda: lax(), VB), ("systole", lambda: lax("closed"
          ("bioprosthesis, spared, diastole", lambda: lax("spared") + lx_mvr(on=True), VB),
          ("bioprosthesis, systole", lambda: lax("spared", "open", sys=True) + lx_mvr(on=True).replace(lx_mvr_d()["#lx-mvr-a path"], lx_mvr_d("closed")["#lx-mvr-a path"]).replace(lx_mvr_d()["#lx-mvr-p path"], lx_mvr_d("closed")["#lx-mvr-p path"]), VB),
          ("mechanical, diastole", lambda: lax("spared") + lx_mvr("mech", on=True), VB),
-         ("groove, mac, stitch", lambda: lax() + lx_groove(mac=True), "520 220 440 516")]
+         ("groove, mac, stitch", lambda: lax() + lx_groove(mac=True), "520 220 440 516"),
+         ("barlow, systole", lambda: lax("barlow", "open", sys=True, jet="mr", la="big"), VB),
+         ("bioprosthesis stiff with thrombus", lambda: lax("spared", la="big") + lx_mvr(on=True, state="stiff") + lx_bioclot(), VB)]
