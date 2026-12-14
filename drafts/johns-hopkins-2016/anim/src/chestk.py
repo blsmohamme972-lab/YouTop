@@ -45,3 +45,50 @@ def chest(ident="ch", veins=True, dia=False):
 
 VB_CH = "150 130 700 680"
 SHEET = [("chest()", lambda: chest(), VB_CH), ("oedema of the right upper zones", lambda: chest().replace('id="ch-ed-ru" ', 'id="ch-ed-ru" style="opacity:.6" '), VB_CH)]
+
+
+# ---- the pulmonary arteries on chest(), old clots in them, and the lung scan ----
+PAT = ("M548 474 C542 444 524 420 502 406", "M506 410 C470 404 440 414 410 436", "M500 406 C540 382 570 386 596 410")       # trunk, right artery, left artery
+PAB = [("M412 436 C380 410 340 372 310 330", 14), ("M410 438 C360 452 310 470 262 500", 13), ("M410 440 C380 500 340 580 290 660", 16),
+       ("M596 408 C630 380 664 346 690 310", 14), ("M598 412 C650 440 700 470 752 500", 12), ("M598 414 C640 480 690 580 740 660", 16)]
+def _cub(d): v = [float(t) for t in d.replace("M", "").replace("C", "").split()]; return [(v[i], v[i + 1]) for i in range(0, 8, 2)]
+def _part(d, t0, t1):
+    """The piece of a one-curve path between t0 and t1."""
+    P = _cub(d); L = lambda a, b, t: (a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t)
+    def split(P, t):
+        a, b, c = L(P[0], P[1], t), L(P[1], P[2], t), L(P[2], P[3], t); e, f = L(a, b, t), L(b, c, t); g = L(e, f, t); return [P[0], a, e, g], [g, f, c, P[3]]
+    Q = split(P, t1)[0]; Q = split(Q, t0 / t1)[1] if t0 > 0 else Q
+    return "M%.1f %.1f C%.1f %.1f %.1f %.1f %.1f %.1f" % tuple(c for p in Q for c in p)
+def _wedge(i, n=270, half=96):
+    """The wedge of lung beyond branch i (a triangle that reaches past the pleura; clip it to the lung)."""
+    P = _cub(PAB[i][0]); a = tuple((P[0][j] + 3 * P[1][j] + 3 * P[2][j] + P[3][j]) / 8 for j in (0, 1)); dx, dy = P[3][0] - a[0], P[3][1] - a[1]; m = (dx * dx + dy * dy) ** .5; dx, dy = dx / m, dy / m
+    return f"M{a[0]:.0f} {a[1]:.0f} L{a[0] + dx * n - dy * half:.0f} {a[1] + dy * n + dx * half:.0f} L{a[0] + dx * n + dy * half:.0f} {a[1] + dy * n - dx * half:.0f} Z"
+def pa_tree(blocked=(1, 2, 3), ident="pa"):
+    """The pulmonary arteries laid over chest(): the trunk, the right and left artery (#pa-main) and three branches in each lung, #pa-b0..#pa-b5
+    (0 1 2 = upper, middle, lower branch of the PATIENT'S RIGHT lung, on the picture's left; 3 4 5 = upper, lingular, lower of the left lung).
+    For each branch in `blocked`, hidden until shown: #pa-clot<i> (an old, organised clot lining its first part), #pa-dead<i> (the branch beyond it
+    gone pale) and #pa-wedge<i> (the wedge of lung it fed, without blood). Flows: #f-pa0..5 (from the heart along the trunk into each branch)."""
+    o = f'<defs><clipPath id="{ident}-cr"><path d="{RL}"/></clipPath><clipPath id="{ident}-cl"><path d="{LL}"/></clipPath></defs>'
+    for i in blocked: o += f'<g clip-path="url(#{ident}-c{"r" if i < 3 else "l"})"><path id="{ident}-wedge{i}" d="{_wedge(i)}" fill="#C4C8D4" opacity="0"/></g>'
+    o += "".join(tube(d, w, "ven", f"{ident}-b{i}", cap="round") for i, (d, w) in enumerate(PAB))
+    o += f'<g id="{ident}-main">' + tube(PAT[1], 26, "ven", cap="round") + tube(PAT[2], 26, "ven", cap="round") + tube(PAT[0], 34, "ven", cap="round") + '</g>'
+    for i in blocked:
+        d, w = PAB[i]
+        o += f'<path id="{ident}-dead{i}" d="{_part(d, .5, 1)}" fill="none" stroke="#EFEAE2" stroke-width="{w + 2}" stroke-linecap="round" opacity="0"/>'
+        o += (f'<g id="{ident}-clot{i}" opacity="0"><path d="{_part(d, .1, .55)}" fill="none" stroke="{PAL["tis"][4]}" stroke-width="{w - 1}" stroke-linecap="round"/>'
+              f'<path d="{_part(d, .1, .55)}" fill="none" stroke="{PAL["tis"][1]}" stroke-width="{w - 5}" stroke-linecap="round"/></g>')
+    for i, (d, w) in enumerate(PAB): o += f'<path id="f-{ident}{i}" d="{PAT[0]} {PAT[1 if i < 3 else 2][PAT[1 if i < 3 else 2].index("C"):]} {d[d.index("C"):]}" fill="none" stroke="none"/>'
+    return o
+def vq(ident="vq", x=200, y=200, s=.42, blocked=(), hide=False):
+    """One view of a lung scan on its dark film, 700*s wide and 610*s high from (x, y): both lungs as a cloud of grains. blocked: the branches of
+    pa_tree() whose wedges show no grains, #<id>-def (hide=True: hidden until shown). An empty `blocked` is a ventilation scan, or a normal one."""
+    p = _id(); F = "#15161A"
+    o = f'<g transform="translate({x} {y}) scale({s}) translate(-150 -180)"><defs><pattern id="{p}" width="13" height="13" patternUnits="userSpaceOnUse"><circle cx="3" cy="4" r="2.6" fill="#F4F3EE"/><circle cx="10" cy="9" r="2.2" fill="#DCDBD4"/><circle cx="8" cy="2" r="1.6" fill="#BEBDB6"/></pattern>'
+    o += f'<clipPath id="{p}r"><path d="{RL}"/></clipPath><clipPath id="{p}l"><path d="{LL}"/></clipPath></defs><rect x="150" y="180" width="700" height="610" rx="30" fill="{F}"/>'
+    o += "".join(f'<path d="{d}" fill="#4A4C55"/><path d="{d}" fill="url(#{p})"/>' for d in (RL, LL))
+    o += f'<g id="{ident}-def" opacity="{0 if hide else 1}">' + "".join(f'<g clip-path="url(#{p}{"r" if i < 3 else "l"})"><path d="{_wedge(i)}" fill="{F}"/></g>' for i in blocked) + '</g>'
+    return o + '</g>'
+def _allon(s):
+    return s.replace('opacity="0"', 'opacity="1"')
+SHEET += [("chest + pa_tree", lambda: chest(veins=False) + pa_tree(), VB_CH), ("clots, dead branches, wedges", lambda: chest(veins=False) + _allon(pa_tree()), VB_CH),
+          ("vq: ventilation | perfusion", lambda: vq("v", 160, 160, .46) + vq("q", 520, 160, .46, (1, 2, 3)), "150 130 700 400")]

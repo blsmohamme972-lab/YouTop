@@ -54,3 +54,36 @@ def capillary(ident="cap"):
 
 VB_CAP = "40 40 920 760"
 SHEET = [("o2curve()", lambda: o2curve(), VB_OC), ("capillary()", lambda: capillary(), VB_CAP)]
+
+
+# ---- the veins of the heart, for retrograde cardioplegia (laid over cabgk.heart_front(), viewBox "0 0 1000 950") ----
+CV = dict(gcv="M862 544 C852 514 832 498 802 486 C762 470 720 460 698 464 C686 468 690 492 700 528 C708 560 716 600 722 650 C730 720 744 780 752 826 C756 850 752 868 742 880",
+          mar="M806 490 C828 540 836 604 822 700 C816 732 804 760 788 786", cs="M862 548 C866 620 826 712 748 764 C700 792 600 818 500 822 C440 824 390 816 350 800",
+          mcv="M424 818 C504 852 604 878 690 890", acv=("M318 520 C360 524 420 536 470 566", "M272 592 C320 604 380 626 432 664", "M240 668 C290 690 350 716 404 760"))
+CVP = dict(cs=(690, 796), gcv=(718, 620), mar=(826, 640), acv=(380, 626), cath=(120, 612), ostium=(350, 800), balloon=(470, 825), rv=(480, 640), lv=(812, 690), ra=(226, 580))
+def veins_front(cath=False):
+    """The veins of the heart laid over cabgk.heart_front(): #cv-gcv (the great cardiac vein: up beside the LAD, then round the left border in the
+    groove) #cv-mar (a marginal vein) #cv-acv1..3 (anterior cardiac veins: from the front of the right ventricle STRAIGHT into the right atrium)
+    and, behind the heart (faint, dashed): #cv-cs (the coronary sinus, ending in the right atrium) #cv-mcv (the middle cardiac vein).
+    Hidden: #cv-cath (the retrograde cannula: through the right atrial wall into the sinus, its balloon blown up; cath=True shows it from the start),
+    #cv-cool (a cold wash over the left ventricle and the front of the septum) #cv-cool-rv (the same over the right ventricle, for antegrade delivery).
+    Flows: #f-cv-cs (from the cannula along the sinus) #f-cv-gcv (BACKWARDS down the great vein to the apex) #f-cv-mar, #f-cv-ra1..3 (the usual
+    way: from the right ventricle's wall into the right atrium), #f-an-lad #f-an-rca #f-an-cx (down the arteries: antegrade). Points: CVP."""
+    import cabgk as k
+    o = k.ghost(CV["cs"], 20, "cv-cs", "ven") + k.ghost(CV["mcv"], 8, "cv-mcv", "ven") + k.cor(CV["gcv"], 12, 5, "cv-gcv", "ven") + k.cor(CV["mar"], 8, 4, "cv-mar", "ven")
+    for i, d in enumerate(CV["acv"]):
+        x, y = d.split()[0][1:], d.split()[1]
+        o += k.cor(d, 7, 3, f"cv-acv{i + 1}", "ven") + f'<circle cx="{x}" cy="{y}" r="5.5" fill="{PAL["ven"][4]}"/>' + k.flowp(f"f-cv-ra{i + 1}", "M" + " ".join(d.replace("M", "").replace("C", "").split()[6:8]) + " C" + " ".join(d.replace("M", "").replace("C", "").split()[4:6] + d.replace("M", "").replace("C", "").split()[2:4] + d.replace("M", "").replace("C", "").split()[0:2]))
+    a, b = "M30 590 C110 604 170 640 214 676", "M214 676 C260 714 300 770 350 798 C400 818 450 826 500 822"; st = PAL["steel"]
+    o += (f'<g id="cv-cath" opacity="{1 if cath else 0}"><path d="{a}" fill="none" stroke="{st[4]}" stroke-width="14" stroke-linecap="round"/><path d="{a}" fill="none" stroke="#F4F1EA" stroke-width="8" stroke-linecap="round"/>'
+          f'<path d="{b}" fill="none" stroke="{st[4]}" stroke-width="12" stroke-linecap="round" opacity=".55"/><path d="{b}" fill="none" stroke="#F4F1EA" stroke-width="7" stroke-dasharray="16 8" opacity=".95"/>'
+          f'<ellipse cx="470" cy="825" rx="24" ry="15" fill="{PAL["gold"][0]}" stroke="{PAL["gold"][3]}" stroke-width="3" opacity=".95"/></g>')
+    o += '<g id="cv-cool" opacity="0">' + k.glow(796, 660, 110, 240, "#2F74D6", .62, -8) + k.glow(700, 640, 64, 210, "#2F74D6", .42, -8) + '</g>'
+    o += '<g id="cv-cool-rv" opacity="0">' + k.glow(470, 640, 230, 200, "#2F74D6", .5, -28) + '</g>'
+    o += k.flowp("f-cv-cs", "M500 822 C600 818 700 792 748 764 C826 712 866 620 862 548") + k.flowp("f-cv-gcv", CV["gcv"]) + k.flowp("f-cv-mar", CV["mar"])
+    return o + k.flowp("f-an-lad", k.COR["lad"]) + k.flowp("f-an-rca", k.COR["rca"]) + k.flowp("f-an-cx", k.COR["cx"])
+
+def _hf():
+    import cabgk
+    return cabgk.heart_front()
+SHEET += [("heart_front + veins_front(cath)", lambda: _hf() + veins_front(True).replace('id="cv-cool" opacity="0"', 'id="cv-cool"'), "0 0 1000 950")]

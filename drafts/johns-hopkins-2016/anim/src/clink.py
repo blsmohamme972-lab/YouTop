@@ -359,3 +359,38 @@ def peri(state="normal", heart=None, fluid=SEROUS, valves="open", nerves=True, c
 PERI = {k: tuple(round(c) for c in h4T()(*p)) for k, p in dict(space_apex=(60, 500), space_r=(-270, 150), space_l=(292, 150), sac_r=(-296, 60), sac_l=(318, 60),
                                                              phr_r=(-262, -150), phr_l=(262, -150), tap=(-150, 560)).items()}
 """Points of peri("large") on the page."""
+
+
+def press_d(kind, x, y, w, h, beats=5, pmax=130.0):
+    """Path data of press(): (left trace, right trace, line over the left peaks, line over the right peaks). Every kind has the same commands."""
+    g = {"constriction": ((22, 4, (118, 116, 98, 100, 117)), (22, 4, (40, 41, 54, 53, 41))), "restriction": ((28, 7, (118, 116, 101, 103, 117)), (15, 2, (53, 52, 40, 41, 52))),
+         "normal": ((9, 2, (120, 119, 114, 115, 119)), (4, 1, (25, 25, 27, 27, 25)))}[kind]
+    T = w / beats; Y = lambda p: y + h - p / pmax * h; out = []
+    for E, dp, P in g:
+        d = f"M{x:.1f} {Y(E):.1f}"; pk = []
+        for i in range(beats):
+            p = P[i % len(P)]; q = lambda u, v, i=i: f"{x + (i + u) * T:.1f} {Y(v):.1f}"
+            d += (f" C{q(.03, E)} {q(.05, p * .6)} {q(.08, p * .9)} C{q(.11, p * 1.03)} {q(.2, p * 1.03)} {q(.26, p * .88)} C{q(.3, p * .7)} {q(.33, dp + (E - dp) * .4)} {q(.38, dp)}"
+                  f" C{q(.41, dp)} {q(.43, E)} {q(.52, E)} L{q(1, E)}")
+            pk.append(f"{x + (i + .155) * T:.1f} {Y(p) - 16:.1f}")
+        out += [d, "M" + " L".join(pk)]
+    return out[0], out[2], out[1], out[3]
+def press(ident="pr", x=80, y=120, w=420, h=300, kind="constriction", beats=5, insp=(2, 3), pmax=130.0, cls=""):
+    """The left (red) and right (blue) ventricular pressures recorded together over five beats, two of them in inspiration (a pale band).
+    kind: "constriction" (equal diastolic plateaus; in inspiration the left peak falls while the right one rises: discordant),
+    "restriction" (the left diastolic pressure above the right; both peaks fall together: concordant), "normal".
+    Ids: #<id>-lv #<id>-rv (the traces: drw() them; morph to press_d(another kind)) #<id>-in (the band of inspiration with its word)
+    #<id>-el #<id>-er (dashed lines over the peaks, hidden: show them to make the two directions plain). It fills x..x+w, y-60..y+h."""
+    dl, dr, el, er = press_d(kind, x, y, w, h, beats, pmax); T = w / beats
+    o = (f'<g id="{ident}-in"><rect x="{x + insp[0] * T:.0f}" y="{y - 26}" width="{(insp[1] - insp[0] + 1) * T:.0f}" height="{h + 26}" rx="10" fill="#CFE3F5" opacity=".75"/>'
+         f'<text class="{cls}" x="{x + (insp[0] + insp[1] + 1) * T / 2:.0f}" y="{y - 36}" text-anchor="middle">inspiration</text></g>')
+    o += f'<path d="M{x} {y - 10} L{x} {y + h} L{x + w} {y + h}" fill="none" stroke="{INK}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>'
+    o += f'<path id="{ident}-lv" d="{dl}" fill="none" stroke="{PAL["art"][1]}" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>'
+    o += f'<path id="{ident}-rv" d="{dr}" fill="none" stroke="{PAL["ven"][2]}" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>'
+    o += f'<path id="{ident}-el" d="{el}" fill="none" stroke="{PAL["art"][3]}" stroke-width="4" stroke-dasharray="10 8" opacity="0"/>'
+    return o + f'<path id="{ident}-er" d="{er}" fill="none" stroke="{PAL["ven"][4]}" stroke-width="4" stroke-dasharray="10 8" opacity="0"/>'
+
+SHEET = [("peri()", lambda: peri(), "70 70 840 900"), ("large, bloody, tamponade, mets", lambda: peri("large", heart="tamponade", fluid=BLOODY, mets=True), "70 70 840 900"),
+         ("fibrin", lambda: peri(fibrin=True, kind="art"), "70 70 840 900"), ("thick, calc", lambda: peri("thick", calc=True), "70 70 840 900"),
+         ("restrictive heart", lambda: peri(heart="restrictive"), "70 70 840 900"),
+         ("press: constriction | restriction", lambda: press("a", 60, 140, 400, 300).replace('opacity="0"', 'opacity="1"') + press("b", 540, 140, 400, 300, "restriction").replace('opacity="0"', 'opacity="1"'), "0 0 1000 560")]

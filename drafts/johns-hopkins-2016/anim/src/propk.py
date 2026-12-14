@@ -191,3 +191,16 @@ SHEET = [
     ("chest_axial(adh=True)", lambda: chest_axial(adh=True), "40 -80 920 860"),
     ("sternum_wall()", lambda: sternum_wall(), "110 40 780 700"),
 ]
+
+
+def cx_aneurysm(on=True):
+    """Laid over chest_axial(): the slice a little higher, where a large aneurysm of the ascending aorta lies against the back of the sternum:
+    #cx-an (the fat of the mediastinum over the heart, the pulmonary trunk #cx-pa, the vena cava #cx-svc and the aneurysm #cx-aa, cut across).
+    Hidden: #cx-bleed (blood welling up through the saw cut). Flow: #f-cx-bleed (out of the aneurysm, up through the cut, over the skin)."""
+    o = f'<g id="cx-an" opacity="{1 if on else 0}"><path d="M438 236 C478 176 606 186 664 262 C722 338 720 444 660 500 C598 552 480 544 430 478 C392 424 396 300 438 236 Z" fill="{PAL["fat"][0]}" stroke="{PAL["fat"][3]}" stroke-width="3"/>'
+    o += vol("M572 340 C610 316 664 330 680 372 C704 392 716 428 702 456 C680 446 656 430 636 430 C600 448 556 438 540 410 C536 380 548 354 572 340 Z", "ven", "cx-pa", sw=3) + vol(ring(404, 336, 26), "ven", "cx-svc", sw=3)
+    o += vol(ring(492, 250, 108), "art", "cx-aa", sw=4) + f'<circle cx="492" cy="250" r="90" fill="{RED}" stroke="{PAL["art"][3]}" stroke-width="2.5"/></g>'
+    o += (f'<g id="cx-bleed" opacity="0"><path d="M496 160 C492 120 500 96 498 60 C496 40 504 20 500 -6" fill="none" stroke="{PAL["art"][1]}" stroke-width="16" stroke-linecap="round"/>'
+          f'<path d="M486 46 C452 34 420 42 396 62 M514 46 C548 32 584 42 606 64" fill="none" stroke="{PAL["art"][1]}" stroke-width="11" stroke-linecap="round"/></g>')
+    return o + '<path id="f-cx-bleed" d="M494 236 C492 180 498 120 498 60 C498 30 500 0 500 -50" fill="none" stroke="none"/>'
+SHEET += [("chest_axial + cx_aneurysm, bleeding", lambda: chest_axial(adh=True) + cx_aneurysm().replace('id="cx-bleed" opacity="0"', 'id="cx-bleed"'), "40 -80 920 860")]

@@ -183,3 +183,25 @@ SHEET = [("aorta()", lambda: aorta(brain=True, gut=True, kidneys=True), VB_AO), 
          ("TEVAR over tear b", lambda: on(aorta(), "ao-fl-desc", "ao-fl-abd", "ao-tevar"), VB_AO), ("frozen elephant trunk", lambda: on(aorta(), "ao-g-asc", "ao-g-arch", "ao-fet", "ao-fl-desc", "ao-fl-abd"), VB_AO),
          ("femoral cannula, SVC + RCP, axillary dissected", lambda: on(aorta(brain=True), *FLA, "ao-fl-inn", "ao-fl-rsc", "ao-can-fem", "ao-svc", "ao-can-rcp", "ao-can-ax", "ao-an-desc"), VB_AO),
          ("ct_aorta()", lambda: ct_aorta(), VB_CT), ("ct, type A", lambda: on(ct_aorta(), "cta-fl-a", "cta-fl-d", "cta-eff"), VB_CT)]
+
+
+# ---- a stent graft that must cover the left subclavian artery, with a mammary graft that depends on it ----
+LSA = dict(lima="M628 196 C640 250 600 330 540 420 C490 496 430 560 396 618", vert="M642 184 C646 150 648 110 650 66", csb="M538 150 C580 106 660 106 712 162")
+def _sac(ident, s, r=30, on=False):
+    """A false aneurysm: a round sac on the inner curve of the aorta at s, joined to it by a short neck."""
+    (x0, y0), (x1, y1) = C(s, -24), C(s, -(31 + r * .8)); ol = PAL["art"][3]
+    return (f'<g id="{ident}" opacity="{1 if on else 0}"><path d="M{x0:.0f} {y0:.0f} L{x1:.0f} {y1:.0f}" stroke="{ol}" stroke-width="26" stroke-linecap="round"/>' + vol(ring(x1, y1, r), "art", sw=3.5)
+            + f'<path d="M{x0:.0f} {y0:.0f} L{x1:.0f} {y1:.0f}" stroke="{PAL["art"][1]}" stroke-width="19" stroke-linecap="round"/></g>')
+def lsa_kit():
+    """Laid over aorta(): #ao-vert (the left vertebral artery) #ao-lima (a mammary graft from the left subclavian artery to the front of the heart)
+    and, hidden until shown: #ao-pseudo (a false aneurysm at the isthmus) #ao-tevar2 (a stent graft from just beyond the left carotid down the
+    descending aorta, ACROSS the mouth of the left subclavian) #ao-csb (a carotid-subclavian bypass) #ao-ant-isc (the front of the heart dusky).
+    Flows: #f-ao-lima (arch, subclavian, mammary graft, heart) #f-ao-csb (up the carotid, through the bypass, back along the subclavian and down
+    the mammary graft) #f-ao-vert (up the vertebral artery)."""
+    o = tube(LSA["vert"], 9, "art", "ao-vert", cap="round") + _sac("ao-pseudo", 1.62) + _stent("ao-tevar2", 1.2, 2.2)
+    o += tube(LSA["lima"], 9, "art", "ao-lima", cap="round") + f'<g id="ao-csb" opacity="0">{tube(LSA["csb"], 16, "graft", cap="round")}</g>'
+    o += '<ellipse id="ao-ant-isc" cx="392" cy="628" rx="44" ry="56" fill="#6F6A8E" opacity="0"/>'
+    o += f'<path id="f-ao-lima" d="M596 252 C600 215 612 200 628 196 {LSA["lima"][LSA["lima"].index("C"):]}" fill="none" stroke="none"/>'
+    o += f'<path id="f-ao-csb" d="M533 240 L536 152 {LSA["csb"][LSA["csb"].index("C"):]} C690 170 652 178 628 196 {LSA["lima"][LSA["lima"].index("C"):]}" fill="none" stroke="none"/>'
+    return o + f'<path id="f-ao-vert" d="M596 252 C600 215 620 196 642 184 {LSA["vert"][LSA["vert"].index("C"):]}" fill="none" stroke="none"/>'
+SHEET += [("lsa_kit: covered subclavian, bypass", lambda: on(aorta() + lsa_kit(), "ao-pseudo", "ao-tevar2", "ao-csb", "ao-ant-isc"), VB_AO), ("lsa_kit: before", lambda: on(aorta() + lsa_kit(), "ao-pseudo"), VB_AO)]

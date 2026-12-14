@@ -334,3 +334,28 @@ SHEET = [("lax() diastole", lambda: lax(), VB), ("systole", lambda: lax("closed"
          ("aortic mechanical, open", lambda: lax("closed", "open", sys=True).replace('<g id="lx-ac1">', '<g id="lx-ac1" opacity="0">').replace('<g id="lx-ac2">', '<g id="lx-ac2" opacity="0">') + lx_avr("mech", on=True).replace(lx_avr_d("closed", "mech")["#lx-avr-a path"], lx_avr_d("open", "mech")["#lx-avr-a path"]).replace(lx_avr_d("closed", "mech")["#lx-avr-p path"], lx_avr_d("open", "mech")["#lx-avr-p path"]), "280 250 330 330"),
          ("barlow, systole", lambda: lax("barlow", "open", sys=True, jet="mr", la="big"), VB),
          ("bioprosthesis stiff with thrombus", lambda: lax("spared", la="big") + lx_mvr(on=True, state="stiff") + lx_bioclot(), VB)]
+
+
+# ---- a left ventricular assist device on the dilated ventricle ----
+def _mx(p, q, t): return (round(p[0] + (q[0] - p[0]) * t), round(p[1] + (q[1] - p[1]) * t))
+def _unloaded():
+    d, n = LVS["dilated"], LVS["normal"]
+    return dict(o=[_mx(a, b, t) for a, b, t in zip(d["o"], n["o"], (.6, .6, .35, 0, .35, .6, .6))], c=[_mx(a, b, t) for a, b, t in zip(d["c"], n["c"], (.6, .45, 0, .45, .6))],
+                ph=_mx(d["ph"], n["ph"], .6), k=.92, pm=[_mx(a, b, .5) for a, b in zip(d["pm"], n["pm"])], b=[(_mx(a[0], b[0], .35), _mx(a[1], b[1], .35)) for a, b in zip(d["b"], n["b"])])
+LVS["unloaded"] = _unloaded()      # the dilated ventricle emptied by a pump: narrower, its apex where it was (the cannula stays in place)
+VB_LVAD = "40 20 920 1100"
+def lx_lvad(on=False, ident="lvad"):
+    """A continuous-flow left ventricular assist device on lax(lv="dilated") (and lv="unloaded", whose apex is in the same place). viewBox VB_LVAD.
+    #lvad: the inflow cannula in the apex, the pump under it (#lvad-rotor: turn it with to("#lvad-rotor", rotation=360, svgOrigin="502 1020",
+    repeat=60, dur=.7, ease="none")), the outflow graft round the right ventricle to the ascending aorta, the driveline. Hidden until shown (on=True: there).
+    Flow: #f-lvad (ventricle, cannula, pump, graft, aorta). Points: LVADP."""
+    st = PAL["steel"]; ax, ay = 502, 936; GR = "M462 1018 C320 1058 124 984 106 780 C88 560 128 322 250 228 C284 204 318 200 352 204"; DL = "M548 1034 C640 1076 780 1086 958 1092"
+    o = f'<g id="{ident}" opacity="{1 if on else 0}">' + tube(GR, 34, "graft", cap="butt") + f'<path d="{GR}" fill="none" stroke="{PAL["graft"][3]}" stroke-width="30" stroke-dasharray="2 12" opacity=".45"/>'
+    o += f'<path d="{DL}" fill="none" stroke="{st[4]}" stroke-width="12" stroke-linecap="round"/><path d="{DL}" fill="none" stroke="{st[2]}" stroke-width="5" stroke-linecap="round"/>'
+    o += f'<rect x="{ax - 19}" y="{ay - 70}" width="38" height="120" rx="7" fill="{st[1]}" stroke="{st[4]}" stroke-width="3.5"/><rect x="{ax - 12}" y="{ay - 66}" width="8" height="112" rx="4" fill="{st[0]}" opacity=".8"/>'
+    o += f'<ellipse cx="{ax}" cy="{ay + 4}" rx="40" ry="11" fill="{PAL["tis"][0]}" stroke="{PAL["tis"][3]}" stroke-width="3"/>'
+    o += f'<circle cx="{ax}" cy="{ay + 84}" r="50" fill="{st[1]}" stroke="{st[4]}" stroke-width="4"/><circle cx="{ax}" cy="{ay + 84}" r="34" fill="{st[0]}" stroke="{st[3]}" stroke-width="3"/>'
+    o += f'<g id="{ident}-rotor">' + "".join(f'<path d="M{ax} {ay + 84} C{ax + 10} {ay + 64} {ax + 26} {ay + 60} {ax + 30} {ay + 70}" fill="none" stroke="{st[4]}" stroke-width="7" stroke-linecap="round" transform="rotate({a} {ax} {ay + 84})"/>' for a in (0, 90, 180, 270)) + f'<circle cx="{ax}" cy="{ay + 84}" r="8" fill="{st[4]}"/></g></g>'
+    return o + f'<path id="f-{ident}" d="M600 690 C556 770 512 840 504 900 L504 1000 C470 1052 330 1060 230 990 C120 900 84 640 130 400 C156 300 250 220 352 204 C392 196 404 140 402 40" fill="none" stroke="none"/>'
+LVADP = dict(pump=(502, 1020), cannula=(502, 950), graft=(108, 700), join=(340, 204), line=(760, 1084))
+SHEET += [("dilated + LVAD", lambda: lax("tethered", "closed", "dilated", la="big") + lx_lvad(True), VB_LVAD), ("unloaded + LVAD", lambda: lax("tethered", "closed", "unloaded", la="big") + lx_lvad(True), VB_LVAD)]
