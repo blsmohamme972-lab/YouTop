@@ -584,6 +584,27 @@ def sew(name, cue=None, ident=None, dur=1.2, until=None, at=None, blood=True, r=
     if blood: st.append(flow(f"#f-{i}", at=dur, color="#D9584A", r=r, **({"until": until} if until else {})))
     return st
 
+
+def ischemia(name, f0=.3, ident=None, w=120, o=.36):
+    """The territory of the artery `name` beyond fraction f0 gone dusky, without blood: a soft grey-blue band along it on
+    heart_front(). #<ident> (default "isc-<name>"): show it when the artery blocks, hide it when flow returns."""
+    return f'<g id="{ident or "isc-" + name}">{soft(piece(COR[name], f0, 1), w, "#3A416E", o)}</g>'
+
+def along_go(frm, state, cue=None, ident="al", dur=1.2):
+    """The film's steps that take artery_long(frm) to another state: new parts appear, those no longer needed go, every part morphs."""
+    from sb import show, hide, to
+    a, b = set(_al_on(frm)), set(_al_on(state)); sel = lambda ks: ", ".join(f"#{ident}-{k}" for k in sorted(ks)); st = []
+    if b - a: st.append(show(sel(b - a), cue, dur=.5))
+    if a - b: st.append(hide(sel(a - b), None if st else cue, dur=.4))
+    for s_, d in along_to(state, ident): st.append(to(s_, None if st else cue, attr={"d": d}, dur=dur))
+    return st
+
+def pivsd():
+    """A rupture of the ventricular septum after an infarction, to lay over atlas.heart(): #vsd (the ragged hole) and the flow path
+    #f-vsd (from the left ventricle through it into the right)."""
+    return (f'<g id="vsd"><path d="M452 668 C470 660 500 664 516 672 L512 726 C494 734 468 732 450 724 Z" fill="{MIX}" stroke="{PAL["art"][4]}" stroke-width="3" stroke-linejoin="round" stroke-dasharray="7 4"/></g>'
+            + flowp("f-vsd", "M640 640 C580 672 530 694 484 698 C440 702 400 690 366 664"))
+
 SHEET = [
     ("heart_front()", lambda: heart_front(), "0 0 1000 950"),
     ("heart_front(dom='left')", lambda: heart_front("left"), "0 0 1000 950"),
