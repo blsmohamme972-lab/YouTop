@@ -1,0 +1,291 @@
+{
+ "id": "sesat-q0277",
+ "topic": "Supramitral ring",
+ "source": "SESAT 13 · Q277",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "A toddler tires during feeds. The left atrium is enlarged and the mean mitral inflow gradient is fourteen millimeters of mercury. {ask}If a fibrous ring obstructs inflow, what should be done?",
+   "text": "A toddler has **obstructed mitral inflow** and a large left atrium.",
+   "facts": [
+    "18 months",
+    "Mean gradient 14 mmHg"
+   ],
+   "ask": "How should the ring be treated?",
+   "pause": 1.35
+  },
+  {
+   "type": "answer",
+   "say": "The answer is {reveal}C. {state}Resect the supravalvular mitral ring and preserve the native valve.",
+   "options": [
+    "Beta blocker and repeat echo",
+    "Mitral valve replacement",
+    "Surgical ring resection",
+    "Balloon mitral valvuloplasty"
+   ],
+   "correct": 2,
+   "statement": "**Remove the ring** above the mitral leaflets."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "figure",
+   "say": "{atrium}Find the left atrium on this echo. {shelf}The white arrow points to a thin shelf. {valve}Notice where it sits in relation to the mitral valve.",
+   "title": "Locate the obstruction",
+   "image": "lib:images/pediatric-cardiology-2024/fig-5-p1833.jpg",
+   "cite": "Pediatric Cardiology (2024), Fig. 5, p. 1833",
+   "marks": [
+    {
+     "cue": "atrium",
+     "kind": "pointer",
+     "x": 0.249,
+     "y": 0.15,
+     "note": "LA · Left atrium"
+    },
+    {
+     "cue": "shelf",
+     "kind": "ring",
+     "x": 0.329,
+     "y": 0.246,
+     "r": 0.038,
+     "note": "A thin shelf on the **atrial side**"
+    },
+    {
+     "cue": "valve",
+     "kind": "pointer",
+     "x": 0.325,
+     "y": 0.293,
+     "note": "MV · Mitral valve below the shelf"
+    }
+   ],
+   "crop": {
+    "x": 0.012,
+    "y": 0.014,
+    "w": 0.479,
+    "h": 0.497
+   },
+   "pause": 0.95
+  },
+  {
+   "type": "draw",
+   "title": "Open valve, narrow inlet",
+   "say": "{open}In diastole the leaflets open. {ring}But blood meets a second opening just above them. {jet}The narrow ring funnels blood into a fast jet. {pressure}Pressure builds upstream in the left atrium.",
+   "svg": "<svg viewBox=\"0 0 900 920\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><radialGradient id=\"Openvalvenarpink\" cx=\".37\" cy=\".28\" r=\".8\"><stop offset=\"0.000\" stop-color=\"#FEB4A2\"/><stop offset=\"0.333\" stop-color=\"#E68076\"/><stop offset=\"0.667\" stop-color=\"#BA5357\"/><stop offset=\"1.000\" stop-color=\"#7C303B\"/></radialGradient><radialGradient id=\"Openvalvenarbluepool\" cx=\".37\" cy=\".28\" r=\".8\"><stop offset=\"0.000\" stop-color=\"#E2F6FC\"/><stop offset=\"0.333\" stop-color=\"#B6D6F2\"/><stop offset=\"0.667\" stop-color=\"#82A6D6\"/><stop offset=\"1.000\" stop-color=\"#4963A1\"/></radialGradient><radialGradient id=\"Openvalvenarredpool\" cx=\".37\" cy=\".28\" r=\".8\"><stop offset=\"0.000\" stop-color=\"#FFE8D9\"/><stop offset=\"0.333\" stop-color=\"#FAC2AA\"/><stop offset=\"0.667\" stop-color=\"#EB8A81\"/><stop offset=\"1.000\" stop-color=\"#B34A59\"/></radialGradient><radialGradient id=\"Openvalvenarmixed\" cx=\".37\" cy=\".28\" r=\".8\"><stop offset=\"0.000\" stop-color=\"#EFDAED\"/><stop offset=\"0.500\" stop-color=\"#C79BC7\"/><stop offset=\"1.000\" stop-color=\"#82558A\"/></radialGradient><radialGradient id=\"Openvalvenartissue\" cx=\".37\" cy=\".28\" r=\".8\"><stop offset=\"0.000\" stop-color=\"#FFFFEF\"/><stop offset=\"0.333\" stop-color=\"#F9E7BB\"/><stop offset=\"0.667\" stop-color=\"#DBAD72\"/><stop offset=\"1.000\" stop-color=\"#AC7547\"/></radialGradient><linearGradient id=\"Openvalvenarcuff\" x2=\"1\" y2=\"0\"><stop offset=\"0.000\" stop-color=\"#798B93\"/><stop offset=\"0.333\" stop-color=\"#FFFEF4\"/><stop offset=\"0.667\" stop-color=\"#BCD4D8\"/><stop offset=\"1.000\" stop-color=\"#57727B\"/></linearGradient><radialGradient id=\"Openvalvenarmist\"><stop stop-color=\"#35213C\" stop-opacity=\".69\"/><stop offset=\"1\" stop-color=\"#35213C\" stop-opacity=\"0\"/></radialGradient></defs><ellipse cx=\"449\" cy=\"868\" rx=\"275\" ry=\"34\" fill=\"url(#Openvalvenarmist)\" stroke=\"none\" stroke-width=\"3\" opacity=\".24\"/><path d=\"M254 428 C100 310 148 92 387 76 C702 33 838 297 643 432 C827 571 645 831 492 871 C241 880 105 622 254 428 Z\" fill=\"url(#Openvalvenarpink)\" stroke=\"#833940\" stroke-width=\"5\" stroke-linejoin=\"round\" /><path d=\"M284 432 C126 288 230 113 404 113 C671 99 742 291 618 432 Q724 624 511 810 C298 824 194 635 284 432 Z\" fill=\"url(#Openvalvenarredpool)\" stroke=\"#A34541\" stroke-width=\"4\" stroke-linejoin=\"round\" /><path d=\"M244 175 Q340 57 538 107\" fill=\"none\" stroke=\"#fff\" stroke-width=\"14\" stroke-linecap=\"round\" opacity=\"0.58\"/><text x=\"449\" y=\"196\" text-anchor=\"middle\" style=\"font-size:48px;font-weight:600;fill:#B9323D;paint-order:stroke;stroke:#F3F0EA;stroke-width:6px;stroke-linejoin:round\">LA</text><text x=\"455\" y=\"738\" text-anchor=\"middle\" style=\"font-size:48px;font-weight:600;fill:#B9323D;paint-order:stroke;stroke:#F3F0EA;stroke-width:6px;stroke-linejoin:round\">LV</text><path id=\"lc\" d=\"M319 748 L451 468 M374 790 L390 461\" fill=\"none\" stroke=\"#93612E\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path id=\"lchi\" d=\"M319 748 L451 468 M374 790 L390 461\" fill=\"none\" stroke=\"#FFE8BB\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path id=\"rc\" d=\"M592 718 L451 468 M535 765 L542 473\" fill=\"none\" stroke=\"#93612E\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path id=\"rchi\" d=\"M592 718 L451 468 M535 765 L542 473\" fill=\"none\" stroke=\"#FFE8BB\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><g><defs><radialGradient id=\"s4k1\" cx=\"0.3\" cy=\"0.25\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#F4C6BA\"/><stop offset=\".5\" stop-color=\"#E7A193\"/><stop offset=\"1\" stop-color=\"#C97868\"/></radialGradient></defs><path class=\"body\" d=\"M298 723 Q314 637 363 739 L425 821 Q340 815 298 723 Z\" fill=\"url(#s4k1)\" stroke=\"#A9574A\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/></g><g><defs><radialGradient id=\"s4k2\" cx=\"0.3\" cy=\"0.25\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#F4C6BA\"/><stop offset=\".5\" stop-color=\"#E7A193\"/><stop offset=\"1\" stop-color=\"#C97868\"/></radialGradient></defs><path class=\"body\" d=\"M576 686 Q650 638 612 735 Q573 816 492 838 Z\" fill=\"url(#s4k2)\" stroke=\"#A9574A\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/></g><path id=\"leafl\" d=\"M273 422 C348 393 418 474 451 468 Q413 485 368 454 Q331 425 273 440 Z\" fill=\"url(#Openvalvenartissue)\" stroke=\"#835929\" stroke-width=\"5\" stroke-linejoin=\"round\" /><path id=\"leafr\" d=\"M632 422 C569 414 516 476 451 468 Q521 503 563 457 Q585 441 630 440 Z\" fill=\"url(#Openvalvenartissue)\" stroke=\"#835929\" stroke-width=\"5\" stroke-linejoin=\"round\" /><g id=\"ring\" ><g><defs><radialGradient id=\"s4k3\" cx=\"0.3\" cy=\"0.25\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#F6DC93\"/><stop offset=\".5\" stop-color=\"#E6B94F\"/><stop offset=\"1\" stop-color=\"#C3952E\"/></radialGradient></defs><path class=\"body\" d=\"M230 347 Q285 325 424 360 Q434 383 405 383 Q281 356 258 387 Z\" fill=\"url(#s4k3)\" stroke=\"#9A7420\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/></g><g><defs><radialGradient id=\"s4k4\" cx=\"0.3\" cy=\"0.25\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#F6DC93\"/><stop offset=\".5\" stop-color=\"#E6B94F\"/><stop offset=\"1\" stop-color=\"#C3952E\"/></radialGradient></defs><path class=\"body\" d=\"M674 347 Q606 325 474 360 Q463 383 498 383 Q622 356 646 387 Z\" fill=\"url(#s4k4)\" stroke=\"#9A7420\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/></g></g><g id=\"shelf\" ><path d=\"M145 202 v50.0 L355 357\" fill=\"none\" stroke=\"#FFFEF9\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M145 202 v50.0 L355 357\" fill=\"none\" stroke=\"#AF6417\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><ellipse cx=\"355\" cy=\"357\" rx=\"8\" ry=\"8\" fill=\"#AF6417\" stroke=\"#FFFEF9\" stroke-width=\"3\" /><text x=\"145\" y=\"186\" text-anchor=\"middle\" style=\"font-size:39px;font-weight:600;fill:#AF6417;paint-order:stroke;stroke:#F3F0EA;stroke-width:6px;stroke-linejoin:round\">Ring</text></g><g id=\"leaflets\" ><path d=\"M758 595 v-42.7 L561 534\" fill=\"none\" stroke=\"#FFFEF9\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M758 595 v-42.7 L561 534\" fill=\"none\" stroke=\"#252F40\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><ellipse cx=\"561\" cy=\"534\" rx=\"8\" ry=\"8\" fill=\"#252F40\" stroke=\"#FFFEF9\" stroke-width=\"3\" /><text x=\"758\" y=\"638\" text-anchor=\"middle\" style=\"font-size:38px;font-weight:600;fill:#252F40;paint-order:stroke;stroke:#F3F0EA;stroke-width:6px;stroke-linejoin:round\">Leaflets</text></g><g id=\"jet\" ><path d=\"M772 319 v50.0 L450 457\" fill=\"none\" stroke=\"#FFFEF9\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M772 319 v50.0 L450 457\" fill=\"none\" stroke=\"#285199\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><ellipse cx=\"450\" cy=\"457\" rx=\"8\" ry=\"8\" fill=\"#285199\" stroke=\"#FFFEF9\" stroke-width=\"3\" /><text x=\"772\" y=\"303\" text-anchor=\"middle\" style=\"font-size:36px;font-weight:600;fill:#285199;paint-order:stroke;stroke:#F3F0EA;stroke-width:6px;stroke-linejoin:round\">Fast jet</text></g><g id=\"resist\" ><text x=\"449\" y=\"48\" text-anchor=\"middle\" style=\"font-size:39px;font-weight:600;fill:#B9323D;paint-order:stroke;stroke:#F3F0EA;stroke-width:6px;stroke-linejoin:round\">Pressure rises</text></g><g id=\"press\" ><path d=\"M342 238 L296 192 M296 218 V192 H322 M556 238 L602 192 M576 192 H602 V218\" fill=\"none\" stroke=\"#B9323D\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /></g><path id=\"narrow0\" d=\"M339 243 C388 312 440 314 436 374 Q429 514 405 687\" fill=\"none\" stroke=\"none\" stroke-width=\"0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path id=\"free0\" d=\"M334 241 Q384 400 383 664\" fill=\"none\" stroke=\"none\" stroke-width=\"0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path id=\"narrow1\" d=\"M450 243 C450 312 450 314 450 374 Q450 514 451 687\" fill=\"none\" stroke=\"none\" stroke-width=\"0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path id=\"free1\" d=\"M450 241 Q450 400 450 664\" fill=\"none\" stroke=\"none\" stroke-width=\"0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path id=\"narrow2\" d=\"M561 243 C512 312 460 314 464 374 Q471 514 497 687\" fill=\"none\" stroke=\"none\" stroke-width=\"0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path id=\"free2\" d=\"M566 241 Q516 400 517 664\" fill=\"none\" stroke=\"none\" stroke-width=\"0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" />\n</svg>\n",
+   "hidden": [],
+   "steps": [
+    {
+     "cue": "open",
+     "do": "to",
+     "target": "#leafl",
+     "dur": 1.4,
+     "note": "The native leaflets can open.",
+     "to": {
+      "attr": {
+       "d": "M273 422 C331 439 323 568 363 606 Q319 580 309 521 Q298 455 273 440 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#leafr",
+     "dur": 1.4,
+     "to": {
+      "attr": {
+       "d": "M632 422 C598 421 556 533 534 577 Q566 563 591 508 Q613 451 630 440 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#lc,#lchi",
+     "dur": 1.4,
+     "to": {
+      "attr": {
+       "d": "M319 748 L363 606 M374 790 L330 558"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#rc,#rchi",
+     "dur": 1.4,
+     "to": {
+      "attr": {
+       "d": "M592 718 L534 577 M535 765 L570 540"
+      }
+     }
+    },
+    {
+     "do": "show",
+     "target": "#leaflets",
+     "at": 1.12
+    },
+    {
+     "cue": "ring",
+     "do": "show",
+     "target": "#shelf",
+     "note": "The ring leaves only a narrow inlet."
+    },
+    {
+     "do": "pulse",
+     "target": "#ring",
+     "at": 0.46,
+     "times": 2,
+     "scale": 1.035
+    },
+    {
+     "cue": "jet",
+     "do": "show",
+     "target": "#jet",
+     "note": "The highest speed is at the tight opening."
+    },
+    {
+     "cue": "jet",
+     "do": "flow",
+     "path": "#narrow0",
+     "dur": 1.15,
+     "count": 6,
+     "r": 8,
+     "color": "#FFFEF9"
+    },
+    {
+     "cue": "jet",
+     "do": "flow",
+     "path": "#narrow1",
+     "dur": 1.2449999999999999,
+     "count": 6,
+     "r": 8,
+     "color": "#285199"
+    },
+    {
+     "cue": "jet",
+     "do": "flow",
+     "path": "#narrow2",
+     "dur": 1.3399999999999999,
+     "count": 6,
+     "r": 8,
+     "color": "#FFFEF9"
+    },
+    {
+     "cue": "pressure",
+     "do": "hide",
+     "target": "#jet"
+    },
+    {
+     "do": "show",
+     "target": "#press,#resist",
+     "at": 0.2,
+     "note": "Pressure builds **upstream** of the ring."
+    },
+    {
+     "do": "to",
+     "target": "#press",
+     "at": 0.4,
+     "dur": 0.6,
+     "repeat": 2,
+     "yoyo": true,
+     "to": {
+      "y": -29
+     }
+    }
+   ],
+   "pause": 0.95
+  },
+  {
+   "type": "draw",
+   "title": "Keep the moving parts",
+   "say": "{lift}Lift the fibrous shelf away from the valve. {free}The inlet is wider now. {fill}Blood can pass between the same two leaflets, with less resistance.",
+   "svg": "<svg viewBox=\"0 0 900 920\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><radialGradient id=\"Keepthemovinpink\" cx=\".37\" cy=\".28\" r=\".8\"><stop offset=\"0.000\" stop-color=\"#FEB4A2\"/><stop offset=\"0.333\" stop-color=\"#E68076\"/><stop offset=\"0.667\" stop-color=\"#BA5357\"/><stop offset=\"1.000\" stop-color=\"#7C303B\"/></radialGradient><radialGradient id=\"Keepthemovinbluepool\" cx=\".37\" cy=\".28\" r=\".8\"><stop offset=\"0.000\" stop-color=\"#E2F6FC\"/><stop offset=\"0.333\" stop-color=\"#B6D6F2\"/><stop offset=\"0.667\" stop-color=\"#82A6D6\"/><stop offset=\"1.000\" stop-color=\"#4963A1\"/></radialGradient><radialGradient id=\"Keepthemovinredpool\" cx=\".37\" cy=\".28\" r=\".8\"><stop offset=\"0.000\" stop-color=\"#FFE8D9\"/><stop offset=\"0.333\" stop-color=\"#FAC2AA\"/><stop offset=\"0.667\" stop-color=\"#EB8A81\"/><stop offset=\"1.000\" stop-color=\"#B34A59\"/></radialGradient><radialGradient id=\"Keepthemovinmixed\" cx=\".37\" cy=\".28\" r=\".8\"><stop offset=\"0.000\" stop-color=\"#EFDAED\"/><stop offset=\"0.500\" stop-color=\"#C79BC7\"/><stop offset=\"1.000\" stop-color=\"#82558A\"/></radialGradient><radialGradient id=\"Keepthemovintissue\" cx=\".37\" cy=\".28\" r=\".8\"><stop offset=\"0.000\" stop-color=\"#FFFFEF\"/><stop offset=\"0.333\" stop-color=\"#F9E7BB\"/><stop offset=\"0.667\" stop-color=\"#DBAD72\"/><stop offset=\"1.000\" stop-color=\"#AC7547\"/></radialGradient><linearGradient id=\"Keepthemovincuff\" x2=\"1\" y2=\"0\"><stop offset=\"0.000\" stop-color=\"#798B93\"/><stop offset=\"0.333\" stop-color=\"#FFFEF4\"/><stop offset=\"0.667\" stop-color=\"#BCD4D8\"/><stop offset=\"1.000\" stop-color=\"#57727B\"/></linearGradient><radialGradient id=\"Keepthemovinmist\"><stop stop-color=\"#35213C\" stop-opacity=\".69\"/><stop offset=\"1\" stop-color=\"#35213C\" stop-opacity=\"0\"/></radialGradient></defs><ellipse cx=\"449\" cy=\"868\" rx=\"275\" ry=\"34\" fill=\"url(#Keepthemovinmist)\" stroke=\"none\" stroke-width=\"3\" opacity=\".24\"/><path d=\"M254 428 C100 310 148 92 387 76 C702 33 838 297 643 432 C827 571 645 831 492 871 C241 880 105 622 254 428 Z\" fill=\"url(#Keepthemovinpink)\" stroke=\"#833940\" stroke-width=\"5\" stroke-linejoin=\"round\" /><path d=\"M284 432 C126 288 230 113 404 113 C671 99 742 291 618 432 Q724 624 511 810 C298 824 194 635 284 432 Z\" fill=\"url(#Keepthemovinredpool)\" stroke=\"#A34541\" stroke-width=\"4\" stroke-linejoin=\"round\" /><path d=\"M244 175 Q340 57 538 107\" fill=\"none\" stroke=\"#fff\" stroke-width=\"14\" stroke-linecap=\"round\" opacity=\"0.58\"/><text x=\"449\" y=\"196\" text-anchor=\"middle\" style=\"font-size:48px;font-weight:600;fill:#B9323D;paint-order:stroke;stroke:#F3F0EA;stroke-width:6px;stroke-linejoin:round\">LA</text><text x=\"455\" y=\"738\" text-anchor=\"middle\" style=\"font-size:48px;font-weight:600;fill:#B9323D;paint-order:stroke;stroke:#F3F0EA;stroke-width:6px;stroke-linejoin:round\">LV</text><path id=\"lc\" d=\"M319 748 L363 606 M374 790 L330 558\" fill=\"none\" stroke=\"#93612E\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path id=\"lchi\" d=\"M319 748 L363 606 M374 790 L330 558\" fill=\"none\" stroke=\"#FFE8BB\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path id=\"rc\" d=\"M592 718 L534 577 M535 765 L570 540\" fill=\"none\" stroke=\"#93612E\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path id=\"rchi\" d=\"M592 718 L534 577 M535 765 L570 540\" fill=\"none\" stroke=\"#FFE8BB\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><g><defs><radialGradient id=\"s5k5\" cx=\"0.3\" cy=\"0.25\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#F4C6BA\"/><stop offset=\".5\" stop-color=\"#E7A193\"/><stop offset=\"1\" stop-color=\"#C97868\"/></radialGradient></defs><path class=\"body\" d=\"M298 723 Q314 637 363 739 L425 821 Q340 815 298 723 Z\" fill=\"url(#s5k5)\" stroke=\"#A9574A\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/></g><g><defs><radialGradient id=\"s5k6\" cx=\"0.3\" cy=\"0.25\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#F4C6BA\"/><stop offset=\".5\" stop-color=\"#E7A193\"/><stop offset=\"1\" stop-color=\"#C97868\"/></radialGradient></defs><path class=\"body\" d=\"M576 686 Q650 638 612 735 Q573 816 492 838 Z\" fill=\"url(#s5k6)\" stroke=\"#A9574A\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/></g><path id=\"leafl\" d=\"M273 422 C331 439 323 568 363 606 Q319 580 309 521 Q298 455 273 440 Z\" fill=\"url(#Keepthemovintissue)\" stroke=\"#835929\" stroke-width=\"5\" stroke-linejoin=\"round\" /><path id=\"leafr\" d=\"M632 422 C598 421 556 533 534 577 Q566 563 591 508 Q613 451 630 440 Z\" fill=\"url(#Keepthemovintissue)\" stroke=\"#835929\" stroke-width=\"5\" stroke-linejoin=\"round\" /><g id=\"ring\" ><g><defs><radialGradient id=\"s5k7\" cx=\"0.3\" cy=\"0.25\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#F6DC93\"/><stop offset=\".5\" stop-color=\"#E6B94F\"/><stop offset=\"1\" stop-color=\"#C3952E\"/></radialGradient></defs><path class=\"body\" d=\"M230 347 Q285 325 424 360 Q434 383 405 383 Q281 356 258 387 Z\" fill=\"url(#s5k7)\" stroke=\"#9A7420\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/></g><g><defs><radialGradient id=\"s5k8\" cx=\"0.3\" cy=\"0.25\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#F6DC93\"/><stop offset=\".5\" stop-color=\"#E6B94F\"/><stop offset=\"1\" stop-color=\"#C3952E\"/></radialGradient></defs><path class=\"body\" d=\"M674 347 Q606 325 474 360 Q463 383 498 383 Q622 356 646 387 Z\" fill=\"url(#s5k8)\" stroke=\"#9A7420\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/></g></g><g id=\"shelf\" ><path d=\"M145 202 v50.0 L355 357\" fill=\"none\" stroke=\"#FFFEF9\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M145 202 v50.0 L355 357\" fill=\"none\" stroke=\"#AF6417\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><ellipse cx=\"355\" cy=\"357\" rx=\"8\" ry=\"8\" fill=\"#AF6417\" stroke=\"#FFFEF9\" stroke-width=\"3\" /><text x=\"145\" y=\"186\" text-anchor=\"middle\" style=\"font-size:39px;font-weight:600;fill:#AF6417;paint-order:stroke;stroke:#F3F0EA;stroke-width:6px;stroke-linejoin:round\">Ring</text></g><g id=\"leaflets\" ><path d=\"M758 595 v-42.7 L561 534\" fill=\"none\" stroke=\"#FFFEF9\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M758 595 v-42.7 L561 534\" fill=\"none\" stroke=\"#252F40\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><ellipse cx=\"561\" cy=\"534\" rx=\"8\" ry=\"8\" fill=\"#252F40\" stroke=\"#FFFEF9\" stroke-width=\"3\" /><text x=\"758\" y=\"638\" text-anchor=\"middle\" style=\"font-size:38px;font-weight:600;fill:#252F40;paint-order:stroke;stroke:#F3F0EA;stroke-width:6px;stroke-linejoin:round\">Leaflets</text></g><g id=\"jet\" ><path d=\"M772 319 v50.0 L450 457\" fill=\"none\" stroke=\"#FFFEF9\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M772 319 v50.0 L450 457\" fill=\"none\" stroke=\"#285199\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><ellipse cx=\"450\" cy=\"457\" rx=\"8\" ry=\"8\" fill=\"#285199\" stroke=\"#FFFEF9\" stroke-width=\"3\" /><text x=\"772\" y=\"303\" text-anchor=\"middle\" style=\"font-size:36px;font-weight:600;fill:#285199;paint-order:stroke;stroke:#F3F0EA;stroke-width:6px;stroke-linejoin:round\">Fast jet</text></g><g id=\"resist\" ><text x=\"449\" y=\"48\" text-anchor=\"middle\" style=\"font-size:39px;font-weight:600;fill:#B9323D;paint-order:stroke;stroke:#F3F0EA;stroke-width:6px;stroke-linejoin:round\">Pressure rises</text></g><g id=\"press\" ><path d=\"M342 238 L296 192 M296 218 V192 H322 M556 238 L602 192 M576 192 H602 V218\" fill=\"none\" stroke=\"#B9323D\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /></g><path id=\"narrow0\" d=\"M339 243 C388 312 440 314 436 374 Q429 514 405 687\" fill=\"none\" stroke=\"none\" stroke-width=\"0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path id=\"free0\" d=\"M334 241 Q384 400 383 664\" fill=\"none\" stroke=\"none\" stroke-width=\"0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path id=\"narrow1\" d=\"M450 243 C450 312 450 314 450 374 Q450 514 451 687\" fill=\"none\" stroke=\"none\" stroke-width=\"0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path id=\"free1\" d=\"M450 241 Q450 400 450 664\" fill=\"none\" stroke=\"none\" stroke-width=\"0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path id=\"narrow2\" d=\"M561 243 C512 312 460 314 464 374 Q471 514 497 687\" fill=\"none\" stroke=\"none\" stroke-width=\"0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path id=\"free2\" d=\"M566 241 Q516 400 517 664\" fill=\"none\" stroke=\"none\" stroke-width=\"0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" />\n</svg>\n",
+   "hidden": [
+    "#press,#resist,#jet"
+   ],
+   "steps": [
+    {
+     "cue": "lift",
+     "do": "show",
+     "target": "#shelf",
+     "note": "Excise the obstructing tissue."
+    },
+    {
+     "do": "to",
+     "target": "#ring",
+     "at": 0.37,
+     "dur": 1.76,
+     "to": {
+      "y": -280,
+      "scale": 0.71,
+      "svgOrigin": "450 364"
+     }
+    },
+    {
+     "do": "hide",
+     "target": "#shelf",
+     "at": 0.45
+    },
+    {
+     "do": "hide",
+     "target": "#ring",
+     "at": 1.88,
+     "dur": 0.57
+    },
+    {
+     "cue": "free",
+     "do": "show",
+     "target": "#leaflets",
+     "note": "The mitral leaflets stay in place."
+    },
+    {
+     "cue": "fill",
+     "do": "flow",
+     "path": "#free0",
+     "dur": 1.8,
+     "count": 6,
+     "r": 11,
+     "color": "#FFFEF9"
+    },
+    {
+     "cue": "fill",
+     "do": "flow",
+     "path": "#free1",
+     "dur": 1.87,
+     "count": 6,
+     "r": 11,
+     "color": "#FFFEF9"
+    },
+    {
+     "cue": "fill",
+     "do": "flow",
+     "path": "#free2",
+     "dur": 1.94,
+     "count": 6,
+     "r": 11,
+     "color": "#FFFEF9"
+    },
+    {
+     "do": "to",
+     "target": "#leaflets",
+     "dur": 0.4,
+     "note": "The same valve now has a **wider inlet.**",
+     "to": {
+      "opacity": 0.8
+     }
+    }
+   ],
+   "pause": 0.95
+  },
+  {
+   "type": "recap",
+   "say": "{key}Identify the level of obstruction. {answer}When the shelf is the problem, remove the shelf.",
+   "lines": [
+    {
+     "cue": "key",
+     "text": "**Above** the valve, on the atrial side"
+    }
+   ],
+   "answer": "C · **Resect the supramitral ring**"
+  }
+ ],
+ "look": "plate"
+}
