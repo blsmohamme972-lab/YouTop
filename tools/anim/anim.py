@@ -62,6 +62,9 @@ def clean_say(say):
 # ------------------------------------------------------------------ voice
 
 async def tts(text, voice, cache):
+    if model := os.environ.get("YOUTOP_KOKORO"):
+        from kokoro_voice import synthesize
+        return synthesize(text, model, cache, float(os.getenv("YOUTOP_KOKORO_SPEED", ".925")))
     if model := os.environ.get("YOUTOP_PIPER"):
         from piper_voice import synthesize
         return synthesize(text, model, cache, float(os.getenv("YOUTOP_PIPER_LENGTH", "1.11")))
@@ -164,7 +167,7 @@ def voice(board, build):
     for a, b in zip(captions, captions[1:]):
         # Aligned speech can have contiguous words. Leave room for the player's
         # fade-out and fade-in, keeping the last word of even a fast line visible.
-        if os.environ.get("YOUTOP_PIPER"):
+        if os.environ.get("YOUTOP_PIPER") or os.environ.get("YOUTOP_KOKORO"):
             a["t1"] = min(a["t1"], max(a["words"][-1]["t"] + 0.04, b["t0"] - 0.20))
         a["t1"] = min(a["t1"], b["t0"] - 0.02)
     sound += bytes(max(0, 2 * int(RATE * duration) - len(sound)))

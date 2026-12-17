@@ -97,10 +97,37 @@ stands), works through them in this order; this section is rewritten as each par
    - **GOOD: MedCosmos 15** (`medcos-q0015`). The owner likes that lesson as it is: look at its picture and story
      before writing the redone MedCosmos lessons, and make them like it.
 
+## SESATS 13 case walkthroughs, December 17, 2026
+
+[Ten more animations are live](https://github.com/blsmohamme972-lab/YouTop/commit/d0b70f5fa78e47cc2bc265dd2ab56731f648a2aa).
+SESATS 13 has **41 animated lessons out of 195**. All ten additions are in Questions 301–400.
+Sync, open Books and enter a full ID such as `sesat-q0326`. Open the lesson and choose Animation.
+The original questions, keys, explanations, stories, IDs and revisions are unchanged.
+
+| Question | What the learner sees | Clinical reference |
+| --- | --- | --- |
+| 309 | The small ring persists after muscle resection. The aortic root moves onto the LV outlet. | [Bex–Nikaidoh](https://pmc.ncbi.nlm.nih.gov/articles/PMC7859148/) |
+| 311 | Four body flow units and three lung flow units exchange equal amounts of oxygen. | [Shunt ratio](https://www.cardiacsurgery.org.uk/coronary-angiography.html) |
+| 312 | The graft stays open while a small pulmonary artery relaxes. | [Nitric oxide after shunt placement](https://pubmed.ncbi.nlm.nih.gov/12440639/) |
+| 314 | Chordae converge on one muscle. The learner checks the inflow, outflow and arch, then an echo. | [Parachute valve associations](https://pubmed.ncbi.nlm.nih.gov/19185158/) |
+| 315 | The stitch line moves onto the surrounding pericardium, clear of the vein openings. | [Sutureless repair review](https://pmc.ncbi.nlm.nih.gov/articles/PMC9095923/) |
+| 320 | Ductal flow continues when the atrial exit disappears. | [HLHS guidelines](https://academic.oup.com/ejcts/article/58/3/416/5898365) |
+| 321 | Venous blood crosses the roof baffle. A second patch closes the low defect. | [Left superior vena caval diversion](https://pubmed.ncbi.nlm.nih.gov/2946268/) |
+| 323 | The RV ejects against elevated pressure. Additional lung return fills the LV. | [Duct size and pulmonary pressure](https://pmc.ncbi.nlm.nih.gov/articles/PMC7934417/) |
+| 324 | A scan, a high-velocity jet and an open ASD localize the urgent problem to venous drainage. | [PCICS guidance](https://www.pcics.org/wp-content/uploads/Total-Anomalous-Pulmonary-Venous-Return.pdf#page=7) |
+| 326 | The actual monitor trace leads into two contractions with different valve timing on one scale. | [AV dissociation](https://www.ncbi.nlm.nih.gov/sites/books/NBK563205/) |
+
+The scripts under `drafts/johns-hopkins-2016/anim/src/l/sesat/` share anatomical details from
+`clue_atlas.py` and `flow_atlas.py`. The 19 drawings and five annotated figures run in the existing app.
+See [continuous scene narration](animation-guide.md#continuous-scene-narration) for the local voice.
+All 10 previews passed. The app player passed 20 Chromium runs covering 1,294 sampled moments across
+360 × 640 and 412 × 860. The public catalog, book, chapter and all 10 bundles matched the local build
+byte for byte. A physical phone test and independent clinical review remain outstanding.
+
 ## SESATS 13 animations for December 17, 2026
 
 [Published ten congenital surgery animations](https://github.com/blsmohamme972-lab/YouTop/commit/ab54c7cc495b6463a4f1422df29b0ffa3559fcb1).
-SESATS 13 now has **31 animations across 195 lessons**. The earlier 21 are Q1–16 and Q25–29.
+The first set brought SESATS 13 to **31 animations across 195 lessons**. The earlier 21 are Q1–16 and Q25–29.
 The ten additions below were absent from the live book and the drafts in PR #206 at the time of publication.
 All ten retain the existing question, answer key, story, explanation, media, lesson ID and revision.
 The app downloads the new Animation tabs on sync.

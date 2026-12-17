@@ -1,0 +1,180 @@
+{
+ "id": "sesat-q0312",
+ "topic": "Beyond the shunt",
+ "source": "SESAT 13 · Q312",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "A premature baby with pulmonary atresia has a new shunt. {sat}Saturation sits in the low sixties. {patent}The shunt is wide open and the heart squeezes well. {ask}What could improve lung flow?",
+   "text": "After a **right systemic-to-pulmonary shunt** and duct ligation, the baby remains blue.",
+   "facts": [
+    {
+     "cue": "sat",
+     "text": "SpO₂ low 60s"
+    },
+    {
+     "cue": "patent",
+     "text": "Shunt open"
+    },
+    {
+     "cue": "patent",
+     "text": "Diastolic BP 40 mmHg"
+    }
+   ],
+   "ask": "What is the best next step in this case?",
+   "pause": 1.35
+  },
+  {
+   "type": "answer",
+   "say": "Look beyond the shunt. Try {reveal}inhaled nitric oxide. {state}It relaxes small arteries inside the lungs, so blood can get through more easily.",
+   "options": [
+    "Give inhaled nitric oxide",
+    "Give vasopressin",
+    "Convert to a central shunt",
+    "Give a heparin bolus"
+   ],
+   "correct": 0,
+   "statement": "**Inhaled nitric oxide** can lower pulmonary vascular resistance and improve shunt flow."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "figure",
+   "say": "{start}This is the route from the body artery to the lungs. {open}The scan shows an open connection. {end}And there is still pressure to drive blood through it. So what could slow the flow downstream?",
+   "title": "Where is the resistance?",
+   "image": "lib:images/pediatric-cardiology-2024/fig-1-p1169.jpg",
+   "cite": "Pediatric Cardiology (2024), Fig. 1, p. 1169",
+   "marks": [
+    {
+     "cue": "start",
+     "kind": "ring",
+     "x": 0.299,
+     "y": 0.128,
+     "r": 0.053,
+     "note": "The graft starts at a branch of the aorta."
+    },
+    {
+     "cue": "open",
+     "kind": "pointer",
+     "x": 0.292,
+     "y": 0.316,
+     "note": "The shunt is **patent** on echo."
+    },
+    {
+     "cue": "end",
+     "kind": "ring",
+     "x": 0.302,
+     "y": 0.483,
+     "r": 0.065,
+     "note": "Diastolic pressure is maintained at 40 mmHg."
+    }
+   ],
+   "pause": 0.95
+  },
+  {
+   "type": "draw",
+   "title": "Inside the lung",
+   "say": "{tight}Look at this small artery beside an air sac. When its muscle tightens, {slow}even an open shunt delivers little blood. {inhale}Inhaled nitric oxide reaches the ventilated air sac. {relax}The muscle relaxes, the channel widens, and {flow}more blood can pass.",
+   "svg": "<svg viewBox=\"0 0 900 920\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><radialGradient id=\"Insidethelunpink\" cx=\".37\" cy=\".28\" r=\".8\"><stop offset=\"0.000\" stop-color=\"#FEB4A2\"/><stop offset=\"0.333\" stop-color=\"#E68076\"/><stop offset=\"0.667\" stop-color=\"#BA5357\"/><stop offset=\"1.000\" stop-color=\"#7C303B\"/></radialGradient><radialGradient id=\"Insidethelunbluepool\" cx=\".37\" cy=\".28\" r=\".8\"><stop offset=\"0.000\" stop-color=\"#E2F6FC\"/><stop offset=\"0.333\" stop-color=\"#B6D6F2\"/><stop offset=\"0.667\" stop-color=\"#82A6D6\"/><stop offset=\"1.000\" stop-color=\"#4963A1\"/></radialGradient><radialGradient id=\"Insidethelunredpool\" cx=\".37\" cy=\".28\" r=\".8\"><stop offset=\"0.000\" stop-color=\"#FFE8D9\"/><stop offset=\"0.333\" stop-color=\"#FAC2AA\"/><stop offset=\"0.667\" stop-color=\"#EB8A81\"/><stop offset=\"1.000\" stop-color=\"#B34A59\"/></radialGradient><radialGradient id=\"Insidethelunmixed\" cx=\".37\" cy=\".28\" r=\".8\"><stop offset=\"0.000\" stop-color=\"#EFDAED\"/><stop offset=\"0.500\" stop-color=\"#C79BC7\"/><stop offset=\"1.000\" stop-color=\"#82558A\"/></radialGradient><radialGradient id=\"Insidetheluntissue\" cx=\".37\" cy=\".28\" r=\".8\"><stop offset=\"0.000\" stop-color=\"#FFFFEF\"/><stop offset=\"0.333\" stop-color=\"#F9E7BB\"/><stop offset=\"0.667\" stop-color=\"#DBAD72\"/><stop offset=\"1.000\" stop-color=\"#AC7547\"/></radialGradient><linearGradient id=\"Insidetheluncuff\" x2=\"1\" y2=\"0\"><stop offset=\"0.000\" stop-color=\"#798B93\"/><stop offset=\"0.333\" stop-color=\"#FFFEF4\"/><stop offset=\"0.667\" stop-color=\"#BCD4D8\"/><stop offset=\"1.000\" stop-color=\"#57727B\"/></linearGradient><radialGradient id=\"Insidethelunmist\"><stop stop-color=\"#35213C\" stop-opacity=\".69\"/><stop offset=\"1\" stop-color=\"#35213C\" stop-opacity=\"0\"/></radialGradient></defs><ellipse cx=\"450\" cy=\"837\" rx=\"310\" ry=\"34\" fill=\"url(#Insidethelunmist)\" stroke=\"none\" stroke-width=\"3\" opacity=\".24\"/><g><path d=\"M253 130 Q328 251 435 241\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#A8935F\" stroke-width=\"97\"/><mask id=\"s4k1\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M253 130 Q328 251 435 241\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"91\"/></mask><g mask=\"url(#s4k1)\"><path class=\"dk\" d=\"M253 130 Q328 251 435 241\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D5C49B\" stroke-width=\"91\"/><path class=\"body\" d=\"M253 130 Q328 251 435 241\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#EDE1C6\" stroke-width=\"72.8\" transform=\"translate(-6.4 -7.3)\"/><path class=\"hi\" d=\"M253 130 Q328 251 435 241\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F8F0DC\" stroke-width=\"27.3\" transform=\"translate(-13.7 -15.5)\" opacity=\".85\"/></g></g><g transform=\"rotate(61 253 130)\"><ellipse cx=\"253\" cy=\"130\" rx=\"18.2\" ry=\"47.0\" fill=\"#F8F0DC\" stroke=\"#A8935F\" stroke-width=\"3\"/><ellipse cx=\"253\" cy=\"130\" rx=\"11.8\" ry=\"32.8\" fill=\"#7C6B41\"/></g><ellipse cx=\"486\" cy=\"192\" rx=\"106\" ry=\"106\" fill=\"url(#Insidetheluntissue)\" stroke=\"#B6845A\" stroke-width=\"6\" /><ellipse cx=\"486\" cy=\"192\" rx=\"87\" ry=\"87\" fill=\"#FFF5D7\" stroke=\"none\" stroke-width=\"3\" /><ellipse cx=\"598\" cy=\"251\" rx=\"113\" ry=\"113\" fill=\"url(#Insidetheluntissue)\" stroke=\"#B6845A\" stroke-width=\"6\" /><ellipse cx=\"598\" cy=\"251\" rx=\"94\" ry=\"94\" fill=\"#FFF5D7\" stroke=\"none\" stroke-width=\"3\" /><ellipse cx=\"578\" cy=\"344\" rx=\"106\" ry=\"106\" fill=\"url(#Insidetheluntissue)\" stroke=\"#B6845A\" stroke-width=\"6\" /><ellipse cx=\"578\" cy=\"344\" rx=\"87\" ry=\"87\" fill=\"#FFF5D7\" stroke=\"none\" stroke-width=\"3\" /><ellipse cx=\"435\" cy=\"345\" rx=\"108\" ry=\"108\" fill=\"url(#Insidetheluntissue)\" stroke=\"#B6845A\" stroke-width=\"6\" /><ellipse cx=\"435\" cy=\"345\" rx=\"89\" ry=\"89\" fill=\"#FFF5D7\" stroke=\"none\" stroke-width=\"3\" /><ellipse cx=\"394\" cy=\"251\" rx=\"93\" ry=\"93\" fill=\"url(#Insidetheluntissue)\" stroke=\"#B6845A\" stroke-width=\"6\" /><ellipse cx=\"394\" cy=\"251\" rx=\"74\" ry=\"74\" fill=\"#FFF5D7\" stroke=\"none\" stroke-width=\"3\" /><ellipse cx=\"505\" cy=\"271\" rx=\"115\" ry=\"115\" fill=\"#FFF5D7\" stroke=\"none\" stroke-width=\"3\" /><g ><path d=\"M177 309 v-9.8 L422 295\" fill=\"none\" stroke=\"#FFFEF9\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M177 309 v-9.8 L422 295\" fill=\"none\" stroke=\"#AF6417\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><ellipse cx=\"422\" cy=\"295\" rx=\"8\" ry=\"8\" fill=\"#AF6417\" stroke=\"#FFFEF9\" stroke-width=\"3\" /><text x=\"177\" y=\"353\" text-anchor=\"middle\" style=\"font-size:39px;font-weight:600;fill:#AF6417;paint-order:stroke;stroke:#F3F0EA;stroke-width:6px;stroke-linejoin:round\">Air sac</text></g><g><path d=\"M62 618 H838\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#A9574A\" stroke-width=\"234\"/><mask id=\"s4k2\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M62 618 H838\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"228\"/></mask><g mask=\"url(#s4k2)\"><path class=\"dk\" d=\"M62 618 H838\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#C97868\" stroke-width=\"228\"/><path class=\"body\" d=\"M62 618 H838\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#E7A193\" stroke-width=\"182.4\" transform=\"translate(-16.0 -18.2)\"/><path class=\"hi\" d=\"M62 618 H838\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F4C6BA\" stroke-width=\"68.4\" transform=\"translate(-34.2 -38.8)\" opacity=\".85\"/></g></g><g transform=\"rotate(0 60 618)\"><ellipse cx=\"60\" cy=\"618\" rx=\"45.6\" ry=\"115.5\" fill=\"#F4C6BA\" stroke=\"#A9574A\" stroke-width=\"3\"/><ellipse cx=\"60\" cy=\"618\" rx=\"29.6\" ry=\"82.1\" fill=\"#7C3A30\"/></g><g transform=\"rotate(0 838 618)\"><ellipse cx=\"838\" cy=\"618\" rx=\"45.6\" ry=\"115.5\" fill=\"#F4C6BA\" stroke=\"#A9574A\" stroke-width=\"3\"/><ellipse cx=\"838\" cy=\"618\" rx=\"29.6\" ry=\"82.1\" fill=\"#7C3A30\"/></g><path d=\"M96 507 q-51 112 0 222\" fill=\"none\" stroke=\"#A25548\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M105 513 q-46 108 2 210\" fill=\"none\" stroke=\"#fff\" stroke-width=\"9\" stroke-linecap=\"round\" opacity=\"0.62\"/><path d=\"M142 507 q-51 112 0 222\" fill=\"none\" stroke=\"#A25548\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M151 513 q-46 108 2 210\" fill=\"none\" stroke=\"#fff\" stroke-width=\"9\" stroke-linecap=\"round\" opacity=\"0.62\"/><path d=\"M188 507 q-51 112 0 222\" fill=\"none\" stroke=\"#A25548\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M197 513 q-46 108 2 210\" fill=\"none\" stroke=\"#fff\" stroke-width=\"9\" stroke-linecap=\"round\" opacity=\"0.62\"/><path d=\"M234 507 q-51 112 0 222\" fill=\"none\" stroke=\"#A25548\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M243 513 q-46 108 2 210\" fill=\"none\" stroke=\"#fff\" stroke-width=\"9\" stroke-linecap=\"round\" opacity=\"0.62\"/><path d=\"M280 507 q-51 112 0 222\" fill=\"none\" stroke=\"#A25548\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M289 513 q-46 108 2 210\" fill=\"none\" stroke=\"#fff\" stroke-width=\"9\" stroke-linecap=\"round\" opacity=\"0.62\"/><path d=\"M326 507 q-51 112 0 222\" fill=\"none\" stroke=\"#A25548\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M335 513 q-46 108 2 210\" fill=\"none\" stroke=\"#fff\" stroke-width=\"9\" stroke-linecap=\"round\" opacity=\"0.62\"/><path d=\"M372 507 q-51 112 0 222\" fill=\"none\" stroke=\"#A25548\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M381 513 q-46 108 2 210\" fill=\"none\" stroke=\"#fff\" stroke-width=\"9\" stroke-linecap=\"round\" opacity=\"0.62\"/><path d=\"M418 507 q-51 112 0 222\" fill=\"none\" stroke=\"#A25548\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M427 513 q-46 108 2 210\" fill=\"none\" stroke=\"#fff\" stroke-width=\"9\" stroke-linecap=\"round\" opacity=\"0.62\"/><path d=\"M464 507 q-51 112 0 222\" fill=\"none\" stroke=\"#A25548\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M473 513 q-46 108 2 210\" fill=\"none\" stroke=\"#fff\" stroke-width=\"9\" stroke-linecap=\"round\" opacity=\"0.62\"/><path d=\"M510 507 q-51 112 0 222\" fill=\"none\" stroke=\"#A25548\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M519 513 q-46 108 2 210\" fill=\"none\" stroke=\"#fff\" stroke-width=\"9\" stroke-linecap=\"round\" opacity=\"0.62\"/><path d=\"M556 507 q-51 112 0 222\" fill=\"none\" stroke=\"#A25548\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M565 513 q-46 108 2 210\" fill=\"none\" stroke=\"#fff\" stroke-width=\"9\" stroke-linecap=\"round\" opacity=\"0.62\"/><path d=\"M602 507 q-51 112 0 222\" fill=\"none\" stroke=\"#A25548\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M611 513 q-46 108 2 210\" fill=\"none\" stroke=\"#fff\" stroke-width=\"9\" stroke-linecap=\"round\" opacity=\"0.62\"/><path d=\"M648 507 q-51 112 0 222\" fill=\"none\" stroke=\"#A25548\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M657 513 q-46 108 2 210\" fill=\"none\" stroke=\"#fff\" stroke-width=\"9\" stroke-linecap=\"round\" opacity=\"0.62\"/><path d=\"M694 507 q-51 112 0 222\" fill=\"none\" stroke=\"#A25548\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M703 513 q-46 108 2 210\" fill=\"none\" stroke=\"#fff\" stroke-width=\"9\" stroke-linecap=\"round\" opacity=\"0.62\"/><path d=\"M740 507 q-51 112 0 222\" fill=\"none\" stroke=\"#A25548\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M749 513 q-46 108 2 210\" fill=\"none\" stroke=\"#fff\" stroke-width=\"9\" stroke-linecap=\"round\" opacity=\"0.62\"/><path d=\"M786 507 q-51 112 0 222\" fill=\"none\" stroke=\"#A25548\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M795 513 q-46 108 2 210\" fill=\"none\" stroke=\"#fff\" stroke-width=\"9\" stroke-linecap=\"round\" opacity=\"0.62\"/><path id=\"channel\" d=\"M52 545 Q450 651 849 545 L849 691 Q450 585 52 691 Z\" fill=\"url(#Insidethelunbluepool)\" stroke=\"#37589C\" stroke-width=\"5\" stroke-linejoin=\"round\" /><path id=\"narrow\" d=\"M60 618 H840\" fill=\"none\" stroke=\"none\" stroke-width=\"0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path id=\"b1\" d=\"M60 582 H840\" fill=\"none\" stroke=\"none\" stroke-width=\"0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path id=\"b2\" d=\"M60 653 H840\" fill=\"none\" stroke=\"none\" stroke-width=\"0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><g id=\"tight\" ><path d=\"M438 806 v-50.0 L456 680\" fill=\"none\" stroke=\"#FFFEF9\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M438 806 v-50.0 L456 680\" fill=\"none\" stroke=\"#B9323D\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><ellipse cx=\"456\" cy=\"680\" rx=\"8\" ry=\"8\" fill=\"#B9323D\" stroke=\"#FFFEF9\" stroke-width=\"3\" /><text x=\"438\" y=\"850\" text-anchor=\"middle\" style=\"font-size:39px;font-weight:600;fill:#B9323D;paint-order:stroke;stroke:#F3F0EA;stroke-width:6px;stroke-linejoin:round\">Tight muscle</text></g><g id=\"wide\" ><path d=\"M438 806 v-50.0 L456 718\" fill=\"none\" stroke=\"#FFFEF9\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M438 806 v-50.0 L456 718\" fill=\"none\" stroke=\"#086E68\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><ellipse cx=\"456\" cy=\"718\" rx=\"8\" ry=\"8\" fill=\"#086E68\" stroke=\"#FFFEF9\" stroke-width=\"3\" /><text x=\"438\" y=\"850\" text-anchor=\"middle\" style=\"font-size:39px;font-weight:600;fill:#086E68;paint-order:stroke;stroke:#F3F0EA;stroke-width:6px;stroke-linejoin:round\">Lower resistance</text></g><path id=\"gas\" d=\"M233 101 Q295 252 473 264 Q519 279 525 520\" fill=\"none\" stroke=\"none\" stroke-width=\"0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><text id=\"no\" x=\"560\" y=\"139\" text-anchor=\"middle\" style=\"font-size:50px;font-weight:600;fill:#086E68;paint-order:stroke;stroke:#F3F0EA;stroke-width:6px;stroke-linejoin:round\">NO</text>\n</svg>\n",
+   "hidden": [],
+   "steps": [
+    {
+     "cue": "tight",
+     "do": "show",
+     "target": "#tight",
+     "note": "Small pulmonary arteries can restrict flow **beyond** the graft."
+    },
+    {
+     "cue": "slow",
+     "do": "flow",
+     "path": "#narrow",
+     "dur": 4.6,
+     "count": 5,
+     "r": 10,
+     "color": "#FFFEF9",
+     "until": "flow"
+    },
+    {
+     "cue": "inhale",
+     "do": "show",
+     "target": "#no",
+     "note": "Nitric oxide diffuses into vascular smooth muscle."
+    },
+    {
+     "cue": "inhale",
+     "do": "flow",
+     "path": "#gas",
+     "dur": 2.1,
+     "count": 6,
+     "r": 12,
+     "color": "#0D8880"
+    },
+    {
+     "cue": "relax",
+     "do": "hide",
+     "target": "#tight"
+    },
+    {
+     "do": "to",
+     "target": "#channel",
+     "dur": 1.4,
+     "to": {
+      "attr": {
+       "d": "M52 545 Q450 542 849 545 L849 691 Q450 694 52 691 Z"
+      }
+     }
+    },
+    {
+     "do": "show",
+     "target": "#wide",
+     "at": 1.55,
+     "note": "A wider lumen lets more blood pass at the same driving pressure."
+    },
+    {
+     "cue": "flow",
+     "do": "flow",
+     "path": "#narrow",
+     "dur": 1.7,
+     "count": 7,
+     "r": 13,
+     "color": "#FFFEF9"
+    },
+    {
+     "cue": "flow",
+     "do": "flow",
+     "path": "#b1",
+     "dur": 1.75,
+     "count": 6,
+     "r": 12,
+     "color": "#FFFEF9",
+     "at": 0.1
+    },
+    {
+     "cue": "flow",
+     "do": "flow",
+     "path": "#b2",
+     "dur": 1.6,
+     "count": 6,
+     "r": 12,
+     "color": "#FFFEF9",
+     "at": 0.22
+    }
+   ],
+   "pause": 0.95
+  },
+  {
+   "type": "recap",
+   "say": "{key}An open shunt can still have low flow. {answer}Here, target resistance inside the lungs.",
+   "lines": [
+    {
+     "cue": "key",
+     "text": "**Open shunt** with persistent cyanosis"
+    }
+   ],
+   "answer": "A · **Inhaled nitric oxide**"
+  }
+ ],
+ "look": "plate"
+}

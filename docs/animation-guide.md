@@ -312,8 +312,8 @@ from an anatomy atlas. `drafts/johns-hopkins-2016/anim/src/atlas.py` holds the k
 
 For an English storyboard with a local voice, install the optional alignment package in your Python
 environment and point `YOUTOP_PIPER` to an aligned Piper ONNX voice. The matching `.onnx.json` belongs
-beside the model. The SESATS 13 congenital lessons used `en_US-ryan-high`. The existing voice service
-remains the default when the variable is unset.
+beside the model. The first December 17 SESATS 13 set used `en_US-ryan-high`. The existing voice service
+remains the default when neither local voice is selected.
 
 ```sh
 python3 -m pip install 'piper-tts[alignment]==1.9.2'
@@ -326,6 +326,37 @@ sets the speech length scale (default 1.11). Keep a given voice and scale throug
 Each sentence is synthesized locally. The builder maps its phoneme durations onto the original
 words so captions, reveals and path motion use the same clock. Spell out numbers and abbreviations
 in the narration. A missing model or missing alignment stops the build.
+
+### Continuous scene narration
+
+The second December 17 set (Q309–326, ten selected cases) uses a local Kokoro v1.0 voice.
+One model call speaks a whole scene. The same inference supplies the alignment for the drawings
+and captions. The app receives ordinary AAC audio and timestamps in its existing animation format.
+
+Download the full-precision `kokoro-v1.0.onnx` and `voices-v1.0.bin` from the
+[Kokoro ONNX model release](https://github.com/thewh1teagle/kokoro-onnx/releases/tag/model-files-v1.0).
+Keep both outside the checkout. After the usual setup, make a separate copy that exposes
+the duration predictor. The destination must be a new file beside the voice bank.
+
+```sh
+python3 -m pip install kokoro-onnx==0.6.1 misaki==0.9.4 onnx phonemizer espeakng-loader
+cd /path/to/YouTop
+python3 tools/anim/kokoro_voice.py /path/to/voices/kokoro-v1.0.onnx /path/to/voices/timed.onnx
+export YOUTOP_KOKORO=/path/to/voices/timed.onnx
+python3 drafts/johns-hopkins-2016/anim/src/run.py sesat:309
+```
+
+Keep `YOUTOP_KOKORO` set through attachment. It takes precedence over `YOUTOP_PIPER`.
+The default speed for this set is 0.925. Change it with `YOUTOP_KOKORO_SPEED` and recheck the
+timing. Model files stay local. Pronunciation overrides live in `tools/anim/kokoro_voice.py`.
+Use plain English, write out numbers and abbreviations, and split scenes that exceed the
+510-symbol input limit. Recheck every pronunciation change against the sound and captions.
+
+The second set uses figures from the usual image library. Q326 also reads the existing monitor
+image at `.content/books/sesat-13/media/figure-q0326.png`. Include that path in the content
+worktree if it is sparse. View the waveform marks before attaching.
+
+### Playback checks
 
 After attaching a batch, check the bundles with Playwright and an AAC-capable Chromium.
 

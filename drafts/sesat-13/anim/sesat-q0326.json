@@ -1,0 +1,304 @@
+{
+ "id": "sesat-q0326",
+ "topic": "The spike on the monitor",
+ "source": "SESAT 13 · Q326",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "Two hours after a ventricular defect is closed, a toddler becomes hypotensive. {rate}The heart rate is a hundred and eighty. {cvp}Look at those sharp peaks in central venous pressure. {ask}What makes them so tall?",
+   "text": "A **17-month-old** becomes hypotensive after VSD repair. The venous trace shows large peaks.",
+   "facts": [
+    {
+     "cue": "rate",
+     "text": "HR 180/min"
+    },
+    {
+     "cue": "cvp",
+     "text": "BP 63/42 mmHg"
+    }
+   ],
+   "ask": "Which waveform explains the peaks?",
+   "pause": 1.35
+  },
+  {
+   "type": "answer",
+   "say": "These are {reveal}cannon A waves. {state}The atrium contracts when the tricuspid valve is already closed. The two chambers have lost their timing.",
+   "options": [
+    "Cannon A waves from lost AV synchrony",
+    "Dominant A waves from tricuspid stenosis",
+    "Dominant V waves from tricuspid regurgitation",
+    "Exaggerated x descent from tamponade"
+   ],
+   "correct": 0,
+   "statement": "**Cannon A waves** occur when the right atrium contracts against a closed tricuspid valve."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "figure",
+   "say": "{trace}Find the central venous pressure line. {peak}Follow it up to this narrow peak. {again}There it is again. To understand that pressure pulse, slow the heartbeat down.",
+   "title": "Read the bedside trace",
+   "image": "../../../.content/books/sesat-13/media/figure-q0326.png",
+   "cite": "SESATS 13, Q326 · postoperative monitor",
+   "marks": [
+    {
+     "cue": "trace",
+     "kind": "box",
+     "x": 0.002,
+     "y": 0.631,
+     "w": 0.302,
+     "h": 0.134,
+     "note": "Read the **CVP** trace, one row above LAP."
+    },
+    {
+     "cue": "peak",
+     "kind": "ring",
+     "x": 0.119,
+     "y": 0.698,
+     "r": 0.02,
+     "note": "Follow the rapid rise in central venous pressure."
+    },
+    {
+     "cue": "again",
+     "kind": "ring",
+     "x": 0.172,
+     "y": 0.696,
+     "r": 0.021,
+     "note": "The next beat shows the same abrupt pressure rise."
+    }
+   ],
+   "crop": {
+    "x": 0,
+    "y": 0.225,
+    "w": 0.354,
+    "h": 0.772
+   },
+   "pause": 0.95
+  },
+  {
+   "type": "draw",
+   "title": "When the timing is right",
+   "say": "{open}Here the tricuspid valve is open. {squeeze}The right atrium squeezes and blood moves forward into the ventricle. {small}That makes a small pressure wave. {close}Only then does the ventricle squeeze the valve shut.",
+   "svg": "<svg viewBox=\"0 0 900 920\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><radialGradient id=\"Whenthetiminpink\" cx=\".37\" cy=\".28\" r=\".8\"><stop offset=\"0.000\" stop-color=\"#FEB4A2\"/><stop offset=\"0.333\" stop-color=\"#E68076\"/><stop offset=\"0.667\" stop-color=\"#BA5357\"/><stop offset=\"1.000\" stop-color=\"#7C303B\"/></radialGradient><radialGradient id=\"Whenthetiminbluepool\" cx=\".37\" cy=\".28\" r=\".8\"><stop offset=\"0.000\" stop-color=\"#E2F6FC\"/><stop offset=\"0.333\" stop-color=\"#B6D6F2\"/><stop offset=\"0.667\" stop-color=\"#82A6D6\"/><stop offset=\"1.000\" stop-color=\"#4963A1\"/></radialGradient><radialGradient id=\"Whenthetiminredpool\" cx=\".37\" cy=\".28\" r=\".8\"><stop offset=\"0.000\" stop-color=\"#FFE8D9\"/><stop offset=\"0.333\" stop-color=\"#FAC2AA\"/><stop offset=\"0.667\" stop-color=\"#EB8A81\"/><stop offset=\"1.000\" stop-color=\"#B34A59\"/></radialGradient><radialGradient id=\"Whenthetiminmixed\" cx=\".37\" cy=\".28\" r=\".8\"><stop offset=\"0.000\" stop-color=\"#EFDAED\"/><stop offset=\"0.500\" stop-color=\"#C79BC7\"/><stop offset=\"1.000\" stop-color=\"#82558A\"/></radialGradient><radialGradient id=\"Whenthetimintissue\" cx=\".37\" cy=\".28\" r=\".8\"><stop offset=\"0.000\" stop-color=\"#FFFFEF\"/><stop offset=\"0.333\" stop-color=\"#F9E7BB\"/><stop offset=\"0.667\" stop-color=\"#DBAD72\"/><stop offset=\"1.000\" stop-color=\"#AC7547\"/></radialGradient><linearGradient id=\"Whenthetimincuff\" x2=\"1\" y2=\"0\"><stop offset=\"0.000\" stop-color=\"#798B93\"/><stop offset=\"0.333\" stop-color=\"#FFFEF4\"/><stop offset=\"0.667\" stop-color=\"#BCD4D8\"/><stop offset=\"1.000\" stop-color=\"#57727B\"/></linearGradient><radialGradient id=\"Whenthetiminmist\"><stop stop-color=\"#35213C\" stop-opacity=\".69\"/><stop offset=\"1\" stop-color=\"#35213C\" stop-opacity=\"0\"/></radialGradient></defs><g><path d=\"M413 40 Q405 82 412 189\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#3F4D94\" stroke-width=\"107\"/><mask id=\"s4k1\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M413 40 Q405 82 412 189\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"101\"/></mask><g mask=\"url(#s4k1)\"><path class=\"dk\" d=\"M413 40 Q405 82 412 189\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#5B6EBA\" stroke-width=\"101\"/><path class=\"body\" d=\"M413 40 Q405 82 412 189\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#7F92D6\" stroke-width=\"80.8\" transform=\"translate(-7.1 -8.1)\"/><path class=\"hi\" d=\"M413 40 Q405 82 412 189\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#AEBBEC\" stroke-width=\"30.3\" transform=\"translate(-15.1 -17.2)\" opacity=\".85\"/></g></g><g transform=\"rotate(90 413 40)\"><ellipse cx=\"413\" cy=\"40\" rx=\"20.2\" ry=\"52.0\" fill=\"#AEBBEC\" stroke=\"#3F4D94\" stroke-width=\"3\"/><ellipse cx=\"413\" cy=\"40\" rx=\"13.1\" ry=\"36.4\" fill=\"#2C3670\"/></g><g id=\"rv\" ><g transform=\"translate(443 451) scale(-0.8 0.8)\"><g><defs><radialGradient id=\"s4k2\" cx=\"0.3\" cy=\"0.25\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#F4C6BA\"/><stop offset=\".5\" stop-color=\"#E7A193\"/><stop offset=\"1\" stop-color=\"#C97868\"/></radialGradient></defs><path class=\"body\" d=\"M-154 -97 C-130 -236 97 -223 143 -109 C198 11 87 208 -8 218 C-113 185 -178 43 -154 -97 Z\" fill=\"url(#s4k2)\" stroke=\"#A9574A\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/></g><path d=\"M-109 -91 C-95 -175 80 -179 104 -83 C138 44 22 117 2 163 C-43 118 -126 19 -109 -91 Z\" fill=\"url(#Whenthetiminbluepool)\" stroke=\"#37589C\" stroke-width=\"4\" stroke-linejoin=\"round\" /><path d=\"M-132 -66 Q-125 -162 -40 -168\" fill=\"none\" stroke=\"#fff\" stroke-width=\"10\" stroke-linecap=\"round\" opacity=\"0.58\"/><path d=\"M-68 20 l20 17 l2 24\" fill=\"none\" stroke=\"#834346\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" opacity=\".4\"/><path d=\"M-54 48 l20 17 l2 24\" fill=\"none\" stroke=\"#834346\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" opacity=\".4\"/><path d=\"M-40 76 l20 17 l2 24\" fill=\"none\" stroke=\"#834346\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" opacity=\".4\"/><path d=\"M68 20 l-20 17 l-2 24\" fill=\"none\" stroke=\"#834346\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" opacity=\".4\"/><path d=\"M54 48 l-20 17 l-2 24\" fill=\"none\" stroke=\"#834346\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" opacity=\".4\"/><path d=\"M40 76 l-20 17 l-2 24\" fill=\"none\" stroke=\"#834346\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" opacity=\".4\"/></g></g><g id=\"ra\" ><g><defs><radialGradient id=\"s4k3\" cx=\"0.3\" cy=\"0.25\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#F4C6BA\"/><stop offset=\".5\" stop-color=\"#E7A193\"/><stop offset=\"1\" stop-color=\"#C97868\"/></radialGradient></defs><path class=\"body\" d=\"M314 346 C175 336 184 90 332 104 Q518 67 599 162 Q694 280 570 349 Z\" fill=\"url(#s4k3)\" stroke=\"#A9574A\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/></g><ellipse cx=\"424\" cy=\"230\" rx=\"176\" ry=\"102\" fill=\"url(#Whenthetiminbluepool)\" stroke=\"#37589C\" stroke-width=\"4\" /></g><path d=\"M306 243 Q442 269 576 237 L546 438 Q441 506 349 442 Z\" fill=\"url(#Whenthetiminbluepool)\" stroke=\"none\" stroke-width=\"3\" stroke-linejoin=\"round\" /><text x=\"346\" y=\"213\" text-anchor=\"middle\" style=\"font-size:44px;font-weight:600;fill:#285199;paint-order:stroke;stroke:#F3F0EA;stroke-width:6px;stroke-linejoin:round\">RA</text><text x=\"468\" y=\"523\" text-anchor=\"middle\" style=\"font-size:44px;font-weight:600;fill:#285199;paint-order:stroke;stroke:#F3F0EA;stroke-width:6px;stroke-linejoin:round\">RV</text><g id=\"left\" ><path d=\"M308 361 Q375 344 381 439\" fill=\"none\" stroke=\"#6A4138\" stroke-width=\"19\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M308 361 Q375 344 381 439\" fill=\"none\" stroke=\"#FFEDC0\" stroke-width=\"13\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /></g><g id=\"right\" ><path d=\"M576 361 Q513 344 506 439\" fill=\"none\" stroke=\"#6A4138\" stroke-width=\"19\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M576 361 Q513 344 506 439\" fill=\"none\" stroke=\"#FFEDC0\" stroke-width=\"13\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /></g><g id=\"open\" ><path d=\"M710 301 v37.8 L475 355\" fill=\"none\" stroke=\"#FFFEF9\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M710 301 v37.8 L475 355\" fill=\"none\" stroke=\"#086E68\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><ellipse cx=\"475\" cy=\"355\" rx=\"8\" ry=\"8\" fill=\"#086E68\" stroke=\"#FFFEF9\" stroke-width=\"3\" /><text x=\"710\" y=\"285\" text-anchor=\"middle\" style=\"font-size:43px;font-weight:600;fill:#086E68;paint-order:stroke;stroke:#F3F0EA;stroke-width:6px;stroke-linejoin:round\">Open</text></g><g id=\"shut\" ><path d=\"M709 306 v41.3 L447 365\" fill=\"none\" stroke=\"#FFFEF9\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M709 306 v41.3 L447 365\" fill=\"none\" stroke=\"#B9323D\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><ellipse cx=\"447\" cy=\"365\" rx=\"8\" ry=\"8\" fill=\"#B9323D\" stroke=\"#FFFEF9\" stroke-width=\"3\" /><text x=\"709\" y=\"290\" text-anchor=\"middle\" style=\"font-size:43px;font-weight:600;fill:#B9323D;paint-order:stroke;stroke:#F3F0EA;stroke-width:6px;stroke-linejoin:round\">Closed</text></g><path id=\"through\" d=\"M421 146 Q454 308 440 512\" fill=\"none\" stroke=\"none\" stroke-width=\"0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path id=\"caval\" d=\"M443 342 Q402 184 415 43\" fill=\"none\" stroke=\"none\" stroke-width=\"0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><g id=\"squeeze\" ><path d=\"M134 121 L193 166 L134 211 M723 121 L668 166 L723 211\" fill=\"none\" stroke=\"#AF6417\" stroke-width=\"19\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /></g><path d=\"M100 653 H786\" fill=\"none\" stroke=\"#C8BBB1\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"6 10\"/><path d=\"M100 706 H786\" fill=\"none\" stroke=\"#C8BBB1\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"6 10\"/><path d=\"M100 759 H786\" fill=\"none\" stroke=\"#C8BBB1\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"6 10\"/><path d=\"M100 813 H786\" fill=\"none\" stroke=\"#C8BBB1\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"6 10\"/><path d=\"M100 637 V829 H805\" fill=\"none\" stroke=\"#252F40\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><text x=\"95\" y=\"590\" text-anchor=\"start\" style=\"font-size:44px;font-weight:600;fill:#285199;paint-order:stroke;stroke:#F3F0EA;stroke-width:6px;stroke-linejoin:round\">CVP</text><text x=\"786\" y=\"881\" text-anchor=\"end\" style=\"font-size:37px;font-weight:600;fill:#252F40;paint-order:stroke;stroke:#F3F0EA;stroke-width:6px;stroke-linejoin:round\">Time →</text><path id=\"pressure\" d=\"M100 813 H261 C336 813 346 757 425 757 C507 757 505 813 587 813 H786\" fill=\"none\" stroke=\"#086E68\" stroke-width=\"12\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><g id=\"dot\" ><ellipse cx=\"425\" cy=\"757\" rx=\"22\" ry=\"22\" fill=\"none\" stroke=\"#252F40\" stroke-width=\"12\" /><ellipse cx=\"425\" cy=\"757\" rx=\"22\" ry=\"22\" fill=\"none\" stroke=\"#FFDA66\" stroke-width=\"7\" /></g><text id=\"wave\" x=\"675\" y=\"722\" text-anchor=\"middle\" style=\"font-size:43px;font-weight:600;fill:#086E68;paint-order:stroke;stroke:#F3F0EA;stroke-width:6px;stroke-linejoin:round\">Small A</text>\n</svg>\n",
+   "hidden": [],
+   "steps": [
+    {
+     "cue": "open",
+     "do": "show",
+     "target": "#open",
+     "note": "Normal timing · the atrium contracts **first.**"
+    },
+    {
+     "cue": "squeeze",
+     "do": "show",
+     "target": "#squeeze",
+     "dur": 0.36
+    },
+    {
+     "cue": "squeeze",
+     "do": "to",
+     "target": "#ra",
+     "dur": 1.15,
+     "at": 0.12,
+     "to": {
+      "scaleX": 0.79,
+      "scaleY": 0.85,
+      "svgOrigin": "421 329"
+     }
+    },
+    {
+     "cue": "squeeze",
+     "do": "hide",
+     "target": "#squeeze",
+     "at": 1.44,
+     "dur": 0.33
+    },
+    {
+     "cue": "squeeze",
+     "do": "flow",
+     "path": "#through",
+     "dur": 1.42,
+     "count": 5,
+     "r": 12,
+     "color": "#FFFEF9",
+     "until": "small"
+    },
+    {
+     "cue": "squeeze",
+     "do": "draw",
+     "target": "#pressure",
+     "dur": 3.4
+    },
+    {
+     "cue": "small",
+     "do": "show",
+     "target": "#dot,#wave",
+     "note": "Atrial contraction produces the normal **a wave.**"
+    },
+    {
+     "cue": "close",
+     "do": "hide",
+     "target": "#open"
+    },
+    {
+     "cue": "close",
+     "do": "to",
+     "target": "#rv",
+     "dur": 0.78,
+     "at": 0.49,
+     "to": {
+      "scale": 0.86,
+      "svgOrigin": "443 361"
+     }
+    },
+    {
+     "cue": "close",
+     "do": "to",
+     "target": "#left path",
+     "dur": 0.5,
+     "at": 0.49,
+     "to": {
+      "attr": {
+       "d": "M308 361 Q390 327 443 369"
+      }
+     }
+    },
+    {
+     "cue": "close",
+     "do": "to",
+     "target": "#right path",
+     "dur": 0.5,
+     "at": 0.49,
+     "to": {
+      "attr": {
+       "d": "M576 361 Q503 327 443 369"
+      }
+     }
+    },
+    {
+     "cue": "close",
+     "do": "show",
+     "target": "#shut",
+     "at": 1.01
+    }
+   ],
+   "pause": 0.95
+  },
+  {
+   "type": "draw",
+   "title": "When the beats collide",
+   "say": "{shut}This time the ventricle squeezes first. The valve shuts. {hit}Now the atrium contracts. With the exit closed, {back}pressure travels back into the veins. {spike}See the difference in height? That sudden spike is the cannon A wave.",
+   "svg": "<svg viewBox=\"0 0 900 920\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><radialGradient id=\"Whenthebeatspink\" cx=\".37\" cy=\".28\" r=\".8\"><stop offset=\"0.000\" stop-color=\"#FEB4A2\"/><stop offset=\"0.333\" stop-color=\"#E68076\"/><stop offset=\"0.667\" stop-color=\"#BA5357\"/><stop offset=\"1.000\" stop-color=\"#7C303B\"/></radialGradient><radialGradient id=\"Whenthebeatsbluepool\" cx=\".37\" cy=\".28\" r=\".8\"><stop offset=\"0.000\" stop-color=\"#E2F6FC\"/><stop offset=\"0.333\" stop-color=\"#B6D6F2\"/><stop offset=\"0.667\" stop-color=\"#82A6D6\"/><stop offset=\"1.000\" stop-color=\"#4963A1\"/></radialGradient><radialGradient id=\"Whenthebeatsredpool\" cx=\".37\" cy=\".28\" r=\".8\"><stop offset=\"0.000\" stop-color=\"#FFE8D9\"/><stop offset=\"0.333\" stop-color=\"#FAC2AA\"/><stop offset=\"0.667\" stop-color=\"#EB8A81\"/><stop offset=\"1.000\" stop-color=\"#B34A59\"/></radialGradient><radialGradient id=\"Whenthebeatsmixed\" cx=\".37\" cy=\".28\" r=\".8\"><stop offset=\"0.000\" stop-color=\"#EFDAED\"/><stop offset=\"0.500\" stop-color=\"#C79BC7\"/><stop offset=\"1.000\" stop-color=\"#82558A\"/></radialGradient><radialGradient id=\"Whenthebeatstissue\" cx=\".37\" cy=\".28\" r=\".8\"><stop offset=\"0.000\" stop-color=\"#FFFFEF\"/><stop offset=\"0.333\" stop-color=\"#F9E7BB\"/><stop offset=\"0.667\" stop-color=\"#DBAD72\"/><stop offset=\"1.000\" stop-color=\"#AC7547\"/></radialGradient><linearGradient id=\"Whenthebeatscuff\" x2=\"1\" y2=\"0\"><stop offset=\"0.000\" stop-color=\"#798B93\"/><stop offset=\"0.333\" stop-color=\"#FFFEF4\"/><stop offset=\"0.667\" stop-color=\"#BCD4D8\"/><stop offset=\"1.000\" stop-color=\"#57727B\"/></linearGradient><radialGradient id=\"Whenthebeatsmist\"><stop stop-color=\"#35213C\" stop-opacity=\".69\"/><stop offset=\"1\" stop-color=\"#35213C\" stop-opacity=\"0\"/></radialGradient></defs><g><path d=\"M413 40 Q405 82 412 189\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#3F4D94\" stroke-width=\"107\"/><mask id=\"s5k4\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M413 40 Q405 82 412 189\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"101\"/></mask><g mask=\"url(#s5k4)\"><path class=\"dk\" d=\"M413 40 Q405 82 412 189\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#5B6EBA\" stroke-width=\"101\"/><path class=\"body\" d=\"M413 40 Q405 82 412 189\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#7F92D6\" stroke-width=\"80.8\" transform=\"translate(-7.1 -8.1)\"/><path class=\"hi\" d=\"M413 40 Q405 82 412 189\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#AEBBEC\" stroke-width=\"30.3\" transform=\"translate(-15.1 -17.2)\" opacity=\".85\"/></g></g><g transform=\"rotate(90 413 40)\"><ellipse cx=\"413\" cy=\"40\" rx=\"20.2\" ry=\"52.0\" fill=\"#AEBBEC\" stroke=\"#3F4D94\" stroke-width=\"3\"/><ellipse cx=\"413\" cy=\"40\" rx=\"13.1\" ry=\"36.4\" fill=\"#2C3670\"/></g><g id=\"rv\" ><g transform=\"translate(443 451) scale(-0.8 0.8)\"><g><defs><radialGradient id=\"s5k5\" cx=\"0.3\" cy=\"0.25\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#F4C6BA\"/><stop offset=\".5\" stop-color=\"#E7A193\"/><stop offset=\"1\" stop-color=\"#C97868\"/></radialGradient></defs><path class=\"body\" d=\"M-154 -97 C-130 -236 97 -223 143 -109 C198 11 87 208 -8 218 C-113 185 -178 43 -154 -97 Z\" fill=\"url(#s5k5)\" stroke=\"#A9574A\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/></g><path d=\"M-109 -91 C-95 -175 80 -179 104 -83 C138 44 22 117 2 163 C-43 118 -126 19 -109 -91 Z\" fill=\"url(#Whenthebeatsbluepool)\" stroke=\"#37589C\" stroke-width=\"4\" stroke-linejoin=\"round\" /><path d=\"M-132 -66 Q-125 -162 -40 -168\" fill=\"none\" stroke=\"#fff\" stroke-width=\"10\" stroke-linecap=\"round\" opacity=\"0.58\"/><path d=\"M-68 20 l20 17 l2 24\" fill=\"none\" stroke=\"#834346\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" opacity=\".4\"/><path d=\"M-54 48 l20 17 l2 24\" fill=\"none\" stroke=\"#834346\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" opacity=\".4\"/><path d=\"M-40 76 l20 17 l2 24\" fill=\"none\" stroke=\"#834346\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" opacity=\".4\"/><path d=\"M68 20 l-20 17 l-2 24\" fill=\"none\" stroke=\"#834346\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" opacity=\".4\"/><path d=\"M54 48 l-20 17 l-2 24\" fill=\"none\" stroke=\"#834346\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" opacity=\".4\"/><path d=\"M40 76 l-20 17 l-2 24\" fill=\"none\" stroke=\"#834346\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" opacity=\".4\"/></g></g><g id=\"ra\" ><g><defs><radialGradient id=\"s5k6\" cx=\"0.3\" cy=\"0.25\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#F4C6BA\"/><stop offset=\".5\" stop-color=\"#E7A193\"/><stop offset=\"1\" stop-color=\"#C97868\"/></radialGradient></defs><path class=\"body\" d=\"M314 346 C175 336 184 90 332 104 Q518 67 599 162 Q694 280 570 349 Z\" fill=\"url(#s5k6)\" stroke=\"#A9574A\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/></g><ellipse cx=\"424\" cy=\"230\" rx=\"176\" ry=\"102\" fill=\"url(#Whenthebeatsbluepool)\" stroke=\"#37589C\" stroke-width=\"4\" /></g><path d=\"M306 243 Q442 269 576 237 L546 438 Q441 506 349 442 Z\" fill=\"url(#Whenthebeatsbluepool)\" stroke=\"none\" stroke-width=\"3\" stroke-linejoin=\"round\" /><text x=\"346\" y=\"213\" text-anchor=\"middle\" style=\"font-size:44px;font-weight:600;fill:#285199;paint-order:stroke;stroke:#F3F0EA;stroke-width:6px;stroke-linejoin:round\">RA</text><text x=\"468\" y=\"523\" text-anchor=\"middle\" style=\"font-size:44px;font-weight:600;fill:#285199;paint-order:stroke;stroke:#F3F0EA;stroke-width:6px;stroke-linejoin:round\">RV</text><g id=\"left\" ><path d=\"M308 361 Q375 344 381 439\" fill=\"none\" stroke=\"#6A4138\" stroke-width=\"19\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M308 361 Q375 344 381 439\" fill=\"none\" stroke=\"#FFEDC0\" stroke-width=\"13\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /></g><g id=\"right\" ><path d=\"M576 361 Q513 344 506 439\" fill=\"none\" stroke=\"#6A4138\" stroke-width=\"19\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M576 361 Q513 344 506 439\" fill=\"none\" stroke=\"#FFEDC0\" stroke-width=\"13\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /></g><g id=\"open\" ><path d=\"M710 301 v37.8 L475 355\" fill=\"none\" stroke=\"#FFFEF9\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M710 301 v37.8 L475 355\" fill=\"none\" stroke=\"#086E68\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><ellipse cx=\"475\" cy=\"355\" rx=\"8\" ry=\"8\" fill=\"#086E68\" stroke=\"#FFFEF9\" stroke-width=\"3\" /><text x=\"710\" y=\"285\" text-anchor=\"middle\" style=\"font-size:43px;font-weight:600;fill:#086E68;paint-order:stroke;stroke:#F3F0EA;stroke-width:6px;stroke-linejoin:round\">Open</text></g><g id=\"shut\" ><path d=\"M709 306 v41.3 L447 365\" fill=\"none\" stroke=\"#FFFEF9\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M709 306 v41.3 L447 365\" fill=\"none\" stroke=\"#B9323D\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><ellipse cx=\"447\" cy=\"365\" rx=\"8\" ry=\"8\" fill=\"#B9323D\" stroke=\"#FFFEF9\" stroke-width=\"3\" /><text x=\"709\" y=\"290\" text-anchor=\"middle\" style=\"font-size:43px;font-weight:600;fill:#B9323D;paint-order:stroke;stroke:#F3F0EA;stroke-width:6px;stroke-linejoin:round\">Closed</text></g><path id=\"through\" d=\"M421 146 Q454 308 440 512\" fill=\"none\" stroke=\"none\" stroke-width=\"0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path id=\"caval\" d=\"M443 342 Q402 184 415 43\" fill=\"none\" stroke=\"none\" stroke-width=\"0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><g id=\"squeeze\" ><path d=\"M134 121 L193 166 L134 211 M723 121 L668 166 L723 211\" fill=\"none\" stroke=\"#AF6417\" stroke-width=\"19\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /></g><path d=\"M100 653 H786\" fill=\"none\" stroke=\"#C8BBB1\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"6 10\"/><path d=\"M100 706 H786\" fill=\"none\" stroke=\"#C8BBB1\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"6 10\"/><path d=\"M100 759 H786\" fill=\"none\" stroke=\"#C8BBB1\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"6 10\"/><path d=\"M100 813 H786\" fill=\"none\" stroke=\"#C8BBB1\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"6 10\"/><path d=\"M100 637 V829 H805\" fill=\"none\" stroke=\"#252F40\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><text x=\"95\" y=\"590\" text-anchor=\"start\" style=\"font-size:44px;font-weight:600;fill:#285199;paint-order:stroke;stroke:#F3F0EA;stroke-width:6px;stroke-linejoin:round\">CVP</text><text x=\"786\" y=\"881\" text-anchor=\"end\" style=\"font-size:37px;font-weight:600;fill:#252F40;paint-order:stroke;stroke:#F3F0EA;stroke-width:6px;stroke-linejoin:round\">Time →</text><path d=\"M100 813 H261 C336 813 346 757 425 757 C507 757 505 813 587 813 H786\" fill=\"none\" stroke=\"#97ADBB\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"10 12\"/><path id=\"pressure\" d=\"M100 813 H309 C389 813 391 653 425 653 C462 653 465 813 554 813 H786\" fill=\"none\" stroke=\"#B9323D\" stroke-width=\"12\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><g id=\"dot\" ><ellipse cx=\"425\" cy=\"653\" rx=\"22\" ry=\"22\" fill=\"none\" stroke=\"#252F40\" stroke-width=\"12\" /><ellipse cx=\"425\" cy=\"653\" rx=\"22\" ry=\"22\" fill=\"none\" stroke=\"#FFDA66\" stroke-width=\"7\" /></g><text id=\"wave\" x=\"675\" y=\"707\" text-anchor=\"middle\" style=\"font-size:43px;font-weight:600;fill:#B9323D;paint-order:stroke;stroke:#F3F0EA;stroke-width:6px;stroke-linejoin:round\">Cannon A</text>\n</svg>\n",
+   "hidden": [
+    "#open"
+   ],
+   "steps": [
+    {
+     "cue": "shut",
+     "do": "to",
+     "target": "#rv",
+     "dur": 0.78,
+     "at": 0.79,
+     "to": {
+      "scale": 0.86,
+      "svgOrigin": "443 361"
+     }
+    },
+    {
+     "cue": "shut",
+     "do": "to",
+     "target": "#left path",
+     "dur": 0.5,
+     "at": 0.79,
+     "to": {
+      "attr": {
+       "d": "M308 361 Q390 327 443 369"
+      }
+     }
+    },
+    {
+     "cue": "shut",
+     "do": "to",
+     "target": "#right path",
+     "dur": 0.5,
+     "at": 0.79,
+     "to": {
+      "attr": {
+       "d": "M576 361 Q503 327 443 369"
+      }
+     }
+    },
+    {
+     "cue": "shut",
+     "do": "show",
+     "target": "#shut",
+     "at": 1.31
+    },
+    {
+     "cue": "hit",
+     "do": "show",
+     "target": "#squeeze",
+     "dur": 0.36
+    },
+    {
+     "cue": "hit",
+     "do": "to",
+     "target": "#ra",
+     "dur": 1.15,
+     "at": 0.12,
+     "to": {
+      "scaleX": 0.79,
+      "scaleY": 0.85,
+      "svgOrigin": "421 329"
+     }
+    },
+    {
+     "cue": "hit",
+     "do": "hide",
+     "target": "#squeeze",
+     "at": 1.44,
+     "dur": 0.33
+    },
+    {
+     "cue": "hit",
+     "do": "draw",
+     "target": "#pressure",
+     "at": 1.72,
+     "dur": 4.4,
+     "note": "The atrium pushes against a closed tricuspid valve."
+    },
+    {
+     "cue": "back",
+     "do": "flow",
+     "path": "#caval",
+     "dur": 1.35,
+     "count": 6,
+     "r": 13,
+     "color": "#FFDA66",
+     "until": "spike"
+    },
+    {
+     "cue": "spike",
+     "do": "show",
+     "target": "#dot,#wave",
+     "note": "The **cannon a wave** towers over the normal wave in gray."
+    }
+   ],
+   "pause": 0.95
+  },
+  {
+   "type": "recap",
+   "say": "{key}Ask what the valve was doing when the atrium squeezed. {answer}It was closed. That is the timing problem.",
+   "lines": [
+    {
+     "cue": "key",
+     "text": "**Atrial contraction** against a closed valve"
+    }
+   ],
+   "answer": "A · **Cannon A waves**"
+  }
+ ],
+ "look": "plate"
+}
