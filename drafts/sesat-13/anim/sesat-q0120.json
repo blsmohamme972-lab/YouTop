@@ -1,0 +1,354 @@
+{
+ "id": "sesat-q0120",
+ "std": 3,
+ "topic": "Aortic stenosis with a stretched tricuspid annulus",
+ "source": "SESAT 13 · Q120",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. A woman with severe symptomatic aortic stenosis at low surgical risk also has moderate tricuspid regurgitation, with an annulus of forty-two millimetres. The best treatment?",
+   "text": "Severe aortic stenosis, mean gradient 57 mmHg, surgical risk 3%. **Moderate tricuspid regurgitation,** enlarged right ventricle, **annulus 42 mm.** Normal pulmonary pressures.",
+   "ask": "The best treatment?"
+  },
+  {
+   "type": "answer",
+   "say": "The answer is {reveal}B. {state}Aortic valve replacement, with tricuspid annuloplasty.",
+   "options": [
+    "Surgical aortic valve replacement alone",
+    "Surgical aortic valve replacement with tricuspid annuloplasty",
+    "Surgical aortic valve replacement with tricuspid valve replacement",
+    "Transcatheter aortic valve replacement"
+   ],
+   "correct": 1,
+   "statement": "**AVR** with **tricuspid annuloplasty.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Two valves, one operation",
+   "say": "{a}The aortic valve is stiff and narrow: at low risk, it is replaced surgically. {t}The tricuspid leaflets are normal, but their annulus has stretched to forty-two millimetres, {g}so they no longer meet. {p}Left alone it keeps widening, and a later operation is dangerous.",
+   "svg": "<svg viewBox=\"0 80 960 650\" xmlns=\"http://www.w3.org/2000/svg\">\n<g id=\"avg\"><g transform=\"translate(-10 155) scale(.52)\"><defs><radialGradient id=\"s3k2\" gradientUnits=\"userSpaceOnUse\" cx=\"500\" cy=\"470\" r=\"360\"><stop offset=\".55\" stop-color=\"#8C2B21\" stop-opacity=\".5\"/><stop offset=\".72\" stop-color=\"#B03D31\" stop-opacity=\".22\"/><stop offset=\".86\" stop-color=\"#D9584A\" stop-opacity=\"0\"/></radialGradient><radialGradient id=\"s3k1\" gradientUnits=\"userSpaceOnUse\" cx=\"476\" cy=\"440\" r=\"258\"><stop offset=\"0\" stop-color=\"#F8F0DC\"/><stop offset=\".5\" stop-color=\"#EDE1C6\"/><stop offset=\"1\" stop-color=\"#D5C49B\"/></radialGradient></defs><g id=\"av-wall\"><path d=\"M707.8 590C702.6 605 694.3 654.3 676.4 680.2C658.5 706.2 629.8 730.8 600.4 745.8C571 760.7 533.5 770 500 770C466.5 770 429 760.7 399.6 745.8C370.2 730.8 341.5 706.2 323.6 680.2C305.7 654.3 297.4 605 292.2 590C281.7 577.9 243.2 546.2 229.7 517.7C216.2 489.2 209.2 452 211 419C212.7 386.1 223.5 349 240.2 320C256.9 291 283.7 263.2 311.4 245.2C339 227.2 374.7 214.6 406.1 212.1C437.6 209.6 484.4 227 500 230C515.6 227 562.4 209.6 593.9 212.1C625.3 214.6 661 227.2 688.6 245.2C716.3 263.2 743.1 291 759.8 320C776.5 349 787.3 386.1 789 419C790.8 452 783.8 489.2 770.3 517.7C756.8 546.2 718.3 577.9 707.8 590 Z\" fill=\"#F1CEC6\" stroke=\"#8C2B21\" stroke-width=\"33\" stroke-linejoin=\"round\"/><path d=\"M707.8 590C702.6 605 694.3 654.3 676.4 680.2C658.5 706.2 629.8 730.8 600.4 745.8C571 760.7 533.5 770 500 770C466.5 770 429 760.7 399.6 745.8C370.2 730.8 341.5 706.2 323.6 680.2C305.7 654.3 297.4 605 292.2 590C281.7 577.9 243.2 546.2 229.7 517.7C216.2 489.2 209.2 452 211 419C212.7 386.1 223.5 349 240.2 320C256.9 291 283.7 263.2 311.4 245.2C339 227.2 374.7 214.6 406.1 212.1C437.6 209.6 484.4 227 500 230C515.6 227 562.4 209.6 593.9 212.1C625.3 214.6 661 227.2 688.6 245.2C716.3 263.2 743.1 291 759.8 320C776.5 349 787.3 386.1 789 419C790.8 452 783.8 489.2 770.3 517.7C756.8 546.2 718.3 577.9 707.8 590 Z\" fill=\"#F1CEC6\" stroke=\"#D9584A\" stroke-width=\"26\" stroke-linejoin=\"round\"/><path d=\"M707.8 590C702.6 605 694.3 654.3 676.4 680.2C658.5 706.2 629.8 730.8 600.4 745.8C571 760.7 533.5 770 500 770C466.5 770 429 760.7 399.6 745.8C370.2 730.8 341.5 706.2 323.6 680.2C305.7 654.3 297.4 605 292.2 590C281.7 577.9 243.2 546.2 229.7 517.7C216.2 489.2 209.2 452 211 419C212.7 386.1 223.5 349 240.2 320C256.9 291 283.7 263.2 311.4 245.2C339 227.2 374.7 214.6 406.1 212.1C437.6 209.6 484.4 227 500 230C515.6 227 562.4 209.6 593.9 212.1C625.3 214.6 661 227.2 688.6 245.2C716.3 263.2 743.1 291 759.8 320C776.5 349 787.3 386.1 789 419C790.8 452 783.8 489.2 770.3 517.7C756.8 546.2 718.3 577.9 707.8 590 Z\" fill=\"#F1CEC6\" stroke=\"#F08A7B\" stroke-width=\"7.8\" stroke-linejoin=\"round\" transform=\"translate(-4.2 -3.1)\"/><path d=\"M707.8 590C702.6 605 694.3 654.3 676.4 680.2C658.5 706.2 629.8 730.8 600.4 745.8C571 760.7 533.5 770 500 770C466.5 770 429 760.7 399.6 745.8C370.2 730.8 341.5 706.2 323.6 680.2C305.7 654.3 297.4 605 292.2 590C281.7 577.9 243.2 546.2 229.7 517.7C216.2 489.2 209.2 452 211 419C212.7 386.1 223.5 349 240.2 320C256.9 291 283.7 263.2 311.4 245.2C339 227.2 374.7 214.6 406.1 212.1C437.6 209.6 484.4 227 500 230C515.6 227 562.4 209.6 593.9 212.1C625.3 214.6 661 227.2 688.6 245.2C716.3 263.2 743.1 291 759.8 320C776.5 349 787.3 386.1 789 419C790.8 452 783.8 489.2 770.3 517.7C756.8 546.2 718.3 577.9 707.8 590 Z\" fill=\"url(#s3k2)\" stroke=\"none\"/></g><path id=\"av-lumen\" d=\"M728 470 C728 595.9 625.9 698 500 698 C374.1 698 272 595.9 272 470 C272 344.1 374.1 242 500 242 C625.9 242 728 344.1 728 470 Z\" fill=\"#6E1D16\"/><g id=\"av-n\"><path class=\"body\" d=\"M706.5 589.2C696.8 598.8 669.6 631.1 648 646.4C626.4 661.6 601.4 673.1 576.7 680.7C552 688.3 525.6 692 500 692C474.4 692 448 688.3 423.3 680.7C398.6 673.1 373.6 661.6 352 646.4C330.4 631.1 303.2 598.8 293.5 589.2C352.7 554.6 435.7 506 491 473.6C491 462.6 509 462.6 509 473.6C564.3 506 647.3 554.6 706.5 589.2 Z\" fill=\"url(#s3k1)\" stroke=\"#A8935F\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/></g><g id=\"av-l\"><path class=\"body\" d=\"M293.5 589.2C290.1 576 275.6 536.3 273.2 510C270.9 483.6 273.4 456.2 279.2 431.1C284.9 405.9 295 381.1 307.7 359C320.5 336.9 337 315.8 355.9 298.2C374.8 280.7 397.2 264.8 421.2 253.6C445.3 242.5 486.9 235.2 500 231.5C500.4 300.2 501 396.3 501.4 460.4C510.9 465.9 501.9 481.5 492.4 476C436.7 507.7 353.1 555.3 293.5 589.2 Z\" fill=\"url(#s3k1)\" stroke=\"#A8935F\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/></g><g id=\"av-r\"><path class=\"body\" d=\"M500 231.5C513.1 235.2 554.7 242.5 578.8 253.6C602.8 264.8 625.2 280.7 644.1 298.2C663 315.8 679.5 336.9 692.3 359C705 381.1 715.1 405.9 720.8 431.1C726.6 456.2 729.1 483.6 726.8 510C724.4 536.3 709.9 576 706.5 589.2C646.9 555.3 563.3 507.7 507.6 476C498.1 481.5 489.1 465.9 498.6 460.4C499 396.3 499.6 300.2 500 231.5 Z\" fill=\"url(#s3k1)\" stroke=\"#A8935F\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/></g><circle cx=\"392\" cy=\"360\" r=\"22\" fill=\"#EFE9DA\" stroke=\"#8F8A80\" stroke-width=\"3\"/><circle cx=\"600\" cy=\"350\" r=\"20\" fill=\"#EFE9DA\" stroke=\"#8F8A80\" stroke-width=\"3\"/><circle cx=\"650\" cy=\"440\" r=\"18\" fill=\"#EFE9DA\" stroke=\"#8F8A80\" stroke-width=\"3\"/><circle cx=\"350\" cy=\"480\" r=\"20\" fill=\"#EFE9DA\" stroke=\"#8F8A80\" stroke-width=\"3\"/><circle cx=\"500\" cy=\"640\" r=\"22\" fill=\"#EFE9DA\" stroke=\"#8F8A80\" stroke-width=\"3\"/><circle cx=\"560\" cy=\"610\" r=\"14\" fill=\"#EFE9DA\" stroke=\"#8F8A80\" stroke-width=\"3\"/><circle cx=\"450\" cy=\"300\" r=\"14\" fill=\"#EFE9DA\" stroke=\"#8F8A80\" stroke-width=\"3\"/><circle cx=\"440\" cy=\"600\" r=\"16\" fill=\"#EFE9DA\" stroke=\"#8F8A80\" stroke-width=\"3\"/></g></g><g id=\"bio\"><circle cx=\"250\" cy=\"399\" r=\"150\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"16\"/><circle cx=\"250\" cy=\"399\" r=\"126\" fill=\"#F3DDC8\" stroke=\"#B08A64\" stroke-width=\"4\"/><path id=\"bioo\" d=\"M250 329 C292 374 306 414 311 434 C276 446 224 446 189 434 C194 414 208 374 250 329 Z\" fill=\"#4A1C20\"/><path d=\"M250 399 L250 273\" stroke=\"#8C6A48\" stroke-width=\"5\"/><circle cx=\"250\" cy=\"267\" r=\"13\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"4\"/><path d=\"M250 399 L359 462\" stroke=\"#8C6A48\" stroke-width=\"5\"/><circle cx=\"364\" cy=\"465\" r=\"13\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"4\"/><path d=\"M250 399 L141 462\" stroke=\"#8C6A48\" stroke-width=\"5\"/><circle cx=\"136\" cy=\"465\" r=\"13\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"4\"/></g><path id=\"tvl\" d=\"M887 390 C887 287 803 203 700 203 C597 203 513 287 513 390 C513 493 597 577 700 577 C803 577 887 493 887 390 Z\" fill=\"#4A1C20\"/><path id=\"tl0\" d=\"M667.0 577.1 C600.2 565.3 544.7 518.8 521.5 455.0 C498.2 391.2 510.8 319.9 554.5 267.9 Q643.3 342.4 660.5 404.4 Q687.2 462.9 667.0 577.1 Z\" fill=\"#F3D9CF\" stroke=\"#A9574A\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path id=\"tl1\" d=\"M554.5 267.9 C598.1 215.9 666.1 191.1 733.0 202.9 C799.8 214.7 855.3 261.2 878.5 325.0 Q769.5 364.7 707.3 348.6 Q643.3 342.4 554.5 267.9 Z\" fill=\"#F3D9CF\" stroke=\"#A9574A\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path id=\"tl2\" d=\"M878.5 325.0 C901.8 388.8 889.2 460.1 845.5 512.1 C801.9 564.1 733.9 588.9 667.0 577.1 Q687.2 462.9 732.2 417.0 Q769.5 364.7 878.5 325.0 Z\" fill=\"#F3D9CF\" stroke=\"#A9574A\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path id=\"tva\" d=\"M890 390 C890 285 805 200 700 200 C595 200 510 285 510 390 C510 495 595 580 700 580 C805 580 890 495 890 390 Z\" fill=\"none\" stroke=\"#C97F73\" stroke-width=\"16\"/><g id=\"ringb\"><path d=\"M629.8 540.4 C569.0 512.1 531.2 449.8 534.2 382.8 C537.1 315.7 580.1 257.0 643.2 234.0 C706.3 211.0 777.0 228.4 822.4 277.9 C867.7 327.4 878.8 399.3 850.4 460.2\" fill=\"none\" stroke=\"#7A7362\" stroke-width=\"26\" stroke-linecap=\"round\"/><path d=\"M629.8 540.4 C569.0 512.1 531.2 449.8 534.2 382.8 C537.1 315.7 580.1 257.0 643.2 234.0 C706.3 211.0 777.0 228.4 822.4 277.9 C867.7 327.4 878.8 399.3 850.4 460.2\" fill=\"none\" stroke=\"#F3EFE2\" stroke-width=\"18\" stroke-linecap=\"round\"/><path d=\"M629.8 540.4 C569.0 512.1 531.2 449.8 534.2 382.8 C537.1 315.7 580.1 257.0 643.2 234.0 C706.3 211.0 777.0 228.4 822.4 277.9 C867.7 327.4 878.8 399.3 850.4 460.2\" fill=\"none\" stroke=\"#3A3D42\" stroke-width=\"3\" stroke-dasharray=\"4 12\"/></g><g id=\"dim\"><path d=\"M510 160 L890 160 M510 142 L510 178 M890 142 L890 178\" fill=\"none\" stroke=\"#25282D\" stroke-width=\"5\" stroke-linecap=\"round\"/><text class=\"big\" x=\"700\" y=\"138\" text-anchor=\"middle\">42 mm</text></g><text class=\"big\" x=\"250\" y=\"690\" text-anchor=\"middle\">aortic valve</text><text class=\"big\" x=\"700\" y=\"690\" text-anchor=\"middle\">tricuspid valve</text>\n</svg>\n",
+   "hidden": [
+    "#bio",
+    "#ringb"
+   ],
+   "steps": [
+    {
+     "do": "to",
+     "target": "#av-r path",
+     "dur": 0.42,
+     "loop": true,
+     "to": {
+      "attr": {
+       "d": "M500 231.5C513.1 235.2 554.7 242.5 578.8 253.6C602.8 264.8 625.2 280.7 644.1 298.2C663 315.8 679.5 336.9 692.3 359C705 381.1 715.1 405.9 720.8 431.1C726.6 456.2 729.1 483.6 726.8 510C724.4 536.3 709.9 576 706.5 589.2C661.6 542.9 592.1 486.3 538.3 458.3C528.7 463.8 519.7 448.2 529.3 442.7C531.9 382.1 517.7 293.6 500 231.5 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#av-l path",
+     "dur": 0.42,
+     "loop": true,
+     "to": {
+      "attr": {
+       "d": "M293.5 589.2C290.1 576 275.6 536.3 273.2 510C270.9 483.6 273.4 456.2 279.2 431.1C284.9 405.9 295 381.1 307.7 359C320.5 336.9 337 315.8 355.9 298.2C374.8 280.7 397.2 264.8 421.2 253.6C445.3 242.5 486.9 235.2 500 231.5C482.3 293.6 468.1 382.1 470.7 442.7C480.3 448.2 471.3 463.8 461.7 458.3C407.9 486.3 338.4 542.9 293.5 589.2 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#av-n path",
+     "dur": 0.42,
+     "loop": true,
+     "to": {
+      "attr": {
+       "d": "M706.5 589.2C696.8 598.8 669.6 631.1 648 646.4C626.4 661.6 601.4 673.1 576.7 680.7C552 688.3 525.6 692 500 692C474.4 692 448 688.3 423.3 680.7C398.6 673.1 373.6 661.6 352 646.4C330.4 631.1 303.2 598.8 293.5 589.2C356.1 573.5 439.8 541.6 491 509C491 498 509 498 509 509C560.2 541.6 643.9 573.5 706.5 589.2 Z"
+      }
+     }
+    },
+    {
+     "cue": "a",
+     "do": "pulse",
+     "target": "#avg",
+     "times": 1,
+     "note": "Aortic valve: stiff and narrow. Replace it."
+    },
+    {
+     "cue": "t",
+     "do": "pulse",
+     "target": "#tva",
+     "times": 2
+    },
+    {
+     "cue": "t",
+     "do": "show",
+     "target": "#dim",
+     "note": "Tricuspid: normal leaflets, annulus 42 mm."
+    },
+    {
+     "cue": "g",
+     "do": "note",
+     "note": "The leaflets no longer meet."
+    },
+    {
+     "cue": "p",
+     "do": "to",
+     "target": "#dim",
+     "dur": 0.4,
+     "to": {
+      "opacity": 0
+     }
+    },
+    {
+     "cue": "p",
+     "do": "to",
+     "target": "#tvl",
+     "dur": 2.2,
+     "to": {
+      "attr": {
+       "d": "M901 390 C901 279 811 189 700 189 C589 189 499 279 499 390 C499 501 589 591 700 591 C811 591 901 501 901 390 Z"
+      }
+     }
+    },
+    {
+     "cue": "p",
+     "do": "to",
+     "target": "#tl0",
+     "dur": 2.2,
+     "to": {
+      "attr": {
+       "d": "M664.6 590.9 C592.8 578.2 533.2 528.3 508.3 459.8 C483.4 391.3 496.9 314.7 543.7 258.9 Q631.1 332.1 645.5 409.8 Q684.4 478.6 664.6 590.9 Z"
+      }
+     }
+    },
+    {
+     "cue": "p",
+     "do": "to",
+     "target": "#tl1",
+     "dur": 2.2,
+     "to": {
+      "attr": {
+       "d": "M543.7 258.9 C590.6 203.0 663.6 176.4 735.4 189.1 C807.2 201.8 866.8 251.7 891.7 320.2 Q784.6 359.2 710.1 332.9 Q631.1 332.1 543.7 258.9 Z"
+      }
+     }
+    },
+    {
+     "cue": "p",
+     "do": "to",
+     "target": "#tl2",
+     "dur": 2.2,
+     "to": {
+      "attr": {
+       "d": "M891.7 320.2 C916.6 388.7 903.1 465.3 856.3 521.1 C809.4 577.0 736.4 603.6 664.6 590.9 Q684.4 478.6 744.4 427.3 Q784.6 359.2 891.7 320.2 Z"
+      }
+     }
+    },
+    {
+     "cue": "p",
+     "do": "to",
+     "target": "#tva",
+     "dur": 2.2,
+     "to": {
+      "attr": {
+       "d": "M904 390 C904 277 813 186 700 186 C587 186 496 277 496 390 C496 503 587 594 700 594 C813 594 904 503 904 390 Z"
+      }
+     }
+    },
+    {
+     "cue": "p",
+     "do": "note",
+     "note": "Left alone, the annulus keeps widening."
+    }
+   ]
+  },
+  {
+   "type": "draw",
+   "title": "Replace one, repair the other",
+   "say": "{v}So the aortic valve is replaced, {r}and a ring draws the tricuspid annulus back to size. {c}The leaflets meet again.",
+   "svg": "<svg viewBox=\"0 80 960 650\" xmlns=\"http://www.w3.org/2000/svg\">\n<g id=\"avg\"><g transform=\"translate(-10 155) scale(.52)\"><defs><radialGradient id=\"s4k2\" gradientUnits=\"userSpaceOnUse\" cx=\"500\" cy=\"470\" r=\"360\"><stop offset=\".55\" stop-color=\"#8C2B21\" stop-opacity=\".5\"/><stop offset=\".72\" stop-color=\"#B03D31\" stop-opacity=\".22\"/><stop offset=\".86\" stop-color=\"#D9584A\" stop-opacity=\"0\"/></radialGradient><radialGradient id=\"s4k1\" gradientUnits=\"userSpaceOnUse\" cx=\"476\" cy=\"440\" r=\"258\"><stop offset=\"0\" stop-color=\"#F8F0DC\"/><stop offset=\".5\" stop-color=\"#EDE1C6\"/><stop offset=\"1\" stop-color=\"#D5C49B\"/></radialGradient></defs><g id=\"av-wall\"><path d=\"M707.8 590C702.6 605 694.3 654.3 676.4 680.2C658.5 706.2 629.8 730.8 600.4 745.8C571 760.7 533.5 770 500 770C466.5 770 429 760.7 399.6 745.8C370.2 730.8 341.5 706.2 323.6 680.2C305.7 654.3 297.4 605 292.2 590C281.7 577.9 243.2 546.2 229.7 517.7C216.2 489.2 209.2 452 211 419C212.7 386.1 223.5 349 240.2 320C256.9 291 283.7 263.2 311.4 245.2C339 227.2 374.7 214.6 406.1 212.1C437.6 209.6 484.4 227 500 230C515.6 227 562.4 209.6 593.9 212.1C625.3 214.6 661 227.2 688.6 245.2C716.3 263.2 743.1 291 759.8 320C776.5 349 787.3 386.1 789 419C790.8 452 783.8 489.2 770.3 517.7C756.8 546.2 718.3 577.9 707.8 590 Z\" fill=\"#F1CEC6\" stroke=\"#8C2B21\" stroke-width=\"33\" stroke-linejoin=\"round\"/><path d=\"M707.8 590C702.6 605 694.3 654.3 676.4 680.2C658.5 706.2 629.8 730.8 600.4 745.8C571 760.7 533.5 770 500 770C466.5 770 429 760.7 399.6 745.8C370.2 730.8 341.5 706.2 323.6 680.2C305.7 654.3 297.4 605 292.2 590C281.7 577.9 243.2 546.2 229.7 517.7C216.2 489.2 209.2 452 211 419C212.7 386.1 223.5 349 240.2 320C256.9 291 283.7 263.2 311.4 245.2C339 227.2 374.7 214.6 406.1 212.1C437.6 209.6 484.4 227 500 230C515.6 227 562.4 209.6 593.9 212.1C625.3 214.6 661 227.2 688.6 245.2C716.3 263.2 743.1 291 759.8 320C776.5 349 787.3 386.1 789 419C790.8 452 783.8 489.2 770.3 517.7C756.8 546.2 718.3 577.9 707.8 590 Z\" fill=\"#F1CEC6\" stroke=\"#D9584A\" stroke-width=\"26\" stroke-linejoin=\"round\"/><path d=\"M707.8 590C702.6 605 694.3 654.3 676.4 680.2C658.5 706.2 629.8 730.8 600.4 745.8C571 760.7 533.5 770 500 770C466.5 770 429 760.7 399.6 745.8C370.2 730.8 341.5 706.2 323.6 680.2C305.7 654.3 297.4 605 292.2 590C281.7 577.9 243.2 546.2 229.7 517.7C216.2 489.2 209.2 452 211 419C212.7 386.1 223.5 349 240.2 320C256.9 291 283.7 263.2 311.4 245.2C339 227.2 374.7 214.6 406.1 212.1C437.6 209.6 484.4 227 500 230C515.6 227 562.4 209.6 593.9 212.1C625.3 214.6 661 227.2 688.6 245.2C716.3 263.2 743.1 291 759.8 320C776.5 349 787.3 386.1 789 419C790.8 452 783.8 489.2 770.3 517.7C756.8 546.2 718.3 577.9 707.8 590 Z\" fill=\"#F1CEC6\" stroke=\"#F08A7B\" stroke-width=\"7.8\" stroke-linejoin=\"round\" transform=\"translate(-4.2 -3.1)\"/><path d=\"M707.8 590C702.6 605 694.3 654.3 676.4 680.2C658.5 706.2 629.8 730.8 600.4 745.8C571 760.7 533.5 770 500 770C466.5 770 429 760.7 399.6 745.8C370.2 730.8 341.5 706.2 323.6 680.2C305.7 654.3 297.4 605 292.2 590C281.7 577.9 243.2 546.2 229.7 517.7C216.2 489.2 209.2 452 211 419C212.7 386.1 223.5 349 240.2 320C256.9 291 283.7 263.2 311.4 245.2C339 227.2 374.7 214.6 406.1 212.1C437.6 209.6 484.4 227 500 230C515.6 227 562.4 209.6 593.9 212.1C625.3 214.6 661 227.2 688.6 245.2C716.3 263.2 743.1 291 759.8 320C776.5 349 787.3 386.1 789 419C790.8 452 783.8 489.2 770.3 517.7C756.8 546.2 718.3 577.9 707.8 590 Z\" fill=\"url(#s4k2)\" stroke=\"none\"/></g><path id=\"av-lumen\" d=\"M728 470 C728 595.9 625.9 698 500 698 C374.1 698 272 595.9 272 470 C272 344.1 374.1 242 500 242 C625.9 242 728 344.1 728 470 Z\" fill=\"#6E1D16\"/><g id=\"av-n\"><path class=\"body\" d=\"M706.5 589.2C696.8 598.8 669.6 631.1 648 646.4C626.4 661.6 601.4 673.1 576.7 680.7C552 688.3 525.6 692 500 692C474.4 692 448 688.3 423.3 680.7C398.6 673.1 373.6 661.6 352 646.4C330.4 631.1 303.2 598.8 293.5 589.2C352.7 554.6 435.7 506 491 473.6C491 462.6 509 462.6 509 473.6C564.3 506 647.3 554.6 706.5 589.2 Z\" fill=\"url(#s4k1)\" stroke=\"#A8935F\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/></g><g id=\"av-l\"><path class=\"body\" d=\"M293.5 589.2C290.1 576 275.6 536.3 273.2 510C270.9 483.6 273.4 456.2 279.2 431.1C284.9 405.9 295 381.1 307.7 359C320.5 336.9 337 315.8 355.9 298.2C374.8 280.7 397.2 264.8 421.2 253.6C445.3 242.5 486.9 235.2 500 231.5C500.4 300.2 501 396.3 501.4 460.4C510.9 465.9 501.9 481.5 492.4 476C436.7 507.7 353.1 555.3 293.5 589.2 Z\" fill=\"url(#s4k1)\" stroke=\"#A8935F\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/></g><g id=\"av-r\"><path class=\"body\" d=\"M500 231.5C513.1 235.2 554.7 242.5 578.8 253.6C602.8 264.8 625.2 280.7 644.1 298.2C663 315.8 679.5 336.9 692.3 359C705 381.1 715.1 405.9 720.8 431.1C726.6 456.2 729.1 483.6 726.8 510C724.4 536.3 709.9 576 706.5 589.2C646.9 555.3 563.3 507.7 507.6 476C498.1 481.5 489.1 465.9 498.6 460.4C499 396.3 499.6 300.2 500 231.5 Z\" fill=\"url(#s4k1)\" stroke=\"#A8935F\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/></g><circle cx=\"392\" cy=\"360\" r=\"22\" fill=\"#EFE9DA\" stroke=\"#8F8A80\" stroke-width=\"3\"/><circle cx=\"600\" cy=\"350\" r=\"20\" fill=\"#EFE9DA\" stroke=\"#8F8A80\" stroke-width=\"3\"/><circle cx=\"650\" cy=\"440\" r=\"18\" fill=\"#EFE9DA\" stroke=\"#8F8A80\" stroke-width=\"3\"/><circle cx=\"350\" cy=\"480\" r=\"20\" fill=\"#EFE9DA\" stroke=\"#8F8A80\" stroke-width=\"3\"/><circle cx=\"500\" cy=\"640\" r=\"22\" fill=\"#EFE9DA\" stroke=\"#8F8A80\" stroke-width=\"3\"/><circle cx=\"560\" cy=\"610\" r=\"14\" fill=\"#EFE9DA\" stroke=\"#8F8A80\" stroke-width=\"3\"/><circle cx=\"450\" cy=\"300\" r=\"14\" fill=\"#EFE9DA\" stroke=\"#8F8A80\" stroke-width=\"3\"/><circle cx=\"440\" cy=\"600\" r=\"16\" fill=\"#EFE9DA\" stroke=\"#8F8A80\" stroke-width=\"3\"/></g></g><g id=\"bio\"><circle cx=\"250\" cy=\"399\" r=\"150\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"16\"/><circle cx=\"250\" cy=\"399\" r=\"126\" fill=\"#F3DDC8\" stroke=\"#B08A64\" stroke-width=\"4\"/><path id=\"bioo\" d=\"M250 329 C292 374 306 414 311 434 C276 446 224 446 189 434 C194 414 208 374 250 329 Z\" fill=\"#4A1C20\"/><path d=\"M250 399 L250 273\" stroke=\"#8C6A48\" stroke-width=\"5\"/><circle cx=\"250\" cy=\"267\" r=\"13\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"4\"/><path d=\"M250 399 L359 462\" stroke=\"#8C6A48\" stroke-width=\"5\"/><circle cx=\"364\" cy=\"465\" r=\"13\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"4\"/><path d=\"M250 399 L141 462\" stroke=\"#8C6A48\" stroke-width=\"5\"/><circle cx=\"136\" cy=\"465\" r=\"13\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"4\"/></g><path id=\"tvl\" d=\"M887 390 C887 287 803 203 700 203 C597 203 513 287 513 390 C513 493 597 577 700 577 C803 577 887 493 887 390 Z\" fill=\"#4A1C20\"/><path id=\"tl0\" d=\"M667.0 577.1 C600.2 565.3 544.7 518.8 521.5 455.0 C498.2 391.2 510.8 319.9 554.5 267.9 Q643.3 342.4 660.5 404.4 Q687.2 462.9 667.0 577.1 Z\" fill=\"#F3D9CF\" stroke=\"#A9574A\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path id=\"tl1\" d=\"M554.5 267.9 C598.1 215.9 666.1 191.1 733.0 202.9 C799.8 214.7 855.3 261.2 878.5 325.0 Q769.5 364.7 707.3 348.6 Q643.3 342.4 554.5 267.9 Z\" fill=\"#F3D9CF\" stroke=\"#A9574A\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path id=\"tl2\" d=\"M878.5 325.0 C901.8 388.8 889.2 460.1 845.5 512.1 C801.9 564.1 733.9 588.9 667.0 577.1 Q687.2 462.9 732.2 417.0 Q769.5 364.7 878.5 325.0 Z\" fill=\"#F3D9CF\" stroke=\"#A9574A\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path id=\"tva\" d=\"M890 390 C890 285 805 200 700 200 C595 200 510 285 510 390 C510 495 595 580 700 580 C805 580 890 495 890 390 Z\" fill=\"none\" stroke=\"#C97F73\" stroke-width=\"16\"/><g id=\"ringb\"><path d=\"M629.8 540.4 C569.0 512.1 531.2 449.8 534.2 382.8 C537.1 315.7 580.1 257.0 643.2 234.0 C706.3 211.0 777.0 228.4 822.4 277.9 C867.7 327.4 878.8 399.3 850.4 460.2\" fill=\"none\" stroke=\"#7A7362\" stroke-width=\"26\" stroke-linecap=\"round\"/><path d=\"M629.8 540.4 C569.0 512.1 531.2 449.8 534.2 382.8 C537.1 315.7 580.1 257.0 643.2 234.0 C706.3 211.0 777.0 228.4 822.4 277.9 C867.7 327.4 878.8 399.3 850.4 460.2\" fill=\"none\" stroke=\"#F3EFE2\" stroke-width=\"18\" stroke-linecap=\"round\"/><path d=\"M629.8 540.4 C569.0 512.1 531.2 449.8 534.2 382.8 C537.1 315.7 580.1 257.0 643.2 234.0 C706.3 211.0 777.0 228.4 822.4 277.9 C867.7 327.4 878.8 399.3 850.4 460.2\" fill=\"none\" stroke=\"#3A3D42\" stroke-width=\"3\" stroke-dasharray=\"4 12\"/></g><g id=\"dim\"><path d=\"M510 160 L890 160 M510 142 L510 178 M890 142 L890 178\" fill=\"none\" stroke=\"#25282D\" stroke-width=\"5\" stroke-linecap=\"round\"/><text class=\"big\" x=\"700\" y=\"138\" text-anchor=\"middle\">42 mm</text></g><text class=\"big\" x=\"250\" y=\"690\" text-anchor=\"middle\">aortic valve</text><text class=\"big\" x=\"700\" y=\"690\" text-anchor=\"middle\">tricuspid valve</text>\n</svg>\n",
+   "hidden": [
+    "#dim"
+   ],
+   "steps": [
+    {
+     "do": "to",
+     "target": "#av-r path",
+     "dur": 0.42,
+     "until": "v",
+     "loop": true,
+     "to": {
+      "attr": {
+       "d": "M500 231.5C513.1 235.2 554.7 242.5 578.8 253.6C602.8 264.8 625.2 280.7 644.1 298.2C663 315.8 679.5 336.9 692.3 359C705 381.1 715.1 405.9 720.8 431.1C726.6 456.2 729.1 483.6 726.8 510C724.4 536.3 709.9 576 706.5 589.2C661.6 542.9 592.1 486.3 538.3 458.3C528.7 463.8 519.7 448.2 529.3 442.7C531.9 382.1 517.7 293.6 500 231.5 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#av-l path",
+     "dur": 0.42,
+     "until": "v",
+     "loop": true,
+     "to": {
+      "attr": {
+       "d": "M293.5 589.2C290.1 576 275.6 536.3 273.2 510C270.9 483.6 273.4 456.2 279.2 431.1C284.9 405.9 295 381.1 307.7 359C320.5 336.9 337 315.8 355.9 298.2C374.8 280.7 397.2 264.8 421.2 253.6C445.3 242.5 486.9 235.2 500 231.5C482.3 293.6 468.1 382.1 470.7 442.7C480.3 448.2 471.3 463.8 461.7 458.3C407.9 486.3 338.4 542.9 293.5 589.2 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#av-n path",
+     "dur": 0.42,
+     "until": "v",
+     "loop": true,
+     "to": {
+      "attr": {
+       "d": "M706.5 589.2C696.8 598.8 669.6 631.1 648 646.4C626.4 661.6 601.4 673.1 576.7 680.7C552 688.3 525.6 692 500 692C474.4 692 448 688.3 423.3 680.7C398.6 673.1 373.6 661.6 352 646.4C330.4 631.1 303.2 598.8 293.5 589.2C356.1 573.5 439.8 541.6 491 509C491 498 509 498 509 509C560.2 541.6 643.9 573.5 706.5 589.2 Z"
+      }
+     }
+    },
+    {
+     "cue": "v",
+     "do": "to",
+     "target": "#avg",
+     "dur": 0.6,
+     "to": {
+      "opacity": 0
+     }
+    },
+    {
+     "cue": "v",
+     "do": "show",
+     "target": "#bio",
+     "at": 0.4,
+     "note": "The aortic valve is replaced,"
+    },
+    {
+     "cue": "v",
+     "do": "to",
+     "target": "#bioo",
+     "dur": 0.42,
+     "at": 1.0,
+     "loop": true,
+     "to": {
+      "scale": 0.2,
+      "svgOrigin": "250 399"
+     }
+    },
+    {
+     "cue": "r",
+     "do": "draw",
+     "target": "#ringb path",
+     "dur": 1.6
+    },
+    {
+     "cue": "r",
+     "do": "to",
+     "target": "#tvl",
+     "dur": 1.8,
+     "at": 0.9,
+     "to": {
+      "attr": {
+       "d": "M847 390 C847 309 781 243 700 243 C619 243 553 309 553 390 C553 471 619 537 700 537 C781 537 847 471 847 390 Z"
+      }
+     }
+    },
+    {
+     "cue": "r",
+     "do": "to",
+     "target": "#tl0",
+     "dur": 1.8,
+     "at": 0.9,
+     "to": {
+      "attr": {
+       "d": "M674.0 537.7 C621.2 528.4 577.4 491.7 559.0 441.3 C540.7 390.9 550.6 334.6 585.1 293.6 Q689.3 381.0 697.2 391.0 Q697.6 403.8 674.0 537.7 Z"
+      }
+     }
+    },
+    {
+     "cue": "r",
+     "do": "to",
+     "target": "#tl1",
+     "dur": 1.8,
+     "at": 0.9,
+     "to": {
+      "attr": {
+       "d": "M585.1 293.6 C619.5 252.5 673.3 233.0 726.0 242.3 C778.8 251.6 822.6 288.3 841.0 338.7 Q713.2 385.2 700.5 387.0 Q689.3 381.0 585.1 293.6 Z"
+      }
+     }
+    },
+    {
+     "cue": "r",
+     "do": "to",
+     "target": "#tl2",
+     "dur": 1.8,
+     "at": 0.9,
+     "to": {
+      "attr": {
+       "d": "M841.0 338.7 C859.3 389.1 849.4 445.4 814.9 486.4 C780.5 527.5 726.7 547.0 674.0 537.7 Q697.6 403.8 702.3 391.9 Q713.2 385.2 841.0 338.7 Z"
+      }
+     }
+    },
+    {
+     "cue": "r",
+     "do": "to",
+     "target": "#tva",
+     "dur": 1.8,
+     "at": 0.9,
+     "to": {
+      "attr": {
+       "d": "M850 390 C850 307 783 240 700 240 C617 240 550 307 550 390 C550 473 617 540 700 540 C783 540 850 473 850 390 Z"
+      }
+     }
+    },
+    {
+     "cue": "r",
+     "do": "note",
+     "note": "and a ring draws the annulus back to size."
+    },
+    {
+     "cue": "c",
+     "do": "pulse",
+     "target": "#tva",
+     "times": 1,
+     "note": "The leaflets meet again."
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{a}Replacing the aortic valve alone leaves the annulus to dilate. {c}A tricuspid replacement is not needed for normal leaflets. {d}A transcatheter valve leaves the tricuspid untreated.",
+   "items": [
+    {
+     "cue": "a",
+     "option": 0,
+     "why": "The annulus goes on **dilating.**"
+    },
+    {
+     "cue": "c",
+     "option": 2,
+     "why": "Not needed: the leaflets are **normal.**"
+    },
+    {
+     "cue": "d",
+     "option": 3,
+     "why": "Leaves the tricuspid **untreated.**"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}A tricuspid annulus over forty millimetres is repaired during left-sided valve surgery. {answer}Aortic valve replacement with tricuspid annuloplasty.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Tricuspid annulus **over 40 mm:** repair it now"
+    }
+   ],
+   "answer": "**AVR** with **tricuspid annuloplasty**"
+  }
+ ],
+ "look": "plate"
+}

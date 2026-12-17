@@ -1,0 +1,321 @@
+{
+ "id": "sesat-q0087",
+ "std": 3,
+ "topic": "Confirming Marfan syndrome",
+ "source": "SESAT 13 · Q87",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. A girl of seventeen is evaluated for Marfan syndrome. Which finding best confirms the diagnosis?",
+   "text": "A 17-year-old is evaluated for **Marfan syndrome.**",
+   "ask": "Which finding best confirms it?"
+  },
+  {
+   "type": "answer",
+   "say": "The answer is {reveal}B. {state}A family history of Marfan syndrome, with a root Z-score of three point five.",
+   "options": [
+    "Bifid uvula and blue/gray appearance of the whites of the eyes",
+    "Family history of MFS and an aortic root diameter of 4.5 cm (Z-score = 3.5)",
+    "Pectus excavatum and an aortic root aneurysm of 5.5 cm",
+    "Positive genetic test for FBN-1 gene"
+   ],
+   "correct": 1,
+   "statement": "**Family history** plus a **dilated root** (Z-score 3.5)."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "How wide is too wide",
+   "say": "{r}Marfan syndrome weakens the aortic root, and the sinuses dilate. {z}The Z-score says how far the diameter lies from normal for body size. {t}Dilated means two or more in adults, three or more under twenty.",
+   "svg": "<svg viewBox=\"60 80 960 860\" xmlns=\"http://www.w3.org/2000/svg\">\n<g id=\"rk-s\"><path class=\"muscle\" d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\"/><path d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" fill=\"url(#hatch)\" stroke=\"none\" opacity=\".55\"/><defs><linearGradient id=\"s3k2\" x1=\".05\" y1=\"0\" x2=\".8\" y2=\".9\"><stop offset=\"0\" stop-color=\"#fff\" stop-opacity=\".34\"/><stop offset=\".5\" stop-color=\"#fff\" stop-opacity=\"0\"/></linearGradient></defs><path d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" fill=\"url(#s3k2)\" stroke=\"none\"/><mask id=\"s3k1\"><path d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" fill=\"#fff\"/><path d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" fill=\"#000\" transform=\"translate(-9 -11)\"/></mask><path class=\"shade\" d=\"M222 890 L222 700 C222 660 312 644 372 636 L378 890 Z\" mask=\"url(#s3k1)\"/></g><path id=\"rk-o\" d=\"M376 634 L524 634 L548 890 L378 890 Z\" fill=\"#F7DAD3\"/><g id=\"rk-m\"><path d=\"M528 640 C534 720 542 800 550 880\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"16\" stroke-linecap=\"round\"/><path d=\"M528 640 C534 720 542 800 550 880\" fill=\"none\" stroke=\"#F1E6CB\" stroke-width=\"10\" stroke-linecap=\"round\"/></g><g id=\"rk-lc\"><path d=\"M572 510 C628 500 668 530 698 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"20\"/><path class=\"body\" d=\"M572 510 C628 500 668 530 698 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"16\"/><path d=\"M572 510 C628 500 668 530 698 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"4.8\" transform=\"translate(-2.2 -2.6)\"/></g><g id=\"rk-rc\"><path d=\"M328 510 C272 500 232 530 202 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"20\"/><path class=\"body\" d=\"M328 510 C272 500 232 530 202 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"16\"/><path d=\"M328 510 C272 500 232 530 202 580\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"4.8\" transform=\"translate(-2.2 -2.6)\"/></g><g id=\"rk\"><path d=\"M372 640 C342 610 322 570 322 520 C322 470 360 440 366 410 L366 120 L534 120 L534 410 C540 440 578 470 578 520 C578 570 558 610 528 640 Z\" fill=\"#F7DAD3\" stroke=\"#8C2B21\" stroke-width=\"26\" stroke-linejoin=\"round\"/><path d=\"M372 640 C342 610 322 570 322 520 C322 470 360 440 366 410 L366 120 L534 120 L534 410 C540 440 578 470 578 520 C578 570 558 610 528 640 Z\" fill=\"#F7DAD3\" stroke=\"#D9584A\" stroke-width=\"19\" stroke-linejoin=\"round\"/><path d=\"M372 640 C342 610 322 570 322 520 C322 470 360 440 366 410 L366 120 L534 120 L534 410 C540 440 578 470 578 520 C578 570 558 610 528 640 Z\" fill=\"#F7DAD3\" stroke=\"#F08A7B\" stroke-width=\"5.3\" stroke-linejoin=\"round\" transform=\"translate(-3.0 -1.9)\"/></g><rect class=\"cap\" x=\"240\" y=\"96\" width=\"420\" height=\"26\" fill=\"#F3F0EA\"/><path id=\"rk-gap\" d=\"M386 641 L514 641\" stroke=\"#F7DAD3\" stroke-width=\"30\"/><path id=\"rk-jet\" d=\"M444.9 595.7 C442.5 598.9 442.1 608.5 440.5 615.0 C438.9 621.5 437.2 628.2 435.5 634.9 C433.9 641.7 432.2 648.6 430.6 655.6 C429.1 662.6 427.5 669.7 426.2 676.9 C424.9 684.1 423.6 691.5 422.7 698.9 C421.7 706.4 420.9 713.9 420.5 721.6 C420.0 729.2 419.8 737.0 420.1 744.8 C420.3 752.6 420.9 760.5 422.0 768.5 C423.0 776.4 424.5 784.5 426.5 792.6 C428.5 800.6 430.9 808.8 433.9 816.9 C436.9 825.1 440.1 833.3 444.4 841.5 C448.8 849.7 455.6 866.4 460.0 866.0 C464.4 865.6 467.8 847.8 470.5 839.1 C473.3 830.3 475.0 821.8 476.7 813.4 C478.3 805.0 479.4 796.8 480.3 788.7 C481.1 780.6 481.5 772.7 481.6 764.8 C481.7 757.0 481.4 749.4 480.9 741.8 C480.4 734.2 479.5 726.8 478.5 719.4 C477.5 712.1 476.3 704.8 475.0 697.7 C473.7 690.5 472.2 683.4 470.7 676.4 C469.2 669.4 467.6 662.5 466.1 655.7 C464.6 648.9 463.1 642.1 461.7 635.4 C460.3 628.7 458.9 622.1 457.8 615.6 C456.7 609.1 457.2 599.6 455.1 596.3 C452.9 593.0 447.3 592.6 444.9 595.7 Z\" fill=\"#D9584A\" opacity=\"0\"/><g id=\"rk-L\"><path d=\"M372 640 C380 564 420 540 446 580\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"15\" stroke-linecap=\"round\"/><path d=\"M372 640 C380 564 420 540 446 580\" fill=\"none\" stroke=\"#F1E6CB\" stroke-width=\"9\" stroke-linecap=\"round\"/></g><g id=\"rk-R\"><path d=\"M528 640 C520 564 480 540 454 580\" fill=\"none\" stroke=\"#8C7A46\" stroke-width=\"15\" stroke-linecap=\"round\"/><path d=\"M528 640 C520 564 480 540 454 580\" fill=\"none\" stroke=\"#F1E6CB\" stroke-width=\"9\" stroke-linecap=\"round\"/></g><g id=\"calA\" opacity=\"0\"><path d=\"M262 520 L638 520 M262 500 L262 540 M638 500 L638 540\" stroke=\"#FBF9F4\" stroke-width=\"9\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M262 520 L638 520 M262 500 L262 540 M638 500 L638 540\" stroke=\"#25282D\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/></g><text id=\"t-d\" x=\"450\" y=\"498\" text-anchor=\"middle\">4.5 cm</text><rect x=\"885\" y=\"200\" width=\"30\" height=\"140\" fill=\"#D63C20\"/><rect x=\"885\" y=\"340\" width=\"30\" height=\"140\" fill=\"#A9690A\"/><rect x=\"885\" y=\"480\" width=\"30\" height=\"280\" fill=\"#B9BEC6\"/><path d=\"M874 760 L926 760\" stroke=\"#4E545B\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"944\" y=\"772\" text-anchor=\"start\">0</text><path d=\"M874 480 L926 480\" stroke=\"#4E545B\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"944\" y=\"492\" text-anchor=\"start\">2</text><path d=\"M874 340 L926 340\" stroke=\"#4E545B\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"944\" y=\"352\" text-anchor=\"start\">3</text><path d=\"M874 200 L926 200\" stroke=\"#4E545B\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"944\" y=\"212\" text-anchor=\"start\">4</text><text x=\"900\" y=\"156\" text-anchor=\"middle\">Z-score</text><g id=\"zmark\"><circle cx=\"900\" cy=\"760\" r=\"22\" fill=\"#FBF9F4\" stroke=\"#25282D\" stroke-width=\"8\"/></g>\n</svg>\n",
+   "hidden": [],
+   "steps": [
+    {
+     "cue": "r",
+     "do": "to",
+     "target": "#rk path",
+     "dur": 2.4,
+     "to": {
+      "attr": {
+       "d": "M370 640 C340 610 260 570 260 520 C260 470 352 440 358 410 L358 120 L542 120 L542 410 C548 440 640 470 640 520 C640 570 560 610 530 640 Z"
+      }
+     }
+    },
+    {
+     "cue": "r",
+     "do": "to",
+     "target": "#rk-s path",
+     "dur": 2.4,
+     "to": {
+      "attr": {
+       "d": "M220 890 L220 700 C220 660 310 644 370 636 L376 890 Z"
+      }
+     }
+    },
+    {
+     "cue": "r",
+     "do": "to",
+     "target": "#rk-o",
+     "dur": 2.4,
+     "to": {
+      "attr": {
+       "d": "M374 634 L526 634 L550 890 L376 890 Z"
+      }
+     }
+    },
+    {
+     "cue": "r",
+     "do": "to",
+     "target": "#rk-m path",
+     "dur": 2.4,
+     "to": {
+      "attr": {
+       "d": "M530 640 C536 720 544 800 552 880"
+      }
+     }
+    },
+    {
+     "cue": "r",
+     "do": "to",
+     "target": "#rk-gap",
+     "dur": 2.4,
+     "to": {
+      "attr": {
+       "d": "M384 641 L516 641"
+      }
+     }
+    },
+    {
+     "cue": "r",
+     "do": "to",
+     "target": "#rk-lc path",
+     "dur": 2.4,
+     "to": {
+      "attr": {
+       "d": "M634 510 C690 500 730 530 760 580"
+      }
+     }
+    },
+    {
+     "cue": "r",
+     "do": "to",
+     "target": "#rk-rc path",
+     "dur": 2.4,
+     "to": {
+      "attr": {
+       "d": "M266 510 C210 500 170 530 140 580"
+      }
+     }
+    },
+    {
+     "cue": "r",
+     "do": "to",
+     "target": "#rk-L path",
+     "dur": 2.4,
+     "to": {
+      "attr": {
+       "d": "M370 640 C378 564 420 540 446 580"
+      }
+     }
+    },
+    {
+     "cue": "r",
+     "do": "to",
+     "target": "#rk-R path",
+     "dur": 2.4,
+     "to": {
+      "attr": {
+       "d": "M530 640 C522 564 480 540 454 580"
+      }
+     }
+    },
+    {
+     "cue": "r",
+     "do": "to",
+     "target": "#zmark",
+     "dur": 2.4,
+     "to": {
+      "y": -490
+     }
+    },
+    {
+     "cue": "r",
+     "do": "show",
+     "target": "#calA",
+     "at": 2.4
+    },
+    {
+     "cue": "r",
+     "do": "show",
+     "target": "#t-d",
+     "at": 2.4,
+     "note": "The sinuses dilate: 4.5 cm at seventeen."
+    },
+    {
+     "cue": "z",
+     "do": "pulse",
+     "target": "#zmark",
+     "times": 2,
+     "note": "Z-score: distance from normal for size."
+    },
+    {
+     "cue": "z",
+     "do": "to",
+     "target": "#rk-L path",
+     "dur": 0.42,
+     "loop": true,
+     "to": {
+      "attr": {
+       "d": "M370 640 C364 590 372 540 390 490"
+      }
+     }
+    },
+    {
+     "cue": "z",
+     "do": "to",
+     "target": "#rk-R path",
+     "dur": 0.42,
+     "loop": true,
+     "to": {
+      "attr": {
+       "d": "M530 640 C536 590 528 540 510 490"
+      }
+     }
+    },
+    {
+     "cue": "t",
+     "do": "note",
+     "note": "Dilated: Z 2 in adults, Z 3 under twenty."
+    }
+   ]
+  },
+  {
+   "type": "draw",
+   "title": "The root needs a partner",
+   "say": "{o}But a wide root alone is not Marfan syndrome. {p}The Ghent criteria ask for a partner: {l}a dislocated lens, {m}a causal fibrillin mutation, {s}a systemic score of seven or more, {f}or an affected relative. She has one.",
+   "svg": "<svg viewBox=\"0 20 1000 720\" xmlns=\"http://www.w3.org/2000/svg\">\n<g id=\"rootbox\"><rect x=\"50\" y=\"300\" width=\"330\" height=\"140\" rx=\"18\" fill=\"#FBE9E4\" stroke=\"#D63C20\" stroke-width=\"6\"/><text x=\"215\" y=\"358\" text-anchor=\"middle\">dilated</text><text x=\"215\" y=\"402\" text-anchor=\"middle\">aortic root</text></g><text class=\"big\" x=\"432\" y=\"386\" text-anchor=\"middle\">+</text><path id=\"bracket\" d=\"M462 370 L476 370 M476 125 L476 635 M476 125 L490 125 M476 295 L490 295 M476 465 L490 465 M476 635 L490 635\" fill=\"none\" stroke=\"#8F8A80\" stroke-width=\"5\" stroke-linecap=\"round\"/><g id=\"boxA\"><rect x=\"490\" y=\"70\" width=\"470\" height=\"110\" rx=\"18\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"5\"/><text x=\"725\" y=\"137\" text-anchor=\"middle\">lens dislocation</text></g><g id=\"boxB\"><rect x=\"490\" y=\"240\" width=\"470\" height=\"110\" rx=\"18\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"5\"/><text x=\"725\" y=\"307\" text-anchor=\"middle\">FBN1 mutation</text></g><g id=\"boxC\"><rect x=\"490\" y=\"410\" width=\"470\" height=\"110\" rx=\"18\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"5\"/><text x=\"725\" y=\"477\" text-anchor=\"middle\">systemic score 7 or more</text></g><g id=\"boxD\"><rect x=\"490\" y=\"580\" width=\"470\" height=\"110\" rx=\"18\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"5\"/><text x=\"725\" y=\"647\" text-anchor=\"middle\">family history of Marfan</text></g><rect id=\"ring\" x=\"482\" y=\"62\" width=\"486\" height=\"126\" rx=\"24\" fill=\"none\" stroke=\"#A9690A\" stroke-width=\"9\"/><rect id=\"okring\" x=\"482\" y=\"572\" width=\"486\" height=\"126\" rx=\"24\" fill=\"none\" stroke=\"#2E7D66\" stroke-width=\"11\"/><text id=\"t-eq\" x=\"215\" y=\"520\" text-anchor=\"middle\">= Marfan syndrome</text>\n</svg>\n",
+   "hidden": [],
+   "steps": [
+    {
+     "cue": "o",
+     "do": "pulse",
+     "target": "#rootbox",
+     "times": 2,
+     "note": "A wide root alone is not Marfan syndrome."
+    },
+    {
+     "cue": "p",
+     "do": "show",
+     "target": "#bracket",
+     "note": "Ghent criteria: the root needs a partner."
+    },
+    {
+     "cue": "l",
+     "do": "show",
+     "target": "#boxA"
+    },
+    {
+     "cue": "l",
+     "do": "show",
+     "target": "#ring"
+    },
+    {
+     "cue": "m",
+     "do": "show",
+     "target": "#boxB"
+    },
+    {
+     "cue": "m",
+     "do": "to",
+     "target": "#ring",
+     "dur": 0.4,
+     "to": {
+      "y": 170
+     }
+    },
+    {
+     "cue": "s",
+     "do": "show",
+     "target": "#boxC"
+    },
+    {
+     "cue": "s",
+     "do": "to",
+     "target": "#ring",
+     "dur": 0.4,
+     "note": "A lens, a mutation, or a systemic score.",
+     "to": {
+      "y": 340
+     }
+    },
+    {
+     "cue": "f",
+     "do": "show",
+     "target": "#boxD"
+    },
+    {
+     "cue": "f",
+     "do": "to",
+     "target": "#ring",
+     "dur": 0.4,
+     "to": {
+      "y": 510
+     }
+    },
+    {
+     "cue": "f",
+     "do": "show",
+     "target": "#okring",
+     "at": 0.8
+    },
+    {
+     "cue": "f",
+     "do": "show",
+     "target": "#t-eq",
+     "at": 0.8,
+     "note": "Hers: an affected parent. Diagnosis made."
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{d}A fibrillin variant alone is not enough: many are of uncertain meaning. {a}A bifid uvula points to Loeys-Dietz. {c}Pectus excavatum adds one point to the systemic score.",
+   "items": [
+    {
+     "cue": "d",
+     "option": 3,
+     "why": "Many variants are of **uncertain meaning.**"
+    },
+    {
+     "cue": "a",
+     "option": 0,
+     "why": "Points to **Loeys-Dietz** syndrome."
+    },
+    {
+     "cue": "c",
+     "option": 2,
+     "why": "Adds **one point;** seven are needed."
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}A dilated root, by Z-score for age, {b}plus an affected relative. {answer}Family history and a dilated root.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "A **dilated root,** by Z-score for age"
+    },
+    {
+     "cue": "b",
+     "text": "plus an **affected relative**"
+    }
+   ],
+   "answer": "**Family history and a dilated root**"
+  }
+ ],
+ "look": "plate"
+}

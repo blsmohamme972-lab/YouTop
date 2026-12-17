@@ -1,0 +1,368 @@
+{
+ "id": "sesats12-q0046",
+ "std": 3,
+ "topic": "Stunned myocardium",
+ "source": "SESATS 12 · Q46",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. After an infarction a woman has emergency bypass surgery, with grafts to the left anterior descending and the obtuse marginal. Off bypass, her lateral wall is swollen and contracts poorly. What is this?",
+   "text": "ST elevation MI, then emergency CABG (LIMA to LAD, vein to OM). After bypass the **lateral wall is oedematous and hypocontractile.**",
+   "ask": "This finding is consistent with?"
+  },
+  {
+   "type": "answer",
+   "say": "The answer is {reveal}C. {state}Stunned myocardium.",
+   "options": [
+    "Hibernating myocardium",
+    "Infarcted myocardium",
+    "Stunned myocardium",
+    "Border-zone myocardium"
+   ],
+   "correct": 2,
+   "statement": "**Stunned myocardium:** alive, reperfused, slow to recover."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Flow is back; the wall is not",
+   "say": "{v}The left ventricle in cross-section, beating. {l}The lateral wall was starved, briefly and severely, and now has its flow back. {s}It is alive, but swollen and weak: stunned by calcium overload and oxygen free radicals at reperfusion.",
+   "svg": "<svg viewBox=\"20 60 960 770\" xmlns=\"http://www.w3.org/2000/svg\">\n<g id=\"sa-rv\"><path d=\"M321 241 C170 140 20 340 48 510 C64 680 200 780 321 699 Z\" fill=\"#AEBBEC\" stroke=\"#A9574A\" stroke-width=\"42\" stroke-linejoin=\"round\"/><path d=\"M321 241 C170 140 20 340 48 510 C64 680 200 780 321 699 Z\" fill=\"none\" stroke=\"#E7A193\" stroke-width=\"34\" stroke-linejoin=\"round\"/></g><circle id=\"sa-cav\" cx=\"500\" cy=\"470\" r=\"270\" fill=\"#F7D9D2\"/><g id=\"sa-pap\"><circle cx=\"665\" cy=\"530\" r=\"38\" fill=\"#C97868\" stroke=\"#A9574A\" stroke-width=\"3\"/><circle cx=\"417\" cy=\"625\" r=\"38\" fill=\"#C97868\" stroke=\"#A9574A\" stroke-width=\"3\"/></g><path id=\"sa-ant\" d=\"M350.0 210.2 A300.0 300.0 0 0 1 650.0 210.2 L604.0 289.9 A208.0 208.0 0 0 0 396.0 289.9 Z\" fill=\"#E7A193\" stroke=\"#A9574A\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path id=\"sa-antlat\" d=\"M650.0 210.2 A300.0 300.0 0 0 1 800.0 470.0 L678.0 470.0 A178.0 178.0 0 0 0 589.0 315.8 Z\" fill=\"#F3D3CB\" stroke=\"#A9574A\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path id=\"sa-inflat\" d=\"M800.0 470.0 A300.0 300.0 0 0 1 650.0 729.8 L589.0 624.2 A178.0 178.0 0 0 0 678.0 470.0 Z\" fill=\"#F3D3CB\" stroke=\"#A9574A\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path id=\"sa-inf\" d=\"M650.0 729.8 A300.0 300.0 0 0 1 350.0 729.8 L396.0 650.1 A208.0 208.0 0 0 0 604.0 650.1 Z\" fill=\"#E7A193\" stroke=\"#A9574A\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path id=\"sa-infsep\" d=\"M350.0 729.8 A300.0 300.0 0 0 1 200.0 470.0 L292.0 470.0 A208.0 208.0 0 0 0 396.0 650.1 Z\" fill=\"#E7A193\" stroke=\"#A9574A\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path id=\"sa-antsep\" d=\"M200.0 470.0 A300.0 300.0 0 0 1 350.0 210.2 L396.0 289.9 A208.0 208.0 0 0 0 292.0 470.0 Z\" fill=\"#E7A193\" stroke=\"#A9574A\" stroke-width=\"4\" stroke-linejoin=\"round\"/><g id=\"sa-graft-antlat\"><g><path d=\"M849 85 C829 155 759 175 699 215\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#3F4D94\" stroke-width=\"24\"/><mask id=\"s3k1\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M849 85 C829 155 759 175 699 215\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"18\"/></mask><g mask=\"url(#s3k1)\"><path class=\"dk\" d=\"M849 85 C829 155 759 175 699 215\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#5B6EBA\" stroke-width=\"18\"/><path class=\"body\" d=\"M849 85 C829 155 759 175 699 215\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#7F92D6\" stroke-width=\"16.6\" transform=\"translate(-0.5 -0.5)\" opacity=\".55\"/><path class=\"body\" d=\"M849 85 C829 155 759 175 699 215\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#7F92D6\" stroke-width=\"14.4\" transform=\"translate(-1.2 -1.3)\"/><path class=\"hi\" d=\"M849 85 C829 155 759 175 699 215\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#AEBBEC\" stroke-width=\"9.4\" transform=\"translate(-1.9 -2.1)\" opacity=\".45\"/><path class=\"hi\" d=\"M849 85 C829 155 759 175 699 215\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#AEBBEC\" stroke-width=\"5.4\" transform=\"translate(-2.6 -2.9)\" opacity=\".8\"/><path class=\"sp\" d=\"M849 85 C829 155 759 175 699 215\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"1.6\" transform=\"translate(-3.3 -3.7)\" opacity=\".5\"/></g></g></g><g id=\"sa-art-antlat\"><g><path d=\"M699 215 A324 324 0 0 1 821 425\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"13\"/><path class=\"body\" d=\"M699 215 A324 324 0 0 1 821 425\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"9\"/><path d=\"M699 215 A324 324 0 0 1 821 425\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"2.7\" transform=\"translate(-1.3 -1.4)\"/></g></g><path id=\"f-sa-antlat\" d=\"M849 85 C829 155 759 175 699 215 A324 324 0 0 1 821 425\" fill=\"none\" stroke=\"none\"/><text class=\"big\" x=\"500\" y=\"484\" text-anchor=\"middle\">LV</text><g id=\"l-lat\"><path class=\"lead\" d=\"M836 608 L720 597\"/><circle class=\"dot\" cx=\"720\" cy=\"597\" r=\"6\"/><text x=\"846\" y=\"620\" text-anchor=\"start\">lateral</text><text x=\"846\" y=\"656\" text-anchor=\"start\">wall</text></g><g id=\"l-sep\"><path class=\"lead\" d=\"M20 138 L280 343\"/><circle class=\"dot\" cx=\"280\" cy=\"343\" r=\"6\"/><text x=\"30\" y=\"150\" text-anchor=\"start\">septum</text></g>\n</svg>\n",
+   "hidden": [],
+   "steps": [
+    {
+     "do": "to",
+     "target": "#sa-ant",
+     "dur": 0.42,
+     "loop": true,
+     "to": {
+      "attr": {
+       "d": "M360.0 227.5 A280.0 280.0 0 0 1 640.0 227.5 L569.0 350.5 A138.0 138.0 0 0 0 431.0 350.5 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#sa-antlat",
+     "dur": 0.42,
+     "loop": true,
+     "to": {
+      "attr": {
+       "d": "M648.8 212.3 A297.6 297.6 0 0 1 797.6 470.0 L669.6 470.0 A169.6 169.6 0 0 0 584.8 323.1 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#sa-inflat",
+     "dur": 0.42,
+     "loop": true,
+     "to": {
+      "attr": {
+       "d": "M797.6 470.0 A297.6 297.6 0 0 1 648.8 727.7 L584.8 616.9 A169.6 169.6 0 0 0 669.6 470.0 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#sa-inf",
+     "dur": 0.42,
+     "loop": true,
+     "to": {
+      "attr": {
+       "d": "M640.0 712.5 A280.0 280.0 0 0 1 360.0 712.5 L431.0 589.5 A138.0 138.0 0 0 0 569.0 589.5 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#sa-infsep",
+     "dur": 0.42,
+     "loop": true,
+     "to": {
+      "attr": {
+       "d": "M360.0 712.5 A280.0 280.0 0 0 1 220.0 470.0 L362.0 470.0 A138.0 138.0 0 0 0 431.0 589.5 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#sa-antsep",
+     "dur": 0.42,
+     "loop": true,
+     "to": {
+      "attr": {
+       "d": "M220.0 470.0 A280.0 280.0 0 0 1 360.0 227.5 L431.0 350.5 A138.0 138.0 0 0 0 362.0 470.0 Z"
+      }
+     }
+    },
+    {
+     "cue": "l",
+     "do": "flow",
+     "path": "#f-sa-antlat",
+     "color": "#D9584A",
+     "r": 7,
+     "count": 5,
+     "dur": 1.8,
+     "note": "Flow is back, through the new graft."
+    },
+    {
+     "cue": "s",
+     "do": "pulse",
+     "target": "#l-lat",
+     "times": 2,
+     "note": "Alive, but swollen and weak: stunned."
+    }
+   ]
+  },
+  {
+   "type": "draw",
+   "title": "It recovers by itself",
+   "say": "{h}Over hours to days the swelling settles, {k}and the wall moves again, by itself, {i}with inotropic support meanwhile if needed. {n}Nothing more has to be opened.",
+   "svg": "<svg viewBox=\"20 60 960 900\" xmlns=\"http://www.w3.org/2000/svg\">\n<g id=\"sa-rv\"><path d=\"M321 241 C170 140 20 340 48 510 C64 680 200 780 321 699 Z\" fill=\"#AEBBEC\" stroke=\"#A9574A\" stroke-width=\"42\" stroke-linejoin=\"round\"/><path d=\"M321 241 C170 140 20 340 48 510 C64 680 200 780 321 699 Z\" fill=\"none\" stroke=\"#E7A193\" stroke-width=\"34\" stroke-linejoin=\"round\"/></g><circle id=\"sa-cav\" cx=\"500\" cy=\"470\" r=\"270\" fill=\"#F7D9D2\"/><g id=\"sa-pap\"><circle cx=\"665\" cy=\"530\" r=\"38\" fill=\"#C97868\" stroke=\"#A9574A\" stroke-width=\"3\"/><circle cx=\"417\" cy=\"625\" r=\"38\" fill=\"#C97868\" stroke=\"#A9574A\" stroke-width=\"3\"/></g><path id=\"sa-ant\" d=\"M350.0 210.2 A300.0 300.0 0 0 1 650.0 210.2 L604.0 289.9 A208.0 208.0 0 0 0 396.0 289.9 Z\" fill=\"#E7A193\" stroke=\"#A9574A\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path id=\"sa-antlat\" d=\"M650.0 210.2 A300.0 300.0 0 0 1 800.0 470.0 L678.0 470.0 A178.0 178.0 0 0 0 589.0 315.8 Z\" fill=\"#F3D3CB\" stroke=\"#A9574A\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path id=\"sa-inflat\" d=\"M800.0 470.0 A300.0 300.0 0 0 1 650.0 729.8 L589.0 624.2 A178.0 178.0 0 0 0 678.0 470.0 Z\" fill=\"#F3D3CB\" stroke=\"#A9574A\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path id=\"sa-inf\" d=\"M650.0 729.8 A300.0 300.0 0 0 1 350.0 729.8 L396.0 650.1 A208.0 208.0 0 0 0 604.0 650.1 Z\" fill=\"#E7A193\" stroke=\"#A9574A\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path id=\"sa-infsep\" d=\"M350.0 729.8 A300.0 300.0 0 0 1 200.0 470.0 L292.0 470.0 A208.0 208.0 0 0 0 396.0 650.1 Z\" fill=\"#E7A193\" stroke=\"#A9574A\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path id=\"sa-antsep\" d=\"M200.0 470.0 A300.0 300.0 0 0 1 350.0 210.2 L396.0 289.9 A208.0 208.0 0 0 0 292.0 470.0 Z\" fill=\"#E7A193\" stroke=\"#A9574A\" stroke-width=\"4\" stroke-linejoin=\"round\"/><g id=\"sa-graft-antlat\"><g><path d=\"M849 85 C829 155 759 175 699 215\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#3F4D94\" stroke-width=\"24\"/><mask id=\"s4k1\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M849 85 C829 155 759 175 699 215\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"18\"/></mask><g mask=\"url(#s4k1)\"><path class=\"dk\" d=\"M849 85 C829 155 759 175 699 215\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#5B6EBA\" stroke-width=\"18\"/><path class=\"body\" d=\"M849 85 C829 155 759 175 699 215\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#7F92D6\" stroke-width=\"16.6\" transform=\"translate(-0.5 -0.5)\" opacity=\".55\"/><path class=\"body\" d=\"M849 85 C829 155 759 175 699 215\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#7F92D6\" stroke-width=\"14.4\" transform=\"translate(-1.2 -1.3)\"/><path class=\"hi\" d=\"M849 85 C829 155 759 175 699 215\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#AEBBEC\" stroke-width=\"9.4\" transform=\"translate(-1.9 -2.1)\" opacity=\".45\"/><path class=\"hi\" d=\"M849 85 C829 155 759 175 699 215\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#AEBBEC\" stroke-width=\"5.4\" transform=\"translate(-2.6 -2.9)\" opacity=\".8\"/><path class=\"sp\" d=\"M849 85 C829 155 759 175 699 215\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"1.6\" transform=\"translate(-3.3 -3.7)\" opacity=\".5\"/></g></g></g><g id=\"sa-art-antlat\"><g><path d=\"M699 215 A324 324 0 0 1 821 425\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"13\"/><path class=\"body\" d=\"M699 215 A324 324 0 0 1 821 425\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"9\"/><path d=\"M699 215 A324 324 0 0 1 821 425\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"2.7\" transform=\"translate(-1.3 -1.4)\"/></g></g><path id=\"f-sa-antlat\" d=\"M849 85 C829 155 759 175 699 215 A324 324 0 0 1 821 425\" fill=\"none\" stroke=\"none\"/><text class=\"big\" x=\"500\" y=\"484\" text-anchor=\"middle\">LV</text><g id=\"l-lat\"><path class=\"lead\" d=\"M836 608 L720 597\"/><circle class=\"dot\" cx=\"720\" cy=\"597\" r=\"6\"/><text x=\"846\" y=\"620\" text-anchor=\"start\">lateral</text><text x=\"846\" y=\"656\" text-anchor=\"start\">wall</text></g><g id=\"l-sep\"><path class=\"lead\" d=\"M20 138 L280 343\"/><circle class=\"dot\" cx=\"280\" cy=\"343\" r=\"6\"/><text x=\"30\" y=\"150\" text-anchor=\"start\">septum</text></g><g id=\"tl\"><path d=\"M160 900 L840 900\" stroke=\"#4E545B\" stroke-width=\"8\" stroke-linecap=\"round\" fill=\"none\"/><g id=\"tl-t0\"><path d=\"M160 882 L160 918\" stroke=\"#4E545B\" stroke-width=\"6\" stroke-linecap=\"round\"/><text x=\"160\" y=\"864\" text-anchor=\"middle\">off bypass</text></g><g id=\"tl-t1\"><path d=\"M500 882 L500 918\" stroke=\"#4E545B\" stroke-width=\"6\" stroke-linecap=\"round\"/><text x=\"500\" y=\"864\" text-anchor=\"middle\">hours</text></g><g id=\"tl-t2\"><path d=\"M840 882 L840 918\" stroke=\"#4E545B\" stroke-width=\"6\" stroke-linecap=\"round\"/><text x=\"840\" y=\"864\" text-anchor=\"middle\">days</text></g></g><g id=\"tl-m\"><circle cx=\"160\" cy=\"900\" r=\"20\" fill=\"#FBF9F4\" stroke=\"#D63C20\" stroke-width=\"8\"/></g>\n</svg>\n",
+   "hidden": [],
+   "steps": [
+    {
+     "do": "to",
+     "target": "#sa-ant",
+     "dur": 0.42,
+     "until": "k",
+     "loop": true,
+     "to": {
+      "attr": {
+       "d": "M360.0 227.5 A280.0 280.0 0 0 1 640.0 227.5 L569.0 350.5 A138.0 138.0 0 0 0 431.0 350.5 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#sa-inf",
+     "dur": 0.42,
+     "until": "k",
+     "loop": true,
+     "to": {
+      "attr": {
+       "d": "M640.0 712.5 A280.0 280.0 0 0 1 360.0 712.5 L431.0 589.5 A138.0 138.0 0 0 0 569.0 589.5 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#sa-infsep",
+     "dur": 0.42,
+     "until": "k",
+     "loop": true,
+     "to": {
+      "attr": {
+       "d": "M360.0 712.5 A280.0 280.0 0 0 1 220.0 470.0 L362.0 470.0 A138.0 138.0 0 0 0 431.0 589.5 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#sa-antsep",
+     "dur": 0.42,
+     "until": "k",
+     "loop": true,
+     "to": {
+      "attr": {
+       "d": "M220.0 470.0 A280.0 280.0 0 0 1 360.0 227.5 L431.0 350.5 A138.0 138.0 0 0 0 362.0 470.0 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#sa-antlat",
+     "dur": 0.42,
+     "until": "h",
+     "loop": true,
+     "to": {
+      "attr": {
+       "d": "M648.8 212.3 A297.6 297.6 0 0 1 797.6 470.0 L669.6 470.0 A169.6 169.6 0 0 0 584.8 323.1 Z"
+      }
+     }
+    },
+    {
+     "do": "to",
+     "target": "#sa-inflat",
+     "dur": 0.42,
+     "until": "h",
+     "loop": true,
+     "to": {
+      "attr": {
+       "d": "M797.6 470.0 A297.6 297.6 0 0 1 648.8 727.7 L584.8 616.9 A169.6 169.6 0 0 0 669.6 470.0 Z"
+      }
+     }
+    },
+    {
+     "do": "flow",
+     "path": "#f-sa-antlat",
+     "color": "#D9584A",
+     "r": 7,
+     "count": 5,
+     "dur": 1.8
+    },
+    {
+     "cue": "h",
+     "do": "to",
+     "target": "#tl-m",
+     "dur": 3.0,
+     "to": {
+      "x": 680
+     }
+    },
+    {
+     "cue": "h",
+     "do": "to",
+     "target": "#sa-antlat",
+     "dur": 1.5,
+     "to": {
+      "attr": {
+       "d": "M650.0 210.2 A300.0 300.0 0 0 1 800.0 470.0 L708.0 470.0 A208.0 208.0 0 0 0 604.0 289.9 Z"
+      },
+      "fill": "#E7A193"
+     }
+    },
+    {
+     "cue": "h",
+     "do": "to",
+     "target": "#sa-inflat",
+     "dur": 1.5,
+     "to": {
+      "attr": {
+       "d": "M800.0 470.0 A300.0 300.0 0 0 1 650.0 729.8 L604.0 650.1 A208.0 208.0 0 0 0 708.0 470.0 Z"
+      },
+      "fill": "#E7A193"
+     }
+    },
+    {
+     "cue": "k",
+     "do": "to",
+     "target": "#sa-ant",
+     "dur": 0.42,
+     "loop": true,
+     "to": {
+      "attr": {
+       "d": "M360.0 227.5 A280.0 280.0 0 0 1 640.0 227.5 L569.0 350.5 A138.0 138.0 0 0 0 431.0 350.5 Z"
+      }
+     }
+    },
+    {
+     "cue": "k",
+     "do": "to",
+     "target": "#sa-antlat",
+     "dur": 0.42,
+     "loop": true,
+     "to": {
+      "attr": {
+       "d": "M640.0 227.5 A280.0 280.0 0 0 1 780.0 470.0 L638.0 470.0 A138.0 138.0 0 0 0 569.0 350.5 Z"
+      }
+     }
+    },
+    {
+     "cue": "k",
+     "do": "to",
+     "target": "#sa-inflat",
+     "dur": 0.42,
+     "loop": true,
+     "to": {
+      "attr": {
+       "d": "M780.0 470.0 A280.0 280.0 0 0 1 640.0 712.5 L569.0 589.5 A138.0 138.0 0 0 0 638.0 470.0 Z"
+      }
+     }
+    },
+    {
+     "cue": "k",
+     "do": "to",
+     "target": "#sa-inf",
+     "dur": 0.42,
+     "loop": true,
+     "to": {
+      "attr": {
+       "d": "M640.0 712.5 A280.0 280.0 0 0 1 360.0 712.5 L431.0 589.5 A138.0 138.0 0 0 0 569.0 589.5 Z"
+      }
+     }
+    },
+    {
+     "cue": "k",
+     "do": "to",
+     "target": "#sa-infsep",
+     "dur": 0.42,
+     "loop": true,
+     "to": {
+      "attr": {
+       "d": "M360.0 712.5 A280.0 280.0 0 0 1 220.0 470.0 L362.0 470.0 A138.0 138.0 0 0 0 431.0 589.5 Z"
+      }
+     }
+    },
+    {
+     "cue": "k",
+     "do": "to",
+     "target": "#sa-antsep",
+     "dur": 0.42,
+     "loop": true,
+     "to": {
+      "attr": {
+       "d": "M220.0 470.0 A280.0 280.0 0 0 1 360.0 227.5 L431.0 350.5 A138.0 138.0 0 0 0 362.0 470.0 Z"
+      }
+     }
+    },
+    {
+     "cue": "k",
+     "do": "note",
+     "note": "Hours to days: it moves again."
+    },
+    {
+     "cue": "i",
+     "do": "note",
+     "note": "Inotropes in the meantime, if needed."
+    },
+    {
+     "cue": "n",
+     "do": "note",
+     "note": "Nothing more has to be opened."
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{a}Hibernating muscle is chronically underperfused and wakes after revascularisation. {b}Infarcted muscle is dead. {c}The border zone is the rim around an infarct.",
+   "items": [
+    {
+     "cue": "a",
+     "option": 0,
+     "why": "**Chronic** low flow; wakes after revascularisation."
+    },
+    {
+     "cue": "b",
+     "option": 1,
+     "why": "**Dead:** later thin and scarred."
+    },
+    {
+     "cue": "c",
+     "option": 3,
+     "why": "Only the **rim** around an infarct."
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Stunned: flow restored, function delayed. {b}Hibernating: flow still low, function asleep. {answer}Stunned myocardium.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Stunned: **flow back,** function delayed"
+    },
+    {
+     "cue": "b",
+     "text": "Hibernating: **flow low,** function asleep"
+    }
+   ],
+   "answer": "**Stunned myocardium**"
+  }
+ ],
+ "look": "plate"
+}

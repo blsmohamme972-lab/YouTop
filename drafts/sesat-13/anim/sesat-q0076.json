@@ -1,0 +1,187 @@
+{
+ "id": "sesat-q0076",
+ "std": 3,
+ "topic": "Tricuspid endocarditis in a drug user",
+ "source": "SESAT 13 · Q76",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. A man who injects drugs has Staphylococcus aureus endocarditis of the tricuspid valve: a mobile vegetation of one point eight centimetres, and moderate regurgitation. The best next step?",
+   "text": "Intravenous drug use. **Tricuspid valve: 1.8 cm mobile vegetation,** moderate regurgitation. Blood cultures: Staphylococcus aureus.",
+   "ask": "The best next step in management?"
+  },
+  {
+   "type": "answer",
+   "say": "The answer is {reveal}B. {state}Antimicrobial therapy for four to six weeks.",
+   "options": [
+    "Antimicrobial therapy for 2 weeks and lifetime suppression",
+    "Antimicrobial therapy for 4-6 weeks",
+    "Resection of the vegetation and tricuspid valve repair",
+    "Resection of the vegetation and tricuspid valve replacement"
+   ],
+   "correct": 1,
+   "statement": "**Antimicrobial therapy for 4 to 6 weeks.**"
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "The right side forgives",
+   "say": "{v}The vegetation sits on the tricuspid valve. {e}What breaks off goes to the lungs, not the brain, {a}and antibiotics cure most right-sided endocarditis.",
+   "svg": "<svg viewBox=\"100 40 820 920\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><filter id=\"soft\" x=\"-40%\" y=\"-40%\" width=\"180%\" height=\"180%\"><feGaussianBlur stdDeviation=\"16\"/></filter></defs><defs><radialGradient id=\"s3k1\"><stop offset=\"0\" stop-color=\"#25282D\" stop-opacity=\".2\"/><stop offset=\".55\" stop-color=\"#25282D\" stop-opacity=\".1\"/><stop offset=\"1\" stop-color=\"#25282D\" stop-opacity=\"0\"/></radialGradient></defs><ellipse cx=\"470\" cy=\"922\" rx=\"325\" ry=\"49\" fill=\"url(#s3k1)\"/><g id=\"rpa\"><path d=\"M186 264 C300 248 430 252 566 268\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#3F4D94\" stroke-width=\"52\"/><mask id=\"s3k2\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M186 264 C300 248 430 252 566 268\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"46\"/></mask><g mask=\"url(#s3k2)\"><path class=\"dk\" d=\"M186 264 C300 248 430 252 566 268\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#5B6EBA\" stroke-width=\"46\"/><path class=\"body\" d=\"M186 264 C300 248 430 252 566 268\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#7F92D6\" stroke-width=\"42.3\" transform=\"translate(-1.2 -1.4)\" opacity=\".55\"/><path class=\"body\" d=\"M186 264 C300 248 430 252 566 268\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#7F92D6\" stroke-width=\"36.8\" transform=\"translate(-3.1 -3.4)\"/><path class=\"hi\" d=\"M186 264 C300 248 430 252 566 268\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#AEBBEC\" stroke-width=\"23.9\" transform=\"translate(-4.8 -5.3)\" opacity=\".45\"/><path class=\"hi\" d=\"M186 264 C300 248 430 252 566 268\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#AEBBEC\" stroke-width=\"13.8\" transform=\"translate(-6.6 -7.4)\" opacity=\".8\"/><path class=\"sp\" d=\"M186 264 C300 248 430 252 566 268\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"3.2\" transform=\"translate(-8.5 -9.4)\" opacity=\".5\"/></g></g><g id=\"ao\"><path d=\"M742 396 C750 300 722 190 612 160 C520 136 438 196 432 296 C430 350 476 410 552 456\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"78\"/><mask id=\"s3k3\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M742 396 C750 300 722 190 612 160 C520 136 438 196 432 296 C430 350 476 410 552 456\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"72\"/></mask><g mask=\"url(#s3k3)\"><path class=\"dk\" d=\"M742 396 C750 300 722 190 612 160 C520 136 438 196 432 296 C430 350 476 410 552 456\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"72\"/><path class=\"body\" d=\"M742 396 C750 300 722 190 612 160 C520 136 438 196 432 296 C430 350 476 410 552 456\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"66.2\" transform=\"translate(-1.9 -2.2)\" opacity=\".55\"/><path class=\"body\" d=\"M742 396 C750 300 722 190 612 160 C520 136 438 196 432 296 C430 350 476 410 552 456\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"57.6\" transform=\"translate(-4.9 -5.4)\"/><path class=\"hi\" d=\"M742 396 C750 300 722 190 612 160 C520 136 438 196 432 296 C430 350 476 410 552 456\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"37.4\" transform=\"translate(-7.5 -8.3)\" opacity=\".45\"/><path class=\"hi\" d=\"M742 396 C750 300 722 190 612 160 C520 136 438 196 432 296 C430 350 476 410 552 456\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"21.6\" transform=\"translate(-10.4 -11.5)\" opacity=\".8\"/><path class=\"sp\" d=\"M742 396 C750 300 722 190 612 160 C520 136 438 196 432 296 C430 350 476 410 552 456\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"5.0\" transform=\"translate(-13.3 -14.8)\" opacity=\".5\"/></g></g><g id=\"neck\"><path d=\"M520 150 L512 84 M590 140 L592 74 M654 168 L674 104\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"32\"/><mask id=\"s3k4\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M520 150 L512 84 M590 140 L592 74 M654 168 L674 104\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"26\"/></mask><g mask=\"url(#s3k4)\"><path class=\"dk\" d=\"M520 150 L512 84 M590 140 L592 74 M654 168 L674 104\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"26\"/><path class=\"body\" d=\"M520 150 L512 84 M590 140 L592 74 M654 168 L674 104\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"23.9\" transform=\"translate(-0.7 -0.8)\" opacity=\".55\"/><path class=\"body\" d=\"M520 150 L512 84 M590 140 L592 74 M654 168 L674 104\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"20.8\" transform=\"translate(-1.8 -1.9)\"/><path class=\"hi\" d=\"M520 150 L512 84 M590 140 L592 74 M654 168 L674 104\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"13.5\" transform=\"translate(-2.7 -3.0)\" opacity=\".45\"/><path class=\"hi\" d=\"M520 150 L512 84 M590 140 L592 74 M654 168 L674 104\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"7.8\" transform=\"translate(-3.7 -4.2)\" opacity=\".8\"/><path class=\"sp\" d=\"M520 150 L512 84 M590 140 L592 74 M654 168 L674 104\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"1.8\" transform=\"translate(-4.8 -5.3)\" opacity=\".5\"/></g></g><g id=\"svc\"><path d=\"M282 92 L282 320\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#3F4D94\" stroke-width=\"66\"/><mask id=\"s3k5\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M282 92 L282 320\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"60\"/></mask><g mask=\"url(#s3k5)\"><path class=\"dk\" d=\"M282 92 L282 320\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#5B6EBA\" stroke-width=\"60\"/><path class=\"body\" d=\"M282 92 L282 320\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#7F92D6\" stroke-width=\"55.2\" transform=\"translate(-1.6 -1.8)\" opacity=\".55\"/><path class=\"body\" d=\"M282 92 L282 320\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#7F92D6\" stroke-width=\"48.0\" transform=\"translate(-4.0 -4.5)\"/><path class=\"hi\" d=\"M282 92 L282 320\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#AEBBEC\" stroke-width=\"31.2\" transform=\"translate(-6.2 -6.9)\" opacity=\".45\"/><path class=\"hi\" d=\"M282 92 L282 320\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#AEBBEC\" stroke-width=\"18.0\" transform=\"translate(-8.6 -9.6)\" opacity=\".8\"/><path class=\"sp\" d=\"M282 92 L282 320\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"4.2\" transform=\"translate(-11.1 -12.3)\" opacity=\".5\"/></g></g><g id=\"ivc\"><path d=\"M222 700 L222 500\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#3F4D94\" stroke-width=\"62\"/><mask id=\"s3k6\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M222 700 L222 500\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"56\"/></mask><g mask=\"url(#s3k6)\"><path class=\"dk\" d=\"M222 700 L222 500\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#5B6EBA\" stroke-width=\"56\"/><path class=\"body\" d=\"M222 700 L222 500\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#7F92D6\" stroke-width=\"51.5\" transform=\"translate(-1.5 -1.7)\" opacity=\".55\"/><path class=\"body\" d=\"M222 700 L222 500\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#7F92D6\" stroke-width=\"44.8\" transform=\"translate(-3.8 -4.2)\"/><path class=\"hi\" d=\"M222 700 L222 500\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#AEBBEC\" stroke-width=\"29.1\" transform=\"translate(-5.8 -6.4)\" opacity=\".45\"/><path class=\"hi\" d=\"M222 700 L222 500\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#AEBBEC\" stroke-width=\"16.8\" transform=\"translate(-8.1 -9.0)\" opacity=\".8\"/><path class=\"sp\" d=\"M222 700 L222 500\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"3.9\" transform=\"translate(-10.3 -11.5)\" opacity=\".5\"/></g></g><g id=\"lpa\"><path d=\"M560 268 C640 262 720 254 796 244\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#3F4D94\" stroke-width=\"52\"/><mask id=\"s3k7\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M560 268 C640 262 720 254 796 244\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"46\"/></mask><g mask=\"url(#s3k7)\"><path class=\"dk\" d=\"M560 268 C640 262 720 254 796 244\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#5B6EBA\" stroke-width=\"46\"/><path class=\"body\" d=\"M560 268 C640 262 720 254 796 244\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#7F92D6\" stroke-width=\"42.3\" transform=\"translate(-1.2 -1.4)\" opacity=\".55\"/><path class=\"body\" d=\"M560 268 C640 262 720 254 796 244\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#7F92D6\" stroke-width=\"36.8\" transform=\"translate(-3.1 -3.4)\"/><path class=\"hi\" d=\"M560 268 C640 262 720 254 796 244\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#AEBBEC\" stroke-width=\"23.9\" transform=\"translate(-4.8 -5.3)\" opacity=\".45\"/><path class=\"hi\" d=\"M560 268 C640 262 720 254 796 244\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#AEBBEC\" stroke-width=\"13.8\" transform=\"translate(-6.6 -7.4)\" opacity=\".8\"/><path class=\"sp\" d=\"M560 268 C640 262 720 254 796 244\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"3.2\" transform=\"translate(-8.5 -9.4)\" opacity=\".5\"/></g></g><g id=\"pvs\"><path d=\"M770 344 L852 326 M776 404 L854 412\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"36\"/><mask id=\"s3k8\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M770 344 L852 326 M776 404 L854 412\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"30\"/></mask><g mask=\"url(#s3k8)\"><path class=\"dk\" d=\"M770 344 L852 326 M776 404 L854 412\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"30\"/><path class=\"body\" d=\"M770 344 L852 326 M776 404 L854 412\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"27.6\" transform=\"translate(-0.8 -0.9)\" opacity=\".55\"/><path class=\"body\" d=\"M770 344 L852 326 M776 404 L854 412\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"24.0\" transform=\"translate(-2.0 -2.2)\"/><path class=\"hi\" d=\"M770 344 L852 326 M776 404 L854 412\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"15.6\" transform=\"translate(-3.1 -3.5)\" opacity=\".45\"/><path class=\"hi\" d=\"M770 344 L852 326 M776 404 L854 412\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"9.0\" transform=\"translate(-4.3 -4.8)\" opacity=\".8\"/><path class=\"sp\" d=\"M770 344 L852 326 M776 404 L854 412\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"2.1\" transform=\"translate(-5.5 -6.1)\" opacity=\".5\"/></g></g><g id=\"la\"><path class=\"wall\" d=\"M566 318 C628 280 744 292 776 356 C796 408 764 440 700 442 L588 450 C560 420 548 366 566 318 Z\"/><defs><linearGradient id=\"s3k10\" x1=\".05\" y1=\"0\" x2=\".8\" y2=\".9\"><stop offset=\"0\" stop-color=\"#fff\" stop-opacity=\".34\"/><stop offset=\".5\" stop-color=\"#fff\" stop-opacity=\"0\"/></linearGradient></defs><path d=\"M566 318 C628 280 744 292 776 356 C796 408 764 440 700 442 L588 450 C560 420 548 366 566 318 Z\" fill=\"url(#s3k10)\" stroke=\"none\"/><mask id=\"s3k9\"><path d=\"M566 318 C628 280 744 292 776 356 C796 408 764 440 700 442 L588 450 C560 420 548 366 566 318 Z\" fill=\"#fff\"/><path d=\"M566 318 C628 280 744 292 776 356 C796 408 764 440 700 442 L588 450 C560 420 548 366 566 318 Z\" fill=\"#000\" transform=\"translate(-9 -11)\"/></mask><path class=\"shade\" d=\"M566 318 C628 280 744 292 776 356 C796 408 764 440 700 442 L588 450 C560 420 548 366 566 318 Z\" mask=\"url(#s3k9)\"/></g><path d=\"M580 330 C636 300 730 308 758 360 C772 400 750 424 700 426 L598 432 C576 410 568 368 580 330 Z\" id=\"lac\" fill=\"#F7DAD3\"/><g id=\"ra\"><path class=\"wall\" d=\"M236 292 C176 322 150 424 170 500 C180 540 222 532 262 524 L398 496 C412 430 396 350 352 306 C322 282 266 278 236 292 Z\"/><defs><linearGradient id=\"s3k12\" x1=\".05\" y1=\"0\" x2=\".8\" y2=\".9\"><stop offset=\"0\" stop-color=\"#fff\" stop-opacity=\".34\"/><stop offset=\".5\" stop-color=\"#fff\" stop-opacity=\"0\"/></linearGradient></defs><path d=\"M236 292 C176 322 150 424 170 500 C180 540 222 532 262 524 L398 496 C412 430 396 350 352 306 C322 282 266 278 236 292 Z\" fill=\"url(#s3k12)\" stroke=\"none\"/><mask id=\"s3k11\"><path d=\"M236 292 C176 322 150 424 170 500 C180 540 222 532 262 524 L398 496 C412 430 396 350 352 306 C322 282 266 278 236 292 Z\" fill=\"#fff\"/><path d=\"M236 292 C176 322 150 424 170 500 C180 540 222 532 262 524 L398 496 C412 430 396 350 352 306 C322 282 266 278 236 292 Z\" fill=\"#000\" transform=\"translate(-9 -11)\"/></mask><path class=\"shade\" d=\"M236 292 C176 322 150 424 170 500 C180 540 222 532 262 524 L398 496 C412 430 396 350 352 306 C322 282 266 278 236 292 Z\" mask=\"url(#s3k11)\"/></g><path d=\"M244 308 C194 336 170 424 186 492 C194 520 224 514 258 508 L384 482 C394 426 380 358 342 320 C316 300 270 296 244 308 Z\" id=\"rac\" fill=\"#DDE2F4\"/><g id=\"vent\"><path class=\"muscle\" d=\"M246 520 C226 600 268 748 420 872 C470 912 540 916 584 880 C700 792 780 660 764 520 C758 468 730 440 696 432 L572 440 L548 396 C520 372 470 366 440 378 L402 470 Z\"/><path d=\"M246 520 C226 600 268 748 420 872 C470 912 540 916 584 880 C700 792 780 660 764 520 C758 468 730 440 696 432 L572 440 L548 396 C520 372 470 366 440 378 L402 470 Z\" fill=\"url(#hatch)\" stroke=\"none\" opacity=\".55\"/><defs><linearGradient id=\"s3k14\" x1=\".05\" y1=\"0\" x2=\".8\" y2=\".9\"><stop offset=\"0\" stop-color=\"#fff\" stop-opacity=\".34\"/><stop offset=\".5\" stop-color=\"#fff\" stop-opacity=\"0\"/></linearGradient></defs><path d=\"M246 520 C226 600 268 748 420 872 C470 912 540 916 584 880 C700 792 780 660 764 520 C758 468 730 440 696 432 L572 440 L548 396 C520 372 470 366 440 378 L402 470 Z\" fill=\"url(#s3k14)\" stroke=\"none\"/><mask id=\"s3k13\"><path d=\"M246 520 C226 600 268 748 420 872 C470 912 540 916 584 880 C700 792 780 660 764 520 C758 468 730 440 696 432 L572 440 L548 396 C520 372 470 366 440 378 L402 470 Z\" fill=\"#fff\"/><path d=\"M246 520 C226 600 268 748 420 872 C470 912 540 916 584 880 C700 792 780 660 764 520 C758 468 730 440 696 432 L572 440 L548 396 C520 372 470 366 440 378 L402 470 Z\" fill=\"#000\" transform=\"translate(-9 -11)\"/></mask><path class=\"shade\" d=\"M246 520 C226 600 268 748 420 872 C470 912 540 916 584 880 C700 792 780 660 764 520 C758 468 730 440 696 432 L572 440 L548 396 C520 372 470 366 440 378 L402 470 Z\" mask=\"url(#s3k13)\"/></g><g id=\"root\"><path d=\"M578 488 C556 456 530 430 506 406\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"62\"/><mask id=\"s3k15\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M578 488 C556 456 530 430 506 406\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"56\"/></mask><g mask=\"url(#s3k15)\"><path class=\"dk\" d=\"M578 488 C556 456 530 430 506 406\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"56\"/><path class=\"body\" d=\"M578 488 C556 456 530 430 506 406\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"51.5\" transform=\"translate(-1.5 -1.7)\" opacity=\".55\"/><path class=\"body\" d=\"M578 488 C556 456 530 430 506 406\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"44.8\" transform=\"translate(-3.8 -4.2)\"/><path class=\"hi\" d=\"M578 488 C556 456 530 430 506 406\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"29.1\" transform=\"translate(-5.8 -6.4)\" opacity=\".45\"/><path class=\"hi\" d=\"M578 488 C556 456 530 430 506 406\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"16.8\" transform=\"translate(-8.1 -9.0)\" opacity=\".8\"/><path class=\"sp\" d=\"M578 488 C556 456 530 430 506 406\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"3.9\" transform=\"translate(-10.3 -11.5)\" opacity=\".5\"/></g></g><path id=\"lv\" d=\"M688 462 C716 540 706 650 654 740 C624 798 584 846 552 858 C522 800 508 700 510 610 C511 550 520 500 540 462 Z\" fill=\"#F7DAD3\" stroke=\"#A9574A\" stroke-width=\"2.5\"/><path id=\"rv\" d=\"M288 532 C280 628 330 752 446 848 C470 858 478 832 470 792 C456 700 452 610 458 530 C462 478 474 432 492 404 L446 398 C434 436 414 472 392 506 Z\" fill=\"#DDE2F4\" stroke=\"#A9574A\" stroke-width=\"2.5\"/><path d=\"M602 418 L684 416 L686 468 L600 468 Z\" fill=\"#F7DAD3\"/><path d=\"M290 496 L392 472 L400 508 L292 540 Z\" fill=\"#DDE2F4\"/><path d=\"M543 462 C549 441 566 441 569 460 C574 441 591 441 597 462\" fill=\"none\" stroke=\"#F4E9D2\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"566\" cy=\"270\" r=\"31\" fill=\"#7F92D6\" stroke=\"#3F4D94\" stroke-width=\"3.5\"/><g id=\"pa\"><path d=\"M468 404 C480 350 516 308 566 270\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#3F4D94\" stroke-width=\"68\"/><mask id=\"s3k16\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M468 404 C480 350 516 308 566 270\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"62\"/></mask><g mask=\"url(#s3k16)\"><path class=\"dk\" d=\"M468 404 C480 350 516 308 566 270\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#5B6EBA\" stroke-width=\"62\"/><path class=\"body\" d=\"M468 404 C480 350 516 308 566 270\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#7F92D6\" stroke-width=\"57.0\" transform=\"translate(-1.7 -1.9)\" opacity=\".55\"/><path class=\"body\" d=\"M468 404 C480 350 516 308 566 270\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#7F92D6\" stroke-width=\"49.6\" transform=\"translate(-4.2 -4.6)\"/><path class=\"hi\" d=\"M468 404 C480 350 516 308 566 270\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#AEBBEC\" stroke-width=\"32.2\" transform=\"translate(-6.4 -7.1)\" opacity=\".45\"/><path class=\"hi\" d=\"M468 404 C480 350 516 308 566 270\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#AEBBEC\" stroke-width=\"18.6\" transform=\"translate(-8.9 -9.9)\" opacity=\".8\"/><path class=\"sp\" d=\"M468 404 C480 350 516 308 566 270\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"4.3\" transform=\"translate(-11.4 -12.7)\" opacity=\".5\"/></g></g><path d=\"M520 262 L622 262\" stroke=\"#7F92D6\" stroke-width=\"38\" fill=\"none\"/><path d=\"M441 398 C448 420 466 422 470 400 C476 422 494 420 500 402\" fill=\"none\" stroke=\"#F4E9D2\" stroke-width=\"4\" stroke-linecap=\"round\"/><g id=\"pm\"><path class=\"muscle-dark\" d=\"M690 668 C672 650 650 632 640 612 C640 660 644 706 656 744 Z\"/><path class=\"muscle-dark\" d=\"M618 806 C610 776 600 744 594 716 C584 750 578 800 578 842 Z\"/><path class=\"chord\" fill=\"none\" d=\"M640 614 L666 532 M640 614 L634 550 M594 718 L632 552 M594 718 L662 534\"/><path class=\"muscle-dark\" d=\"M338 690 C352 670 362 650 366 630 C374 660 372 700 356 730 Z\"/><path class=\"chord\" fill=\"none\" d=\"M366 632 L310 586 M366 632 L362 574\"/></g><path id=\"band\" d=\"M462 700 C436 716 398 720 362 712\" fill=\"none\" stroke=\"#CF8274\" stroke-width=\"9\" stroke-linecap=\"round\"/><g id=\"mv\"><path id=\"mva\" class=\"tissue\" style=\"stroke-width:2.5\" d=\"M592 448 C600 490 612 524 634 552 C628 520 618 486 608 448 Z\"/><path id=\"mvp\" class=\"tissue\" style=\"stroke-width:2.5\" d=\"M694 448 C690 490 680 514 664 534 C676 506 682 480 680 448 Z\"/></g><g id=\"tv\"><path class=\"tissue\" style=\"stroke-width:2.5\" d=\"M394 500 C392 532 380 554 362 574 C372 548 378 528 380 502 Z\"/><path class=\"tissue\" style=\"stroke-width:2.5\" d=\"M284 528 C288 552 296 570 310 588 C304 566 298 548 298 524 Z\"/></g><path id=\"tr\" d=\"M342.6 561.0 C344.3 558.7 343.0 553.4 343.3 549.5 C343.6 545.5 344.0 541.4 344.3 537.1 C344.6 532.9 345.0 528.6 345.1 524.1 C345.3 519.7 345.4 515.2 345.3 510.6 C345.3 506.0 345.1 501.3 344.6 496.6 C344.1 491.9 343.5 487.2 342.5 482.4 C341.6 477.7 340.4 472.9 338.8 468.2 C337.2 463.5 335.2 458.8 332.9 454.2 C330.5 449.6 327.8 445.0 324.6 440.5 C321.4 436.1 317.8 431.7 313.7 427.4 C309.6 423.1 305.4 418.9 300.1 415.0 C294.8 411.1 285.8 402.4 282.0 404.0 C278.2 405.6 278.4 418.1 277.5 424.6 C276.7 431.0 276.7 436.9 276.7 442.7 C276.8 448.5 277.2 454.0 277.9 459.2 C278.6 464.5 279.6 469.5 280.9 474.3 C282.2 479.0 283.8 483.6 285.5 488.0 C287.3 492.4 289.3 496.5 291.5 500.6 C293.6 504.6 295.9 508.5 298.3 512.2 C300.7 516.0 303.3 519.6 305.8 523.2 C308.3 526.7 310.9 530.2 313.4 533.6 C315.9 537.0 318.4 540.3 320.8 543.6 C323.2 546.9 325.5 550.2 327.6 553.4 C329.7 556.6 330.9 561.8 333.4 563.0 C335.9 564.3 341.0 563.2 342.6 561.0 Z\" fill=\"#4C5FB8\" opacity=\".8\"/><g id=\"veg\"><circle cx=\"356\" cy=\"566\" r=\"23\" fill=\"#8F7E2E\"/><circle cx=\"356\" cy=\"566\" r=\"20\" fill=\"#DCCB78\"/></g><path id=\"f-l\" d=\"M360 600 C392 640 440 560 462 440 C472 388 506 316 566 270 C640 262 720 254 800 244\" fill=\"none\" stroke=\"none\"/><path id=\"f-r\" d=\"M360 600 C392 640 440 560 462 440 C472 388 506 316 566 270 C430 252 300 248 182 264\" fill=\"none\" stroke=\"none\"/><g id=\"l-veg\"><path class=\"lead\" d=\"M102 800 L356 566\"/><circle class=\"dot\" cx=\"356\" cy=\"566\" r=\"6\"/><text x=\"112\" y=\"812\" text-anchor=\"start\">vegetation</text></g>\n</svg>\n",
+   "hidden": [],
+   "steps": [
+    {
+     "do": "to",
+     "target": "#tr",
+     "dur": 0.45,
+     "loop": true,
+     "to": {
+      "opacity": 0.12
+     }
+    },
+    {
+     "cue": "v",
+     "do": "pulse",
+     "target": "#veg",
+     "times": 2,
+     "note": "A vegetation on the tricuspid valve."
+    },
+    {
+     "cue": "e",
+     "do": "flow",
+     "path": "#f-l",
+     "color": "#8F7E2E",
+     "r": 7,
+     "count": 3,
+     "dur": 2.0
+    },
+    {
+     "cue": "e",
+     "do": "flow",
+     "path": "#f-r",
+     "color": "#8F7E2E",
+     "r": 7,
+     "count": 3,
+     "dur": 2.0
+    },
+    {
+     "cue": "e",
+     "do": "note",
+     "note": "Fragments go to the lungs, not the brain."
+    },
+    {
+     "cue": "a",
+     "do": "note",
+     "note": "Antibiotics cure most right-sided endocarditis."
+    }
+   ]
+  },
+  {
+   "type": "draw",
+   "title": "Four to six weeks; when to operate",
+   "say": "{w}Four to six weeks, intravenously. {s}Surgery is kept for failure of antibiotics, {h}right heart failure, {t}or a vegetation over two centimetres with repeated emboli. {r}Drug use: a new valve is often reinfected.",
+   "svg": "<svg viewBox=\"0 0 1000 900\" xmlns=\"http://www.w3.org/2000/svg\">\n<text x=\"110\" y=\"110\" text-anchor=\"start\">Intravenous antibiotics</text><path id=\"ab\" d=\"M122 190 L878 190\" stroke=\"#2E7D66\" stroke-width=\"30\" stroke-linecap=\"round\" fill=\"none\"/><g id=\"tl\"><path d=\"M110 280 L890 280\" stroke=\"#4E545B\" stroke-width=\"8\" stroke-linecap=\"round\" fill=\"none\"/><g id=\"tl-t0\"><path d=\"M110 262 L110 298\" stroke=\"#4E545B\" stroke-width=\"6\" stroke-linecap=\"round\"/><text x=\"110\" y=\"244\" text-anchor=\"middle\">start</text></g><g id=\"tl-t1\"><path d=\"M630 262 L630 298\" stroke=\"#4E545B\" stroke-width=\"6\" stroke-linecap=\"round\"/><text x=\"630\" y=\"244\" text-anchor=\"middle\">4 weeks</text></g><g id=\"tl-t2\"><path d=\"M890 262 L890 298\" stroke=\"#4E545B\" stroke-width=\"6\" stroke-linecap=\"round\"/><text x=\"890\" y=\"244\" text-anchor=\"middle\">6 weeks</text></g></g><g id=\"tl-m\"><circle cx=\"110\" cy=\"280\" r=\"20\" fill=\"#FBF9F4\" stroke=\"#D63C20\" stroke-width=\"8\"/></g><text x=\"110\" y=\"420\" text-anchor=\"start\">Vegetation size</text><g id=\"vs\"><rect x=\"110\" y=\"475\" width=\"520\" height=\"30\" fill=\"#2E7D66\"/><rect x=\"630\" y=\"475\" width=\"260\" height=\"30\" fill=\"#D63C20\"/><path d=\"M630 465 L630 515\" stroke=\"#4E545B\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"630\" y=\"451\" text-anchor=\"middle\">2 cm</text></g><g id=\"vs-m\"><circle cx=\"110\" cy=\"490\" r=\"24\" fill=\"#FBF9F4\" stroke=\"#25282D\" stroke-width=\"8\"/></g><text id=\"v-vs\" x=\"578\" y=\"562\" text-anchor=\"middle\">1.8 cm</text><text id=\"t-s\" x=\"110\" y=\"670\" text-anchor=\"start\">Surgery only for:</text><g id=\"r0\"><circle cx=\"126\" cy=\"718\" r=\"12\" fill=\"#D63C20\"/><text x=\"154\" y=\"730\" text-anchor=\"start\">Failure of antibiotics</text></g><g id=\"r1\"><circle cx=\"126\" cy=\"778\" r=\"12\" fill=\"#D63C20\"/><text x=\"154\" y=\"790\" text-anchor=\"start\">Right heart failure</text></g><g id=\"r2\"><circle cx=\"126\" cy=\"838\" r=\"12\" fill=\"#D63C20\"/><text x=\"154\" y=\"850\" text-anchor=\"start\">Over 2 cm, with repeated emboli</text></g>\n</svg>\n",
+   "hidden": [],
+   "steps": [
+    {
+     "cue": "w",
+     "do": "draw",
+     "target": "#ab",
+     "dur": 2.2
+    },
+    {
+     "cue": "w",
+     "do": "to",
+     "target": "#tl-m",
+     "dur": 2.4,
+     "note": "Four to six weeks, intravenously.",
+     "to": {
+      "x": 780
+     }
+    },
+    {
+     "cue": "s",
+     "do": "show",
+     "target": "#t-s"
+    },
+    {
+     "cue": "s",
+     "do": "show",
+     "target": "#r0",
+     "at": 0.3
+    },
+    {
+     "cue": "h",
+     "do": "show",
+     "target": "#r1"
+    },
+    {
+     "cue": "t",
+     "do": "show",
+     "target": "#r2"
+    },
+    {
+     "cue": "t",
+     "do": "to",
+     "target": "#vs-m",
+     "dur": 1.2,
+     "note": "Hers is 1.8 cm: under the limit.",
+     "to": {
+      "x": 468.0
+     }
+    },
+    {
+     "cue": "t",
+     "do": "show",
+     "target": "#v-vs",
+     "at": 1.0
+    },
+    {
+     "cue": "r",
+     "do": "note",
+     "note": "Drug use: a new valve is often reinfected."
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{a}Two weeks suit only selected uncomplicated cases, and suppression is not a treatment. {c}Repair {d}or replacement is for failure of medical therapy.",
+   "items": [
+    {
+     "cue": "a",
+     "option": 0,
+     "why": "Too **short;** suppression is no treatment."
+    },
+    {
+     "cue": "c",
+     "option": 2,
+     "why": "Only if antibiotics **fail.**"
+    },
+    {
+     "cue": "d",
+     "option": 3,
+     "why": "A new valve is often **reinfected.**"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Tricuspid endocarditis: antibiotics cure most. {b}Surgery is for the few they do not cure. {answer}Antibiotics for four to six weeks.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Tricuspid endocarditis: **antibiotics cure most**"
+    },
+    {
+     "cue": "b",
+     "text": "Surgery: failed therapy, RV failure, **over 2 cm** with emboli"
+    }
+   ],
+   "answer": "**Antibiotics for 4 to 6 weeks**"
+  }
+ ],
+ "look": "plate"
+}

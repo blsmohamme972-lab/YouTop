@@ -116,7 +116,39 @@
   // ---------------------------------------------------------------- scenes
 
   const BUILD = {};
-  let lastQuestion = null, lastOptions = null;
+  let lastQuestion = null, lastOptions = null, lastRight = new Set();
+  const LETTERS = "ABCDEFGH";
+  const keyOf = s => plain(String(s)).toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+  /** How surely a piece of text names option `o`: 3 the same words, 2 one holds the other, below that the share of its words found there. */
+  function likeness(text, o) {
+    const k = keyOf(text), ok = keyOf(o);
+    if (!k || !ok) return 0;
+    if (k === ok) return 3;
+    if ((ok.length > 3 && k.includes(ok)) || (k.length > 3 && ok.includes(k))) return 2;
+    const kw = k.split(" ").filter(w => w.length > 2), ow = new Set(ok.split(" "));
+    const share = kw.length ? kw.filter(w => ow.has(w)).length / kw.length : 0;
+    return share >= 0.6 ? share : 0;
+  }
+  /** Which wrong option each item of a "why not" list is about. Older films give the option's words, not its
+      number: the option is found by those words, and where none is clearly meant the item carries a cross. */
+  function optionsOf(items) {
+    const opts = lastOptions || [], out = items.map(it => Number.isInteger(it.option) && it.option >= 0 && it.option < opts.length ? it.option : -1);
+    const taken = new Set(out.filter(i => i >= 0));
+    for (const strong of [true, false]) items.forEach((it, n) => {
+      if (out[n] >= 0 || typeof it.option !== "string") return;
+      let best = -1, top = 0, next = 0;
+      opts.forEach((o, i) => {
+        if (lastRight.has(i) || taken.has(i)) return;
+        const v = likeness(it.option, o);
+        if (v > top) { next = top; top = v; best = i; } else if (v > next) next = v;
+      });
+      if (best >= 0 && top > next && (strong ? top >= 2 : top > 0)) { out[n] = best; taken.add(best); }
+    });
+    return out;
+  }
+  /** A letter alone ("D.") says nothing on the screen: the option it stands for is shown with it. */
+  const bareLetter = s => /^\(?[A-H]\)?[.:)]?$/i.test(plain(String(s == null ? "" : s)).trim());
+  const rightText = (opts, right, mark) => [...right].sort((a, b) => a - b).filter(i => opts && opts[i] != null).map(i => (mark ? "**" + LETTERS[i] + ".** " : LETTERS[i] + ". ") + opts[i]).join(mark ? " " : "; ");
 
   BUILD.question = function (sc, s, root, inner) {
     root.classList.add("q");
@@ -158,16 +190,18 @@
   BUILD.answer = function (sc, s, root, inner) {
     root.classList.add("a");
     lastOptions = sc.options;
+    lastRight = new Set(Array.isArray(sc.correct) ? sc.correct : [sc.correct]);
+    const statement = bareLetter(sc.statement) ? rightText(sc.options, lastRight, true) : sc.statement;
     const k = kicker("Answer"); inner.append(k);
     const mini = el("div", "qmini", esc(plain(lastQuestion ? (lastQuestion.ask ? lastQuestion.text + " " + lastQuestion.ask : lastQuestion.text) : ""))); inner.append(mini);
     const right = new Set(Array.isArray(sc.correct) ? sc.correct : [sc.correct]);
     const opts = el("div", "opts");
     const rows = sc.options.map((o, i) => {
-      const r = el("div", "opt", `<div class="glow"></div><div class="badge"><span>${"ABCDEFGH"[i]}</span></div><div class="otext">${rich(o)}</div>`);
+      const r = el("div", "opt", `<div class="glow"></div><div class="badge"><span>${LETTERS[i]}</span></div><div class="otext">${rich(o)}</div>`);
       opts.append(r); return r;
     });
     inner.append(opts);
-    const st = el("div", "statement", `<div class="sin"><div class="slabel"><span>Correct answer</span><i></i></div><div class="stext">${rich(sc.statement)}</div></div>`);
+    const st = el("div", "statement", `<div class="sin"><div class="slabel"><span>Correct answer</span><i></i></div><div class="stext">${rich(statement)}</div></div>`);
     inner.append(st);
     const sws = splitWords($(".stext", st));
     gsap.set(st, { height: 0 });
@@ -326,6 +360,36 @@
           const hd = 26, head = svg("path", { d: `M${x2 - hd * Math.cos(a - 0.5)} ${y2 - hd * Math.sin(a - 0.5)} L${x2} ${y2} L${x2 - hd * Math.cos(a + 0.5)} ${y2 - hd * Math.sin(a + 0.5)}`, fill: "none", stroke: col, "stroke-width": 7, "stroke-linecap": "round", "stroke-linejoin": "round" });
           art.append(line, head); draw(line, t, 0.6); tl.from(head, { opacity: 0, duration: 0.25 }, t + 0.5);
           nodes.push(line, head); anchor = [x1, y1]; reach = 20;
+        } else if (m.kind === "trace" || m.kind === "area" || m.kind === "flow") {
+          // a line drawn along a structure of the picture, a tinted region, or drops that travel along a course
+          const pts = (Array.isArray(m.pts) ? m.pts : []).filter(p => Array.isArray(p) && p.length >= 2).map(p => map(+p[0], +p[1]));
+          if (pts.length < 2) ISSUES.push(`scene ${n} figure mark ${i + 1}: "${m.kind}" needs "pts": [[x, y], ...], two points at least`);
+          else {
+            const d = smooth(pts, m.kind === "area");
+            if (m.kind === "area") {
+              const a = svg("path", { d, fill: col, "fill-opacity": 0.26, stroke: col, "stroke-width": 5, "stroke-linejoin": "round" });
+              art.append(a); tl.fromTo(a, { autoAlpha: 0 }, { autoAlpha: 1, duration: 0.6, ease: "power2.out" }, t); nodes.push(a);
+              const cx = pts.reduce((q, p) => q + p[0], 0) / pts.length, cy = pts.reduce((q, p) => q + p[1], 0) / pts.length;
+              anchor = [cx, cy]; reach = Math.max(...pts.map(p => Math.hypot(p[0] - cx, p[1] - cy))) * 0.7 + 8;
+            } else if (m.kind === "trace") {
+              const casing = svg("path", { d, fill: "none", stroke: "#fff", "stroke-opacity": 0.9, "stroke-width": 14, "stroke-linecap": "round", "stroke-linejoin": "round" });
+              const line = svg("path", { d, fill: "none", stroke: col, "stroke-width": 7, "stroke-linecap": "round", "stroke-linejoin": "round" });
+              art.append(casing, line); draw(casing, t, m.dur || 1.2); draw(line, t, m.dur || 1.2); nodes.push(casing, line);
+              anchor = pts[Math.floor(pts.length / 2)]; reach = 20;
+            } else {
+              const g = svg("g", {}), path = svg("path", { d, fill: "none", stroke: "none" }); g.append(path); art.append(g);
+              const later = times.slice(i + 1).find(x => x - t > 0.05), u = m.until != null ? cueTime(s, m.until, `scene ${n} figure mark ${i + 1}`) : null;
+              const t1 = u != null ? u : (m.keep || later == null ? s.end - 0.5 : later - 0.2), trip = m.dur || 1.5, count = m.count || 5;
+              for (let j = 0; j < count; j++) {
+                const c = svg("circle", { r: m.r || 11, fill: col, stroke: "#fff", "stroke-width": 3, opacity: 0 }); g.append(c);
+                const t0 = t + j * trip / count, reps = Math.max(0, Math.floor((t1 - t0) / trip) - 1);
+                if (t0 + trip > t1 + 0.01) continue;
+                tl.to(c, { motionPath: { path, align: path, alignOrigin: [0.5, 0.5] }, duration: trip, ease: "none", repeat: reps }, t0);
+                tl.to(c, { keyframes: { "0%": { opacity: 0 }, "15%": { opacity: 1 }, "80%": { opacity: 1 }, "100%": { opacity: 0 } }, duration: trip, ease: "none", repeat: reps }, t0);
+              }
+              nodes.push(g); anchor = pts[0]; reach = 22;
+            }
+          }
         } else { // pointer
           const [px, py] = map(m.x, m.y);
           if (!ptr.parentNode) art.append(ptr);
@@ -377,86 +441,263 @@
       if (!marks.length) KEYS.push({ t: s.end - 0.45, label: "figure" });
       if (under) { tl.from(underHost, { autoAlpha: 0, y: 30, duration: 0.7 }, s.start + 0.5); under.animate(s, `scene ${n} figure drawing`); }
     };
-    animate.measure = measure;
+    animate.measure = measure; if (under) animate.prepare = () => under.autofit(s);
     return animate;
   };
 
 
+  /** A smooth line through points (closed for a region). */
+  function smooth(p, closed) {
+    const n = p.length, f = v => v.toFixed(1);
+    if (n < 3) return "M" + p.map(q => f(q[0]) + " " + f(q[1])).join(" L") + (closed ? " Z" : "");
+    const at = i => closed ? p[(i + n) % n] : p[Math.max(0, Math.min(n - 1, i))];
+    let d = `M${f(p[0][0])} ${f(p[0][1])}`;
+    for (let i = 0; i < (closed ? n : n - 1); i++) {
+      const a = at(i - 1), b = at(i), c = at(i + 1), e = at(i + 2);
+      d += ` C${f(b[0] + (c[0] - a[0]) / 6)} ${f(b[1] + (c[1] - a[1]) / 6)} ${f(c[0] - (e[0] - b[0]) / 6)} ${f(c[1] - (e[1] - b[1]) / 6)} ${f(c[0])} ${f(c[1])}`;
+    }
+    return d + (closed ? " Z" : "");
+  }
+
   // ---- animated drawings: an SVG whose parts appear, draw themselves, move and change as the voice speaks
 
-  /** Puts a drawing into `host` and returns {fit(maxW, maxH), animate(s, where)}. */
-  function drawing(spec, host, noteBox) {
+  const SKIP = new Set(["defs", "mask", "clippath", "pattern", "marker", "symbol", "lineargradient", "radialgradient", "filter", "style", "title", "desc", "metadata"]);
+  const LEAF = new Set(["path", "circle", "ellipse", "rect", "line", "polyline", "polygon", "text", "image", "use", "foreignobject"]);
+  const unseen = c => !c || c === "none" || c === "transparent" || /,\s*0\)$/.test(c);
+  const FITS = [];
+  let FIGV = 0;
+  /** The box, in the drawing's own units, of everything painted at this moment; or, given `only`, of those
+      parts whether they are painted or not. */
+  function paintedBox(art, only) {
+    let inv; try { inv = art.getScreenCTM().inverse(); } catch (e) { return null; }
+    let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity;
+    const add = (n, cs, all) => {
+      let b, m; try { b = n.getBBox(); m = inv.multiply(n.getScreenCTM()); } catch (e) { return; }
+      const stroked = !unseen(cs.stroke) && parseFloat(cs.strokeOpacity) > 0.03 && parseFloat(cs.strokeWidth) > 0;
+      if (!all) {
+        const filled = !unseen(cs.fill) && parseFloat(cs.fillOpacity) > 0.03;
+        if (!stroked && !filled && n.tagName.toLowerCase() !== "image") return;
+        if (!b.width && !b.height) return;
+      }
+      // a line clipped to its own shape (the rim of a solid) paints nothing beyond that shape
+      const p = stroked && (cs.clipPath || "none") === "none" ? parseFloat(cs.strokeWidth) / 2 : 0;
+      for (const [px, py] of [[b.x - p, b.y - p], [b.x + b.width + p, b.y - p], [b.x - p, b.y + b.height + p], [b.x + b.width + p, b.y + b.height + p]]) {
+        const X = m.a * px + m.c * py + m.e, Y = m.b * px + m.d * py + m.f;
+        if (X < x0) x0 = X; if (X > x1) x1 = X; if (Y < y0) y0 = Y; if (Y > y1) y1 = Y;
+      }
+    };
+    const walk = (n, o, all) => {
+      const tag = n.tagName.toLowerCase();
+      if (SKIP.has(tag) || n.classList.contains("yt-veil")) return;
+      const cs = getComputedStyle(n);
+      if (cs.display === "none") return;
+      if (!all) { o *= parseFloat(cs.opacity); if (!(o > 0.04)) return; }
+      if (LEAF.has(tag)) { if (all || cs.visibility !== "hidden") add(n, cs, all); return; }
+      for (const c of n.children) walk(c, o, all);
+    };
+    if (only) for (const n of only) walk(n, 1, true); else walk(art, 1, false);
+    return x1 > x0 || y1 > y0 ? [x0, y0, x1 - x0, y1 - y0] : null;
+  }
+  const join = (a, b) => !a ? b : !b ? a : [Math.min(a[0], b[0]), Math.min(a[1], b[1]), Math.max(a[0] + a[2], b[0] + b[2]) - Math.min(a[0], b[0]), Math.max(a[1] + a[3], b[1] + b[3]) - Math.min(a[1], b[1])];
+  /** Everything a drawing shows from the first moment of its scene to the last: a copy of it is played, unseen,
+      on a line of its own, and measured after every step. */
+  function everShown(spec, s) {
+    const host = el("div"); host.style.cssText = "position:absolute;left:-30000px;top:0;width:1000px;height:1000px;overflow:hidden;pointer-events:none";
+    document.body.append(host);
+    const line = gsap.timeline({ paused: true, defaults: { ease: "power3.out" } });
+    let box = null;
+    try {
+      const d = drawing(spec, host, null, line, true), art = host.querySelector("svg");
+      if (!art) return null;
+      const r = d.animate(s, "");
+      const times = [...new Set(r.times.map(t => Math.round(Math.max(s.start, Math.min(t, s.end)) * 20) / 20))].sort((x, y) => x - y);
+      for (const t of times) { line.time(t, false); box = join(box, paintedBox(art)); }
+      for (const p of r.paths) box = join(box, paintedBox(art, [p]));
+    } finally { line.kill(); gsap.killTweensOf(host.querySelectorAll("*")); host.remove(); }
+    return box;
+  }
+  /** The frame for a drawing that paints the box `b`, given the frame `v` its author wrote: a margin round the
+      paint, never a sliver, never a detail blown up; null where the author's frame stays. A film made to the
+      present standard ("std": 3) is framed freely, and checked as framed. An older film was checked in its
+      author's frame: that frame only ever closes in, and only when nothing the film shows lies outside it, so
+      no letter of an old film becomes smaller and nothing that hung over an edge hangs further. */
+  function frameFor(b, v, free) {
+    if (!b) return null;
+    if (free ? (b[2] > v[2] * 1.6 || b[3] > v[3] * 1.6) : (b[0] < v[0] - 2 || b[1] < v[1] - 2 || b[0] + b[2] > v[0] + v[2] + 2 || b[1] + b[3] > v[1] + v[3] + 2)) return null;
+    const m = Math.max(16, 0.035 * Math.max(b[2], b[3]));
+    let x = b[0] - m, y = b[1] - m, w = b[2] + 2 * m, h = b[3] + 2 * m;
+    const widen = W => { x -= (W - w) / 2; w = W; }, heighten = H => { y -= (H - h) / 2; h = H; };
+    if (w < 0.55 * v[2]) widen(0.55 * v[2]);
+    if (h < 0.4 * v[3]) heighten(0.4 * v[3]);
+    if (w / h > 2.1) heighten(w / 2.1);
+    if (!free) { const x1 = Math.min(x + w, v[0] + v[2]), y1 = Math.min(y + h, v[1] + v[3]); x = Math.max(x, v[0]); y = Math.max(y, v[1]); w = x1 - x; h = y1 - y; }
+    const inside = x >= v[0] - 1 && y >= v[1] - 1 && x + w <= v[0] + v[2] + 1 && y + h <= v[1] + v[3] + 1;
+    if (inside && w * h > 0.92 * v[2] * v[3]) return null;
+    return [x, y, w, h].map(n => Math.round(n * 10) / 10);
+  }
+  const four = v => { const a = (Array.isArray(v) ? v : String(v == null ? "" : v).trim().split(/[\s,]+/)).map(Number); return a.length === 4 && a.every(isFinite) && a[2] > 0 && a[3] > 0 ? a : null; };
+
+  /** Puts a drawing into `host` and returns {fit(maxW, maxH), autofit(s), animate(s, where)}. `line` is the
+      timeline its motions go on (the film's own unless a copy is being measured: then `dry`). */
+  function drawing(spec, host, noteBox, line, dry) {
+    line = line || tl;
     host.innerHTML = spec.svg || "";
     const art = host.querySelector("svg");
-    if (!art) { ISSUES.push("a drawing has no <svg>"); return { fit() {}, animate() {} }; }
+    if (!art) { if (!dry) ISSUES.push("a drawing has no <svg>"); return { aspect: 1, fit() { return 0; }, autofit() {}, animate() { return { times: [], paths: [] }; } }; }
     art.classList.add("art");
-    const vb = (art.getAttribute("viewBox") || "0 0 1000 800").trim().split(/[\s,]+/).map(Number), aspect = vb[2] / vb[3];
+    const vb0 = four(art.getAttribute("viewBox")) || [0, 0, 1000, 800];
+    let vb = vb0.slice();
+    art.setAttribute("viewBox", vb.join(" "));
     art.removeAttribute("width"); art.removeAttribute("height");
     const steps = spec.steps || [], notes = [];
+    if (!dry && steps.some(st => st.do === "cam")) host.classList.add("cam");      // a drawing the camera moves over is cut at its frame
     for (const st of steps) if (st.note && noteBox) { const e = el("div", "note", rich(st.note)); noteBox.append(e); notes.push([st, e]); }
-    const find = (sel, where) => { let r = []; try { r = [...art.querySelectorAll(sel)]; } catch (e) { /* bad selector */ } if (!r.length) ISSUES.push(`${where}: nothing in the drawing matches "${sel}"`); return r; };
+    const find = (sel, where) => { let r = []; try { r = [...art.querySelectorAll(sel)]; } catch (e) { /* bad selector */ } if (!r.length && !dry) ISSUES.push(`${where}: nothing in the drawing matches "${sel}"`); return r; };
+    const cue = (s, name, where) => dry ? (name != null && s.cues && s.cues[name] != null ? s.cues[name] : null) : cueTime(s, name, where);
     return {
-      aspect,
-      fit(maxW, maxH) { const w = Math.max(0, Math.min(maxW, maxH * aspect)); host.style.width = w + "px"; host.style.height = (w / aspect) + "px"; return w / aspect; },
+      get aspect() { return vb[2] / vb[3]; },
+      fit(maxW, maxH) { const a = vb[2] / vb[3], w = Math.max(0, Math.min(maxW, maxH * a)); host.style.width = w + "px"; host.style.height = (w / a) + "px"; return w / a; },
+      /** Frames the drawing on what it shows, so its subject fills the screen ("fit": false keeps the frame as
+          written; "view": "x y w h" names one). Called once the typefaces are in, before anything is measured. */
+      autofit(s) {
+        if (dry) return;
+        if (spec.fit === false) { FITS.push({ from: vb0, to: null, ms: 0 }); return; }
+        const t0 = performance.now();
+        let box = four(spec.view);
+        if (!box) { try { box = frameFor(everShown(spec, s), vb0, (B.std || 0) >= 3); } catch (e) { box = null; } }
+        if (box) { vb = box; art.setAttribute("viewBox", vb.join(" ")); }
+        FITS.push({ from: vb0, to: box, ms: Math.round(performance.now() - t0) });
+      },
       animate(s, where) {
         // whatever is first shown or drawn by a step starts out hidden
-        const seen = new Set();
-        steps.forEach((st, i) => { for (const e of st.target ? find(st.target, `${where} step ${i + 1}`) : []) { if (!seen.has(e) && (st.do === "show" || st.do === "draw")) gsap.set(e, { autoAlpha: 0 }); seen.add(e); } });
+        const seen = new Set(), samples = [s.start + 0.45, s.end - 0.05], paths = [];
+        steps.forEach((st, i) => { for (const e of st.target && st.do !== "cam" && st.do !== "spot" ? find(st.target, `${where} step ${i + 1}`) : []) { if (!seen.has(e) && (st.do === "show" || st.do === "draw")) gsap.set(e, { autoAlpha: 0 }); seen.add(e); } });
         for (const sel of spec.hidden || []) gsap.set(find(sel, where), { autoAlpha: 0 });
-        let last = s.start + 0.5, noteNow = null;
-        const times = [];
+        // the spotlight: a veil of the page's colour over the drawing, with a soft hole over the part being spoken of
+        let veil = null;
+        if (!dry && steps.some(st => st.do === "spot")) {
+          const id = "ytv" + (++FIGV), big = [vb[0] - vb[2], vb[1] - vb[3], vb[2] * 3, vb[3] * 3];
+          veil = svg("g", { class: "yt-veil" });
+          veil.innerHTML = `<defs><radialGradient id="${id}g"><stop offset="0.72" stop-color="#000"/><stop offset="1" stop-color="#fff"/></radialGradient>` +
+            `<mask id="${id}" maskUnits="userSpaceOnUse" x="${big[0]}" y="${big[1]}" width="${big[2]}" height="${big[3]}"><rect x="${big[0]}" y="${big[1]}" width="${big[2]}" height="${big[3]}" fill="#fff"/><ellipse cx="${vb[0] + vb[2] / 2}" cy="${vb[1] + vb[3] / 2}" rx="${vb[2]}" ry="${vb[3]}" fill="url(#${id}g)"/></mask></defs>` +
+            `<rect x="${big[0]}" y="${big[1]}" width="${big[2]}" height="${big[3]}" fill="${cv("--ink", "#0C0B0A")}" opacity="0" mask="url(#${id})"/>`;
+          art.append(veil);
+        }
+        // labels keep their size on the screen while the camera is close: each shrinks about the point it names
+        // (the dot of its leader), so the leader shortens and the words stay beside their part
+        const labels = [];
+        if (!dry && steps.some(st => st.do === "cam")) {
+          const done = new Set(), mid = n => { const b = paintedBox(art, [n]); return b ? (b[0] + b[2] / 2) + " " + (b[1] + b[3] / 2) : null; };
+          for (const lead of art.querySelectorAll("g > .lead")) {
+            const g = lead.parentNode; if (done.has(g)) continue; done.add(g);
+            const o = mid(g.querySelector(".dot") || lead);
+            if (o) labels.push({ nodes: [...g.children], origin: o });
+            for (const t of g.querySelectorAll("text")) done.add(t);
+          }
+          for (const t of art.querySelectorAll("text")) if (!done.has(t) && !t.closest("defs")) { const o = mid(t); if (o) labels.push({ nodes: [t], origin: o }); }
+        }
+        let last = s.start + 0.5, noteNow = null, spotOn = false;
         steps.forEach((st, i) => {
           const w = `${where} step ${i + 1}`;
           let t = last;
-          if (st.cue != null) { const c = cueTime(s, st.cue, w); t = c != null ? Math.max(s.start + 0.2, c - 0.1) : last; last = t; }
+          if (st.cue != null) { const c = cue(s, st.cue, w); t = c != null ? Math.max(s.start + 0.2, c - 0.1) : last; last = t; }
           t += st.at || 0;
-          times.push(t);
-          const els = st.target ? find(st.target, w) : [], dur = st.dur;
+          const els = st.target ? find(st.target, w) : [], dur = st.dur, lag = (st.stagger || 0) * Math.max(0, els.length - 1);
+          const untilOf = () => { const u = st.until != null ? cue(s, st.until, w) : null; return u != null ? u : s.end - 0.4; };
+          samples.push(t);
           if (st.do === "show") {
-            tl.fromTo(els, { autoAlpha: 0, scale: st.pop ? 0.6 : 1, transformOrigin: "50% 50%" }, { autoAlpha: st.opacity != null ? st.opacity : 1, scale: 1, duration: dur || 0.5, stagger: st.stagger || 0, ease: st.pop ? "back.out(1.8)" : "power2.out" }, t);
+            line.fromTo(els, { autoAlpha: 0, scale: st.pop ? 0.6 : 1, transformOrigin: "50% 50%" }, { autoAlpha: st.opacity != null ? st.opacity : 1, scale: 1, duration: dur || 0.5, stagger: st.stagger || 0, ease: st.pop ? "back.out(1.8)" : "power2.out" }, t);
+            samples.push(t + (dur || 0.5) + lag + 0.02);
           } else if (st.do === "hide") {
-            tl.to(els, { autoAlpha: 0, duration: dur || 0.4, ease: "power2.in" }, t);
+            line.to(els, { autoAlpha: 0, duration: dur || 0.4, ease: "power2.in" }, t);
           } else if (st.do === "draw") {
             els.forEach((e, j) => {
               const L = e.getTotalLength ? e.getTotalLength() : 0, tt = t + j * (st.stagger || 0);
-              if (!L) { tl.fromTo(e, { autoAlpha: 0 }, { autoAlpha: 1, duration: dur || 0.5 }, tt); return; }
+              if (!L) { line.fromTo(e, { autoAlpha: 0 }, { autoAlpha: 1, duration: dur || 0.5 }, tt); return; }
               const fill = getComputedStyle(e).fillOpacity;
               gsap.set(e, { strokeDasharray: L, strokeDashoffset: L, fillOpacity: 0 });
-              tl.set(e, { autoAlpha: 1 }, tt);
-              tl.to(e, { strokeDashoffset: 0, duration: dur || 0.8, ease: "power2.inOut" }, tt);
-              tl.to(e, { fillOpacity: fill, duration: 0.4 }, tt + (dur || 0.8) * 0.7);
-              tl.set(e, { strokeDasharray: "none" }, tt + (dur || 0.8) + 0.01);
+              line.set(e, { autoAlpha: 1 }, tt);
+              line.to(e, { strokeDashoffset: 0, duration: dur || 0.8, ease: "power2.inOut" }, tt);
+              line.to(e, { fillOpacity: fill, duration: 0.4 }, tt + (dur || 0.8) * 0.7);
+              line.set(e, { strokeDasharray: "none" }, tt + (dur || 0.8) + 0.01);
             });
+            samples.push(t + Math.max(dur || 0.8, (dur || 0.8) * 0.7 + 0.4) + lag + 0.05);
           } else if (st.do === "to") {
-            tl.to(els, Object.assign({ duration: dur || 0.9, ease: st.ease || "power2.inOut" }, st.repeat ? { repeat: st.repeat, yoyo: !!st.yoyo } : {}, st.to || {}), t);
+            const o = Object.assign({ duration: dur || 0.9, ease: st.ease || "power2.inOut" }, st.to || {});
+            if (st.until != null || st.loop) {      // there and back, again and again, until the cue named in "until"
+              let legs = Math.max(2, Math.floor((untilOf() - t) / o.duration)); if (st.yoyo !== false && legs % 2) legs -= 1;
+              o.repeat = Math.max(1, legs - 1); o.yoyo = st.yoyo !== false;
+            } else if (st.repeat) { o.repeat = st.repeat; o.yoyo = !!st.yoyo; }
+            line.to(els, o, t);
+            samples.push(t + o.duration + 0.02, t + o.duration * ((o.repeat || 0) + 1) + 0.02);
           } else if (st.do === "pulse") {
-            tl.fromTo(els, { scale: 1, transformOrigin: "50% 50%" }, { scale: st.scale || 1.18, duration: dur || 0.32, ease: "sine.inOut", yoyo: true, repeat: 2 * (st.times || 2) - 1, immediateRender: false }, t);
+            line.fromTo(els, { scale: 1, transformOrigin: "50% 50%" }, { scale: st.scale || 1.18, duration: dur || 0.32, ease: "sine.inOut", yoyo: true, repeat: 2 * (st.times || 2) - 1, immediateRender: false }, t);
+            samples.push(t + (dur || 0.32));
+          } else if (st.do === "beat") {
+            // a heart at work: a quick squeeze and a slower release, again and again, until the cue named in "until"
+            const period = 60 / (st.bpm || 66), n = Math.max(1, Math.floor((untilOf() - t) / period));
+            line.to(els, { keyframes: { "0%": { scale: 1 }, "24%": { scale: st.scale || 0.955 }, "100%": { scale: 1 }, easeEach: "sine.inOut" }, transformOrigin: st.origin || "50% 50%", duration: period, repeat: n - 1, ease: "none" }, t);
+            samples.push(t + period * 0.24);
           } else if (st.do === "flow") {
             // small drops that travel along a path, again and again, until the cue named in "until"
             const path = find(st.path || st.target, w)[0];
             if (path) {
-              const until = st.until != null ? cueTime(s, st.until, w) : null, t1 = (until != null ? until : s.end - 0.5), trip = dur || 1.4, count = st.count || 6;
+              const t1 = untilOf() - (st.until != null ? 0 : 0.1), trip = dur || 1.4, count = st.count || 6;
+              paths.push(path);
               for (let j = 0; j < count; j++) {
                 const c = svg("circle", { r: st.r || 9, fill: st.color || "#EF4444", opacity: 0 });
+                if (st.ring) { c.setAttribute("stroke", st.ring); c.setAttribute("stroke-width", 2.5); }   // a bubble: a pale drop with an outline
                 path.parentNode.insertBefore(c, path.nextSibling);
                 const t0 = t + j * trip / count, reps = Math.max(0, Math.floor((t1 - t0) / trip) - 1);
                 if (t0 + trip > t1 + 0.01) continue;
-                tl.to(c, { motionPath: { path, align: path, alignOrigin: [0.5, 0.5] }, duration: trip, ease: "none", repeat: reps }, t0);
-                tl.to(c, { keyframes: { "0%": { opacity: 0 }, "18%": { opacity: 1 }, "78%": { opacity: 1 }, "100%": { opacity: 0 } }, duration: trip, ease: "none", repeat: reps }, t0);
+                line.to(c, { motionPath: { path, align: path, alignOrigin: [0.5, 0.5] }, duration: trip, ease: "none", repeat: reps }, t0);
+                line.to(c, { keyframes: { "0%": { opacity: 0 }, "18%": { opacity: 1 }, "78%": { opacity: 1 }, "100%": { opacity: 0 } }, duration: trip, ease: "none", repeat: reps }, t0);
               }
             }
-          } else if (st.do) ISSUES.push(`${w}: unknown "do": "${st.do}"`);
-          if (st.note) {
-            const e = notes.find(([x]) => x === st)[1];
-            if (noteNow) tl.to(noteNow, { autoAlpha: 0, y: -14, duration: 0.3, ease: "power2.in" }, t - 0.05);
-            tl.fromTo(e, { autoAlpha: 0, y: 18 }, { autoAlpha: 1, y: 0, duration: 0.5 }, t + 0.2);
-            noteNow = e;
+          } else if (st.do === "cam") {
+            // the camera: the frame closes on a part ("target", with "pad" round it) or on a box ("view"), or, given neither, opens on the whole drawing again
+            if (!dry) {
+              let v = st.view != null ? four(st.view) : st.target ? paintedBox(art, els) : vb.slice();
+              if (v && st.target && st.view == null) { const p = st.pad != null ? st.pad : 0.12 * Math.max(v[2], v[3]) + 24; v = [v[0] - p, v[1] - p, v[2] + 2 * p, v[3] + 2 * p]; }
+              if (!v) ISSUES.push(`${w}: the camera has nowhere to go ("view": "x y w h", or a "target" that exists)`);
+              else {
+                const a = vb[2] / vb[3];      // the shape of the frame, so the view fills it
+                if (v[2] / v[3] > a) { const h = v[2] / a; v[1] -= (h - v[3]) / 2; v[3] = h; } else { const ww = v[3] * a; v[0] -= (ww - v[2]) / 2; v[2] = ww; }
+                if (v[2] >= vb[2]) v = vb.slice();
+                else { v[0] = Math.min(Math.max(v[0], vb[0]), vb[0] + vb[2] - v[2]); v[1] = Math.min(Math.max(v[1], vb[1]), vb[1] + vb[3] - v[3]); }
+                if (vb[2] / v[2] > 3.2) ISSUES.push(`${w}: the camera closes in ${(vb[2] / v[2]).toFixed(1)} times; lines and letters become huge beyond 3 (use a larger "pad" or "view")`);
+                line.to(art, { attr: { viewBox: v.map(n => Math.round(n * 10) / 10).join(" ") }, duration: dur || 1.2, ease: st.ease || "power2.inOut" }, t);
+                for (const L of labels) line.to(L.nodes, { scale: Math.min(1, (v[2] / vb[2]) * 1.15), svgOrigin: L.origin, duration: dur || 1.2, ease: st.ease || "power2.inOut" }, t);
+                KEYS.push({ t: Math.min(t + (dur || 1.2) + 0.5, s.end - 0.4), label: `${where}: camera ${st.target || st.view || "back"}` });
+              }
+            }
+          } else if (st.do === "spot") {
+            // the spotlight: everything but one part dims; given no target, the light comes back everywhere
+            if (!dry && veil) {
+              const hole = veil.querySelector("ellipse"), shade = veil.lastChild, b = st.target ? paintedBox(art, els) : null;
+              if (st.target && b) {
+                const p = st.pad != null ? st.pad : 26, to = { cx: b[0] + b[2] / 2, cy: b[1] + b[3] / 2, rx: (b[2] / 2 + p) * 1.8, ry: (b[3] / 2 + p) * 1.8 };
+                if (!spotOn) line.set(hole, { attr: to }, t); else line.to(hole, { attr: to, duration: dur || 0.8, ease: "power2.inOut" }, t);
+                if (!spotOn) line.to(shade, { opacity: st.dim != null ? st.dim : 0.62, duration: dur || 0.6, ease: "power2.out" }, t);
+                spotOn = true;
+                KEYS.push({ t: Math.min(t + (dur || 0.8) + 0.4, s.end - 0.4), label: `${where}: spotlight ${st.target}` });
+              } else { if (st.target) ISSUES.push(`${w}: nothing to light`); line.to(shade, { opacity: 0, duration: dur || 0.5, ease: "power2.in" }, t); spotOn = false; }
+            }
+          } else if (st.do === "note") {      // nothing moves: the step only carries its note
+          } else if (st.do) { if (!dry) ISSUES.push(`${w}: unknown "do": "${st.do}"`); }
+          const hit = st.note && !dry ? notes.find(([x]) => x === st) : null;
+          if (hit) {
+            if (noteNow) line.to(noteNow, { autoAlpha: 0, y: -14, duration: 0.3, ease: "power2.in" }, t - 0.05);
+            line.fromTo(hit[1], { autoAlpha: 0, y: 18 }, { autoAlpha: 1, y: 0, duration: 0.5 }, t + 0.2);
+            noteNow = hit[1];
           }
         });
+        if (dry) return { times: samples, paths };
         // one moment to look at for each stage of the drawing: just before the next stage begins
         const marks = [...new Set(steps.map(st => st.cue).filter(c => c != null && s.cues && s.cues[c] != null))].map(c => s.cues[c]).sort((a, b) => a - b);
         marks.forEach((m, i) => { if (i) KEYS.push({ t: m - 0.25, label: `${where}: before cue ${i + 1}` }); });
         KEYS.push({ t: s.end - 0.45, label: `${where}: end` });
+        return { times: samples, paths };
       },
     };
   }
@@ -474,7 +715,8 @@
       if (notes.children.length) notes.style.height = Math.max(...[...notes.children].map(e => e.offsetHeight)) + "px";
       dw.fit(0, 0);
       const h = dw.fit(SCENE_W, SCENE_H - inner.offsetHeight);
-      if (h < 420) ISSUES.push(`scene ${n} draw: the drawing is only ${Math.round(h)} px high; shorten the title or notes`);
+      const least = (B.std || 0) >= 3 ? 540 : 420;
+      if (h < least) ISSUES.push(`scene ${n} draw: the drawing is only ${Math.round(h)} px high (${least} at least); shorten the title or notes, or compose it taller (labels above and below a part, not beside it)`);
       return inner.offsetHeight;
     };
     const animate = function () {
@@ -483,7 +725,7 @@
       tl.from(host, { autoAlpha: 0, y: 30, duration: 0.7 }, s.start + 0.3);
       dw.animate(s, `scene ${n} draw`);
     };
-    animate.measure = measure; animate.noGrow = true;
+    animate.measure = measure; animate.noGrow = true; animate.prepare = () => dw.autofit(s);
     return animate;
   };
 
@@ -568,9 +810,10 @@
     let title = null;
     if (sc.title) { title = el("div", "title", rich(sc.title)); inner.append(title); }
     const list = el("div", "wlist");
-    const items = sc.items.map(it => {
-      const text = it.text || (lastOptions && lastOptions[it.option]) || "";
-      const e = el("div", "witem", `<div class="badge">${it.option != null ? "ABCDEFGH"[it.option] : "×"}</div><div><span class="wopt">${rich(text)}</span><div class="wwhy">${rich(it.why)}</div></div>`);
+    const which = optionsOf(sc.items);
+    const items = sc.items.map((it, j) => {
+      const i = which[j], text = it.text || (typeof it.option === "string" ? it.option : "") || (i >= 0 && lastOptions ? lastOptions[i] : "") || "";
+      const e = el("div", "witem", `<div class="badge">${i >= 0 ? LETTERS[i] : "×"}</div><div><span class="wopt">${rich(text)}</span><div class="wwhy">${rich(it.why || "")}</div></div>`);
       list.append(e); return [it, e];
     });
     inner.append(list);
@@ -649,7 +892,8 @@
     });
     inner.append(list);
     let fin = null;
-    if (sc.answer) { fin = el("div", "final", `<div class="fl">THE ANSWER</div><div class="ft">${rich(sc.answer)}</div>`); inner.append(fin); }
+    const answer = bareLetter(sc.answer) ? (rightText(lastOptions, lastRight, false) || sc.answer) : sc.answer;
+    if (answer) { fin = el("div", "final", `<div class="fl">THE ANSWER</div><div class="ft">${rich(answer)}</div>`); inner.append(fin); }
     return function () {
       kickerIn(k, s.start + 0.1);
       items.forEach(([l, e], i) => {
@@ -755,6 +999,7 @@
     await Promise.all([...document.images].map(im => im.decode ? im.decode().catch(() => ISSUES.push(`picture ${im.src} could not be read`)) : null));
     await Promise.all(["400 40px 'Plex Sans'", "500 40px 'Plex Sans'", "600 40px 'Plex Sans'", "700 40px 'Plex Sans'", "500 40px 'Plex Serif'", "italic 500 40px 'Plex Serif'", "600 40px 'Plex Serif'", "600 26px 'Plex Mono'", "500 26px 'Plex Mono'",
       "400 40px 'IBM Plex Sans'", "500 40px 'IBM Plex Sans'", "600 40px 'IBM Plex Sans'", "700 40px 'IBM Plex Sans'", "500 40px 'IBM Plex Serif'", "italic 500 40px 'IBM Plex Serif'", "600 40px 'IBM Plex Serif'", "600 26px 'IBM Plex Mono'", "500 26px 'IBM Plex Mono'"].map(f => document.fonts.load(f).catch(() => null)));
+    for (const b of builders) if (b[4].prepare) b[4].prepare();
     for (const [i, sc, root, inner, animate] of builders) {
       const measure = animate.measure || (() => inner.offsetHeight);
       let kf = 1;
@@ -776,7 +1021,7 @@
     captions();
     tl.to({}, { duration: 0.01 }, T.duration);   // the timeline is at least as long as the sound
     window.seek = t => { tl.time(Math.max(0, Math.min(t, T.duration)), false); };
-    window.ISSUES = ISSUES; window.KEYS = KEYS.sort((a, b) => a.t - b.t);
+    window.ISSUES = ISSUES; window.KEYS = KEYS.sort((a, b) => a.t - b.t); window.FITS = FITS;
     window.seek(0);
     if (D.audio) live();
     else if (D.app) throw new Error("the storyboard has no voice");

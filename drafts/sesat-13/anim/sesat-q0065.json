@@ -1,0 +1,202 @@
+{
+ "id": "sesat-q0065",
+ "std": 3,
+ "topic": "High potassium on bypass",
+ "source": "SESAT 13 · Q65",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. A man with chronic kidney disease and a potassium of five point six is having coronary bypass on the pump. The best way to manage his electrolytes during the operation?",
+   "text": "On-pump CABG. **Chronic kidney disease,** creatinine 3.2, **potassium 5.6 mmol/L** before surgery.",
+   "ask": "The best intra-operative strategy for his electrolytes?"
+  },
+  {
+   "type": "answer",
+   "say": "The answer is {reveal}D. {state}Zero-balanced ultrafiltration.",
+   "options": [
+    "Continuous venous-venous hemofiltration",
+    "Histidine-tryptophan-ketogluterate cardioplegia",
+    "Intravenous glucose and insulin",
+    "Zero-balanced ultrafiltration"
+   ],
+   "correct": 3,
+   "statement": "**Zero-balanced ultrafiltration** on the bypass circuit."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "A filter on the circuit",
+   "say": "{k}His kidneys cannot clear potassium, and cardioplegia will add more. {f}A filter on the bypass circuit squeezes plasma water out of the blood, and potassium leaves with it.",
+   "svg": "<svg viewBox=\"0 0 1000 940\" xmlns=\"http://www.w3.org/2000/svg\">\n<g><path d=\"M70 150 C240 150 470 120 470 250\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"28\"/><mask id=\"s3k1\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M70 150 C240 150 470 120 470 250\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"22\"/></mask><g mask=\"url(#s3k1)\"><path class=\"dk\" d=\"M70 150 C240 150 470 120 470 250\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"22\"/><path class=\"body\" d=\"M70 150 C240 150 470 120 470 250\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"20.2\" transform=\"translate(-0.6 -0.7)\" opacity=\".55\"/><path class=\"body\" d=\"M70 150 C240 150 470 120 470 250\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"17.6\" transform=\"translate(-1.5 -1.6)\"/><path class=\"hi\" d=\"M70 150 C240 150 470 120 470 250\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"11.4\" transform=\"translate(-2.3 -2.5)\" opacity=\".45\"/><path class=\"hi\" d=\"M70 150 C240 150 470 120 470 250\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"6.6\" transform=\"translate(-3.2 -3.5)\" opacity=\".8\"/><path class=\"sp\" d=\"M70 150 C240 150 470 120 470 250\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"1.6\" transform=\"translate(-4.1 -4.5)\" opacity=\".5\"/></g></g><g><path d=\"M470 650 C470 790 250 800 70 800\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"28\"/><mask id=\"s3k2\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M470 650 C470 790 250 800 70 800\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"22\"/></mask><g mask=\"url(#s3k2)\"><path class=\"dk\" d=\"M470 650 C470 790 250 800 70 800\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"22\"/><path class=\"body\" d=\"M470 650 C470 790 250 800 70 800\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"20.2\" transform=\"translate(-0.6 -0.7)\" opacity=\".55\"/><path class=\"body\" d=\"M470 650 C470 790 250 800 70 800\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"17.6\" transform=\"translate(-1.5 -1.6)\"/><path class=\"hi\" d=\"M470 650 C470 790 250 800 70 800\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"11.4\" transform=\"translate(-2.3 -2.5)\" opacity=\".45\"/><path class=\"hi\" d=\"M470 650 C470 790 250 800 70 800\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"6.6\" transform=\"translate(-3.2 -3.5)\" opacity=\".8\"/><path class=\"sp\" d=\"M470 650 C470 790 250 800 70 800\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"1.6\" transform=\"translate(-4.1 -4.5)\" opacity=\".5\"/></g></g><path d=\"M532 560 C620 560 690 590 716 646\" fill=\"none\" stroke=\"#B08A2E\" stroke-width=\"12\" stroke-linecap=\"round\"/><path d=\"M532 560 C620 560 690 590 716 646\" fill=\"none\" stroke=\"#F2D97E\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M213 554 C222 650 262 730 316 772\" fill=\"none\" stroke=\"#8F8A80\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"408\" y=\"250\" width=\"124\" height=\"400\" rx=\"26\" fill=\"#F4F1EA\" stroke=\"#25282D\" stroke-width=\"4\"/><path d=\"M432 272 L432 628\" stroke=\"#D9584A\" stroke-width=\"7\" opacity=\".75\"/><path d=\"M452 272 L452 628\" stroke=\"#D9584A\" stroke-width=\"7\" opacity=\".75\"/><path d=\"M472 272 L472 628\" stroke=\"#D9584A\" stroke-width=\"7\" opacity=\".75\"/><path d=\"M492 272 L492 628\" stroke=\"#D9584A\" stroke-width=\"7\" opacity=\".75\"/><path d=\"M512 272 L512 628\" stroke=\"#D9584A\" stroke-width=\"7\" opacity=\".75\"/><rect x=\"400\" y=\"236\" width=\"140\" height=\"34\" rx=\"10\" fill=\"#4E545B\"/><rect x=\"400\" y=\"630\" width=\"140\" height=\"34\" rx=\"10\" fill=\"#4E545B\"/><g id=\"wb\"><defs><clipPath id=\"s3k3\"><rect x=\"658\" y=\"668\" width=\"124\" height=\"174\" rx=\"18\"/></clipPath></defs><path d=\"M704.0 660 L704.0 630 L736.0 630 L736.0 660\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"3\"/><circle cx=\"720.0\" cy=\"644\" r=\"6\" fill=\"none\" stroke=\"#8F8A80\" stroke-width=\"3\"/><path d=\"M720.0 850 C720.0 890 738.0 896 738.0 934\" fill=\"none\" stroke=\"#8F8A80\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"650\" y=\"660\" width=\"140\" height=\"190\" rx=\"24\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"4\"/><g clip-path=\"url(#s3k3)\"><rect id=\"wbf\" x=\"658\" y=\"821\" width=\"124\" height=\"21\" fill=\"#E9C46A\"/></g><rect x=\"678.0\" y=\"717.0\" width=\"84.0\" height=\"49.4\" rx=\"6\" fill=\"#FBF9F4\" opacity=\".92\"/></g><g id=\"rb\"><defs><clipPath id=\"s3k4\"><rect x=\"138\" y=\"298\" width=\"114\" height=\"164\" rx=\"18\"/></clipPath></defs><path d=\"M179.0 290 L179.0 260 L211.0 260 L211.0 290\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"3\"/><circle cx=\"195.0\" cy=\"274\" r=\"6\" fill=\"none\" stroke=\"#8F8A80\" stroke-width=\"3\"/><path d=\"M195.0 470 C195.0 510 213.0 516 213.0 554\" fill=\"none\" stroke=\"#8F8A80\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"130\" y=\"290\" width=\"130\" height=\"180\" rx=\"24\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"4\"/><g clip-path=\"url(#s3k4)\"><rect id=\"rbf\" x=\"138\" y=\"311\" width=\"114\" height=\"151\" fill=\"#9DB7E8\"/></g><rect x=\"156.0\" y=\"344.0\" width=\"78.0\" height=\"46.800000000000004\" rx=\"6\" fill=\"#FBF9F4\" opacity=\".92\"/></g><path id=\"f-bl\" d=\"M70 150 C240 150 470 120 470 250 L470 650 C470 790 250 800 70 800\" fill=\"none\" stroke=\"none\"/><path id=\"f-eff\" d=\"M532 560 C620 560 690 590 716 646\" fill=\"none\" stroke=\"none\"/><path id=\"f-rep\" d=\"M213 554 C222 650 262 730 316 772\" fill=\"none\" stroke=\"none\"/><text x=\"70\" y=\"110\" text-anchor=\"start\">from the pump</text><text x=\"70\" y=\"860\" text-anchor=\"start\">back to the patient</text><g id=\"l-f\"><path class=\"lead\" d=\"M580 318 L534 330\"/><circle class=\"dot\" cx=\"534\" cy=\"330\" r=\"6\"/><text x=\"590\" y=\"330\" text-anchor=\"start\">filter</text></g><text id=\"t-out\" x=\"720\" y=\"904\" text-anchor=\"middle\">water and potassium out</text><text id=\"t-rep\" x=\"40\" y=\"244\" text-anchor=\"start\">potassium-free fluid</text><text id=\"t-z\" x=\"740\" y=\"110\" text-anchor=\"middle\">out = in: balance zero</text><rect x=\"880\" y=\"300\" width=\"60\" height=\"300\" rx=\"10\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"3\"/><rect id=\"kgf\" x=\"886\" y=\"349\" width=\"48\" height=\"245\" rx=\"6\" fill=\"#7A4E9E\"/><text class=\"s\" x=\"910.0\" y=\"634\" text-anchor=\"middle\"></text><text x=\"910\" y=\"232\" text-anchor=\"middle\">potassium</text><text id=\"kval\" class=\"big\" x=\"910\" y=\"650\" text-anchor=\"middle\">5.6</text>\n</svg>\n",
+   "hidden": [
+    "#t-rep",
+    "#t-z"
+   ],
+   "steps": [
+    {
+     "do": "flow",
+     "path": "#f-bl",
+     "color": "#D9584A",
+     "r": 7,
+     "count": 6,
+     "dur": 4.0
+    },
+    {
+     "cue": "k",
+     "do": "pulse",
+     "target": "#kval",
+     "times": 2,
+     "note": "Kidneys cannot clear it: potassium 5.6."
+    },
+    {
+     "cue": "f",
+     "do": "flow",
+     "path": "#f-eff",
+     "color": "#7A4E9E",
+     "r": 5,
+     "count": 4,
+     "dur": 1.6
+    },
+    {
+     "cue": "f",
+     "do": "to",
+     "target": "#wbf",
+     "dur": 5.0,
+     "to": {
+      "attr": {
+       "y": 720,
+       "height": 122
+      }
+     }
+    },
+    {
+     "cue": "f",
+     "do": "show",
+     "target": "#t-out",
+     "note": "The filter removes water and potassium."
+    }
+   ]
+  },
+  {
+   "type": "draw",
+   "title": "Give the volume back",
+   "say": "{r}An equal volume of potassium-free solution is given back, {z}so the fluid balance stays at zero while the potassium falls. {d}The blood is cleaned, and the patient is not dried out.",
+   "svg": "<svg viewBox=\"0 0 1000 940\" xmlns=\"http://www.w3.org/2000/svg\">\n<g><path d=\"M70 150 C240 150 470 120 470 250\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"28\"/><mask id=\"s4k5\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M70 150 C240 150 470 120 470 250\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"22\"/></mask><g mask=\"url(#s4k5)\"><path class=\"dk\" d=\"M70 150 C240 150 470 120 470 250\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"22\"/><path class=\"body\" d=\"M70 150 C240 150 470 120 470 250\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"20.2\" transform=\"translate(-0.6 -0.7)\" opacity=\".55\"/><path class=\"body\" d=\"M70 150 C240 150 470 120 470 250\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"17.6\" transform=\"translate(-1.5 -1.6)\"/><path class=\"hi\" d=\"M70 150 C240 150 470 120 470 250\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"11.4\" transform=\"translate(-2.3 -2.5)\" opacity=\".45\"/><path class=\"hi\" d=\"M70 150 C240 150 470 120 470 250\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"6.6\" transform=\"translate(-3.2 -3.5)\" opacity=\".8\"/><path class=\"sp\" d=\"M70 150 C240 150 470 120 470 250\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"1.6\" transform=\"translate(-4.1 -4.5)\" opacity=\".5\"/></g></g><g><path d=\"M470 650 C470 790 250 800 70 800\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#8C2B21\" stroke-width=\"28\"/><mask id=\"s4k6\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M470 650 C470 790 250 800 70 800\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"22\"/></mask><g mask=\"url(#s4k6)\"><path class=\"dk\" d=\"M470 650 C470 790 250 800 70 800\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#B03D31\" stroke-width=\"22\"/><path class=\"body\" d=\"M470 650 C470 790 250 800 70 800\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"20.2\" transform=\"translate(-0.6 -0.7)\" opacity=\".55\"/><path class=\"body\" d=\"M470 650 C470 790 250 800 70 800\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#D9584A\" stroke-width=\"17.6\" transform=\"translate(-1.5 -1.6)\"/><path class=\"hi\" d=\"M470 650 C470 790 250 800 70 800\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"11.4\" transform=\"translate(-2.3 -2.5)\" opacity=\".45\"/><path class=\"hi\" d=\"M470 650 C470 790 250 800 70 800\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#F08A7B\" stroke-width=\"6.6\" transform=\"translate(-3.2 -3.5)\" opacity=\".8\"/><path class=\"sp\" d=\"M470 650 C470 790 250 800 70 800\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"1.6\" transform=\"translate(-4.1 -4.5)\" opacity=\".5\"/></g></g><path d=\"M532 560 C620 560 690 590 716 646\" fill=\"none\" stroke=\"#B08A2E\" stroke-width=\"12\" stroke-linecap=\"round\"/><path d=\"M532 560 C620 560 690 590 716 646\" fill=\"none\" stroke=\"#F2D97E\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M213 554 C222 650 262 730 316 772\" fill=\"none\" stroke=\"#8F8A80\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"408\" y=\"250\" width=\"124\" height=\"400\" rx=\"26\" fill=\"#F4F1EA\" stroke=\"#25282D\" stroke-width=\"4\"/><path d=\"M432 272 L432 628\" stroke=\"#D9584A\" stroke-width=\"7\" opacity=\".75\"/><path d=\"M452 272 L452 628\" stroke=\"#D9584A\" stroke-width=\"7\" opacity=\".75\"/><path d=\"M472 272 L472 628\" stroke=\"#D9584A\" stroke-width=\"7\" opacity=\".75\"/><path d=\"M492 272 L492 628\" stroke=\"#D9584A\" stroke-width=\"7\" opacity=\".75\"/><path d=\"M512 272 L512 628\" stroke=\"#D9584A\" stroke-width=\"7\" opacity=\".75\"/><rect x=\"400\" y=\"236\" width=\"140\" height=\"34\" rx=\"10\" fill=\"#4E545B\"/><rect x=\"400\" y=\"630\" width=\"140\" height=\"34\" rx=\"10\" fill=\"#4E545B\"/><g id=\"wb\"><defs><clipPath id=\"s4k7\"><rect x=\"658\" y=\"668\" width=\"124\" height=\"174\" rx=\"18\"/></clipPath></defs><path d=\"M704.0 660 L704.0 630 L736.0 630 L736.0 660\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"3\"/><circle cx=\"720.0\" cy=\"644\" r=\"6\" fill=\"none\" stroke=\"#8F8A80\" stroke-width=\"3\"/><path d=\"M720.0 850 C720.0 890 738.0 896 738.0 934\" fill=\"none\" stroke=\"#8F8A80\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"650\" y=\"660\" width=\"140\" height=\"190\" rx=\"24\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"4\"/><g clip-path=\"url(#s4k7)\"><rect id=\"wbf\" x=\"658\" y=\"720\" width=\"124\" height=\"122\" fill=\"#E9C46A\"/></g><rect x=\"678.0\" y=\"717.0\" width=\"84.0\" height=\"49.4\" rx=\"6\" fill=\"#FBF9F4\" opacity=\".92\"/></g><g id=\"rb\"><defs><clipPath id=\"s4k8\"><rect x=\"138\" y=\"298\" width=\"114\" height=\"164\" rx=\"18\"/></clipPath></defs><path d=\"M179.0 290 L179.0 260 L211.0 260 L211.0 290\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"3\"/><circle cx=\"195.0\" cy=\"274\" r=\"6\" fill=\"none\" stroke=\"#8F8A80\" stroke-width=\"3\"/><path d=\"M195.0 470 C195.0 510 213.0 516 213.0 554\" fill=\"none\" stroke=\"#8F8A80\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"130\" y=\"290\" width=\"130\" height=\"180\" rx=\"24\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"4\"/><g clip-path=\"url(#s4k8)\"><rect id=\"rbf\" x=\"138\" y=\"311\" width=\"114\" height=\"151\" fill=\"#9DB7E8\"/></g><rect x=\"156.0\" y=\"344.0\" width=\"78.0\" height=\"46.800000000000004\" rx=\"6\" fill=\"#FBF9F4\" opacity=\".92\"/></g><path id=\"f-bl\" d=\"M70 150 C240 150 470 120 470 250 L470 650 C470 790 250 800 70 800\" fill=\"none\" stroke=\"none\"/><path id=\"f-eff\" d=\"M532 560 C620 560 690 590 716 646\" fill=\"none\" stroke=\"none\"/><path id=\"f-rep\" d=\"M213 554 C222 650 262 730 316 772\" fill=\"none\" stroke=\"none\"/><text x=\"70\" y=\"110\" text-anchor=\"start\">from the pump</text><text x=\"70\" y=\"860\" text-anchor=\"start\">back to the patient</text><g id=\"l-f\"><path class=\"lead\" d=\"M580 318 L534 330\"/><circle class=\"dot\" cx=\"534\" cy=\"330\" r=\"6\"/><text x=\"590\" y=\"330\" text-anchor=\"start\">filter</text></g><text id=\"t-out\" x=\"720\" y=\"904\" text-anchor=\"middle\">water and potassium out</text><text id=\"t-rep\" x=\"40\" y=\"244\" text-anchor=\"start\">potassium-free fluid</text><text id=\"t-z\" x=\"740\" y=\"110\" text-anchor=\"middle\">out = in: balance zero</text><rect x=\"880\" y=\"300\" width=\"60\" height=\"300\" rx=\"10\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"3\"/><rect id=\"kgf\" x=\"886\" y=\"349\" width=\"48\" height=\"245\" rx=\"6\" fill=\"#7A4E9E\"/><text class=\"s\" x=\"910.0\" y=\"634\" text-anchor=\"middle\"></text><text x=\"910\" y=\"232\" text-anchor=\"middle\">potassium</text><text id=\"kval\" class=\"big\" x=\"910\" y=\"650\" text-anchor=\"middle\">5.6</text>\n</svg>\n",
+   "hidden": [],
+   "steps": [
+    {
+     "do": "flow",
+     "path": "#f-bl",
+     "color": "#D9584A",
+     "r": 7,
+     "count": 6,
+     "dur": 4.0
+    },
+    {
+     "do": "flow",
+     "path": "#f-eff",
+     "color": "#7A4E9E",
+     "r": 5,
+     "count": 4,
+     "dur": 1.6
+    },
+    {
+     "cue": "r",
+     "do": "show",
+     "target": "#t-rep"
+    },
+    {
+     "cue": "r",
+     "do": "flow",
+     "path": "#f-rep",
+     "color": "#6F8FD6",
+     "r": 5,
+     "count": 4,
+     "dur": 1.6
+    },
+    {
+     "cue": "r",
+     "do": "to",
+     "target": "#rbf",
+     "dur": 5.0,
+     "note": "The same volume back, without potassium.",
+     "to": {
+      "attr": {
+       "y": 405,
+       "height": 57
+      }
+     }
+    },
+    {
+     "cue": "z",
+     "do": "show",
+     "target": "#t-z"
+    },
+    {
+     "cue": "z",
+     "do": "to",
+     "target": "#kgf",
+     "dur": 2.4,
+     "to": {
+      "attr": {
+       "y": 450,
+       "height": 144
+      }
+     }
+    },
+    {
+     "cue": "z",
+     "do": "hide",
+     "target": "#kval",
+     "at": 0.6,
+     "note": "Balance zero, and the potassium falls."
+    },
+    {
+     "cue": "d",
+     "do": "note",
+     "note": "Cleaned, not dried out."
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{a}Continuous haemofiltration is an intensive care therapy, not for the operating room. {b}That cardioplegia adds volume and removes no potassium. {c}Glucose and insulin only shift potassium into the cells for a while.",
+   "items": [
+    {
+     "cue": "a",
+     "option": 0,
+     "why": "An **intensive care** therapy."
+    },
+    {
+     "cue": "b",
+     "option": 1,
+     "why": "Adds volume, removes **no potassium.**"
+    },
+    {
+     "cue": "c",
+     "option": 2,
+     "why": "Only a **short-lived shift** into cells."
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}High potassium on bypass with failing kidneys: {b}filter it out and replace the volume. {answer}Zero-balanced ultrafiltration.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "High potassium, **failing kidneys,** on bypass"
+    },
+    {
+     "cue": "b",
+     "text": "**Filter out,** replace the volume"
+    }
+   ],
+   "answer": "**Zero-balanced ultrafiltration**"
+  }
+ ],
+ "look": "plate"
+}

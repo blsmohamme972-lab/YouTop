@@ -1,33 +1,39 @@
 from sb import *
 from atlas import *
-from aorta import aorta
-from parts import badge
+from propk import *
+from aok import *
 
-svg = SVG("60 0 1400 1000", aorta() + f"""
-  <path id="flap" d="M650 190 C668 240 670 280 668 320 L668 940" fill="none" stroke="#2C2F34" stroke-width="5" stroke-dasharray="14 8"/>
-  <g id="g1">{gauge("hr", 1080, 300, 90, 360, "#C0392B", "heart rate", 0.8)}</g>
-  <g id="g2">{gauge("ws", 1240, 300, 90, 360, "#8E5C80", "wall stress", 0.8)}</g>
-  {badge("bb", 1020, 200, "IV beta-blocker, ICU", "#2F7D5B", 340)}
-  {lab("l-d", 770, 520, ["uncomplicated", "type B: pulses", "equal, no", "malperfusion"], (690, 560), "bad")}
-""")
+tb = SVG(VB_AO, aorta(gut=True, kidneys=True) + lab("l-t", 716, 330, "tear", AOP["tear_b"]))
+ctl = (pill("bb", 236, 836, "tab", "ven") + txt(276, 848, "beta-blocker", anchor="start", ident="bb-t")
+       + txt(206, 920, "Heart rate under 60", anchor="start", ident="t-hr") + txt(206, 970, "Systolic 100 to 120", anchor="start", ident="t-bp"))
+rx = SVG(VB_AO, on(aorta(), *FLB) + ctl)
 
-save(21, "Calm the aorta", "21", [
- Q("The question. A fifty-one-year-old hypertensive has an acute type B dissection from the left subclavian to below the kidneys. He has equal pulses and no malperfusion. What is the best next step?", "**Uncomplicated type B** dissection: next step?"),
- A("The answer is {reveal}A. {state}Beta-blockade in the ICU, with blood pressure monitoring and pain control.", ["Beta-blockade in the ICU", "Vasodilators in the ICU", "Endovascular repair", "Open replacement"], 0, "**A**."),
+save(21, "Uncomplicated type B dissection", "21", [
+ Q("The question. A man has an acute type B dissection, from the left subclavian artery to the infrarenal aorta. Pressure one sixty over ninety; equal pulses, no abdominal pain. The best next step?",
+   "Acute **type B dissection**, left subclavian to infrarenal aorta; descending aorta 3.8 cm. **BP 160/90**. Neurologically intact, **no abdominal pain, equal pulses**.", ask="The best next step?"),
+ A("The answer is {reveal}A. {state}Beta-blockade in the intensive care unit, with pressure monitoring and pain control.",
+   ["Beta-blockade in the ICU with serial blood pressure monitoring and pain control", "Vasodilators in the ICU with serial blood pressure monitoring and pain control", "Prepare the patient for endovascular therapy of the descending thoracic aorta", "Prepare the patient for open descending thoracic replacement"], 0,
+   "**Beta-blockade in the ICU**, with pressure monitoring and pain control."),
  DIV,
- D("Slower, softer beats",
-   "{d}The tear starts beyond the left subclavian artery. With equal pulses, no malperfusion, and controllable pain, it is uncomplicated. {b}An intravenous beta-blocker lowers the heart rate {w}and the force of each ejection, so the stress on the torn wall falls.",
-   svg,
-   [drw("#flap", "d", dur=1.6, note="Type B, uncomplicated."), show("#l-d", at=0.8),
-    show("#bb", "b", pop=True), show("#g1", at=0.3, dur=0.4), to("#hrf", at=0.6, attr=gset(300, 360, 0.4), dur=1.4, note="The rate falls."),
-    show("#g2", "w", dur=0.4), to("#wsf", at=0.4, attr=gset(300, 360, 0.35), dur=1.4, note="Wall stress falls.")],
-   hidden=["#flap", "#g1", "#g2", "#bb", "#l-d"]),
- P("When to repair",
-   "{m}Repair is kept for complications: malperfusion, {r}rupture, {p}pain or hypertension that does not respond, or rapid expansion.",
-   [I("m", "Malperfusion", "", "bad"), I("r", "Rupture", "", "bad"), I("p", "Refractory pain or BP, expansion", "", "bad")]),
- WN("{b}A vasodilator alone causes a reflex tachycardia that raises wall stress; it is added only after beta-blockade. {c}Endovascular {d}or open repair waits for a complication.",
-    [W("b", "Vasodilator first", "**Reflex tachycardia**."), W("c", "TEVAR", "For **complications**."), W("d", "Open repair", "For **complications**.")]),
- R("Take home. {a}Uncomplicated type B: beta-blocker first, in the ICU. {answer}A.",
-   [("a", "Type B uncomplicated: **beta-blockade**")],
-   "A"),
+ D("Torn, but nothing threatened",
+   "{t}The tear lies beyond the left subclavian artery, and the false channel runs down the aorta. {u}But gut, kidneys and legs are all perfused: it is uncomplicated.",
+   tb,
+   [beat("#ao-heart", scale=.95, bpm=96), flow("#f-ao-true", color="#D9584A", r=7, count=4, dur=2.4),
+    *flon("B", "t", note="A tear beyond the left subclavian artery."), show("#l-t", "t"),
+    flow("#f-ao-fl-b", "t", at=1.2, color="#C9B1DE", r=6, count=4, dur=2.2),
+    flow("#f-ao-sma", "u", color="#D9584A", r=5, count=3, dur=1.2), flow("#f-ao-ill", "u", color="#D9584A", r=6, count=3, dur=1.2), flow("#f-ao-ilr", "u", color="#D9584A", r=6, count=3, dur=1.2),
+    pulse("#ao-gut, #ao-kid-r, #ao-kid-l", "u", times=2, note="Gut, kidneys, legs perfused: uncomplicated.")]),
+ D("Soften every beat",
+   "{f}Every heartbeat strikes the torn wall. {b}A beta-blocker slows the heart and softens each beat, {p}so the stress on the wall falls. {v}A vasodilator is added only afterwards.",
+   rx,
+   [beat("#ao-heart", scale=.92, bpm=112, until="b"), flow("#f-ao-true", color="#D9584A", r=7, count=6, dur=1.1),
+    pulse("#ao-tear-b", "f", times=3, note="Every heartbeat strikes the torn wall."),
+    show("#bb", "b"), show("#bb-t", "b", at=.2, note="A beta-blocker slows and softens each beat."), beat("#ao-heart", "b", scale=.97, bpm=56), flow("#f-ao-true", "b", color="#D9584A", r=7, count=3, dur=2.8),
+    show("#t-hr", "p"), show("#t-bp", "p", at=.6, note="The stress on the wall falls."),
+    note("A vasodilator only after the beta-blocker.", "v")]),
+ WN("{b}A vasodilator alone causes reflex tachycardia, and more wall stress. {c}A stent graft {d}or open replacement is for complications: malperfusion, rupture, pain that persists.",
+    [W("b", 1, "Alone: **reflex tachycardia**."), W("c", 2, "For **complications** only."), W("d", 3, "For **complications** only.")]),
+ R("Take home. {a}Uncomplicated type B dissection: medical treatment. {b}Slow the heart first, then lower the pressure. {answer}Beta-blockade in the intensive care unit.",
+   [("a", "Uncomplicated type B: **medical treatment**"), ("b", "**Beta-blocker first**, then a vasodilator")],
+   "**Beta-blockade in the ICU**"),
 ])

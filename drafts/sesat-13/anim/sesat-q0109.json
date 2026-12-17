@@ -1,0 +1,253 @@
+{
+ "id": "sesat-q0109",
+ "std": 3,
+ "topic": "Low venous return on bypass",
+ "source": "SESAT 13 · Q109",
+ "scenes": [
+  {
+   "type": "question",
+   "say": "The question. Just after going on bypass, the reservoir level is low and flow cannot exceed one point five litres. Arterial line pressure is normal, and the right atrium is collapsed. The next step?",
+   "text": "Start of bypass: **low reservoir volume,** flow stuck at 1.5 L/min/m², radial mean 42 mmHg. Arterial line pressure normal. Two-stage venous cannula; **right atrium collapsed.**",
+   "ask": "The best next step?"
+  },
+  {
+   "type": "answer",
+   "say": "The answer is {reveal}A. {state}Add volume to the venous reservoir.",
+   "options": [
+    "Add volume to the venous reservoir",
+    "Initiate pressors",
+    "Obtain epiaortic ultrasound",
+    "Place a second venous cannula"
+   ],
+   "correct": 0,
+   "statement": "**Add volume** to the venous reservoir."
+  },
+  {
+   "type": "divider",
+   "say": "Additional info."
+  },
+  {
+   "type": "draw",
+   "title": "Nothing left to drain",
+   "say": "{r}The reservoir is nearly empty, {f}so the pump cannot give more flow. {a}Yet the right atrium is collapsed: the cannula is draining it completely. {v}The venous blood is simply not there: patient and circuit are short of volume.",
+   "svg": "<svg viewBox=\"0 100 960 860\" xmlns=\"http://www.w3.org/2000/svg\">\n<g id=\"svc\"><path d=\"M540 130 L540 334\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#3F4D94\" stroke-width=\"52\"/><mask id=\"s3k1\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M540 130 L540 334\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"46\"/></mask><g mask=\"url(#s3k1)\"><path class=\"dk\" d=\"M540 130 L540 334\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#5B6EBA\" stroke-width=\"46\"/><path class=\"body\" d=\"M540 130 L540 334\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#7F92D6\" stroke-width=\"42.3\" transform=\"translate(-1.2 -1.4)\" opacity=\".55\"/><path class=\"body\" d=\"M540 130 L540 334\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#7F92D6\" stroke-width=\"36.8\" transform=\"translate(-3.1 -3.4)\"/><path class=\"hi\" d=\"M540 130 L540 334\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#AEBBEC\" stroke-width=\"23.9\" transform=\"translate(-4.8 -5.3)\" opacity=\".45\"/><path class=\"hi\" d=\"M540 130 L540 334\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#AEBBEC\" stroke-width=\"13.8\" transform=\"translate(-6.6 -7.4)\" opacity=\".8\"/><path class=\"sp\" d=\"M540 130 L540 334\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"3.2\" transform=\"translate(-8.5 -9.4)\" opacity=\".5\"/></g></g><g transform=\"rotate(90 540 130)\"><ellipse cx=\"540\" cy=\"130\" rx=\"9.2\" ry=\"24.5\" fill=\"#AEBBEC\" stroke=\"#3F4D94\" stroke-width=\"3\"/><ellipse cx=\"540\" cy=\"130\" rx=\"6.0\" ry=\"16.6\" fill=\"#2C3670\"/></g><g id=\"ivc\"><path d=\"M540 610 L540 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#3F4D94\" stroke-width=\"56\"/><mask id=\"s3k2\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M540 610 L540 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"50\"/></mask><g mask=\"url(#s3k2)\"><path class=\"dk\" d=\"M540 610 L540 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#5B6EBA\" stroke-width=\"50\"/><path class=\"body\" d=\"M540 610 L540 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#7F92D6\" stroke-width=\"46.0\" transform=\"translate(-1.4 -1.5)\" opacity=\".55\"/><path class=\"body\" d=\"M540 610 L540 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#7F92D6\" stroke-width=\"40.0\" transform=\"translate(-3.4 -3.8)\"/><path class=\"hi\" d=\"M540 610 L540 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#AEBBEC\" stroke-width=\"26.0\" transform=\"translate(-5.2 -5.8)\" opacity=\".45\"/><path class=\"hi\" d=\"M540 610 L540 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#AEBBEC\" stroke-width=\"15.0\" transform=\"translate(-7.2 -8.0)\" opacity=\".8\"/><path class=\"sp\" d=\"M540 610 L540 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"3.5\" transform=\"translate(-9.2 -10.2)\" opacity=\".5\"/></g></g><g transform=\"rotate(90 540 900)\"><ellipse cx=\"540\" cy=\"900\" rx=\"10.0\" ry=\"26.5\" fill=\"#AEBBEC\" stroke=\"#3F4D94\" stroke-width=\"3\"/><ellipse cx=\"540\" cy=\"900\" rx=\"6.5\" ry=\"18.0\" fill=\"#2C3670\"/></g><g id=\"la\"><defs><radialGradient id=\"s3k3\" cx=\"0.3\" cy=\"0.25\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#F1CEC6\"/><stop offset=\".5\" stop-color=\"#DFAEA4\"/><stop offset=\"1\" stop-color=\"#C08A7F\"/></radialGradient><radialGradient id=\"s3k4\" cx=\"0.3\" cy=\"0.22\" r=\".36\"><stop offset=\"0\" stop-color=\"#fff\" stop-opacity=\".5\"/><stop offset=\".45\" stop-color=\"#fff\" stop-opacity=\".16\"/><stop offset=\"1\" stop-color=\"#fff\" stop-opacity=\"0\"/></radialGradient><linearGradient id=\"s3k5\" x1=\".15\" y1=\".05\" x2=\".95\" y2=\".98\"><stop offset=\".5\" stop-color=\"#96584E\" stop-opacity=\"0\"/><stop offset=\"1\" stop-color=\"#96584E\" stop-opacity=\".46\"/></linearGradient><clipPath id=\"s3k6\"><path d=\"M700 372 C780 330 900 350 920 440 C936 520 880 590 790 590 C730 590 688 560 680 500 C674 450 680 400 700 372 Z\"/></clipPath></defs><path class=\"body\" d=\"M700 372 C780 330 900 350 920 440 C936 520 880 590 790 590 C730 590 688 560 680 500 C674 450 680 400 700 372 Z\" fill=\"url(#s3k3)\" stroke=\"#96584E\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><path d=\"M700 372 C780 330 900 350 920 440 C936 520 880 590 790 590 C730 590 688 560 680 500 C674 450 680 400 700 372 Z\" fill=\"url(#s3k5)\" stroke=\"none\"/><path d=\"M700 372 C780 330 900 350 920 440 C936 520 880 590 790 590 C730 590 688 560 680 500 C674 450 680 400 700 372 Z\" fill=\"url(#s3k4)\" stroke=\"none\"/><g clip-path=\"url(#s3k6)\"><path d=\"M700 372 C780 330 900 350 920 440 C936 520 880 590 790 590 C730 590 688 560 680 500 C674 450 680 400 700 372 Z\" fill=\"none\" stroke=\"#C08A7F\" stroke-width=\"34\" opacity=\".09\"/><path d=\"M700 372 C780 330 900 350 920 440 C936 520 880 590 790 590 C730 590 688 560 680 500 C674 450 680 400 700 372 Z\" fill=\"none\" stroke=\"#C08A7F\" stroke-width=\"16\" opacity=\".12\"/></g></g><g id=\"ra\"><defs><radialGradient id=\"s3k7\" cx=\"0.3\" cy=\"0.25\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#AEBBEC\"/><stop offset=\".5\" stop-color=\"#7F92D6\"/><stop offset=\"1\" stop-color=\"#5B6EBA\"/></radialGradient><radialGradient id=\"s3k8\" cx=\"0.3\" cy=\"0.22\" r=\".36\"><stop offset=\"0\" stop-color=\"#fff\" stop-opacity=\".5\"/><stop offset=\".45\" stop-color=\"#fff\" stop-opacity=\".16\"/><stop offset=\"1\" stop-color=\"#fff\" stop-opacity=\"0\"/></radialGradient><linearGradient id=\"s3k9\" x1=\".15\" y1=\".05\" x2=\".95\" y2=\".98\"><stop offset=\".5\" stop-color=\"#3F4D94\" stop-opacity=\"0\"/><stop offset=\"1\" stop-color=\"#3F4D94\" stop-opacity=\".46\"/></linearGradient><clipPath id=\"s3k10\"><path d=\"M540 330 C610 318 688 372 692 468 C696 560 632 622 540 614 C470 606 432 540 436 462 C440 388 480 340 540 330 Z\"/></clipPath></defs><path class=\"body\" d=\"M540 330 C610 318 688 372 692 468 C696 560 632 622 540 614 C470 606 432 540 436 462 C440 388 480 340 540 330 Z\" fill=\"url(#s3k7)\" stroke=\"#3F4D94\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><path d=\"M540 330 C610 318 688 372 692 468 C696 560 632 622 540 614 C470 606 432 540 436 462 C440 388 480 340 540 330 Z\" fill=\"url(#s3k9)\" stroke=\"none\"/><path d=\"M540 330 C610 318 688 372 692 468 C696 560 632 622 540 614 C470 606 432 540 436 462 C440 388 480 340 540 330 Z\" fill=\"url(#s3k8)\" stroke=\"none\"/><g clip-path=\"url(#s3k10)\"><path d=\"M540 330 C610 318 688 372 692 468 C696 560 632 622 540 614 C470 606 432 540 436 462 C440 388 480 340 540 330 Z\" fill=\"none\" stroke=\"#5B6EBA\" stroke-width=\"34\" opacity=\".09\"/><path d=\"M540 330 C610 318 688 372 692 468 C696 560 632 622 540 614 C470 606 432 540 436 462 C440 388 480 340 540 330 Z\" fill=\"none\" stroke=\"#5B6EBA\" stroke-width=\"16\" opacity=\".12\"/></g></g><g id=\"line\"><path d=\"M200 560 L160 560 L160 644\" fill=\"none\" stroke=\"#5F6670\" stroke-width=\"20\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M200 560 L160 560 L160 644\" fill=\"none\" stroke=\"#F4F1EA\" stroke-width=\"13\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g id=\"can\"><path d=\"M200 560 C320 560 420 524 484 522 C536 520 542 590 542 650 C542 668 542 684 542 700\" fill=\"none\" stroke=\"#5F6670\" stroke-width=\"18\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M200 560 C320 560 420 524 484 522 C536 520 542 590 542 650 C542 668 542 684 542 700\" fill=\"none\" stroke=\"#F4F1EA\" stroke-width=\"11\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"505\" cy=\"527\" rx=\"6\" ry=\"3.5\" fill=\"#3B3F46\"/><ellipse cx=\"521\" cy=\"540\" rx=\"6\" ry=\"3.5\" fill=\"#3B3F46\"/><ellipse cx=\"535\" cy=\"572\" rx=\"6\" ry=\"3.5\" fill=\"#3B3F46\"/><ellipse cx=\"542\" cy=\"662\" rx=\"6\" ry=\"3.5\" fill=\"#3B3F46\"/><ellipse cx=\"542\" cy=\"690\" rx=\"6\" ry=\"3.5\" fill=\"#3B3F46\"/></g><g id=\"res\"><rect x=\"40\" y=\"640\" width=\"140\" height=\"240\" rx=\"10\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"3\"/><rect id=\"resf\" x=\"46\" y=\"851\" width=\"128\" height=\"23\" rx=\"6\" fill=\"#5B6EBA\"/><text class=\"s\" x=\"110.0\" y=\"914\" text-anchor=\"middle\"></text></g><text class=\"big\" x=\"110\" y=\"932\" text-anchor=\"middle\">reservoir</text><g id=\"bag\"><rect x=\"30\" y=\"290\" width=\"110\" height=\"190\" rx=\"10\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"3\"/><rect id=\"bagf\" x=\"36\" y=\"314\" width=\"98\" height=\"160\" rx=\"6\" fill=\"#9CC3E8\"/><text class=\"s\" x=\"85.0\" y=\"514\" text-anchor=\"middle\"></text><path d=\"M85 480 L85 644\" fill=\"none\" stroke=\"#8F8A80\" stroke-width=\"7\" stroke-linecap=\"round\"/><text class=\"big\" x=\"95\" y=\"266\" text-anchor=\"middle\">volume</text></g><rect x=\"680\" y=\"640\" width=\"54\" height=\"240\" rx=\"10\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"3\"/><rect id=\"pff\" x=\"686\" y=\"771\" width=\"42\" height=\"103\" rx=\"6\" fill=\"#D9584A\"/><text class=\"s\" x=\"707.0\" y=\"914\" text-anchor=\"middle\"></text><text class=\"big\" x=\"707\" y=\"932\" text-anchor=\"middle\">flow</text><rect x=\"850\" y=\"640\" width=\"54\" height=\"240\" rx=\"10\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"3\"/><rect id=\"apf\" x=\"856\" y=\"783\" width=\"42\" height=\"91\" rx=\"6\" fill=\"#D9584A\"/><text class=\"s\" x=\"877.0\" y=\"914\" text-anchor=\"middle\"></text><text class=\"big\" x=\"877\" y=\"932\" text-anchor=\"middle\">pressure</text><g id=\"l-ra\"><path class=\"lead\" d=\"M630 214 L578 420\"/><circle class=\"dot\" cx=\"578\" cy=\"420\" r=\"6\"/><text class=\"big\" x=\"640\" y=\"226\" text-anchor=\"start\">collapsed</text><text class=\"big\" x=\"640\" y=\"276\" text-anchor=\"start\">right atrium</text></g><path id=\"f-iv\" d=\"M540 900 L542 720 C542 690 542 668 542 650 C542 590 536 520 484 522 C420 524 320 560 200 560 L160 560 L160 660\" fill=\"none\" stroke=\"none\"/><path id=\"f-sv\" d=\"M540 130 L541 330 C542 420 528 500 484 522 C420 524 320 560 200 560 L160 560 L160 660\" fill=\"none\" stroke=\"none\"/><path id=\"f-add\" d=\"M85 480 L85 664\" fill=\"none\" stroke=\"none\"/>\n</svg>\n",
+   "hidden": [
+    "#bag"
+   ],
+   "steps": [
+    {
+     "do": "to",
+     "target": "#ra",
+     "dur": 0.01,
+     "to": {
+      "scaleX": 0.5,
+      "svgOrigin": "564 470"
+     }
+    },
+    {
+     "do": "flow",
+     "path": "#f-iv",
+     "color": "#5B6EBA",
+     "r": 5,
+     "count": 1,
+     "dur": 3.6
+    },
+    {
+     "cue": "r",
+     "do": "pulse",
+     "target": "#res",
+     "times": 2,
+     "note": "The reservoir is nearly empty,"
+    },
+    {
+     "cue": "f",
+     "do": "to",
+     "target": "#pff",
+     "dur": 1.0,
+     "to": {
+      "attr": {
+       "y": 824,
+       "height": 50
+      }
+     }
+    },
+    {
+     "cue": "f",
+     "do": "to",
+     "target": "#apf",
+     "dur": 1.0,
+     "note": "so the pump cannot give more flow.",
+     "to": {
+      "attr": {
+       "y": 817,
+       "height": 57
+      }
+     }
+    },
+    {
+     "cue": "a",
+     "do": "show",
+     "target": "#l-ra",
+     "note": "The atrium is collapsed: fully drained."
+    },
+    {
+     "cue": "v",
+     "do": "note",
+     "note": "Patient and circuit are short of volume."
+    }
+   ]
+  },
+  {
+   "type": "draw",
+   "title": "Fill the circuit",
+   "say": "{b}So volume is added to the reservoir. {l}Its level rises, {p}the pump flow can go up, {m}and the arterial pressure follows.",
+   "svg": "<svg viewBox=\"0 100 960 860\" xmlns=\"http://www.w3.org/2000/svg\">\n<g id=\"svc\"><path d=\"M540 130 L540 334\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#3F4D94\" stroke-width=\"52\"/><mask id=\"s4k11\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M540 130 L540 334\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"46\"/></mask><g mask=\"url(#s4k11)\"><path class=\"dk\" d=\"M540 130 L540 334\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#5B6EBA\" stroke-width=\"46\"/><path class=\"body\" d=\"M540 130 L540 334\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#7F92D6\" stroke-width=\"42.3\" transform=\"translate(-1.2 -1.4)\" opacity=\".55\"/><path class=\"body\" d=\"M540 130 L540 334\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#7F92D6\" stroke-width=\"36.8\" transform=\"translate(-3.1 -3.4)\"/><path class=\"hi\" d=\"M540 130 L540 334\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#AEBBEC\" stroke-width=\"23.9\" transform=\"translate(-4.8 -5.3)\" opacity=\".45\"/><path class=\"hi\" d=\"M540 130 L540 334\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#AEBBEC\" stroke-width=\"13.8\" transform=\"translate(-6.6 -7.4)\" opacity=\".8\"/><path class=\"sp\" d=\"M540 130 L540 334\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"3.2\" transform=\"translate(-8.5 -9.4)\" opacity=\".5\"/></g></g><g transform=\"rotate(90 540 130)\"><ellipse cx=\"540\" cy=\"130\" rx=\"9.2\" ry=\"24.5\" fill=\"#AEBBEC\" stroke=\"#3F4D94\" stroke-width=\"3\"/><ellipse cx=\"540\" cy=\"130\" rx=\"6.0\" ry=\"16.6\" fill=\"#2C3670\"/></g><g id=\"ivc\"><path d=\"M540 610 L540 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#3F4D94\" stroke-width=\"56\"/><mask id=\"s4k12\" maskUnits=\"userSpaceOnUse\" x=\"-400\" y=\"-400\" width=\"2000\" height=\"2000\"><path d=\"M540 610 L540 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"50\"/></mask><g mask=\"url(#s4k12)\"><path class=\"dk\" d=\"M540 610 L540 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#5B6EBA\" stroke-width=\"50\"/><path class=\"body\" d=\"M540 610 L540 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#7F92D6\" stroke-width=\"46.0\" transform=\"translate(-1.4 -1.5)\" opacity=\".55\"/><path class=\"body\" d=\"M540 610 L540 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#7F92D6\" stroke-width=\"40.0\" transform=\"translate(-3.4 -3.8)\"/><path class=\"hi\" d=\"M540 610 L540 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#AEBBEC\" stroke-width=\"26.0\" transform=\"translate(-5.2 -5.8)\" opacity=\".45\"/><path class=\"hi\" d=\"M540 610 L540 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#AEBBEC\" stroke-width=\"15.0\" transform=\"translate(-7.2 -8.0)\" opacity=\".8\"/><path class=\"sp\" d=\"M540 610 L540 900\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\" stroke=\"#fff\" stroke-width=\"3.5\" transform=\"translate(-9.2 -10.2)\" opacity=\".5\"/></g></g><g transform=\"rotate(90 540 900)\"><ellipse cx=\"540\" cy=\"900\" rx=\"10.0\" ry=\"26.5\" fill=\"#AEBBEC\" stroke=\"#3F4D94\" stroke-width=\"3\"/><ellipse cx=\"540\" cy=\"900\" rx=\"6.5\" ry=\"18.0\" fill=\"#2C3670\"/></g><g id=\"la\"><defs><radialGradient id=\"s4k13\" cx=\"0.3\" cy=\"0.25\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#F1CEC6\"/><stop offset=\".5\" stop-color=\"#DFAEA4\"/><stop offset=\"1\" stop-color=\"#C08A7F\"/></radialGradient><radialGradient id=\"s4k14\" cx=\"0.3\" cy=\"0.22\" r=\".36\"><stop offset=\"0\" stop-color=\"#fff\" stop-opacity=\".5\"/><stop offset=\".45\" stop-color=\"#fff\" stop-opacity=\".16\"/><stop offset=\"1\" stop-color=\"#fff\" stop-opacity=\"0\"/></radialGradient><linearGradient id=\"s4k15\" x1=\".15\" y1=\".05\" x2=\".95\" y2=\".98\"><stop offset=\".5\" stop-color=\"#96584E\" stop-opacity=\"0\"/><stop offset=\"1\" stop-color=\"#96584E\" stop-opacity=\".46\"/></linearGradient><clipPath id=\"s4k16\"><path d=\"M700 372 C780 330 900 350 920 440 C936 520 880 590 790 590 C730 590 688 560 680 500 C674 450 680 400 700 372 Z\"/></clipPath></defs><path class=\"body\" d=\"M700 372 C780 330 900 350 920 440 C936 520 880 590 790 590 C730 590 688 560 680 500 C674 450 680 400 700 372 Z\" fill=\"url(#s4k13)\" stroke=\"#96584E\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><path d=\"M700 372 C780 330 900 350 920 440 C936 520 880 590 790 590 C730 590 688 560 680 500 C674 450 680 400 700 372 Z\" fill=\"url(#s4k15)\" stroke=\"none\"/><path d=\"M700 372 C780 330 900 350 920 440 C936 520 880 590 790 590 C730 590 688 560 680 500 C674 450 680 400 700 372 Z\" fill=\"url(#s4k14)\" stroke=\"none\"/><g clip-path=\"url(#s4k16)\"><path d=\"M700 372 C780 330 900 350 920 440 C936 520 880 590 790 590 C730 590 688 560 680 500 C674 450 680 400 700 372 Z\" fill=\"none\" stroke=\"#C08A7F\" stroke-width=\"34\" opacity=\".09\"/><path d=\"M700 372 C780 330 900 350 920 440 C936 520 880 590 790 590 C730 590 688 560 680 500 C674 450 680 400 700 372 Z\" fill=\"none\" stroke=\"#C08A7F\" stroke-width=\"16\" opacity=\".12\"/></g></g><g id=\"ra\"><defs><radialGradient id=\"s4k17\" cx=\"0.3\" cy=\"0.25\" r=\"0.95\"><stop offset=\"0\" stop-color=\"#AEBBEC\"/><stop offset=\".5\" stop-color=\"#7F92D6\"/><stop offset=\"1\" stop-color=\"#5B6EBA\"/></radialGradient><radialGradient id=\"s4k18\" cx=\"0.3\" cy=\"0.22\" r=\".36\"><stop offset=\"0\" stop-color=\"#fff\" stop-opacity=\".5\"/><stop offset=\".45\" stop-color=\"#fff\" stop-opacity=\".16\"/><stop offset=\"1\" stop-color=\"#fff\" stop-opacity=\"0\"/></radialGradient><linearGradient id=\"s4k19\" x1=\".15\" y1=\".05\" x2=\".95\" y2=\".98\"><stop offset=\".5\" stop-color=\"#3F4D94\" stop-opacity=\"0\"/><stop offset=\"1\" stop-color=\"#3F4D94\" stop-opacity=\".46\"/></linearGradient><clipPath id=\"s4k20\"><path d=\"M540 330 C610 318 688 372 692 468 C696 560 632 622 540 614 C470 606 432 540 436 462 C440 388 480 340 540 330 Z\"/></clipPath></defs><path class=\"body\" d=\"M540 330 C610 318 688 372 692 468 C696 560 632 622 540 614 C470 606 432 540 436 462 C440 388 480 340 540 330 Z\" fill=\"url(#s4k17)\" stroke=\"#3F4D94\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><path d=\"M540 330 C610 318 688 372 692 468 C696 560 632 622 540 614 C470 606 432 540 436 462 C440 388 480 340 540 330 Z\" fill=\"url(#s4k19)\" stroke=\"none\"/><path d=\"M540 330 C610 318 688 372 692 468 C696 560 632 622 540 614 C470 606 432 540 436 462 C440 388 480 340 540 330 Z\" fill=\"url(#s4k18)\" stroke=\"none\"/><g clip-path=\"url(#s4k20)\"><path d=\"M540 330 C610 318 688 372 692 468 C696 560 632 622 540 614 C470 606 432 540 436 462 C440 388 480 340 540 330 Z\" fill=\"none\" stroke=\"#5B6EBA\" stroke-width=\"34\" opacity=\".09\"/><path d=\"M540 330 C610 318 688 372 692 468 C696 560 632 622 540 614 C470 606 432 540 436 462 C440 388 480 340 540 330 Z\" fill=\"none\" stroke=\"#5B6EBA\" stroke-width=\"16\" opacity=\".12\"/></g></g><g id=\"line\"><path d=\"M200 560 L160 560 L160 644\" fill=\"none\" stroke=\"#5F6670\" stroke-width=\"20\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M200 560 L160 560 L160 644\" fill=\"none\" stroke=\"#F4F1EA\" stroke-width=\"13\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g id=\"can\"><path d=\"M200 560 C320 560 420 524 484 522 C536 520 542 590 542 650 C542 668 542 684 542 700\" fill=\"none\" stroke=\"#5F6670\" stroke-width=\"18\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M200 560 C320 560 420 524 484 522 C536 520 542 590 542 650 C542 668 542 684 542 700\" fill=\"none\" stroke=\"#F4F1EA\" stroke-width=\"11\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"505\" cy=\"527\" rx=\"6\" ry=\"3.5\" fill=\"#3B3F46\"/><ellipse cx=\"521\" cy=\"540\" rx=\"6\" ry=\"3.5\" fill=\"#3B3F46\"/><ellipse cx=\"535\" cy=\"572\" rx=\"6\" ry=\"3.5\" fill=\"#3B3F46\"/><ellipse cx=\"542\" cy=\"662\" rx=\"6\" ry=\"3.5\" fill=\"#3B3F46\"/><ellipse cx=\"542\" cy=\"690\" rx=\"6\" ry=\"3.5\" fill=\"#3B3F46\"/></g><g id=\"res\"><rect x=\"40\" y=\"640\" width=\"140\" height=\"240\" rx=\"10\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"3\"/><rect id=\"resf\" x=\"46\" y=\"851\" width=\"128\" height=\"23\" rx=\"6\" fill=\"#5B6EBA\"/><text class=\"s\" x=\"110.0\" y=\"914\" text-anchor=\"middle\"></text></g><text class=\"big\" x=\"110\" y=\"932\" text-anchor=\"middle\">reservoir</text><g id=\"bag\"><rect x=\"30\" y=\"290\" width=\"110\" height=\"190\" rx=\"10\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"3\"/><rect id=\"bagf\" x=\"36\" y=\"314\" width=\"98\" height=\"160\" rx=\"6\" fill=\"#9CC3E8\"/><text class=\"s\" x=\"85.0\" y=\"514\" text-anchor=\"middle\"></text><path d=\"M85 480 L85 644\" fill=\"none\" stroke=\"#8F8A80\" stroke-width=\"7\" stroke-linecap=\"round\"/><text class=\"big\" x=\"95\" y=\"266\" text-anchor=\"middle\">volume</text></g><rect x=\"680\" y=\"640\" width=\"54\" height=\"240\" rx=\"10\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"3\"/><rect id=\"pff\" x=\"686\" y=\"824\" width=\"42\" height=\"50\" rx=\"6\" fill=\"#D9584A\"/><text class=\"s\" x=\"707.0\" y=\"914\" text-anchor=\"middle\"></text><text class=\"big\" x=\"707\" y=\"932\" text-anchor=\"middle\">flow</text><rect x=\"850\" y=\"640\" width=\"54\" height=\"240\" rx=\"10\" fill=\"#FBF9F4\" stroke=\"#8F8A80\" stroke-width=\"3\"/><rect id=\"apf\" x=\"856\" y=\"817\" width=\"42\" height=\"57\" rx=\"6\" fill=\"#D9584A\"/><text class=\"s\" x=\"877.0\" y=\"914\" text-anchor=\"middle\"></text><text class=\"big\" x=\"877\" y=\"932\" text-anchor=\"middle\">pressure</text><g id=\"l-ra\"><path class=\"lead\" d=\"M630 214 L578 420\"/><circle class=\"dot\" cx=\"578\" cy=\"420\" r=\"6\"/><text class=\"big\" x=\"640\" y=\"226\" text-anchor=\"start\">collapsed</text><text class=\"big\" x=\"640\" y=\"276\" text-anchor=\"start\">right atrium</text></g><path id=\"f-iv\" d=\"M540 900 L542 720 C542 690 542 668 542 650 C542 590 536 520 484 522 C420 524 320 560 200 560 L160 560 L160 660\" fill=\"none\" stroke=\"none\"/><path id=\"f-sv\" d=\"M540 130 L541 330 C542 420 528 500 484 522 C420 524 320 560 200 560 L160 560 L160 660\" fill=\"none\" stroke=\"none\"/><path id=\"f-add\" d=\"M85 480 L85 664\" fill=\"none\" stroke=\"none\"/>\n</svg>\n",
+   "hidden": [
+    "#l-ra"
+   ],
+   "steps": [
+    {
+     "do": "to",
+     "target": "#ra",
+     "dur": 0.01,
+     "to": {
+      "scaleX": 0.5,
+      "svgOrigin": "564 470"
+     }
+    },
+    {
+     "do": "flow",
+     "path": "#f-iv",
+     "color": "#5B6EBA",
+     "r": 5,
+     "count": 1,
+     "dur": 3.6,
+     "until": "l"
+    },
+    {
+     "cue": "b",
+     "do": "show",
+     "target": "#bag"
+    },
+    {
+     "cue": "b",
+     "do": "to",
+     "target": "#bagf",
+     "dur": 3.4,
+     "at": 0.4,
+     "to": {
+      "attr": {
+       "y": 447,
+       "height": 27
+      }
+     }
+    },
+    {
+     "cue": "b",
+     "do": "flow",
+     "path": "#f-add",
+     "color": "#6FA3DA",
+     "r": 5,
+     "count": 3,
+     "dur": 1.0,
+     "until": "p",
+     "note": "Volume is added to the reservoir."
+    },
+    {
+     "cue": "l",
+     "do": "to",
+     "target": "#resf",
+     "dur": 2.2,
+     "to": {
+      "attr": {
+       "y": 724,
+       "height": 150
+      }
+     }
+    },
+    {
+     "cue": "l",
+     "do": "flow",
+     "path": "#f-iv",
+     "color": "#5B6EBA",
+     "r": 5,
+     "count": 3,
+     "dur": 2.4
+    },
+    {
+     "cue": "l",
+     "do": "flow",
+     "path": "#f-sv",
+     "color": "#5B6EBA",
+     "r": 5,
+     "count": 3,
+     "dur": 2.4,
+     "note": "Its level rises,"
+    },
+    {
+     "cue": "p",
+     "do": "to",
+     "target": "#pff",
+     "dur": 1.4,
+     "note": "the pump flow can go up,",
+     "to": {
+      "attr": {
+       "y": 710,
+       "height": 164
+      }
+     }
+    },
+    {
+     "cue": "m",
+     "do": "to",
+     "target": "#apf",
+     "dur": 1.4,
+     "note": "and the arterial pressure follows.",
+     "to": {
+      "attr": {
+       "y": 728,
+       "height": 146
+      }
+     }
+    }
+   ]
+  },
+  {
+   "type": "whynot",
+   "say": "{d}A second cannula cannot drain an atrium that is already empty. {b}Pressors do not create flow. {c}An epiaortic scan looks for an arterial problem, and the line pressure is normal.",
+   "items": [
+    {
+     "cue": "d",
+     "option": 3,
+     "why": "The atrium is **already empty.**"
+    },
+    {
+     "cue": "b",
+     "option": 1,
+     "why": "Pressors do **not create flow.**"
+    },
+    {
+     "cue": "c",
+     "option": 2,
+     "why": "The arterial line pressure is **normal.**"
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "Take home. {a}Empty reservoir with a collapsed atrium: {b}not a drainage problem, a volume problem. {answer}Add volume to the reservoir.",
+   "lines": [
+    {
+     "cue": "a",
+     "text": "Empty reservoir, **collapsed atrium**"
+    },
+    {
+     "cue": "b",
+     "text": "Not drainage: **volume**"
+    }
+   ],
+   "answer": "**Add volume to the venous reservoir**"
+  }
+ ],
+ "look": "plate"
+}

@@ -189,6 +189,47 @@ def text_of(x):
     return x if isinstance(x, str) else x.get("text", "")
 
 
+def letter_only(x):
+    """"D." or "**D**": a letter where the screen should show the answer's words."""
+    return bool(re.fullmatch(r"\(?[A-Ha-h]\)?[.:)]?", re.sub(r"\*\*|\{\+|\+\}|\{-|-\}", "", str(x or "")).strip()))
+
+
+def check_standard(board, bad, warn):
+    """The present standard, for a storyboard that says "std": 3 (every film written since 2026-12-13; sb.save()
+    writes it). Films made before it were published without these rules and still play."""
+    sc = board["scenes"]
+    a = sc[1] if len(sc) > 1 and sc[1].get("type") == "answer" else {}
+    opts = a.get("options", [])
+    right = a.get("correct")
+    right = right if isinstance(right, list) else [right]
+    st = a.get("statement", "")
+    if letter_only(st):
+        bad.append("answer: the statement is only a letter; write the right answer as one plain sentence")
+    elif st and len(re.sub(r"\*\*|\{\+|\+\}|\{-|-\}", "", st).split()) < 3:
+        bad.append("answer: the statement must be a sentence (three words at least)")
+    for n, s in enumerate(sc):
+        if s["type"] == "whynot":
+            seen = set()
+            for it in s.get("items", []):
+                o = it.get("option")
+                if isinstance(o, bool) or not isinstance(o, int) or not 0 <= o < len(opts):
+                    bad.append(f'scene {n + 1} (whynot): "option" must be the number of a wrong option (0 for A), not {o!r}')
+                elif o in right:
+                    bad.append(f"scene {n + 1} (whynot): option {'ABCDEFGH'[o]} is the right answer")
+                elif o in seen:
+                    bad.append(f"scene {n + 1} (whynot): option {'ABCDEFGH'[o]} is explained twice")
+                seen.add(o)
+        if s["type"] == "recap" and letter_only(s.get("answer", "")):
+            bad.append("recap: the answer is only a letter; write the answer's words")
+    if sum(1 for s in sc if s["type"] in ("draw", "figure")) < 2:
+        bad.append("fewer than two scenes with a drawing or a picture: a film explains with pictures that move, not with lists")
+    steps = [st for d in drawings(board) for st in d.get("steps", [])]
+    if sum(1 for st in steps if st.get("do") in ("to", "flow", "beat")) < 2:
+        bad.append('nothing really moves: the drawings need at least two steps that move or change something ("to", "flow", "beat"), not only parts that appear')
+    if sum(1 for s in sc[3:-1] if s["type"] in ("points", "chain", "compare", "table", "number")) > 1:
+        warn.append("more than one screen of plain text between the drawings; show it in a drawing instead")
+
+
 def check(board, base, published=None, timing=None):
     """The owner's rules for an Animation, and everything that would look wrong on the screen."""
     bad, warn, sc = [], [], board.get("scenes", [])
@@ -265,6 +306,11 @@ def check(board, base, published=None, timing=None):
                 nums = [m.get(c) for c in ("x", "y", "x1", "y1", "x2", "y2") if c in m]
                 if any(not isinstance(v, (int, float)) or not 0 <= v <= 1 for v in nums):
                     bad.append(f"{where}: a mark lies outside the picture (0..1)")
+                used.append(m.get("until"))
+                if m.get("kind") in ("trace", "area", "flow"):
+                    pts = m.get("pts")
+                    if not isinstance(pts, list) or len(pts) < 2 or any(not isinstance(q, list) or len(q) != 2 or any(not isinstance(v, (int, float)) or not 0 <= v <= 1 for v in q) for q in pts):
+                        bad.append(f'{where}: a "{m["kind"]}" mark needs "pts": [[x, y], ...] inside the picture (0..1), two points at least')
                 if len(m.get("label", "")) > 44:
                     bad.append(f"{where}: label \"{m['label']}\" is longer than 44 letters")
             if not s.get("marks"):
@@ -285,7 +331,7 @@ def check(board, base, published=None, timing=None):
             for st in d.get("steps", []):
                 used.append(st.get("cue"))
                 used.append(st.get("until"))
-                if st.get("do") not in ("show", "hide", "draw", "to", "pulse", "flow"):
+                if st.get("do") not in ("show", "hide", "draw", "to", "pulse", "flow", "cam", "beat", "spot", "note"):
                     bad.append(f"{where}: unknown step \"do\": {st.get('do')}")
         for key, lim, most in (("items", 150, 5), ("steps", 90, 5), ("lines", 130, 3)):
             if k == "draw" or (key == "steps" and k != "chain"):
@@ -317,6 +363,8 @@ def check(board, base, published=None, timing=None):
                 bad.append(f"{where}: cue \"{c}\" is not marked in its \"say\" as {{{c}}}")
         if s.get("title") and len(s["title"]) > 70:
             bad.append(f"{where}: the title is longer than 70 letters")
+    if board.get("std", 0) >= 3:
+        check_standard(board, bad, warn)
     if timing:
         d = timing["duration"]
         if d < 45 or d > 85:
@@ -418,6 +466,7 @@ def cmd_preview(a):
     bad, warn = check(board, path.parent, a.published, timing)
     bad += res["issues"]
     warn += res.get("layout", [])      # labels of a drawing that overlap or run off the screen
+    (bad if board.get("std", 0) >= 3 else warn).extend(res.get("small", [])[: 99 if board.get("std", 0) >= 3 else 2])
     print(f"{board['id']}: {timing['duration']:.1f} s, {len(board['scenes'])} scenes")
     for n, (s, tm) in enumerate(zip(board["scenes"], timing["scenes"])):
         print(f"  {n + 1:>2} {s['type']:<9} {tm['a0']:5.1f} - {tm['a1']:5.1f} s")
@@ -468,8 +517,7 @@ body {{ box-sizing: border-box; padding-left: max(16px, env(safe-area-inset-left
   <div id="progress"><div class="bar"></div></div>
 </div>
 </div>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/MotionPathPlugin.min.js"></script>
+<script>{gsap}</script>
 <script>window.DATA = {data};</script>
 <script>
 {js}
@@ -485,7 +533,8 @@ def cmd_page(a):
     css = (HERE / "player" / "style.css").read_text(encoding="utf-8")
     css = re.sub(r"@font-face \{[^}]*\}\n?", "", css)
     data = json.dumps({"board": out, "timing": timing, "audio": data_uri(build / "voice.m4a", "audio/mp4")}, ensure_ascii=False).replace("</", "<\\/")
-    page = PAGE.format(title=a.title or board.get("title") or board["id"], css=css, data=data, js=(HERE / "player" / "player.js").read_text(encoding="utf-8"))
+    gsap = "\n".join((HERE / "node_modules" / "gsap" / "dist" / f).read_text(encoding="utf-8").replace("</", "<\\/") for f in ("gsap.min.js", "MotionPathPlugin.min.js", "MorphSVGPlugin.min.js"))
+    page = PAGE.format(title=a.title or board.get("title") or board["id"], css=css, data=data, gsap=gsap, js=(HERE / "player" / "player.js").read_text(encoding="utf-8"))
     dest = Path(a.out) if a.out else build / "page.html"
     dest.write_text(page, encoding="utf-8")
     print(f"{dest}  {dest.stat().st_size / 1e6:.2f} MB  {timing['duration']:.1f} s")
@@ -495,11 +544,22 @@ def bundle_bytes(board_path, published):
     """The file the app plays: the storyboard with its timings, its voice and its pictures inside."""
     path, board, build, timing = prepare(board_path, published)
     bad, warn = check(board, path.parent, published, timing)
-    bad += node(build, "--preview")["issues"]
+    res = node(build, "--preview")
+    bad += res["issues"]
+    if board.get("std", 0) >= 3:
+        bad += res.get("small", [])
     report(bad, warn)
     if bad:
         sys.exit(f"anim: {board['id']} not bundled; fix the lines marked WRONG")
     out = json.loads(json.dumps(board))
+    # the frame the preview found for each drawing travels with the film: the phone shows exactly what was checked
+    # here, and does not have to measure the drawings again
+    for d, f in zip(drawings(out), res.get("fits", [])):
+        if "view" not in d and d.get("fit") is not False:
+            if f.get("to"):
+                d["view"] = " ".join(f"{v:g}" for v in f["to"])
+            else:
+                d["fit"] = False
     inline_pictures(out, path.parent, lambda p: picture_uri(p, 1200))
     data = json.dumps({"v": 1, "board": out, "timing": timing, "audio": data_uri(build / "voice.m4a", "audio/mp4"), "autoplay": True},
                       ensure_ascii=False, separators=(",", ":")).encode("utf-8")

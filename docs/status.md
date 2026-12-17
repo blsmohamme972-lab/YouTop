@@ -2,9 +2,102 @@
 
 [Ten new SESATS 13 animations](#sesats-13-animations-for-december-17-2026)
 
-Updated 2026-12-13 (the night of "complete what is missing": see the first section; before that, 2026-12-03: Animations: thirty more with a better drawing kit, 130 in all, see the first section; the second fifty in the plate look; the first fifty written and published; before that, 2026-11-26: pictures-first production line; a style and quotation source per hundred lessons; SESAT 13 pictures checked; SESATS 12 prompts 1-100 with 100 new symbols). Whoever works on YouTop next: read `CLAUDE.md`, then this, then
+Updated 2026-12-13, daytime (Animations, "ten times better and faster": IN PROGRESS, see the first section; before that the night of "complete what is missing": the second section; before that, 2026-12-03: Animations: thirty more with a better drawing kit, 130 in all, see the first section; the second fifty in the plate look; the first fifty written and published; before that, 2026-11-26: pictures-first production line; a style and quotation source per hundred lessons; SESAT 13 pictures checked; SESATS 12 prompts 1-100 with 100 new symbols). Whoever works on YouTop next: read `CLAUDE.md`, then this, then
 `docs/content-guide.md` and the `youtop-lessons` skill. Rewrite this file whenever the state changes (it replaces the
 `status-<n>.txt` files in the Drive folder "YouTop private", which stop at 7).
+
+## 2026-12-13, DAYTIME: ANIMATIONS "TEN TIMES BETTER AND FASTER" (IN PROGRESS; start here)
+
+**The owner's order now (2026-12-14, after stopping the helpers the evening before):** «اصنع الانميشنات اعمل وحيدا ، اقتصد
+بالمال دون تقليل الجودة ، ابدا دون توقف»: make the animations, **alone** (no helper agents, no workflows: the economy rule
+is back), save money without lowering quality, and do not stop. So: one agent, films in batches of six (see `KIT.md`,
+"Writing a film to standard 3"), few and large steps. The two-hour alarm is on again and its text says "alone".
+**Progress: 145 of the 247 films are written to the new standard and pass the preview (SESAT 13: 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 118, 119, 120, 121, 124, 125, 251, 252, 253, 254, 255, 256, 257, 258, 259, 260, 261 [117 films]; SESATS 12: 4, 5, 22, 23, 25, 26, 28, 32, 35, 37, 38, 39, 41, 43, 44, 46, 47, 49, 50, 51, 52, 53, 54, 55, 56, 72, 94, 100 [28 films]); none is published yet; no APK yet.**
+Next: the other coronary lessons, then mitral, aortic valve, aorta, bypass,
+congenital, the rest; the APK (2.9.3) before the first films are published, because the old app does not know the new
+steps (camera, beat, spotlight, note).
+
+The owner: «كمل شغل الانميشن / اريد شغل عشر اضعاف افضل واسرع / Use any way any skill u can use». Read as: finish the
+Animations that are missing, raise their quality at the root, and **the economy rule (one agent, no groups) is lifted for
+this request**: sub-agents in parallel are used, each result checked by an independent reviewer. It is not lifted for
+anything else.
+
+**What is missing (247 films):** SESAT 13: 179 lessons (17-125 and 251-328 as far as they exist; 17-24 are old drafts in
+`drafts/sesat-13/anim/`, never published, to be written again); SESATS 12: all 68 lessons. Everything else has its film
+(Johns Hopkins 202, MedCosmos 151, Shahzad 116, SESAT 13 1-16).
+
+**What was wrong with the films already published (found by playing all of them):**
+- 190 films print the word "undefined" in the badges of "Why not the others" and lose the option's text there (JH 17,
+  MedCosmos 97, Shahzad 53, SESAT 23): the kit's `W(cue, "option words", why)` gives words where the player wanted a number.
+- 29 films show only a letter ("D.") as the answer's statement, 24 as the recap's answer (all SESAT, seven MedCosmos).
+- Drawings sit small in an oversized frame, labels are 22-24 px, most "animation" is parts fading in, one drawing a
+  film, and no film outside Johns Hopkins shows a picture from the owner's library.
+
+**Done so far (committed on `claude/friendly-sagan-n1fe2n`; nothing published, no APK yet):**
+- `tools/anim/player/player.js`, `style.css` (NOT yet copied into the app: run `tools/anim/sync-app.sh`, then build):
+  - "Why not" finds the option a film names by its words (never the right one, never one twice) and shows its letter;
+    a cross where none is clearly meant. A letter-only statement or recap answer is shown with the option's text.
+    Published films are corrected by the new APK alone; nothing is republished for this.
+  - **Auto-framing**: before anything is measured, a copy of each drawing is played unseen and measured after every
+    step (`everShown`, `paintedBox`, `frameFor`); the drawing's frame becomes what it ever shows plus a margin, so the
+    subject fills the screen. `"fit": false` on a drawing keeps its frame, `"view": "x y w h"` names one.
+  - New draw steps: `cam` (the camera closes on a `target` or a `view`, or opens again), `beat` (a heart at work until
+    a cue), `spot` (a spotlight: everything but one part dims), and `to` with `"until"`/`"loop"` (there and back until
+    a cue). `MorphSVGPlugin` is registered when the page loads it.
+  - Every label in a drawing has a rim of the page's colour (readable where it crosses a line).
+- `tools/anim/regress.js`: plays published `.anim` files through a player (new or a copy of the old) without the voice
+  and writes its issues, frames, label collisions and smallest letters. **Use it after every change to the player.**
+- `tools/anim/look.js`, and in the kit (`drafts/johns-hopkins-2016/anim/src/`): `look.py` (one drawing alone, with a
+  grid), `sheet.py` (a module's `SHEET` as one contact sheet), `KIT.md` (the rules of the hand). `atlas.py`: `tube`,
+  `vol`, `cel`, `ground` shade better (same arguments, so every old drawing gains when its source is run again).
+- Eleven kit modules are being drawn by sub-agents, one each: `aortak` (whole aorta, dissection, grafts, TEVAR),
+  `perfk` (cannulation, brain and cord protection), `cpbk` (the heart-lung machine), `mcsk` (LVAD, ECMO, balloon pump,
+  coagulation), `mitralk` (mitral and tricuspid), `avk` (aortic valve, root, TAVR), `cabgk` (coronaries and grafts),
+  `chdk` (congenital lesions), `chdopk` (congenital operations), `ecgk` (rhythm strips, tracings, devices), `clink`
+  (clinical scenes, pericardium, tumours). **A module file in the repository may be half written if the session ended
+  early: run `python3 sheet.py <module> out.png` and look before trusting it.**
+
+**The usage limit (learned the hard way, 2026-12-13):** eleven sub-agents started together used up the owner's
+5-hour usage allowance in about twenty minutes; everything stopped from 14:20 to 18:40 UTC and all eleven ended with
+"You've hit your 5-hour limit". **Never run more than two or three sub-agents at once**, give writers the cheaper model
+where the work allows it, and keep the orchestrating session lean. A stopped agent keeps its context: continue it with
+SendMessage after the limit resets. The owner then asked for an alarm every two hours («منبة كل ساعتين ، اكمل»): the
+scheduled task "YouTop animations: two-hour alarm" wakes the session to continue and report; stop it (update_trigger,
+enabled false) when the 247 films are published and the APK is sent.
+
+State of the kit modules when the limit hit (all unfinished, none looked at yet): `cabgk`, `chdopk`, `clink`, `ecgk`,
+`mcsk`, `avk`, `mitralk` have a first part written; `aortak`, `perfk`, `cpbk`, `chdk` have nothing yet.
+
+Checked on all 485 published films with `regress.js` (old player against new): no issue in any film with either; with
+the new player no film's smallest letters became smaller, 115 films' became larger, 134 old drawings are framed closer
+(an old film's frame only ever closes in, and only when nothing it shows lies outside its author's frame).
+
+**Added the same evening (the engine is now complete; `regress.js` on all 485 published films again: no issue, nothing
+smaller, the same as before):**
+- Marks that move on a library picture (`figure` scenes): `trace` (a line drawn along a vessel or an incision, `pts`),
+  `flow` (drops running along `pts`), `area` (a tinted region). `tools/anim/grid.py <picture or lib:path> out.png` lays a
+  numbered 0..1 grid over a picture to read the points off it.
+- While the camera is close, labels keep their size on the screen (each shrinks about the dot it names). `lab()` sets
+  its line height from its size. `render.js` knows that a drawing under the camera is cut at its frame.
+- **Standard 3** (`"std": 3`, written by `sb.save()`; old films have no `std` and are not judged by it): `anim.py`
+  refuses a "why not" item without an option number (or of the right option, or one twice), a statement or recap answer
+  that is only a letter, fewer than two scenes with a drawing or picture, fewer than two steps that really move
+  (`to`, `flow`, `beat`), and a label under 28 px on the screen. `bundle` stores each drawing's frame (`view`), so the
+  phone does not measure new films. `sb.py`: `W(cue, option number, why)`, `cam()`, `spot()`, `beat()`, `loop()`,
+  `morph()`, `D(..., view=, fit=)`.
+- `MorphSVGPlugin` is in `app.html`, `sync-app.sh` and `anim.py page` (which now inlines the scripts instead of a CDN).
+- `l/sesat/42.py` is a TEST of all of it (not a model film; to be made again with `cabgk`'s heart).
+
+**Still to do, in order:**
+1. Kit modules (two or three sub-agents at a time): `cabgk`, `chdopk`, `mitralk` are being finished; then `chdk`,
+   `aortak`, `avk`, `cpbk` + `perfk`, `mcsk`, `ecgk`, `clink`. Look at each module's sheet (`sheet.py`); send weak ones
+   back. Write the modules' index into `KIT.md`. The missing films by topic: congenital 77, aorta 43, mitral and
+   tricuspid 37, coronary 37, bypass 32, aortic valve 27, heart failure 18, arrhythmia 18, other 17.
+2. Two model films by hand with the new engine; then the guide (`docs/animation-guide.md`), the skill and `KIT.md`.
+3. The 247 films: writer agents, lessons grouped by topic; then reviewer agents (medicine and sheets).
+4. Publish (`anim.py attach`, `publish.py --no-check`), every ten or so.
+5. New APK (2.9.3, versionCode 23): `sync-app.sh`, signed build, look at `app/build/screens/`, send it to the owner.
+6. Rewrite this section, the guide and the skill; merge into `main`; stop the two-hour alarm.
 
 ## NIGHT OF 2026-12-12: "COMPLETE WHAT IS MISSING" (the owner: «اعمل دون توقف اثناء ليل اكمل نقص»); start here
 
