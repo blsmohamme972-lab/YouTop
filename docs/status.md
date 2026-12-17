@@ -1,33 +1,6 @@
-# Where the work stands
+# Where the work stands · 2026-12-17
 
-## SESATS 13 · 17 December 2026
-
-[Published ten congenital surgery animations](https://github.com/blsmohamme972-lab/YouTop/commit/ab54c7cc495b6463a4f1422df29b0ffa3559fcb1).
-SESATS 13 now has **31 animations across 195 lessons**. The earlier 21 are Q1–16 and Q25–29.
-The ten additions below were absent from the live book and the drafts in PR #206 at the time of publication.
-All ten retain the existing question, answer key, story, explanation, media, lesson ID and revision.
-The app downloads the new Animation tabs on sync.
-
-| Question | What to watch | Clinical reference |
-| --- | --- | --- |
-| 272 | The residual gap between four cusps closes after excision and annular reduction. | [Truncal valve repair, Fig. 5](https://academic.oup.com/ejcts/article-pdf/54/3/524/25490693/ezy080.pdf#page=6) |
-| 275 | An enlarged pulmonary artery flattens a bronchus in cross-section. | [Absent pulmonary valve and airway compromise](https://academic.oup.com/atsscholar/article/1/4/456/8369206) |
-| 276 | The pulmonary and systemic oxygen differences become bars. Two 15-point gains balance one 30-point drop. | [Norwood physiology, Stanford](https://clinicalpathways.stanfordchildrens.org/Clinical%20Pathways/Norwood.pdf#page=8) |
-| 277 | Trace the supramitral shelf on echo, then watch flow through the preserved native valve. | [Supravalvar mitral ring](https://pubmed.ncbi.nlm.nih.gov/16488709/) |
-| 278 | Follow blood from a lung vein to the right heart despite an intact septal patch. | [Missed anomalous venous return](https://pmc.ncbi.nlm.nih.gov/articles/PMC10748662/) |
-| 285 | Opening the underside of the arch creates room for a longer anastomosis in this newborn. | [STS guidance on neonatal coarctation](https://pubmed.ncbi.nlm.nih.gov/38904587/) |
-| 287 | Repeat the same leg injection before and after repositioning the patch. | [Inferior caval diversion after ASD repair](https://pubmed.ncbi.nlm.nih.gov/36818153/) |
-| 289 | Trace both venous pathways as the upper cava and lower baffle are connected. | [Warden repair](https://www.mdpi.com/2308-3425/12/10/404) |
-| 300 | Reposition the artery, slide the tracheal halves together and compare the endoscopic views. | [Pulmonary sling and tracheoplasty](https://pmc.ncbi.nlm.nih.gov/articles/PMC5385459/) |
-| 308 | Follow the balloon across the atrial septum and see how mixing changes. | [Transposition and atrial septostomy](https://www.merckmanuals.com/professional/pediatrics/congenital-cardiovascular-anomalies/transposition-of-the-great-arteries-tga) |
-
-The lesson scripts in `drafts/johns-hopkins-2016/anim/src/l/sesat/` use `flow_atlas.py`.
-The 19 drawings and five annotated figure scenes use the existing app player. All ten previews passed.
-The bundled audio durations match their timelines. Chromium tested playback, seeking, speed, mute, end and
-replay at 360 × 640 and 412 × 860. See the [offline narration and playback checks](animation-guide.md#offline-narration-and-playback-checks).
-A physical phone test and independent clinical review remain outstanding.
-
-## Earlier updates
+[Ten new SESATS 13 animations](#sesats-13-animations-for-december-17-2026)
 
 Updated 2026-12-13 (the night of "complete what is missing": see the first section; before that, 2026-12-03: Animations: thirty more with a better drawing kit, 130 in all, see the first section; the second fifty in the plate look; the first fifty written and published; before that, 2026-11-26: pictures-first production line; a style and quotation source per hundred lessons; SESAT 13 pictures checked; SESATS 12 prompts 1-100 with 100 new symbols). Whoever works on YouTop next: read `CLAUDE.md`, then this, then
 `docs/content-guide.md` and the `youtop-lessons` skill. Rewrite this file whenever the state changes (it replaces the
@@ -123,6 +96,33 @@ stands), works through them in this order; this section is rewritten as each par
      was closed tonight: none is finished until its new picture exists.
    - **GOOD: MedCosmos 15** (`medcos-q0015`). The owner likes that lesson as it is: look at its picture and story
      before writing the redone MedCosmos lessons, and make them like it.
+
+## SESATS 13 animations for December 17, 2026
+
+[Published ten congenital surgery animations](https://github.com/blsmohamme972-lab/YouTop/commit/ab54c7cc495b6463a4f1422df29b0ffa3559fcb1).
+SESATS 13 now has **31 animations across 195 lessons**. The earlier 21 are Q1–16 and Q25–29.
+The ten additions below were absent from the live book and the drafts in PR #206 at the time of publication.
+All ten retain the existing question, answer key, story, explanation, media, lesson ID and revision.
+The app downloads the new Animation tabs on sync.
+
+| Question | What to watch | Clinical reference |
+| --- | --- | --- |
+| 272 | The residual gap between four cusps closes after excision and annular reduction. | [Truncal valve repair, Fig. 5](https://academic.oup.com/ejcts/article-pdf/54/3/524/25490693/ezy080.pdf#page=6) |
+| 275 | An enlarged pulmonary artery flattens a bronchus in cross-section. | [Absent pulmonary valve and airway compromise](https://academic.oup.com/atsscholar/article/1/4/456/8369206) |
+| 276 | The pulmonary and systemic oxygen differences become bars. Two 15-point gains balance one 30-point drop. | [Norwood physiology, Stanford](https://clinicalpathways.stanfordchildrens.org/Clinical%20Pathways/Norwood.pdf#page=8) |
+| 277 | Trace the supramitral shelf on echo, then watch flow through the preserved native valve. | [Supravalvar mitral ring](https://pubmed.ncbi.nlm.nih.gov/16488709/) |
+| 278 | Follow blood from a lung vein to the right heart despite an intact septal patch. | [Missed anomalous venous return](https://pmc.ncbi.nlm.nih.gov/articles/PMC10748662/) |
+| 285 | Opening the underside of the arch creates room for a longer anastomosis in this newborn. | [STS guidance on neonatal coarctation](https://pubmed.ncbi.nlm.nih.gov/38904587/) |
+| 287 | Repeat the same leg injection before and after repositioning the patch. | [Inferior caval diversion after ASD repair](https://pubmed.ncbi.nlm.nih.gov/36818153/) |
+| 289 | Trace both venous pathways as the upper cava and lower baffle are connected. | [Warden repair](https://www.mdpi.com/2308-3425/12/10/404) |
+| 300 | Reposition the artery, slide the tracheal halves together and compare the endoscopic views. | [Pulmonary sling and tracheoplasty](https://pmc.ncbi.nlm.nih.gov/articles/PMC5385459/) |
+| 308 | Follow the balloon across the atrial septum and see how mixing changes. | [Transposition and atrial septostomy](https://www.merckmanuals.com/professional/pediatrics/congenital-cardiovascular-anomalies/transposition-of-the-great-arteries-tga) |
+
+The lesson scripts in `drafts/johns-hopkins-2016/anim/src/l/sesat/` use `flow_atlas.py`.
+The 19 drawings and five annotated figure scenes use the existing app player. All ten previews passed.
+The bundled audio durations match their timelines. Chromium tested playback, seeking, speed, mute, end and
+replay at 360 × 640 and 412 × 860. See the [offline narration and playback checks](animation-guide.md#offline-narration-and-playback-checks).
+A physical phone test and independent clinical review remain outstanding.
 
 ## ANIMATIONS FOR ALL CARDIAC LESSONS (the owner, 2026-12-13: «الانميسن شنو وضعة ؟ اكملة لدروس جراحة القلب»); in progress, start here for that work
 
