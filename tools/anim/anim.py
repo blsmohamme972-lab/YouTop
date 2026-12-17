@@ -62,6 +62,9 @@ def clean_say(say):
 # ------------------------------------------------------------------ voice
 
 async def tts(text, voice, cache):
+    if model := os.environ.get("YOUTOP_PIPER"):
+        from piper_voice import synthesize
+        return synthesize(text, model, cache, float(os.getenv("YOUTOP_PIPER_LENGTH", "1.11")))
     import edge_tts
     key = hashlib.sha1(json.dumps([text, voice], sort_keys=True).encode()).hexdigest()[:20]
     mp3, meta = cache / (key + ".mp3"), cache / (key + ".json")
@@ -159,12 +162,18 @@ def voice(board, build):
     for i, s in enumerate(scenes):
         s["end"] = scenes[i + 1]["start"] if i + 1 < len(scenes) else round(duration, 3)
     for a, b in zip(captions, captions[1:]):
+        # Aligned speech can have contiguous words. Leave room for the player's
+        # fade-out and fade-in, keeping the last word of even a fast line visible.
+        if os.environ.get("YOUTOP_PIPER"):
+            a["t1"] = min(a["t1"], max(a["words"][-1]["t"] + 0.04, b["t0"] - 0.20))
         a["t1"] = min(a["t1"], b["t0"] - 0.02)
     sound += bytes(max(0, 2 * int(RATE * duration) - len(sound)))
     raw = build / "voice.raw"
     raw.write_bytes(sound)
     run(["ffmpeg", "-v", "error", "-y", "-f", "s16le", "-ar", str(RATE), "-ac", "1", "-i", str(raw),
-         "-af", "highpass=f=70,loudnorm=I=-16:TP=-1.5:LRA=11", "-ar", str(RATE), "-c:a", "aac", "-b:a", "64k", str(build / "voice.m4a")])
+         "-af", "highpass=f=70,loudnorm=I=-16:TP=-1.5:LRA=11", "-ar", str(RATE),
+         # loudnorm pads its final analysis block. End playback with the storyboard.
+         "-t", f"{duration:.3f}", "-c:a", "aac", "-b:a", "64k", str(build / "voice.m4a")])
     raw.unlink()
     timing = {"duration": round(duration, 3), "scenes": scenes, "captions": captions}
     (build / "timing.json").write_text(json.dumps(timing, ensure_ascii=False))

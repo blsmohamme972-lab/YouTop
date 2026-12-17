@@ -307,3 +307,32 @@ from an anatomy atlas. `drafts/johns-hopkins-2016/anim/src/atlas.py` holds the k
   (`"#lad .body"`). A group that must grow or shrink is scaled whole (`svgOrigin`).
 - The subject fills most of the width; one primary label; labels in clear space with a dot and a leader.
 - Look at a new drawing alone at full size before animating it (a page with `style.css`, class `look-plate`, and the svg).
+
+## Offline narration and playback checks
+
+For an English storyboard with a local voice, install the optional alignment package in your Python
+environment and point `YOUTOP_PIPER` to an aligned Piper ONNX voice. The matching `.onnx.json` belongs
+beside the model. The SESATS 13 congenital lessons used `en_US-ryan-high`. The existing voice service
+remains the default when the variable is unset.
+
+```sh
+python3 -m pip install 'piper-tts[alignment]==1.9.2'
+export YOUTOP_PIPER=/path/to/en_US-ryan-high.onnx
+python3 drafts/johns-hopkins-2016/anim/src/run.py sesat:287
+```
+
+Set `YOUTOP_IMAGES` and `YOUTOP_EXPORT` as for other lessons. The optional `YOUTOP_PIPER_LENGTH`
+sets the speech length scale (default 1.11). Keep a given voice and scale through preview and attach.
+Each sentence is synthesized locally. The builder maps its phoneme durations onto the original
+words so captions, reveals and path motion use the same clock. Spell out numbers and abbreviations
+in the narration. A missing model or missing alignment stops the build.
+
+After attaching a batch, check the bundles with Playwright and an AAC-capable Chromium.
+
+```sh
+node tools/anim/check-app.js "$YOUTOP_EXPORT"/books/sesat-13/media/*.anim
+```
+
+The check loads the app's own `app.html`, player and fonts, serves each bundle as `data.json` locally,
+samples labels during motion at two phone sizes and exercises playback through the app bridge.
+Keep reviewing the preview sheets for anatomical detail and pointer placement.
